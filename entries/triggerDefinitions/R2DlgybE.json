@@ -1,0 +1,45 @@
+{
+  "R2DlgybE": {
+    "id": "R2DlgybE",
+    "components": {
+      "TriggerDefinition": {
+        "name": "waypoint_divine_invitation",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "pHWxANl-"
+          }
+        ],
+        "effects": [
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "The Divine Realm"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "party-area",
+            "operator": "set",
+            "value": "Waiting Room of Souls"
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party rings the bell and prays, and the Goddess's divine invitation answers: the world goes white and they stand in the Waiting Room of Souls in her office, holding a ticket. It is an appointment, not a death or a new life: no new Unique Skill, cheat pick or free pull unless an authored event grants one. The Departure Gate sends them back down."
+          }
+        ],
+        "recurring": true,
+        "scope": "party",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 694
+      }
+    }
+  }
+}

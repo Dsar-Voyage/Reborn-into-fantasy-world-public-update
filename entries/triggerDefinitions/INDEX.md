@@ -1,4 +1,4 @@
-# triggerDefinitions: 693 entries (10.23)
+# triggerDefinitions: 696 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -298,6 +298,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | mo_move_name | `mo_move_name` | [mo_move_name.json](<mo_move_name.json>) |
 | mo_star_drop | `mo_star_drop` | [mo_star_drop.json](<mo_star_drop.json>) |
 | mo_wanted_notice | `mo_wanted_notice` | [mo_wanted_notice.json](<mo_wanted_notice.json>) |
+| npc_said_guard | `cVtuBwxY` | [cVtuBwxY.json](<cVtuBwxY.json>) |
 | one_life_no_resurrection | `one_life_no_resurrection` | [one_life_no_resurrection.json](<one_life_no_resurrection.json>) |
 | popup_dungeon_timer | `popup_dungeon_timer` | [popup_dungeon_timer.json](<popup_dungeon_timer.json>) |
 | property_opportunity | `property_opportunity` | [property_opportunity.json](<property_opportunity.json>) |
@@ -695,5 +696,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | visit_sorry_dungeon_start | `visit_sorry_dungeon_start` | [visit_sorry_dungeon_start.json](<visit_sorry_dungeon_start.json>) |
 | visit_talking_error_offer_fallback | `visit_talking_error_offer_fallback` | [visit_talking_error_offer_fallback.json](<visit_talking_error_offer_fallback.json>) |
 | visit_talking_error_start | `visit_talking_error_start` | [visit_talking_error_start.json](<visit_talking_error_start.json>) |
+| waypoint_divine_invitation | `R2DlgybE` | [R2DlgybE.json](<R2DlgybE.json>) |
+| waypoint_gate_to_other_world | `qb2i09ow` | [qb2i09ow.json](<qb2i09ow.json>) |
 | yuhana_inn_double_booking | `yuhana_inn_double_booking` | [yuhana_inn_double_booking.json](<yuhana_inn_double_booking.json>) |
 | yuhana_shrine_wyvern | `yuhana_shrine_wyvern` | [yuhana_shrine_wyvern.json](<yuhana_shrine_wyvern.json>) |

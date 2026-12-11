@@ -1,0 +1,28 @@
+{
+  "cVtuBwxY": {
+    "id": "cVtuBwxY",
+    "components": {
+      "TriggerDefinition": {
+        "name": "npc_said_guard",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 0
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: before writing, reread what each NPC has already said in this adventure. Every NPC line this turn must be new: no nickname, catchphrase, joke, count, offer, price, warning or prophecy that NPC (or anyone) has already used, not even reworded. A trait shows through a new action or new words. An NPC with nothing new to say does something or stays quiet."
+          }
+        ],
+        "recurring": true
+      },
+      "Template": {},
+      "Order": {
+        "order": 695
+      }
+    }
+  }
+}

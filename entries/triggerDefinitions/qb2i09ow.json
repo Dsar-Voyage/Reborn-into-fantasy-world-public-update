@@ -1,0 +1,45 @@
+{
+  "qb2i09ow": {
+    "id": "qb2i09ow",
+    "components": {
+      "TriggerDefinition": {
+        "name": "waypoint_gate_to_other_world",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "paHLUKvI"
+          }
+        ],
+        "effects": [
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "The Other World"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "set",
+            "value": "Village Shrine"
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party steps through the golden ring and wakes at once in the Other World, at the Village Shrine of Hajimari Village, at the hour and season the story already holds: no journey, nobody met on the way. One concrete arrival detail, then hand the scene back."
+          }
+        ],
+        "recurring": true,
+        "scope": "party",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 693
+      }
+    }
+  }
+}

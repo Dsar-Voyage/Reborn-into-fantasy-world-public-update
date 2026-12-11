@@ -1,4 +1,4 @@
-# areas: 1096 entries (10.23)
+# areas: 1098 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -122,7 +122,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bugle Dormitory | `Bugle Dormitory` | [Bugle Dormitory.json](<Bugle Dormitory.json>) |
 | Bunk Cellar | `Bunk Cellar` | [Bunk Cellar.json](<Bunk Cellar.json>) |
 | Bunk Tents | `Bunk Tents` | [Bunk Tents.json](<Bunk Tents.json>) |
-| Bunkhouse | `Bunkhouse` | [Bunkhouse.json](<Bunkhouse.json>) |
 | Burnt Orchard | `Burnt Orchard` | [Burnt Orchard.json](<Burnt Orchard.json>) |
 | Burrow Fields | `Burrow Fields` | [Burrow Fields.json](<Burrow Fields.json>) |
 | Butler's Pantry | `Butler's Pantry` | [Butler's Pantry.json](<Butler's Pantry.json>) |
@@ -151,7 +150,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Cave Behind the Falls | `Cave Behind the Falls` | [Cave Behind the Falls.json](<Cave Behind the Falls.json>) |
 | Cave Mouth Shrine | `Cave Mouth Shrine` | [Cave Mouth Shrine.json](<Cave Mouth Shrine.json>) |
 | Cellar Hideout | `Cellar Hideout` | [Cellar Hideout.json](<Cellar Hideout.json>) |
-| Cellar Stair | `Cellar Stair` | [Cellar Stair.json](<Cellar Stair.json>) |
 | Census Board | `Census Board` | [Census Board.json](<Census Board.json>) |
 | Census Board Stile | `Census Board Stile` | [Census Board Stile.json](<Census Board Stile.json>) |
 | Census Hall | `Census Hall` | [Census Hall.json](<Census Hall.json>) |
@@ -192,7 +190,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Column Steps | `Column Steps` | [Column Steps.json](<Column Steps.json>) |
 | Commandant's Clock Office | `Commandant's Clock Office` | [Commandant's Clock Office.json](<Commandant's Clock Office.json>) |
 | Commander's Tower | `Commander's Tower` | [Commander's Tower.json](<Commander's Tower.json>) |
-| Common Room | `Common Room` | [Common Room.json](<Common Room.json>) |
 | Compensation Fountain | `Compensation Fountain` | [Compensation Fountain.json](<Compensation Fountain.json>) |
 | Conductor Stair | `Conductor Stair` | [Conductor Stair.json](<Conductor Stair.json>) |
 | Conduit of Disputed Lengths | `Conduit of Disputed Lengths` | [Conduit of Disputed Lengths.json](<Conduit of Disputed Lengths.json>) |
@@ -272,6 +269,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Dune Ridge | `Dune Ridge` | [Dune Ridge.json](<Dune Ridge.json>) |
 | Duplicate Exchange | `Duplicate Exchange` | [Duplicate Exchange.json](<Duplicate Exchange.json>) |
 | Dusk Bell Gate | `Dusk Bell Gate` | [Dusk Bell Gate.json](<Dusk Bell Gate.json>) |
+| Duskwater Guest Wing | `Guest Wing` | [Guest Wing.json](<Guest Wing.json>) |
 | Ear-Count Office | `Ear-Count Office` | [Ear-Count Office.json](<Ear-Count Office.json>) |
 | Eastern Guild Hall | `Eastern Guild Hall` | [Eastern Guild Hall.json](<Eastern Guild Hall.json>) |
 | Echo Gallery | `Echo Gallery` | [Echo Gallery.json](<Echo Gallery.json>) |
@@ -308,6 +306,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Feather Fall | `Q1oYkaNy` | [Q1oYkaNy.json](<Q1oYkaNy.json>) |
 | Feather Lounge | `Feather Lounge` | [Feather Lounge.json](<Feather Lounge.json>) |
 | Feed Barns | `Feed Barns` | [Feed Barns.json](<Feed Barns.json>) |
+| Fellmark Bunkhouse | `Bunkhouse` | [Bunkhouse.json](<Bunkhouse.json>) |
 | Felt Bazaar | `Felt Bazaar` | [Felt Bazaar.json](<Felt Bazaar.json>) |
 | Felt Wall Rings | `Felt Wall Rings` | [Felt Wall Rings.json](<Felt Wall Rings.json>) |
 | Ferry Bell | `Ferry Bell` | [Ferry Bell.json](<Ferry Bell.json>) |
@@ -374,7 +373,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Galley Kitchen Row | `Galley Kitchen Row` | [Galley Kitchen Row.json](<Galley Kitchen Row.json>) |
 | Gate Bastion | `Gate Bastion` | [Gate Bastion.json](<Gate Bastion.json>) |
 | Gate Office | `Gate Office` | [Gate Office.json](<Gate Office.json>) |
-| Gatehouse | `Gatehouse` | [Gatehouse.json](<Gatehouse.json>) |
 | Geode Treasury | `Geode Treasury` | [Geode Treasury.json](<Geode Treasury.json>) |
 | Ghost Light Deck | `Ghost Light Deck` | [Ghost Light Deck.json](<Ghost Light Deck.json>) |
 | Ghost Officers' Mess | `Ghost Officers' Mess` | [Ghost Officers' Mess.json](<Ghost Officers' Mess.json>) |
@@ -401,7 +399,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Grain Exchange | `Grain Exchange` | [Grain Exchange.json](<Grain Exchange.json>) |
 | Grain Golem's Silo | `Grain Golem's Silo` | [Grain Golem's Silo.json](<Grain Golem's Silo.json>) |
 | Granary Hatch | `Granary Hatch` | [Granary Hatch.json](<Granary Hatch.json>) |
-| Grand Ballroom | `Grand Ballroom` | [Grand Ballroom.json](<Grand Ballroom.json>) |
 | Grand Cathedral | `Grand Cathedral` | [Grand Cathedral.json](<Grand Cathedral.json>) |
 | Grand Lecture Hall | `Grand Lecture Hall` | [Grand Lecture Hall.json](<Grand Lecture Hall.json>) |
 | Grand Ranking Board | `Grand Ranking Board` | [Grand Ranking Board.json](<Grand Ranking Board.json>) |
@@ -412,6 +409,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Great Gate Stair | `Great Gate Stair` | [Great Gate Stair.json](<Great Gate Stair.json>) |
 | Great Library | `Great Library` | [Great Library.json](<Great Library.json>) |
 | Great Public Baths | `Great Public Baths` | [Great Public Baths.json](<Great Public Baths.json>) |
+| Greywatch Gatehouse | `Gatehouse` | [Gatehouse.json](<Gatehouse.json>) |
+| Greywatch Mess Hall | `Mess Hall` | [Mess Hall.json](<Mess Hall.json>) |
 | Grievance Hall | `Grievance Hall` | [Grievance Hall.json](<Grievance Hall.json>) |
 | Griffin Stables | `Griffin Stables` | [Griffin Stables.json](<Griffin Stables.json>) |
 | Grimoire Aisles | `Grimoire Aisles` | [Grimoire Aisles.json](<Grimoire Aisles.json>) |
@@ -420,7 +419,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Guardian of the Top | `Guardian of the Top` | [Guardian of the Top.json](<Guardian of the Top.json>) |
 | Guest Hearth | `Guest Hearth` | [Guest Hearth.json](<Guest Hearth.json>) |
 | Guest Longhouse | `Guest Longhouse` | [Guest Longhouse.json](<Guest Longhouse.json>) |
-| Guest Wing | `Guest Wing` | [Guest Wing.json](<Guest Wing.json>) |
 | Guild Beginner Office | `Guild Beginner Office` | [Guild Beginner Office.json](<Guild Beginner Office.json>) |
 | Gull Gallery | `Gull Gallery` | [Gull Gallery.json](<Gull Gallery.json>) |
 | Gun Deck | `Gun Deck` | [Gun Deck.json](<Gun Deck.json>) |
@@ -446,6 +444,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Harvest Stone | `Harvest Stone` | [Harvest Stone.json](<Harvest Stone.json>) |
 | Hatchling Shallows | `Hatchling Shallows` | [Hatchling Shallows.json](<Hatchling Shallows.json>) |
 | Haverly Guild Hall | `Haverly Guild Hall` | [Haverly Guild Hall.json](<Haverly Guild Hall.json>) |
+| Haverly Market Square | `Market Square` | [Market Square.json](<Market Square.json>) |
 | Hay Bale Gate | `Hay Bale Gate` | [Hay Bale Gate.json](<Hay Bale Gate.json>) |
 | Haywain Hollow | `Haywain Hollow` | [Haywain Hollow.json](<Haywain Hollow.json>) |
 | Head Librarian's Index | `Head Librarian's Index` | [Head Librarian's Index.json](<Head Librarian's Index.json>) |
@@ -500,6 +499,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Inspection Pier | `Inspection Pier` | [Inspection Pier.json](<Inspection Pier.json>) |
 | Inspectorate Office | `Inspectorate Office` | [Inspectorate Office.json](<Inspectorate Office.json>) |
 | Insult Pavilion | `Insult Pavilion` | [Insult Pavilion.json](<Insult Pavilion.json>) |
+| Invitation Bell-Post | `o4uOHdDg` | [o4uOHdDg.json](<o4uOHdDg.json>) |
 | Invitation Gate | `Invitation Gate` | [Invitation Gate.json](<Invitation Gate.json>) |
 | Iron Hoard | `Iron Hoard` | [Iron Hoard.json](<Iron Hoard.json>) |
 | Ironsmoke Forges | `Ironsmoke Forges` | [Ironsmoke Forges.json](<Ironsmoke Forges.json>) |
@@ -578,14 +578,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Lukewarm Floor | `Lukewarm Floor` | [Lukewarm Floor.json](<Lukewarm Floor.json>) |
 | Lunch Break Bunker | `Lunch Break Bunker` | [Lunch Break Bunker.json](<Lunch Break Bunker.json>) |
 | Lung Caverns | `Lung Caverns` | [Lung Caverns.json](<Lung Caverns.json>) |
-| Main Stage | `Main Stage` | [Main Stage.json](<Main Stage.json>) |
 | Mandrake Choir | `Mandrake Choir` | [Mandrake Choir.json](<Mandrake Choir.json>) |
 | Mandrake Hollow | `Mandrake Hollow` | [Mandrake Hollow.json](<Mandrake Hollow.json>) |
-| Map Room | `Map Room` | [Map Room.json](<Map Room.json>) |
 | Map Wall Room | `Map Wall Room` | [Map Wall Room.json](<Map Wall Room.json>) |
 | Marble Forum | `Marble Forum` | [Marble Forum.json](<Marble Forum.json>) |
+| Marcelline Cellar Stair | `Cellar Stair` | [Cellar Stair.json](<Cellar Stair.json>) |
+| Marcelline Map Room | `Map Room` | [Map Room.json](<Map Room.json>) |
 | Market Meadow | `Market Meadow` | [Market Meadow.json](<Market Meadow.json>) |
-| Market Square | `Market Square` | [Market Square.json](<Market Square.json>) |
 | Market Under the Trees | `Market Under the Trees` | [Market Under the Trees.json](<Market Under the Trees.json>) |
 | Mash Tun Cavern | `Mash Tun Cavern` | [Mash Tun Cavern.json](<Mash Tun Cavern.json>) |
 | Mast Forest | `Mast Forest` | [Mast Forest.json](<Mast Forest.json>) |
@@ -595,10 +594,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Memory Reading Room | `Memory Reading Room` | [Memory Reading Room.json](<Memory Reading Room.json>) |
 | Merchant's Guild Branch | `Merchant's Guild Branch` | [Merchant's Guild Branch.json](<Merchant's Guild Branch.json>) |
 | Mere Shore | `Mere Shore` | [Mere Shore.json](<Mere Shore.json>) |
-| Mess Hall | `Mess Hall` | [Mess Hall.json](<Mess Hall.json>) |
 | Midge Net Inn | `Midge Net Inn` | [Midge Net Inn.json](<Midge Net Inn.json>) |
 | Milk Pool Mouth | `Milk Pool Mouth` | [Milk Pool Mouth.json](<Milk Pool Mouth.json>) |
-| Mill Pond | `Mill Pond` | [Mill Pond.json](<Mill Pond.json>) |
+| Mind the Drop Step | `nI6cVa7H` | [nI6cVa7H.json](<nI6cVa7H.json>) |
 | Miners' Mouth | `Miners' Mouth` | [Miners' Mouth.json](<Miners' Mouth.json>) |
 | Minotaur Pens | `Minotaur Pens` | [Minotaur Pens.json](<Minotaur Pens.json>) |
 | Mirror Gallery | `Mirror Gallery` | [Mirror Gallery.json](<Mirror Gallery.json>) |
@@ -776,6 +774,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Salamander Slopes | `Salamander Slopes` | [Salamander Slopes.json](<Salamander Slopes.json>) |
 | Salt Barn | `Salt Barn` | [Salt Barn.json](<Salt Barn.json>) |
 | Salt Pans | `Salt Pans` | [Salt Pans.json](<Salt Pans.json>) |
+| Saltrice Spring Shrine | `Spring Shrine` | [Spring Shrine.json](<Spring Shrine.json>) |
 | Salvage Rights Office | `Salvage Rights Office` | [Salvage Rights Office.json](<Salvage Rights Office.json>) |
 | Salvage Yard | `Salvage Yard` | [Salvage Yard.json](<Salvage Yard.json>) |
 | Sandbar Pavilion | `Sandbar Pavilion` | [Sandbar Pavilion.json](<Sandbar Pavilion.json>) |
@@ -788,6 +787,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Scarecrow's Perch | `Scarecrow's Perch` | [Scarecrow's Perch.json](<Scarecrow's Perch.json>) |
 | Scoring Obelisk | `Scoring Obelisk` | [Scoring Obelisk.json](<Scoring Obelisk.json>) |
 | Sea Wall Cloister | `Sea Wall Cloister` | [Sea Wall Cloister.json](<Sea Wall Cloister.json>) |
+| Seafoam Main Stage | `Main Stage` | [Main Stage.json](<Main Stage.json>) |
 | Seahorse Stables | `Seahorse Stables` | [Seahorse Stables.json](<Seahorse Stables.json>) |
 | Seal Ledge | `Seal Ledge` | [Seal Ledge.json](<Seal Ledge.json>) |
 | Seal Shingle | `Seal Shingle` | [Seal Shingle.json](<Seal Shingle.json>) |
@@ -831,6 +831,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Slime Meadow | `Slime Meadow` | [Slime Meadow.json](<Slime Meadow.json>) |
 | Slime Shallows | `Slime Shallows` | [Slime Shallows.json](<Slime Shallows.json>) |
 | Slipway | `Slipway` | [Slipway.json](<Slipway.json>) |
+| Slowbrook Valley Road | `Valley Road` | [Valley Road.json](<Valley Road.json>) |
 | Smell Inspection Booth | `Smell Inspection Booth` | [Smell Inspection Booth.json](<Smell Inspection Booth.json>) |
 | Smithy Row | `Smithy Row` | [Smithy Row.json](<Smithy Row.json>) |
 | Smokehouse Row | `Smokehouse Row` | [Smokehouse Row.json](<Smokehouse Row.json>) |
@@ -839,6 +840,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sneezing Cove | `Sneezing Cove` | [Sneezing Cove.json](<Sneezing Cove.json>) |
 | Snore Flue | `Snore Flue` | [Snore Flue.json](<Snore Flue.json>) |
 | Snowcap Harpy Ledges | `Snowcap Harpy Ledges` | [Snowcap Harpy Ledges.json](<Snowcap Harpy Ledges.json>) |
+| Soft Paw Staff Room | `Staff Room` | [Staff Room.json](<Staff Room.json>) |
 | Sorry Note Gallery | `Sorry Note Gallery` | [Sorry Note Gallery.json](<Sorry Note Gallery.json>) |
 | Souvenir Street | `Souvenir Street` | [Souvenir Street.json](<Souvenir Street.json>) |
 | Spawn Beds | `Spawn Beds` | [Spawn Beds.json](<Spawn Beds.json>) |
@@ -850,12 +852,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Spider Matron's Nest | `Spider Matron's Nest` | [Spider Matron's Nest.json](<Spider Matron's Nest.json>) |
 | Spiral Descent | `Spiral Descent` | [Spiral Descent.json](<Spiral Descent.json>) |
 | Spore Lantern Lane | `Spore Lantern Lane` | [Spore Lantern Lane.json](<Spore Lantern Lane.json>) |
-| Spring Shrine | `Spring Shrine` | [Spring Shrine.json](<Spring Shrine.json>) |
 | Squid Rise | `Squid Rise` | [Squid Rise.json](<Squid Rise.json>) |
 | Stable Arcade | `Stable Arcade` | [Stable Arcade.json](<Stable Arcade.json>) |
 | Stable Yard | `Stable Yard` | [Stable Yard.json](<Stable Yard.json>) |
 | Stacks Without End | `Stacks Without End` | [Stacks Without End.json](<Stacks Without End.json>) |
-| Staff Room | `Staff Room` | [Staff Room.json](<Staff Room.json>) |
 | Stamping Hall | `Stamping Hall` | [Stamping Hall.json](<Stamping Hall.json>) |
 | Starflower Carpet | `Starflower Carpet` | [Starflower Carpet.json](<Starflower Carpet.json>) |
 | Starlit Raft Camp | `Starlit Raft Camp` | [Starlit Raft Camp.json](<Starlit Raft Camp.json>) |
@@ -978,6 +978,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Thieves' Steps | `Thieves' Steps` | [Thieves' Steps.json](<Thieves' Steps.json>) |
 | Thorn Corridors | `Thorn Corridors` | [Thorn Corridors.json](<Thorn Corridors.json>) |
 | Thread-Spool Shrine | `Thread-Spool Shrine` | [Thread-Spool Shrine.json](<Thread-Spool Shrine.json>) |
+| Three Bells Common Room | `Common Room` | [Common Room.json](<Common Room.json>) |
 | Threshing Barn | `Threshing Barn` | [Threshing Barn.json](<Threshing Barn.json>) |
 | Throne Hall | `Throne Hall` | [Throne Hall.json](<Throne Hall.json>) |
 | Throne of the Storm | `Throne of the Storm` | [Throne of the Storm.json](<Throne of the Storm.json>) |
@@ -1032,8 +1033,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Underbridge Ledge | `Underbridge Ledge` | [Underbridge Ledge.json](<Underbridge Ledge.json>) |
 | Undervault Library | `Undervault Library` | [Undervault Library.json](<Undervault Library.json>) |
 | Union Quay | `Union Quay` | [Union Quay.json](<Union Quay.json>) |
-| Valley Road | `Valley Road` | [Valley Road.json](<Valley Road.json>) |
 | Vell Family Crypt | `Vell Family Crypt` | [Vell Family Crypt.json](<Vell Family Crypt.json>) |
+| Vell Manor Grand Ballroom | `Grand Ballroom` | [Grand Ballroom.json](<Grand Ballroom.json>) |
 | Vent Fields | `Vent Fields` | [Vent Fields.json](<Vent Fields.json>) |
 | Vent Leviathan's Hollow | `Vent Leviathan's Hollow` | [Vent Leviathan's Hollow.json](<Vent Leviathan's Hollow.json>) |
 | Vent Pillars | `Vent Pillars` | [Vent Pillars.json](<Vent Pillars.json>) |
@@ -1082,6 +1083,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Willow Islets | `Willow Islets` | [Willow Islets.json](<Willow Islets.json>) |
 | Wind-Battered Terrace | `Wind-Battered Terrace` | [Wind-Battered Terrace.json](<Wind-Battered Terrace.json>) |
 | Windfall Lawn | `Windfall Lawn` | [Windfall Lawn.json](<Windfall Lawn.json>) |
+| Windmill Hill Mill Pond | `Mill Pond` | [Mill Pond.json](<Mill Pond.json>) |
 | Wine Cellar | `Wine Cellar` | [Wine Cellar.json](<Wine Cellar.json>) |
 | Wisp Hollow | `Wisp Hollow` | [Wisp Hollow.json](<Wisp Hollow.json>) |
 | Wool Market | `Wool Market` | [Wool Market.json](<Wool Market.json>) |

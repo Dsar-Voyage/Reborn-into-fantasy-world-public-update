@@ -1,4 +1,4 @@
-# traitCategories: 17 entries (10.23)
+# traitCategories: 17 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

@@ -9,6 +9,52 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.11 — The Big Polish (published 2026-12-11, publish 12)
+
+📬 Our first update since October, built from your /feedback reports and comments. 🛠️ **This world is now part of our maintenance program:** comments, requests and feedback are read and fixed much faster. The world now runs on Voyage's new engine, every NPC, town and region got a writing pass, NPCs feel more like people, and two new map pins make getting around easier.
+
+### ⚙️ 1. Running on Voyage's new engine
+- 🔧 **Everything moved to engine v38.** Status screens, all 17 cheat skills, the gacha pity counter, monster evolution, crafting and gathering, the Academy party room and the Undying Holy Mark all keep working on the new engine.
+- 🧹 **Cleaner saves.** Old runtime leftovers were cleared out of the world file.
+
+### 🗺️ 2. Getting around
+- ⛩️ **Gate to the Other World:** a new pin on the Divine Realm map takes you straight to the Hajimari Village Shrine.
+- 🙏 **Shrine of Divine Invitation:** a new pin above Hajimari takes you back to the Goddess's Office waiting room. No new cheats or pulls, just a quicker way back.
+- 🚪 **"Step through the gate" just works.** Say it plainly and you arrive at Hajimari; name Aurelis or the Grand Cathedral and you arrive there instead.
+- 🧭 **No more surprise teleports.** Asking for the mess hall, the guest wing and 13 other common rooms could send you to a fort or villa on the other side of the map. Those rooms now carry their own place's name (Greywatch Mess Hall, Duskwater Guest Wing ...).
+
+### ⚔️ 3. Combat and rewards
+- 🏹 **Pinning and capturing abilities never kill.** Pinning Volley could be narrated as a 420-damage finisher. It now does what it says: light damage, and the target is stuck in place.
+- 🩸 **Beaten named foes stay down.** A named enemy at Near Death no longer wanders off the scene before the fight is resolved, so you get your win and your XP.
+- 🛡️ **Perfect Parry Counter fires more often.** It now needs a B-rank success instead of an A-rank.
+- 🎁 **Rewards match what you actually got.** The narrator no longer prints its own item cards, stats, Gold amounts or titles. Only what the game really granted shows up.
+
+### 💬 4. NPCs feel more like people
+- 🫂 **Social life comes from the story.** NPC behavior was split: the AI's planned NPC moves now cover fights and danger only, and everyday behavior comes from each NPC's own record and the narrator. Conversations flow more naturally.
+- 🤫 **Your name stays yours.** NPCs don't use your name until you've told them.
+- 🔁 **Fewer repeated lines.** NPCs are told to drop a joke, nickname, offer or warning once it's been used, and a quiet moment (eating, resting, listening) no longer gets a job pitch. Some repetition is still there; we're watching it.
+- 💰 **No sale without your say.** Naming a price or a counteroffer isn't a purchase, and your character's speech doesn't gain promises or deals you didn't make.
+- 🎣 **Room to breathe.** A new quest hook doesn't pile onto an open quest unless you go looking for work.
+
+### ✍️ 5. Writing pass
+- 📖 All 271 NPCs, 226 locations, every area and all 46 regions got a polish pass: clearer, more vivid, same facts.
+- 🧠 Story summaries keep the personal things people tell you instead of squeezing them out.
+
+### 🧪 6. Experimental: update the game you're already playing
+- 💾 **The Voyage Save Updater** (<https://dsar-voyage.github.io/Voyage-save-updater/>) is getting support for this world. It brings a new release into a game you've already started and keeps your character, story, party and progress. It runs in your browser and never uploads your save.
+- 🛟 **It's experimental, with no guarantee.** Make a backup first (Settings → Game → Save a Copy) and keep playing the copy if anything looks wrong. You need a computer (saves are too big to paste on a phone); the walkthrough on the page takes you through every step.
+- 🎨 Some things still need a new game: new openings and story moments you've already passed.
+
+### 🐛 Known issues
+- 🔁 NPCs can still fall into a favorite nickname or bit over a long scene. Tell us with /feedback when it happens.
+- 🕳️ The small cave hole that leads back outside still does. The deeper passage would need a new area, and the map is full.
+
+🙏 Thanks to everyone who sent /feedback and comments. **This world is now part of our maintenance program**: reports are read and fixed much faster, and every update is published with its full change list at https://github.com/Dsar-Voyage/Reborn-into-fantasy-world-public-update
+
+Changed sections and entries: [releases/12.11.changes.md](releases/12.11.changes.md).
+
+---
+
 ## 10.23 — Real shopping, Church healing and better travel (published 2026-10-23, publish 11)
 
 The baseline of this repository: the world as published on 2026-10-23. Every file is new in this release, so there is

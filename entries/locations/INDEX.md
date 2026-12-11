@@ -1,4 +1,4 @@
-# locations: 226 entries (10.23)
+# locations: 228 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -58,6 +58,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fort Password Please | `Fort Password Please` | [Fort Password Please.json](<Fort Password Please.json>) |
 | Frogking's Mire Palace | `Frogking's Mire Palace` | [Frogking's Mire Palace.json](<Frogking's Mire Palace.json>) |
 | Galley of the Lost Writ | `Galley of the Lost Writ` | [Galley of the Lost Writ.json](<Galley of the Lost Writ.json>) |
+| Gate to the Other World | `paHLUKvI` | [paHLUKvI.json](<paHLUKvI.json>) |
 | Gatehold | `Gatehold` | [Gatehold.json](<Gatehold.json>) |
 | Glacierheart Vault | `Glacierheart Vault` | [Glacierheart Vault.json](<Glacierheart Vault.json>) |
 | Glassneedle Spires | `Glassneedle Spires` | [Glassneedle Spires.json](<Glassneedle Spires.json>) |
@@ -139,6 +140,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Serpent Sunning Sands | `Serpent Sunning Sands` | [Serpent Sunning Sands.json](<Serpent Sunning Sands.json>) |
 | Serpent Watchers' Raft | `Serpent Watchers' Raft` | [Serpent Watchers' Raft.json](<Serpent Watchers' Raft.json>) |
 | Shepherd's Rest | `Shepherd's Rest` | [Shepherd's Rest.json](<Shepherd's Rest.json>) |
+| Shrine of Divine Invitation | `pHWxANl-` | [pHWxANl-.json](<pHWxANl-.json>) |
 | Shrine of the Cold Veil | `Shrine of the Cold Veil` | [Shrine of the Cold Veil.json](<Shrine of the Cold Veil.json>) |
 | Shrine of the Way Back | `Shrine of the Way Back` | [Shrine of the Way Back.json](<Shrine of the Way Back.json>) |
 | Signal Tower Eleven | `Signal Tower Eleven` | [Signal Tower Eleven.json](<Signal Tower Eleven.json>) |

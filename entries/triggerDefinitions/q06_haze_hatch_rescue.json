@@ -1,0 +1,49 @@
+{
+  "q06_haze_hatch_rescue": {
+    "id": "q06_haze_hatch_rescue",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_haze_hatch_rescue",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haze Market"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Drop Exchange"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Rescue Contract Through the Hatch",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Drop Exchange selling drops, waiting at the hatch or asking the assessors about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Rescue Contract Through the Hatch"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a Guild assessor at the Drop Exchange rings the hatch bell, waits, rings it again, and when nothing comes back from the Army side, slides the party the rescue contract instead: an unregistered party below the twentieth floor on forged permits, five days before the rim closes, 1,200 Gold, A-rank. She adds that the Army half has been informed, loudly, through whoever is standing at the rope. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 255
+      }
+    }
+  }
+}

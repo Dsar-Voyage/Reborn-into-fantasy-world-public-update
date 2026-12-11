@@ -1,0 +1,43 @@
+{
+  "Herbal Tea Seller": {
+    "id": "Herbal Tea Seller",
+    "components": {
+      "Trait": {
+        "name": "Herbal Tea Seller",
+        "description": "🍵 You sell tea from a cart or a stall: calming chamomile for nervous adventurers, ginger for the cold, a bitter waking brew for night watchmen. You gain +10 brewing and +5 herbalism, learn Barley Tea Kettle, and start with a Travelling Tea Set. Two cups cost a Gold and come with advice nobody asked for. You know every herb by smell and every customer by their cup; tea fixes most problems except the ones that need a sword.",
+        "traitNarrativeEffects": "A tea seller sets up where people are tired: the Guild steps, the barracks gate, the road out of town at dawn. The tea seller learns more about a town's nerves than any priest: people tell a stranger with a warm cup what they would not tell family. The Alchemists' Circle regards tea sellers as amateurs and buys their herbs; healers recommend them quietly. The barley tea warms a whole party and tastes of home to the homesick. Treat a cup as a real scene: a witness calmed, a feud softened, a Visitor in tears over barley. In a fight the tea seller has a lacquered box, a hot pot and a good throwing arm. Limits: a small trade with small margins and the bad weather that empties a market. It grows from cart to tea house, advice to quiet influence. Portrait: a lacquered box tea set with a clay pot carried on a strap, an apron with paper twists of herbs in the pocket, rolled sleeves, a warm, patient face.",
+        "skills": [
+          {
+            "skill": "brewing",
+            "modifier": 10
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Barley Tea Kettle"
+        ],
+        "startingItems": [
+          {
+            "item": "Travelling Tea Set",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 457
+      }
+    }
+  }
+}

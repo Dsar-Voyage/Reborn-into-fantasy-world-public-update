@@ -1,0 +1,24 @@
+{
+  "Left-Hand Lie": {
+    "id": "Left-Hand Lie",
+    "components": {
+      "Ability": {
+        "name": "Left-Hand Lie",
+        "description": "Make a big obvious feint with the main hand, and while the foe's eyes follow it, land the real blow with the off hand: piercing damage that ignores the guard completely. Black Market Syndicate bodyguards call it the Left-Hand Lie, and so does everyone else. Costs stamina. It works once per foe per fight; a duellist who has seen it watches your other hand, and creatures that do not watch hands, slimes and swarms, are never fooled.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 287
+      }
+    }
+  }
+}

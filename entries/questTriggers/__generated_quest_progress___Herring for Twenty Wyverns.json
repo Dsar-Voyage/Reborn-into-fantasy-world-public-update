@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Herring for Twenty Wyverns": {
+    "id": "__generated_quest_progress__/Herring for Twenty Wyverns",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Herring for Twenty Wyverns",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The wyverns of Wyvern Perch Light have been fed honest food for a week with no boat stooped on, none of them ate the drugged herring, and the keeper has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Herring for Twenty Wyverns"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 231
+      }
+    }
+  }
+}

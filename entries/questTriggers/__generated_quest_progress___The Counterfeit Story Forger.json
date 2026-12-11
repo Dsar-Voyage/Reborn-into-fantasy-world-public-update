@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Counterfeit Story Forger": {
+    "id": "__generated_quest_progress__/The Counterfeit Story Forger",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Counterfeit Story Forger",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two merchants passing counterfeit stories have been caught, the Syndicate buyer behind them has been named to the warden, the counterfeits have stopped, and the warden has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Counterfeit Story Forger"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
+  }
+}

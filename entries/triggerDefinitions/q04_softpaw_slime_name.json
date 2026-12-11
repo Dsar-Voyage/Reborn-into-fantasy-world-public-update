@@ -1,0 +1,49 @@
+{
+  "q04_softpaw_slime_name": {
+    "id": "q04_softpaw_slime_name",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_softpaw_slime_name",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Soft Paw and Feather"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Counter and Rules Board"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Name for the Slime",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sitting down at The Soft Paw and Feather for tea or cake, reading the rules board or talking to the staff, rather than just passing on the road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Name for the Slime"
+          },
+          {
+            "type": "story",
+            "instruction": "THE SOFT PAW AND FEATHER (once): the harpy behind the counter pours the party's tea, glances at two hard-faced customers by the window who have made one pot last all morning, and says quietly that the cooperative has voted to ask for help. There is a bounty on their slime, and the slime has no name. 20 Gold and cake for a season. On the counter the slime wobbles hopefully. The party may decline; the harpy will not hold it against them, by Rule 2."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 166
+      }
+    }
+  }
+}

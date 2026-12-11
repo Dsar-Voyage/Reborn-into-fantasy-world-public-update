@@ -1,0 +1,49 @@
+{
+  "q01_kettleforge_neutral_judge": {
+    "id": "q01_kettleforge_neutral_judge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_kettleforge_neutral_judge",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Kettleforge Hall"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Clan Hearth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Neutral Palate for an Old Grudge",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Kettleforge's Clan Hearth, dining at the Thane's table, talking with brewers, or asking about the hall's quarrel with Hammerdeep or about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Neutral Palate for an Old Grudge"
+          },
+          {
+            "type": "story",
+            "instruction": "A JUDGE IS WANTED (once): at the Clan Hearth the Brewmaster-Thane leans across the table and asks, very seriously, whether the party has tasted Kettleforge beer or Hammerdeep beer since arriving. If the answer is no, or can be made no, she offers them the judgeship of a contest that will settle a six-hundred-year grudge in nine days: 200 Gold by law, and they must touch neither hall's beer until it is done. The party may refuse; she will look for someone with less taste."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  }
+}

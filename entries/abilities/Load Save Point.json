@@ -1,0 +1,24 @@
+{
+  "Load Save Point": {
+    "id": "Load Save Point",
+    "components": {
+      "Ability": {
+        "name": "Load Save Point",
+        "description": "Rewind the world to a save point you set earlier today: the scene resets to that moment, everyone else forgets, and you keep your memories and injuries that healed. Blue text flashes and the world skips. Costs nearly all your mana and once per day; the save must be set in advance that same day. The dead stay dead if they died before the save, and the Goddess counts your loads.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Save and Load",
+            "amount": 1
+          }
+        ],
+        "bonus": 18,
+        "cooldown": 10
+      },
+      "Template": {},
+      "Order": {
+        "order": 119
+      }
+    }
+  }
+}

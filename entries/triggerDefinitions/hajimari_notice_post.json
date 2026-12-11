@@ -1,0 +1,40 @@
+{
+  "hajimari_notice_post": {
+    "id": "hajimari_notice_post",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hajimari_notice_post",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Square"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Missing Cat of Hajimari",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Missing Cat of Hajimari"
+          },
+          {
+            "type": "story",
+            "instruction": "VILLAGE NOTICE POST (once): the Village Square's notice post carries a small request, mentioned in passing: a household's missing cat, with a hopeful drawing. Name the pay (a few Gold and a dinner). A sentence or two in the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

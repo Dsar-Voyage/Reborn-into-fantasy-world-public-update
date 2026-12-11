@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Two Thousand Gold, Quietly": {
+    "id": "__generated_quest_progress__/Two Thousand Gold, Quietly",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Two Thousand Gold, Quietly",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The 2,000 Gold has been paid to the noble house's steward by the new moon, no Slowbrook farmer revealed their power in public to raise it, and the co-op has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Two Thousand Gold, Quietly"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
+  }
+}

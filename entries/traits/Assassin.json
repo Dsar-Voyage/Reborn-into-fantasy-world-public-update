@@ -1,0 +1,62 @@
+{
+  "Assassin": {
+    "id": "Assassin",
+    "components": {
+      "Trait": {
+        "name": "Assassin",
+        "description": "🗡️ Two daggers, no footsteps and a client list you do not discuss. Assassins are the Thieves' Guild's sharp end and the Kingdom's least trusted Job. You gain +10 stealth, +5 swordsmanship, +5 acrobatics, +2 agility and +20 stamina, and start with Twin Daggers and Leather Armor. A fair fight is a failure, and a guild card reading Assassin closes more doors than it opens.",
+        "traitNarrativeEffects": "Assassins end things quietly: a mark that never saw them, a lock that was never locked. Deadly from ambush, fragile in a stand-up fight, where armour and reach win. Guild clerks record the Job with a straight face and the Knight Order records it somewhere else. Nobles hire them through intermediaries and deny it; the Thieves' Guild expects a cut. Being known is the one thing an assassin cannot afford. Portrait: dark, close-fitting leathers, a hood or half-mask, twin daggers sheathed at the back or thighs, soft boots, a face kept in shadow where the frame allows.",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 10
+          },
+          {
+            "skill": "swordsmanship",
+            "modifier": 5
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Shadow Strike",
+          "Vanish"
+        ],
+        "startingItems": [
+          {
+            "item": "Twin Daggers",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

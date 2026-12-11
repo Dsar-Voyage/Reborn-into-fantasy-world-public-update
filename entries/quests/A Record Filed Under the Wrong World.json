@@ -1,0 +1,33 @@
+{
+  "A Record Filed Under the Wrong World": {
+    "id": "A Record Filed Under the Wrong World",
+    "components": {
+      "Quest": {
+        "name": "A Record Filed Under the Wrong World",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the archivist at the Lost Property Counter",
+        "mainObjective": "Read the misfiled soul record and decide what to do with what it says",
+        "questLocation": "Lost Souls Archive",
+        "questStatement": "Not a Guild posting: the archivist has found the soul record of someone alive in the Other World filed under a world that ended long ago, and has rung the counter bell for its owner every day since. The last page, on the death that brought its owner to the Office, carries a line in the Goddess's own handwriting and a second line scratched out.",
+        "questDesignBrief": "A quiet, personal mystery. The record belongs to a Visitor in the party, or one the party knows, and its owner may read it in the Memory Reading Room or refuse to. The narrator chooses what it says that its owner did not know: that the death was meant for someone else and the Goddess's apology was more sincere than it sounded; that they died saving a stranger who lived a long life after; or that they were pulled through by a Confederacy summoning circle without stopping at the Office. The scratched line shows in the silver basin to anyone willing to see the memory itself. Refiling it needs the archivist's signature and a description form.\nComplication: the Misfiled Souls Wing's bells ring as the owner nears, the souls waiting there hope the party will find their records too, and the archivist cannot bear to tell them no.\nPays: no Gold; the archivist gives the owner the record's last page as a keepsake and files a [Title], and the truth is the reward or the cost.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The misfiled soul record has been read by or for its owner, the scratched line has been seen or deliberately left unread, and the archivist has refiled the record or its fate has been decided. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bell",
+        "status": "hidden",
+        "objectives": {
+          "bell": true,
+          "wing": true,
+          "file": true,
+          "FdnDrnHK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 338
+      }
+    }
+  }
+}

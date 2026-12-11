@@ -1,0 +1,49 @@
+{
+  "Bog Lantern Wisp": {
+    "id": "Bog Lantern Wisp",
+    "components": {
+      "Trait": {
+        "name": "Bog Lantern Wisp",
+        "description": "🌫️ Bog Lantern Wisp (Will-o'-Wisp, bog path): your glow turns green and swaying, and a sip of a foe's mana is a snack. +2 intelligence, +1 luck, +30 mana, +10 illusion_magic; learn Mana Sip. At level 30 it becomes Mire Monarch Wisp.",
+        "traitNarrativeEffects": "The subject leads only enemies into ditches, and is smug about it. Portrait: a swaying green marsh light the size of a lantern in a coil of mist, a sly bright core and faint drifting sparks.",
+        "skills": [
+          {
+            "skill": "illusion_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          },
+          {
+            "attribute": "luck",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Dazzle Flash",
+          "Mana Sip"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1440
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Crocodiles Under the Lower Lock": {
+    "id": "Crocodiles Under the Lower Lock",
+    "components": {
+      "Quest": {
+        "name": "Crocodiles Under the Lower Lock",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the lock-keeper at the Canal Locks of Corvenna",
+        "mainObjective": "Drive the paper-eating crocodiles back below the lower lock and recover a candidate's swallowed exam token",
+        "questLocation": "Corvenna",
+        "questStatement": "E-rank job from the lock-keeper: after the practice results, failed candidates threw their notes into the lower lock as tradition demands, and crocodiles have followed the paper up the canal. One of them swallowed a candidate's brass exam token, without which she cannot sit the exam in three days, and the lock hands are refusing to fish paper.",
+        "questDesignBrief": "Canal work with a ticking clock and a soggy heart. The crocodiles, E to D, eat paper because it is soaked in blue Exam Board ink, which they like; baiting them with a sack of practice papers, poling them back through the gates on the keeper's timing, or a beast tamer's calm all work. Finding the right crocodile means watching which one is sick, burping brass. Recovering the token can be done by a tonic, patience, a well-timed slap on the back or, worst, a fight in brown water. The candidate is a Visitor of thirty who has failed twice; a third failure bars her for five years and ends the debt contract that pays her family's rent.\nComplication: the lock-keeper's long pole is borrowed by everyone, and the lock gates must open on the timetable whether or not a crocodile is in them.\nPays: the lock-keeper pays 15 Gold for the crocodiles driven below the gate, and the candidate pays 15 of her last 20 for the token.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The crocodiles have been driven back below Corvenna's lower lock, and the candidate's brass exam token has been recovered and returned to her before the exam. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lock",
+        "status": "hidden",
+        "objectives": {
+          "lock": true,
+          "token": true,
+          "drive": true,
+          "ou73jiXl": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_menmura_soy_sauce": {
+    "id": "q03_menmura_soy_sauce",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_menmura_soy_sauce",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Menmura"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lodge Kitchen Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Last Barrel of Soy Sauce",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Menmura's Lodge Kitchen Hall, eating, talking with the Visitors or the Lodge clerk, or asking about work, rumours or trouble in town?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Last Barrel of Soy Sauce"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): the Lodge clerk unlocks the cellar door under the stairs of the Lodge Kitchen Hall to draw the day's soy sauce ration, and lets the party see the barrel: a hand's depth left. Quietly, so the homesick Visitors at the hearths do not hear, the clerk explains that the brewer died without writing his method down, that half of Broth Street loses its bowl when the barrel runs dry, and that the council pays 40 Gold and a year of free bowls for the method. The clerk suspects somebody else is already looking. The player may refuse; the clerk locks the cellar either way."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Pension for Old Rustleaf": {
+    "id": "__generated_quest_progress__/A Pension for Old Rustleaf",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Pension for Old Rustleaf",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The residents' committee has voted on Old Rustleaf's application and the sword is either retired on the Weapon Rack or back on the player's belt by its own agreement. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Pension for Old Rustleaf"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
+      }
+    }
+  }
+}

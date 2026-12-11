@@ -1,0 +1,33 @@
+{
+  "Festival Fireworks Finale": {
+    "id": "Festival Fireworks Finale",
+    "components": {
+      "Quest": {
+        "name": "Festival Fireworks Finale",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Marisol harbour festival committee",
+        "mainObjective": "Get the fireworks launched over Marisol harbour before the festival ends",
+        "questLocation": "Port Town Marisol",
+        "questStatement": "Episode: the end-of-summer fireworks at Marisol's Festival Pier are tonight, and the fireworks barge has drifted out across the bay. The committee needs someone to bring it back and get it lit before the crowd goes home.",
+        "questDesignBrief": "A festival finale on a ticking clock: a drifting barge, damp shells, a Fire Affinity mage with stage fright, and a rival who wants the show to fail. Fire magic, navigation and athletics help, and the merfolk pilots know the bay's currents. Teen rated: the romance beat is watching the fireworks together.\nComplication: the barge's mooring line was cut, and the rival is on the pier telling the crowd the show has been cancelled.\nPays: the harbour festival committee pays 40 Gold and writes the party's names in its lantern book.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fireworks have gone up over Marisol harbour on festival night. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "barge",
+        "status": "hidden",
+        "objectives": {
+          "barge": true,
+          "powder": true,
+          "launch": true,
+          "4PGMJjDQ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

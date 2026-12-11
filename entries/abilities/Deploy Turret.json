@@ -1,0 +1,29 @@
+{
+  "Deploy Turret": {
+    "id": "Deploy Turret",
+    "components": {
+      "Ability": {
+        "name": "Deploy Turret",
+        "description": "Assemble a magic-crystal turret from your toolkit that fires bolts of your affinity at enemies in a line each turn for the scene. It clicks together with gears and glowing runes. Costs a Magic Crystal and a full turn to deploy; it cannot move and has little health. A thrown flask or a heavy blow wrecks it, and a Null field switches it off.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Engineer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "amount": 15
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 79
+      }
+    }
+  }
+}

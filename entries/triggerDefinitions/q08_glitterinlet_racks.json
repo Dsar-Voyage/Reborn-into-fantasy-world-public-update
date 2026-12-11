@@ -1,0 +1,49 @@
+{
+  "q08_glitterinlet_racks": {
+    "id": "q08_glitterinlet_racks",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_glitterinlet_racks",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glitterinlet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Fish-Drying Racks"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Harpies at the Drying Racks",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Glitterinlet's fish-drying racks or on its black beach, or asking about work or the harpies?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Harpies at the Drying Racks"
+          },
+          {
+            "type": "story",
+            "instruction": "GLITTERINLET OFFER (once): at the drying racks a boy with a sling and a drum stands guard, and his uncle, salting fish, tells the party that the harpies now call the boy in his mother's voice while she is away at sea. The rack families offer 70 Gold and a sack of black salt to whoever stops the raids and keeps the boy safe. Somewhere on the cliff a voice calls the boy's name. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
+      }
+    }
+  }
+}

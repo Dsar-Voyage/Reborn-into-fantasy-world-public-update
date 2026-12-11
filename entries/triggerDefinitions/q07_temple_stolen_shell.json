@@ -1,0 +1,44 @@
+{
+  "q07_temple_stolen_shell": {
+    "id": "q07_temple_stolen_shell",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_temple_stolen_shell",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Temple of the Two Currents"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Shell Sold in Tallyhook",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Temple of the Two Currents' buoy or diving the temple, or asking the Court's wardens what has gone wrong in the race?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Shell Sold in Tallyhook"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): carved fresh into the Court of the Pearl Throne's buoy above the temple, under the two spirals, is a reward: 400 Gold for the return of the eastern current's oldest offering, a pearl-inlaid shell stolen from the Flooded Altar. A Court warden treading water beside it adds that it was sold in Port Tallyhook, and that the race has been wrong ever since. Two or three sentences; the player may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 303
+      }
+    }
+  }
+}

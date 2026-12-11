@@ -1,0 +1,33 @@
+{
+  "Scales Cut from the Sleepers": {
+    "id": "Scales Cut from the Sleepers",
+    "components": {
+      "Quest": {
+        "name": "Scales Cut from the Sleepers",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the scholar of the Serpent Watchers' Raft, through the Guild's eastern Hall at Port Noctara",
+        "mainObjective": "End the scale-cutting on the rising serpents and keep the Serpent Watchers' Raft on its chains",
+        "questLocation": "Serpent Watchers' Raft",
+        "questStatement": "A-rank request: the serpents rising early from the Serpent Deep are grey and slow with broken sleep, and someone is taking advantage. Boats from Glitterinlet have been cutting scales from them as they pass the raft, and twice now a cut serpent has woken properly and come back for the nearest hull, which was the raft.",
+        "questDesignBrief": "A sea job where the villains are hungry. A woken serpent is A rank, furious and the length of a street, and the raft is very small. The cutters are three crews of Glitterinlet families whose fishing failed when the serpents rose early, and serpent scale is the only thing fetching a price. Holding the raft against a returning serpent, chasing the crews off by force or by bargain, calming the serpents with merfolk song, or pointing out that the raft's Bait Well collects scales the serpents shed naturally, which anyone may sell legally, are all ways in. Stopping the cutting without feeding the families means they come back in a month with sharper knives.\nComplication: an angry serpent remembers boats, not people, and the raft's own supply boat is the same make as the cutters'.\nPays: the Guild's eastern Hall pays 2,800 Gold when the cutting has stopped and the raft is still on its chains.",
+        "completionCondition": {
+          "type": "story",
+          "query": "No one is cutting scales from the rising serpents near the Serpent Watchers' Raft, the raft is still moored on its chains, and the Guild has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "mast",
+        "status": "hidden",
+        "objectives": {
+          "mast": true,
+          "crews": true,
+          "jRheq_Od": true,
+          "kjO632FU": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 493
+      }
+    }
+  }
+}

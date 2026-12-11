@@ -1,0 +1,49 @@
+{
+  "q04_fellmark_papers": {
+    "id": "q04_fellmark_papers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_fellmark_papers",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Fellmark Logging Camp"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sawpit Yard"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Fourth Set of Papers at Fellmark",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Fellmark camp yard, resting, working or asking about work, trouble or the boundary stone, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Fourth Set of Papers at Fellmark"
+          },
+          {
+            "type": "story",
+            "instruction": "FELLMARK REQUEST (once): on the cookhouse door, under the little shingled roof, a fresh sheet in the foreman's square hand asks for 'a person who reads law, any law, in two languages', E rank, 40 Gold and a season's bunk. If the party lingers, the foreman himself comes over with his tin box under his arm, asks them which day they think it is, and explains in a low voice that a noble agent wants the oaks past the stump cut before the snow. The party may decline; he will thank them and go back to reading the stone."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 148
+      }
+    }
+  }
+}

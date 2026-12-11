@@ -1,0 +1,24 @@
+{
+  "Invisible Patch Job": {
+    "id": "Invisible Patch Job",
+    "components": {
+      "Ability": {
+        "name": "Invisible Patch Job",
+        "description": "Patch a torn cloak, tent, sack or bedroll so well that nobody can find the repair: a matched patch inside, small stitches, a rub of wax. The item works as new, the tent stops leaking and the bag stops dropping potions on the road. Takes half an hour, a needle and a scrap of similar material. It mends ordinary gear only; armour, enchanted cloth and anything burned through need a specialist. The owner forgets it was ever torn and will deny it if asked, which is either the best compliment or the worst gratitude.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "crafting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 921
+      }
+    }
+  }
+}

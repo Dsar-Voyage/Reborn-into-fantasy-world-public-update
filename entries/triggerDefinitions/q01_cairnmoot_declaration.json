@@ -1,0 +1,49 @@
+{
+  "q01_cairnmoot_declaration": {
+    "id": "q01_cairnmoot_declaration",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_cairnmoot_declaration",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Cairnmoot"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Declaration House"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Declaration Satchel Goes South",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Declaration House, viewing the Declaration, talking with its keeper, or asking about the clans' quarrel with the census or about escort work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Declaration Satchel Goes South"
+          },
+          {
+            "type": "story",
+            "instruction": "DECLARATION ESCORT (once): the keeper of Declaration House, chalking 'Not yet' on her weather slate, is interrupted by the western chief's runner: the chief will carry the Declaration south himself this year and wants hired guards who do not turn back for rain. The keeper relays it to the party with visible reluctance: six days to Valcastra by way of the Foundry, 120 Gold on delivery, 30 more if it arrives dry. Her eyes go to the sealed case and away again. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  }
+}

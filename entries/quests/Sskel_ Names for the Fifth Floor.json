@@ -1,0 +1,33 @@
+{
+  "Sskel: Names for the Fifth Floor": {
+    "id": "Sskel: Names for the Fifth Floor",
+    "components": {
+      "Quest": {
+        "name": "Sskel: Names for the Fifth Floor",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Sskel, who touches the carved rule every time he passes it",
+        "mainObjective": "Go down with Sskel to say the names of the first party he lost on the fifth floor",
+        "questLocation": "The First Dungeon",
+        "questStatement": "Twenty years ago, on his first dive, Sskel's first party died on the fifth floor and he crawled into the Safe Room to die by the hearth. Someone healed him and was gone before he woke. He has come back every season since. He asks the player to go down to the fifth floor with him, once, and say his first party's names where they fell.",
+        "questDesignBrief": "The thing he does not talk about. He lived and they did not, and he still does not know who saved him; he quotes the carved rule like scripture and hopes, without saying so, to thank whoever cut it. The quest is a careful descent behind a slow, steady tank: the corridors, the fifth floor, the names said aloud and soup left for the dead, the lizardfolk way. Leave the healer unnamed and the dungeon's own secrets unresolved: Sskel says his thank-you to the rule on the Safe Room wall, and that is enough for him.\nComplication: the fifth-floor guardian is stronger than the registry says, and Sskel will not let anyone fight it for him; this is a visit, not a kill.\nPays: trust; he tells the player the names in full, and from then on counts the player aloud whenever he counts the party (a story moment).",
+        "completionCondition": {
+          "type": "story",
+          "query": "Sskel and the party have said his first party's names on the fifth floor and come back to the Safe Room, where he has said his thank-you to the carved rule. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "names",
+        "status": "hidden",
+        "objectives": {
+          "names": true,
+          "say": true,
+          "rule": true,
+          "aLIDpSma": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

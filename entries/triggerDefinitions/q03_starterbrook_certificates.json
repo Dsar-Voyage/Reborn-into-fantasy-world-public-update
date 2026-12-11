@@ -1,0 +1,49 @@
+{
+  "q03_starterbrook_certificates": {
+    "id": "q03_starterbrook_certificates",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_starterbrook_certificates",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Starterbrook"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Guild Beginner Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Certificates of Arrival, Forged",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Starterbrook's Guild Beginner Office, registering, reading the quest rack, talking with the clerks, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Certificates of Arrival, Forged"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Guild Beginner Office the youngest of the three clerks waits until the other two are fighting over a customer, then slides a folded note across the counter instead of pinning it to the rack: forged arrival certificates, the mayor's hand in the ledger, and a voice in the inn's lamps asking questions. She offers 30 Gold of petty cash, signed for, if the party can find the certificates before the Goddess's office counts them. The player may refuse; she will pretend she never wrote it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 118
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "hero_chain_eastern_sea": {
+    "id": "hero_chain_eastern_sea",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hero_chain_eastern_sea",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Demon Lord's Envoy"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Across the Eastern Sea",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Across the Eastern Sea"
+          },
+          {
+            "type": "story",
+            "instruction": "HERO'S CHAIN (once): the Crown's decision arrives: the Hero is to cross the eastern sea to the Demon Continent and face the Demon Lord, by blade or by word. Make the weight of it clear in a few sentences without deciding for the player."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

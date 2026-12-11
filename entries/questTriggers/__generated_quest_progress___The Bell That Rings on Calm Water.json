@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Bell That Rings on Calm Water": {
+    "id": "__generated_quest_progress__/The Bell That Rings on Calm Water",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Bell That Rings on Calm Water",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fallen wedge has been recovered or replaced so the bell's second note is damped, and the party has learned what passes under Bell Rock on calm nights. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Bell That Rings on Calm Water"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 317
+      }
+    }
+  }
+}

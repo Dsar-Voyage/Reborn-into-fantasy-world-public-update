@@ -1,0 +1,25 @@
+{
+  "route_three_bells_to_aurelis": {
+    "id": "route_three_bells_to_aurelis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_three_bells_to_aurelis",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": false,
+        "scope": "party",
+        "script": "/*:21,\"Kessrin: A Letter from Home\":21,\"Kessrin: A Coat Cut by Hand\":21,\"Mungo: A Harvest Poem for Three Bells\":112,\"Mungo: The Book That Is Very Overdue\":112,\"Mungo: A Poem About Friendship\":112,\"Ghorza: Small Pegs Before the Bell\":123,\"Ghorza: The Paper with Her Tusk Mark\":123,\"Ghorza: Named Before the Hall\":123,\"Hokkra: An Honest Excuse for Red Iron Hold\":118,\"Hokkra: An Honest Judge's Answer\":118,\"Hokkra: A Proposal from the Drum Tower\":118,\"Old Wick: A Book That Ends Well\":10,\"Old Wick: The Village the Sea Took\":10,\"Old Wick: Asked to Stay\":10,\"Three Signatures and a Name\":1,\"The Party's First Request\":1,\"Tryout: First Watch\":45,\"Tryout: Barrowmead Carting and Culling\":45,\"Tryout: The Teal Wing\":135,\"Tryout: The Silver Whistle\":68,\"Tryout: The Frost Raid\":78,\"Tryout: Counter and Curse\":115,\"Tryout: The Hero's Party\":1,\"Holder's Copy: The Yellow Carbon\":45,\"Holder's Copy: One Copy Too Many\":1,\"Holder's Copy: Routing Marks\":21,\"Holder's Copy: Deliver by Hand Only\":90}}*/"
+      },
+      "Template": {},
+      "Order": {
+        "order": 663
+      }
+    }
+  }
+}

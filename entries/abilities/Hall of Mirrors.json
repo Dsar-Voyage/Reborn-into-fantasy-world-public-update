@@ -1,0 +1,24 @@
+{
+  "Hall of Mirrors": {
+    "id": "Hall of Mirrors",
+    "components": {
+      "Ability": {
+        "name": "Hall of Mirrors",
+        "description": "Fill a room with shimmering copies of the party, each one moving and fighting as the real person does: foes waste attacks on the wrong target, and each copy that is struck pops like a bubble and stings the striker with light mind damage from the shock. Lasts two turns and costs a solid share of mana. Area attacks such as breath or fireballs pop every copy at once, and a foe who keeps track of shadows on the floor finds the real ones.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 660
+      }
+    }
+  }
+}

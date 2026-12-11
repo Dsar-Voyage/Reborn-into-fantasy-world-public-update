@@ -1,0 +1,30 @@
+{
+  "Shrine Broom": {
+    "id": "Shrine Broom",
+    "components": {
+      "ItemDefinition": {
+        "name": "Shrine Broom",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A broom of sacred bamboo, its handle wrapped in a paper charm, used to sweep shrine steps at dawn. A shrine swept with it stays clean and small spirits approve, gathering on the steps to watch. Sweeping a cursed place with it makes the curse uneasy but does not lift it. Spirits complain when it is used on an ordinary kitchen. About 5 Gold. [ Moonwell Shrine | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 284
+      }
+    }
+  }
+}

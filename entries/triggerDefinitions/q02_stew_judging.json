@@ -1,0 +1,49 @@
+{
+  "q02_stew_judging": {
+    "id": "q02_stew_judging",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_stew_judging",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Lashed Fleet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Galley Kitchen Row"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Kitchen Row Stew Judging",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party eating, cooking or lingering on Galley Kitchen Row in the Lashed Fleet, asking about the food, the rivalries or work, rather than just walking past the cook-boats?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Kitchen Row Stew Judging"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a grandmother on a cook-boat with a chalked board reading 'Fish Stew, Third Place, Three Years' ladles the party a bowl, waits for the verdict, and then asks whether they can cook or at least taste honestly. The stew judging is in three days; the loser moors on the swell edge. She pays 30 Gold and free meals for the season, and glares at the next boat along. The party may refuse; the stew is still 1 Gold."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "Mistwillow Islands": {
+    "id": "Mistwillow Islands",
+    "components": {
+      "Location": {
+        "name": "Mistwillow Islands",
+        "basicInfo": "The Mistwillow Islands are a cluster of some sixty small willow islets in the north-west of the Silverreed Delta, scattered across a league of slow channels where the river's northern arm breaks up among mud banks. Mist lies on them every morning until noon, so thick a punt's bow is invisible from its stern, then lifts in an hour on willows trailing in brown water and herons on one leg on every bank. They lie 60 km north-north-east of Reedwater, two days by punt up the side channels, and 11 km south-east of Frogking's Mire Palace, under half a day through the reeds; Shepherd's Rest on the Wyvern Moors is about four days north once a walker finds firm ground, and Aurelis two and a half days west.\n\nNobody owns the islands. The Merchant's Guild barges cut through the southern edge on the short route between Reedwater and the upper river, eel fishers from Reedwater work the channels at dusk, and fletchers come in spring for heron feathers. The islands are famous for the Eel Run, a channel where the eel swarms gather at dusk in a silver flood, and for the hermit, who lives in a covered punt with a stove and poles between the islets selling smoked eel at 1 Gold a string and directions at one copper each.\n\nBoth are slightly off. The eel is very good and always caught somewhere other than where he says, and the directions are always wrong by exactly one islet to the left, without fail. Barge crews who use the short route have learned to go one islet right of wherever the hermit points, and this spring the hermit appears to have started allowing for that, so that the old hands now arrive one islet to the right of where they meant to be and blame the mist.\n\nMonsters are mild by delta standards: marsh slimes and giant leeches at F rank, eel swarms of E that strip a fish to bone in a breath and will nip a wading leg, giant herons that take ducklings and the occasional hat, and in the deepest mist a wandering will-light or two. Heron feathers sell at 1 Gold a bundle to fletchers, eel skins at half a Gold, and a Guild guide from Reedwater costs 5 Gold a day and knows the channels as well as anyone can.\n\nYou meet the hermit, bargemen poling heavily laden barges and swearing at the mist, eel fishers with willow traps, fletchers wading the rookery shallows, and lost travellers on the wrong islet waiting for the mist to lift. This season you also meet Guild agents asking about a missing punt. A punt carrying forty crates of Guild barge cargo for Reedwater vanished in the islands a month ago, and its two-man crew came home on foot saying the mist took it. The Merchant's Guild has posted 50 Gold for its recovery, and the hermit, asked, says the same thing as the crew: the mist took it, the mist takes things, and it would be rude to go looking.",
+        "hiddenInfo": "Happening now: two Merchant's Guild agents are searching the islands with a hired party, a Syndicate punt has been seen poling through the mist at night with its lamps hooded, and the hermit has stopped selling directions altogether, which nobody has seen in thirty years.\n\nStructural: the mist is real and it does take things. It is the breath of a mist spirit asleep in the hollow roots of the oldest willow, under the Heron Rookery, and anything that drifts into it unattended, a punt, a hat, a lost child's boat, drifts slowly to the hollow and is kept there, dry and safe, heaped among the roots. The spirit means no harm; it collects. The hermit found it as a young bargeman forty years ago and has guarded it since, and his directions are wrong on purpose, steering every traveller one islet away from the hollow. Followed precisely backwards, they lead straight to it. The missing punt is there, but not by accident: its crew unloaded a dozen crates onto a Syndicate boat and set it loose, meaning to claim the Guild's insurance and blame the mist. The remaining crates hold ordinary cloth; the missing ones held something the Syndicate wanted badly enough to pay for. The spirit has a hundred years of lost things in its hollow, and some of them were reported stolen.\n\nIn play: follow the hermit's directions backwards to the hollow and decide what to tell the Guild; catch the crew and the Syndicate punt before the agents blame the hermit; or return something from the hollow to the person who lost it, which the spirit permits if asked very nicely and allowed to keep a button in exchange.",
+        "x": -20,
+        "y": 36,
+        "radius": 5,
+        "region": "Silverreed Delta",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 20
+        },
+        "visualTags": [
+          "willow islets in morning mist",
+          "channel shining with eel swarms at dusk",
+          "herons nesting in a tall willow",
+          "hermit's punt with a stove and canopy",
+          "brown water under trailing branches"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/449b80c8-366f-4011-83de-636e6ec3e93e.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Willow Islets": true,
+          "Eel Run": true,
+          "Heron Rookery": true,
+          "Hermit's Punt": true
+        }
+      },
+      "Order": {
+        "order": 139
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The General's Treading Test": {
+    "id": "The General's Treading Test",
+    "components": {
+      "Quest": {
+        "name": "The General's Treading Test",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the retired general who owns Villa Marcelline, at the Treading Vat",
+        "mainObjective": "Earn the general's trust at the treading vat and carry his sealed campaign analysis to the palace",
+        "questLocation": "Villa Marcelline",
+        "questStatement": "D-rank harvest work at a Gold a day and all you can eat, which is how it begins: the general recruits passers-by for the treading vat with 'You there. You look like you have feet.' He grades footwork aloud and decides at the vat whom he trusts, and he has something in his cellar he needs carried to Valcastra.",
+        "questDesignBrief": "A slow-life harvest that turns into a courier mission. Treading in step to his drum, picking in formation and losing gracefully at his grape war earn his regard. Trusted, the party learns the truth: for two years he has fought the general staff's planned march on the Western Marches forward on the map table from their own plans, and it loses every time at the fords, in the second week. His written analysis, in sealed chests in the cellar, could stop a war if it reached the Emperor. His old adjutant has arrived with a recall order and agreed to stay with suspicious speed. Carrying the chests a day by carriage to a palace secretary on the Palace Steps, past the cohort's agents, is the job.\nComplication: the adjutant is loyal to the general, not the cohort, but the cohort is watching him to see where the general sends anything.\nPays: the general pays 1 Gold a day for the harvest and 100 Gold for the analysis delivered; a party that beats him at the map table is invited to stay a week.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has earned the general's trust at Villa Marcelline and delivered his sealed campaign analysis to a palace secretary in Valcastra, or has refused it knowingly after hearing what it is. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tread",
+        "status": "hidden",
+        "objectives": {
+          "tread": true,
+          "54SRJPY_": true,
+          "M101B2md": true,
+          "3dGq__Yq": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
+  }
+}

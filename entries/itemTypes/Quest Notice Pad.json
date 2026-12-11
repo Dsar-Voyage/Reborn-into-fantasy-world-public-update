@@ -1,0 +1,30 @@
+{
+  "Quest Notice Pad": {
+    "id": "Quest Notice Pad",
+    "components": {
+      "ItemDefinition": {
+        "name": "Quest Notice Pad",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A thick pad of Guild quest forms with carbon sheets, a pot of brass pins and a red pencil for crossing out lies. A clerk with it writes notices adventurers can actually follow and grades the ones that arrive: the village that wants a dragon killed for 8 Gold, the noble whose 'small errand' is a war. The pins are sharp and get everywhere. About 4 Gold. [ Adventurer's Guild | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "scribing",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
+      }
+    }
+  }
+}

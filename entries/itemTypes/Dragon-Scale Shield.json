@@ -1,0 +1,35 @@
+{
+  "Dragon-Scale Shield": {
+    "id": "Dragon-Scale Shield",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dragon-Scale Shield",
+        "category": "Weapon",
+        "description": "A single great dragon scale shed by its owner, rimmed in mithril and fitted with a grip, still warm years later. It turns a greatsword, laughs at fire and draws the eye of every dragon in the sky, who will ask politely whose scale it is. About 5,000 Gold through an Ironhold forge. [ Ironhold clan forge | Enchanted | Off hand ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 40
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "value": 8
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 15
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Weapon"
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Storm Drain": {
+    "id": "Storm Drain",
+    "components": {
+      "Ability": {
+        "name": "Storm Drain",
+        "description": "Swallow a flood, a downpour or a water spell aimed at you, then release it in one torrent: water damage with the bonus to everything in a line, foes swept off their feet and fires drowned. Costs most of your stamina. You must take the water first, the torrent goes one way only, and allies in the line get just as wet.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gargoyle Pup",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1407
+      }
+    }
+  }
+}

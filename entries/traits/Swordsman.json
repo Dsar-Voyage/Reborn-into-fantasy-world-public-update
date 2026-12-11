@@ -1,0 +1,58 @@
+{
+  "Swordsman": {
+    "id": "Swordsman",
+    "components": {
+      "Trait": {
+        "name": "Swordsman",
+        "description": "⚔️ The Job most Visitors pick first: a sword, light armour and the belief that practice beats everything. Swordsmen fill the Guild's front ranks from F to A. You gain +10 swordsmanship, +5 athletics, +2 agility and +20 stamina, and start with an Iron Sword and Leather Armor. No magic, no shield: what you cannot cut, you outrun or outthink.",
+        "traitNarrativeEffects": "A swordsman reads as competent and ordinary: the Kingdom has thousands, the Guild knows the type and a sword at the hip opens no doors a commoner's would not. They are quick, direct and best against one or two foes; archers at range, armoured knights and anything indifferent to edges are the honest counters. Growth comes from drills, duels and better steel. Portrait: a sword worn at the hip or across the back, light leather armour over travelling clothes, bracers, practical boots; no heavy plate, no staff.",
+        "skills": [
+          {
+            "skill": "swordsmanship",
+            "modifier": 10
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Blade Flash",
+          "Iron Stance"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  }
+}

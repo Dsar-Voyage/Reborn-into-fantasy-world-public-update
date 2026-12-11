@@ -1,0 +1,49 @@
+{
+  "q08_boiler_lost_towels": {
+    "id": "q08_boiler_lost_towels",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_boiler_lost_towels",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Boiler Bathhouse"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Changing Halls"
+          },
+          {
+            "type": "quest-status",
+            "questId": "One Towel at a Time",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Boiler Bathhouse's Changing Halls or upper floor around dawn, talking to the Army inspector, or asking about lost towels or the Treasury?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "One Towel at a Time"
+          },
+          {
+            "type": "story",
+            "instruction": "BOILER BATHHOUSE OFFER (once): the Army inspector on his dawn round, clipboard in hand, finds the party among the spotless lockers and shows them a laundry mark from the Crimson Steam Inn on a towel he found at the stair. He has worked out where every lost towel in the valleys goes and why the boiler is hungry, and he offers 200 Gold from the inspectorate's fund to have them carried home. The player may refuse; he notes it on the form."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 332
+      }
+    }
+  }
+}

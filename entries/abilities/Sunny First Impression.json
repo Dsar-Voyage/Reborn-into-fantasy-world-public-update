@@ -1,0 +1,24 @@
+{
+  "Sunny First Impression": {
+    "id": "Sunny First Impression",
+    "components": {
+      "Ability": {
+        "name": "Sunny First Impression",
+        "description": "Give a warm, open smile and a friendly word, and a stranger lowers their guard and actually listens: the gate guard, the shop girl, the grumpy ferryman at Reedwater. Grants the bonus to charm and to the next social check with them. Lasts one conversation; costs nothing. Scowling guards on a long shift are slower to melt, people who have been told to distrust you do not, and a smile at the wrong moment, such as at a funeral, is very much remembered.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1280
+      }
+    }
+  }
+}

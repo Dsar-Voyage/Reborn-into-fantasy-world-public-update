@@ -1,0 +1,24 @@
+{
+  "Tavern Brawler's Jab": {
+    "id": "Tavern Brawler's Jab",
+    "components": {
+      "Ability": {
+        "name": "Tavern Brawler's Jab",
+        "description": "A fast, light jab that tests a guard and tells you how the fight will go: light bludgeoning damage for almost no stamina, and you learn whether the foe flinches, blocks or laughs. Every tavern in Three Bells Crossroads has someone who swears by it. It can be thrown every turn without tiring. It will not trouble anything with a shell, plate or scales, and a slime simply absorbs the fist briefly, which is unpleasant and slightly sticky.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 212
+      }
+    }
+  }
+}

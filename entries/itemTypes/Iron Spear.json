@@ -1,0 +1,30 @@
+{
+  "Iron Spear": {
+    "id": "Iron Spear",
+    "components": {
+      "ItemDefinition": {
+        "name": "Iron Spear",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A seven-foot ash shaft with a leaf-shaped iron head and a butt-spike, the weapon of village militias, caravan guards and lizardfolk alike. It keeps a wolf at a distance, a goblin at two and braces against a charge, but it is clumsy in a corridor and slow once a foe is inside its reach. About 25 Gold. [ Village smith | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "value": 4
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
+  }
+}

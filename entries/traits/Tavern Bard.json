@@ -1,0 +1,43 @@
+{
+  "Tavern Bard": {
+    "id": "Tavern Bard",
+    "components": {
+      "Trait": {
+        "name": "Tavern Bard",
+        "description": "🎶 You sing in one tavern for supper, tips and a room upstairs, and the regulars request the same three songs every night. You gain +10 performance and +5 gossip, learn Village Square Busking, and start with a Battered Lute. A good night is ten Gold in the hat. You are not a wandering Bard Job with battle songs; you are one common room's voice, turning drinkers' stories into verses.",
+        "traitNarrativeEffects": "The tavern bard is the room's furniture and heart; newcomers who ask for other songs are told, kindly, to wait their turn. Every story told at the bar becomes a verse, which is how a party that does something foolish on Tuesday hears about it in rhyme on Thursday. The Guild knows a party's reputation has turned when the bard writes them a chorus. Nobles hire tavern bards for weddings and discover they only know drinking songs. The cracked lute, carved with the taverns it has played, doubles as a very sad club. In a fight the bard has no armour but can make a bandit hesitate by announcing his song. Limits: one room, one town and the risk of singing the wrong verse about the wrong guest. It grows into the voice whose songs travel the roads ahead of the party. Portrait: a battered pear-shaped lute with a cracked face slung at the back, a bright patched waistcoat, a feather or ribbon in the hat, an easy smile.",
+        "skills": [
+          {
+            "skill": "performance",
+            "modifier": 10
+          },
+          {
+            "skill": "gossip",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Village Square Busking"
+        ],
+        "startingItems": [
+          {
+            "item": "Battered Lute",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 456
+      }
+    }
+  }
+}

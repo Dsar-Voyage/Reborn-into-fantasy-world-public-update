@@ -1,0 +1,33 @@
+{
+  "Guild Exam: B-Rank": {
+    "id": "Guild Exam: B-Rank",
+    "components": {
+      "Quest": {
+        "name": "Guild Exam: B-Rank",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ormund Ashgrey, Guildmaster of the Aurelis Hall, through his three examiners",
+        "mainObjective": "Complete the Guildmaster's three-day field test at Wyvern Crag and deliver an honest report to his examiners",
+        "questLocation": "Wyvern Crag",
+        "questStatement": "B-rank exam: the Guildmaster's three examiners take every B-rank candidate into the field for three days on a real request done under observation. This season it is the egg count on Wyvern Crag's Nesting Ledges, forty wyverns, no kills allowed, and the examiners will not say what they are marking.",
+        "questDesignBrief": "A field exam with three judges and no score sheet. A grey dwarf marks survival, an elf marks judgment and a retired thief marks the report, and none of them helps. Climbing the ledges in the wind, slipping past brooding mothers, calming a young wyvern, talking the shepherds at Shepherd's Rest into lending their knowledge, or leading the other candidates instead of racing them are all sound ways through. A short count reported honestly is worth more to the thief than a tidy one. The Guildmaster himself turns up beside anyone about to do something stupid and asks, quietly, what the plan is; the right answer is a plan.\nComplication: on the second night an examiner goes over the edge of the Summit Stone, or seems to, in the middle of the count, and whether the candidate drops the count to go after her is the real question. The examiners never confirm whether it was staged.\nPays: promotion to B rank delivered by the Guildmaster in person, the 100 Gold examination fee waived, and 80 Gold from the Beast Tamer's Lodge for a count it can trust.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The character has finished the three-day field test at Wyvern Crag, every examiner and candidate has come down off the Crag alive, the report has been delivered, and the Guildmaster has promoted the character to B rank. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "briefing",
+        "status": "hidden",
+        "objectives": {
+          "briefing": true,
+          "ledges": true,
+          "Ue_U8m99": true,
+          "fN4x7vLv": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 485
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Shadow Pocket Stash": {
+    "id": "Shadow Pocket Stash",
+    "components": {
+      "Ability": {
+        "name": "Shadow Pocket Stash",
+        "description": "Hold a small object over your own shadow and let it sink in like a stone into ink: a purse, a letter, a dagger, a loaf. Pull it out later with a dip of the hand. Guards searching you find nothing, and Duskhollow children hide sweets this way. Costs a drop of mana and deals no dark damage. One item at a time, no bigger than a loaf, and nothing alive. A bright light thrown straight at your shadow, or standing in noon sun with no shadow at all, spills the item out at your feet.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 572
+      }
+    }
+  }
+}

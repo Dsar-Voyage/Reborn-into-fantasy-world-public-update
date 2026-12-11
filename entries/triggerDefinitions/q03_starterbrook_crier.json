@@ -1,0 +1,49 @@
+{
+  "q03_starterbrook_crier": {
+    "id": "q03_starterbrook_crier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_starterbrook_crier",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Starterbrook"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Town Crier's Stand"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Day Off for the Town Crier",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Starterbrook's market square by the crier's stand, being narrated, talking with townsfolk, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Day Off for the Town Crier"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): the town crier narrates the party's arrival at his stand in full ('The heroes approach the crier! The heroes wonder why he is shouting!'), then lowers his handbell, steps down and, in a much smaller voice, asks if they have a moment. He would like one day off his [Tutorial Voice] and has never found a way. He offers tea; the mayor, he says, might manage 10 Gold. The player may refuse, and he will narrate it kindly."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 119
+      }
+    }
+  }
+}

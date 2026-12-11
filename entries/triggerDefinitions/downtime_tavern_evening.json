@@ -1,0 +1,25 @@
+{
+  "downtime_tavern_evening": {
+    "id": "downtime_tavern_evening",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_tavern_evening",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]avern|\\b[Pp]ub\\b|[Hh]ave a drink|[Bb]uy a round|[Cc]ommon room|\\b[Aa]le\\b|at the bar"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_tavern_evening',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, tavern evening: set the common room in a few strokes: the landlord, the fire, the noise, the one table everyone avoids. A mug of ale is a copper or two, a meal 1 Gold, a round for the house about 3 to 6 Gold by its size. Give the party one tavern beat: a rumour worth a quest, a drinking contest, a bard who sings about someone the party knows, a quarrel to step into or out of. Rivals and regulars recognise them by their rank. Teen rated: drunkenness is comic and short; minors drink cider or milk. Close the evening before it drags.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 441
+      }
+    }
+  }
+}

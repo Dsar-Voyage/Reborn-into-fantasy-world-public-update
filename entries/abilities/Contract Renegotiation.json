@@ -1,0 +1,24 @@
+{
+  "Contract Renegotiation": {
+    "id": "Contract Renegotiation",
+    "components": {
+      "Ability": {
+        "name": "Contract Renegotiation",
+        "description": "Reopen a pact you already hold and haggle the terms like a Merchant's Guild clerk: better help, longer stays or a lower mana cost per call. A successful talk lowers that summon's cost or extends its time for good. The spirit always wants something odd in return: a jar of honey every new moon, a song about its bravery, a promise never to say the word 'damp'. Break the new terms and the old contract returns, worse. It works only on spirits already bound to you, never on a stranger.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "summoning",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 768
+      }
+    }
+  }
+}

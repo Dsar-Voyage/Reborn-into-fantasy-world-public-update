@@ -1,0 +1,24 @@
+{
+  "Magic Circle Overlay": {
+    "id": "Magic Circle Overlay",
+    "components": {
+      "Ability": {
+        "name": "Magic Circle Overlay",
+        "description": "Draw two magic circles, one inside the other, and fuse two affinities into one spell: a burning gale of fire and wind damage, a scalding geyser of fire and water, a lightning-shot sandstorm of earth and lightning. The circles glow on the ground in two colours and hum. Costs double mana and a full turn of drawing in which you cannot move or dodge. Only two affinities you actually hold can be stacked, opposites like fire and water are unstable and may burst early, and stepping on the chalk ruins the circle.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 471
+      }
+    }
+  }
+}

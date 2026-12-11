@@ -1,0 +1,24 @@
+{
+  "Perfect Bedmaking": {
+    "id": "Perfect Bedmaking",
+    "components": {
+      "Ability": {
+        "name": "Perfect Bedmaking",
+        "description": "Strip, flip, tuck and fold until the sheets are tight enough to bounce a copper coin: a night in a bed you made restores extra stamina by morning. Grants the bonus to the party's rest. Costs about a minute per bed and clean linen. Inn staff hate you, because guests now ask for the Visitor's corners. The bed still has to be a bed: straw on a dungeon floor gets better, not miraculous, and a party kept awake by watches gains nothing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1090
+      }
+    }
+  }
+}

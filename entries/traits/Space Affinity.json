@@ -1,0 +1,44 @@
+{
+  "Space Affinity": {
+    "id": "Space Affinity",
+    "components": {
+      "Trait": {
+        "name": "Space Affinity",
+        "description": "🌀 Distance is negotiable: a pocket of nowhere to keep things in, a short step that skips the floor between. You gain +10 space_magic, +10 mana, resistance to space and the spells Spatial Pocket and Short Warp; you are vulnerable to gravity. Spatial magic is rare, exhausting and watched by the Academy; gravity magic ties you down and dungeon cores can lock the space around you.",
+        "traitNarrativeEffects": "Space casters make distance lie: a pocket to store the loot, a step that lands them behind the enemy, a door that opens two rooms over. Each use is precise and tiring, and warded places, dungeon depths and gravity magic shut them down hard. The Academy keeps a register; the Merchant's Guild dreams of them. Teleport-cheat holders find them kin. Appearing uninvited remains rude and sometimes fatal.",
+        "skills": [
+          {
+            "skill": "space_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Spatial Pocket",
+          "Short Warp"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "gravity"
+        ],
+        "resistances": [
+          "space"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Nurse's Calm Voice": {
+    "id": "Nurse's Calm Voice",
+    "components": {
+      "Ability": {
+        "name": "Nurse's Calm Voice",
+        "description": "Speak in a low, steady, kind voice and keep a hand on the patient's shoulder: their racing heart slows, their breathing evens and the shock of any wound is halved, so they stay conscious and stop thrashing. Works on worried relatives too, sometimes, and on frightened horses less often. Costs nothing but your full attention for a turn. It soothes; it does not heal, and a patient who is screaming because a ghoul is still eating them needs the ghoul dealt with first.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 850
+      }
+    }
+  }
+}

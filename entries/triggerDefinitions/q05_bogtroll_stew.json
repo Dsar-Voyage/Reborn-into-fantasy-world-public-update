@@ -1,0 +1,49 @@
+{
+  "q05_bogtroll_stew": {
+    "id": "q05_bogtroll_stew",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_bogtroll_stew",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Bog Troll Fen"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Reed Cutters' Camp"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Stew for an Old Troll",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sitting at the cutters' fire, asking about the troll's gifts, the bounty or what is wrong in the fen?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Stew for an Old Troll"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the youngest reed cutter brings the party the committee's slate of minutes and the scrubbed iron pot, and asks them to settle it: courtship, rent, fattening, or just being nice. Four bounty hunters at the far edge of camp are oiling torches for Tenthday. The committee pays 30 Gold and a bowl of stew, and the Guild clerk would pay 80 to stop worrying. The player may refuse; the committee minutes it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 209
+      }
+    }
+  }
+}

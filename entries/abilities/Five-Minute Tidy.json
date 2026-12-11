@@ -1,0 +1,24 @@
+{
+  "Five-Minute Tidy": {
+    "id": "Five-Minute Tidy",
+    "components": {
+      "Ability": {
+        "name": "Five-Minute Tidy",
+        "description": "Five minutes with a cloth, a broom and an open window, and any room looks cared for: boots lined up, blankets folded, the table cleared. Anyone who enters relaxes, and the party's rest that night restores a little more health and stamina. Grants the bonus to making a room comfortable. Costs five minutes. It tidies, it does not repair: a broken door is still broken, and a room someone wants dirty will be dirty again by morning.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1088
+      }
+    }
+  }
+}

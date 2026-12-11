@@ -1,0 +1,49 @@
+{
+  "q04_ironfur_collar": {
+    "id": "q04_ironfur_collar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_ironfur_collar",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ironfur Hollow"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bear Bathing Pool"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Collared Bear of Ironfur Hollow",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Ironfur Hollow, watching the bears, talking to rangers or asking what is happening there, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Collared Bear of Ironfur Hollow"
+          },
+          {
+            "type": "story",
+            "instruction": "IRONFUR HOLLOW (once): across the pool a ranger on the hide rota waves the party over, very slowly so as not to excite the bears, and points out the old she-bear on the biggest boulder, wearing a collar of polished elven silver with an oath-knot. Nobody at the Lodge swore it. The Court pays 120 Gold to know who did, and a noble's hunting party is two days behind. The party may decline; the ranger will go back to counting, and the bears will go back to counting the ranger."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 151
+      }
+    }
+  }
+}

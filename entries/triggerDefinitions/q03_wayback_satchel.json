@@ -1,0 +1,49 @@
+{
+  "q03_wayback_satchel": {
+    "id": "q03_wayback_satchel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_wayback_satchel",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Shrine of the Way Back"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Keeper's Lodge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Carpenter's Satchel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Shrine of the Way Back, in the Keeper's Lodge or on the Waiting Bench, talking with the keeper, the clerk or the Visitors, or asking for work or news?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Carpenter's Satchel"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Keeper's Lodge the Church keeper and the Lodge clerk sit at their two angled desks with their backs half turned, and between them on the bench sits a grey, steady man in clerk's sleeve-guards with a satchel on his knees. The clerk asks the party, with the keeper interrupting to say it should be asked properly, to keep the carpenter and his satchel safe until both of them hear his message at one table. The Lodge pays 35 Gold. The carpenter only nods. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 120
+      }
+    }
+  }
+}

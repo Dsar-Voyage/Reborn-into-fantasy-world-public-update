@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Listen to the Youngest Taster": {
+    "id": "__generated_quest_progress__/Listen to the Youngest Taster",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Listen to the Youngest Taster",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Pumicefall Camp has moved out of the storm's path before it struck, on the youngest taster's warning. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Listen to the Youngest Taster"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 276
+      }
+    }
+  }
+}

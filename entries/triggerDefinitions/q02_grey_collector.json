@@ -1,0 +1,45 @@
+{
+  "q02_grey_collector": {
+    "id": "q02_grey_collector",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_grey_collector",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Void Fourth Page"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Follow the Grey-Coated Collector",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gatehold"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Follow the Grey-Coated Collector"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP OFFER: the bridge-dwarf, cheerful for the first time in weeks, says the grey-coated collector still holds a week of false tolls for 'Western Slope Holdings and Allied Concerns', and that the Toll Hall in Gatehold would like to know which of its own sealed the page. He passes on a sealed note from the toll-master offering 100 Gold for the name with proof. A few sentences; the party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 86
+      }
+    }
+  }
+}

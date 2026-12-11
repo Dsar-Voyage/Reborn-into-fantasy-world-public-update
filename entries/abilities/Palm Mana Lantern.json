@@ -1,0 +1,24 @@
+{
+  "Palm Mana Lantern": {
+    "id": "Palm Mana Lantern",
+    "components": {
+      "Ability": {
+        "name": "Palm Mana Lantern",
+        "description": "Cup your hand and let raw mana pool there as a soft blue ball of light, bright enough to read a map or find the privy at an inn in Hajimari Village. It never needs oil, smokes nothing and burns nothing; there is no fire damage in it at all. Free while you stay calm. The moment you are startled, embarrassed or slapped, it pops with a sound like a cork and leaves you in the dark. It cannot be thrown, set down or handed to anyone else, and a Null field snuffs it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 476
+      }
+    }
+  }
+}

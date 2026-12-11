@@ -1,0 +1,24 @@
+{
+  "Dojo Board-Breaker": {
+    "id": "Dojo Board-Breaker",
+    "components": {
+      "Ability": {
+        "name": "Dojo Board-Breaker",
+        "description": "Breathe in, breathe out, and focus everything into one strike that breaks wood, brick, a stack of roof tiles or a goblin's shield: bludgeoning damage that goes through the object and into whatever stood behind it. Dojo masters charge 2 Gold a lesson to watch you fail at it first. Needs a full breath of stillness before the strike, which an attacker can interrupt. Steel and enchanted stone hurt your hand more than you hurt them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 215
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Find the Fleet's Commissioning Papers": {
+    "id": "__generated_quest_progress__/Find the Fleet's Commissioning Papers",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Find the Fleet's Commissioning Papers",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Lashed Fleet has met the legion's boarding with a lawful answer, by the commissioning papers or another means the council accepts, the boarding has been stopped or made harmless, and the council has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Find the Fleet's Commissioning Papers"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
+  }
+}

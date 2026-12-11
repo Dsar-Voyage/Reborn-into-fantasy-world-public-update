@@ -1,0 +1,49 @@
+{
+  "q08_ember_springs_sauce": {
+    "id": "q08_ember_springs_sauce",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_ember_springs_sauce",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ember Springs"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Spice Alley"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Sauce That Was Almost Right",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Spice Alley at Mossa Blackbean's shop or eating at the stalls, or asking about the black bean sauce?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Sauce That Was Almost Right"
+          },
+          {
+            "type": "story",
+            "instruction": "EMBER SPRINGS OFFER (once): at the river end of Spice Alley, behind a counter too high to lean on, Mossa Blackbean eyes the party and the sign reading Bean Sauce. Demons. No Exceptions. If a Visitor in the party has been polite to her more than once, she jerks her head at the cellar stair and asks them, gruffly, what was wrong with the sauce, for 80 Gold and a flask if they help. Otherwise she sells to demons and watches. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
+      }
+    }
+  }
+}

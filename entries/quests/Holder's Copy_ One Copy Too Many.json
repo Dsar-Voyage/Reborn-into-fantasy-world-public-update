@@ -1,0 +1,33 @@
+{
+  "Holder's Copy: One Copy Too Many": {
+    "id": "Holder's Copy: One Copy Too Many",
+    "components": {
+      "Quest": {
+        "name": "Holder's Copy: One Copy Too Many",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the System's slipped window in Hajimari: [Delivery 3,112 of 24,118 complete.]",
+        "mainObjective": "Find out in Aurelis how many Visitors there have ever been and why the System is returning their copies",
+        "questLocation": "Aurelis",
+        "questStatement": "Main mystery, act two. The System is delivering yellow carbon copies, lying about it, and let slip a total: 24,118. The Royal Capital keeps the two oldest records of Visitors in the world, the Church ledger in the Grand Cathedral and the Visitors' Lodge register on Visitor Cafe Row, and between them they can say how many Visitors there have ever been and when the first one came.",
+        "questDesignBrief": "A records hunt in a busy city that should end with a chill; each record answers only when the party asks for it. The Church's first Visitor entry, 'the one who taught the Guild to count ranks with letters', was written the morning after the Night of the Blank Pane, beside a margin note that every status in the nave went blank as if someone were reading. Hasegawa Ichiro's Lodge register counts 24,117 Visitors ever: one fewer than the System's total, and nobody knows whose the extra copy is. The act turns when every open status in the street goes blank for one held breath and a maintenance notice appears.\nComplication: once word spreads that the copies are real, a Black Market Syndicate broker starts buying Visitors' copies at 5 Gold each.\nPays: the Lodge pays 150 Gold for a corrected count, and the Church archivist lets the party copy the Night of the Blank Pane page.",
+        "completionCondition": {
+          "type": "story",
+          "query": "In Aurelis every open status went blank for a breath and the party has read the System's scheduled maintenance notice to the end. A rumour of the notice does not count."
+        },
+        "activeObjectiveId": "KyneniDI",
+        "status": "hidden",
+        "objectives": {
+          "cathedral": true,
+          "lodge": true,
+          "notice": true,
+          "KyneniDI": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

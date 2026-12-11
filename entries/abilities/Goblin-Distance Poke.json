@@ -1,0 +1,24 @@
+{
+  "Goblin-Distance Poke": {
+    "id": "Goblin-Distance Poke",
+    "components": {
+      "Ability": {
+        "name": "Goblin-Distance Poke",
+        "description": "Short, steady jabs that keep a foe exactly at the tip of the spear, the first thing Hajimari's militia learns for the goblin season: light piercing damage, and the target cannot close the distance this turn. Costs a little stamina per jab. It works only while the point stays between you; the moment a foe slips past it, ducks under or knocks it aside, you are holding a long stick very close to an angry goblin. Two foes from two sides break it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 200
+      }
+    }
+  }
+}

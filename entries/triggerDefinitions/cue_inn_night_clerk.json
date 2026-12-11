@@ -1,0 +1,30 @@
+{
+  "cue_inn_night_clerk": {
+    "id": "cue_inn_night_clerk",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_inn_night_clerk",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Inn Night Clerk"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ii]nn\\b|[Rr]oom|[Ll]odg|[Kk]ey|[Ss]tairs|[Ll]edger|[Cc]heck in|[Gg]uest|[Ll]ate)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_inn_night_clerk',T='Inn Night Clerk',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Inn Night Clerk: around inns, rooms and late arrivals the character reads the house like a desk ledger: the false name in the register, the boots that came in muddy after midnight, the room whose key is missing from the board. Extra result: they know a fair night (3 Gold with dinner) from a gouge and can talk their way into the quiet room at the back. Inn staff recognise one of their own and share who is staying where, provided nobody else is listening.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 374
+      }
+    }
+  }
+}

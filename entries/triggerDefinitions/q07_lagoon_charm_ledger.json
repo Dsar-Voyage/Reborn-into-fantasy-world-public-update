@@ -1,0 +1,49 @@
+{
+  "q07_lagoon_charm_ledger": {
+    "id": "q07_lagoon_charm_ledger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_lagoon_charm_ledger",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mermaid Lagoon"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sandbar Pavilion"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Charm Ledger Is Short",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party taking tea at the Sandbar Pavilion, buying Bubble Charms, or asking the Tide Council's clerk about the lagoon or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Charm Ledger Is Short"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the corner of the Sandbar Pavilion the Tide Council's clerk, Oluvan Slatewater, closes his charm ledger too quickly, then opens it again and asks the party, very quietly, whether they can keep a secret. The count is short, someone is poaching the pearl beds by night, and the Council will raise every pitch rent tenfold unless the culprits are found. The concessions will pay 50 Gold. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 300
+      }
+    }
+  }
+}

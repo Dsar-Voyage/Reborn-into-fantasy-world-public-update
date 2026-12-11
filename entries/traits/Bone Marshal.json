@@ -1,0 +1,50 @@
+{
+  "Bone Marshal": {
+    "id": "Bone Marshal",
+    "components": {
+      "Trait": {
+        "name": "Bone Marshal",
+        "description": "⚔️ Bone Marshal (Skeleton capstone): the restless dead salute you, form ranks and stop attacking the living at your word. +2 vitality, +2 willpower, +30 health, +10 leadership; learn Roll Call of Bones. The line ends here.",
+        "traitNarrativeEffects": "The Holy Church is drafting a new category of form for the subject. Portrait: a tall skeleton of iron-dark bone with a crown of ribs at the brow and cold blue eye lights.",
+        "skills": [
+          {
+            "skill": "leadership",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Slime Sidestep",
+          "Unbroken Watch",
+          "Roll Call of Bones"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1434
+      }
+    }
+  }
+}

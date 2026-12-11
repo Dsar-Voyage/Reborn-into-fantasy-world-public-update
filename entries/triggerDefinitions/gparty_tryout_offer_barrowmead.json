@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_barrowmead": {
+    "id": "gparty_tryout_offer_barrowmead",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_barrowmead",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]arrowmead [Cc]arting|[Jj]oin\\w*.{0,30}(Ulf|[Bb]arrowmead)|(Ulf|[Bb]arrowmead).{0,30}[Jj]oin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: Barrowmead Carting and Culling",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "Barrowmead Carting and Culling"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: Barrowmead Carting and Culling"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining Barrowmead Carting and Culling (address of record: Hajimari Village). Ulf Barrowmead puts it plainly: ride one round of the cart to the Forest Path and back, have everyone home before the light goes, and the goat votes. Bramble says 'Meh'. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 565
+      }
+    }
+  }
+}

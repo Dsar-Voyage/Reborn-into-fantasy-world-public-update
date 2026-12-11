@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Wraith in the Canteen Queue": {
+    "id": "__generated_quest_progress__/The Wraith in the Canteen Queue",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Wraith in the Canteen Queue",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The canteen's ash wraith has been laid to rest, entered on the waystation's rolls or kept safe from the patrol, and the party has learned who it was. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Wraith in the Canteen Queue"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 285
+      }
+    }
+  }
+}

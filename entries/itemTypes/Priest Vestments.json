@@ -1,0 +1,35 @@
+{
+  "Priest Vestments": {
+    "id": "Priest Vestments",
+    "components": {
+      "ItemDefinition": {
+        "name": "Priest Vestments",
+        "category": "Armor",
+        "slot": "body",
+        "description": "White-and-blue vestments with a gold-threaded stole, blessed at ordination so that curses find them hard to grip, with pockets sewn for Holy Water. They mark the wearer as the Church's wherever they go, open chapel doors and stop no blade. About 60 Gold through the Church. [ Church of the Goddess | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 10
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 8
+          },
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

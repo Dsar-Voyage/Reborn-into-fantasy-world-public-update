@@ -1,0 +1,24 @@
+{
+  "Lantern Surgery": {
+    "id": "Lantern Surgery",
+    "components": {
+      "Ability": {
+        "name": "Lantern Surgery",
+        "description": "Perform surgery by lantern light on a dungeon floor or a farmhouse table: remove an arrowhead, stitch a torn belly, drain a wound, and keep the patient alive. The party member who would have died from a deep goblin spear wound walks out a week later. Takes an hour, clean tools, a steady stomach and absolute quiet, so someone must keep the monsters away. Without Healing Herbs or a Low Healing Potion for after-care the patient may still sicken. It cannot reattach severed limbs.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 855
+      }
+    }
+  }
+}

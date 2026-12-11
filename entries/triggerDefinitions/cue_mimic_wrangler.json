@@ -1,0 +1,30 @@
+{
+  "cue_mimic_wrangler": {
+    "id": "cue_mimic_wrangler",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_mimic_wrangler",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Mimic Wrangler"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]hest|[Mm]imic|[Bb]ox\\b|[Cc]offer|[Cc]rate|[Tt]reasure|[Oo]pen (the|a|it)|[Ll]id\\b|[Ss]trap"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Cc]hest|[Mm]imic|[Bb]ox\\b|[Cc]offer|[Cc]rate|[Tt]reasure|[Oo]pen (the|a|it)|[Ll]id\\b|[Ss]trap)/.test(_A)){skip=true;}else{var K='cue_mimic_wrangler',T='Mimic Wrangler',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Mimic Wrangler: every chest, box or crate in the scene gets the character's suspicious look first, including the ones at the bank. Extra result: they can tell a mimic from furniture (the breathing hinge, the drool stain, the too-good brass) and, if it is one, muzzle-strap it and calm it instead of fighting it; a calm mimic can be sold to a dungeon owner for 30 to 80 Gold. Merchants grow alarmed about their stock; one chest shuffles slightly away.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
+      }
+    }
+  }
+}

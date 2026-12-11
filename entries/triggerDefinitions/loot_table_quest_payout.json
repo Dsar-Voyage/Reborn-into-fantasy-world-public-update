@@ -1,0 +1,25 @@
+{
+  "loot_table_quest_payout": {
+    "id": "loot_table_quest_payout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "loot_table_quest_payout",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Cc]laim|[Cc]ollect|[Tt]urn in|[Hh]and in|[Rr]eport).*([Rr]eward|[Bb]ount|[Pp]ay|[Qq]uest)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='loot_table_quest_payout',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<2){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"PAYOUT PRESENTATION: the party claims a reward or reports a finished job. Pay exactly what the request or the client agreed, never more, and show it as a short markdown list under a bold **Reward** heading: Gold first (F-rank requests pay 5 to 20, E 20 to 60, D 60 to 150, C 150 to 400, B 400 to 1,000, A 1,000 to 5,000), then any item rewards with quantities, then any materials the Guild buys from them at the counter (cores and hides at their listed prices) as separate lines. If the job is not actually finished or the proof is missing, the clerk says so politely and pays nothing yet. A client who cannot pay the full sum offers what they hold and an honest apology; a promise pays nothing. Keep it to the list and one line of reaction from whoever pays.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 435
+      }
+    }
+  }
+}

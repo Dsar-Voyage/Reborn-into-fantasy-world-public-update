@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Net Big Enough for a Ship": {
+    "id": "__generated_quest_progress__/A Net Big Enough for a Ship",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Net Big Enough for a Ship",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "No ship has been caught against its will in the net spirit's ship-net, the spirit has a peaceful answer to her wish to travel, and the castaway council has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Net Big Enough for a Ship"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 233
+      }
+    }
+  }
+}

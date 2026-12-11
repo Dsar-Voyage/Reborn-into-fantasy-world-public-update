@@ -1,0 +1,24 @@
+{
+  "Disarming Lash": {
+    "id": "Disarming Lash",
+    "components": {
+      "Ability": {
+        "name": "Disarming Lash",
+        "description": "Lash the whip around a foe's weapon hand and yank hard: they drop whatever they were holding, and it lands at your feet or over the nearest fence. Town wardens in Aurelis use it to disarm drunks without a fight. Costs stamina. Two-handed grips, weapons tied to the wrist and big monsters resist, and a foe who drops the weapon on purpose and grabs your whip has just disarmed you instead, and will probably keep the whip as a souvenir.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q08_redpod_champion": {
+    "id": "q08_redpod_champion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_redpod_champion",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Redpod"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Chilli Exchange"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Poisoned the Champion",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Redpod's Chilli Exchange, or asking about the champion's collapse, the coming final or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Poisoned the Champion"
+          },
+          {
+            "type": "story",
+            "instruction": "REDPOD OFFER (once): on the Chilli Exchange floor, eyes streaming, a broker points the party to the price board, where a clerk on a ladder has chalked a C-rank notice under the Nine-Tear line: 250 Gold for the name of whoever poisoned the champion, before the final in three days. A council grower in a red sash adds that the Army has sealed the arena and nobody believes it was the chilli. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 333
+      }
+    }
+  }
+}

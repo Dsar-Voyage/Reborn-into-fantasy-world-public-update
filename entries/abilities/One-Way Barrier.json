@@ -1,0 +1,24 @@
+{
+  "One-Way Barrier": {
+    "id": "One-Way Barrier",
+    "components": {
+      "Ability": {
+        "name": "One-Way Barrier",
+        "description": "Raise a barrier that works like a sieve with opinions: your arrows, spells and thrown pot lids pass out, while nothing passes in. Archers love it; enemies hate it. Costs double the mana of an ordinary barrier and needs you to hold your hands up the whole time. It covers only one face, about the width of a cart, so enemies soon learn to walk around it, and a foe standing right against it can push a spear through the instant an ally fires.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 792
+      }
+    }
+  }
+}

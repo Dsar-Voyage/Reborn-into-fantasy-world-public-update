@@ -1,0 +1,33 @@
+{
+  "Holder's Copy: The Yellow Carbon": {
+    "id": "Holder's Copy: The Yellow Carbon",
+    "components": {
+      "Quest": {
+        "name": "Holder's Copy: The Yellow Carbon",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a yellow carbon copy found on a Visitor, in the Guild's lost property or in the Church's Register of Gifts",
+        "mainObjective": "Find out who is sending yellow carbon copies to Visitors, starting at the Village Shrine in Hajimari",
+        "questLocation": "Hajimari Village",
+        "questStatement": "Main mystery, act one. Yellow carbon copies are turning up across the Kingdom: in newly woken Visitors' pockets, in the Guild's lost property, beside entries in the Church's Register of Gifts. Each is the holder's copy of a Visitor's arrival form from the Goddess's Desk, a copy no Visitor has ever been given. Linnet Shrineflame, priestess of Hajimari's Village Shrine, keeps the longest tally of arrivals in the Kingdom and has asked for every copy anyone finds.",
+        "questDesignBrief": "A small mystery that should feel like a found letter, paced by the player: one clue per visit, only when the party asks or looks, never explained ahead of them. Linnet has eleven copies from her own steps and a dream journal in which the Goddess holds out a yellow copy Linnet cannot read. Bram Inkstone's Visitor Ledger matches every copy to the day, including Visitors forty years dead, and on the back of each is one short bracketed line no clerk wrote. This act answers only one thing: the System is sending them and lying about it, and its tell is static along a window's edge and an error that runs too long. Keep the rest unexplained. A Visitor summoned at Arcanum Foundry has no copy at all, which should feel strange.\nPays: Linnet pays in bread and a shrine blessing, Bram pays 20 Gold for help correcting his ledger, and the System adds the Title [Holder], which it calls a typo.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has asked the System about the yellow carbon copies in Hajimari Village, seen it lie with static and an overlong error, and seen a window showing how many copies it has delivered. Finding copies alone does not count."
+        },
+        "activeObjectiveId": "shrine",
+        "status": "hidden",
+        "objectives": {
+          "shrine": true,
+          "journal": true,
+          "2I5sPwGK": true,
+          "xWijkLIw": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
+      }
+    }
+  }
+}

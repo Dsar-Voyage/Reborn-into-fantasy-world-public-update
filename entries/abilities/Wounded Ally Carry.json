@@ -1,0 +1,24 @@
+{
+  "Wounded Ally Carry": {
+    "id": "Wounded Ally Carry",
+    "components": {
+      "Ability": {
+        "name": "Wounded Ally Carry",
+        "description": "Hoist a fallen party member over your shoulders or onto your back and carry them at full walking pace, even up dungeon stairs or across a river ford, so a downed ally leaves a fight with you rather than being left. Costs stamina every turn, more for an armoured ally or a large oni. You cannot fight, cast or use your hands while carrying them, a second wounded ally must wait, and the carried ally may wake up and argue about the indignity.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 383
+      }
+    }
+  }
+}

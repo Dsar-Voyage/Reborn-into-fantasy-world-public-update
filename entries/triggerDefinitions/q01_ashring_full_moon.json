@@ -1,0 +1,49 @@
+{
+  "q01_ashring_full_moon": {
+    "id": "q01_ashring_full_moon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_ashring_full_moon",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ashring Field"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lost-and-Found Stall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Whatever Falls at the Full Moon",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the lost-and-found stall, browsing the fallen objects, talking with the stallkeeper, or asking about the circle or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Whatever Falls at the Full Moon"
+          },
+          {
+            "type": "story",
+            "instruction": "A WORRY AT THE STALL (once): the widow in the straw hat stops knitting while the golden dog of another world drops a survey stake at the party's feet. She says quietly that the drops are getting bigger, the Foundry restarts the circle at the full moon in eight days, and she does not want the next one met by a legion assessor. She offers 20 Gold and the pick of the stall to watch with her. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

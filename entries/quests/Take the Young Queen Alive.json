@@ -1,0 +1,33 @@
+{
+  "Take the Young Queen Alive": {
+    "id": "Take the Young Queen Alive",
+    "components": {
+      "Quest": {
+        "name": "Take the Young Queen Alive",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Royal Academy of Magic student of beast studies, through the Guild post at the Collapsed Furrow",
+        "mainObjective": "Escort an Academy student to the Queen's Chamber and bring the new ant queen out alive",
+        "questLocation": "Ant Queen's Granary",
+        "questStatement": "E-rank escort, posted at the Guild post for a Royal Academy of Magic student: she holds a research permit, a very large hatbox with air holes and a theory that the new queen is different, and she wants her brought out alive rather than killed and replaced by a stronger one. Six floors, a queen the size of a pony and a client who takes notes.",
+        "questDesignBrief": "An escort through a dungeon where the client is the hazard. The student is brave, wants to stop at everything, and is right: the core has begun shaping her to gather gold and living warmth, and if she dies the next queen will be stronger. Taking her alive needs a plan: block the six side tunnels, calm her with smoke, sleep magic or taming, and move her up six floors. Killing her is easy and proves the theory the worst way. If she is moved, the colony follows her, field and all, which is a problem for whoever owns the ground she ends up under.\nComplication: the farmer refuses to let the queen leave, because his 'easiest farming in the Kingdom' is his neighbours' grain carried home by her ants at night, and he will say anything to keep her.\nPays: the student pays 45 Gold from her research grant if the queen comes out alive and 15 if she does not.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The new ant queen has been brought out of the Ant Queen's Granary alive with the Academy student unharmed, the queen and her colony have a new home the student and the party agreed on, and the student has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pdPrgmbf",
+        "status": "hidden",
+        "objectives": {
+          "escort": true,
+          "capture": true,
+          "pdPrgmbf": true,
+          "79hNqLLR": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 123
+      }
+    }
+  }
+}

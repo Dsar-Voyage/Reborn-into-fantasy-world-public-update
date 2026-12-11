@@ -1,0 +1,24 @@
+{
+  "Clean Pelt Skinning": {
+    "id": "Clean Pelt Skinning",
+    "components": {
+      "Ability": {
+        "name": "Clean Pelt Skinning",
+        "description": "Open a beast along the right lines and peel the hide away whole, with no nicks, no holes and the tail still on, so the pelt sells for full price to a tanner. Grants the bonus to skinning and the pelt's value. Costs half an hour per animal and a curved knife. Rushed work tears; monsters with magic hides fight the blade, and scaled or armoured beasts need different tools entirely, so a shell crab will laugh at you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1066
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Piercing Shot": {
+    "id": "Piercing Shot",
+    "components": {
+      "Ability": {
+        "name": "Piercing Shot",
+        "description": "Draw to the ear and loose an arrow with the bonus that punches through a shield, a goblin and the goblin behind it, dealing piercing damage along a line. The shaft hums and leaves a visible air trail. Costs stamina and a full draw; you cannot move that turn. Plate armour and stone walls stop it, and wind pushes it off the line.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Archer",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

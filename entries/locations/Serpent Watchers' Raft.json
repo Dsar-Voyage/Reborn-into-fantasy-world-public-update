@@ -1,0 +1,55 @@
+{
+  "Serpent Watchers' Raft": {
+    "id": "Serpent Watchers' Raft",
+    "components": {
+      "Location": {
+        "name": "Serpent Watchers' Raft",
+        "basicInfo": "The Serpent Watchers' Raft is an Adventurer's Guild research raft anchored on the northern edge of the Serpent Deep, where the deep water shelves up toward the Serpent Reef and every serpent that winters in the Deep must pass on its way north in spring. Winter Serpent Trench is about 35 km south-west, a few hours by boat; the Graveyard of Hulls about 19 km west; the Brood Mother's Trench about 38 km north on the reef, half a day; and Glitterinlet on the Black Sand Coast about 65 km east-north-east, where the raft's supply boat runs every tenth day for 6 Gold a seat. It is moored on four long chains to a seamount, and it is very small, and the serpents are very large.\n\nThe Guild's eastern Hall at Port Noctara pays for it, and a scholar runs it: a grey-haired human woman in oilskins and spectacles who has counted serpents here for thirty springs, and who keeps the Guild's crossing notice for the Deep and the Merchant's Guild's surcharge dates. Two merfolk work with her, swimming out to measure serpents by eye and returning with remarks on their colour and temper. Who you meet are the three of them, Guild guards on a D-rank contract at 60 Gold a week, serpent hunters asking where the big ones are, and ship captains asking whether it is safe to cross, who are told the truth and do not enjoy it.\n\nThe raft is famous for the Count. Every spring the scholar records each serpent that rises past the raft by length, colour and mood, and the Guild publishes the result as the Serpent Almanac, sold at 5 Gold a copy in Stiltwreck, Port Noctara and Halfway Isle, which every pilot on the eastern sea buys and none admits to reading. The raft also posts the turnover forecast for the Boiling Bulge on a slate. Sea serpents (C) and elder serpents (B) pass close by in spring, kraken spawn (D) come up under the planks, and harpies from the coast steal the drying fish. Play here is guard duty, measuring dives with the merfolk, ferrying letters and ledgers to the Guild, rescuing crews who crossed anyway, and long nights of tea and serpent stories with a scholar who has outlived three Guild budgets.\n\nThe running gag is the moods. The ledger has a column for each serpent's mood, and the scholar fills it with complete seriousness: contemplative, peckish, sulking, insulted, looking for someone, and once, memorably, smug. The raft's emergency plan is a painted board nailed to the mast that reads, in full, Be Small. The guards think it is a joke until the first elder serpent surfaces beside the raft, looks at the counting mast for a long moment and goes on north, and then they understand that it is a procedure.",
+        "hiddenInfo": "Happening now: this year's count is double last year's, and it is not finished. Serpents are rising past the raft weeks early, many of them grey and sluggish with interrupted sleep, and the moods column reads restless, restless, insulted, frightened, a word the scholar has never written before. She has twice written to the Guild asking for divers to look at the trench floor, and the supply boat brought one reply asking her to confirm her figures. The guards' contract ends at the next new moon, and they mean to leave on the supply boat.\n\nThe structural secrets: the merfolk keep a second ledger in their own script for the Court of the Pearl Throne, and theirs records where the serpents came from. Half of this year's count did not come from Winter Serpent Trench at all: they came up from the south and east, from the edge of the Boiling Shallows, fleeing warm water. The scholar's thirty-year ledgers, never read by the Guild past the totals, show the pattern once before, eighty years ago, the spring before the Boiling Shallows' vents broke through to the coast and boiled an inlet dry. Her post has twice been listed for closure to save its budget; the third time is this autumn, decided by an auditor who has never seen a serpent.\n\nIn play: stay on as guards when the hired ones leave, for a week of serpents and a scholar who will not abandon her count; carry her ledgers and the merfolk's second ledger to the Guild's eastern Hall in Port Noctara and make someone read them; or go down with the merfolk to the southern edge of the Deep to see what the serpents are running from.",
+        "x": 14,
+        "y": 24,
+        "radius": 2,
+        "region": "Serpent Deep",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 25,
+          "max": 50
+        },
+        "visualTags": [
+          "tiny research raft on deep blue water",
+          "lookout seat on a single mast",
+          "cabin of ledgers and jars of scales",
+          "a serpent rising level with the lookout"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/16b868d0-c046-44d5-ad6f-8608a217995a.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Counting Mast": true,
+          "Lab Cabin": true,
+          "Bait Well": true
+        }
+      },
+      "Order": {
+        "order": 197
+      }
+    }
+  }
+}

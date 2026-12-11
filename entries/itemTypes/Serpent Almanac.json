@@ -1,0 +1,30 @@
+{
+  "Serpent Almanac": {
+    "id": "Serpent Almanac",
+    "components": {
+      "ItemDefinition": {
+        "name": "Serpent Almanac",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "The Guild's yearly almanac of every sea serpent that rose past the Serpent Watchers' Raft, by length, colour and mood, with tables of seasons and crossing advice. Every pilot on the eastern sea keeps the current one. About 5 Gold a copy in Stiltwreck, Port Noctara and Halfway Isle. [ Serpent Watchers' Raft | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 414
+      }
+    }
+  }
+}

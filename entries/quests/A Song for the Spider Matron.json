@@ -1,0 +1,33 @@
+{
+  "A Song for the Spider Matron": {
+    "id": "A Song for the Spider Matron",
+    "components": {
+      "Quest": {
+        "name": "A Song for the Spider Matron",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Court ranger resting in Weavers' Hollow, speaking for the delegation of elders at the Webbed Bridge",
+        "mainObjective": "Find the song the buried weaver sang at the gully mouth and have it sung to the Spider Matron until the webs stop climbing",
+        "questLocation": "Silkdeep Gully",
+        "questStatement": "Told in Weavers' Hollow: the webs have reached a canopy hamlet of forty elves, and the Court is debating, for the first time in nine centuries, a controlled burn. The grave-tree the party is sleeping in belonged to a weaver who sang at the gully mouth every evening, and while she sang, the elders say, the Matron spun gold and never climbed.",
+        "questDesignBrief": "An investigation that ends in a performance. The song can be pieced together from the hamlet's oldest weaver, who half remembers three verses, from the moonlamp in the Hollow's heartwood, which hums the tune on still nights, or from Sylvaran's archives. Then someone must stand at the gully mouth at dusk, and later at the lip of the Matron's Nest, and sing to a spider the size of a cottage until she spins gold. Killing the Matron only resets her at the next new moon with harder spiders; burning the gully grows a new roof.\nComplication: Visitors with oil hidden in a soup pot mean to light it under the elders' noses, and the weavers' guild, which knows its own harvest feeds the spread, would rather the song stayed lost.\nPays: the Court's delegation pays 300 Gold from the moonlamp fund once the webs have stopped climbing for a full week, and a spool of golden silk sometimes appears at the arch.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The weaver's song has been found and sung to the Spider Matron, the webs of Silkdeep Gully have stopped climbing toward the canopy hamlet, no fire was set, and the Court has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "legend",
+        "status": "hidden",
+        "objectives": {
+          "legend": true,
+          "verses": true,
+          "singer": true,
+          "sing": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 203
+      }
+    }
+  }
+}

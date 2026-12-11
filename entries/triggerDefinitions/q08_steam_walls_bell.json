@@ -1,0 +1,49 @@
+{
+  "q08_steam_walls_bell": {
+    "id": "q08_steam_walls_bell",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_steam_walls_bell",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Steam Walls"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Simmer Flats"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Bell That Rings a Beat Late",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sailing in or near the Steam Walls, or asking about the lost Army sloop and its bell?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Bell That Rings a Beat Late"
+          },
+          {
+            "type": "story",
+            "instruction": "STEAM WALLS OFFER (once): on the Simmer Flats, between two white walls, the party hears an Army bell ring the hour, and then the same bell from the left, and from behind. A passing egg boat's listener lowers her brass trumpet and tells them it is the lost survey sloop: the Army pays 600 Gold for its crew home alive and the Egg Station's cook adds a year of free eggs. The player may refuse and sail on."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 342
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "Tavern Brawler": {
+    "id": "Tavern Brawler",
+    "components": {
+      "Trait": {
+        "name": "Tavern Brawler",
+        "description": "🪑 A veteran of a hundred bar fights who has never once needed a real weapon, because the room is full of chairs. You gain +10 improvised_weapons, +5 unarmed_combat, +5 intimidation, +2 strength and +20 health, learn Tavern Chair Swing and Frying Pan Ring, and start with Iron Knuckles and a Leather Cap. Every innkeeper knows your face, and most have a bill with your name on it.",
+        "traitNarrativeEffects": "A tavern brawler fights with whatever is in reach: a stool, a tray, a broom, a ham. The narration should keep the room full of things to grab, and a bare stone corridor is the brawler's least favourite place. Innkeepers sigh, guards recognise them, and bouncers either hire them or bar them. They take a punch well and break furniture better, but a knight in plate shrugs off a chair and a mage at range is a long walk away. The damage is real and bludgeoning, never lethal by accident. Paying for what they break is a running subplot, and a brawler who settles a fight without breaking anything has grown. Portrait: a battered leather cap, iron knuckles, rolled sleeves, a patched vest, scuffed knuckles and a cheerful split lip.",
+        "skills": [
+          {
+            "skill": "improvised_weapons",
+            "modifier": 10
+          },
+          {
+            "skill": "unarmed_combat",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Tavern Chair Swing",
+          "Frying Pan Ring"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Knuckles",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Cap",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1403
+      }
+    }
+  }
+}

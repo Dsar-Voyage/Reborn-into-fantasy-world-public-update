@@ -1,0 +1,24 @@
+{
+  "Stone Wall": {
+    "id": "Stone Wall",
+    "components": {
+      "Ability": {
+        "name": "Stone Wall",
+        "description": "Raise a wall of packed earth and stone from the ground, chest high and a few paces wide, that blocks arrows, breath and charges for the scene. The ground rumbles and the wall rises with a grind. Costs mana and needs earth or stone underfoot; a wooden floor yields a planter. Heavy weapons and earth spikes break it, and flyers go over.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Earth Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
+  }
+}

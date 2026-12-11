@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Old Serpent Will Not Leave": {
+    "id": "__generated_quest_progress__/The Old Serpent Will Not Leave",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Old Serpent Will Not Leave",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The old elder serpent has left the Black Glitter Beach alive or dead, its clutch has been moved, saved or lost, and the Lodge or the Army has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Old Serpent Will Not Leave"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 334
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Rune Lock Logic": {
+    "id": "Rune Lock Logic",
+    "components": {
+      "Ability": {
+        "name": "Rune Lock Logic",
+        "description": "Study a rune lock on a dungeon door or a noble's strongbox and work out its logic in a few minutes: which runes to touch, in what order, and which one is the trap. Opens the First Dungeon's sealed side rooms without a key. Costs time and concentration, not mana. Some locks are simply mean and punish a correct answer with a spark of lightning anyway. It reads magical locks only, so an ordinary keyhole still needs Lockpicks and a lockpicking hand.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 804
+      }
+    }
+  }
+}

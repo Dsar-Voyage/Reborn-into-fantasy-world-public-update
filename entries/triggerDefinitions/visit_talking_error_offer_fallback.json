@@ -1,0 +1,58 @@
+{
+  "visit_talking_error_offer_fallback": {
+    "id": "visit_talking_error_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_talking_error_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_talking_error",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Patch Notes: File the Bug Report",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Patch Notes: Hide the Error",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: File the Bug Report"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: Hide the Error"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_talking_error",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Error Who Learned to Talk: \"Patch Notes: File the Bug Report\" (stand against them) and \"Patch Notes: Hide the Error\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 505
+      }
+    }
+  }
+}

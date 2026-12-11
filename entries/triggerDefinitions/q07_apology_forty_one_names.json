@@ -1,0 +1,49 @@
+{
+  "q07_apology_forty_one_names": {
+    "id": "q07_apology_forty_one_names",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_apology_forty_one_names",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Dungeon of Sincere Apologies"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Apology Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Forty-One Names in the Gallery",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Apology Gate, talking to the Guild clerk, or asking about the dungeon, the Army historian or work there?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Forty-One Names in the Gallery"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Guild clerk at the stone post stamps the party's cards, glances at the Army historian waiting by the gully wall with a sealed order, and slides a folded request under the stamp pad toward them: survey the third floor, copy what is written there and deliver it to a neutral party, discreetly, within three days. 80 Gold from the survey fund, 40 more from the Visitors' Lodge. Two or three sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 278
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Befriend Monster": {
+    "id": "Befriend Monster",
+    "components": {
+      "Ability": {
+        "name": "Befriend Monster",
+        "description": "Offer a monster friendship instead of a fight: it understands you, calms, and may follow you or share what it knows. You hold out a hand and the monster's hostility visibly drains. Costs a full turn and works on monsters at or below your level that are not under a master's command. Undead, summons and dungeon bosses mid-fight decline, and a friend is not a slave: it leaves if mistreated.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Monster Friend",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
+  }
+}

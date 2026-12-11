@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Two Envoys in the Boiler Shed": {
+    "id": "__generated_quest_progress__/Two Envoys in the Boiler Shed",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Two Envoys in the Boiler Shed",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two envoys' real business has been uncovered and settled or written into the harbourmaster's ledger, and no fight broke out on Halfway Isle over it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Two Envoys in the Boiler Shed"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 309
+      }
+    }
+  }
+}

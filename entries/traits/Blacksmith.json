@@ -1,0 +1,66 @@
+{
+  "Blacksmith": {
+    "id": "Blacksmith",
+    "components": {
+      "Trait": {
+        "name": "Blacksmith",
+        "description": "🔨 Iron, fire and a hammer that works as well on skulls as on steel. Blacksmiths keep a party armed, repaired and in business. You gain +10 blacksmithing, +5 heavy_weapons, +5 crafting, +2 strength and +20 stamina, and start with a Smith's Hammer, Smithing Tools and Leather Gloves. Forge and iron are heavy, and your Job's best work happens in town, not in the field.",
+        "traitNarrativeEffects": "Smiths are welcome in every village and needed by any party that means to come back: dented plate, chipped swords and broken arrows are theirs to fix. They hit hard and slow. The Ironhold Clans respect a human smith who respects the craft; the Merchant's Guild sets the price of ore. Their real power is economic, and a smith who learns to work Mithril or Dragon Scale is a kingdom asset. Portrait: a heavy leather apron over work clothes, thick gloves, a smith's hammer at the belt, forearms marked by burns, soot at the face and hair; sturdy boots.",
+        "skills": [
+          {
+            "skill": "blacksmithing",
+            "modifier": 10
+          },
+          {
+            "skill": "heavy_weapons",
+            "modifier": 5
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Field Forge",
+          "Hammer Strike"
+        ],
+        "startingItems": [
+          {
+            "item": "Smith's Hammer",
+            "quantity": 1
+          },
+          {
+            "item": "Smithing Tools",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Gloves",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

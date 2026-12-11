@@ -1,0 +1,49 @@
+{
+  "q04_oldshell_waking": {
+    "id": "q04_oldshell_waking",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_oldshell_waking",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Old Shell Island"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shell Beach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Old Lady Is Waking",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Shell Beach, camping, signing in at the Guild post or asking about the island and its dangers, rather than just landing and leaving?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Old Lady Is Waking"
+          },
+          {
+            "type": "story",
+            "instruction": "OLD SHELL ISLAND (once): at the Guild post on Shell Beach the retired diver who keeps it shows the party the tremor drum, taps the red mark, and says quietly that the old lady is waking. The Guild will not close the island before the harvest. He has 60 Gold of his own for anyone who will act. As he speaks the beach shudders under their boots. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 176
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Bell That Rings at Midnight": {
+    "id": "__generated_quest_progress__/The Bell That Rings at Midnight",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Bell That Rings at Midnight",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned why the crater shrine's bell rings itself at midnight, the bell has not been silenced, the true reason has reached the shrine keepers, and the keepers have paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Bell That Rings at Midnight"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 136
+      }
+    }
+  }
+}

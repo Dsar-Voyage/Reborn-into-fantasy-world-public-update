@@ -1,0 +1,40 @@
+{
+  "hajimari_summer_festival": {
+    "id": "hajimari_summer_festival",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hajimari_summer_festival",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Summer Festival Grounds"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Summer Festival Preparations",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Summer Festival Preparations"
+          },
+          {
+            "type": "story",
+            "instruction": "FESTIVAL PREP (once): the Summer Festival Grounds are half built, the lantern frames are broken and the festival committee is asking every pair of hands to help before festival night. A committee member asks the party directly. Warm slice-of-life register, two or three sentences."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

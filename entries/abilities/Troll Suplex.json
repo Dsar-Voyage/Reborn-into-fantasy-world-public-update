@@ -1,0 +1,24 @@
+{
+  "Troll Suplex": {
+    "id": "Troll Suplex",
+    "components": {
+      "Ability": {
+        "name": "Troll Suplex",
+        "description": "Get under something twice your size, a troll, an orc chieftain, an armoured warhorse, lift it off the ground and drop it backwards over your head: heavy bludgeoning damage, and the foe is stunned for a turn. Oni wrestlers at Red Iron Hold demand a rematch from anyone who does it to them. Costs most of your stamina and leaves you dazed too. Nothing larger than a troll can be lifted, and slimes, ghosts and anything rooted to the floor cannot be suplexed at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 339
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_grandmother_bell": {
+    "id": "q03_grandmother_bell",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_grandmother_bell",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Old Grandmother"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ash Slope Trail"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Bell That Rings at Midnight",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting at a hut on Old Grandmother's Ash Slope Trail, talking with the shrine keepers or pilgrims, or asking about work or the mountain?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Bell That Rings at Midnight"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the lowest rest hut on the Ash Slope Trail the two shrine keepers pour the party tea at a copper and, after some looking at each other, tell them about the bell: three midnights, once with both of them beside it, the rope warm afterwards. The Association sent candles. They can pay 70 Gold from the New Year offering box, mostly in coppers, to anyone who learns why before someone silences it. High above, steam rises from the crater. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 125
+      }
+    }
+  }
+}

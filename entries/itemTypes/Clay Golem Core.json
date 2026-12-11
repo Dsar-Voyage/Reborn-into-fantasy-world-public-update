@@ -1,0 +1,25 @@
+{
+  "Clay Golem Core": {
+    "id": "Clay Golem Core",
+    "components": {
+      "ItemDefinition": {
+        "name": "Clay Golem Core",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A palm-sized stone heart etched with runes. Pressed into a bucket of fresh clay, it raises a knee-high golem that carries, fetches, guards a door and follows simple orders. The golem is loyal, slow and deeply curious about cats; smashed, it takes an hour and another bucket to rebuild, and dry weather cracks it. Losing the core loses the golem. About 45 Gold. [ Arcanum Foundry | Fine | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "value": 4
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 237
+      }
+    }
+  }
+}

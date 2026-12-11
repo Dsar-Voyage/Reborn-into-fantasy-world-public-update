@@ -1,0 +1,24 @@
+{
+  "Roadside Wheel Rebuild": {
+    "id": "Roadside Wheel Rebuild",
+    "components": {
+      "Ability": {
+        "name": "Roadside Wheel Rebuild",
+        "description": "Rebuild a broken cart wheel on the road: fell a small tree with an axe, split and shape the spokes, steam a rim over a fire and bind it with rope or the old iron tyre. The cart moves again and reaches the next town, saving the cargo and the merchant's schedule. Takes two hours, an axe and the right wood nearby. A broken axle or a cracked frame is a carpenter's job, not this. The merchant pays in dried fruit, gratitude and sometimes a ride, and tells every inn on the road about you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "crafting",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 925
+      }
+    }
+  }
+}

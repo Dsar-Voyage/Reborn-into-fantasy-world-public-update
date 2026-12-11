@@ -1,0 +1,24 @@
+{
+  "Shield Bash": {
+    "id": "Shield Bash",
+    "components": {
+      "Ability": {
+        "name": "Shield Bash",
+        "description": "Drive your shield into an enemy to deal bludgeoning damage, knock them off balance and open their guard for the party's next strike. The slam rings out across the hall. Costs stamina and needs a shield in hand. Very large foes do not stagger, and a bash leaves your own guard open for a heartbeat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Knight",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

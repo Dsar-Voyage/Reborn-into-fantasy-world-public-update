@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Four for Dinner, Held Forty Years": {
+    "id": "__generated_quest_progress__/Four for Dinner, Held Forty Years",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Four for Dinner, Held Forty Years",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fog coach's passengers at the Punctual Ox trust the party, the party knows what is in the courier's dispatch, and the passengers have been told the truth of when they are. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Four for Dinner, Held Forty Years"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 71
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "health": {
+    "id": "health",
+    "components": {
+      "Resource": {
+        "name": "health",
+        "initialValue": 90,
+        "maxValue": 90,
+        "rechargeRate": 0,
+        "restRechargeMultiplier": 1,
+        "color": "#ef4444",
+        "gainPerLevel": 14,
+        "isHealth": true,
+        "usageInstructions": "Health (HP) is the status screen's life bar. It changes only when a character takes explicit injury: a blade, a claw, a spell that lands, a fall, poison, a curse. Use integer values.\n\n--- DAMAGE SEVERITY RANGES ---\nNo Health Loss (0): missed, parried, blocked by a shield or barrier, dodged, resisted, or too weak to pass an established defense (a slime's nudge against plate armor).\nGraze (5-10): glancing cut, shallow burn, a goblin's club off the shoulder, a weak spell through cover.\nLight Hit (12-22): clean shallow wound, solid punch, novice spell, arrow graze, bite from a small monster.\nStandard Hit (24-40): real combat wound from a trained adventurer or a C-rank monster, a direct Fireball, a spear thrust that gets through.\nHeavy Hit (42-65): an A-rank sword technique, an orc chieftain's axe, a wyvern's tail, a lightning spell at full power.\nSevere Hit (66-100): a demon general's strike, dragon breath at the edge, a boss monster's signature attack.\nCatastrophic (100+): a Demon Lord or an elder dragon landing cleanly; only for level 60+ sources against a target that could not avoid it.\n\n--- MODIFIERS ---\nLevel gap: a source 15+ levels above its target steps up one band; 15+ below steps down one. Resistances halve, vulnerabilities add half again, immunities zero the hit. Armor and barriers reduce by their stated amount. An S Rank adds one band. A D Rank lands a reduced hit. A finishing blow stated in the action on a defenseless or vastly weaker target may take the whole bar.\n\n--- RECOVERY ---\nHP does not recharge during a turn. Low Healing Potion restores 30, Mid 70, High 150. Heal restores by the caster's healing_magic. A night at an inn restores about a third; a week of rest restores all. Being at 0 HP means defeat (see death handling), not an instant erasure."
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

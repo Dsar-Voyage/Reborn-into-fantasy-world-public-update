@@ -1,0 +1,49 @@
+{
+  "q06_maze_red_thread": {
+    "id": "q06_maze_red_thread",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_maze_red_thread",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Horned Maze"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Thread-Spool Shrine"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Nobody Cuts Another Party's Thread",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Thread-Spool Shrine, tying off or untangling thread, or talking with other parties there?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Nobody Cuts Another Party's Thread"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the Thread-Spool Shrine a tired Army provost sitting by the great knot points out the fresh red thread running to the centre and tells the party, quietly, that a party has been hired to cut it in the next mana storm, due in two days. 1,200 Gold, A-rank, for the cutters stopped and the payer named. Outside, a passing minotaur touches its horns to the wall. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 263
+      }
+    }
+  }
+}

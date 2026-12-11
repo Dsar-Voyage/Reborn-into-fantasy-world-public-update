@@ -1,0 +1,62 @@
+{
+  "Berserker": {
+    "id": "Berserker",
+    "components": {
+      "Trait": {
+        "name": "Berserker",
+        "description": "🪓 An axe, a roar and no particular plan. Berserkers fight from the gut, hit harder the angrier they get and are the reason taverns have a damage deposit. You gain +10 heavy_weapons, +5 athletics, +5 intimidation, +2 strength and +30 stamina, and start with a Battle Axe and Leather Armor. Armour and caution are optional and you will skip both.",
+        "traitNarrativeEffects": "Berserkers are hired and feared: caravan masters love them until the inn bill arrives. In a fight they are a storm, strongest when wounded and worst at stopping: a raging berserker does not hear a retreat order. Guards treat them as a brawl in progress and nobles as a tool with no handle. Archers, traps and anything that keeps its distance are the clean counters. Portrait: minimal armour, bare arms or a leather vest, a large axe carried openly, scars and often tribal paint or braids; a wild, physical presence.",
+        "skills": [
+          {
+            "skill": "heavy_weapons",
+            "modifier": 10
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Rampage",
+          "Blood Fury"
+        ],
+        "startingItems": [
+          {
+            "item": "Battle Axe",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

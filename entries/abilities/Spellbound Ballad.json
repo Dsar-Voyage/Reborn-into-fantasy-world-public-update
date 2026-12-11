@@ -1,0 +1,24 @@
+{
+  "Spellbound Ballad": {
+    "id": "Spellbound Ballad",
+    "components": {
+      "Ability": {
+        "name": "Spellbound Ballad",
+        "description": "Hold a noble court silent through a full ballad, every eye on you, so nobody notices what the party's Thief is doing in the corridor. Grants the bonus to performance and to an ally's stealth or thievery for the length of one song. Costs your stamina and a good instrument. A single sneeze, a dropped glass or a guest who dislikes music breaks it, and anyone who came specifically to watch the corridor is not fooled.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1259
+      }
+    }
+  }
+}

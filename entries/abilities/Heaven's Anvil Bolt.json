@@ -1,0 +1,24 @@
+{
+  "Heaven's Anvil Bolt": {
+    "id": "Heaven's Anvil Bolt",
+    "components": {
+      "Ability": {
+        "name": "Heaven's Anvil Bolt",
+        "description": "Raise one hand to a clear blue sky and bring down a single bolt from nowhere onto one foe: heavy lightning damage that blackens stone, splits trees and leaves a glassy scar. The whole region hears it, and every inn for a day's ride is talking by dinner. Once a day. Costs most of your mana and leaves your arm numb. It strikes the target, not whoever stands next to them, but anything in iron within reach catches the edge. Under a stone roof the bolt cannot reach the target at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 545
+      }
+    }
+  }
+}

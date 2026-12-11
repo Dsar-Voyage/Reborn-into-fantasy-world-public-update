@@ -1,0 +1,49 @@
+{
+  "q07_glowjelly_turning_north": {
+    "id": "q07_glowjelly_turning_north",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_glowjelly_turning_north",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glowjelly Drift"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Starlit Raft Camp"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Drift Is Turning North",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying with the jelly-catchers at the Starlit Raft Camp, or asking them about the drift or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Drift Is Turning North"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the central raft's cook-fire the eldest jelly-catcher, long gloves folded in her lap, points out over the glowing water at lights pulsing slow and dim. The drift is turning north toward the Lagoon's swimming line, she says, and the Court wrote her warning down under 'seasonal'. The camp will pay 40 Gold and a crate of lamp jelly to anyone who carries it and makes them listen. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 308
+      }
+    }
+  }
+}

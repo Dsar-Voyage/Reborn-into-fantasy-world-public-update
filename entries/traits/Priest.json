@@ -1,0 +1,66 @@
+{
+  "Priest": {
+    "id": "Priest",
+    "components": {
+      "Trait": {
+        "name": "Priest",
+        "description": "🕊️ Ordained by the Holy Church of the Goddess: a healer with authority, a mace with a prayer and a congregation that expects sermons. You gain +10 healing_magic, +5 barrier_magic, +5 etiquette, +2 willpower and +20 mana, and start with a Holy Mace, Priest Vestments and Holy Water. The undead fear you, the Church owns your schedule and demons are a conversation you are expected not to have.",
+        "traitNarrativeEffects": "A priest's collar opens chapel doors, village councils and noble dining rooms, and closes a demon's. They bless, heal, ward and preach under the Church's eye. Undead and dark casters are their natural enemies and holy magic is sharp against them; against a bandit it is a mace. Doctrine is a leash: a priest seen helping a demon or questioning the Goddess has a bishop's attention by the week's end. Portrait: Church vestments in white and gold or the order's colours, a holy symbol worn openly, a mace at the hip, a stole or cowl; a composed, ceremonial look.",
+        "skills": [
+          {
+            "skill": "healing_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "barrier_magic",
+            "modifier": 5
+          },
+          {
+            "skill": "etiquette",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Blessing",
+          "Turn Undead"
+        ],
+        "startingItems": [
+          {
+            "item": "Holy Mace",
+            "quantity": 1
+          },
+          {
+            "item": "Priest Vestments",
+            "quantity": 1
+          },
+          {
+            "item": "Holy Water",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  }
+}

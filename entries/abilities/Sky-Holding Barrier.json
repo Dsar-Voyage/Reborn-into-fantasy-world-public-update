@@ -1,0 +1,24 @@
+{
+  "Sky-Holding Barrier": {
+    "id": "Sky-Holding Barrier",
+    "components": {
+      "Ability": {
+        "name": "Sky-Holding Barrier",
+        "description": "Capstone: raise a barrier vast enough to stop a falling star or the Demon Lord's grand spell, fire, void or gravity damage alike, over a city for one night. Bards sing of the night the sky turned to glass, the Royal Academy of Magic rewrites its textbooks, and the Demon Lord's Army sends a polite letter asking for your name. Once a year; it leaves you unable to cast for a week. It holds only from above and only for one night, and while it stands you cannot move from the spot you raised it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 799
+      }
+    }
+  }
+}

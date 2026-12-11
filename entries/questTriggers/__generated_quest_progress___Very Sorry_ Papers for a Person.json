@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Very Sorry: Papers for a Person": {
+    "id": "__generated_quest_progress__/Very Sorry: Papers for a Person",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Very Sorry: Papers for a Person",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Adventurer's Guild in Aurelis has ruled on the Dungeon Who Is Very Sorry's status after the party argued its case, recognising it as a person or settling its future in another agreed way. An attempt or a petition alone does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Very Sorry: Papers for a Person"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 371
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_galleon_snow": {
+    "id": "q05_galleon_snow",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_galleon_snow",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Frozen Galleon"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ice-Locked Deck"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Six Crates of Snow That Never Melts",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering on the Ice-Locked Deck or the floe below it, talking with the people camped on the ice?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Six Crates of Snow That Never Melts"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a Visitor in three borrowed furs, sitting on an empty crate at the foot of the ropes with a jar of syrup in his lap, waves at the party with real joy. He sells shaved ice in Drakeford, the ship is sinking, and the hold is full of snow that never melts; he will pay 20 Gold a crate for six. He offers them syrup in advance. The player may refuse; he sits and waits for the next party, still smiling."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

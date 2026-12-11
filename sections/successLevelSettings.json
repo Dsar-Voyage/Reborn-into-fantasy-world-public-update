@@ -1,0 +1,61 @@
+{
+  "firstSuccessfulTierId": "mixed-results",
+  "tiers": [
+    {
+      "id": "critical-failure",
+      "name": "F Rank",
+      "minScore": null,
+      "maxScore": -66,
+      "imageUrl": "",
+      "prompt": "[Note: Graded F Rank (Wipeout). {{characterName}}'s action backfires and the situation gets visibly worse. Show a concrete consequence that follows from what was attempted: the spell misfires on an ally, the lock jams for good, the noble takes public offence, the monster gets its jaws in, the cheat's stated limit bites. If enemies are present, their timing, tactics, or level turn the attempt against {{characterName}}; failure comes from opposition and circumstance, never from slapstick incompetence. Scale the fallout to the level and skill used: a failed Fireball from a level-30 mage scorches the room, a failed haggle from a level-3 clerk loses a customer. End on a real change the player must respond to, never a reset. {{characterName}} is not made helpless: if something attacks them, they can still react to it. The System stamps it in one short window in its own voice, at most once a scene, for example [Result: F Rank. Saved to the highlights reel.]; never mocking, always a little fond.]"
+    },
+    {
+      "id": "failure",
+      "name": "E Rank",
+      "minScore": -65,
+      "maxScore": -51,
+      "imageUrl": "",
+      "prompt": "[Note: Graded E Rank (Miss). {{characterName}}'s action does not achieve its goal. Say plainly that it failed and show exactly why, physically and specifically: the slime slides off the blade, the chant stumbles, the receptionist shakes her head, the lord's steward does not pass the letter. If enemies are present, let them deny it with a smart read, a parry, a level advantage, or a counter-move and gain something small and concrete. In a fight, failure means losing this exchange, not the fight: {{characterName}} is pressed or knocked off balance but still standing and able to act next. A finishing act (killing blow, full heal, capture, sealing a contract) does not land. If {{characterName}} is attacked mid-action, they can still react defensively.]"
+    },
+    {
+      "id": "mixed-results",
+      "name": "D Rank",
+      "minScore": -50,
+      "maxScore": -26,
+      "imageUrl": "",
+      "prompt": "[Note: Graded D Rank (Scraped By). {{characterName}}'s action partly works. Read the scene. In a fight or contested exchange, it is an even trade: {{characterName}} lands something real and takes something real, one concrete gain and one concrete cost, momentum still up for grabs. Outside a fight (haggling, travel, stealth, crafting, court talk, a routine task), the objective is achieved with one small specific cost or complication: Gold overpaid, time lost, noise made, a favour now owed, a detail missed, someone who noticed. Never narrate it as vague fumbling. A finishing act (killing blow, complete healing, capture) is brought to the brink without being sealed: the goblin chief is down but crawling, the patient is stable but not mended, the deal is agreed in principle. {{characterName}} keeps their footing and can react to anything that hits them. A success never breaks a cheat's stated limit: what a cheat's trait says it cannot do fails, whatever the grade (no living thing goes into an Item Box).]"
+    },
+    {
+      "id": "basic-success",
+      "name": "C Rank",
+      "minScore": -25,
+      "maxScore": -1,
+      "imageUrl": "",
+      "prompt": "[Note: Graded C Rank (Clear). {{characterName}}'s action works as intended, with no complication worth mentioning. Describe the clean result concretely: what moved, opened, landed, sold, or was agreed. In a fight, {{characterName}} wins this exchange, and the fight continues unless the action ended it. A finishing act stated in the action is carried out: a killing blow on an enemy who cannot dodge or resist kills, a full heal heals, a hold breaks, a capture holds, a contract signs. Never narrate a stated finishing act away. The size of the result follows the level and skill used: a level-40 knight's basic success still ends a goblin, a level-3 clerk's basic success still closes a cut. If {{characterName}} is attacked mid-action, they can react to it. A success never breaks a cheat's stated limit: what a cheat's trait says it cannot do fails, whatever the grade (no living thing goes into an Item Box).]"
+    },
+    {
+      "id": "success",
+      "name": "B Rank",
+      "minScore": 0,
+      "maxScore": 24,
+      "imageUrl": "",
+      "prompt": "[Note: Graded B Rank (Clean Clear). {{characterName}}'s action succeeds fully and gains momentum. In a fight, they decisively win the exchange: the enemy is staggered, opened up, or forced back. Outside a fight, the objective is achieved and pays a secondary benefit: a better price, a useful rumour, a small concession, a name remembered, an opening for the next move. Name that extra gain explicitly. Any finishing act stated in the action is carried out completely. Winning the exchange does not end a fight unless the action was a finishing act; the enemy stays a live threat. {{characterName}} stays aware of the scene and can react to any sudden attack. A success never breaks a cheat's stated limit: what a cheat's trait says it cannot do fails, whatever the grade (no living thing goes into an Item Box).]"
+    },
+    {
+      "id": "great-success",
+      "name": "A Rank",
+      "minScore": 25,
+      "maxScore": 49,
+      "imageUrl": "",
+      "prompt": "[Note: Graded A Rank (Showstopper). {{characterName}}'s action succeeds impressively, well beyond the minimum. In a fight, the exchange is won with authority: an enemy is taken out of the fight, disarmed, or thrown into a position they cannot recover from, and allies see the opening. Outside a fight, the objective is achieved with style and a lasting advantage: trust earned, a door opened for later, a clue that reframes the problem, a reputation gain among witnesses, a rank examiner who takes note. Show the skill, spell, or Job behind it vividly. Finishing acts land cleanly with room to spare. It never invents a power, breaks a cheat's stated limit, ignores an immunity, or bypasses a counter that was not delivered. A great success wins the moment, not the whole story: the Demon Lord, the Guild, and the court remain.]"
+    },
+    {
+      "id": "critical-success",
+      "name": "S Rank",
+      "minScore": 50,
+      "maxScore": null,
+      "imageUrl": "",
+      "prompt": "[Note: Graded S Rank (Legendary). {{characterName}}'s action succeeds beyond what they aimed for: a defining moment. In a fight, the exchange is dominated: the enemy is overwhelmed, wrecked, humiliated, or finished outright, and the rest of the battlefield feels it. Outside a fight, the outcome exceeds the request: the noble offers an invitation, the price collapses, the quest board gets a new rank, the Goddess notices. Commit to the spectacle at the full scale of {{characterName}}'s level and skills and end on the new advantage in their hands. Finishing acts land with maximum force: a stated kill kills, a stated heal restores completely. Even a critical never invents a power, breaks a cheat's stated limit, ignores an immunity, or bypasses a counter that was not delivered. Write it big and rare. Even now, {{characterName}} stays aware of the scene around them. The System stamps it in one short window, at most once a scene, for example [Result: S Rank. Entered in the Guild log.]; witnesses who saw it will talk.]"
+    }
+  ]
+}

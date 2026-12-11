@@ -1,0 +1,30 @@
+{
+  "mo_move_name": {
+    "id": "mo_move_name",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_move_name",
+        "conditions": [
+          {
+            "type": "action-success-level",
+            "operator": "greaterThanOrEqual",
+            "value": "A Rank"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ff]inish|[Ff]inal|[Ee]nd (it|this)|[Dd]ecisive|[Cc]ombo|[Uu]ltimate|[Ss]pecial|[Aa]ll my"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const sc=(M.sc&&M.sc.t>=T-1)?M.sc:{};const CH=Object.keys(check({type:'player-level'})||{}),c=CH.length===1?CH[0]:'',k=c||'*',NM=M.nm=M.nm||{};if((sc.f||sc.b||storage.diveGuardian===true)&&!(typeof NM[k]==='number'&&T<NM[k]+100)){NM[k]=T;effects.push({type:'story',instruction:'MOVE REGISTRATION: if this lands as the decisive, stylish finish the result allows (never more than the result), a System window opens beside '+(c||'the character who struck it')+' as the dust settles: [New technique detected. Register a name? ____]. Stop there and leave the name to the player; never suggest, guess or fill one in. When the player gives a name, the System registers exactly their words in one window, [Technique registered: <their words>], and the party and onlookers may call it that from then on. The name changes nothing else: no damage, cost, skill, rank or Title. If the player ignores or declines it, the window closes politely and nothing is registered.'});log('[MO] move '+k);skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 641
+      }
+    }
+  }
+}

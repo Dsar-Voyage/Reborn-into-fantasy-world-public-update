@@ -1,0 +1,24 @@
+{
+  "Whirlwind of Iron": {
+    "id": "Whirlwind of Iron",
+    "components": {
+      "Ability": {
+        "name": "Whirlwind of Iron",
+        "description": "Hold the weapon at full length and spin, letting its weight do the work: slashing or bludgeoning damage to every foe within reach in a whirling circle of iron. Goblins scatter, kobolds fall over, and the party learns to stand back. Costs heavy stamina and leaves you dizzy and wide open for the whole turn after. Allies in reach are hit too, low ceilings and narrow corridors stop it dead, and a foe outside the circle simply waits.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 194
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_slowbrook_harvest_show": {
+    "id": "q03_slowbrook_harvest_show",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_slowbrook_harvest_show",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Slowbrook Valley"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Market Meadow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Harvest Show Without a Crater",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Slowbrook's Market Meadow, browsing the market, talking with farmers or merchants, or asking for work or about the harvest show?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Harvest Show Without a Crater"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Market Meadow a show committee member is planting little flags around last year's craters, then straightens, sees the party and hands them a steward's armband before they can speak. The autumn show needs stewards who are not farmers, the pay is 20 Gold, a pumpkin and a cheese, and the main duty is to stop anyone forgetting themselves. Across the meadow two old men pretend not to see each other. The player may hand the armband back."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
+  }
+}

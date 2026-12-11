@@ -1,0 +1,43 @@
+{
+  "Guild Appraiser": {
+    "id": "Guild Appraiser",
+    "components": {
+      "Trait": {
+        "name": "Guild Appraiser",
+        "description": "💎 You value what adventurers drag in: cores, hides, fangs, swords and the occasional cursed teapot. You gain +10 appraisal and +5 monster_lore, learn Slime Level Glance, and start with an Appraiser's Loupe. Your word sets the price and everyone argues with it. You are rarely wrong, and when you are, someone is very angry.",
+        "traitNarrativeEffects": "The appraiser's bench is where adventurers find out what their week was worth. A core is priced by colour and clarity, a mysterious sword by whatever the appraiser says after a long silence through the loupe. The Adventurer's Guild pays on the appraiser's word, the Merchant's Guild hires them away for fortunes and the Black Market Syndicate tries to buy their silence about which cores came from where. Fakes are a running battle: painted glass, slime-jelly stuffed in a cracked core, a \"dragon scale\" from a large lizard. The appraiser is quietly pleased to catch a new trick, and keeps a list of cursed things they will never touch again. Play the bench as hope and disappointment, and let the appraiser spot the item that changes a story. They are no fighter. Limits: cursed loot, angry customers and the danger of being right about something powerful. Portrait: a horn-rimmed jeweller's loupe with a flip-down lens on a cord at the neck, a leather apron with small scales and tags, magnified-squint eyes.",
+        "skills": [
+          {
+            "skill": "appraisal",
+            "modifier": 10
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Slime Level Glance"
+        ],
+        "startingItems": [
+          {
+            "item": "Appraiser's Loupe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 464
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "bond_offer_hokkra_1": {
+    "id": "bond_offer_hokkra_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_hokkra_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Hokkra Saltfist",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hokkra: An Honest Excuse for Red Iron Hold",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hokkra: An Honest Excuse for Red Iron Hold"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Hokkra Saltfist trusts the party enough to ask for help wording an honest excuse for Gurrum Ironback. Next time Hokkra shares a scene with them, Hokkra raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 536
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Forked Bolt Leap": {
+    "id": "Forked Bolt Leap",
+    "components": {
+      "Ability": {
+        "name": "Forked Bolt Leap",
+        "description": "Fling a bolt that leaps from one foe to the next, up to three standing close together: lightning damage to each in turn, crackling and blue. Foes in metal armour take more and their hair stands on end. Costs a solid share of mana. The bolt chooses the nearest conductor, so an ally in plate standing beside the goblins becomes the second target, and you pray none are allies. Far-apart foes break the chain, and wet ground can ground it entirely.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 538
+      }
+    }
+  }
+}

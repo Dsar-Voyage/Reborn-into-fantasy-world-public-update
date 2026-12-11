@@ -1,0 +1,45 @@
+{
+  "q05_codbank_hold": {
+    "id": "q05_codbank_hold",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_codbank_hold",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Bell on the Anchor Rope"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Codbank Shoals"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hold the Codbank Against the Serpent",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hold the Codbank Against the Serpent"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the chapel boat's priest rows over to the party in person, which he never does in cod season. The great kraken from under Gullcliff is out on the bank again, and it has found a sea serpent as long as his boat working up toward the anchorage. He wants the fleet to fight beside the kraken and its young, and the common purse will pay 220 Gold if no boat is lost. The player may refuse; the priest goes to ring his bell."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 197
+      }
+    }
+  }
+}

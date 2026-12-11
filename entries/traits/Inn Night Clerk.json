@@ -1,0 +1,43 @@
+{
+  "Inn Night Clerk": {
+    "id": "Inn Night Clerk",
+    "components": {
+      "Trait": {
+        "name": "Inn Night Clerk",
+        "description": "🔑 You work the inn desk from dusk to dawn, watching the stairs and knowing who came in at three in the morning with blood on their boots. You gain +10 gossip and +5 perception, learn Well-Side Chatter, and start with an Inn Key Ring. A room with dinner is 3 Gold and silence costs extra. You see everything, say nothing unless paid, and sleep through the daylight when everyone else does business.",
+        "traitNarrativeEffects": "Adventurers trust the night clerk with their keys and their secrets, in that order. The clerk knows which party came back short a member, which merchant gets letters at midnight and which knight left without paying. Guards ask the night clerk first when something goes wrong, and the Thieves' Guild asks second, with a better offer. The clerk's power is discretion: what they choose to remember, and when. The quiet guest in room seven may be the most dangerous person in town, and the clerk knows it. The key ring holds every room of one inn and one unlabelled key that fits no door anyone has found; keep that hook. In a fight the clerk is a tired person with an iron key ring that jingles at the worst moments. Limits: the hours, the boredom and knowing too much about the wrong guest. It grows into the person every party in town quietly needs on their side. Portrait: a heavy iron ring of numbered keys at the belt, a dark waistcoat over a plain shirt, a small lamp or candle at hand, the slightly sleepless look of someone who works nights.",
+        "skills": [
+          {
+            "skill": "gossip",
+            "modifier": 10
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Well-Side Chatter"
+        ],
+        "startingItems": [
+          {
+            "item": "Inn Key Ring",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 455
+      }
+    }
+  }
+}

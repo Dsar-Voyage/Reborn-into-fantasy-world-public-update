@@ -1,0 +1,24 @@
+{
+  "Twin Fang Opening": {
+    "id": "Twin Fang Opening",
+    "components": {
+      "Ability": {
+        "name": "Twin Fang Opening",
+        "description": "Strike with both weapons at the same instant at one target, high and low or left and right: slashing damage twice, and the foe can parry only one of them. It is the first move that makes spectators at the Duskhollow pits gasp and spill their drinks. Costs stamina. Each blow is a little weaker than a single committed swing, a shield covers both if it is big enough, and a foe with real reach keeps you from getting both blades close at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 286
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Duel Under the Memorial Oak": {
+    "id": "__generated_quest_progress__/Duel Under the Memorial Oak",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Duel Under the Memorial Oak",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The meeting at the Memorial Oak has taken place at the full moon, the general and the swordswoman have settled their business by duel or by word, nobody has died, the grandsons have left without a feud, and the committee has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Duel Under the Memorial Oak"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
+  }
+}

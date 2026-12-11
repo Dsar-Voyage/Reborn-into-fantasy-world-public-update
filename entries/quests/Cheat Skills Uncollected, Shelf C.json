@@ -1,0 +1,33 @@
+{
+  "Cheat Skills Uncollected, Shelf C": {
+    "id": "Cheat Skills Uncollected, Shelf C",
+    "components": {
+      "Quest": {
+        "name": "Cheat Skills Uncollected, Shelf C",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the archivist at the Lost Property Counter of the Lost Souls Archive",
+        "mainObjective": "Claim yourself and the right jar from Cheat Skills Uncollected on shelf C, then leave by the Returns Chute",
+        "questLocation": "Lost Souls Archive",
+        "questStatement": "Not a Guild posting, a claims ledger: the player's soul was mislaid on the way to the Goddess's Office and handed in at Lost Property. Their Unique Skill arrived separately and waits in a jar on the shelf Cheat Skills Uncollected, under C; three jars there carry almost the same name, and a soul from another world has been waiting four centuries to claim one of them.",
+        "questDesignBrief": "A lost-property puzzle with heart. The claim form asks for a description of the item in fifty words, which turns into a question about who the player is. The shelves are endless; ladders, chalk labels and drifting paper make the search a trek. Each jar hums for its owner, and a skill taken by the wrong soul fits them anyway, badly. The waiting soul is honest and kind and may be right about one jar.\nComplication: the jar that hums loudest for the player is the one the waiting soul has claimed for centuries, and the Archive's rule is first claim, first served.\nPays: the player's Unique Skill, a [Title], an Archive cardigan, and the Goddess's favour, unspent.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has signed a claim for themselves, holds the Unique Skill jar they chose, has settled the other claimant's case one way or another, and has gone down the Returns Chute. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "v76avPIp",
+        "status": "hidden",
+        "objectives": {
+          "shelf": true,
+          "claimant": true,
+          "chute": true,
+          "v76avPIp": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 420
+      }
+    }
+  }
+}

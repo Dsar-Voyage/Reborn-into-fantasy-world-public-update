@@ -1,0 +1,49 @@
+{
+  "q06_larder_still_many": {
+    "id": "q06_larder_still_many",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_larder_still_many",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Troll King's Larder"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cave Mouth Shrine"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Is There Still Many",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Cave Mouth Shrine, registering, making the offering or asking the keeper about the trolls?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Is There Still Many"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the one-horned keeper looks up from the 'Came back' board, tells the party the dungeon is closed to young warriors, and points at the fresh troll handprint above the cave mouth. The larder is empty and the king comes out at dusk. The houses will pay 600 Gold, B-rank, to whoever sends the trolls back inside before they find a village. The party may refuse; the keeper will chalk their names under 'Came back' in advance, out of courtesy."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 248
+      }
+    }
+  }
+}

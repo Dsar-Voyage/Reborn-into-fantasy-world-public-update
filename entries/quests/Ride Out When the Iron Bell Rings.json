@@ -1,0 +1,33 @@
+{
+  "Ride Out When the Iron Bell Rings": {
+    "id": "Ride Out When the Iron Bell Rings",
+    "components": {
+      "Quest": {
+        "name": "Ride Out When the Iron Bell Rings",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Rhoswen Ochre, Eldest Taster of the Ashwalker Kin",
+        "mainObjective": "Learn to ride the riding lizard that chose you, settle your guest-tent debt, and ride with Pumicefall Camp when it moves",
+        "questLocation": "Pumicefall Camp",
+        "questStatement": "Nomad life: you hand-fed an unbonded riding lizard, which among the Kin is a proposal, and it said yes. It is yours if you can ride it when the camp moves; if not, you owe its price, 300 Gold. You also owe 6 Gold for two nights in a guest tent, and nobody can agree when the camp will move.",
+        "questDesignBrief": "A riding-and-belonging story. The lizard bites, rolls and sulks, and has reasons: a stone lodged in a foot, a keeper's yellow headcloth, a grudge against the lizard next in line. Lessons come from keepers, from children who race lizards at dusk and from the Army sergeant, who rode them for the Army; the debt can be worked off at the Water Cart or the Storm Wall. The camp moves when the iron bell rings in the Ash Tasters' Circle: the elders argue, the Eldest is loudest, and the youngest taster, who is right, says the ash now tastes of iron filings.\nComplication: the storms now come from the west with no warning line, and a camp that waits for its elders to agree will be buried with the player's test unridden.\nPays: the lizard, worth 300 Gold, a storm-charm from the Eldest, a place at the Kin's fire, and courier work from Vharros Slate at waystation rates.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has ridden their lizard with Pumicefall Camp when it moved, or the bond has been released by Kin custom, and the guest-tent debt is settled. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lines",
+        "status": "hidden",
+        "objectives": {
+          "lines": true,
+          "ride": true,
+          "debt": true,
+          "Gw6IvILY": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 414
+      }
+    }
+  }
+}

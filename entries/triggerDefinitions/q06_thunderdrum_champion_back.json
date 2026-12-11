@@ -1,0 +1,49 @@
+{
+  "q06_thunderdrum_champion_back": {
+    "id": "q06_thunderdrum_champion_back",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_thunderdrum_champion_back",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thunderdrum Terraces"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Giant-Size Bathhouse"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Quiet Cure for a Grand Champion",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party bathing or resting at the Giant-Size Bathhouse, or talking with the oni there?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Quiet Cure for a Grand Champion"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the long bench outside the bathhouse, in a robe the size of a sail, a very large oni lowers himself beside the party with a long careful groan and introduces himself as the Grand Champion. He asks, low, whether they know anything about backs, and whether they can keep a secret for five days. 250 Gold and a cup of the reserve sake. The party may refuse; he will pretend the groan was the bench."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 245
+      }
+    }
+  }
+}

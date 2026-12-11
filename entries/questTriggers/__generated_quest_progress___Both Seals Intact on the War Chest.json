@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Both Seals Intact on the War Chest": {
+    "id": "__generated_quest_progress__/Both Seals Intact on the War Chest",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Both Seals Intact on the War Chest",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The War Chest has been carried out of the Earthwork Catacombs and delivered with both seals intact to a party of the players' choosing, or opened by both realms together, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Both Seals Intact on the War Chest"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 106
+      }
+    }
+  }
+}

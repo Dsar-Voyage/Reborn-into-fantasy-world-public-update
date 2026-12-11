@@ -1,0 +1,56 @@
+{
+  "The Scarecrow's Hay Bale Maze": {
+    "id": "The Scarecrow's Hay Bale Maze",
+    "components": {
+      "Location": {
+        "name": "The Scarecrow's Hay Bale Maze",
+        "basicInfo": "The Scarecrow's Hay Bale Maze is a Pop-Up Dungeon on the Hajimari Downs: one of the System's limited-time dungeon events, which appear without asking anyone, run for as long as their event timer says and then close. This one is built out of the haystacks of a meadow in the chalk hills north of the First Dungeon, and its host is the meadow's own scarecrow, who seems to be running the thing on behalf of Sheaf-Keeper, the harvest god the villages still leave a sheaf for.\n\nWhen it opens, every status window on the downs chimes with [Limited-Time Dungeon: The Scarecrow's Hay Bale Maze] and a countdown, and the Guild post at the First Dungeon pins up a notice and a sign-up sheet by lunchtime. A farm gate leads in to the Pitchfork Rows, then the Threshing Barn, then the Scarecrow's Perch, where something large and straw-built is waiting to be introduced. The Guild's dungeon registrar logs every dive by the row and pays a first-clear bounty at the counter for whatever stands at the Perch; the notice gives no rank, because the System sizes the maze to the first party on the sheet. When the timer runs out the gate shuts, and anyone still inside is set down outside it, politely, with everything they were carrying.\n\nFarmers on the downs have stopped complaining. The maze always gives the hay back afterwards, neatly baled, and the scarecrow returns to its pole facing a new direction, which the farmers now read as a weather forecast with a poor record.",
+        "hiddenInfo": "Happening now: The meadow is mown and quiet, the haystacks stand where the maze put them back, neatly baled, and the scarecrow is on its pole facing north-north-east. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Hay Bale Gate with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by the row (7 in all) and pays the first-clear bounty at the counter.",
+        "x": -16,
+        "y": 28,
+        "radius": 5,
+        "region": "Hajimari Downs",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 100
+        },
+        "visualTags": [
+          "farm gate between two house-high hay bales",
+          "golden corridors of stacked bales",
+          "pitchforks stuck in hay walls as signposts",
+          "dusty barn with chaff falling through light",
+          "scarecrow on a pole above a straw giant"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b64a156-28d6-488b-99b5-5043295c83b4.png"
+          }
+        },
+        "hidden": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Hay Bale Gate": true,
+          "Pitchfork Rows": true,
+          "Threshing Barn": true,
+          "Scarecrow's Perch": true
+        }
+      },
+      "Order": {
+        "order": 212
+      }
+    }
+  }
+}

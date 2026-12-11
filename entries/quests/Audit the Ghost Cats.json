@@ -1,0 +1,33 @@
+{
+  "Audit the Ghost Cats": {
+    "id": "Audit the Ghost Cats",
+    "components": {
+      "Quest": {
+        "name": "Audit the Ghost Cats",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a junior clerk of the Cats' Payroll Office in Portamarra",
+        "mainObjective": "Find out why the cat payroll balances when it should not, and decide who sees the answer",
+        "questLocation": "Portamarra",
+        "questStatement": "E-rank request, pinned to the Cats' Payroll Office counter at cat height: the fish barrel empties slower than four hundred and twelve cats should empty it, and the junior clerk who signs the roll wants to know why before the weekly inspection puts her name on a lie. She asks for discretion and a good eye.",
+        "questDesignBrief": "An investigation in a city where everything is weighed. Counting cats is the honest method and nearly impossible: they move, sleep on the bales and swap brass tags; animal handling, a tamer, a trail of fish or a night on Pepper Quay with a tally stick all help. The paper trail runs from the green ledgers to the fish barrel, to the cook-boats in the Galley Harbour that buy the surplus back, and up to a pepper house. Violence solves nothing here: a brawl on the quay gets the party fined at the Fine Court and the ledgers quietly burned.\nComplication: about a hundred and twelve of the cats exist only on paper, the profit buys the doge's vote on the pepper hoard, and the clerk's own supervisor signs for the ghosts; whoever is shown the true count (the doge, the League, the Merchant's Guild factor or the cat inspectors) decides who goes hungry.\nPays: the Payroll Office audit fund pays 40 Gold for a true count, and the clerk adds brass payroll tags naming the party honorary inspectors.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has established how many cats on the Portamarra payroll are real, traced where the ghost cats' fish goes, and placed the finding with someone of their choosing, and the clerk has paid them. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-y3SQhOF",
+        "status": "hidden",
+        "objectives": {
+          "books": true,
+          "fish": true,
+          "-y3SQhOF": true,
+          "-0jeiHJl": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
+  }
+}

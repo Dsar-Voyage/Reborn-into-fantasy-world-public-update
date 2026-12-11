@@ -1,0 +1,30 @@
+{
+  "Gravedigger's Spade": {
+    "id": "Gravedigger's Spade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Gravedigger's Spade",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A long-handled iron spade with a worn grip and a small iron bell tied to the handle to warn off the restless. It digs a proper grave in an hour and quietly discourages the dead from getting up again: a buried corpse disturbed near it rings the bell first. It does nothing about a determined necromancer. About 6 Gold. [ Village smithy | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "mining",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "necromancy",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
+      }
+    }
+  }
+}

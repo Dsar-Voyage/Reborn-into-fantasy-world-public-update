@@ -1,0 +1,33 @@
+{
+  "Chaff in the Crown Granary": {
+    "id": "Chaff in the Crown Granary",
+    "components": {
+      "Quest": {
+        "name": "Chaff in the Crown Granary",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Wynne Barley, junior clerk of the Haverly Grain Exchange, in a whisper by the brass scales",
+        "mainObjective": "Help Wynne Barley put the proof of the chaff-filled Crown granary into honest hands before the royal inspector comes",
+        "questLocation": "Haverly",
+        "questStatement": "No posting: Wynne Barley, the Exchange's junior clerk, asks in a whisper by the brass scales. Counting the Crown granary three storeys down, she found the lower bins full of chaff topped with a hand of wheat, and she has a sack of it under her bed and a tally in two hands. The royal inspector comes in the autumn, and she does not know whom to tell.",
+        "questDesignBrief": "A conspiracy in a grain town, where honesty is dangerous. The council is filling the bins to fool the inspector because the Crown sold the grain to pay the Knight Order; three new harvest buyers are fronts for one Imperial Confederacy quartermaster; and Wynne counts everything aloud. The granary, the ledgers and the docket she found build the case; persuasion carries it to the inspector, the Church or the Merchant's Guild; stealth keeps Wynne from a council that has noticed the missing sack. Violence brings the town watch, who answer to the council. Cuthbert Ainsley, the senior factor, knows more than he says.\nComplication: exposing it in public panics the market and the capital, while hiding it lets the Confederacy buyer corner next year's harvest.\nPays: Wynne pays 12 Gold, all her savings, and will not be talked out of it; the royal inspector pays a 50 Gold informer's fee if the evidence reaches his own hand.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Wynne Barley's evidence of the chaff in the Crown granary has reached someone with the power and honesty to act on it, Wynne is safe from the council, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "wynne",
+        "status": "hidden",
+        "objectives": {
+          "wynne": true,
+          "granary": true,
+          "case": true,
+          "UDxYCD0q": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 151
+      }
+    }
+  }
+}

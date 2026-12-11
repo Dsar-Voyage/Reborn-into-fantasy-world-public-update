@@ -1,0 +1,30 @@
+{
+  "cheat_convenient_coincidence": {
+    "id": "cheat_convenient_coincidence",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_convenient_coincidence",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Convenient Coincidence"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]ook\\w* (around )?for|[Ss]earch\\w* for|[Ii] need (a|an|some)\\b|[Ii]f only|[Ww]ish (I|we) had"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Convenient Coincidence\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.coinc=S.coinc||{};if(U(o,c)){skip=true}else{o[c]={d:D,t:T};effects.push({type:'story',instruction:'CONVENIENT COINCIDENCE (today\\'s one): if what '+c+' needs is an ordinary object one person could carry and that could plausibly be here (a rope, a plank, a ladder, a key on a hook, a bucket, a loaf), it is lying right there: coiled behind a crate, left by roof menders. It is mundane, never magical and never a quality weapon. If the need is not such an object, nothing turns up. Make it feel like coincidence, not a miracle; somewhere, someone is now missing it.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 473
+      }
+    }
+  }
+}

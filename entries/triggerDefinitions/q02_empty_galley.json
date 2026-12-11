@@ -1,0 +1,49 @@
+{
+  "q02_empty_galley": {
+    "id": "q02_empty_galley",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_empty_galley",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drumrock Naval Station"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Inspection Pier"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Galley That Rowed Home Empty",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Has the party landed at Drumrock Naval Station and stayed long enough to answer the forty questions, ask for work or ask about the guarded galley on the slipway, rather than sailing straight past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Galley That Rowed Home Empty"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: when the party's forty questions have been graded, the legion clerk at the Inspection Pier hut reads out, in the same voice, an extra question that is not on the form: would the visitors help the prefect with a galley that came home with nobody on it? The court of inquiry sits at the noon gong tomorrow and the prefect pays 90 Gold for the truth. The drums never stop under the scene. The party may refuse; that counts as a wrong answer and costs 1 Gold."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
+  }
+}

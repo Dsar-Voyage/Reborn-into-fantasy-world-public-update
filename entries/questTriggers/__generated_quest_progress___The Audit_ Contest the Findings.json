@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Audit: Contest the Findings": {
+    "id": "__generated_quest_progress__/The Audit: Contest the Findings",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Audit: Contest the Findings",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has filed an appeal at the Grand Cathedral in Aurelis with witness statements and a seal, and the Auditor of Souls has ruled on it so the [Under Audit] title is cleared, amended or formally accepted. A filing alone, before the ruling, does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Audit: Contest the Findings"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 368
+      }
+    }
+  }
+}

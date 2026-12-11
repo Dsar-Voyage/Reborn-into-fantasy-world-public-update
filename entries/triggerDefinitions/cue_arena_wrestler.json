@@ -1,0 +1,30 @@
+{
+  "cue_arena_wrestler": {
+    "id": "cue_arena_wrestler",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_arena_wrestler",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Arena Wrestler"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Gg]rab|[Gg]rappl|[Tt]hrow\\b|[Ss]lam|[Hh]old|[Ss]uplex|[Pp]in\\b|[Ww]restl|[Tt]ackle|[Ll]ift"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Gg]rab|[Gg]rappl|[Tt]hrow\\b|[Ss]lam|[Hh]old|[Ss]uplex|[Pp]in\\b|[Ww]restl|[Tt]ackle|[Ll]ift)/.test(_A)){skip=true;}else{var K='cue_arena_wrestler',T='Arena Wrestler',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Arena Wrestler: when the fight goes close, the character plays to the crowd: the grab, the lift, the slam, and a pose for whoever is watching. Extra result: an opponent within reach is pinned, thrown or held for allies, and any audience goes wild. An archer on a roof remains their sworn enemy. Imperial pit-fighting fans recognise the style; anyone who laughs at the self-awarded championship belt is invited to defend that opinion in the ring.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 357
+      }
+    }
+  }
+}

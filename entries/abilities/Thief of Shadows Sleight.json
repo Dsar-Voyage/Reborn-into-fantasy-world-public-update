@@ -1,0 +1,24 @@
+{
+  "Thief of Shadows Sleight": {
+    "id": "Thief of Shadows Sleight",
+    "components": {
+      "Ability": {
+        "name": "Thief of Shadows Sleight",
+        "description": "Steal something nobody could reach: a sword from a stone statue's hands, a key from inside a mimic, a pearl from a sleeping dragon's hoard, a crown from a portrait. Once a day, the bonus applies, and the method is your own business. Costs heavy focus and usually a scrape or two. Things that are truly bound by a curse or a divine oath cannot be stolen this way, and an object you steal from a dragon will be missed eventually; dragons count.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 426
+      }
+    }
+  }
+}

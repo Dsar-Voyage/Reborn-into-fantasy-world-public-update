@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Croquet for the Ninth-Year Plot": {
+    "id": "__generated_quest_progress__/Croquet for the Ninth-Year Plot",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Croquet for the Ninth-Year Plot",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The croquet match over the disputed allotment plot has been played to a result both claimants accept, the boundary is settled, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Croquet for the Ninth-Year Plot"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
+  }
+}

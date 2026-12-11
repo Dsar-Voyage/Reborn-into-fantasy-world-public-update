@@ -1,0 +1,24 @@
+{
+  "Treasure Fishing": {
+    "id": "Treasure Fishing",
+    "components": {
+      "Ability": {
+        "name": "Treasure Fishing",
+        "description": "Drop a weighted hook into any deep water and feel for the heavy, wrong-shaped tug: you pull up something lost, a rusted sword, a crown, a sealed letter, a sea chest that rattles. The table decides what the water gives, but it is always worth a story and often worth Gold. Costs an hour and a stout line. Once a day. Lost things have owners, living or dead, and some of them want it back very badly, possibly with an army.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1049
+      }
+    }
+  }
+}

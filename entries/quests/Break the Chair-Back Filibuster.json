@@ -1,0 +1,33 @@
+{
+  "Break the Chair-Back Filibuster": {
+    "id": "Break the Chair-Back Filibuster",
+    "components": {
+      "Quest": {
+        "name": "Break the Chair-Back Filibuster",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the speaker of the eight younger clans in the Moot Hall of Hammerdeep Hall",
+        "mainObjective": "Break the oldest clan's stalling motion on chair backs so the Moot can vote on inspecting the sealed shaft",
+        "questLocation": "Hammerdeep Hall",
+        "questStatement": "C-rank political work, offered in the benches: the eight younger clans have moved to inspect the oldest clan's deepest shaft, sealed a year ago, and Moot-speaker Orvar Firstforge has stalled them for weeks with a procedural motion on whether the Moot's seats should have backs. The motion has been open for a hundred and forty years.",
+        "questDesignBrief": "A parliamentary comedy with a sealed door behind it. The party learns Moot procedure from the slate wall and old clerks, then breaks the filibuster: draft a compromise on chair backs that every clan can vote for, such as cushions, find a precedent in the records, win over enough oldest-clan elders, or persuade Orvar himself. Each clan wants something, from a better seat to an apology over a hat. Orvar is not a villain: the oldest clan alone remembers why the black tenth seat exists, and he fears what the inspection will wake. Brawls in the Moot Hall are traditional and settle nothing; threats against a Moot-speaker end in a grudge filed by every hall.\nComplication: if the filibuster breaks, the inspection goes ahead at once, and the forge crews swear the blade on the racks hums louder each night.\nPays: the eight younger clans pay 300 Gold from their joint purse for the chair-back motion closed; Orvar offers the party a seat at the Guest Hearth for life if they fail politely.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The chair-back motion in Hammerdeep's Moot has been closed or voted on, ending the oldest clan's stall, and the Moot has voted on inspecting the sealed shaft. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "procedure",
+        "status": "hidden",
+        "objectives": {
+          "procedure": true,
+          "clans": true,
+          "motion": true,
+          "-YYxHfHn": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 76
+      }
+    }
+  }
+}

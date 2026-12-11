@@ -1,0 +1,30 @@
+{
+  "Fishmonger's Ice Box": {
+    "id": "Fishmonger's Ice Box",
+    "components": {
+      "ItemDefinition": {
+        "name": "Fishmonger's Ice Box",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A wooden box lined with tin and packed with frost crystals that stay cold for a day, with a hanging scale and a gutting knife clipped to the lid. It keeps a catch fresh from the quay to an inland market and keeps drinks cold at a festival. The crystals need recharging by an ice mage for 1 Gold. About 14 Gold. [ Port Town Marisol fish market | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "trade",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 273
+      }
+    }
+  }
+}

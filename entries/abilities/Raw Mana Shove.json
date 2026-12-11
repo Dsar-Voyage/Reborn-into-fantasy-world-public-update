@@ -1,0 +1,24 @@
+{
+  "Raw Mana Shove": {
+    "id": "Raw Mana Shove",
+    "components": {
+      "Ability": {
+        "name": "Raw Mana Shove",
+        "description": "Gather mana without shaping it and push: a wave of raw blue force rolls out from you, dealing light void damage and a stagger to everyone within five paces, friend or foe. Goblins sit down hard and slimes wobble. It needs no affinity, no chant and no circle, which makes it the favourite trick of Visitors who have not chosen an element yet. Wasteful: it costs as much mana as a real spell and does far less. Barriers absorb it, heavy things barely move, and it cannot be aimed at one person in a crowd.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Breathing Bubble": {
+    "id": "Breathing Bubble",
+    "components": {
+      "Ability": {
+        "name": "Breathing Bubble",
+        "description": "Blow a bubble of clean air over a friend's head: they breathe underwater for a scene or until something sharp pops it, with the bonus to every swim and every dive. Costs mana for each friend. The bubble wobbles and shows, a fast current tears it, and a friend who laughs inside it loses half the air.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Freshwater Crab",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1423
+      }
+    }
+  }
+}

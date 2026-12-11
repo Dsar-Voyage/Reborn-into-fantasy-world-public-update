@@ -1,0 +1,25 @@
+{
+  "milestone_level_25": {
+    "id": "milestone_level_25",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_25",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=25,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"SIGNATURE MOVE (once): the System chimes with a request it has never made before: it wants a name for the technique the character uses most. In the next scene, let a witness, a companion or the character themselves name the move they rely on, drawn from how they actually fight or work (a sword cut, a spell, a cooking trick, a bargaining line). If the player does not name it, offer one fitting, slightly overdramatic name in-fiction and let them change it. From then on the status shows it in brackets as their signature, crowds and companions shout it when it lands, and imitators begin practising it badly.\"});effects.push({type:'write-boolean',key:\"ms_level_25_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 425
+      }
+    }
+  }
+}

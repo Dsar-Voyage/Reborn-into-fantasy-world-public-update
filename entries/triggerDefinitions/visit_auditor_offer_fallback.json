@@ -1,0 +1,58 @@
+{
+  "visit_auditor_offer_fallback": {
+    "id": "visit_auditor_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_auditor_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_auditor",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Audit: Contest the Findings",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Audit: Field Inspector",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Contest the Findings"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Field Inspector"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_auditor",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Auditor of Souls: \"The Audit: Contest the Findings\" (stand against them) and \"The Audit: Field Inspector\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 500
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Glutton": {
+    "id": "Glutton",
+    "components": {
+      "Trait": {
+        "name": "Glutton",
+        "description": "🍖 Food is the point of everything and you can eat an inn out of stock. You gain +3 cooking and +10 health from a body that runs on plenty, and lose 5 etiquette, because you reached across the duke. Your food bills are a plot and monster meat is an opportunity.",
+        "traitNarrativeEffects": "The subject eats constantly, enormously and with joy. They judge a town by its stew, befriend every cook and treat a dungeon's beasts as a menu. It makes them cheerful, sturdy and expensive. Nobles are appalled; innkeepers are delighted and then worried. Chefs with a Divine Palate find them the perfect audience. The genre gives them an eating-contest arc and a monster with a terrible flavour.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": 3
+          },
+          {
+            "skill": "etiquette",
+            "modifier": -5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 10
+          }
+        ],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

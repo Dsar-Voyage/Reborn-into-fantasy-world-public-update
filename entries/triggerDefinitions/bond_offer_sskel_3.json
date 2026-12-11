@@ -1,0 +1,45 @@
+{
+  "bond_offer_sskel_3": {
+    "id": "bond_offer_sskel_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_sskel_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sskel Broadshield",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sskel: The Best Warm Seat",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Sskel: Names for the Fifth Floor"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sskel: The Best Warm Seat"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Sskel Broadshield trusts the party enough to say he has a question to ask directly, after the soup. Next time Sskel shares a scene with them, Sskel raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 526
+      }
+    }
+  }
+}

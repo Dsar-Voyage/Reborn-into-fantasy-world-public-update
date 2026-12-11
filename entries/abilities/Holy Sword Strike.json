@@ -1,0 +1,29 @@
+{
+  "Holy Sword Strike": {
+    "id": "Holy Sword Strike",
+    "components": {
+      "Ability": {
+        "name": "Holy Sword Strike",
+        "description": "Channel the Hero's blessing down the blade and cut with holy and slashing damage, the strike that cuts demons and the cursed deepest. The sword blazes white and the slash leaves a line of light in the air. Costs mana and stamina and needs a sword in hand. Against ordinary bandits it is only a good hit, and a Dark Affinity caster can smother the light for a turn.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Hero",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "amount": 15
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
+  }
+}

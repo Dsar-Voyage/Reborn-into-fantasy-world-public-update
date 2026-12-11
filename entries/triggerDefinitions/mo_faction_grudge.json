@@ -1,0 +1,40 @@
+{
+  "mo_faction_grudge": {
+    "id": "mo_faction_grudge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_faction_grudge",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Bb]anned|[Bb]lacklist|[Gg]rudge|[Oo]utrage|[Ff]urious|[Ii]nsult|[Hh]ostil|[Dd]enounc|[Ee]nem"
+          },
+          {
+            "type": "read-boolean",
+            "key": "moGrudgeHold",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "Because of something the party did, one of this world's organised groups (a guild, church, court, army, clan, house, union or league) now openly holds it against them."
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const s=String(check({type:'story'})||'');const X=[[\"Thieves' Guild\",\"Thieves'? Guild|Master of Keys\",\"pockets get picked at every market and a rival crew is paid to embarrass them in public\",\"returning what was taken, or one favour owed to the Master of Keys\"],[\"Merchant's Guild\",\"\",\"licensed shops quote them a tenth above the board and one contract they wanted is refused\",\"paying the claimed loss with interest and signing a good-conduct bond at the guildhouse\"],[\"Beast Tamer's Lodge\",\"Beast Tamer\",\"stables refuse their mounts and the Lodge's handlers stop sharing road news\",\"nursing an injured animal back to health under a tamer's eye\"],[\"Adventurer's Guild\",\"Adventurer'?s Guild|\\\\bthe Guild\\\\b|Guild (Hall|clerk|master)\",\"a suspension slip at every Hall counter: no requests above their rank until a review, and a fine\",\"a formal hearing, the fine paid at the counter, and three F-rank requests done for free\"],[\"Holy Church of the Goddess\",\"\\\\bChurch\\\\b|Cathedral|inquisit\",\"a sermon at the next service about people exactly like them, and Church healing at double the fee\",\"a week of chapel chores or an honest confession with restitution to whoever was wronged\"],[\"Royal Academy of Magic\",\"Royal Academy|\\\\bAcademy\\\\b\",\"a stern faculty letter and the library and lecture halls barred to them\",\"a public apology to the faculty, repairs paid for, and one research errand done properly\"],[\"Knight Order of Verdania\",\"Knight Order|knights of Verdania\",\"patrols stop them at every gate to check papers twice, and a fine is posted to their name\",\"reporting to a captain in person, paying the fine and giving honest testimony\"],[\"Verdanian Crown\",\"\\\\bCrown\\\\b|royal court|\\\\bthe Council\\\\b\",\"noble houses close their doors and an audience they need is quietly never granted\",\"a petition carried by a sponsoring house and one public service to the Crown\"],[\"Demon Lord's Army\",\"Demon Lord'?s Army|\\\\bthe Army\\\\b\",\"a posted form revoking their transit stamps and permits, effective at once and in triplicate\",\"an appeal filed in person on the correct form, with the processing fee\"],[\"The Visitors' Lodge\",\"Visitors'? Lodge\",\"newly arrived Visitors are warned off them and the Lodge stops sharing its advice\",\"seeing one newly arrived Visitor safely through their first week\"],[\"Court of the Deep Wood\",\"Deep Wood|Elder Queen\",\"border wardens turn them back at the treeline without a word\",\"a gift of something grown, not made, and a hearing before the elders that takes weeks\"],[\"Ironhold Clans\",\"Ironhold|Clan Moot\",\"hall doors shut, and smiths refuse their custom and their repairs\",\"naming the wrong at a grudge-stone, paying it off in work, and drinking with the wronged clan\"],[\"Alchemists' Circle\",\"\",\"potions are sold to them at double the price or not at all\",\"paying for the lost stock and fetching one rare ingredient the Circle names\"],[\"Imperial Confederacy\",\"Confederacy|\\\\bEmperor\\\\b|Imperial legion\",\"a legion officer posts their description at every border fort\",\"compensation arranged through the embassy in Aurelis, in writing\"],[\"Black Market Syndicate\",\"Syndicate|Black Market\",\"their goods go missing from back rooms and a debt they never signed begins to grow\",\"one favour for the Syndicate, no questions asked, which the player is free to refuse\"],[\"Hero's Party\",\"\",\"the Hero snubs them at a public ceremony, which the broadsheets love\",\"turning up to help in earnest at the next ceremony, luggage included\"],[\"Yuhana Innkeepers' Association\",\"Innkeepers'? Association\",\"every inn in Yuhana is suddenly, politely full\",\"a formal apology at the oldest inn and payment for the damage\"],[\"Starlight Idol Troupe\",\"Starlight|Idol Troupe\",\"the fan club gives them the cold shoulder and the front rows are closed to them\",\"an apology delivered in person and an evening's honest help backstage\"],[\"Hill Clans of Stormcrown\",\"Stormcrown|Hill Clans\",\"shepherds will not sell to them and a slow sheep drive blocks the road\",\"a day's work at the shearing and a promise kept to a clan head\"],[\"The Red Iron Houses\",\"Red Iron\",\"a formal challenge to a wrestling bout of honour, declined at a cost in face\",\"the bout fought honourably, win or lose, and a toast afterwards\"],[\"Court of the Pearl Throne\",\"Pearl Throne|Coralline\",\"harbour currents turn against any ship that carries them\",\"a gift of worked shell and an audience asked for properly\"],[\"Saltwind Captains' Union\",\"Saltwind|Captains'? Union\",\"a written grievance under the charter: their cargo is taxed a double tenth\",\"arbitration under the charter at Port Tallyhook\"],[\"Ashwalker Kin\",\"Ashwalker\",\"camps strike and move on before they arrive, and no guide will take them\",\"returning a kindness: water or news carried to a camp that needs it\"],[\"Houses of the Long Night\",\"Long Night|Crimsonroot\",\"invitations stop and a dowager sends a letter of perfect, freezing courtesy\",\"a properly worded apology delivered after dark, with an introduction\"],[\"Pepper Coast League\",\"Pepper Coast\",\"the counting houses blacklist them from every League contract\",\"buying the League's goods at list price for a season, or paying its fee\"],[\"Tuskhand Union\",\"Tuskhand\",\"carters and dockhands down tools whenever the party's goods need carrying\",\"paying fair wages owed and signing at the long timber table\"]],GR=M.gr=M.gr||{};let f=null;for(const x of X)if(new RegExp(x[1]||x[0].replace(/^The /,'').replace(/'s?/g,\"'?s?\"),'i').test(s)&&!(typeof GR[x[0]]==='number'&&T<GR[x[0]]+120)){f=x;break}if(f){GR[f[0]]=T;storage.moGrudgeHold=true;(M.h=M.h||{}).moGrudgeHold=T+36;effects.push({type:'story',instruction:'FACTION GRUDGE ('+f[0]+'): by what the story just showed, the party has made an enemy of the '+f[0].replace(/^The /,'')+'. Over the next few days, not all at once and not this turn unless it fits, it answers in proportion and in character: '+f[2]+'. Size it to the offence: a slight earns a cold shoulder, real harm the full measure. Somewhere along the way, through a clerk, a letter, a sympathetic member or a posted notice, the party hears what would mend it: '+f[3]+'. Mending is the player\\'s choice and never erases the memory of the offence; members who personally like the party may stay decent in private. Never decide the player\\'s response. Teen rated.'});log('[MO] grudge '+f[0]);skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 639
+      }
+    }
+  }
+}

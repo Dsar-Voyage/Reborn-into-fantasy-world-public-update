@@ -1,0 +1,24 @@
+{
+  "Pelt-to-Armour Job": {
+    "id": "Pelt-to-Armour Job",
+    "components": {
+      "Ability": {
+        "name": "Pelt-to-Armour Job",
+        "description": "Turn a fresh monster pelt into a leather armour vest: flesh it, salt it, stretch it, cut and stitch it to fit. It protects as well as the Guild shop's forty-Gold set against slashing and bludgeoning damage and costs you only salt and thread. Takes a full day and a large bag of salt. The pelt must be fresh and whole; a pelt hacked apart in the fight makes a patchwork that protects like a coat. A specialist leatherworker does better and faster; this is the hobbyist's version, and it smells like the forest for a month.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "crafting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 924
+      }
+    }
+  }
+}

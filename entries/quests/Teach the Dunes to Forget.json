@@ -1,0 +1,33 @@
+{
+  "Teach the Dunes to Forget": {
+    "id": "Teach the Dunes to Forget",
+    "components": {
+      "Quest": {
+        "name": "Teach the Dunes to Forget",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a fishmonger's apprentice from Marisol, on behalf of half the town's engaged couples",
+        "mainObjective": "Teach the sand spirit of the Singing Dunes to forget before it sings another secret on the wind",
+        "questLocation": "Singing Dunes",
+        "questStatement": "On windy afternoons the Singing Dunes now repeat what people shouted into them, in their own voices: proposals, apologies and a Syndicate broker's whispered meeting place. A fishmonger's apprentice whose confession is in the chorus has gathered money from couples in Marisol to make it stop.",
+        "questDesignBrief": "A gentle spirit quest with a smuggling deadline. The dunes are an ancient sand spirit that has only just learned to speak; it repeats the words said with the most feeling because they seemed important, and it is very pleased with itself. Approaches: come on a calm morning and speak quietly, which is what it answers; make it understand forgetting, through a song, a game or a lesson; ask the Saltrice turtle wardens and the salt family, who have left it gifts for generations; or give it better words to sing. Shouting at it only feeds it, and sand cannot be fought.\nComplication: the harbour watch wants the dunes to keep singing until they hear the Syndicate's next meeting, and the Syndicate has sent quiet men with boats to make sure nobody stays on the ridge long enough to listen.\nPays: the apprentice and the couples pay 35 Gold in mixed coin; the harbour watch offers 40 Gold to leave the spirit singing one more week; the Syndicate broker offers 60 to make it forget at once.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sand spirit of the Singing Dunes has stopped repeating people's words, by its own understanding, and was not harmed or bound to do so. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "dvN8JvTp",
+        "status": "hidden",
+        "objectives": {
+          "spirit": true,
+          "forget": true,
+          "quiet": true,
+          "dvN8JvTp": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 185
+      }
+    }
+  }
+}

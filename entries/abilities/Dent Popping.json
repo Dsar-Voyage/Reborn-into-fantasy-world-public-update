@@ -1,0 +1,24 @@
+{
+  "Dent Popping": {
+    "id": "Dent Popping",
+    "components": {
+      "Ability": {
+        "name": "Dent Popping",
+        "description": "Hammer the dents out of plate, helms and shields over a rounded stake: heat the steel a little, work from the inside out and planish it smooth. Armour beaten in by a club, a fall or a troll regains its full protection against bludgeoning and slashing damage. Takes half an hour per piece. Holes, cracks and torn rivets need a forge, and steel bent too many times grows brittle. The ringing can be heard three tents away, and the knight whose helmet it is will ask whether the dent really came from a hero's blow.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "armorsmithing",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1005
+      }
+    }
+  }
+}

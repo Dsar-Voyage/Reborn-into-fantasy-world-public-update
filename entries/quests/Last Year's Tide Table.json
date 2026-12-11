@@ -1,0 +1,33 @@
+{
+  "Last Year's Tide Table": {
+    "id": "Last Year's Tide Table",
+    "components": {
+      "Quest": {
+        "name": "Last Year's Tide Table",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a cove boatman on the sandbar, who cannot read",
+        "mainObjective": "Get three new Visitors off the Persistent Gull before the tide comes in",
+        "questLocation": "Wreck of the Persistent Gull",
+        "questStatement": "F-rank errand, asked by a boatman on the sandbar: the tide table on the Guild board in Hajimari Village is last year's, and it puts low water two hours later than the sea does. Three new F-rank Visitors are booked on the strength of it and will be in the Captain's Cabin filling in a Form of Contest when the water comes in.",
+        "questDesignBrief": "A race against water on the gentlest dungeon in the Kingdom. The party can warn the newcomers on the bar, board after them and hurry them through the polite ghost crew, talk the captain into pausing a Form, shepherd everyone up to the Crow's Nest to sit out twelve hours, or find the true tide table in the strongbox. The ghosts are F rank and courteous, the bosun asks everyone's business, and fighting in the cabin only uses up the window.\nComplication: the newcomers refuse to leave halfway through a Form, the captain will not stop one once begun, and the Guild clerk would rather nobody knew whose folder held last year's table.\nPays: the Guild clerk pays 15 Gold to keep the folder quiet, the newcomers 5 Gold between them, and the boatman rows the party free for the season.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The three new Visitors are off the Persistent Gull or safe in the Crow's Nest before the tide, nobody has drowned, a correct tide table is on the Hajimari board, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "warn",
+        "status": "hidden",
+        "objectives": {
+          "warn": true,
+          "tide": true,
+          "4scEC4lb": true,
+          "yGRkvXra": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      }
+    }
+  }
+}

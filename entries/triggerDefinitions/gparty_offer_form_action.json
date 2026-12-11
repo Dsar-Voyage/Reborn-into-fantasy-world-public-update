@@ -1,0 +1,40 @@
+{
+  "gparty_offer_form_action": {
+    "id": "gparty_offer_form_action",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_offer_form_action",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Rr]egister|[Ff]ound|[Ss]tart)\\w* (an? |my |our )?(own |new )?(\\w+ )?[Pp]arty|[Ff]orm P-?1"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Signatures and a Name",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Signatures and a Name"
+          },
+          {
+            "type": "story",
+            "instruction": "REGISTERING A PARTY (once): the player wants to register a Guild party. Someone who knows (a clerk, a veteran, a cheerful rival) explains it in a sentence or two: Form P-1 from any Guild Hall desk, a name the clerk will accept, an emblem in one line, an address with a roof, three members who sign, and 1 Gold to file it. Then let the player get on with it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 562
+      }
+    }
+  }
+}

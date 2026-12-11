@@ -1,0 +1,44 @@
+{
+  "visit_sorry_dungeon": {
+    "id": "visit_sorry_dungeon",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Dungeon Who Is Very Sorry",
+        "targetTurns": 3,
+        "beats": "A small, stooped figure in a borrowed miner's coat finds the player and bows very low: the Dungeon Who Is Very Sorry, a dungeon core that woke up as a person. Its skin is grey stone veined with moss, its eyes glow like lantern crystals, and pebbles fall from its sleeves when it is nervous, which is always. It apologises before it says anything else: for the traps, for the monsters, for every adventurer who went into it and did not come out, and for the smell. It explains that its body is still deep under Deepforge Mine and keeps growing monsters whether it wants to or not, and that it has heard the player is someone people listen to. It asks for help, offers a gem from its own walls as payment in advance, and shuffles away apologising to a door. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Very Sorry: The Sealed Gallery"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Very Sorry: Papers for a Person"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_sorry_dungeon",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Dungeon Who Is Very Sorry: \"Very Sorry: The Sealed Gallery\" (stand against them) and \"Very Sorry: Papers for a Person\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hold the Codbank Against the Serpent": {
+    "id": "__generated_quest_progress__/Hold the Codbank Against the Serpent",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hold the Codbank Against the Serpent",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The sea serpent has been killed or driven off the Codbank, the fleet anchorage is safe, the fleet did not harm the kraken or its young, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hold the Codbank Against the Serpent"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 208
+      }
+    }
+  }
+}

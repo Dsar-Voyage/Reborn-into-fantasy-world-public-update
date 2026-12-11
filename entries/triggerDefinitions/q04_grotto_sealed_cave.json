@@ -1,0 +1,49 @@
+{
+  "q04_grotto_sealed_cave": {
+    "id": "q04_grotto_sealed_cave",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_grotto_sealed_cave",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Smugglers' Grotto"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Lucky Claw"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Sealed Cave Behind the Bilge",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party gambling, drinking or spending time in The Lucky Claw or The Bilge at Smugglers' Grotto, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Sealed Cave Behind the Bilge"
+          },
+          {
+            "type": "story",
+            "instruction": "SMUGGLERS' GROTTO (once): at The Lucky Claw, Perrin Dace deals the party a hand with perfect manners, and the cards spell nothing, but the payout slip under the last one says 'behind the Bilge, two, ten nights, 150'. Perrin does not look at them again. The party may decline by simply cashing the slip at the bar for a copper."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 189
+      }
+    }
+  }
+}

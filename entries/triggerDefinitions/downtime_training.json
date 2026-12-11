@@ -1,0 +1,25 @@
+{
+  "downtime_training": {
+    "id": "downtime_training",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_training",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]rain\\b|[Tt]raining|[Pp]racti[cs]e|[Ss]par\\b|[Ss]parring|[Dd]rills?\\b|[Mm]editat|[Ee]xercis"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_training',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, training: give practice a short montage with one specific detail of the method (a hundred cuts at a post, a spell repeated until the mana headache, footwork in a chalk circle, a sparring partner's annoying advice). Progress is real but small: training raises a skill a little over days of effort, never a level in an afternoon, and the System may chime for a skill improving. A sparring partner or watching companion reacts in character and the scene can turn into a rivalry, a lesson or a moment of trust. Overtraining costs stamina. If a teacher is involved, they charge for lessons (a few Gold a day) or ask a favour instead.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 440
+      }
+    }
+  }
+}

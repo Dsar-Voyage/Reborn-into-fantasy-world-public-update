@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Mungo: A Poem About Friendship": {
+    "id": "__generated_quest_progress__/Mungo: A Poem About Friendship",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Mungo: A Poem About Friendship",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Mungo has read the party his ballad in full and made his promise of friendship, and the party has answered it. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Mungo: A Poem About Friendship"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 459
+      }
+    }
+  }
+}

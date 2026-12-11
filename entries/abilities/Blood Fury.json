@@ -1,0 +1,24 @@
+{
+  "Blood Fury": {
+    "id": "Blood Fury",
+    "components": {
+      "Ability": {
+        "name": "Blood Fury",
+        "description": "The lower your health, the harder you hit: this attack gains the bonus plus more for every wound you carry, dealing slashing or bludgeoning damage. Blood from your own cuts seems to steam off the weapon. Costs stamina. At full health it is an ordinary swing, and a healer who tops you up removes the edge; an enemy who keeps you at range starves it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Berserker",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  }
+}

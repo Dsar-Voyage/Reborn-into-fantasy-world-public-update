@@ -1,0 +1,33 @@
+{
+  "A Sauce Worth No Apology": {
+    "id": "A Sauce Worth No Apology",
+    "components": {
+      "Quest": {
+        "name": "A Sauce Worth No Apology",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Kobayashi Isamu, at his eel-over-rice stall on the Floating Market",
+        "mainObjective": "Help Kobayashi Isamu make an eel sauce he no longer has to apologise for, before the Eel Festival",
+        "questLocation": "Reedwater",
+        "questStatement": "Asked at the eel-over-rice stall: Kobayashi Isamu has apologised for his sauce on a painted sign for years and would like, just once, to take the sign down. He believes the sauce of his old world needs three things the delta does not sell. The midsummer Eel Festival is in ten days and the whole town will queue.",
+        "questDesignBrief": "An F-rank slow-life cooking quest across the delta. The party can hunt substitutes: Saltrice rice brewed into a sweet cooking wine, reed syrup tapped in the Mistwillow Islands, smoked eel bones from Smokehouse Row, a dark salt from Saltpiling, or a fermented bean paste a lizardfolk grandmother keeps in a jar and denies having. Each ingredient is a small errand with its own small trouble, and each tasting is judged by Visitors in respectful silence and by lizardfolk who are deeply correct about it. Cooking skill, a Visitor's memory of the taste, or a Unique Skill for flavour all help. No blade is needed.\nComplication: Kobayashi answers every compliment with a correction, and the sauce he remembers was his grandmother's, which no recipe will quite reach.\nPays: Kobayashi pays 15 Gold and a free bowl every day for a season, and the queue pays in gossip.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Kobayashi Isamu has a new eel sauce he is willing to serve without apology, his apology sign has come down, and he has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "taste",
+        "status": "hidden",
+        "objectives": {
+          "taste": true,
+          "cook": true,
+          "sign": true,
+          "TEZ6Bs0t": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 243
+      }
+    }
+  }
+}

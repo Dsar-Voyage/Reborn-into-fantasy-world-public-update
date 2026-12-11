@@ -1,0 +1,24 @@
+{
+  "Mimic Before It Bites": {
+    "id": "Mimic Before It Bites",
+    "components": {
+      "Ability": {
+        "name": "Mimic Before It Bites",
+        "description": "Spot a mimic chest, door or bed before it bites by the tells: sweating hinges, a lock that breathes, a wardrobe with suspiciously good posture. Warn the party and nobody loses a hand to a treasure that wanted them. Costs a turn of looking. Clever mimics still fool you sometimes, especially old ones in the First Dungeon's lower floors that have learned to stop sweating. Knowing it is a mimic does not make it go away, and it will be offended you noticed.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 815
+      }
+    }
+  }
+}

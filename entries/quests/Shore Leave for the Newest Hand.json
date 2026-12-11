@@ -1,0 +1,33 @@
+{
+  "Shore Leave for the Newest Hand": {
+    "id": "Shore Leave for the Newest Hand",
+    "components": {
+      "Quest": {
+        "name": "Shore Leave for the Newest Hand",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the ghost bosun of the Persistent Gull, by the ship's articles",
+        "mainObjective": "Stand a full watch aboard the Persistent Gull and get the ghost captain's discharge in triplicate before the tide returns",
+        "questLocation": "Wreck of the Persistent Gull",
+        "questStatement": "F-rank dungeon work under sixty-year-old articles. The bosun wrote the player's name in the ship's book, and by the dungeon's rules crew do not leave the Gull without the captain's signed discharge. A discharge is earned by standing one full watch: an hour's lookout, a gun drill and a turn at the pumps.",
+        "questDesignBrief": "A beginner dungeon run as a ship's routine. Lookout is an hour in the Crow's Nest, the dungeon's safe room, watching the bar for something the lookout will not name. Gun drill on the Gun Deck is loading nothing correctly to the ghost gunners' satisfaction, and one cannon wants to fire. The pumps are in the Flooded Hold, waist-deep, among crabs and sea slimes (F). The captain signs discharges only on the back of a Form of Contest, in triplicate, and fights anyone who touches his papers (E).\nComplication: Mags Blacktip is after the captain's desk and Dagny Sparkjaw wants a cannon off the deck; either one angers the crew, and any villager still crew when the tide comes spends twelve hours in the Crow's Nest, the player with them.\nPays: a discharge pays sixty years of back wages in old coin worth about 12 Gold, plus a brass button from the bosun; the Guild pays 2 Gold per F core and half a Gold per jar of slime jelly.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The ghost captain of the Persistent Gull has signed the player's discharge after a full watch, and the player and the Hajimari villagers who came aboard are off the wreck and on the sand before the tide covers it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "articles",
+        "status": "hidden",
+        "objectives": {
+          "articles": true,
+          "discharge": true,
+          "ashore": true,
+          "y1TWXM_4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 385
+      }
+    }
+  }
+}

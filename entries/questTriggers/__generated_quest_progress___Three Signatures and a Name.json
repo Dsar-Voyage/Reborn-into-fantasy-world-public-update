@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Signatures and a Name": {
+    "id": "__generated_quest_progress__/Three Signatures and a Name",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Signatures and a Name",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's new party has been registered at a Guild Hall desk: a name the clerk accepted, at least three members signed on Form P-1, the fee paid and the names read at the Status Crystal. Planning, a half-filled sheet or a refused name does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Signatures and a Name"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 474
+      }
+    }
+  }
+}

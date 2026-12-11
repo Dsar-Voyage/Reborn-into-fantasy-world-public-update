@@ -1,0 +1,49 @@
+{
+  "q05_reedwater_eels": {
+    "id": "q05_reedwater_eels",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_reedwater_eels",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Reedwater"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Smokehouse Row"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Eels Bought by Night on Smokehouse Row",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Smokehouse Row, buying eel, or asking the smokers and divers about the eel run or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Eels Bought by Night on Smokehouse Row"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Merchant's Guild factor, passing along Smokehouse Row with a ledger under her arm, stops the party under the alder smoke and shows them two tallies that do not match: eels caught and eels smoked. Boats from the Lantern Cape sell here by night and never stop at the Ferry Steps. She pays 45 Gold, E rank, to know where the eels come from. A smoker in a leather apron pretends not to hear. The player may refuse; she goes back to counting."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 231
+      }
+    }
+  }
+}

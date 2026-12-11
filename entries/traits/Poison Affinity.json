@@ -1,0 +1,44 @@
+{
+  "Poison Affinity": {
+    "id": "Poison Affinity",
+    "components": {
+      "Trait": {
+        "name": "Poison Affinity",
+        "description": "☠️ Toxins obey you: clouds that sicken, darts that numb, a body that shrugs off venom. You gain +5 spellcasting, +10 mana, resistance to poison and the spells Venom Cloud and Toxin Dart; you are vulnerable to holy. Poison is slow and indiscriminate, the undead and constructs ignore it, holy purification burns it out of you, and nobody shares a cup with a poison mage.",
+        "traitNarrativeEffects": "Poison casters are feared out of proportion to their power: their clouds sicken friend and foe alike, their darts work over minutes, and anything without blood ignores them. Holy magic purges them painfully. Alchemists love the partnership, assassins want the recipe and every noble host watches their wine. The subject can eat the mushrooms everyone else avoids. Antidotes are a courtesy they carry for allies who stand downwind.",
+        "skills": [
+          {
+            "skill": "spellcasting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Venom Cloud",
+          "Toxin Dart"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy"
+        ],
+        "resistances": [
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 110
+      }
+    }
+  }
+}

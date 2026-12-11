@@ -1,0 +1,30 @@
+{
+  "undying_holy_mark": {
+    "id": "undying_holy_mark",
+    "components": {
+      "TriggerDefinition": {
+        "name": "undying_holy_mark",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Undying"
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\b(?:[Hh]oly|[Ss]acred|[Rr]adiant|[Pp]urif|[Ss]mit|[Cc]onsecrat|[Dd]ivine light|[Ss]anctif)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N='Undying',T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},H=check({type:'player-resource',resource:'health'})||{},S=storage.cheat=storage.cheat||{},X=S.undyHoly=S.undyHoly||{};Object.keys(TR).forEach(c=>{if((TR[c]||[]).indexOf(N)>=0&&(H[c]||0)<=0){X[c]=T;log('[UNDY] holy kill '+c+' @'+T);}});skip=true;"
+      },
+      "Template": {},
+      "Order": {
+        "order": 631
+      }
+    }
+  }
+}

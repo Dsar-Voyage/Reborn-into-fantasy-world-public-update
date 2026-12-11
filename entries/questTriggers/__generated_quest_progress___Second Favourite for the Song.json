@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Second Favourite for the Song": {
+    "id": "__generated_quest_progress__/Second Favourite for the Song",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Second Favourite for the Song",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The choosing song has been sung at the full moon and a Monarch chosen, with the player knowing what their house arranged and having acted on it by their own choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Second Favourite for the Song"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 423
+      }
+    }
+  }
+}

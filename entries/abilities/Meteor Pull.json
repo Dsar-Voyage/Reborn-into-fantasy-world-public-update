@@ -1,0 +1,24 @@
+{
+  "Meteor Pull": {
+    "id": "Meteor Pull",
+    "components": {
+      "Ability": {
+        "name": "Meteor Pull",
+        "description": "Reach into the sky and pull down a falling stone from far above, steering it onto a battlefield. It strikes with earth and gravity damage across a wide circle and leaves a crater the locals fence off and charge two Gold to see. Once a day, and the casting takes a full turn of concentration while the stone screams down. It cannot be aimed indoors or underground. Bards across the Kingdom start calling you the Star-Caller within a week, and the Royal Academy writes asking for samples.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 617
+      }
+    }
+  }
+}

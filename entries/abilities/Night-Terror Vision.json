@@ -1,0 +1,24 @@
+{
+  "Night-Terror Vision": {
+    "id": "Night-Terror Vision",
+    "components": {
+      "Ability": {
+        "name": "Night-Terror Vision",
+        "description": "Look into a foe's eyes and show them their worst fear for a turn: a spider the size of a cart, their father's disappointed face, a Hero with a holy sword. They take mind damage and may turn and flee. Costs mana and needs eye contact. Brave foes, mindless foes and the undead resist, and a foe who has faced their fear before is barely shaken. It is cruel to use on ordinary people, and the Holy Church will treat it as such.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 662
+      }
+    }
+  }
+}

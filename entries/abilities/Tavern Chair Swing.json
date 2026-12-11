@@ -1,0 +1,24 @@
+{
+  "Tavern Chair Swing": {
+    "id": "Tavern Chair Swing",
+    "components": {
+      "Ability": {
+        "name": "Tavern Chair Swing",
+        "description": "Grab the nearest chair, stool or bench and swing it with feeling: bludgeoning damage, a shower of splinters, and the furniture is firewood afterwards. The fight is usually yours. Costs light stamina and the furniture; the innkeeper adds it to your bill at 3 Gold a chair, 8 for a bench, and nobody pays more than they hold, so expect to wash dishes. A chair breaks after one good hit, armoured foes barely notice it, and there are no chairs in a dungeon corridor.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 356
+      }
+    }
+  }
+}

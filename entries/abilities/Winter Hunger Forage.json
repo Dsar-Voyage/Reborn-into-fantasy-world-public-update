@@ -1,0 +1,24 @@
+{
+  "Winter Hunger Forage": {
+    "id": "Winter Hunger Forage",
+    "components": {
+      "Ability": {
+        "name": "Winter Hunger Forage",
+        "description": "Find food in winter or in a wasteland where nothing seems to grow: roots under snow, frozen berries, bark that can be boiled, a rabbit run in the drifts. Feeds two people, barely, and keeps hunger from turning into weakness. Costs a full day of foraging in the cold, and the bonus applies to the hunt. Three or more mouths go hungry, true deserts and the Obsidian Fields offer almost nothing, and the food is never good.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 446
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Face in the Obsidian Slab": {
+    "id": "__generated_quest_progress__/The Face in the Obsidian Slab",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Face in the Obsidian Slab",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The face slab is out of the Syndicate buyer's hands, and the party has learned what the face wants. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Face in the Obsidian Slab"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 286
+      }
+    }
+  }
+}

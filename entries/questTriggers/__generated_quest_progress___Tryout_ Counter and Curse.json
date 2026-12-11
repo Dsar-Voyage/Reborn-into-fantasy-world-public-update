@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: Counter and Curse": {
+    "id": "__generated_quest_progress__/Tryout: Counter and Curse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: Counter and Curse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate won one argument with the cat, fetched a made-to-order ingredient and helped lift a customer's curse, and Sock and Bettany signed Form P-2, paw and pen, and gave them the emblem. Being allowed to keep talking does not count as winning."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: Counter and Curse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 482
+      }
+    }
+  }
+}

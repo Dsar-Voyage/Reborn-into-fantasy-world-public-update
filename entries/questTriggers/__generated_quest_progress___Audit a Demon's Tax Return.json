@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Audit a Demon's Tax Return": {
+    "id": "__generated_quest_progress__/Audit a Demon's Tax Return",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Audit a Demon's Tax Return",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The retired Demon General's tax return has been audited, the audit filed and accepted at the Writ Office, and his retainers' pensions settled by its result. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Audit a Demon's Tax Return"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 323
+      }
+    }
+  }
+}

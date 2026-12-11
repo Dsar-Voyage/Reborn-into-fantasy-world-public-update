@@ -1,0 +1,24 @@
+{
+  "Gem Seam Strike": {
+    "id": "Gem Seam Strike",
+    "components": {
+      "Ability": {
+        "name": "Gem Seam Strike",
+        "description": "Find the hairline seam where the gems hide, set a chisel just so, and split it cleanly: sapphires, garnets and the odd fat ruby fall into your palm unbroken. Grants the bonus to the strike and keeps the stones whole, worth tens to hundreds of Gold to a jeweller. Costs an hour and a good chisel. Once a day. A careless strike shatters the lot, and gems in a claimed mine belong to the Clan that owns it, who count very carefully.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mining",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1056
+      }
+    }
+  }
+}

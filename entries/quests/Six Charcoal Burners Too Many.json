@@ -1,0 +1,33 @@
+{
+  "Six Charcoal Burners Too Many": {
+    "id": "Six Charcoal Burners Too Many",
+    "components": {
+      "Quest": {
+        "name": "Six Charcoal Burners Too Many",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the mayor of Marchford, from a corner table of the Two-Menu Tavern",
+        "mainObjective": "Smuggle six deserters with the fort's real patrol log to the Knight Order's inspector",
+        "questLocation": "Marchford",
+        "questStatement": "D-rank job that does not exist, offered by the mayor with a pipe and no witnesses: six charcoal burners in the yard above town are very good with spears, and must reach the Knight Order's inspector on the Hajimari road, three days east across open downs, past the fort commander's riders. Marchford remembers no patrol.",
+        "questDesignBrief": "An escort across open country with the hunters already in town. Two of the commander's men in plain clothes are buying rounds in the Two-Menu Tavern. The six can go as goatherds or charcoal carters, by night marches, by the river with the ferryman's help, or behind a change of flags. The party can also out-forget the commander's men, feed them a false trail, or reach the inspector first and bring the Order to the six. The riders are soldiers following orders, and killing them turns the six's evidence into a murder trial.\nComplication: the commander's men already suspect the Charcoal Yard, and one deserter wants to go back to Fort Greywatch for a friend who also refused the money.\nPays: the town pays 90 Gold in both mints, weighed by the moneychanger, and every family's silence about the party in return.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The six deserters have reached the Knight Order's inspector alive with their copy of the patrol log, and Marchford has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "yard",
+        "status": "hidden",
+        "objectives": {
+          "yard": true,
+          "C4VhX-eu": true,
+          "WlzzezVg": true,
+          "TDn1ByC3": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

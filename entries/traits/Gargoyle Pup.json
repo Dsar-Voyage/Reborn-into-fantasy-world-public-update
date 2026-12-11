@@ -1,0 +1,64 @@
+{
+  "Gargoyle Pup": {
+    "id": "Gargoyle Pup",
+    "components": {
+      "Trait": {
+        "name": "Gargoyle Pup",
+        "description": "🗿 A dog-sized gargoyle carved for a cathedral gutter, with stone wings too small to fly, a stubby tail and a soul that woke up inside the carving. Gargoyles watch rooftops for the Holy Church, and you would rather watch the pigeons. You gain +2 vitality, +1 willpower, +30 health, +10 perception and +5 to intimidation and athletics, you are immune to poison and resist slashing and piercing, and you learn Gargoyle Perch. You are vulnerable to bludgeoning and sonic: a hammer cracks you and a wrong bell note sets you howling.",
+        "traitNarrativeEffects": "A gargoyle pup sees well by night, stiffens a little at dawn and sulks in the rain, which runs off its back in streams. Stone shrugs off knives and arrows and a hammer is a real threat; potions do nothing, and chips are mended by a mason or an earth mage. Thieves and pigeons both learn its roof quickly, one with dread and one with affection. The Holy Church may want to know which cathedral it was carved for, and a bell tuned to some other church makes it sit, stare and whine. It is heavy, so floors creak, small boats sink and every chair is a risk. Scenes should give them the roof and the night: the watcher no burglar notices, the stone puppy that refuses to let a stranger cross. Portrait: a crouching gargoyle the size of a large dog carved from grey or weathered sandstone, a broad snouted face with small horns and pointed ears, short stone bat wings folded on the back, a stubby tail, clawed stone feet, moss in the cracks; stone is its only body, never flesh, fur or clothing.",
+        "skills": [
+          {
+            "skill": "perception",
+            "modifier": 10
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Gargoyle Perch"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "bludgeoning",
+          "sonic"
+        ],
+        "resistances": [
+          "slashing",
+          "piercing"
+        ],
+        "immunities": [
+          "poison"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1396
+      }
+    }
+  }
+}

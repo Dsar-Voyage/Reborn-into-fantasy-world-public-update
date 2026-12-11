@@ -1,0 +1,24 @@
+{
+  "Blessing": {
+    "id": "Blessing",
+    "components": {
+      "Ability": {
+        "name": "Blessing",
+        "description": "Bless one ally with the Goddess's favour for a few turns: their next checks gain the bonus and holy light clings to their weapon, adding holy damage. A soft halo settles over their head and fades. Costs mana. The Goddess does not bless the willingly cursed or the undead, and a Dark Affinity caster can shadow bind the light away.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Priest",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

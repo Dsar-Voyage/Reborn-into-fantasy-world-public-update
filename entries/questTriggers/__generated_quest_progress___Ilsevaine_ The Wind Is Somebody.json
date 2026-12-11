@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ilsevaine: The Wind Is Somebody": {
+    "id": "__generated_quest_progress__/Ilsevaine: The Wind Is Somebody",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ilsevaine: The Wind Is Somebody",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Ilse has told the party the truth about the wind, the wind has made its own choice about what it will be, and that choice has been carried out or honoured. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ilsevaine: The Wind Is Somebody"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 434
+      }
+    }
+  }
+}

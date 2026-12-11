@@ -1,0 +1,49 @@
+{
+  "q01_foundry_soy_sauce": {
+    "id": "q01_foundry_soy_sauce",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_foundry_soy_sauce",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Arcanum Foundry"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Refectory"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Soy Sauce State Secret",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Foundry's refectory, eating at fixed hours, talking with the cooks, or asking what is new at the Foundry?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Soy Sauce State Secret"
+          },
+          {
+            "type": "story",
+            "instruction": "A WHISPER AT THE HATCH (once): a cook in a white apron slides the party a bowl of barley porridge and, under it, a folded note from the Visitors' Lodge. Last month's summoning brought a crate of soy sauce, she murmurs, and it is locked in the Prefect's office as a state secret. The Lodge will pay 250 Gold for one bottle; she would like one too. The party may pretend they never saw the note."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
+  }
+}

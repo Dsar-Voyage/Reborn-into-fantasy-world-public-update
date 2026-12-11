@@ -1,0 +1,24 @@
+{
+  "Ghost of the Capital": {
+    "id": "Ghost of the Capital",
+    "components": {
+      "Ability": {
+        "name": "Ghost of the Capital",
+        "description": "Capstone. For a full day, nobody in a town of any size can see you unless you speak to them first: walk the palace corridors, the Guild hall and the bakery as an unseen guest. Once a season. The city spreads ghost stories about you, the Church holds a service to calm the haunting, and bakers leave out a bun for you. Costs nothing until the day ends, then all your stamina. Cats and very small children still see you, and wave.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 415
+      }
+    }
+  }
+}

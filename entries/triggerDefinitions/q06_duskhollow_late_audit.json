@@ -1,0 +1,44 @@
+{
+  "q06_duskhollow_late_audit": {
+    "id": "q06_duskhollow_late_audit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_duskhollow_late_audit",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Duskhollow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Late-Return Audit",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying in Duskhollow, taking lodgings, trying to leave the city or asking why the gates are shut?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Late-Return Audit"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the gate or on the Rootstair, Seshrael Vantorn, chief librarian of the Undervault Library, adjusts a party member's shoulders, measures their stance with a ruler and goes through their luggage. Finding nothing, she tells them precisely what she is looking for, that she pays 700 Gold less fines for its return, B-rank, and the exact minute of their appointment at the Library. A pause before answering costs a copper. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 270
+      }
+    }
+  }
+}

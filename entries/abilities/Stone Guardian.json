@@ -1,0 +1,24 @@
+{
+  "Stone Guardian": {
+    "id": "Stone Guardian",
+    "components": {
+      "Ability": {
+        "name": "Stone Guardian",
+        "description": "Build a man-sized stone golem that fights beside you: a body of shaped granite, a crystal core, rune channels down each arm and a single glowing eye. It strikes with stone fists for bludgeoning damage, blocks doors and takes hits meant for the party. Takes a week of work and about a hundred Gold of crystal and stone. It moves like a slow, angry wall, cannot swim or climb, and lightning or a strike to the core can drop it. Golems are immune to poison and mind spells, so they are perfect against a mind mage and useless at a party.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1033
+      }
+    }
+  }
+}

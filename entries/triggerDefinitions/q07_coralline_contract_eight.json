@@ -1,0 +1,49 @@
+{
+  "q07_coralline_contract_eight": {
+    "id": "q07_coralline_contract_eight",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_coralline_contract_eight",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Coralline"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bubble Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Void Contract Number Eight",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Coralline, at the Bubble Gate or about the city, or asking the merfolk for news or work for land visitors?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Void Contract Number Eight"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): inside the Bubble Gate a merfolk lawyer in a long black fin-robe, a waterproof scroll case under one arm and a look of three sleepless nights, asks whether the party is land-born and literate. The Court's legal department needs help with a matter of contract, the princess's eighth, and it pays 120 Gold. Somewhere behind him a young merfolk woman is reciting Form Seven under her breath. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 291
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q04_tallyhook_hull": {
+    "id": "q04_tallyhook_hull",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_tallyhook_hull",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Tallyhook"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grievance Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Hull Entered in Another Hand",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Port Tallyhook, visiting the Grievance Hall, talking to Union captains or asking about the ship-sinkings, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Hull Entered in Another Hand"
+          },
+          {
+            "type": "story",
+            "instruction": "PORT TALLYHOOK (once): a bosun fetches the party up the hill to the Grievance Hall, where the Elected Admiral in her long blue coat closes the doors, which nobody has seen her do. Someone is sinking ships under her pennant, the Knight Order is coming, and Marisol has offered the Union recognition if she hands them over. 250 Gold, C rank. She cannot trust her own captains with it. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 181
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_fleet_papers": {
+    "id": "q02_fleet_papers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_fleet_papers",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Lashed Fleet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Captain's Raft"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Find the Fleet's Commissioning Papers",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Captain's Raft in the Lashed Fleet, petitioning the council, asking for work or asking about the legion's ruling, rather than just crossing the plank bridges?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Find the Fleet's Commissioning Papers"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the council is mid-shout when the party arrives; a captain notices strangers, rings the ship's bell and calls a vote on whether to hire them. Oars go up. The legion means to board the whole fleet at the next new moon, and the council pays 100 Gold, from the rope tithe, to anyone with a better answer than cutting the fleet in half. The hulk beneath the raft groans at the shouting. The party may refuse; the council will vote on that too."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
+  }
+}

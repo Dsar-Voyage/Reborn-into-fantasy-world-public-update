@@ -1,0 +1,60 @@
+{
+  "Greyblade Hamlet": {
+    "id": "Greyblade Hamlet",
+    "components": {
+      "Location": {
+        "name": "Greyblade Hamlet",
+        "basicInfo": "Greyblade Hamlet is a village of thatched cottages, hedged lanes and turnip allotments in the north of the Goldenfield Plains, where the wheat begins to rise toward the Yuhana foothills, and it is where adventurers go to retire. Haverly is a day east-south-east by the grain factor's farm cart, 2 Gold a seat and free to pensioners, who ride it to collect their money and complain about the price of everything. Menmura is under two days' walk south-west down the hedged lane, Windmill Hill a little more than a day's walk west, and Moonfall Ryokan under two days' walk north-east into the foothills, where residents go to soak old wounds. About sixty retired adventurers live here, from F-rank veterans with bad knees to two former S ranks who share a hedge and a grudge, along with their spouses, a few grown children who visit and a great many dogs.\n\nA chairwoman elected by the residents' committee runs it, a former C-rank archer with a minotaur-horn gavel who keeps order through standing orders nobody has read. Adventurer's Guild pensions come with a clerk who visits on the first of each month with a strongbox and two guards, sets up at the tavern and leaves with a headache. A pension runs 5 to 40 Gold a month by rank and years of service. The hamlet has a tavern with rooms at 3 Gold with dinner, a smithy that sharpens any blade for 1 Gold, a healer who treats bad backs for 2, a chapel full of trophies, a croquet lawn used for settling disputes, and an oak hung with the Guild cards of the dead.\n\nIt is famous as the safest village in the Kingdom and the least restful. Every goblin, wolf or tusk boar wandering within sight of the hedges is fought over by a dozen pensioners at once with spells, longbows, walking sticks and loud advice, and the local goblin band now gives the hamlet a wide berth, except one young goblin the committee has adopted as a mascot and feeds on rest days. The people you meet are retired swordsmen pruning roses with their old blades, ex-mages heating teapots with fire spells, a dwarf smith who keeps everyone's weapons sharp just in case, a healer with opinions, the chairwoman, the pension clerk on the first of the month, and young adventurers who come to ask for training and leave with three hours of stories. The most famous resident is one of the two S ranks: a white-haired swordswoman who once held a pass alone for a day, and who now walks to the tavern every evening with her old sword in a cane. Play here is learning from old masters, settling feuds by croquet, carrying pension money safely, protecting people who insist they need no protecting, and hearing the same story corrected by four people.",
+        "hiddenInfo": "Happening now: a raven that would not leave until it was read has brought the famous swordswoman a sealed letter in an old military hand: a formal challenge from the former Demon Lord's Army general whose invasion she stopped at the pass forty years ago. Retired too, his healer giving him a year, he wants their unfinished duel at the Memorial Oak at the next full moon, with seconds. He has two grandsons, both B rank, travelling with him. The hamlet is keeping a secret from the world: she is going blind, her memory slips in the afternoon, and her neighbour across the hedge, the other S rank, forty years insisting he could beat her, has quietly begun sleeping in his chair by the window with his staff across his knees.\n\nStructurally, the general is not coming to kill her. His letter is in the courtly style of the old Army, where a challenge to a final duel is also the only respectable way for an enemy to ask for a meeting; he wants to apologise for the pass, where his own soldiers died because he lied to them about the odds, and he cannot say so in writing. Nobody in the hamlet reads old Army script well enough to see the second meaning. Second secret: the hedge between the two S ranks was planted by her, to give him a reason to come round and argue every day after his wife died.\n\nIn play: read the general's letter properly before the full moon; train for, prevent or referee a duel between two people with a combined age over one hundred and fifty; keep the general's grandsons and the hamlet's sixty pensioners from starting a war over a misunderstanding.",
+        "x": -1,
+        "y": 36,
+        "radius": 5,
+        "region": "Goldenfield Plains",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 50
+        },
+        "visualTags": [
+          "thatched cottages and turnip plots",
+          "Guild cards hanging from an oak",
+          "pensioners with old swords",
+          "croquet lawn with scorch marks",
+          "chapel walls of monster trophies"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/475cc7ef-6adf-4e1d-a4fe-994fecb7244f.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Turnip Allotments": true,
+          "The Last Round Tavern": true,
+          "Trophy Wall Chapel": true,
+          "Duelling Croquet Lawn": true,
+          "Healer's Porch": true,
+          "Memorial Oak": true,
+          "Weapon Rack Smithy": true
+        }
+      },
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

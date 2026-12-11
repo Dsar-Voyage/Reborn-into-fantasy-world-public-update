@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tallied Sheep, Sealed Orders": {
+    "id": "__generated_quest_progress__/Tallied Sheep, Sealed Orders",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tallied Sheep, Sealed Orders",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has either completed the Cairnmoot census so the sealed order could lawfully be opened, or deliberately left it unfinished, and has faced the Moot of Stormcrown's convenor with the result. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tallied Sheep, Sealed Orders"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 388
+      }
+    }
+  }
+}

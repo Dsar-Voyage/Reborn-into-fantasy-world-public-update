@@ -1,0 +1,24 @@
+{
+  "Mana Thread Seal": {
+    "id": "Mana Thread Seal",
+    "components": {
+      "Ability": {
+        "name": "Mana Thread Seal",
+        "description": "Spin your mana into fine threads and weave them across a foe's casting like a net over a well: their next spells snag and fail for two turns, and the blocked spell backlashes on them as light void damage. Mages hate it; the Royal Academy teaches it only to fourth-years. Costs a large slice of mana and both hands for a turn. Fails against a caster with far greater mana, who snaps the threads with a shrug, and does nothing to monsters that use breath or claws instead of spells.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 483
+      }
+    }
+  }
+}

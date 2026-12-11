@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Day Off for the Town Crier": {
+    "id": "__generated_quest_progress__/A Day Off for the Town Crier",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Day Off for the Town Crier",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The town crier of Starterbrook has had one full day off his [Tutorial Voice], from dawn to dusk, by a means that worked, and the mayor has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Day Off for the Town Crier"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
+  }
+}

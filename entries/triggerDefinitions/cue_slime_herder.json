@@ -1,0 +1,30 @@
+{
+  "cue_slime_herder": {
+    "id": "cue_slime_herder",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_slime_herder",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Slime Herder"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]lime|[Jj]elly|[Hh]erd|[Tt]ame|[Ff]eed|[Gg]oo|[Bb]ucket|[Ww]obbl)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_slime_herder',T='Slime Herder',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Slime Herder: around slimes the character reads their moods by colour and wobble: hungry, sleepy, frightened, or merging into something bigger. Extra result: they can calm, lure or herd ordinary slimes without a fight, collect a jar of Slime Jelly (about half a Gold) from a content one, and spot the warning signs of a King Slime forming. Slimes drift towards them hopefully; alchemists ask for their prices; nobody lets them near the cheese.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 392
+      }
+    }
+  }
+}

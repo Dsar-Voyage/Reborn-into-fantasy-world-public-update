@@ -1,0 +1,33 @@
+{
+  "Glitched Reading at the Assessment Hall": {
+    "id": "Glitched Reading at the Assessment Hall",
+    "components": {
+      "Quest": {
+        "name": "Glitched Reading at the Assessment Hall",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Quintus Mavro, Prefect of Arcanum Foundry, by standing order",
+        "mainObjective": "Decide what the status crystal shows of your Unique Skill at the dusk assessment, and learn what the Foundry's other Heroes lost",
+        "questLocation": "Arcanum Foundry",
+        "questStatement": "Standing order: every arrival is read on the status crystal at dusk on their first day. Foundry arrivals never carry a Unique Skill, and the player does. One reading decides whether they are commissioned as a Hero at 30 Gold a month or kept for the chief engineer's study, or both.",
+        "questDesignBrief": "A day of choices inside grey walls. Status windows cannot lie, but a System asked properly will show a skill as [Under review] while its complaint is pending; the crystal reader can be persuaded, distracted or bribed; or the reading can simply be faced. Showing the skill makes the player valuable and watched; hiding it makes them the fourth of three. Rafael Mendoza and the other Heroes remember no white room, and the player's account of the Goddess can set them asking questions the Prefect does not allow. The Refectory cook trades gossip for news of Earth food.\nComplication: the reading ledger goes to Valcastra at dawn, and Decima Ferro wants to recut her circle with the player standing in it.\nPays: a commission pays 30 Gold a month from the end of the first week; Decima pays 20 Gold a session for readings; Rafael pays in a favour he will keep.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has faced the dusk assessment in Arcanum Foundry's Assessment Hall, decided what the crystal showed of their Unique Skill, and spoken with at least one of the Foundry's other Heroes about what they lost. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "barracks",
+        "status": "hidden",
+        "objectives": {
+          "barracks": true,
+          "heroes": true,
+          "decide": true,
+          "reading": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 381
+      }
+    }
+  }
+}

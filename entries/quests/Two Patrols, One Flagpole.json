@@ -1,0 +1,33 @@
+{
+  "Two Patrols, One Flagpole": {
+    "id": "Two Patrols, One Flagpole",
+    "components": {
+      "Quest": {
+        "name": "Two Patrols, One Flagpole",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the cheerful leader of the Turncoat Tower crew",
+        "mainObjective": "Get the Turncoat Tower crew through the day both patrols arrive without anyone hanged",
+        "questLocation": "Turncoat Tower",
+        "questStatement": "E-rank job, offered over goat stew in the Flag Cupboard by a woman who was a sergeant on one side or the other: a Knight Order patrol and a legion patrol are coming up the track the day after tomorrow, one from each end, and each expects its own flag. Neither is coming to fight; each is coming to pay, and if they meet, the crew hangs.",
+        "questDesignBrief": "Farce with a real noose in it. One patrol can be delayed by a day with a lame horse, a false message, a goat or a convincing bridge closure, or both can be scheduled round each other by the minute. The crew's clerk thinks the white flag with the green goat and her charter make the tower a lawful toll-house under the treaty, and the customs officers at Treaty Bridge, a day east, can be asked. Selling the crew out pays bounties on both sides. Fighting either patrol brings that whole realm up the hill.\nComplication: each patrol's officer buys secrets the other must never learn he is buying, and the cupboard door sticks in damp weather.\nPays: the leader pays 50 Gold from the cellar, sorted by flag, and the cook's goat stew is free for life; turning the crew in pays 10 to 60 Gold a head from either side.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Both patrols have come and gone from Turncoat Tower without learning of each other, or the crew is safe under a lawful claim, nobody has been hanged, and the crew leader has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "meeting",
+        "status": "hidden",
+        "objectives": {
+          "meeting": true,
+          "TUygIL3B": true,
+          "jNrcTzrV": true,
+          "CEa8zjqy": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
+  }
+}

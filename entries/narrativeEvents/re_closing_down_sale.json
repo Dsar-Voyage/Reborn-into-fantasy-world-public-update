@@ -1,0 +1,28 @@
+{
+  "re_closing_down_sale": {
+    "id": "re_closing_down_sale",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Closing Down Sale",
+        "targetTurns": 3,
+        "beats": "An old shopkeeper (a dwarf tinker, a halfling baker or a human apothecary, whatever suits this town) is retiring and refuses to sell to her nephew, who wants to turn the shop into a betting parlour. She offers the player a trial: run the shop for one busy day. Customers arrive with odd demands, the nephew sabotages the stock, and a regular haggles for an hour over one teaspoon. If the player impresses her, she offers the shop at a price they can pay over time. The scene ends when the trial day closes and she makes her decision, or the player declines.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_closing_down_sale_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the closing-down sale: if the player takes the shop, they can open it as their own business here; when they decide, print [Business opened: <shop name>, <this town>]. If they declined, she sells to a decent stranger, the nephew sulks, and she still sends the player a gift from her shelves."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  }
+}

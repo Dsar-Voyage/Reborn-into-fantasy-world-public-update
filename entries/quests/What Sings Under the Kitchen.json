@@ -1,0 +1,33 @@
+{
+  "What Sings Under the Kitchen": {
+    "id": "What Sings Under the Kitchen",
+    "components": {
+      "Quest": {
+        "name": "What Sings Under the Kitchen",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the son of the Steamfloor Farm family, out of his mother's hearing",
+        "mainObjective": "Find what is heating the farmhouse kitchen floor and coax it somewhere it can stay",
+        "questLocation": "Steamfloor Farm",
+        "questStatement": "D-rank worry, told on the terraces: the kitchen floor that has simmered pots for three generations now boils them, a crack under the old stove corner glows at night, and the Army survey has recommended the family move. His mother will not leave, and he would like someone to find out what is under the floor before it cracks through.",
+        "questDesignBrief": "An investigation with a cook in the way. A young fire elemental has settled under the kitchen, drawn by warmth, smells and the grandmother's singing, and rises closer every evening when she sings. Listening at the crack at dusk, mana sense or asking her to sing will find it. Driving it off cools the floor for good and ends three generations of floor cooking; leaving it cracks the house within the season. The good answer is a new home, the Yam Pits, where the newest pit is already too hot, or another warm place, lured with song and food. Every step is interrupted by bowls, and refusing the third is a diagnosis.\nComplication: the grandfather capped a vent with a hearthstone forty years ago, and lifting it without his notes, in a tin buried under the chilli bush on his grave, lets the elemental straight into the kitchen.\nPays: the family takes no Gold for a meal and lets nobody leave unpaid: the son presses 70 Gold of harvest money on the party while his mother pretends not to see, with a jar of the fourth-strength paste.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The young fire elemental under Steamfloor Farm's kitchen has been moved to a new home or otherwise settled, the floor has stopped cracking, and the family has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "crack",
+        "status": "hidden",
+        "objectives": {
+          "crack": true,
+          "f-QOE-D3": true,
+          "UQ9z3NUU": true,
+          "LPWfFJKt": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 340
+      }
+    }
+  }
+}

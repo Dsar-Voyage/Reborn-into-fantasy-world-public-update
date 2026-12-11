@@ -1,0 +1,24 @@
+{
+  "Kusarigama Reel": {
+    "id": "Kusarigama Reel",
+    "components": {
+      "Ability": {
+        "name": "Kusarigama Reel",
+        "description": "Throw the weighted end of a chain sickle out to wrap a foe, then reel them toward you and the waiting blade: slashing damage on arrival, and they are now at your range, not theirs. Dark elf duellists treat it as a greeting. Costs stamina. Strong foes, ogres, trolls and anything larger than you, pull you toward them instead, which is a very different fight, and a foe who cuts the chain ends it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 300
+      }
+    }
+  }
+}

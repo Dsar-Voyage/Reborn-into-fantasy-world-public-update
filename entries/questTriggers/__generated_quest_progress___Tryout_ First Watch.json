@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: First Watch": {
+    "id": "__generated_quest_progress__/Tryout: First Watch",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: First Watch",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate stood a whole night's watch with First Watch and dealt with what came to the door, and Garrick, Vaelis and Mags all signed Form P-2 to add them and handed over the emblem. An offer, a promise or half a night does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: First Watch"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 476
+      }
+    }
+  }
+}

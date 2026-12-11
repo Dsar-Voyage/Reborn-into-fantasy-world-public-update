@@ -1,0 +1,24 @@
+{
+  "Dream Village Illusion": {
+    "id": "Dream Village Illusion",
+    "components": {
+      "Ability": {
+        "name": "Dream Village Illusion",
+        "description": "Cloak an entire village in the illusion of a burned ruin: raiders see blackened timber, fallen roofs and crows, and they ride on past. It holds for a day and costs all your mana, and you may cast it once a week. Villagers must stay quiet and keep fires low or the smoke gives them away. When word gets out, and it does, villages from the Western Marches to Saltrice send messengers asking for you by name, and raiders start setting fire to ruins just to be sure.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 665
+      }
+    }
+  }
+}

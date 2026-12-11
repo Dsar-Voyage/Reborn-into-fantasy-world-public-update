@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Nights of Lamp Oil Left": {
+    "id": "__generated_quest_progress__/Three Nights of Lamp Oil Left",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Nights of Lamp Oil Left",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The lamp of Lit Buoy Nineteen has stayed lit every night until oil arrived, and the crew of the drifting fishing smack are safe on the buoy or ashore. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Nights of Lamp Oil Left"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 245
+      }
+    }
+  }
+}

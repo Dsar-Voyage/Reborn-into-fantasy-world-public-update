@@ -1,0 +1,49 @@
+{
+  "q05_reedwater_sauce": {
+    "id": "q05_reedwater_sauce",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_reedwater_sauce",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Reedwater"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Floating Market"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Sauce Worth No Apology",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Floating Market, eating at the eel-over-rice stall or asking the traders for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Sauce Worth No Apology"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Kobayashi Isamu hands the party their bowls, bows, and corrects the first compliment before it is finished. Then he looks at his sign, 'Eel Over Rice. 2 Gold. I Apologise For The Sauce', and asks whether they would help him find three things the delta does not sell, before the Eel Festival in ten days. He pays 15 Gold and a bowl a day for a season. The player may refuse; he apologises for asking."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 232
+      }
+    }
+  }
+}

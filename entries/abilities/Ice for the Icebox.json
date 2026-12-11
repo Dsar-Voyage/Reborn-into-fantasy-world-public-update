@@ -1,0 +1,24 @@
+{
+  "Ice for the Icebox": {
+    "id": "Ice for the Icebox",
+    "components": {
+      "Ability": {
+        "name": "Ice for the Icebox",
+        "description": "Hold your hands over a bucket, a crate or a cloth and freeze a clean block of ice in a minute: for drinks, meat storage, a fishmonger's stall or a feverish forehead. Port Town Marisol's fishmongers pay a Gold a block, and a tavern in summer pays more. Costs a little mana per block and deals no ice damage to anyone. In blistering heat the block melts fast and costs more, it will not freeze moving water, and it will not keep anything fresh that was already off.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 548
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hatching Night on Turtle Rest": {
+    "id": "__generated_quest_progress__/Hatching Night on Turtle Rest",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hatching Night on Turtle Rest",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Hatching night on Turtle Rest Islet has passed with the hatchlings counted into the sea, and the old shaved-ice seller is still on his islet by his own choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hatching Night on Turtle Rest"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 306
+      }
+    }
+  }
+}

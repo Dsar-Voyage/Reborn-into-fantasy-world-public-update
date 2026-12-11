@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Orchard the Fiends Remember": {
+    "id": "__generated_quest_progress__/The Orchard the Fiends Remember",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Orchard the Fiends Remember",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The road along the Horned Fiend Hills has been clear of overturned carts for seven nights, the Burnt Orchard has been burned or protected by the party's choice, and the corporal's open gate has been answered for. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Orchard the Fiends Remember"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 293
+      }
+    }
+  }
+}

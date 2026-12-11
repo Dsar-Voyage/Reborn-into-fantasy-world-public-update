@@ -1,0 +1,24 @@
+{
+  "Wooden Sword Discipline": {
+    "id": "Wooden Sword Discipline",
+    "components": {
+      "Ability": {
+        "name": "Wooden Sword Discipline",
+        "description": "The guard you learned by swinging a wooden sword at a post until your palms blistered: parry the first melee blow of an exchange on the flat and answer at once with a slashing riposte. Costs stamina per parry. It handles one attacker at a time, so a second goblin coming in from the side lands while you are busy being correct. Heavy weapons like an ogre's club still push through the parry, and arrows and spells were never part of the drill.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

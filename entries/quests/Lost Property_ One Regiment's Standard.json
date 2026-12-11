@@ -1,0 +1,33 @@
+{
+  "Lost Property: One Regiment's Standard": {
+    "id": "Lost Property: One Regiment's Standard",
+    "components": {
+      "Quest": {
+        "name": "Lost Property: One Regiment's Standard",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Vharros Slate, sergeant of Waystation Seven",
+        "mainObjective": "Process the skeleton regiment's lost-property claim, find what became of their standard, and see the regiment off without a fight at the gate",
+        "questLocation": "Waystation Seven",
+        "questStatement": "Forms: a thousand skeleton knights have claimed their lost war-standard at Waystation Seven, where a crate of 'volcanic pickles' stood one night last month. The sergeant needs the claim processed in triplicate, his garrison kept out of a fight with a regiment, and the gate clear when the ash storm lifts.",
+        "questDesignBrief": "A storm-bound bureaucratic farce with a ghost story under it. The lost-property cage holds the crate's straw, its waybill and one jar of real pickles; the waybill names a Black Market Syndicate broker's carter and Port Noctara. The knights march wherever their standard goes, and they believe it is here. They are not hostile: they salute and stand perfectly still in the ash, which unnerves the garrison. A claim processed properly, with the waybill attached, may persuade the captain to follow the true trail, to wait at the road junction, or to accept a receipt; Nanra Tenspoon will feed them regardless.\nComplication: a frightened soldier on the gate wants to light the signal tower's alarm, which would bring an Army patrol down the road to clear a thousand undead it cannot clear.\nPays: 100 Gold from the waystation's sundries fund 'for services to the forms', a Waystation Token, free canteen meals for a season, and a regiment's salute.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The skeleton regiment's claim has been processed, the knights have left Waystation Seven's gate or settled to wait without a fight, and the player has learned where the standard went. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "v7Q20FcW",
+        "status": "hidden",
+        "objectives": {
+          "cage": true,
+          "v7Q20FcW": true,
+          "AG6CHJ5H": true,
+          "HyvlEgN0": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 418
+      }
+    }
+  }
+}

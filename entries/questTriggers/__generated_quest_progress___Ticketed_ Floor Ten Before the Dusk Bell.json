@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ticketed: Floor Ten Before the Dusk Bell": {
+    "id": "__generated_quest_progress__/Ticketed: Floor Ten Before the Dusk Bell",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ticketed: Floor Ten Before the Dusk Bell",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's party has reached the tenth floor's chest in the Tower of One More Floor and returned to the Ticket Gate before dusk on the same day, and its name has been chalked on the ranking board. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ticketed: Floor Ten Before the Dusk Bell"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 386
+      }
+    }
+  }
+}

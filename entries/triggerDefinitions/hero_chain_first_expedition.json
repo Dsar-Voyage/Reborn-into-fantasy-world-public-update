@@ -1,0 +1,45 @@
+{
+  "hero_chain_first_expedition": {
+    "id": "hero_chain_first_expedition",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hero_chain_first_expedition",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Audience with the Crown"
+          },
+          {
+            "type": "quest-status",
+            "questId": "First Expedition of the Hero",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "First Expedition of the Hero"
+          },
+          {
+            "type": "story",
+            "instruction": "HERO'S CHAIN (once): a Knight Order courier finds the Hero with the Crown's next request: a public expedition into the First Dungeon with an escort and a herald to report the result. Deliver it in a few sentences and let the player answer."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  }
+}

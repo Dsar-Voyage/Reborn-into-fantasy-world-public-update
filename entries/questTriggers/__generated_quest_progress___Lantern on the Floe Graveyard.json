@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Lantern on the Floe Graveyard": {
+    "id": "__generated_quest_progress__/Lantern on the Floe Graveyard",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Lantern on the Floe Graveyard",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stranded oni barge crew has been brought off the Floe Graveyard alive to shore or a barge, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Lantern on the Floe Graveyard"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 227
+      }
+    }
+  }
+}

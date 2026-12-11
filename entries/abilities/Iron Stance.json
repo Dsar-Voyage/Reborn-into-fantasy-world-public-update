@@ -1,0 +1,24 @@
+{
+  "Iron Stance": {
+    "id": "Iron Stance",
+    "components": {
+      "Ability": {
+        "name": "Iron Stance",
+        "description": "Plant your feet and raise the sword into a guard that turns the next attack aside, reducing its damage and keeping your footing against knockback. Visibly a still, planted posture with the blade angled across the body. Costs a turn of movement and stamina. Spells and ranged attacks ignore it, and a foe who feints and goes around the guard is not stopped.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Swordsman",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

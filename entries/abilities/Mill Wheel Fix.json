@@ -1,0 +1,24 @@
+{
+  "Mill Wheel Fix": {
+    "id": "Mill Wheel Fix",
+    "components": {
+      "Ability": {
+        "name": "Mill Wheel Fix",
+        "description": "Climb onto a broken mill wheel, pump or winch, find the cracked cog or slipped axle, and fix it in an afternoon with a mallet, wedges and whatever the village has, so the grain is ground and the village eats this week. Grants the bonus to repairing simple machines. Costs an afternoon and a few Gold of parts. Spare parts may need a trip to Haverly. Magic-powered or dwarven machines are beyond a village fix, and rotten timber needs replacing, not mending.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1160
+      }
+    }
+  }
+}

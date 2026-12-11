@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Forty Years of Strait Reserve": {
+    "id": "__generated_quest_progress__/Forty Years of Strait Reserve",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Forty Years of Strait Reserve",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The bout has ended without a feud between the Houses, the kraken spawn is out of the sake cistern, the levy inspector has left satisfied, and the crew chief has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Forty Years of Strait Reserve"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 226
+      }
+    }
+  }
+}

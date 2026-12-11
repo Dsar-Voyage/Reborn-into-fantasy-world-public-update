@@ -1,0 +1,41 @@
+{
+  "hc_system_keeps_quiet": {
+    "id": "hc_system_keeps_quiet",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_system_keeps_quiet",
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "hcAct1Done",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "operator": "notEquals",
+            "value": "completed"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]op(y|ies)|[Cc]arbon|[Ss]ender|[Ss]ystem|[Ww]ho (is|sent|sends|sending)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY SECRET: if anyone asks the System about the yellow copies this turn, it answers with a polite chime and nothing else. It never names, hints at or describes a sender, a clerk, an office, a department or a reason, and never confirms a guess. Answers come from people and places in the world, never from a window. Other System windows are unaffected."
+          }
+        ],
+        "recurring": true,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 669
+      }
+    }
+  }
+}

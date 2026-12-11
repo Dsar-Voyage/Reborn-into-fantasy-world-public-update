@@ -1,0 +1,31 @@
+{
+  "gparty_roll_soup_line_tryout": {
+    "id": "gparty_roll_soup_line_tryout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_roll_soup_line_tryout",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Tryout: The Soup Line"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "guildParty",
+            "operator": "set",
+            "value": "The Soup Line"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 577
+      }
+    }
+  }
+}

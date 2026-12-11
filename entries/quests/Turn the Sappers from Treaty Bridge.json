@@ -1,0 +1,33 @@
+{
+  "Turn the Sappers from Treaty Bridge": {
+    "id": "Turn the Sappers from Treaty Bridge",
+    "components": {
+      "Quest": {
+        "name": "Turn the Sappers from Treaty Bridge",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild clerk at the Sappers' Entrance, who logs every dive as 'no dungeon visited'",
+        "mainObjective": "Stop or turn the dead sappers' new tunnel toward Treaty Bridge, or prove it to someone who will act",
+        "questLocation": "Earthwork Catacombs",
+        "questStatement": "D-rank request, unofficial: the dead sappers of the Earthwork Catacombs have turned their digging north-east, toward Treaty Bridge, and the newest gallery ran a hundred paces in a week. The Guild clerk wants it stopped, or proved to someone who will act, and does not know which government to tell, since neither admits the tunnels exist.",
+        "questDesignBrief": "A dungeon dive with a demolition problem. The Collapsed Gallery's props groan and a fight there can bring the roof down; open flame is forbidden past the first gallery and any spark in the Powder Store ends it. The party can defeat the Siege Engineer in his tomb and take his maps, collapse the new tunnel deliberately, persuade the dead colonel in the Ghost Officers' Mess that the war is over, or carry proof to both customs officers at the bridge. Sappers ignore anyone who steps aside and turn on anyone who blocks the work.\nComplication: the dead follow the stones: the demolished fort's dressed stone built the Verdanian guardhouse at the bridge, and the engineer's maps also show a gallery under the Marchwater that the legion wants back.\nPays: the Guild's Gatehold branch pays 120 Gold, logged as 'survey of an unnamed earthwork', and D cores fetch 25 Gold each.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sappers' new tunnel toward Treaty Bridge has been stopped, collapsed or turned aside, or both customs officers at the bridge have seen proof and acted, and the Guild clerk has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gallery",
+        "status": "hidden",
+        "objectives": {
+          "gallery": true,
+          "a6hTYyU2": true,
+          "C2wFI8s7": true,
+          "w38BZTI8": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 105
+      }
+    }
+  }
+}

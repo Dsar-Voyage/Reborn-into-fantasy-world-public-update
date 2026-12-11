@@ -1,0 +1,58 @@
+{
+  "Thousand Tents": {
+    "id": "Thousand Tents",
+    "components": {
+      "Location": {
+        "name": "Thousand Tents",
+        "basicInfo": "Thousand Tents is the great seasonal camp of the Beastkin Steppe clans in the west of the steppe, pitched in rings around a small stone market town with a bell tower, where a stream crosses a wide gravel ford. From spring until the Moon Run in autumn it holds eight to fifteen thousand beastkin in round felt tents, white, grey and dyed in clan colours, pitched in rings around a central ground; in winter it shrinks to a few hundred tents of elders and the stubborn. The Clan Moot of the beastkin governs it, clan elders who argue until they agree or until someone suggests wrestling, whichever comes first. The Beast Tamer's Lodge keeps a house here, buying, bonding and occasionally apologising for beasts. Strangers are judged by how they share a fire, and a guest who brings food to someone else's fire is welcome at all of them.\n\nThe Moot Ring is the circle of sacred stones where the Moot sits; the Horse Fair is the trampled plain east of camp where horses, running drakes and the occasional bewildered griffin change hands; the Wrestling Grounds settle debts, grazing rights and points of honour; the Felt Bazaar is the market lanes between the tents, with food, felt, leather and songs; and the Ford Pools are the river shallows below the ford, where the camp washes, swims and races in summer.\n\nThere are tracks, not roads: about five days by horse or seven by cart from Aurelis by way of Shepherd's Rest and the moors, three and a half days on foot east of Sylvaran, and a little over a day's walk north of Howling Stones. A steppe horse costs 250 Gold at the fair, cheaper than in the Kingdom, but the buyer must also learn its song; a meal at any fire is free if you share, and a bed in a guest tent with dinner is 2 Gold. Play here is horse-trading and herd escort, aurochs stampedes, clan feuds paused for the length of the market, recruiters from east and west, beastkin from the Kingdom come to find their family's camp, wrestling (Visitors are invited to wrestle within the hour, repeatedly), and the Moon Run at the harvest moon, a race across the steppe by moonlight followed by three nights of feasting and lantern-lit dancing.",
+        "hiddenInfo": "This season a Demon Lord's Army recruiting officer has set up a table at the Horse Fair with a wagon of forms translated into the clans' tongue for the first time, offering citizenship and a signing bonus, and a Knight Order recruiter across the lane offers a uniform and no officer's rank; the young are listening to both, and the Moot is deciding whether to wrestle them. Last week the banner of a clan lost three generations ago was found planted in the Moot Ring with no tracks around it. The older secret is the Moot Drum, the clans' great relic, carried off in the treaty year and never returned: it sits in the royal treasury in Aurelis catalogued as 'barrel, decorative, large', and the clans' copy of the treaty, a song of nineteen verses, says the Kingdom promised it back.",
+        "x": -40,
+        "y": 10,
+        "radius": 5,
+        "region": "Beastkin Steppe",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Beast Tamer's Lodge"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 45
+        },
+        "visualTags": [
+          "sea of round felt tents",
+          "clan banners in the wind",
+          "shaggy steppe horses",
+          "wrestling rings of packed sand",
+          "huge sky over grassland"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d3f3711-875a-4c82-919c-4fcc873afcaf.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Moot Ring": true,
+          "Horse Fair": true,
+          "Wrestling Grounds": true,
+          "Felt Bazaar": true,
+          "Ford Pools": true
+        }
+      },
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

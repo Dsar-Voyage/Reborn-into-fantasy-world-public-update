@@ -1,0 +1,24 @@
+{
+  "Blood Spike": {
+    "id": "Blood Spike",
+    "components": {
+      "Ability": {
+        "name": "Blood Spike",
+        "description": "Harden your own blood into a spike and fire it for blood and piercing damage, fast and silent. A red line from a cut palm. Costs health as well as mana, and a little more each shot. Anemia is a real risk, a healer can slow it, and against undead or stone foes the blood curdles uselessly on their surface.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blood Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_misfiled_note": {
+    "id": "q02_misfiled_note",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_misfiled_note",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Brineholt Convent"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sea Wall Cloister"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Misfiled Note Under Recipes",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Brineholt Convent and spending time in the Sea Wall Cloister, taking tea, talking with the exiles or asking about them, rather than buying tarts and leaving?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Misfiled Note Under Recipes"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: at four, the tea trolley stops by the party and the Mother Superior, lorgnette raised, invites them to sit under the fig. She mentions, as if it were gossip, a young exile framed at a ball, a wedding in Aurelis in twelve days, and a house so full of paper that proof might be anywhere. If found, the exile will pay 90 Gold. She says nothing about where to look. The party may refuse; she will pour more tea and change the subject to their tailors."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
+  }
+}

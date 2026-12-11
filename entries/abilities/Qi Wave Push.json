@@ -1,0 +1,24 @@
+{
+  "Qi Wave Push": {
+    "id": "Qi Wave Push",
+    "components": {
+      "Ability": {
+        "name": "Qi Wave Push",
+        "description": "Draw your qi into both palms and release it in a single wave: everything in a line before you takes bludgeoning and wind damage, and smaller foes are knocked off their feet and back several paces. Costs a large draw of stamina and leaves you tired for the next turn. It needs open ground in front of you and takes a moment to gather, so a fast archer can interrupt it. Walls and barriers stop it cold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "qi_cultivation",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 723
+      }
+    }
+  }
+}

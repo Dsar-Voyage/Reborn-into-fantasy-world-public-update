@@ -1,0 +1,49 @@
+{
+  "q02_all_in_order": {
+    "id": "q02_all_in_order",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_all_in_order",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Fort Greywatch"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Commander's Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "All in Order for the Inspector",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Commander's Tower at Fort Greywatch, received by the commander or taking his guided tour, rather than just leaving the fort?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "All in Order for the Inspector"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: on the stroke of the hour the commander pours tea, points with his riding crop at a patrol log in which 'Confederacy' is spelled four different ways, and asks whether the party writes a good hand and keeps a calm face. The Order's inspector arrives in three days and the commander will pay 120 Gold to have everything exactly as it already is. He steps over the cellar door as he says it. The party may refuse; he will resume the tour."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 105
+      }
+    }
+  }
+}

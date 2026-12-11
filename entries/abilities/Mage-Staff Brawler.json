@@ -1,0 +1,24 @@
+{
+  "Mage-Staff Brawler": {
+    "id": "Mage-Staff Brawler",
+    "components": {
+      "Ability": {
+        "name": "Mage-Staff Brawler",
+        "description": "Fight with a mage's staff as both weapon and focus: crack a foe for bludgeoning damage and release a spell through the blow, so the fireball leaves from the end already touching their nose. Costs the spell's mana and stamina for the strike. Royal Academy of Magic professors call it vulgar and secretly practise it. The staff must be a real focus, the spell still needs its own skill, and a cheap focus crack on the second swing; replacing one costs from 80 Gold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 327
+      }
+    }
+  }
+}

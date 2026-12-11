@@ -1,0 +1,24 @@
+{
+  "Curse Reflection": {
+    "id": "Curse Reflection",
+    "components": {
+      "Ability": {
+        "name": "Curse Reflection",
+        "description": "When a curse strikes you, catch it and throw it back: the curse leaves you and lands on its caster, who takes curse damage and suffers the effect they meant for you. Once a day, and you must see the curse coming or feel it land that turn. The caster always knows who reflected it, so expect a reply. It does not work on a curse older than a day or one cast by a god, and reflecting a curse back at a witch you owe money is generally unwise.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 674
+      }
+    }
+  }
+}

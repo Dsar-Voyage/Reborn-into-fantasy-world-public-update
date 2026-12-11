@@ -1,0 +1,33 @@
+{
+  "The Capital Sweets Tournament": {
+    "id": "The Capital Sweets Tournament",
+    "components": {
+      "Quest": {
+        "name": "The Capital Sweets Tournament",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild tournament committee",
+        "mainObjective": "Compete in the Capital Sweets Tournament and win, or at least beat the favourite",
+        "questLocation": "Aurelis",
+        "questStatement": "Business: the Capital Sweets Tournament runs three rounds in Central Market, the prize is a royal warrant, and the favourite is a noble patissier who has never lost. Entries close when the herald calls the dawn round.",
+        "questDesignBrief": "A cooking tournament: a free round, a theme round with local ingredients only, and a final judged by a royal taster and the crowd. Earth recipes are a weapon if the player can make them from what this world grows, and reliable chocolate comes from exactly one shop on Visitor Cafe Row. Sabotage between rounds is fair, and second place still makes a name.\nComplication: someone switches an ingredient before the theme round, and the switch is meant to look like the player's own mistake.\nPays: the committee's purse of 300 Gold, 500 in a year a noble patron adds to it, with a royal warrant and a stall licence for the winner.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Capital Sweets Tournament's final has been judged and the player knows how they placed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "entry",
+        "status": "hidden",
+        "objectives": {
+          "entry": true,
+          "round1": true,
+          "round2": true,
+          "S0IGTgUb": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

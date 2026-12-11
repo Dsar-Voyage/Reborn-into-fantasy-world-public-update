@@ -1,0 +1,49 @@
+{
+  "q02_vessaro_bell": {
+    "id": "q02_vessaro_bell",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_vessaro_bell",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dusk Bell Vineyard"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Vine Courtyard"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Guard the Vessaro Bell Tonight",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at the Dusk Bell Vineyard, sitting in the Vine Courtyard, choosing a bell or asking about the delegation from Old Vessaro, rather than just watering horses and moving on?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Guard the Vessaro Bell Tonight"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the owner, a retired League ambassador with a list of forty fines, sets a jug of house wine on the party's table and asks which bell they would like to ring at dusk. Then, lower: two clerks and a very polite collector from Old Vessaro intend to take her biggest bell tonight, with a bill for 4,000 Gold. She wants it on the wall at dawn and will pay 40 Gold and a bottle of the good red. Something large is eating grapes in the vines below the road. The party may refuse; she will still assign them a bell."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
+      }
+    }
+  }
+}

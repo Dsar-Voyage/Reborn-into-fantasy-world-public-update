@@ -1,0 +1,33 @@
+{
+  "Beat the Swan in the Swan-Boat Race": {
+    "id": "Beat the Swan in the Swan-Boat Race",
+    "components": {
+      "Quest": {
+        "name": "Beat the Swan in the Swan-Boat Race",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a noble house of the Villa Shore, by a liveried servant at the boat-hire jetty",
+        "mainObjective": "Win the Kestrel Lake swan-boat race for a noble house without breaking the lake's bargain",
+        "questLocation": "Kestrel Lake",
+        "questStatement": "A Villa Shore noble house will pay a crew to win the regatta's swan-boat race, which an actual swan has won eleven years running and has never been disqualified from. The house has studied the ninety-page rulebook, found the 'ceremonial ram' and fitted one to its swan boat.",
+        "questDesignBrief": "A sports-comedy with a spirit's pride in it. Regatta, the champion swan, sits on the jetty's end post in her winner's ribbon and watches who hires what. Approaches: train in a pedal boat and win fairly; read the rulebook and find a clause that helps, or one that stops the ram; refuse the ram and race clean; or lose to the swan with grace, which the lake will remember. Ramming the swan is legal under amendment forty and the worst idea on the lake: she is E rank on the Guild register and a great deal more in fact.\nComplication: the noble house wants the swan humiliated, not just beaten, and its servant has orders to use the ram whether the crew agrees or not.\nPays: the noble house pays 60 Gold for a win and nothing for a loss; the regatta purse is 20 Gold to the winning crew; a crew that loses honourably finds the swan waiting on their boat the next morning with a feather.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The regatta's swan-boat race has been run with the party crewing, the swan was not rammed or harmed, and the result stands under the rules. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hire",
+        "status": "hidden",
+        "objectives": {
+          "hire": true,
+          "train": true,
+          "race": true,
+          "bfOZw6G4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
+      }
+    }
+  }
+}

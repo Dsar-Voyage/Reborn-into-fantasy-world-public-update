@@ -1,0 +1,30 @@
+{
+  "cheat_daily_limits": {
+    "id": "cheat_daily_limits",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_daily_limits",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]tamp|[Aa]pprov|[Rr]arity|[Uu]pgrade|[Ss]potless|[Ss]anctuary|[Cc]lean|[Ss]crub|[Rr]enovat"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "(function () {\nvar L = [\n['Rubber Stamp of Approval', /rubber stamp|stamp of approval|\\bstamp/i, 'RUBBER STAMP',\n'today\\'s approval is used now. It works only on a real form from a real office, filled in by hand, and the clerk stamps it, not the holder; a menu, a note or a home-made form gets nothing.',\n'today\\'s approval is already spent. The stamp leaves an ordinary smudge, nobody is bound by it, and the clerk stamps nothing until tomorrow.'],\n['Rarity Upgrade', /rarity upgrade|\\bupgrade (the|my|this|it|her|his)\\b/i, 'RARITY UPGRADE',\n'today\\'s upgrade is used now: one item, one step of quality, fading back exactly in an hour.',\n'today\\'s upgrade is already spent; the item stays as it is until tomorrow.'],\n['Spotless Sanctuary', /spotless|sanctuary|\\b(clean|scrub)\\w* (the|this|my|our|a) room/i, 'SPOTLESS SANCTUARY',\n'the one room they clean by hand becomes a sanctuary for a day; any room cleaned earlier today stops being one.',\n''],\n['Overnight Renovation', /renovat|overnight renovation/i, 'OVERNIGHT RENOVATION',\n'tonight\\'s renovation is used now: one building, materials already on site, nothing bigger than a two-storey house, no magic, done by morning.',\n'tonight\\'s renovation is already used; this building waits until the next night.']\n];\nvar T = check({ type: 'game-tick' }), TR = check({ type: 'player-traits' }) || {};\nvar A = [].concat(check({ type: 'action-text' }) || []).join(' ');\nvar S = storage.cheat = storage.cheat || {}, D = storage.cheatDay || 0, n = 0;\nfor (var i = 0; i < L.length; i++) {\nvar e = L[i];\nif (!e[1].test(A)) continue;\nvar who = Object.keys(TR).filter(function (k) { return (TR[k] || []).indexOf(e[0]) >= 0; });\nif (!who.length) continue;\nvar c = who[0], o = S['lim_' + i] = S['lim_' + i] || {}, u = o[c];\nvar spent = !!u && D <= u.d && T < u.t + 24;\nif (spent && e[4]) {\neffects.push({ type: 'story', instruction: e[2] + ' (only if ' + c + ' uses it this turn): ' + e[4] });\n} else {\no[c] = { d: D, t: T };\neffects.push({ type: 'story', instruction: e[2] + ' (only if ' + c + ' uses it this turn): ' + e[3] });\n}\nn++;\n}\nif (!n) skip = true;\n})();\n"
+      },
+      "Template": {},
+      "Order": {
+        "order": 668
+      }
+    }
+  }
+}

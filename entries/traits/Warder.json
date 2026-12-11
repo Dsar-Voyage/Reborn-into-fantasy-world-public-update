@@ -1,0 +1,62 @@
+{
+  "Warder": {
+    "id": "Warder",
+    "components": {
+      "Trait": {
+        "name": "Warder",
+        "description": "🔷 A barrier specialist who keeps the bugs out of the tent, the arrows off the healer and the dragon out of the village. Warders do not attack; they decide where attacks are allowed to go. You gain +10 barrier_magic, +5 rune_carving, +5 mana_control, +2 willpower and +20 mana, learn Bug-Proof Tent Ward and Palm Barrier Pane, and start with a Wooden Staff and a Rune Chisel. A barrier is only as good as your concentration, and someone always sneezes.",
+        "traitNarrativeEffects": "A warder thinks in walls, panes and doorways, and the narration should let them shape the fight: a pane in a corridor, a dome over the wounded, a ward stone on the inn door. Villages love them, the Royal Academy of Magic considers them dull and every party learns too late how much it needed one. They deal almost no damage, so a warder alone has to outlast rather than win, and attacks that ignore barriers, a long siege or an enemy behind them are honest counters. Holding a barrier costs mana every turn and the warder cannot do much else. The trait grows from tent wards to walls to the kind of barrier a city sleeps under. Portrait: a plain blue-grey robe with rune-stitched cuffs, a wooden staff, a rune chisel in a belt loop, a thin pale-blue shimmer in front of one raised palm.",
+        "skills": [
+          {
+            "skill": "barrier_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "rune_carving",
+            "modifier": 5
+          },
+          {
+            "skill": "mana_control",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Bug-Proof Tent Ward",
+          "Palm Barrier Pane"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Rune Chisel",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1409
+      }
+    }
+  }
+}

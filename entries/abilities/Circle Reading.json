@@ -1,0 +1,24 @@
+{
+  "Circle Reading": {
+    "id": "Circle Reading",
+    "components": {
+      "Ability": {
+        "name": "Circle Reading",
+        "description": "Look over a summoning circle, even half-drawn, and read what it will call before it finishes: a fire spirit, a wolf pack or something with too many teeth. Tell the party whether to run, smudge the chalk or prepare a gift. Costs a turn of close study. Ancient circles take longer to read and the summoner rarely waits politely, so hurry. It tells you what is coming, not how to stop it, and a deliberately disguised circle can show you a sparrow and deliver a troll.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 803
+      }
+    }
+  }
+}

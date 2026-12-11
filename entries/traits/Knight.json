@@ -1,0 +1,66 @@
+{
+  "Knight": {
+    "id": "Knight",
+    "components": {
+      "Trait": {
+        "name": "Knight",
+        "description": "🛡️ Sworn steel in heavy mail: the Knight Order's fighter, built to hold a line and keep the people behind it alive. You gain +10 shield_defense, +5 swordsmanship, +5 riding, +2 vitality and +30 health, and start with a Steel Longsword, Chainmail and an Iron Helmet. The armour is loud, slow and expensive to repair, and an oath or a lord usually comes with the title.",
+        "traitNarrativeEffects": "Knights are the Kingdom's respectable violence: admitted everywhere, saluted by guards, expected to behave; one without a lord is a sellsword with better manners. They anchor the party, draw attacks and outlast; mages, mobility and anything that ignores armour are their trouble, and stealth is off the menu. Commoners expect protection and nobles obedience. Portrait: chainmail or plate over a padded tunic, an iron helmet carried or worn, a longsword at the hip, a shield on the back or arm, often a tabard or surcoat.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          },
+          {
+            "skill": "swordsmanship",
+            "modifier": 5
+          },
+          {
+            "skill": "riding",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Shield Bash",
+          "Guardian's Oath"
+        ],
+        "startingItems": [
+          {
+            "item": "Steel Longsword",
+            "quantity": 1
+          },
+          {
+            "item": "Chainmail",
+            "quantity": 1
+          },
+          {
+            "item": "Iron Helmet",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

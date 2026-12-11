@@ -1,0 +1,33 @@
+{
+  "The Capsule Nobody Loaded": {
+    "id": "The Capsule Nobody Loaded",
+    "components": {
+      "Quest": {
+        "name": "The Capsule Nobody Loaded",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Temple of the Fortunate Pull, by way of a silver-white capsule down the chute",
+        "mainObjective": "Learn where the silver-white capsule came from and what the Goddess is apologising for",
+        "questLocation": "Temple of the Fortunate Pull",
+        "questStatement": "A capsule has come down the chute for the party in a colour the temple does not use, silver-white and faintly warm, holding a blessing that plainly works. The high priest wants to buy it back at once, and a clerk has started writing the party's name in a thin black ledger.",
+        "questDesignBrief": "A divine mystery inside a con. The high priest has recorded every unloaded capsule for forty years and does not believe the Goddess is involved; she is, and she is trying to make it up to the pilgrims he fleeces. Approaches: refuse to sell and ask questions; get into the Ledger Room and read the black ledger; find the other pilgrims who got silver-white capsules and see what the blessing did for them; pray, which the Goddess answers in her own scatterbrained way; or ask the confessor, who has noticed. Forcing the high priest proves little, and the Goddess dislikes being shouted for.\nComplication: the blessing helps the holder only while they use it for someone the temple cheated, and the high priest is willing to pay a great deal to stop that list being read aloud.\nPays: the high priest offers 100 Gold for the capsule unopened and silent; the Goddess pays nothing in Gold and, apologetically, in the blessing itself; the cheated pilgrims, once found, pool 20 Gold of thanks.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party knows where the silver-white capsules come from, has used or given the real blessing for someone the temple cheated, and the black ledger is no longer the high priest's secret. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "capsule",
+        "status": "hidden",
+        "objectives": {
+          "capsule": true,
+          "use": true,
+          "WYZQRXsT": true,
+          "0sxNe9XJ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 176
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Odd Sock Charm": {
+    "id": "Odd Sock Charm",
+    "components": {
+      "ItemDefinition": {
+        "name": "Odd Sock Charm",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A single striped sock knotted into a charm and blessed by a minor god of lost socks. Its wearer finds dropped keys, mislaid letters and missing children's toys with uncanny ease, the charm tugging faintly toward the lost thing. The other sock of the pair is never found, no matter who looks. About 2 Gold, if anyone would sell one. [ Minor shrine of lost socks | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "luck",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 350
+      }
+    }
+  }
+}

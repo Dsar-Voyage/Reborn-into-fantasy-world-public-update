@@ -1,0 +1,33 @@
+{
+  "Serve the Writ on the Guardian": {
+    "id": "Serve the Writ on the Guardian",
+    "components": {
+      "Quest": {
+        "name": "Serve the Writ on the Guardian",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the senior clerk of the palace commission of inquiry, at the Ticket Gate of the Tower of One More Floor",
+        "mainObjective": "Carry the palace writ up the tower and serve it on the guardian below the newest floor",
+        "questLocation": "The Tower of One More Floor",
+        "questStatement": "A-rank commission: at sunrise last Tenthday the tower's shadow fell across the hour of audience on the Emperor's sundial, thirty kilometres north. The palace commission has a writ to serve on 'whoever is in charge', and its senior clerk wants it carried to the guardian, past the fourteen hundredth floor.",
+        "questDesignBrief": "A long climb told in stages. Parties climb a hundred floors at a time over weeks, resting at the landings and returning by circle; the Middle Thousand runs from kobold warrens to minotaur hedges, and above the thousandth the dungeon is still experimenting at A and S. The Floor Counter, who climbs every morning, is privately two floors behind, because the guardian has begun moving faster. The guardian, an S-rank construct of white stone and gold leaf, asks visitors their business and fights terribly only those with none: a writ is business. It will accept it with great courtesy, stamp it 'Pending' and file it. Fighting it is suicide; arguing with it is paperwork.\nComplication: the commission wants a reply, and the guardian's reply is a form in triplicate requesting the commission's own permit; and somewhere in Valcastra a junior clerk stamped the tower's building permit.\nPays: the senior clerk pays 2,000 Gold from the commission's budget on proof of service, 500 more for a written reply.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The palace writ has been formally served on the guardian at the top of the Tower of One More Floor and the senior clerk has received proof of service. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "CsLh1jf1",
+        "status": "hidden",
+        "objectives": {
+          "counter": true,
+          "guardian": true,
+          "CsLh1jf1": true,
+          "buuM1Q07": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
+  }
+}

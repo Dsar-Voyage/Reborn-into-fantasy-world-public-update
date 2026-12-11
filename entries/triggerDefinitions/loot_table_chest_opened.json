@@ -1,0 +1,25 @@
+{
+  "loot_table_chest_opened": {
+    "id": "loot_table_chest_opened",
+    "components": {
+      "TriggerDefinition": {
+        "name": "loot_table_chest_opened",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Oo]pen|[Uu]nlock|[Pp]ry|[Kk]ick|[Ss]earch).*([Cc]hest|[Cc]offer|[Ss]trongbox|[Cc]ache|[Ss]tash)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='loot_table_chest_opened',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<2){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"LOOT PRESENTATION (container): the party opens a chest, coffer or cache. First resolve any trap or mimic the scene set up (breathing hinges may mean one). Then list the contents under a bold **Found** heading: Gold in whole Gold, then items with quantities and category; gear with slot, rarity, colour and grade: Common (white; Crude or Common), Uncommon (green; Fine), Rare (blue; Masterwork), Epic (purple; Enchanted), Legendary (gold). A cursed piece shows its rarity and hides the curse until appraised. Scale to the place: a bandit's strongbox 10-60 Gold and stolen goods; dungeon chests by floor: upper Common gear, a potion, an F or E core; middle Uncommon or Rare gear; deep one Rare or Epic piece; a boss chest one rarity higher, Legendary only at S-rank depths, never Mythic; a noble's coffer letters worth more than its coins. A locked chest needs a key, a lockpick or noise. An empty chest is allowed and funny. One flavour clause per notable item; list nothing twice.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 434
+      }
+    }
+  }
+}

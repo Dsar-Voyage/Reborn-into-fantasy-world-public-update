@@ -1,0 +1,49 @@
+{
+  "q05_tents_drum": {
+    "id": "q05_tents_drum",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_tents_drum",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thousand Tents"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moot Ring"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Barrel, Decorative, Large",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sharing the fire in the Moot Ring, attending the Moot, or asking the elders about the empty banner pole, the treaty or the clans' grievances?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Barrel, Decorative, Large"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Ashkai Redmane feeds the fire that is never allowed to go out, shares it with the party and questions them while they eat; then she sings a verse of the treaty song and asks whether they have ever been to the royal treasury. The Moot Drum was promised back in the treaty year and never came. She wants it found and asked for properly, never stolen. The Moot pays 250 Gold. The player may refuse; she finishes the verse alone."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 228
+      }
+    }
+  }
+}

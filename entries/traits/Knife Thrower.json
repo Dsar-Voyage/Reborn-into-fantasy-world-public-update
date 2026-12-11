@@ -1,0 +1,62 @@
+{
+  "Knife Thrower": {
+    "id": "Knife Thrower",
+    "components": {
+      "Trait": {
+        "name": "Knife Thrower",
+        "description": "🎯 A travelling-show knife thrower who once pinned an apple to a volunteer's hat every night at eight and now pins bandits to doors. You gain +10 throwing, +5 acrobatics, +5 performance, +2 agility and +20 stamina, learn Point-First Dagger Toss and Pebble to the Forehead, and start with six Daggers and Leather Gloves. Every knife thrown must be fetched, and you will spend a lot of time asking enemies to move.",
+        "traitNarrativeEffects": "A knife thrower fights from a few paces back, flipping blades from sleeves, boots and belts with a performer's flourish, and the narration should count the knives: six on the belt, fewer after every volley, and none left means the next turn is an awkward walk across the room. Carnival folk greet them as family; town guards ask about the show licence. They are quick, accurate and showy, but armour turns most knives, and a foe who closes the gap is in their worst place. They never miss a volunteer and never let anyone forget it. The trait grows from tricks to a reputation, a stage name and the one throw nobody believes. Portrait: leather gloves, a bandolier of throwing knives across the chest, a bright sash and a showman's vest, a knife balanced on two fingers.",
+        "skills": [
+          {
+            "skill": "throwing",
+            "modifier": 10
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Point-First Dagger Toss",
+          "Pebble to the Forehead"
+        ],
+        "startingItems": [
+          {
+            "item": "Dagger",
+            "quantity": 6
+          },
+          {
+            "item": "Leather Gloves",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1405
+      }
+    }
+  }
+}

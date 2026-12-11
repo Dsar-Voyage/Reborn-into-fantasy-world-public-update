@@ -1,0 +1,24 @@
+{
+  "Ladder Sweep": {
+    "id": "Ladder Sweep",
+    "components": {
+      "Ability": {
+        "name": "Ladder Sweep",
+        "description": "Grab a ladder, a long plank or a cart shaft and spin round with it held across the body: bludgeoning damage to everyone near you, front, sides and back, and a lot of startled shouting. Costs heavy stamina. It needs a ladder and room to turn; in a narrow room you hit the walls, in a shop you hit the stock, and allies standing close are swept too. A ladder survives two or three spins before it is no longer a ladder, which the builder will mention.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 360
+      }
+    }
+  }
+}

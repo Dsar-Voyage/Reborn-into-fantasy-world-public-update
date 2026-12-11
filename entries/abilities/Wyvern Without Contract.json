@@ -1,0 +1,24 @@
+{
+  "Wyvern Without Contract": {
+    "id": "Wyvern Without Contract",
+    "components": {
+      "Ability": {
+        "name": "Wyvern Without Contract",
+        "description": "Tame a wild wyvern by trust alone, without any summoning pact: a month of following its hunting grounds on the Wyvern Moors, leaving mutton, enduring its tests and never once flinching. In the end it lets you ride it, and it fights for you with piercing fangs and a poison tail that deals poison damage. Costs a month and a lot of mutton. Without a pact it remains a wyvern with opinions; it ignores orders it dislikes and leaves if you are cruel. Summoners find the idea offensive, and the Guild will want to inspect it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 951
+      }
+    }
+  }
+}

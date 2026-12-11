@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Old Wick: Asked to Stay": {
+    "id": "__generated_quest_progress__/Old Wick: Asked to Stay",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Old Wick: Asked to Stay",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has read Old Wick's contract, climbed the tower and asked it properly to stay, and the spirit has made its own choice about midwinter. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Old Wick: Asked to Stay"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 468
+      }
+    }
+  }
+}

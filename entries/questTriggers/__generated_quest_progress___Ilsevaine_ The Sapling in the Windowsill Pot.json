@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ilsevaine: The Sapling in the Windowsill Pot": {
+    "id": "__generated_quest_progress__/Ilsevaine: The Sapling in the Windowsill Pot",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ilsevaine: The Sapling in the Windowsill Pot",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Ilse and the party have planted the sapling together at dusk and settled what it means, as friends or as a couple by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ilsevaine: The Sapling in the Windowsill Pot"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 435
+      }
+    }
+  }
+}

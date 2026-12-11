@@ -1,0 +1,29 @@
+{
+  "Blood Price Surge": {
+    "id": "Blood Price Surge",
+    "components": {
+      "Ability": {
+        "name": "Blood Price Surge",
+        "description": "Spend your own blood for power: trade health for a surge in which your next attacks gain the bonus and deal extra blood damage. Red glyphs crawl up your arms and your eyes redden. Costs health up front and mana to hold; too much and you faint. Holy damage against you is heightened while the pact runs, and the Church treats it as a dark art.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blood Affinity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 10
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 160
+      }
+    }
+  }
+}

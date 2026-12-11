@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hooks from the Sardine King's Crown": {
+    "id": "__generated_quest_progress__/Hooks from the Sardine King's Crown",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hooks from the Sardine King's Crown",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Sardine King has been defeated or pacified, the hooks from its crown have been handed to the fishermen, and the fishermen's pool has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hooks from the Sardine King's Crown"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
+  }
+}

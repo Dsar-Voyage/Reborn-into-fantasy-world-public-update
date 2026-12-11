@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Sandcastle That Must Pass Inspection": {
+    "id": "__generated_quest_progress__/The Sandcastle That Must Pass Inspection",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Sandcastle That Must Pass Inspection",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party's sandcastle has passed the Tide Council's foundation inspection and won the architecture prize, or the grandmother's pitch lease has been renewed by the Council. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Sandcastle That Must Pass Inspection"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 312
+      }
+    }
+  }
+}

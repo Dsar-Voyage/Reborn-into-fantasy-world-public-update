@@ -1,0 +1,33 @@
+{
+  "Break the Bait Line": {
+    "id": "Break the Bait Line",
+    "components": {
+      "Quest": {
+        "name": "Break the Bait Line",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Visitor beekeeper of Honeyhum Meadows, at the Beekeeper's Folly",
+        "mainObjective": "Follow the early swarm south, break the bait line leading it to Yuhana, and find who laid it",
+        "questLocation": "Honeyhum Meadows",
+        "questStatement": "E-rank request in the beekeeper's spiky hand, nailed to his netted door: a swarm the size of a hay barn, led by a new D-rank swarm queen, left the biggest hive stump three weeks early and is hopping south along the ranger trail. At this pace it reaches Yuhana Hot Spring Town in ten days, at the height of leaf season. He says the bees are following something, and his notebooks agree.",
+        "questDesignBrief": "A chase with forty thousand stingers. The swarm rests each night in a different tree and moves by day; following it means crawling under bee highways, tracking and staying downwind. The cause is a line of saucers of sugar water spiked with crushed queen-scent, one every few hundred paces, laid by a man hired by a Yuhana honey merchant who wants the queen's jelly. Breaking the line takes finding it, spoiling the saucers and leaving a false trail home. The hired man can be caught, bribed or followed back. Fighting the swarm means forty thousand killer bees (E) and a queen (D), which nobody wins.\nComplication: the merchant means to net the queen in his Yuhana warehouse and has not considered what forty thousand killer bees will do in a town of three thousand.\nPays: the beekeeper pays 25 Gold and four jars of honey; the Guild in Yuhana pays 30 Gold for the hired man and the merchant's name.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bait line leading the swarm south has been broken, the swarm has turned away from Yuhana, the hired man and the merchant behind him have been found out, and the beekeeper has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "folly",
+        "status": "hidden",
+        "objectives": {
+          "folly": true,
+          "swarm": true,
+          "bait": true,
+          "merchant": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 149
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "Guild Exam: A-Rank": {
+    "id": "Guild Exam: A-Rank",
+    "components": {
+      "Quest": {
+        "name": "Guild Exam: A-Rank",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Aurelis Hall, by public notice under the Guildmaster's seal",
+        "mainObjective": "Hold the Open Desk in Aurelis's Central Market from dawn bell to dusk bell and meet all three sealed challenges",
+        "questLocation": "Aurelis",
+        "questStatement": "A-rank exam: A rank is certified in public. From dawn bell to dusk bell the candidate holds the Open Desk in the Central Market and must take every request any citizen brings, while the Guild, the Knight Order and the Royal Academy each set one sealed challenge at a moment of their own choosing. Half the city turns up to watch, and the bards have started rhyming the candidate's name already.",
+        "questDesignBrief": "A day-long trial in front of everyone. Citizens bring lost goats, a stuck cart and one real crime. The Knight Order's challenge, set by the Knight Commander, is a champion in the market square who must be beaten or out-thought without flattening a stall. The Academy's is a practice construct loose on Visitor Cafe Row. The Guild's, handed over by Wren Ashtail at the desk, is a request whose client is lying about the danger, and refusing it aloud may be the pass. Strength, wits, rescue and leadership all score, and deputising the crowd counts. Only Guildmaster Ormund Ashgrey can certify A rank, watching from a different rooftop every hour.\nComplication: a noble house has bet heavily against the candidate and slips in a fourth 'challenge' of its own, a fire, a pickpocket ring or a false accusation, and the crowd cannot tell which challenges are official.\nPays: A rank certified in the Central Market, the 300 Gold examination fee waived, a notice posted across the Capital, and whatever citizens leave in the Open Desk's tip jar, traditionally modest and mostly turnips.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The character held the Open Desk in Aurelis's Central Market from dawn bell to dusk bell, met the Knight Order's, the Academy's and the Guild's sealed challenges, and Guildmaster Ormund Ashgrey has certified them A rank in public. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "QyXVWpdK",
+        "status": "hidden",
+        "objectives": {
+          "order": true,
+          "academy": true,
+          "guild": true,
+          "dusk": true,
+          "QyXVWpdK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 486
+      }
+    }
+  }
+}

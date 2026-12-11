@@ -1,0 +1,33 @@
+{
+  "The Stranger Buying All the Honey": {
+    "id": "The Stranger Buying All the Honey",
+    "components": {
+      "Quest": {
+        "name": "The Stranger Buying All the Honey",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Abbess of Lakeshore Convent, quietly, after prayers",
+        "mainObjective": "Find which honey jar carries the plan to break the Crown Prince's engagement and learn who is buying up the honey",
+        "questLocation": "Lakeshore Convent",
+        "questStatement": "The Abbess would like a discreet guest to find out who has started buying every jar at the gate shop. The convent does not admit that the jars carry letters under the wax, and it would rather nobody else learned it from a stranger with a purse.",
+        "questDesignBrief": "A quiet investigation inside a curfew. For decades the reflecting noblewomen have sealed letters under the honey lids, and this season one jar carries a noble house's plan to break the Crown Prince's engagement at the next ball. Approaches: work the Honey Terraces with the sisters and watch which jars go to which buyers; sit in the gate shop and follow the stranger; read the wax seals in the honey store; or get caught after curfew on purpose and listen to who else sleeps in the boathouse. Violence inside the walls is unthinkable, and the Abbess hears a shoe on gravel at three hundred paces.\nComplication: the stranger is buying for both sides at once, and in high summer killer bees from the orchards raid the hives, which is the busiest and least discreet hour on the terraces.\nPays: the Abbess pays 30 Gold, a jar of honey and a free bed for the stay; the noble house whose plan it is would pay 100 Gold to have its jar delivered unread.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has found the honey jar carrying the plan to break the Crown Prince's engagement, knows who the stranger is buying for, and has told the Abbess, who has decided what becomes of it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "terraces",
+        "status": "hidden",
+        "objectives": {
+          "terraces": true,
+          "stranger": true,
+          "abbess": true,
+          "5apWVC9P": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
+  }
+}

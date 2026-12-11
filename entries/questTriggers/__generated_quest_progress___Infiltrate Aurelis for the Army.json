@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Infiltrate Aurelis for the Army": {
+    "id": "__generated_quest_progress__/Infiltrate Aurelis for the Army",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Infiltrate Aurelis for the Army",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has learned the Crown's plan and delivered it, or deliberately withheld it, and the infiltration has ended with the cover intact or with its consequences faced. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Infiltrate Aurelis for the Army"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

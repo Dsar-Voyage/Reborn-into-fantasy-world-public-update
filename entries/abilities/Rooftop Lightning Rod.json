@@ -1,0 +1,24 @@
+{
+  "Rooftop Lightning Rod": {
+    "id": "Rooftop Lightning Rod",
+    "components": {
+      "Ability": {
+        "name": "Rooftop Lightning Rod",
+        "description": "Touch or throw a spark at a foe to mark them with a crawling blue sigil: for a scene the next bolt from any storm or caster, yours, an ally's or the sky's, strikes them instead of its target, lightning damage and all. Hermits on Skyfang Peak use it to keep storms off their huts. Costs mana. You must stand clear yourself, because a mark close to you draws bolts close to you too. Washing in running water scrubs it off, and a foe in stone shelter takes no lightning at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 543
+      }
+    }
+  }
+}

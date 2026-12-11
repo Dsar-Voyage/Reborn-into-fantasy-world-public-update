@@ -1,0 +1,34 @@
+{
+  "A Pension for Old Rustleaf": {
+    "id": "A Pension for Old Rustleaf",
+    "components": {
+      "Quest": {
+        "name": "A Pension for Old Rustleaf",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the residents' committee of Greyblade Hamlet",
+        "mainObjective": "See Old Rustleaf's application to retire through the residents' committee, or talk the sword into one more season",
+        "questLocation": "Greyblade Hamlet",
+        "questStatement": "Not a Guild posting: an application in a shaky hand pinned to the smithy rack. The player's sword wants a labelled slot on Greyblade's Weapon Rack as a resident, and the committee will vote if it has a sponsor and a recorded last deed. Three pensioners remember a sword with a leaf on it.",
+        "questDesignBrief": "A gentle retirement comedy with a heart. Approaches: find the first owner through tavern stories, the chapel's brass plates, the cards on the Memorial Oak and the rack labels; record a last deed worth the rack (a goblin turned away, a tusk boar, the pension strongbox carried safely); and win the committee's vote of walking sticks. The truth is that the first owner has died, their card hangs on the Memorial Oak, and Rustleaf walked here to be near it.\nComplication: the chairwoman's standing orders admit no resident without a pension, the Guild pays none to swords, and the pension clerk will sign one only if someone files the form for a sword, in full.\nPays: the committee's blessing, a sharpening for life at the smithy, the smith's spare blade for the price of a sharpening if the sword retires, and either a sword with a sunny slot on the rack or a sword that agrees to one more season and stops sighing for a week.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The residents' committee has voted on Old Rustleaf's application and the sword is either retired on the Weapon Rack or back on the player's belt by its own agreement. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "sponsor",
+        "status": "hidden",
+        "objectives": {
+          "sponsor": true,
+          "owner": true,
+          "deed": true,
+          "vote": true,
+          "choice": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
+      }
+    }
+  }
+}

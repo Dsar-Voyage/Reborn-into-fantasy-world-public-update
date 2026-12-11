@@ -1,0 +1,24 @@
+{
+  "Sonic Burst": {
+    "id": "Sonic Burst",
+    "components": {
+      "Ability": {
+        "name": "Sonic Burst",
+        "description": "Clap a shockwave of sound outward for sonic damage that staggers and deafens everything within a few paces, shattering glass and loose rock. A visible ring in the air and a boom. Costs mana. It hits allies too, deafened or earless foes ignore the stagger, and a barrier mutes it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sound Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 163
+      }
+    }
+  }
+}

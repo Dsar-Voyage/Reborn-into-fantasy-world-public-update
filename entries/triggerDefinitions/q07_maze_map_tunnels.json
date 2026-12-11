@@ -1,0 +1,49 @@
+{
+  "q07_maze_map_tunnels": {
+    "id": "q07_maze_map_tunnels",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_maze_map_tunnels",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Coral Maze"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bubble Entry"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Map the Maze Before It Moves",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Coral Maze's guard boat or Bubble Entry, renting charms, buying a map or asking the Guild clerk about the dungeon or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Map the Maze Before It Moves"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Guild clerk on the guard boat sells the party the 1 Gold map and then, with a sigh, crosses half of it out. The maze has grown new tunnels since last week, a party came out the wrong side with no memory and a perfect pearl each, and the Guild pays 40 Gold for a map that holds. The Court warden, measuring the coral with a knotted rope, offers 20 more. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 296
+      }
+    }
+  }
+}

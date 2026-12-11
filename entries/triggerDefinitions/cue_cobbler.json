@@ -1,0 +1,30 @@
+{
+  "cue_cobbler": {
+    "id": "cue_cobbler",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_cobbler",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Cobbler"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Bb]oot|[Ss]hoe|[Ss]ole|[Ff]ootprint|[Tt]rack|[Hh]eel|[Ll]ace|[Ff]eet|[Mm]end)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_cobbler',T='Cobbler',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Cobbler: the character looks at feet first. Soles say where someone has walked (red mud from the Demon side, salt from the docks), wear says how far, and a print in the dirt says size, weight and whether they limp. Extra result: they read one fact about a stranger or a trail from boots and prints, or mend the party's footwear overnight so a long march costs nobody blisters. Everyone's feet end up in their hands sooner or later; thieves hide their boots from them.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 407
+      }
+    }
+  }
+}

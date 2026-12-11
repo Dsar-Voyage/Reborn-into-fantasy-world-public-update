@@ -1,0 +1,24 @@
+{
+  "Pack Howl": {
+    "id": "Pack Howl",
+    "components": {
+      "Ability": {
+        "name": "Pack Howl",
+        "description": "Throw back your head and howl, rallying every ally who can hear: they gain the bonus on their next attack and shake off fear. It carries for a kilometre and announces exactly where you are to everything else in the forest. Costs stamina. Lone wolves get nothing from it: with no ally in earshot the howl is only noise.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "d3j3PIII",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  }
+}

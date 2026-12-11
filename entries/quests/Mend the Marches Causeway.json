@@ -1,0 +1,33 @@
+{
+  "Mend the Marches Causeway": {
+    "id": "Mend the Marches Causeway",
+    "components": {
+      "Quest": {
+        "name": "Mend the Marches Causeway",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Knight Order carter on the Marches road, under the Order's seal",
+        "mainObjective": "Make the Marches causeway safe before Fort Greywatch's next supply cart, without ploughing the hills",
+        "questLocation": "Thumper Warren Hills",
+        "questStatement": "F-rank request, under a Knight Order seal: the flint causeway of the Marches road has sunk in four places, a supply cart for Fort Greywatch lost a wheel, and a pedlar's wagon is still down a hole with its mule standing beside it, offended. The Order wants the road safe before its next cart in eight days, and is drafting an order to smoke and plough the hills if it is not.",
+        "questDesignBrief": "Engineering against rabbits. The causeway can be shored with timber and flint, rerouted or protected by turning the digging aside, and the holes run in a straight line west that any tracker will notice. Earth magic or crafting fills holes; taming, food or the Rabbit King's goodwill redirects the warren; the old woman in the walled garden knows more than she says and feeds anyone who carries manure up from the road. Hunting rabbits is welcome and does not stop the digging, which follows the King. Ploughing ends the Guild's favourite training ground and the old woman's patience.\nComplication: the holes follow an old timbered tunnel nobody dug recently, straight toward the Rabbit King's Mound, and the old woman takes a frying pan to anyone who goes near it.\nPays: the Order pays 18 Gold and the pedlar 4 Gold to have his wagon out; horns sell to the Guild at 3 Gold each.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Marches causeway through Thumper Warren Hills is safe for the Fort Greywatch supply cart, the hills have not been ploughed, the pedlar's wagon is out, and the Order has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "vCgonCfV",
+        "status": "hidden",
+        "objectives": {
+          "wagon": true,
+          "mend": true,
+          "vCgonCfV": true,
+          "2hGksE6E": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 133
+      }
+    }
+  }
+}

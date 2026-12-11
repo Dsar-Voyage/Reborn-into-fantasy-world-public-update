@@ -1,0 +1,33 @@
+{
+  "The Bronze Door Under the Black Pools": {
+    "id": "The Bronze Door Under the Black Pools",
+    "components": {
+      "Quest": {
+        "name": "The Bronze Door Under the Black Pools",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the sleeper of the peat cuttings, who sits by the Black Pools every evening",
+        "mainObjective": "Open the bronze granary door under the Black Pools with the sleeper and the ogres together",
+        "questLocation": "Blackpool Peat Cuttings",
+        "questStatement": "Asked at the Black Pools: the deepest gang struck a bronze door broad as a barn's at the bottom of the peat, the foreman has turfed it over and written to the Academy, and the ogres have come down a month early and lit a fire on Ogre Tor. The man the cutters dug out of the bog eleven summers ago says the right people must open it first, and he is fairly sure they are the ogres.",
+        "questDesignBrief": "A diplomatic dig. The sleeper knows the old trade-words; the ogre chief, who carries a cart wheel as a shield, remembers the store only in the slow song the band sings every night. The party must get the sleeper to Ogre Tor and back alive, teach or translate four-hundred-year-old words, keep bounty parties from shooting ogres at 80 Gold a head, and dig the door clear before a slip buries someone. Behind it is seed of a heather-wheat lost for centuries. Music, a feast or the carved grain at the Drystone Maze's centre can prove the story. Fighting the ogres wins a bounty and loses the language.\nComplication: the foreman's letter has reached the Academy, the Crown's surveyors claim anything that looks like gold, and the Council in Aurelis would claim the crop.\nPays: the cutters pool 60 Gold, the foreman adds 40 to keep his name off the Academy's paperwork, and the sleeper offers the first sack of seed.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bronze granary door under the Black Pools has been opened with the sleeper and the ogres both present and agreed, no ogre was killed for it, and the cutters have paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "sleeper",
+        "status": "hidden",
+        "objectives": {
+          "sleeper": true,
+          "tor": true,
+          "R1rLFP_6": true,
+          "TM6BtCCT": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 209
+      }
+    }
+  }
+}

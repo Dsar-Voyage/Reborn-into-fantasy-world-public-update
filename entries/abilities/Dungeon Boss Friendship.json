@@ -1,0 +1,24 @@
+{
+  "Dungeon Boss Friendship": {
+    "id": "Dungeon Boss Friendship",
+    "components": {
+      "Ability": {
+        "name": "Dungeon Boss Friendship",
+        "description": "Befriend a dungeon boss: speak to it before the fight, bring it a gift it values, admire its lair and listen to its long complaints about adventurers. It lets the party pass, gives directions to the next floor and warns of a trap or two. Once per dungeon, and the conversation costs a scene of very careful words. The Dungeon Core may object, and the boss still guards its own treasure. Word spreads among adventurers that you can do this, and some think it is cheating. The boss will ask you to visit again, and it means it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 953
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "hc_start_across_the_desk": {
+    "id": "hc_start_across_the_desk",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_start_across_the_desk",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct5Clue",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Goddess's Desk"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]op(y|ies)|[Gg]ive|[Hh]and|[Ww]ait|[Oo]rder|[Rr]ead|[Ss]it|[Pp]ut"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "hc_across_the_desk"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "objectiveId": "DUbR_G-7"
+          }
+        ],
+        "recurring": false,
+        "scope": "party",
+        "script": "const L=[\"visit_lot_nine\", \"visit_recruiter\", \"visit_auditor\", \"visit_sorry_dungeon\", \"visit_betrothed\", \"visit_let_go_party\", \"visit_destiny_merchant\", \"visit_talking_error\"].concat(storage.reIds||[]);for(const a of L){if(check({type:'narrative-event-status',eventId:a})==='active'){skip=true;break;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 617
+      }
+    }
+  }
+}

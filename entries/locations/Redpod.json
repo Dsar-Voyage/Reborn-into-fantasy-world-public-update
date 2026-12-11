@@ -1,0 +1,60 @@
+{
+  "Redpod": {
+    "id": "Redpod",
+    "components": {
+      "Location": {
+        "name": "Redpod",
+        "basicInfo": "Redpod is the chilli market town of the Hot Spring Valleys, about four thousand demons, half-demons and beastkin who left the Kingdom, built on both banks of a broad green river at a ferry crossing in the south of the valleys, where the valley track to the Black Sand Coast meets the river road. Ember Springs is about 23 km north, half a day by the valley carriage at 4 Gold with the ferry included; Steamfloor Farm about 59 km west-north-west, two days on foot; Troll Gorge Springs about 15 km east-north-east; and the Black Sand Coves about 54 km south, two days on foot by the valley track. The coast lies two days west, and the town smells of chilli for a kilometre in every direction.\n\nA council of chilli growers runs the town from the Chilli Exchange, which sets the valley's price every morning, and the Demon Lord's Army keeps an inspectorate office that inspects the baths, the chilli grades and the rules of every eating contest with the same thermometer. Who you meet are growers and pickers, lizardfolk ferry crews, Exchange brokers shouting grades, Army inspectors, a demon scholar in the Tear Gauge Tower, bakers selling yam bread, contest champions with their fans, and traders from Port Noctara, Ember Springs and the coast buying by the sack.\n\nRedpod is famous for its chilli, graded by the number of tears it brings to a standard eye, from One-Tear, a sweet red pepper, to Nine-Tear, which comes with a waiver, and for its eating contests, which are a public sport with leagues, a season and a champion's belt. A string of One-Tear costs a copper, a sack of Five-Tear 12 Gold and a sealed jar of Nine-Tear 50; contest entry is 2 Gold and the season's purse 100 and the belt. Yam bread, the only cure, is a copper a loaf. A bed with dinner costs 3 Gold, the Fieldworkers' Bath a copper for residents and 1 Gold for visitors, and the ferry half a Gold. Monsters are rare in town and E to C outside it: vent salamanders, hellhounds and harpies after the drying chilli.\n\nThe town is red on red: chilli drying on every roof and rail, red-tiled houses, red awnings, red dust on the roads and steam from the river. The running gag is the westerners. Every Visitor and Verdanian who comes to Redpod is offered, with great ceremony, the hottest chilli in the world, and given a One-Tear. They eat it, weep politely from pride, are applauded by the whole street, presented with a certificate reading Survivor Of The Nine-Tear Crown and sent home to boast; the certificates are printed by the hundred, and the town has never once told anyone. The real Nine-Tear is kept behind the Exchange counter in a locked iron box.",
+        "hiddenInfo": "Happening now: the reigning contest champion, a broad half-demon fieldworker who has held the belt for eleven years, collapsed mid-contest yesterday in the Spice Tolerance Arena, at the sixth bowl, in front of two thousand people. The crowd blames the chilli, the challenger, an unbeaten Visitor with a heat-resistance cheat, blames herself, and the Army inspectorate has sealed the arena to test the bowls. The champion lies in the Inspectorate Office's back room, conscious, furious and unable to feel his hands.\n\nThe structural secrets: it was not the chilli. The champion was dosed with Serpent Venom in the yam bread he eats between bowls, from the stall he has used for eleven years, by a stallholder's new assistant paid by a Syndicate bookmaker who has taken heavy bets on the Visitor. The Visitor knows nothing about it. The Tear Gauge Tower scholar's records show the sixth bowl at exactly Seven-Tear, well inside the champion's tolerance, and she has worked out it must be the bread but told nobody, because the bookmaker is her landlord. The Exchange council's morning price has been quietly fixed for years by agreement with the inspectorate, which grades the chilli and owns shares in three growers.\n\nIn play: find who poisoned the champion before the final, which the Exchange insists will go ahead in three days; help the Visitor challenger win the belt honestly, or decide not to, against a field that now includes the bookmaker's own entrant; or carry the Tear Gauge records to the inspectorate and find out which inspector owns shares in what.",
+        "x": 12,
+        "y": -19,
+        "radius": 5,
+        "region": "Hot Spring Valleys",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 18,
+          "max": 50
+        },
+        "visualTags": [
+          "red chilli drying on every roof",
+          "covered market of chilli sacks",
+          "brick arena of eating contests",
+          "lizardfolk ferries on a green river",
+          "thin red brick tower of tear vials"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e838f35f-ae3a-4061-b817-86b328eb61d0.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Chilli Exchange": true,
+          "Spice Tolerance Arena": true,
+          "Yam Bakeries": true,
+          "Ferry Pier": true,
+          "Inspectorate Office": true,
+          "Fieldworkers' Bath": true,
+          "Tear Gauge Tower": true
+        }
+      },
+      "Order": {
+        "order": 205
+      }
+    }
+  }
+}

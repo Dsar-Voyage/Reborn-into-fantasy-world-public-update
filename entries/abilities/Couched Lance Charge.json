@@ -1,0 +1,24 @@
+{
+  "Couched Lance Charge": {
+    "id": "Couched Lance Charge",
+    "components": {
+      "Ability": {
+        "name": "Couched Lance Charge",
+        "description": "Lower the lance, set it under your arm and charge: heavy piercing damage that unhorses a rider, punches through a shield or skewers a charging boar. The joust at the Aurelis spring festival is built around it, and a lance costs 25 Gold and breaks often. Costs heavy stamina for you and the mount. It needs twenty paces of straight run-up and a lance; in a forest, a narrow street or a dungeon there is no charge, and a braced spear stops the horse.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 370
+      }
+    }
+  }
+}

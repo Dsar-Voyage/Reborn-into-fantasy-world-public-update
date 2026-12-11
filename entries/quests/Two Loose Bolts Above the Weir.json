@@ -1,0 +1,33 @@
+{
+  "Two Loose Bolts Above the Weir": {
+    "id": "Two Loose Bolts Above the Weir",
+    "components": {
+      "Quest": {
+        "name": "Two Loose Bolts Above the Weir",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Tuskhand Union carter at the Old Waystation in Stonejaw Gorge",
+        "mainObjective": "Stop the payroll cart from falling at the bend above the Weir Pool and keep the gorge's peace",
+        "questLocation": "Stonejaw Gorge",
+        "questStatement": "C-rank work from a Tuskhand Union carter: tomorrow at dusk the Union's payroll cart runs the gorge with wages for three hundred miners in a strongbox, and a bracket-warden has found fresh spanner marks on the bend above the Weir Pool. She wants the line checked, the cart kept on it, and whoever did it found.",
+        "questDesignBrief": "A sabotage plot over an eighty-metre drop. Bracket work on ropes finds the two loosened bolts; watching the waystation on a carters' night finds the human salvage crew posing as weir surveyors, with a winch and diving gear, waiting to fish the box out of the pool. The party can tighten the bolts, stop the cart by a signal from Rattlecart, catch the crew, or let the cart fall and race them to the strongbox past the giant eel. The ogres at the ford have noticed the crew and assume the dwarves sent them, so a clumsy fight on their shingle breaks the toll and starts a war; the trolls can testify for the dwarves if asked, because they have been tightening the brackets by hand for decades.\nComplication: the crew's leader holds a forged dwarven survey permit, and the ogres will believe a crate falling at the bend before they believe anyone's word.\nPays: the Union pays 200 Gold for the payroll delivered, and the Clans' bounty pays 10 Gold a bracket section inspected.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Tuskhand Union's payroll strongbox has reached its miners safely or been recovered, the salvage crew's plot is stopped, and the ogres and trolls of Stonejaw Gorge have not gone to war with the carters. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "Yn5evt5W",
+        "status": "hidden",
+        "objectives": {
+          "payroll": true,
+          "Yn5evt5W": true,
+          "YSAtkoL2": true,
+          "YYD8Hp3r": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
+  }
+}

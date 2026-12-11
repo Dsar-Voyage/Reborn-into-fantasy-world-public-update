@@ -1,0 +1,33 @@
+{
+  "Lost Caravan on the Forest Road": {
+    "id": "Lost Caravan on the Forest Road",
+    "components": {
+      "Quest": {
+        "name": "Lost Caravan on the Forest Road",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild, posted through the Adventurer's Guild",
+        "mainObjective": "Find out what happened to the lost caravan and recover what can be saved",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "D-rank request: a caravan of four wagons left the Capital for Hajimari and never arrived, and the road shows no wreckage. The Merchant's Guild wants its people and goods found while anyone might still be alive.",
+        "questDesignBrief": "From Marisol it is three days by the Guild's supply wagon. An investigation in the woods: tracks, a sealed side path, a witness who saw lights. The answer can be monsters, bandits with an inside man, a fae detour, or a caravan master who staged it, and whatever took the wagons is stronger than the forest's usual F-rank fare. Survivors come first, and the player may choose to expose the client if the Guild's own people arranged it.\nComplication: the inside man is still among the survivors, and he knows which wagon carried what the Merchant's Guild never declared.\nPays: the Merchant's Guild pays 120 Gold plus a tenth of the goods recovered.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fate of the lost caravan is known, its surviving people are safe, and the Merchant's Guild has paid for the result. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "xTkDM7Oh",
+        "status": "hidden",
+        "objectives": {
+          "goods": true,
+          "xTkDM7Oh": true,
+          "uUq-r6KU": true,
+          "c16alRi5": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
+  }
+}

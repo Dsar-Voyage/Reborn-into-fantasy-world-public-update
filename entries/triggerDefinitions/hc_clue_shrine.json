@@ -1,0 +1,66 @@
+{
+  "hc_clue_shrine": {
+    "id": "hc_clue_shrine",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_shrine",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Shrine"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]op(y|ies)|[Cc]arbon|[Yy]ellow|[Pp]aper|[Ff]orms?\\b|[Cc]ertificate|[Rr]eceipt|[Dd]ocument"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): the party has raised the yellow copy at the shrine. Linnet Shrineflame answers with what she has: eleven copies left on her steps this month, each the holder's copy of a Visitor's arrival form from the Goddess's Desk, printed 'Holder's Copy: keep this for your records', with the Goddess's signature and an empty line marked 'Received by holder'. She asks to keep the party's copy for the shrine's records, and says the chief's Visitor Ledger might match them. She does not mention her dreams unless the party asks about dreams or the Goddess. Do not explain the copies."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct1Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "shrine"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "journal"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "2I5sPwGK"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 603
+      }
+    }
+  }
+}

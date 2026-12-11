@@ -1,0 +1,30 @@
+{
+  "cheat_combo_counter_break": {
+    "id": "cheat_combo_counter_break",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_combo_counter_break",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Combo Counter"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "lessThanOrEqual",
+            "value": "E Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Combo Counter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.combo=S.combo||{},k=o[c]=o[c]||{n:0,b:0},n=k.n||0;k.n=0;if(n<3){skip=true}else{effects.push({type:'story',instruction:'COMBO COUNTER: the '+n+'-streak breaks with a sad little sound only '+c+' hears. The counter is back to zero. One line.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 462
+      }
+    }
+  }
+}

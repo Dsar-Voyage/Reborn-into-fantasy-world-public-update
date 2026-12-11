@@ -1,0 +1,24 @@
+{
+  "Limit Break": {
+    "id": "Limit Break",
+    "components": {
+      "Ability": {
+        "name": "Limit Break",
+        "description": "Push past your stat caps for a few turns: all attributes rise, every check gains the bonus, and your aura flares visibly as the status screen's numbers spin. Costs most of your stamina and mana and ends in collapse; once per day. Enemies can see the clock on it, and anyone of truly higher level simply waits it out.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Growth Cheat",
+            "amount": 1
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 105
+      }
+    }
+  }
+}

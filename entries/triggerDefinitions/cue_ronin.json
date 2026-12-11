@@ -1,0 +1,30 @@
+{
+  "cue_ronin": {
+    "id": "cue_ronin",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_ronin",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Ronin"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]word|[Kk]atana|[Bb]ow\\b|[Dd]uel|[Cc]halleng|[Dd]ebt|[Hh]onou?r|[Dd]raw (my|the)|[Ss]heathe"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ss]word|[Kk]atana|[Bb]ow\\b|[Dd]uel|[Cc]halleng|[Dd]ebt|[Hh]onou?r|[Dd]raw (my|the)|[Ss]heathe)/.test(_A)){skip=true;}else{var K='cue_ronin',T='Ronin',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Ronin: when a sword is drawn, a debt arises or a challenge is spoken, the character's code takes the stage: the bow, the clean decisive cut, the refusal of a shortcut, a bribe or the last dumpling. Extra result: an honest opponent accepts terms (a duel to first blood, a debt paid in work) that saves a fight or a life, and bandits unsettled by the courtesy hesitate a heartbeat. Townsfolk trust a ronin with their coin; old lords' retainers stiffen; someone always asks about the last lord, and the answer waits for the third drink.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 353
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Ogre-Felling Cleave": {
+    "id": "Ogre-Felling Cleave",
+    "components": {
+      "Ability": {
+        "name": "Ogre-Felling Cleave",
+        "description": "A blow built for things three times your height: heavy slashing or bludgeoning damage aimed at the knee, the hip or the jaw that staggers trolls, ogres and minotaurs and drops them to one knee. The Guild in Gatehold awards a small badge for the first ogre. Spends most of your stamina in one swing. Against human-sized foes it is wasteful and slow, and if it misses, the thing three times your height gets to answer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 195
+      }
+    }
+  }
+}

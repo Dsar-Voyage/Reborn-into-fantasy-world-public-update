@@ -1,0 +1,35 @@
+{
+  "Maid Uniform": {
+    "id": "Maid Uniform",
+    "components": {
+      "ItemDefinition": {
+        "name": "Maid Uniform",
+        "category": "Armor",
+        "slot": "body",
+        "description": "A maid's long black dress with white apron, cuffs and headpiece in the Verdanian household style, or the matching butler's tailcoat and waistcoat. Cut for work and reinforced at the forearms by servants who have learned to block. It protects little, and nobody questions where a servant is going. About 30 Gold. [ Livery tailor | Common | Tailored to the wearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 1
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 6
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

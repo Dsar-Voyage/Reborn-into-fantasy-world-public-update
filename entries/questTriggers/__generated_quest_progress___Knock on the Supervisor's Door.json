@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Knock on the Supervisor's Door": {
+    "id": "__generated_quest_progress__/Knock on the Supervisor's Door",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Knock on the Supervisor's Door",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Goddess has accepted that she is the Department's supervisor and has signed the order undoing the mistaken cat grant behind the Supervisor's Door. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Knock on the Supervisor's Door"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 336
+      }
+    }
+  }
+}

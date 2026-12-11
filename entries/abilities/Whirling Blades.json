@@ -1,0 +1,29 @@
+{
+  "Whirling Blades": {
+    "id": "Whirling Blades",
+    "components": {
+      "Ability": {
+        "name": "Whirling Blades",
+        "description": "Spin through a crowd of enemies, cutting each once for slashing damage with the bonus in a single flowing dance. Sparks and a ring of afterimages. Costs heavy stamina and ends with you winded. Single large foes gain little from it, a shield wall stops the spin, and in a narrow corridor you hit the walls.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blade Dancer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "amount": 20
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 171
+      }
+    }
+  }
+}

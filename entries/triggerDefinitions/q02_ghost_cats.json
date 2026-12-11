@@ -1,0 +1,49 @@
+{
+  "q02_ghost_cats": {
+    "id": "q02_ghost_cats",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_ghost_cats",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Portamarra"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cats' Payroll Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Audit the Ghost Cats",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Cats' Payroll Office in Portamarra, looking for work, asking about the cats or noticing something odd about the payroll, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Audit the Ghost Cats"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a junior payroll clerk with ink to the elbow and a kitten asleep on her ledger leans over the human-height counter and asks, very quietly, whether the party can count. The fish barrel empties too slowly for four hundred and twelve cats, the weekly inspection is in three days, and she will not sign the roll on a lie. She offers 40 Gold from the office's audit fund and honorary inspector tags. Keep it short and let the party refuse; she will simply sigh and weigh the next cat."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
+      }
+    }
+  }
+}

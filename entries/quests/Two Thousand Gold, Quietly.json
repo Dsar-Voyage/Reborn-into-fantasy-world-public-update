@@ -1,0 +1,33 @@
+{
+  "Two Thousand Gold, Quietly": {
+    "id": "Two Thousand Gold, Quietly",
+    "components": {
+      "Quest": {
+        "name": "Two Thousand Gold, Quietly",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Slowbrook farm co-op, after a tied pickle vote in the Co-op Barn",
+        "mainObjective": "Raise the 2,000 Gold the noble house demands without any Slowbrook farmer using a cheat skill in public",
+        "questLocation": "Slowbrook Valley",
+        "questStatement": "E-rank request, chalked on the Co-op Barn board after the pickle vote tied three times: a noble house of the plains has bought the valley's deed and wants 2,000 Gold in back rents by the next new moon, or eviction. The co-op could pay it many times over with one dragon scale, and will not, because then everyone would ask where the scale came from.",
+        "questDesignBrief": "A heist in reverse: earn honest money in a valley of retired legends without anyone noticing what they are. The weekly market, a bulk sale to the Haverly and Menmura merchants, Guild contracts done by the party, or a loan against next year's pumpkins can raise it, and the party must keep thirty overpowered farmers from helping too well; a turnip the size of a cart sold in Menmura is news. The steward who reads the demand each week is nervous, polite and watching for something. Threatening him or his guards ends the valley's secret in a morning.\nComplication: the steward's real orders are to report who loses their temper first, and the demand was written to be unpayable without someone showing what they can do.\nPays: the co-op pays 50 Gold, a season's lodging at any farm and a jar from the winning pickle shelf, by unanimous vote for once.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The 2,000 Gold has been paid to the noble house's steward by the new moon, no Slowbrook farmer revealed their power in public to raise it, and the co-op has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "barn",
+        "status": "hidden",
+        "objectives": {
+          "barn": true,
+          "pay": true,
+          "3j90O_8V": true,
+          "9Z2svLMv": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
+  }
+}

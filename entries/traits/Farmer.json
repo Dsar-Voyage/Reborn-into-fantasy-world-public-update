@@ -1,0 +1,66 @@
+{
+  "Farmer": {
+    "id": "Farmer",
+    "components": {
+      "Trait": {
+        "name": "Farmer",
+        "description": "🌾 Soil, seasons and a hoe that doubles as a weapon. Farmers feed the Kingdom and are the slow-life genre's whole point. You gain +10 farming, +5 animal_taming, +5 survival, +2 vitality and +30 stamina, and start with Farming Tools, a Novice Tunic and Black Bread. Nobody respects the Job until the harvest fails, and a dungeon has no fields.",
+        "traitNarrativeEffects": "Farmers are the Kingdom's majority and least glamorous Job, so an adventuring farmer is a joke until the joke lifts a cart. They know weather, soil, animals and the tax collector's schedule, and a farm run on Earth knowledge becomes a village miracle. Stamina is their gift: a farmer outlasts a knight on a march. Nobles own the land and farmers remember it. Portrait: a plain tunic and work trousers, a straw or cloth hat, boots caked with earth, a hoe or farming tool carried like a staff, sun-weathered hands and face.",
+        "skills": [
+          {
+            "skill": "farming",
+            "modifier": 10
+          },
+          {
+            "skill": "animal_taming",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Harvest Hands",
+          "Scarecrow's Patience"
+        ],
+        "startingItems": [
+          {
+            "item": "Farming Tools",
+            "quantity": 1
+          },
+          {
+            "item": "Novice Tunic",
+            "quantity": 1
+          },
+          {
+            "item": "Black Bread",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  }
+}

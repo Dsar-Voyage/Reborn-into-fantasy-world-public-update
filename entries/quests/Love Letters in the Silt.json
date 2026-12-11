@@ -1,0 +1,33 @@
+{
+  "Love Letters in the Silt": {
+    "id": "Love Letters in the Silt",
+    "components": {
+      "Quest": {
+        "name": "Love Letters in the Silt",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a lady's companion from the Noble Quarter, at the Guild post with a handkerchief",
+        "mainObjective": "Find a noble lady's flushed bundle of love letters in the Lost Property Cistern and return them unread",
+        "questLocation": "Aurelis Undersewers",
+        "questStatement": "E-rank lost-property request: a bundle of letters tied with a lavender ribbon went down a drain in the Noble Quarter, and the lady who wrote them would like them back, dried, and unread. Her companion insists on the last word, twice.",
+        "questDesignBrief": "A treasure hunt with a privacy oath. The Lost Property Cistern refills from the city's drains every month and holds dozens of letter bundles; the right one has a lavender ribbon and a pressed violet. Approaches: wade and sieve the silt with borrowed sieves and luck; ask the sewer-keeper, who remembers where ribbons settle; follow rats, which hoard ribbon; or check the Guild's return ledger on the pillar. Reading the letters tells the party exactly who to blackmail, and then the quest is not this one. Giant leeches fasten on any leg that stays still.\nComplication: a second party hired by the lady's husband is sieving the same cistern for the same bundle, and he would pay well for it read.\nPays: the companion pays 40 Gold for the letters returned dry and unread, sworn on a Guild Card; the husband offers 80 Gold for them opened; the Guild takes its tenth of the lady's fee.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lady's lavender-ribboned letters have been recovered and handed back to her companion, and the party has sworn truthfully that they were not read. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "ZWT3YIO3",
+        "status": "hidden",
+        "objectives": {
+          "cistern": true,
+          "ZWT3YIO3": true,
+          "H9K0dRZ2": true,
+          "UMiCyPFK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

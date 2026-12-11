@@ -1,0 +1,24 @@
+{
+  "Night Hound Shade": {
+    "id": "Night Hound Shade",
+    "components": {
+      "Ability": {
+        "name": "Night Hound Shade",
+        "description": "Pull a hound of living shadow up out of the dark: it bites for dark damage, it sniffs out hidden foes, invisible thieves and mimics pretending to be chests, and it never barks. Costs mana to summon and a little each turn it stays. It fades the moment sunlight touches it, light spells hurt it badly, and it follows its nose, not your orders, once it has a scent. In a bright town square at noon it simply refuses to come.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 575
+      }
+    }
+  }
+}

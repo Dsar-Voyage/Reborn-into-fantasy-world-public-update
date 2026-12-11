@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Two Patrols, One Flagpole": {
+    "id": "__generated_quest_progress__/Two Patrols, One Flagpole",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Two Patrols, One Flagpole",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Both patrols have come and gone from Turncoat Tower without learning of each other, or the crew is safe under a lawful claim, nobody has been hanged, and the crew leader has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Two Patrols, One Flagpole"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
+  }
+}

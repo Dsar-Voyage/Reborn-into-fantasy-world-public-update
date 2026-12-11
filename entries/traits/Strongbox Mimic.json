@@ -1,0 +1,49 @@
+{
+  "Strongbox Mimic": {
+    "id": "Strongbox Mimic",
+    "components": {
+      "Trait": {
+        "name": "Strongbox Mimic",
+        "description": "🔐 Strongbox Mimic (Mimic, vault path): you are riveted iron, and your stomach holds a wagon of luggage. +2 vitality, +1 willpower, +30 health, +10 appraisal; learn Swallowed Luggage. At level 30 it becomes Royal Treasury Mimic.",
+        "traitNarrativeEffects": "The party stops buying item bags and starts asking politely. Portrait: a knee-high riveted iron strongbox with an ornate lock, its lid parted on teeth and a tongue.",
+        "skills": [
+          {
+            "skill": "appraisal",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Stolen Apple Fib",
+          "Swallowed Luggage"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1428
+      }
+    }
+  }
+}

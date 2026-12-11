@@ -1,0 +1,25 @@
+{
+  "milestone_level_100": {
+    "id": "milestone_level_100",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_100",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 100
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=100,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the status screen briefly cannot display the character's level and shows a single word instead: Unlimited. Every System pane in the area chimes at once. The Goddess appears without an appointment, cries a little, and offers them exactly one wish she can actually grant, with conditions she reads aloud from a very long scroll. Kingdoms, the Guild and the Demon Continent all receive the news within a day. Play it as the summit of a legend, then hand the scene back to the player: the world goes on, and so do they.\"});effects.push({type:'write-boolean',key:\"ms_level_100_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 432
+      }
+    }
+  }
+}

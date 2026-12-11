@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Stand-In Ambassador's Noon Insult": {
+    "id": "__generated_quest_progress__/Stand-In Ambassador's Noon Insult",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Stand-In Ambassador's Noon Insult",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Old Vessaro's insult has been delivered at the Insult Pavilion of the Lashed Fleet at noon, by the player or by the real stand-in, and the cities have parted without a new feud. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Stand-In Ambassador's Noon Insult"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 392
+      }
+    }
+  }
+}

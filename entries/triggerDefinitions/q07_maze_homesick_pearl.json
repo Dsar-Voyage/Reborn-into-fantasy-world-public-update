@@ -1,0 +1,45 @@
+{
+  "q07_maze_homesick_pearl": {
+    "id": "q07_maze_homesick_pearl",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_maze_homesick_pearl",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Shell Nobody Has Read"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sing the Homesick Pearl Home",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Coral Maze"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sing the Homesick Pearl Home"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): a Court herald in a shell collar finds the party, bows with a faintly embarrassed air and presents the Monarch's seal. The Court has accepted the warning: the pearl under the Coral Maze's Giant Clam is a piece of the throne, the Maze grows a few more paces toward the city each morning, and the Court asks the party who read the shell to settle it. 120 Gold. A few sentences; the player may refuse, and the herald will write that down."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 293
+      }
+    }
+  }
+}

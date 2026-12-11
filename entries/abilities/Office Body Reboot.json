@@ -1,0 +1,24 @@
+{
+  "Office Body Reboot": {
+    "id": "Office Body Reboot",
+    "components": {
+      "Ability": {
+        "name": "Office Body Reboot",
+        "description": "The morning runs around Hajimari Village finally pay off: once a day, ignore the first bout of exhaustion that would slow you, and keep marching, climbing or fighting as if fresh, with the bonus to the check that would have tired you. Costs nothing but the dawn jogs you must keep doing; skip three mornings and it lapses until you start again. Your old desk-job back still complains loudly about it, and a second bout of exhaustion that day lands in full.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 380
+      }
+    }
+  }
+}

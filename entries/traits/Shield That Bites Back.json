@@ -1,0 +1,43 @@
+{
+  "Shield That Bites Back": {
+    "id": "Shield That Bites Back",
+    "components": {
+      "Trait": {
+        "name": "Shield That Bites Back",
+        "description": "📦 A shield made from the lid of a tamed mimic, still alive, still hungry and very attached to you. You gain +3 shield_defense, +3 monster_lore and the technique Turtle Shell Crouch, and start with a Mimic-Lid Shield. It blocks like a stout iron-bound oak shield, and whatever strikes it gets bitten back by a row of wooden teeth. The cost is care: it must be fed a little meat or monster scrap daily or it sulks, bites you and refuses to open; it snaps at food in markets and chews keys, coins and sleeves when bored.",
+        "traitNarrativeEffects": "It looks like a chest lid painted with teeth until it yawns. Guards ask the subject to muzzle it in town, then argue over who has to check. Delvers who lost a friend to a mimic have complex feelings about it; Tamers and scholars want to study it, and the Guild has filed it as both equipment and companion. It fights on its own: a striking sword is caught for a heartbeat and a goblin's hand gets nipped. Monster lore grows with it: what mimics eat, why they sulk and how to calm one in a hoard full of its wild cousins. Counters: fire, attacks from behind it, enemies who avoid the shield and a missed meal at the worst moment. Portrait: a round wooden shield shaped like a chest lid with iron bands and a fringe of wooden teeth along its rim, carried on one arm.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 3
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Turtle Shell Crouch"
+        ],
+        "startingItems": [
+          {
+            "item": "Mimic-Lid Shield",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 560
+      }
+    }
+  }
+}

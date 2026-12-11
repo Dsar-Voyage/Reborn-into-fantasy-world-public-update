@@ -1,0 +1,24 @@
+{
+  "Light Body Step": {
+    "id": "Light Body Step",
+    "components": {
+      "Ability": {
+        "name": "Light Body Step",
+        "description": "Lighten your body with qi for a turn: you leap three times higher than normal, run across water for a few steps and land without a sound. Costs stamina. Heavy armour, a full pack or a passenger cancels it entirely. You cannot stay in the air, only jump, and landing on something that is not there is still a problem. Village children who see it follow you for days asking to be taught, and they will not accept no.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "qi_cultivation",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 718
+      }
+    }
+  }
+}

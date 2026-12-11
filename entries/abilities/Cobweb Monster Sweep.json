@@ -1,0 +1,24 @@
+{
+  "Cobweb Monster Sweep": {
+    "id": "Cobweb Monster Sweep",
+    "components": {
+      "Ability": {
+        "name": "Cobweb Monster Sweep",
+        "description": "Take the broom to the cellar or the attic and sweep the lot out: spider nests, slime trails, rat swarms and the small monsters living in the corners, with brisk bludgeoning damage to anything under knee height. Grants the bonus to the sweep. Costs stamina and the broom's bristles. Villagers pay a few Gold per cellar. Anything larger than a dog takes offence rather than leaving, and a giant spider is a fight, not a chore.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1093
+      }
+    }
+  }
+}

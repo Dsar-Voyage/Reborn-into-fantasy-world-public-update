@@ -1,0 +1,24 @@
+{
+  "Gang Stand-Down": {
+    "id": "Gang Stand-Down",
+    "components": {
+      "Ability": {
+        "name": "Gang Stand-Down",
+        "description": "Walk into a bandit camp's firelight, name the leader and tell the gang to stand down, and they lower their weapons without a fight. Grants the bonus to intimidation against a whole gang. Costs a heavy store of willpower, and you must look certain the whole time. Their boss may still test you, alone, at dawn, to keep his position, and a gang that is cornered, starving or under orders from someone scarier than you will fight anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1212
+      }
+    }
+  }
+}

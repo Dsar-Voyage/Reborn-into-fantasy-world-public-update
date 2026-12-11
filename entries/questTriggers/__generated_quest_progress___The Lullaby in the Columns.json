@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Lullaby in the Columns": {
+    "id": "__generated_quest_progress__/The Lullaby in the Columns",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Lullaby in the Columns",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Serpents are no longer being called to Basalt Organ Shore, the carver has been found, and her lullaby has been kept in a safe form or ended with her agreement. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Lullaby in the Columns"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 291
+      }
+    }
+  }
+}

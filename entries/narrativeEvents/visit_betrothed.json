@@ -1,0 +1,44 @@
+{
+  "visit_betrothed": {
+    "id": "visit_betrothed",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Former Betrothed",
+        "targetTurns": 3,
+        "beats": "A steward in house livery announces a visitor, and an adult noble in travelling clothes of good, slightly faded cloth enters: the Former Betrothed, whose engagement to the player was broken (by the player, by a royal dispensation, by a scandal at a ball, or by paperwork the player never knew existed; choose what fits the player's background, or let it be an engagement their family arranged long ago that the System now remembers). Both of them are adults. The Former Betrothed is composed, a little embarrassed and very direct. They explain that the broken engagement left their house with a debt, a scandal and a worse match being arranged for them, and they have come with two proposals in a leather folder: settle the house's claim properly in the Council registry, or play engaged again for one ball season so the worse match falls through. They do not flirt and do not beg. They leave the folder and their calling card and go before the tea goes cold. If anyone present is under eighteen, keep this strictly about the house's debt, with no romance at all. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: Settle It in Court"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: A Season of Pretending"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_betrothed",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Former Betrothed: \"The Broken Engagement: Settle It in Court\" (stand against them) and \"The Broken Engagement: A Season of Pretending\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

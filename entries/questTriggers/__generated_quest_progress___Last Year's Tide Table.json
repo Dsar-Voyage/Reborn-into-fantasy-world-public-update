@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Last Year's Tide Table": {
+    "id": "__generated_quest_progress__/Last Year's Tide Table",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Last Year's Tide Table",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The three new Visitors are off the Persistent Gull or safe in the Crow's Nest before the tide, nobody has drowned, a correct tide table is on the Hajimari board, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Last Year's Tide Table"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      }
+    }
+  }
+}

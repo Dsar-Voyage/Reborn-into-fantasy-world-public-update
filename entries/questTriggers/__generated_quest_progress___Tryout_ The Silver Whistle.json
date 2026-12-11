@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: The Silver Whistle": {
+    "id": "__generated_quest_progress__/Tryout: The Silver Whistle",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: The Silver Whistle",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate passed the swim test without help, stood a shift on the swimming line, answered a crab call and brought a swimmer in safely, and Calanthe and Blub signed Form P-2 and gave them the emblem. Volunteering, or a rescue someone else finished, does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: The Silver Whistle"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "q01_tower_twelve_committee": {
+    "id": "q01_tower_twelve_committee",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_tower_twelve_committee",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Signal Tower Eleven"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Knight to the Edge of the Board"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Committee Playing for Tower Twelve",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Committee Playing for Tower Twelve"
+          },
+          {
+            "type": "story",
+            "instruction": "TOWER TWELVE (once): the commander of Signal Tower Eleven asks the party into the Lamp Room and shuts the door. He admits that his opponent on Tower Twelve, a day's walk south along the ridge, has played far better these two winters than the man ever did, and he would like to know who he is really playing. He offers 40 Gold of his own and the honour of a move named after them. One short scene; the party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  }
+}

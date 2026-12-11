@@ -1,0 +1,49 @@
+{
+  "q07_organ_shore_lullaby": {
+    "id": "q07_organ_shore_lullaby",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_organ_shore_lullaby",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Basalt Organ Shore"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Black Sand Beach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Lullaby in the Columns",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Basalt Organ Shore, camping with the composers, listening to the columns, or asking what is wrong with the music?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Lullaby in the Columns"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the composers' camp the committee's chair is arguing with a fisherman about the harbourmaster's notice at the cliff head, 20 Gold for whoever is vandalising the coastline, and the committee's counter-notice beside it. The chair turns to the party: find out who is changing the shore's song, but keep the song; the committee will pay 90 Gold pooled. The fisherman says the crab pots are empty and a serpent was seen last night. Two or three sentences; the player may stay out of it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 280
+      }
+    }
+  }
+}

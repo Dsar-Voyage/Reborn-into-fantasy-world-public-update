@@ -1,0 +1,44 @@
+{
+  "q08_smoker_pearl_case": {
+    "id": "q08_smoker_pearl_case",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_smoker_pearl_case",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Black Smoker Spires"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Is a Fire Pearl a Pearl",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the surface by the Black Smoker Spires' Guild buoy and the merfolk clerk's raft, or asking about the Court's tenth on fire pearls?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Is a Fire Pearl a Pearl"
+          },
+          {
+            "type": "story",
+            "instruction": "BLACK SMOKER OFFER (once): at the boiling ring on the surface, a Guild dive captain clutching a wet sack of six glowing fire pearls is arguing with the merfolk clerk on her raft, who notes every word on a slate under a borrowed parasol. Seeing the party, the captain begs them to argue the case for him: 1,000 Gold if the pearls clear untaxed. The clerk politely agrees to hear it. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 345
+      }
+    }
+  }
+}

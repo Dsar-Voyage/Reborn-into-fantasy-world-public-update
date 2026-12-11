@@ -1,0 +1,24 @@
+{
+  "Dazzle Flash": {
+    "id": "Dazzle Flash",
+    "components": {
+      "Ability": {
+        "name": "Dazzle Flash",
+        "description": "Throw your palm open and a burst of white light goes off in a foe's eyes: one turn of blindness, and light holy damage to undead, which sizzle and shriek. Goblin ambushes, skeleton patrols and over-eager suitors all reel. Costs a little mana. Close your own eyes or share the fate, and so do allies who were looking at you. Creatures without eyes, slimes and golems, ignore it, and a foe with a hood or visor lowered loses nothing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 561
+      }
+    }
+  }
+}

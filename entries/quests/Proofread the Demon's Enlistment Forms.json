@@ -1,0 +1,33 @@
+{
+  "Proofread the Demon's Enlistment Forms": {
+    "id": "Proofread the Demon's Enlistment Forms",
+    "components": {
+      "Quest": {
+        "name": "Proofread the Demon's Enlistment Forms",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Vekk Formwright, recruiting officer of the Demon Lord's Army, under his black awning at the Horse Fair",
+        "mainObjective": "Find the error in the clan-tongue translation of the Army's enlistment forms before more of the young sign them",
+        "questLocation": "Thousand Tents",
+        "questStatement": "Asked at the Horse Fair: Vekk Formwright has noticed that young beastkin who read his new forms in their own tongue go pale at one clause, and he wants to know why before the Moot wrestles him over it. He is honest about citizenship, the bonus and the pension, and he would like his forms to be honest too.",
+        "questDesignBrief": "Audit the demon's paperwork. The forms were translated by a hired scribe paid by someone who wants the Army run off the steppe: clause eleven in the clans' tongue says 'for life' where the Army's own text says 'for a season', turning a season's service into something close to conscription. The party can compare the versions with a scholar, a Visitor's translation skill or a clan storyteller, trace the scribe through the Felt Bazaar, and find who paid him: the Knight Order recruiter across the lane, a Moot elder, or a Black Market Syndicate broker who sells exits from contracts. Wrestling Vekk is permitted by the Moot and settles nothing.\nComplication: three young wolfkin have already signed, and Vekk's rules say a signed form is a signed form, unless there is a form for that, which there is.\nPays: Vekk pays 40 Gold for an honest proofreading, on a form, and the Moot adds 20 for the three young released.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The false clause in the Army's clan-tongue enlistment forms has been found and corrected, the young who signed under it have been released, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "9stFWwyu",
+        "status": "hidden",
+        "objectives": {
+          "scribe": true,
+          "correct": true,
+          "9stFWwyu": true,
+          "kYTap-v9": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Honest-Price Glare": {
+    "id": "Honest-Price Glare",
+    "components": {
+      "Ability": {
+        "name": "Honest-Price Glare",
+        "description": "Glare at a cheating merchant, leaning on the counter, until they discover the price was a mistake, correct it and throw in an apple by way of apology. Grants the bonus to intimidation and trade to undo one overcharge. Costs only the glare. The merchant remembers your face, and the next time you are not watching, their prices quietly rise; honest merchants are offended and it fails on them, and guild shops simply call the watch.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1210
+      }
+    }
+  }
+}

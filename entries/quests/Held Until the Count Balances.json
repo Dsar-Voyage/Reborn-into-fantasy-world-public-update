@@ -1,0 +1,33 @@
+{
+  "Held Until the Count Balances": {
+    "id": "Held Until the Count Balances",
+    "components": {
+      "Quest": {
+        "name": "Held Until the Count Balances",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild clerk in the tent beside the Granary Hatch of the Counted Cellars",
+        "mainObjective": "Bring out the two parties held below by the dungeon's count without trapping anyone else",
+        "questLocation": "The Counted Cellars",
+        "questStatement": "D-rank rescue: the Counted Cellars have started counting adventurers, and a party counted on a board finds the exit stair will not open until the count balances, which means until another party enters. Two parties are below now, waiting politely for each other, and the Guild clerk wants them out without simply swapping them for new ones.",
+        "questDesignBrief": "A puzzle dungeon where arithmetic is a weapon. The party descends past rats in the Root Cellar Rows and the Rat King's Count, where every visitor adds a mark, to find the two held parties on the Ant Lattice. The census boards are the lock. The count can be balanced by a monster brought in to stand as an adventurer, a party member who writes themselves off the board, a scarecrow in a Guild card, an argument with the dungeon's chalk in its own terms, or a deal with the legion tally clerk above, who has added the line to her count and is delighted. Breaking a board brings the ants; killing the rat king, D-rank, frees no one but reduces the marks. Leaving a different party stuck is a failure.\nComplication: every party that enters is added to the line, including the rescuers, so the party must solve the count from inside it.\nPays: the Guild pays 100 Gold for both parties out, and the legion tally clerk adds 20 for a count that reconciles.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Both held parties have left the Counted Cellars, and no other party or person has been left trapped by the count in their place. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-pLO90QN",
+        "status": "hidden",
+        "objectives": {
+          "boards": true,
+          "balance": true,
+          "-pLO90QN": true,
+          "2NYZl8ny": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 58
+      }
+    }
+  }
+}

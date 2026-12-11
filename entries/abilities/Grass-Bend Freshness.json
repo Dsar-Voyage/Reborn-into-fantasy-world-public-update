@@ -1,0 +1,24 @@
+{
+  "Grass-Bend Freshness": {
+    "id": "Grass-Bend Freshness",
+    "components": {
+      "Ability": {
+        "name": "Grass-Bend Freshness",
+        "description": "Look at how far trampled grass has sprung back and tell whether a trail is an hour, half a day or a whole day old, so the party knows whether to hurry, set an ambush or turn back for the inn. The bonus applies to the chase. Costs a careful look at several places along the trail. Wind turns it into guesswork, frost freezes the blades flat, and short meadow grass after a mowing gives you nothing to read at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 455
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Gravity Affinity": {
+    "id": "Gravity Affinity",
+    "components": {
+      "Trait": {
+        "name": "Gravity Affinity",
+        "description": "🪐 Weight obeys you: a press that pins a knight, a lightness that lets a dwarf float. You gain +10 gravity_magic, +10 mana, resistance to gravity and the spells Gravity Press and Weightless; you are vulnerable to space. Gravity magic is slow, strange and brutal, and spatial casters slip out of it; it is also the affinity most likely to break the inn's floor.",
+        "traitNarrativeEffects": "Gravity casters are rare and alarming. They crush, pin and float, which wins fights against heavy foes and unmakes staircases. Their spells take a beat to set and cannot be aimed at what is already gone; space magic steps out of them. The Academy calls it an advanced elemental school; farmers call it the thing that flattened the barn. Dragons and giants hate them. Allies learn to stand well clear.",
+        "skills": [
+          {
+            "skill": "gravity_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Gravity Press",
+          "Weightless"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "space"
+        ],
+        "resistances": [
+          "gravity"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
+  }
+}

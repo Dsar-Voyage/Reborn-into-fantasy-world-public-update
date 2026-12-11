@@ -1,0 +1,49 @@
+{
+  "q06_waystation_wraith_queue": {
+    "id": "q06_waystation_wraith_queue",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_waystation_wraith_queue",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Waystation Seven"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Canteen"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Wraith in the Canteen Queue",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party eating or sheltering in the canteen at Waystation Seven, or talking with the cook?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Wraith in the Canteen Queue"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Nanra Tenspoon corrects a party member's spoon grip, then sits down opposite them, which she never does, and nods at the empty place at the end of the queue by the kitchen door. When the storm comes, she says, someone stands there, and the next patrol means to clear it. She asks the party to help: 80 Gold and a season of meals, D-rank. The party may refuse; she will correct their grip again."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 274
+      }
+    }
+  }
+}

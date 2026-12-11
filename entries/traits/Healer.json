@@ -1,0 +1,66 @@
+{
+  "Healer": {
+    "id": "Healer",
+    "components": {
+      "Trait": {
+        "name": "Healer",
+        "description": "💚 The party member nobody wants to lose: a caster whose spells close wounds and cure sickness. Healers are rare, overworked and politely kidnapped by nobles. You gain +10 healing_magic, +5 medicine, +5 herbalism, +2 willpower and +30 mana, and start with a Wooden Staff, Priest Vestments and two Low Healing Potions. You cannot kill anything alone and everyone will ask for free healing.",
+        "traitNarrativeEffects": "A healer in a village is a miracle and a queue; in a party, the reason anyone gets up again. Their magic mends flesh and purges poison and does almost nothing to a goblin's face, so they stand behind a shield. Nobles, guilds and armies compete for them, and the Church considers unlicensed ones a theological problem. Mana is the limit: a drained healer watches people die. Portrait: white or pale vestments or robes, a plain wooden staff, a satchel of herbs and bandages, a modest holy symbol possibly; clean hands, soft shoes, no armour.",
+        "skills": [
+          {
+            "skill": "healing_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Heal",
+          "Cure"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Priest Vestments",
+            "quantity": 1
+          },
+          {
+            "item": "Low Healing Potion",
+            "quantity": 2
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

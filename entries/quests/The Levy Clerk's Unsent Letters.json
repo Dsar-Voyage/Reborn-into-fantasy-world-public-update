@@ -1,0 +1,33 @@
+{
+  "The Levy Clerk's Unsent Letters": {
+    "id": "The Levy Clerk's Unsent Letters",
+    "components": {
+      "Quest": {
+        "name": "The Levy Clerk's Unsent Letters",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army levy clerk of Thunderdrum Terraces",
+        "mainObjective": "Carry the levy clerk's evidence about the forged double levy to Red Iron Hold before the new-moon vote at the Thunder Ring",
+        "questLocation": "Red Iron Hold",
+        "questStatement": "Delivery request: the levy clerk at Thunderdrum Terraces has a locked drawer of letters he wrote to the Castle and never sent, proving that the double levy came from a Demon General's staff and not the Lord's office. With the levy thrown, he wants them before the high chief of Red Iron Hold, where the clans vote by wrestling at the next new moon on whether to march west for that same General.",
+        "questDesignBrief": "A courier run with politics at both ends. The letters are triplicate, damning and heavy, the mountain paths take a day and a half, and the General's recruiting officer, a guest in the Hold since spring, will want them lost. Gurrum Ironback, the high chief, wants the vote honest even if it goes against him, and will read anything after an arm-wrestle. The letters can be read aloud at the Hall of Asking, handed over quietly or put before the gathering itself; the dragonkin champion, if he has learned the truth, may come along to shout.\nComplication: two clans have already pledged, the officer has been buying sake for the young warriors all season, and nobody wants to be told at a wrestling vote that they were fooled.\nPays: the clerk has 40 Gold and a great deal of gratitude; Gurrum Ironback pays 500 Gold for the truth before the vote.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The clerk's letters have reached Gurrum Ironback or the gathering at the Thunder Ring before the new-moon vote, and the clans have voted knowing what they say. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "letters",
+        "status": "hidden",
+        "objectives": {
+          "letters": true,
+          "HfY49YyE": true,
+          "sPB0ciW6": true,
+          "ZivaEosg": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 257
+      }
+    }
+  }
+}

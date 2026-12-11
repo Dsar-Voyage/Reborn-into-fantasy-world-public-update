@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Void Fourth Page": {
+    "id": "__generated_quest_progress__/The Void Fourth Page",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Void Fourth Page",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fourth tariff page at Tollbridge Fourteen has been proved void by the clan's own law and taken down before the next collection, and the bridge-dwarf has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Void Fourth Page"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

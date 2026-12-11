@@ -1,0 +1,25 @@
+{
+  "milestone_level_10": {
+    "id": "milestone_level_10",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_10",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=10,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the character's name has started to travel. Within the next scene or two, one adventurer of about the same strength decides, for a petty reason (a stolen quest, a borrowed table, a better nickname), that the character is their rival, and announces it loudly; the rival is persistent, not dangerous. The local tavern starts using a nickname taken from something the character actually did. That night a misdelivered card from the Goddess arrives in their pack, addressed to someone else and congratulating them anyway. Keep it light and do not repeat the Guild's promotion.\"});effects.push({type:'write-boolean',key:\"ms_level_10_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 423
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_drowned_acolytes": {
+    "id": "q05_drowned_acolytes",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_drowned_acolytes",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drowned Shrine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Tide Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Acolytes on a Drowned Field Trip",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party waiting at the Tide Gate for the water to fall, reading the tide board, or asking about work at the shrine?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Acolytes on a Drowned Field Trip"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): four acolytes in white robes stand at the Tide Gate holding hymn books over their heads against the spray, and the Guild tide board has a fresh notice for them: an E-rank escort into the Flooded Nave and back, 50 Gold from the Church. The senior acolyte asks the party very politely whether they know the noon hymn. A frog-man in the doorway croaks the first line of it. The player may refuse; the acolytes keep waiting."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 208
+      }
+    }
+  }
+}

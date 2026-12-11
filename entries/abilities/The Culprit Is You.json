@@ -1,0 +1,24 @@
+{
+  "The Culprit Is You": {
+    "id": "The Culprit Is You",
+    "components": {
+      "Ability": {
+        "name": "The Culprit Is You",
+        "description": "The dramatic accusation: gather everyone, lay out the case, point a finger, and if you are right, the culprit breaks and confesses on the spot. Grants the bonus to investigation and persuasion for the accusation. Once a case; costs your reputation if you are wrong, because accusing an innocent noble in front of witnesses is a disaster, possibly a lawsuit and certainly a scandal. A culprit with a solid alibi or a powerful patron may deny it anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1335
+      }
+    }
+  }
+}

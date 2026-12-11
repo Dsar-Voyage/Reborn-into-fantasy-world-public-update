@@ -1,0 +1,66 @@
+{
+  "Bell Exorcist": {
+    "id": "Bell Exorcist",
+    "components": {
+      "Trait": {
+        "name": "Bell Exorcist",
+        "description": "🔔 A ringer of the Holy Church's small bells, trained to toll the restless dead back to sleep and send stray ghosts on their way. You gain +10 sound_magic, +5 light_magic, +5 spirit_channeling, +2 willpower and +20 mana, learn Parting Toll and Graveside Whisper, and start with a Herald's Handbell, two flasks of Holy Water and Priest Vestments. Bells are loud, ghosts are chatty, and the neighbours have filed a complaint.",
+        "traitNarrativeEffects": "A bell exorcist hears what ghosts want before deciding what to do with them, and the narration should give each haunting a reason: a debt, a message, a furrow unfinished. Most are settled by a conversation and one clear note; a few need the whole ringing. The Church sends them to graveyards and cellars, villages call them for odd noises, and gargoyles sit and stare at their bell. Against the living they are a person with a loud bell, so a bandit is an honest problem, and so are deaf foes, silence spells and anything that was never dead. The trait grows from settling one ghost to quieting a cursed ruin. Portrait: plain white and grey priest vestments, a brass handbell on a leather strap, a flask of holy water at the belt, a calm, listening tilt of the head.",
+        "skills": [
+          {
+            "skill": "sound_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "light_magic",
+            "modifier": 5
+          },
+          {
+            "skill": "spirit_channeling",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Parting Toll",
+          "Graveside Whisper"
+        ],
+        "startingItems": [
+          {
+            "item": "Herald's Handbell",
+            "quantity": 1
+          },
+          {
+            "item": "Holy Water",
+            "quantity": 2
+          },
+          {
+            "item": "Priest Vestments",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1410
+      }
+    }
+  }
+}

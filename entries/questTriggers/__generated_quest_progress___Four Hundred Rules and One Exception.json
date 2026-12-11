@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Four Hundred Rules and One Exception": {
+    "id": "__generated_quest_progress__/Four Hundred Rules and One Exception",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Four Hundred Rules and One Exception",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The village's water petition has been heard in the Hall of the Court and granted, the party survived the supper without disgrace, and the village has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Four Hundred Rules and One Exception"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 236
+      }
+    }
+  }
+}

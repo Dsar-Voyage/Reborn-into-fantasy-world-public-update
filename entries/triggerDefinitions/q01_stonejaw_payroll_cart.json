@@ -1,0 +1,49 @@
+{
+  "q01_stonejaw_payroll_cart": {
+    "id": "q01_stonejaw_payroll_cart",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_stonejaw_payroll_cart",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Stonejaw Gorge"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Old Waystation"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Loose Bolts Above the Weir",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the gorge's old waystation, resting, talking with carters or trolls, or asking about the brackets, the toll or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Loose Bolts Above the Weir"
+          },
+          {
+            "type": "story",
+            "instruction": "PAYROLL WORRY (once): a Union carter in a long coat, warming her hands at the waystation hearth, shows the party a bright spanner mark she rubbed off a bolt on the bend above the weir. The payroll cart runs tomorrow at dusk with three hundred miners' wages. She offers 200 Gold from the Union to keep it on the rails and find who did it. The party may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  }
+}

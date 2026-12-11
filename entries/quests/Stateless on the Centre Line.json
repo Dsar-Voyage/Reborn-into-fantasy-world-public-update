@@ -1,0 +1,33 @@
+{
+  "Stateless on the Centre Line": {
+    "id": "Stateless on the Centre Line",
+    "components": {
+      "Quest": {
+        "name": "Stateless on the Centre Line",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Treaty of the Marchwater, as read aloud by both customs officers",
+        "mainObjective": "Get off Treaty Bridge lawfully into one realm or the other before nightfall, with the papers to prove it",
+        "questLocation": "Treaty Bridge",
+        "questStatement": "Treaty law, E-rank in difficulty and A-rank in courtesy. A person on the Centre Line without papers is in neither realm; each post admits only travellers with the other's exit stamp, and neither will stamp the exit of someone who never entered. Stepping off without a receipt is illegal entry on either bank.",
+        "questDesignBrief": "A farce of procedure solved by people. The treaty has a forgotten clause: a person of no realm may be admitted by joint stamp, witnessed by both officers at once, if a sponsor in either realm vouches for them. That means finding a sponsor among the passers-by (a carter, a pilgrim's priest, the notary for a fee, a Guild party), and getting both officers to stamp the same paper in public, which they have never done. The noon handshake on the line, when both officers meet and nobody watches the carts, is the one moment they stand together.\nComplication: the treaty's middle has moved since an arch was added on the Imperial side, and a person of no realm standing on the painted line is evidence in the repainting dispute; each officer would quietly prefer to admit the player to their own side and win the argument.\nPays: the treaty grants an admitted stateless arrival 10 Gold relief from the admitting realm; the carters share their winnings; a sponsor will want a favour back.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has stepped off the Centre Line of Treaty Bridge into one realm with a valid stamp from both customs posts or a lawful admission under the treaty, with no soldier giving chase. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "8GHdWkDC",
+        "status": "hidden",
+        "objectives": {
+          "stamps": true,
+          "8GHdWkDC": true,
+          "aZtvTm-n": true,
+          "vpTcxKJU": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 387
+      }
+    }
+  }
+}

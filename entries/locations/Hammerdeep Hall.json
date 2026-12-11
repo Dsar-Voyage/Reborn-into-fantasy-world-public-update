@@ -1,0 +1,59 @@
+{
+  "Hammerdeep Hall": {
+    "id": "Hammerdeep Hall",
+    "components": {
+      "Location": {
+        "name": "Hammerdeep Hall",
+        "basicInfo": "Hammerdeep Hall is the greatest of the nine dwarven halls of Ironhold, hall of the oldest clan and seat of the Clan Moot: a city of some twelve thousand cut into the central massif, lit by forge glow and by polished bronze mirrors that carry daylight down shafts from the peaks. The Moot-speaker of the oldest clan presides between sessions; hall-wardens keep the doors, forge-masters the forges, and a Merchant's Guild factor keeps the accounts honest. Travellers enter by the Great Gate Stair up the cliff face. Inside, the Moot Hall is the round chamber where the Moot meets twice a year and argues for weeks; the Hundred Forges fill a cavern with anvils and smoke; the Brewhouse Gallery is the brewery and the hall's loudest tavern; and the Guest Hearth is where outsiders sleep and are fed until unwell.\n\nThe cart road climbs north from Gatehold, two days by cart or one on horseback; Valcastra is about five days by carriage by way of Gatehold, and the offering stair of Skyfang Peak is four to five days' climb north. Prices are dwarven: a meal 1 Gold, a bed with dinner 3, a steel longsword 180, chainmail 160, plate 600, and a clan-marked dwarven longsword from 500, mark on the ricasso; a Mithril Ingot runs about 2,000 Gold when anyone will sell one. Ironhold Black is 1 Gold a tankard and free to anyone attempting it for the first time, before a witness.\n\nPlay here is commissions and rare materials, guarding ore carts, clearing old workings of rock-eaters, settling a clan grudge that began over a hat, and getting a motion through the Moot, which is a campaign in itself. The comedy hook is the Moot Hall seats, which have no backs, because the Moot has been debating whether they should have backs for a hundred and forty years. Below the Guest Hearth, forge-heated bathing pools, separated and with house robes at 2 Gold, are where dwarves on leave and adventurers soak, compare grudges and pretend not to be impressed by each other.",
+        "hiddenInfo": "Right now the Moot is in session, and the eight younger clans are moving to force an inspection of the oldest clan's deepest shaft, sealed a year ago behind a door of riveted iron at the back of the Hundred Forges. Since the sealing, mithril refined from that shaft holds enchantments nobody put into it, two smiths have stopped sleeping, and a blade on the racks hums at night in a key the Brewhouse singers cannot match. The oldest clan is stalling with procedural motions about chair backs. Structurally, the Moot Hall has ten seats, not nine. The tenth, black and never sat in, belongs under the original charter to the dragon on Skyfang Peak, which has never cast its vote, and the oldest clan is the only one that remembers why the seat exists.",
+        "x": 24,
+        "y": 2,
+        "radius": 5,
+        "region": "Ironhold Mountains",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Ironhold Clans",
+          "Merchant's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 50
+        },
+        "visualTags": [
+          "dwarven hall cut into a granite cliff",
+          "rows of glowing forges",
+          "bronze doors with clan marks",
+          "copper brewing vats",
+          "round stone council chamber"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3de5a8d-5066-4513-9daa-6958a506c199.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Great Gate Stair": true,
+          "Moot Hall": true,
+          "Hundred Forges": true,
+          "Brewhouse Gallery": true,
+          "Guest Hearth": true
+        }
+      },
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

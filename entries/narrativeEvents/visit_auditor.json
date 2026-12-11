@@ -1,0 +1,44 @@
+{
+  "visit_auditor": {
+    "id": "visit_auditor",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Auditor of Souls",
+        "targetTurns": 3,
+        "beats": "The air smells of incense and paper, and a tall angel in a plain grey robe with grey wings folded tight and small round spectacles is simply there: the Auditor of Souls, from the Goddess's Office. They carry a ledger the size of a door and a quill that writes by itself. They are not unkind, only thorough. They announce a routine audit of the player's record: their arrival, their skills, every use of a cheat or a gift, and one discrepancy they underline twice (an unreported title, a skill used more often than the paperwork allows, or a native whose name appears in the Visitor ledger by mistake). The System stamps a bracketed [Under Audit] title on the player's status. The Auditor offers two ways forward: contest the findings through the Church, or help the Office audit someone much worse. They close the ledger, apologise for the inconvenience in exactly the Goddess's tone, and fold away into the light. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Contest the Findings"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Field Inspector"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_auditor",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Auditor of Souls: \"The Audit: Contest the Findings\" (stand against them) and \"The Audit: Field Inspector\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

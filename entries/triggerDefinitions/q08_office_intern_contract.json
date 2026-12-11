@@ -1,0 +1,49 @@
+{
+  "q08_office_intern_contract": {
+    "id": "q08_office_intern_contract",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_office_intern_contract",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Goddess's Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Intern's Contract Was Never Filed",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Goddess's Desk, waiting there or talking with the intern or the Goddess, rather than going straight to the Departure Gate?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Intern's Contract Was Never Filed"
+          },
+          {
+            "type": "story",
+            "instruction": "GODDESS'S OFFICE OFFER (once): while the Goddess has stepped out, Ottilie Dawnbell, covering the desk, finds her own name misspelled on an empty folder and realises her contract was never filed. She asks the party, with great composure, whether they would help her file it before their number is called, and adds that the Goddess is in a meeting with Destiny. She can offer no Gold, only a voucher and her thanks. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 351
+      }
+    }
+  }
+}

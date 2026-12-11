@@ -1,0 +1,24 @@
+{
+  "Doom Countdown": {
+    "id": "Doom Countdown",
+    "components": {
+      "Ability": {
+        "name": "Doom Countdown",
+        "description": "Mark a foe's forehead with a countdown only they and you can see, three numbers glowing faintly: at the end of three turns they take heavy curse damage. Once a day. They know what is coming, and many spend those turns trying to flee, beg or kill you first, which is usually the point. Killing you ends the countdown, so guard yourself. Bards make songs of the Doom Mark, and enemies across the Western Marches start checking their foreheads in mirrors every morning.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 677
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "Nine In, Nine Out": {
+    "id": "Nine In, Nine Out",
+    "components": {
+      "Quest": {
+        "name": "Nine In, Nine Out",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Marisol Shell Walk, licensed at the Guild post on Shell Beach",
+        "mainObjective": "Lead the morning shell walk across Old Shell Island and bring all nine sightseers back to Shell Beach for the evening boat",
+        "questLocation": "Old Shell Island",
+        "questStatement": "Guild-licensed sightseeing contract: nine paying guests on the half-day shell walk across the moss ridges, a look into the Lung Caverns from the Moss Hut window, and back to Shell Beach for the evening boat. The caverns breathe every forty minutes, not the leaflet's hour, and one guest has not come for the view.",
+        "questDesignBrief": "A guided dungeon walk where the guide is responsible for everyone. Approaches: keep the group on the dated map's safe hexagons; handle shell crabs and moss slimes without frightening the guests, or by frightening them usefully; time the Moss Hut viewing between breaths; and keep counting. The heart is a grandmother on her fortieth walk who says the turtle used to hum, and wants to hear it once more.\nComplication: halfway round the island tilts as the turtle stirs, the dated map stops matching the corridors, and the guest with a crowbar in his picnic basket slips away toward the caverns and the scute hoard beyond.\nPays: the guide's fee of 1 Gold a head and tips, a 15 Gold bonus from the Shell Walk if all nine come back, and a look at the post-keeper's tremor log, which shows something the Guild has told nobody.",
+        "completionCondition": {
+          "type": "story",
+          "query": "All nine sightseers of the morning shell walk are back on Shell Beach, or accounted for, and the evening boat has left. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "v3ZatJ-a",
+        "status": "hidden",
+        "objectives": {
+          "ridges": true,
+          "stray": true,
+          "v3ZatJ-a": true,
+          "xD9mta4j": true,
+          "13nuoRH-": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 403
+      }
+    }
+  }
+}

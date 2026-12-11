@@ -1,0 +1,49 @@
+{
+  "q07_isle_castaway_vote": {
+    "id": "q07_isle_castaway_vote",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_isle_castaway_vote",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Isle of Probably"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Castaway Parliament"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Seventy-Fourth Castaway's Vote",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party attending the Castaway Parliament's nightly sitting, staying on the island, or asking the castaways for news?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Seventy-Fourth Castaway's Vote"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the upturned hull of the Castaway Parliament, once the soup is done and the party may speak, the Speaker lays the tiller mace across his knees and explains the arithmetic: thirty-seven to thirty-six, a new castaway who could make it a tie, a division tomorrow night, and a Guild cutter in the cove whose captain will pay 80 Gold to sail before the fog with it settled. Comedy played straight, two or three sentences; the player may stay out of it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 309
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Ricochet Calculation": {
+    "id": "Ricochet Calculation",
+    "components": {
+      "Ability": {
+        "name": "Ricochet Calculation",
+        "description": "Work out the angle in your head, mutter something about physics, and bank a shot off an iron door, a stone pillar or a cauldron to hit a target hiding behind cover: piercing damage, slightly reduced from the bounce. Costs a turn of calculation and the shot. It needs a hard, flat surface at a workable angle; wood, mud, cloth and a slime swallow the ball, and a miss can come back toward the party, which is everyone's least favourite lesson.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 264
+      }
+    }
+  }
+}

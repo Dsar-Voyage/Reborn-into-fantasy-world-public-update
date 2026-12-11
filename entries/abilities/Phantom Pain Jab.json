@@ -1,0 +1,24 @@
+{
+  "Phantom Pain Jab": {
+    "id": "Phantom Pain Jab",
+    "components": {
+      "Ability": {
+        "name": "Phantom Pain Jab",
+        "description": "Point at a foe and make them feel a wound that is not there: a stab in the ribs, a burn on the arm, a twisted ankle. They take mind damage, flinch and lose their next careful action. Costs mana and needs eye contact. The pain is gone a moment later and leaves no mark, which is why interrogators like it and the Academy forbids it on classmates. It fails entirely on golems, slimes, undead and anything without a mind to fool.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 659
+      }
+    }
+  }
+}

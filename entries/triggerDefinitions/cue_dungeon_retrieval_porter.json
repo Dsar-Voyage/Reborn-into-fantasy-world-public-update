@@ -1,0 +1,30 @@
+{
+  "cue_dungeon_retrieval_porter": {
+    "id": "cue_dungeon_retrieval_porter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_dungeon_retrieval_porter",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Dungeon Retrieval Porter"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Cc]arry|[Hh]aul|[Rr]escue|[Dd]rag|[Ll]ift|[Pp]ack|[Ff]allen|[Rr]etriev|[Ww]ounded)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_dungeon_retrieval_porter',T='Dungeon Retrieval Porter',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Dungeon Retrieval Porter: when something or someone heavy has to come out of a bad place, the character knows the method: the harness, the carry, which floors collapse and where parties tend to fall. Extra result: they move a fallen person or a full pack out at a steady pace without making the injury worse, and the Church can raise a body brought in whole. Rescued adventurers owe them a drink and remember it; other porters nod in the corridor.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 394
+      }
+    }
+  }
+}

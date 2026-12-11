@@ -1,0 +1,49 @@
+{
+  "q02_cliff_bushings": {
+    "id": "q02_cliff_bushings",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_cliff_bushings",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gatehold"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cliff Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Mithril Bushings for the Cliff Gate",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Cliff Gate in Gatehold at dusk or after, watching the closing ceremony, staying the night in the queue or asking the wardens about the gate, rather than hurrying through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mithril Bushings for the Cliff Gate"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: after the dusk ceremony, when the carters have settled in front of the canvas, the gate-warden takes the party aside to the guard gallery, and in short formal sentences tells them that the gate behind the curtain cannot shut. He needs mithril bushings cast at Hammerdeep Hall, he pays 300 Gold from the wardens' fund, and he asks for silence. The great key on his belt opens nothing. The party may refuse; he will ask them to forget what they saw."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
+  }
+}

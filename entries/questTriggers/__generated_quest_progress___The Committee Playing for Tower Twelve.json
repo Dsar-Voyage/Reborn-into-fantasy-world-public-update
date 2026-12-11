@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Committee Playing for Tower Twelve": {
+    "id": "__generated_quest_progress__/The Committee Playing for Tower Twelve",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Committee Playing for Tower Twelve",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has visited Tower Twelve, learned that its commander is dead and that his crew plays his side, and Signal Tower Eleven's commander has been told the truth or knowingly been told the party chose to keep it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Committee Playing for Tower Twelve"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Curse-Plant Antidote": {
+    "id": "Curse-Plant Antidote",
+    "components": {
+      "Ability": {
+        "name": "Curse-Plant Antidote",
+        "description": "Recall and brew from memory the antidote to a plant-born curse that no Holy Church cleric can lift: the sleeping-thorn curse, the blight that turns skin to bark, the flower that steals voices. Villages where the curse struck hold a festival for you. Costs a week of searching for rare ingredients in forests and markets. It works only on curses born of plants; curses of demons, gods or people are beyond it. Whoever planted the cursed plant may not be pleased to see it undone.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 881
+      }
+    }
+  }
+}

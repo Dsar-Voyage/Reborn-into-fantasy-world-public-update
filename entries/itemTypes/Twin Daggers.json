@@ -1,0 +1,35 @@
+{
+  "Twin Daggers": {
+    "id": "Twin Daggers",
+    "components": {
+      "ItemDefinition": {
+        "name": "Twin Daggers",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A matched pair of slim curved daggers in a cross-draw harness, balanced for fighting with both hands and for a quick throw. Favoured by assassins, catkin scouts and anyone who has watched a dark elf fight. The thin blades skid off plate, and a thrown one must be fetched. About 45 Gold the pair. [ Thieves' Guild cutler | Common | Both hands ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

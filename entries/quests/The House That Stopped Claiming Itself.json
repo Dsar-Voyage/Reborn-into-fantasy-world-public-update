@@ -1,0 +1,33 @@
+{
+  "The House That Stopped Claiming Itself": {
+    "id": "The House That Stopped Claiming Itself",
+    "components": {
+      "Quest": {
+        "name": "The House That Stopped Claiming Itself",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Union clerk at the Salvage Rights Office in Stiltwreck",
+        "mainObjective": "Find out what became of the diver of hull-room forty-one before her house goes into the drum",
+        "questLocation": "Stiltwreck",
+        "questStatement": "D-rank request, pinned by the Union clerk: for the first time in thirty years nobody filed the morning claim on hull-room forty-one, so by town law it is a wreck and goes into the drum tomorrow. Its owner, a dwarf diver, went down on an allotted hull in the Graveyard of Hulls four days ago and has not come back, and the clerk would like to know whether she is still an owner before he turns the drum.",
+        "questDesignBrief": "An investigation with a deadline of one turn of the drum. The two ledgers disagree about which hull she drew; the Diving Pier board shows her down and never up; the pilot who took her out is not drowned but hiding in the Kelp Brewery, paid to come home early. The truth: her line was cut, she reached an air pocket in a capsized hold in the Graveyard of Hulls, and she is tapping on the hull with a spanner, which the next diver on that token will hear. The party can file on the house itself for a copper to stop the lot, which is legal, and must then give it back.\nComplication: the hull she drew is one the Syndicate also wanted, and the pilot will not talk until he feels safer than he does.\nPays: the Union clerk pays 80 Gold from the office's fair tenth for a settled claim; the diver, if brought home alive, adds 40 and tells everyone in Stiltwreck for the rest of her life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has learned what became of the diver of hull-room forty-one, her house's claim has been settled at the Salvage Rights Office, and the clerk has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "WW33Agqc",
+        "status": "hidden",
+        "objectives": {
+          "diver": true,
+          "WW33Agqc": true,
+          "qC8ExpTD": true,
+          "nu9hD86Z": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 326
+      }
+    }
+  }
+}

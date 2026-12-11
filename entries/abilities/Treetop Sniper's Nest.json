@@ -1,0 +1,24 @@
+{
+  "Treetop Sniper's Nest": {
+    "id": "Treetop Sniper's Nest",
+    "components": {
+      "Ability": {
+        "name": "Treetop Sniper's Nest",
+        "description": "Spend a turn climbing into a tree, rooftop or rock ledge and settling into a comfortable perch: every shot for the rest of the scene gains range and accuracy, and enemies below struggle to reach you. Costs a turn to climb and settle. Leaving the perch ends it, a fire or an axe at the trunk forces you down, and harpies, wyverns and anything else that flies sees your nest as a convenient lunch counter.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "archery",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 229
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Rival-to-Friend Warmth": {
+    "id": "Rival-to-Friend Warmth",
+    "components": {
+      "Ability": {
+        "name": "Rival-to-Friend Warmth",
+        "description": "Turn a rival's grudge into grudging respect in one honest talk over a drink, owning your part, admiring theirs. They stop sabotaging you and may even help once. Grants the bonus to charm with that rival. Once a season per rival; costs your pride and a round at the tavern, about 2 Gold. It does not make them a friend, only a fair rival, and a rival whose grudge is about a real wrong you did needs an apology and amends, not warmth.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1286
+      }
+    }
+  }
+}

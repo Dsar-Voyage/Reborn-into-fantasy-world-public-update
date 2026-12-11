@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Is There Still Many": {
+    "id": "__generated_quest_progress__/Is There Still Many",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Is There Still Many",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The trolls have gone back inside Troll King's Larder with enough to eat, and the shrine's keeper knows who emptied it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Is There Still Many"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 259
+      }
+    }
+  }
+}

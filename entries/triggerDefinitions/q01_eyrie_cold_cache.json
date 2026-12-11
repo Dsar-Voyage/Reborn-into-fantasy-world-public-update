@@ -1,0 +1,45 @@
+{
+  "q01_eyrie_cold_cache": {
+    "id": "q01_eyrie_cold_cache",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_eyrie_cold_cache",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Eyrie of the Ninth Wing"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Courier Who Smells of Nothing"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Eggs in the Syndicate's Cold Cache",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Eggs in the Syndicate's Cold Cache"
+          },
+          {
+            "type": "story",
+            "instruction": "THE EGGS (once): a groom runs up from the stables with the captured courier's papers, or the Wing-Captain brings them herself: the three eggs are in a Syndicate ice house three days south, and a buyer from Valcastra is coming for them. She asks the party to bring them home warm before they hatch, for 700 Gold and a year of free flights. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

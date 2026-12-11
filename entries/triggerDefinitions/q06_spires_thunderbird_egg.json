@@ -1,0 +1,49 @@
+{
+  "q06_spires_thunderbird_egg": {
+    "id": "q06_spires_thunderbird_egg",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_spires_thunderbird_egg",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glassneedle Spires"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Storm Ledge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Guard the Thunderbird's Last Egg",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party camping or resting on the Storm Ledge, talking with the collectors or asking about the spires?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Guard the Thunderbird's Last Egg"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the Storm Ledge, after the metal check, an Academy scholar from Calmeye with copper instruments wrapped in leather asks the party, between gusts, whether they can protect a thunderbird. Her spire stopped taking lightning and she is carrying her egg about, furious, with egg hunters on the slopes. The Academy pays 2,000 Gold for it settled on struck glass, A-rank, and 200 a feather. The party may refuse; the scholar will write that down as well."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
+  }
+}

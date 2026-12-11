@@ -1,0 +1,30 @@
+{
+  "cheat_fortune_cookie_oracle": {
+    "id": "cheat_fortune_cookie_oracle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_fortune_cookie_oracle",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Fortune Cookie Oracle"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Ss]leep\\b|asleep|[Gg]o to bed|[Tt]urn in for|[Bb]ed down|until (morning|dawn)|for the night"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Fortune Cookie Oracle\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.cookie=S.cookie||{};if(T<(o[c]==null?-99:o[c])+6){skip=true}else{o[c]=T;effects.push({type:'story',instruction:'FORTUNE COOKIE ORACLE: when '+c+' wakes, a warm fortune cookie is in their pocket. Inside is one prophecy about the coming day, phrased like a fortune cookie (\"A tall stranger will owe you soup.\"): vague, never saying when or how, and true. The day must keep it, in a way nobody expects. Crumbs everywhere.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 474
+      }
+    }
+  }
+}

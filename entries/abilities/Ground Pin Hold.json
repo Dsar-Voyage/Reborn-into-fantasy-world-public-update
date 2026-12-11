@@ -1,0 +1,24 @@
+{
+  "Ground Pin Hold": {
+    "id": "Ground Pin Hold",
+    "components": {
+      "Ability": {
+        "name": "Ground Pin Hold",
+        "description": "Take a foe to the floor and pin them there, your weight on their chest and their wrists trapped, so they cannot rise, strike or cast any spell that needs hands or gestures. A knee on the chest deals light bludgeoning damage each turn. Costs stamina each turn, and you can do nothing else while pinning. Spells cast by voice alone still work, so stuff a glove in the mage's mouth if the party has one spare; a foe much heavier than you rolls you off.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 336
+      }
+    }
+  }
+}

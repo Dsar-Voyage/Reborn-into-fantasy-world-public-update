@@ -1,0 +1,24 @@
+{
+  "Sealed Pocket Room": {
+    "id": "Sealed Pocket Room",
+    "components": {
+      "Ability": {
+        "name": "Sealed Pocket Room",
+        "description": "Seal a room so completely that sound, scrying, mana sense and messenger spells cannot pass out of it for a day, and nobody outside can find the door at all: it simply slides out of their attention. The Verdanian Crown hires casters who know it for treaty talks and the Thieves' Guild hires them for less noble ones. Costs a heavy draw of mana and an hour of weaving. Anyone inside can open it, which breaks it, and food and air run out at the normal rate.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 798
+      }
+    }
+  }
+}

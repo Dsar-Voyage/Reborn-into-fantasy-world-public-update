@@ -1,0 +1,30 @@
+{
+  "cue_fishmonger": {
+    "id": "cue_fishmonger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_fishmonger",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Fishmonger"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ff]ish|[Qq]uay|[Dd]ock|[Hh]arbou?r|[Gg]ut\\b|[Cc]atch\\b|[Mm]arket|[Hh]aggl|[Ss]cale)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_fishmonger',T='Fishmonger',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Fishmonger: at quays, markets and anything with scales the character can tell a fresh fish from a three-day one at ten paces and a real sea serpent scale (about 30 Gold) from a painted fake. Extra result: they gut and sell fast, haggle a fair price down by a Gold or two, and hear one rumour from the boats about what is moving at sea. Boat crews shout their names across the water; rival stalls shout louder.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 405
+      }
+    }
+  }
+}

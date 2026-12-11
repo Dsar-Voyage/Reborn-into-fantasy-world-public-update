@@ -1,0 +1,24 @@
+{
+  "Smoke Flask Mix": {
+    "id": "Smoke Flask Mix",
+    "components": {
+      "Ability": {
+        "name": "Smoke Flask Mix",
+        "description": "Brew a stoppered flask that bursts into a thick white smoke cloud when thrown, filling a room or a road for three turns. Enemies inside cannot see to aim, so the party can flee, regroup or sneak past. Cheap at two Gold of materials. It does nothing but blind: no damage, no sleep, no choking, and it smells faintly of burnt sugar. Wind scatters it in a turn, wolves and goblins still follow their noses through it, and anything with mana sense sees right through.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 862
+      }
+    }
+  }
+}

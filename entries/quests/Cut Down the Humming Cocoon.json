@@ -1,0 +1,33 @@
+{
+  "Cut Down the Humming Cocoon": {
+    "id": "Cut Down the Humming Cocoon",
+    "components": {
+      "Quest": {
+        "name": "Cut Down the Humming Cocoon",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Court ranger's permit desk at the Webbed Bridge, countersigned by the Adventurer's Guild runner",
+        "mainObjective": "Cut the wrapped Court ranger out of the Cocoon Gallery alive before the Spider Matron re-forms at the new moon",
+        "questLocation": "Silkdeep Gully",
+        "questStatement": "C-rank request, Court and Guild jointly: a ranger patrol sent to cut the webs back from a canopy hamlet has not come back, and one of them is wrapped alive somewhere in the Cocoon Gallery, still humming. The Spider Matron re-forms at the new moon, four nights off. No fire, of any kind, for any reason.",
+        "questDesignBrief": "A rescue in a C-rank dungeon that punishes the obvious plan. The humming cocoon is one of dozens; it can be found by listening, by a tracker reading which trip-lines the D-rank ceiling spiders patrol, by following a weaver to its larder, or by a sensing skill. The ranger is cut free with good steel or the ranger's long-handled hook, carried up a walkway that narrows by a stride each dusk, and rested in Weavers' Hollow, where spiders stop at the arch. Fighting is possible, but every spider that falls brings down more web, and one spark brings the roof down on everyone.\nComplication: two other cocoons are humming too, one of them a Visitor who went in alone with a lantern, and the patrol's second ranger was last seen heading down toward the Blade Mantis Run.\nPays: the Court pays 200 Gold through the Guild runner on the ranger's return, and the runner adds 50 for the second ranger, found alive or found at all.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wrapped Court ranger has been cut out of the Cocoon Gallery and brought alive out of Silkdeep Gully to the Webbed Bridge, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "permit",
+        "status": "hidden",
+        "objectives": {
+          "permit": true,
+          "out": true,
+          "5U4bIZ5G": true,
+          "A6CQh0Un": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
+      }
+    }
+  }
+}

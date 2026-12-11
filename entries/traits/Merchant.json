@@ -1,0 +1,66 @@
+{
+  "Merchant": {
+    "id": "Merchant",
+    "components": {
+      "Trait": {
+        "name": "Merchant",
+        "description": "💰 Buy low in the village, sell high in the Capital and let adventurers do the bleeding. Merchants run the Kingdom's economy and know it. You gain +10 trade, +5 persuasion, +5 appraisal, +2 charisma and +10 stamina, and start with a Quill and Ledger, a Map of the Kingdom and a Traveler's Cloak. No starting fortune, bandits can read a wagon, and the Merchant's Guild charges dues.",
+        "traitNarrativeEffects": "A town is a price list and a dungeon is inventory. Merchants talk down shopkeepers, weigh a counterfeit coin and know which noble is quietly broke. The Merchant's Guild is their protection and tax, the Black Market Syndicate their temptation, and combat something they hire for. Guards wave them through; nobles need them and look down on them. Portrait: a well-cut travelling coat or vest, a ledger and quill case at the belt, a coin purse, a map tube, rings or a signet of a trading house; practical but prosperous.",
+        "skills": [
+          {
+            "skill": "trade",
+            "modifier": 10
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "appraisal",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Haggle",
+          "Market Sense"
+        ],
+        "startingItems": [
+          {
+            "item": "Quill and Ledger",
+            "quantity": 1
+          },
+          {
+            "item": "Map of the Kingdom",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

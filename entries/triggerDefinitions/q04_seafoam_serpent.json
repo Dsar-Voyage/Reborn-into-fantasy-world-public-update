@@ -1,0 +1,49 @@
+{
+  "q04_seafoam_serpent": {
+    "id": "q04_seafoam_serpent",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_seafoam_serpent",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Seafoam Stage"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Handshake Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Serpent Who Sings Along",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Seafoam Stage Handshake Hall or watching the evening show, rather than just passing along the pier?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Serpent Who Sings Along"
+          },
+          {
+            "type": "story",
+            "instruction": "SEAFOAM STAGE (once): in the Handshake Hall after a show, between fainting fans, the stage manager steers the party to the window and points: out past the rail a long dark head is just going under. It sings along with the chorus. The Merchant's Guild wants it killed; he would prefer it simply went home. 45 Gold, E rank. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 173
+      }
+    }
+  }
+}

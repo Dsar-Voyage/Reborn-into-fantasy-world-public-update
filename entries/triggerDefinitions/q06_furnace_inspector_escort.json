@@ -1,0 +1,49 @@
+{
+  "q06_furnace_inspector_escort": {
+    "id": "q06_furnace_inspector_escort",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_furnace_inspector_escort",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Furnace Below"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Forge Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Escort the Inspector, Sign Nothing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Forge Gate guard post, showing a Writ, being searched or asking the soldiers about the Furnace?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Escort the Inspector, Sign Nothing"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the Forge Gate's forms window the dragonkin sergeant of the guard checks the party's Writ, then nods toward a nervous official in a new travelling coat filling in a form on the search table: the Castle's inspector, at last. The Army will pay 6,000 Gold, S-rank, for the inspector kept alive through the Furnace and brought out with a finding. The sergeant adds, twice, 'Do not sign anything.' The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 268
+      }
+    }
+  }
+}

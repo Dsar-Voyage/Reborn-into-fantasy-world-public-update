@@ -1,0 +1,24 @@
+{
+  "Living Bestiary Lecture": {
+    "id": "Living Bestiary Lecture",
+    "components": {
+      "Ability": {
+        "name": "Living Bestiary Lecture",
+        "description": "Capstone: you know every monster in the world, and anyone who hears your lecture fights that monster as if they had faced it a hundred times before, knowing its weak point, its tells and its drops. Guild halls fill to the rafters and adventurers' survival rates rise for a year in every town you visit. Once a year. Monsters in the region grow cautious and some send polite complaints through their tribes. The lecture takes a full evening and works only on those who stay awake, which is never everyone.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 823
+      }
+    }
+  }
+}

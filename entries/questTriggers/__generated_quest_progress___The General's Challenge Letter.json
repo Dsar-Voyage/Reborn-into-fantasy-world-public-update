@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The General's Challenge Letter": {
+    "id": "__generated_quest_progress__/The General's Challenge Letter",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The General's Challenge Letter",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The general's challenge has been read for its true meaning, the swordswoman has been told and has chosen how to answer, a reply has gone to the general, and the committee has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The General's Challenge Letter"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 125
+      }
+    }
+  }
+}

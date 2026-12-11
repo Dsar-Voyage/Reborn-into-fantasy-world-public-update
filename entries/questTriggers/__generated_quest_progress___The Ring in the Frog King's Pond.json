@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Ring in the Frog King's Pond": {
+    "id": "__generated_quest_progress__/The Ring in the Frog King's Pond",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Ring in the Frog King's Pond",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The noble seal ring and its drainage contract have been netted from the Swallowed Coin Pond and handed to the surveyor, the Reedwater council or another owner the party chose, without ending the dungeon. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Ring in the Frog King's Pond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 213
+      }
+    }
+  }
+}

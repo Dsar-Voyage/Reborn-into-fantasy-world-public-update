@@ -1,0 +1,56 @@
+{
+  "Cape Lantern Lighthouse": {
+    "id": "Cape Lantern Lighthouse",
+    "components": {
+      "Location": {
+        "name": "Cape Lantern Lighthouse",
+        "basicInfo": "Cape Lantern Lighthouse stands on the very tip of the Lantern Cape, a white tower forty metres high on a black rock where two seas meet, 129 km east of Port Town Marisol, a day and a half by boat. Smugglers' Grotto is most of a day's sail west. Its lamp is a fire spirit bound in a brass cage at the top. The Merchant's Guild pays for it, and a keeper family runs it: an old keeper, his daughter, who does the work, and her husband, who does the paperwork. A bronze warning bell hangs on a frame by the door and is rung through serpent season whenever a wake runs against the wind.\n\nThe spirit will not burn on oil; it wants conversation. Every night someone must sit in the lantern room and read to it, and the keepers have worked through every handwritten novel the Visitors' Lodge can supply. It has strong opinions about endings and dims in protest at bad ones. Gulls nest on every ledge and steal anything left on the gallery.\n\nVisitors may climb the tower for one copper, or free with a book the spirit has not heard. The keepers pay 10 Gold for a load of the driftwood the spirit likes as a treat, 20 to clear giant crabs off the landing, and more in serpent season to stand watch beside the bell.",
+        "hiddenInfo": "Happening now: the keeper's son-in-law has been taking money from Smugglers' Grotto to have the spirit dim the light for an hour on certain nights, so unlit boats can slip into the cape's caves. The spirit agrees because the smugglers send better books. The daughter has noticed that the lamp log no longer matches the weather and is looking for someone discreet to ask. Structural: the spirit was bound three centuries ago under a contract with the Merchant's Guild that expires at midwinter this year, and nobody at the Guild has read it since it was filed. Unbound, the spirit may leave, stay, or burn something on its way out. It would very much like to be asked, and it has views on who should do the asking.",
+        "x": 37,
+        "y": 35,
+        "radius": 2,
+        "region": "Lantern Cape",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Merchant's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 3,
+          "max": 20
+        },
+        "visualTags": [
+          "white lighthouse on black rock",
+          "fire spirit glowing in a brass lantern cage",
+          "bronze warning bell on a frame",
+          "gulls on every ledge",
+          "two seas meeting in white foam"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/050f7bba-d61a-4233-a957-a77155c9cc62.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Lantern Room": true,
+          "Warning Bell Landing": true,
+          "Gull Gallery": true
+        }
+      },
+      "Order": {
+        "order": 21
+      }
+    }
+  }
+}

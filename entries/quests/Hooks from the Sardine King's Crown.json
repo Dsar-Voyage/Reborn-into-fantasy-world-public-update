@@ -1,0 +1,33 @@
+{
+  "Hooks from the Sardine King's Crown": {
+    "id": "Hooks from the Sardine King's Crown",
+    "components": {
+      "Quest": {
+        "name": "Hooks from the Sardine King's Crown",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the fishermen of the Buoy Line, posted on the Guild boatman's mast",
+        "mainObjective": "Defeat or pacify the Sardine King and bring the hooks of its crown back to the fishermen",
+        "questLocation": "Grotto of the Sardine King",
+        "questStatement": "E-rank bounty, posted on the boatman's mast: the sardine swarms leave the grotto at night and strip the nets of both flags, and the fishermen's pool pays for the Sardine King. It pays more for the hooks in his crown, brought back whole, than for the King himself.",
+        "questDesignBrief": "A boss with a gentle way round it. The King circles the Throne Pool, graded at the top of E, crowned with hundreds of fishing hooks; it surges onto the wet walkway, sweeps with its tail and calls swarms. Bread or fish slows it and a thrown net enrages it, so a party can fight it, feed it and lift the crown, or win its trust over several low tides from the Dry Ledge. A kill returns the King at the next new moon; the hooks only come out once.\nComplication: every hook came off a boat that never came home, and one is stamped with a bronze eagle and a number from a Confederacy survey ship; the two quiet men in smocks both want that one.\nPays: the fishermen's pool pays 25 Gold for the King and 35 for the crown's hooks returned whole; the boatman buys E cores at 5 Gold.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Sardine King has been defeated or pacified, the hooks from its crown have been handed to the fishermen, and the fishermen's pool has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "enter",
+        "status": "hidden",
+        "objectives": {
+          "enter": true,
+          "hand": true,
+          "hwAGZXOM": true,
+          "x9J_mGzO": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Something Is Dredging Off Heron Islet": {
+    "id": "__generated_quest_progress__/Something Is Dredging Off Heron Islet",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Something Is Dredging Off Heron Islet",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The dredging off Heron Islet has stopped, the party knows who ordered it and why, and the regatta will be held as the lake's bargain requires. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Something Is Dredging Off Heron Islet"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 168
+      }
+    }
+  }
+}

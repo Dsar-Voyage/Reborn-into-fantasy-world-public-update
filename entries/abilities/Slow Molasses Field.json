@@ -1,0 +1,24 @@
+{
+  "Slow Molasses Field": {
+    "id": "Slow Molasses Field",
+    "components": {
+      "Ability": {
+        "name": "Slow Molasses Field",
+        "description": "Draw a circle on the ground and time inside it thickens like molasses: foes inside move at half speed for two turns, their swords drifting, their arrows crawling through the air. You can watch the arrows crawl too, which is unsettling. Costs a large share of mana and deals no damage of its own, though a slow foe takes your party's piercing and slashing damage more often. Allies who step in are slowed, flyers above it are not, and a foe who leaves the circle is at once at full speed.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 598
+      }
+    }
+  }
+}

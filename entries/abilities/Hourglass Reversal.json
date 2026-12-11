@@ -1,0 +1,24 @@
+{
+  "Hourglass Reversal": {
+    "id": "Hourglass Reversal",
+    "components": {
+      "Ability": {
+        "name": "Hourglass Reversal",
+        "description": "Lay hands on an ally and reverse a wound taken this turn by turning back their body's clock: the cut closes from the inside out, slashing, piercing or fire damage undone as if it never landed. The healer's union calls it cheating and has written to the Holy Church. Once a day. Costs most of your mana. Only a wound from this turn; anything older stays, and it cannot touch poison, curses, death or a wound the Goddess herself has marked.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 604
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Walk the Warden's Round": {
+    "id": "Walk the Warden's Round",
+    "components": {
+      "Quest": {
+        "name": "Walk the Warden's Round",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Court rangers at the ranger post in the Moonlamp Glade, with an elder sent from Sylvaran",
+        "mainObjective": "Walk the grove warden's round for ten days, on its path and at its pace, until the moon-finches in its crown fledge",
+        "questLocation": "The Eldest Grove",
+        "questStatement": "Asked at the ranger post: the grove warden has stood still at the east gap of the Warden's Ring for days with a moon-finch nest in its crown, and at dusk silver mist rises and soldiers who died nine hundred years ago fight on the Root Bridge Gully. The treants will let someone else walk the round, exactly, slowly and the right way round, until the chicks fledge in about ten days.",
+        "questDesignBrief": "A B-rank test of patience. The round is a quarter of a league at a treant's pace, and its direction, speed and silence must be kept while A-rank echoes of a war between elves and demons cross the bridges at dusk and hurt as much as real soldiers. Parties can share shifts, learn the pace from the treants, or quiet the echoes with holy or spirit magic; fighting an echo only adds it to the memory. A ranger elder wants to move the nest so the warden can walk again, and the warden must not be woken by force.\nComplication: on the seventh night the mist rises from the Forbidden Spring itself and shows the grove's oldest memory of the first Visitor to anyone on the round, and the Court would prefer nobody saw it.\nPays: the Court pays 600 Gold through the rangers when the chicks fly, and grants each walker one reason the Court likes, to be spent at the Forbidden Spring.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has walked the warden's round until the moon-finch chicks fledged, the nest was never moved, the grove warden is walking its round again, and the Court has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "admit",
+        "status": "hidden",
+        "objectives": {
+          "admit": true,
+          "pace": true,
+          "0s1Q1oPy": true,
+          "tBkWBw2g": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 204
+      }
+    }
+  }
+}

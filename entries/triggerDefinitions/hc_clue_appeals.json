@@ -1,0 +1,51 @@
+{
+  "hc_clue_appeals": {
+    "id": "hc_clue_appeals",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_appeals",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Department of Reincarnation Appeals"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Oo]rder|[Uu]ndo|[Ww]ithdraw|[Ee]rrata|[Cc]ancel|[Rr]evers|[Ss]top|[Rr]evoke|[Ff]ix"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): Lanternquill at the Appeals Counter hears about Records Order 0 with all six hands still and says an order is not a grant: it needs no appeal and no supervisor. Its own author may withdraw or correct it through Errata, in pen, before three witnesses, any time before it lands; and a maintenance order on data cannot touch a person, which Lanternquill knows because someone once gave it a name. It offers a biscuit and a blank Errata form."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct5Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "objectiveId": "appeals"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 612
+      }
+    }
+  }
+}

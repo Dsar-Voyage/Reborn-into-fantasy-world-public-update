@@ -1,0 +1,30 @@
+{
+  "cue_courier": {
+    "id": "cue_courier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_courier",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Courier"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Dd]eliver|[Ll]etter|[Pp]arcel|[Pp]ackage|[Mm]essage|[Rr]un to|[Ss]hortcut|[Rr]oute|[Pp]ost\\b"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Dd]eliver|[Ll]etter|[Pp]arcel|[Pp]ackage|[Mm]essage|[Rr]un to|[Ss]hortcut|[Rr]oute|[Pp]ost\\b)/.test(_A)){skip=true;}else{var K='cue_courier',T='Courier',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Courier: when a letter, parcel or message has to go somewhere, the character knows the route: every shortcut, toll bridge and dog along it. Extra result: on foot they arrive faster than ordinary walkers on a known road, and the courier badge gets them through a town gate or past a toll without a search; a delivery pays 1 to 5 Gold by distance. Couriers along the road wave and swap news; bandits know couriers carry little gold and often a great many secrets.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 398
+      }
+    }
+  }
+}

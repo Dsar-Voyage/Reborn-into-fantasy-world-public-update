@@ -1,0 +1,30 @@
+{
+  "Slightly Bent Jousting Lance": {
+    "id": "Slightly Bent Jousting Lance",
+    "components": {
+      "ItemDefinition": {
+        "name": "Slightly Bent Jousting Lance",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A long jousting lance with a slight bend from a famous tournament crash. It deals piercing damage and is devastating on a charge from horseback, awkward on foot and impossible indoors. Knights who see the bend wince and buy its owner a drink. About 60 Gold. [ Knight Order of Verdania tiltyard | Common | Two-handed, mounted ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 336
+      }
+    }
+  }
+}

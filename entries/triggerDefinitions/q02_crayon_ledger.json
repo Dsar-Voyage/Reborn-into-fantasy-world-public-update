@@ -1,0 +1,49 @@
+{
+  "q02_crayon_ledger": {
+    "id": "q02_crayon_ledger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_crayon_ledger",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Goblin Toll Warren"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ear-Count Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Goblins' Crayon Ledger",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Ear-Count Office of the Goblin Toll Warren, being counted, buying a permit, or asking the goblin clerks about the ledgers or the coming purge, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Goblins' Crayon Ledger"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a goblin clerk climbs onto a crate, clears his throat and reads from a crayon notice: by order of the Toll-King, the visitors are invited to carry His Majesty's ledgers to a person in Gatehold who reads, before thirty knights arrive in six days to purge the Warren over a receipt. Payment, a bucket of copper worth 80 Gold, will be receipted. Another clerk charges the party a copper for listening. The party may refuse; the refusal is also receipted."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
+  }
+}

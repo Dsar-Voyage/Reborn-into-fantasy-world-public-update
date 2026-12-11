@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Seconds for the Demon Lord": {
+    "id": "__generated_quest_progress__/Seconds for the Demon Lord",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Seconds for the Demon Lord",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Demon Lord's sealed reply has been delivered to the salamander king on his throne, his answer has been carried back out of the Court, and the courier has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Seconds for the Demon Lord"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 350
+      }
+    }
+  }
+}

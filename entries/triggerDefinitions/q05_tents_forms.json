@@ -1,0 +1,49 @@
+{
+  "q05_tents_forms": {
+    "id": "q05_tents_forms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_tents_forms",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thousand Tents"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Horse Fair"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Proofread the Demon's Enlistment Forms",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Horse Fair, trading horses, looking at the recruiting tables, or asking about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Proofread the Demon's Enlistment Forms"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): under the black awning Vekk Formwright hands the party a form before they speak, then a second form for declining the first, and then, sounding sincere, a third: a request for proofreading. Young beastkin keep going pale at clause eleven of his forms in the clans' tongue and he cannot read it. He pays 40 Gold, E rank, on a form. Across the lane the Knight Order recruiter watches. The player may refuse; Vekk has a form for that too."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 229
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_moonrun_herd": {
+    "id": "q05_moonrun_herd",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_moonrun_herd",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Moon Run Plain"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Starting Cairns"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Run the Moon Run Beside the Herd",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Starting Cairns, reading the Rules Pole, entering the race or asking about the route and the herd?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Run the Moon Run Beside the Herd"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): an old bearkin elder on the rise, who has refused three foxkin bookmakers this morning and says so, asks the party to settle the route. The aurochs have calved across the line of the run, the Moot is split, and he wants to know what the run was before anyone counted years. He pays 40 Gold and the Lodge adds 20 for no calf lost. The player may refuse; he goes back to glaring at bookmakers."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 210
+      }
+    }
+  }
+}

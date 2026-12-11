@@ -1,0 +1,43 @@
+{
+  "Bathhouse Attendant": {
+    "id": "Bathhouse Attendant",
+    "components": {
+      "Trait": {
+        "name": "Bathhouse Attendant",
+        "description": "♨️ You keep a public bathhouse: heat the water, hand out towels and hear every rumour through the steam. You gain +10 housekeeping and +5 gossip, learn Five-Minute Tidy, and start with a Bathhouse Bucket and Towel Set. A bath costs 2 Gold and comes with the news for free. You are no Household Servant; you run the place the whole town comes clean, and the work starts before dawn.",
+        "traitNarrativeEffects": "Everyone talks in the bath, guards off shift to nobles in disguise under a towel, and the attendant hears it all. The bathhouse has separate halls and painted rules the attendant enforces with the bucket; anyone trying to peek over the partition fails, gets soaked and is banned for a season, and the narration plays steam, gossip and towels, never bodies. Townsfolk treat the attendant as neutral, so rivals meet there and the hunted hide there. The Yuhana Innkeepers' Association knows every keeper; the Thieves' Guild wants the back room; the Church's cleric comes Tuesdays and tips badly. A room the attendant has cleaned rests tired people better. Limits: the hours, the heat and a trade tied to one building; a bathhouse fight is slippery for everyone. It grows from attendant to keeper, and from hearing rumours to choosing which reach the right ears. Portrait: a cypress bucket and a folded towel over one arm, a short cotton work jacket with sleeves tied back by a cord, a headband against the steam, wooden sandals.",
+        "skills": [
+          {
+            "skill": "housekeeping",
+            "modifier": 10
+          },
+          {
+            "skill": "gossip",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Five-Minute Tidy"
+        ],
+        "startingItems": [
+          {
+            "item": "Bathhouse Bucket and Towel Set",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 454
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_save_and_load_load": {
+    "id": "cheat_save_and_load_load",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_save_and_load_load",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Save and Load"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]oad (my |the )?([Ss]ave|[Gg]ame)|[Ll]oad [Ss]ave [Pp]oint|[Rr]eload"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Save and Load\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else if(storage.oneLife===true){effects.push({type:'story',instruction:'SAVE AND LOAD: this is a one-life run. Show [Save data locked: one-life run]; nothing rewinds. One line.'});}else{const c=W[0],o=S.save=S.save||{},v=o[c];const ld=S.loadday=S.loadday||{};if(U(ld,c)){effects.push({type:'story',instruction:'SAVE AND LOAD: today\\'s load is spent; nothing rewinds. One line.'});}else if(!v||v.t==null){effects.push({type:'story',instruction:'SAVE AND LOAD: there is no save point to return to; nothing happens. One line.'});}else if(T>v.t+20){v.t=null;effects.push({type:'story',instruction:'SAVE AND LOAD: the save point has gone stale; it only ever covered the hour after it was made. Nothing rewinds.'});}else{const m=R('mana',c);if(m[0]<Math.ceil(m[1]*0.5)){effects.push({type:'story',instruction:'SAVE AND LOAD: '+c+' reaches for the save point and cannot pay for it: loading needs at least half their mana. Nothing rewinds.'});}else{const n=(v.n||0)+1;o[c]={t:null,n:n};ld[c]={d:D,t:T};if(Object.keys(TR).length===1&&v.l&&v.l!==check({type:'party-location'}))effects.push({type:'party-location',operator:'set',value:v.l});if(Object.keys(TR).length===1&&v.a)effects.push({type:'party-area',operator:'set',value:v.a});effects.push({type:'player-resource',resource:'mana',operator:'set',value:Math.floor(m[0]*0.1),target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:'health',operator:'set',value:Math.max(1,v.h),target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:'stamina',operator:'set',value:v.s,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'SAVE AND LOAD: the world rewinds to '+c+'\\'s save point at '+(v.a||v.l)+'. Only '+c+' remembers what happened since; words and deeds from that stretch never happened, while Gold and items gained since the save are lost, companions know nothing of it, and the mana cost has emptied them (resources already set; do not change them again). The save is used up.'+(n%3===0?' A sticky note from the Goddess appears in their pocket asking them, specifically, to stop doing that so much.':'')});}}};(function(){for(var i=0;i<effects.length;i++){var e=effects[i];if(!e||e.type!=='player-resource'||e.operator!=='set')continue;var cur=check({type:'player-resource',resource:e.resource})||{},ks=Object.keys(cur);if(ks.length!==1)continue;var d=e.value-cur[ks[0]];if(!d){effects.splice(i,1);i--;continue;}e.operator=d>0?'add':'subtract';e.value=Math.abs(d);}})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 487
+      }
+    }
+  }
+}

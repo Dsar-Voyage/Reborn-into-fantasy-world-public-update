@@ -1,0 +1,22 @@
+{
+  "dj67YMBP": {
+    "id": "dj67YMBP",
+    "components": {
+      "Resource": {
+        "name": "mana",
+        "initialValue": 40,
+        "maxValue": 40,
+        "rechargeRate": 3,
+        "restRechargeMultiplier": 3,
+        "color": "#3b82f6",
+        "gainPerLevel": 6,
+        "isHealth": false,
+        "usageInstructions": "Mana (MP) is spent by magic and Unique Skills: casting, sustaining a barrier, enchanting, summoning, appraising, teleporting, any cheat with a stated mana cost. Use integer values.\n\n--- MANA COST RANGES ---\nNo Cost (0): passive racial senses, reading your own status, holding an unused staff, a cheat described as passive (Appraisal Eye's glance at an item, Item Box storing a small object). A cheat whose own rule already charged it this turn (a Gacha Skill pull, Healing Light's Full Heal): never charge it again.\nMinor (2-4): a light spell, a cantrip-scale Fireball, a short Appraise of a person, a brief Mana Shield, a small Heal.\nModerate (5-9): a full combat spell (Fireball, Ice Lance, Thunderbolt), Heal on a serious wound, Summon Familiar, Imbue Weapon, a Short Warp.\nHeavy (10-16): Flame Wall or Frost Field over an area, Grand Barrier, Raise Skeleton, Teleport a party, a cheat's active use at full strength.\nExtreme (17-30): Grand Spell, Full Heal, Stop Time, Create Object of real size, Call Dragon, anything the ability text calls exhausting.\nOver-limit: a spell that would take mana below 0 fails or fizzles weakly; at 0 the caster is dizzy and cannot cast until some recovers. Mana Overflow and similar cheats change the ceiling, not this rule.\n\n--- RECOVERY ---\nMana returns slowly each turn, faster when resting, meditating or sleeping. Mana Potion restores 30. A night's sleep restores all."
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

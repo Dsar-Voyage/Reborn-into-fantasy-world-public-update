@@ -1,0 +1,24 @@
+{
+  "Darkness Veil": {
+    "id": "Darkness Veil",
+    "components": {
+      "Ability": {
+        "name": "Darkness Veil",
+        "description": "Fill a room with magical darkness so thick that torches show only themselves: only you can see through it. Lasts three turns and costs mana. Allies inside are as blind as your foes unless you guide them by voice. Light magic, a holy blessing or a Light Arrow burns it away at once. Creatures that see by heat, smell or sound, such as wolves, bats and some golems, hunt you just as well in the dark as in day.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 745
+      }
+    }
+  }
+}

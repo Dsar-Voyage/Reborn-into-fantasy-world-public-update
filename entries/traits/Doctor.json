@@ -1,0 +1,42 @@
+{
+  "Doctor": {
+    "id": "Doctor",
+    "components": {
+      "Trait": {
+        "name": "Doctor",
+        "description": "⚕️ You were a physician: diagnosis, anatomy, the authority of a white coat. The world here has priests and potions and no idea what a germ is. You gain +3 medicine, +3 earth_knowledge, +3 perception. You can save lives without a drop of mana and will be called a heretic by the first healer you correct.",
+        "traitNarrativeEffects": "The subject diagnoses on sight, reads a wound like a chart and explains the circulation of blood to people who think the heart is where the soul lives. Their knowledge outstrips the Kingdom's medicine by centuries and their tools do not exist yet. Healers, the Church and the Alchemists' Circle variously want to learn from them, license them or shut them up. They are calm in blood and helpless in a sword fight. Washing hands is a crusade.",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": 3
+          },
+          {
+            "skill": "earth_knowledge",
+            "modifier": 3
+          },
+          {
+            "skill": "perception",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Native of This World"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 114
+      }
+    }
+  }
+}

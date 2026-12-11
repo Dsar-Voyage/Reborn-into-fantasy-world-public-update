@@ -1,0 +1,24 @@
+{
+  "Earth Idol Call-and-Response": {
+    "id": "Earth Idol Call-and-Response",
+    "components": {
+      "Ability": {
+        "name": "Earth Idol Call-and-Response",
+        "description": "Teach a festival crowd an Earth idol chant, clap twice, shout, point at the sky, until a whole square answers you on cue. Grants the bonus to performance, and the crowd stays friendly to you and your party for the festival. Costs your voice and about an hour. The priests are confused and may file a report, the Starlight Idol Troupe takes an interest in recruiting you, and it does nothing to anyone who came to the festival to cause trouble.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1260
+      }
+    }
+  }
+}

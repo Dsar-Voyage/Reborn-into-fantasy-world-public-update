@@ -1,0 +1,33 @@
+{
+  "Nobody Cuts Another Party's Thread": {
+    "id": "Nobody Cuts Another Party's Thread",
+    "components": {
+      "Quest": {
+        "name": "Nobody Cuts Another Party's Thread",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army provost at the Horned Gate",
+        "mainObjective": "Stop the hired party from cutting the new champion's peace thread in the next mana storm, and prove who paid them",
+        "questLocation": "The Horned Maze",
+        "questStatement": "A-rank provost's request: word at the gate is that someone has hired a party to cut the red thread the new Minotaur Champion wears round his horn as a sign of peace, during the next mana storm, so that it looks as if the parties broke faith first. Etiquette in the maze is absolute: nobody cuts another party's thread. The provost wants the cutters stopped and the payer named.",
+        "questDesignBrief": "Counter-sabotage in shifting walls. The storm moves the walls with a grinding heard from the gate; the red thread runs from the Thread-Spool Shrine to the centre, and anyone can follow it. The hired party can be ambushed, out-talked, bribed or warned off by letting them know the provost knows. Their employer is the thread-sellers' guild, whose stalls would lose half their trade to guided tours. Proof of payment matters more than bodies.\nComplication: the walls shift in the storm, so the party may end up guarding the thread from the wrong side, and the old guard in the pens would cheer the cutters on.\nPays: the provost pays 1,200 Gold for the cutters stopped and the payer named, and fines the thread-sellers to fund it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The new champion's red thread is uncut after the mana storm, and the provost knows who hired the cutters. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "rumour",
+        "status": "hidden",
+        "objectives": {
+          "rumour": true,
+          "thread": true,
+          "storm": true,
+          "payer": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 274
+      }
+    }
+  }
+}

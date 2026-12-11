@@ -1,0 +1,49 @@
+{
+  "q04_lindmere_beer": {
+    "id": "q04_lindmere_beer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_lindmere_beer",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lindmere"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Dappled Stag Inn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Whose Law Governs the Beer",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Dappled Stag, eating, drinking or reading the request board by the hearth, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Whose Law Governs the Beer"
+          },
+          {
+            "type": "story",
+            "instruction": "LINDMERE (once): Dunstan Ellery, innkeeper of the Dappled Stag, pins a new request to his own board by the hearth and then stands in front of it so nobody can miss it: both courts, the same morning, the beer. He needs someone to read the boundary stone in the mere and talk sense to two kinds of judge. 40 Gold and a year's beer. The party may decline; he will sigh in two languages."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 161
+      }
+    }
+  }
+}

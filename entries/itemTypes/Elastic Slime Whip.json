@@ -1,0 +1,30 @@
+{
+  "Elastic Slime Whip": {
+    "id": "Elastic Slime Whip",
+    "components": {
+      "ItemDefinition": {
+        "name": "Elastic Slime Whip",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A whip made of stretched, hardened slime jelly that snaps, stretches and bounces back. It deals bludgeoning blows and sticks to targets for a moment, pulling them off balance. It smells of jelly and slimes find it fascinating. Fire makes it soft. About 30 Gold. [ Alchemists' Circle | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 340
+      }
+    }
+  }
+}

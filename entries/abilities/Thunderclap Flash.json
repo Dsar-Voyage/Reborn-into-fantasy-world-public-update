@@ -1,0 +1,24 @@
+{
+  "Thunderclap Flash": {
+    "id": "Thunderclap Flash",
+    "components": {
+      "Ability": {
+        "name": "Thunderclap Flash",
+        "description": "Clap your hands over your head and loose a blinding flash with a crack of thunder: sonic damage to the ears of everyone nearby and a turn of blindness and ringing. Goblin packs scatter, horses bolt and the inn's cat leaves for good. Costs a moderate share of mana and deals no lightning damage itself. Close your own eyes first or share the fate. Creatures without eyes or ears, slimes and golems, do not care, and in a closed stone room everyone suffers, you included.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 540
+      }
+    }
+  }
+}

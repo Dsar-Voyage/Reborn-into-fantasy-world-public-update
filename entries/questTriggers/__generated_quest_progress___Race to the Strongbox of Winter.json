@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Race to the Strongbox of Winter": {
+    "id": "__generated_quest_progress__/Race to the Strongbox of Winter",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Race to the Strongbox of Winter",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has opened the Frozen Galleon's strongbox and carried its contents, the heart-pearl and the log among them, off the ship, and the Guild has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Race to the Strongbox of Winter"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 228
+      }
+    }
+  }
+}

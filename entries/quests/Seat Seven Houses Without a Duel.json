@@ -1,0 +1,33 @@
+{
+  "Seat Seven Houses Without a Duel": {
+    "id": "Seat Seven Houses Without a Duel",
+    "components": {
+      "Quest": {
+        "name": "Seat Seven Houses Without a Duel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the head butler of Crimsonroot Manor",
+        "mainObjective": "Settle the succession ball's seating plan so that no house is insulted into a duel at dawn",
+        "questLocation": "Crimsonroot Manor",
+        "questStatement": "Request from below stairs: the Moonlit Ballroom's seating plan has been redrawn eleven times and three houses have already chosen seconds. The head butler needs a plan all seven houses will accept before the ball, and someone above stairs to propose it, because butlers may not.",
+        "questDesignBrief": "Etiquette as a puzzle and a battlefield. The head butler's book of two centuries of guest preferences, the brass plates in the Hall of Portraits, old feuds whispered at the sundial in the Rose Maze and well-placed compliments are the tools; so is getting two rival dowagers to fall out with a third instead. A duel at dawn can be fought for a house, and the winner's house will then expect the head of the table. Bribes of real biscuits work exactly once. Nobody is to bring garlic, however tempting.\nComplication: the seat nearest the dowager belongs by custom to the heir, who is missing, and any house placed in it is declaring itself the successor.\nPays: the head butler pays 300 Gold from the staff fund, and the kitchen will remember the party's preferences for two centuries.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A seating plan for the succession ball has been accepted by all seven houses before the ball begins. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "xlJDKao2",
+        "status": "hidden",
+        "objectives": {
+          "feuds": true,
+          "xlJDKao2": true,
+          "xaZZ2WXa": true,
+          "Ya6vRigQ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 249
+      }
+    }
+  }
+}

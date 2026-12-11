@@ -1,0 +1,24 @@
+{
+  "Sky Knight's Duel": {
+    "id": "Sky Knight's Duel",
+    "components": {
+      "Ability": {
+        "name": "Sky Knight's Duel",
+        "description": "Duel a flying foe, a wyvern rider, a harpy queen, a demon flier, on your own flying mount and come out on top: piercing damage, the bonus to every pass, and the foe is driven down to the ground or out of the sky. Once a day. The Demon Lord's Army keeps a list of riders who have done it, and you are on it. Costs heavy stamina. You need a flying mount and open sky; in a storm both of you fight the weather first, and a fall is still a fall.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 378
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Shadow Double": {
+    "id": "Shadow Double",
+    "components": {
+      "Ability": {
+        "name": "Shadow Double",
+        "description": "Split off a shadow clone of yourself that fights, talks and takes hits for a few turns; it has your face and a quarter of your health. It peels off you in a smear of dark light. Costs mana to make and a thread to hold. It knows what you know but cannot cast or use cheats, pops in one hit from holy damage, and vanishes if you move out of sight of it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Shadow Clone",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Hatching Night on the Cutters' Raft": {
+    "id": "Hatching Night on the Cutters' Raft",
+    "components": {
+      "Quest": {
+        "name": "Hatching Night on the Cutters' Raft",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the headwoman of the Kelpwood kelp-cutters",
+        "mainObjective": "Defend the kelp-cutters' raft camp through the spawn's hatching night so the families can keep their season",
+        "questLocation": "The Kelpwood",
+        "questStatement": "D-rank request through the Guild in Marisol: this spring's kraken spawn is the largest on record, a spawn the length of a boat took a raft corner last week, and the eggs in the outer pools hatch on the next calm night. The cutters will leave the Kelpwood, and lose their year's dye, unless someone holds the raft through it.",
+        "questDesignBrief": "A defence quest on a floating village. Spawn are D rank, quick, and come up under the raft edges; a full kraken brood-guard, C rank, lies in the deepest pool. Approaches: fight at the rail with the cutters' gaffs; light the water to drive the spawn deep; move the rafts at dusk; cut the weed bridges that let spawn reach the camp; or keep the children's lookout bells working all night. Every spawn killed in the water draws more; a fall through the canopy puts a fighter underneath.\nComplication: the spawn are this large because something has been feeding them, and the headwoman has a nameboard under her bunk from her cousin's ship that she will show only to someone who stayed the night.\nPays: the Guild pays 120 Gold at D rate through Marisol; the cutters add bales of red dye worth 2 Gold each, as many as the party will carry.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The kelp-cutters' raft camp has come through the hatching night with no family lost, and the cutters have decided to stay for the season. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "raft",
+        "status": "hidden",
+        "objectives": {
+          "raft": true,
+          "kjy24O7v": true,
+          "DXAp9GAa": true,
+          "hoAp7zQv": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 195
+      }
+    }
+  }
+}

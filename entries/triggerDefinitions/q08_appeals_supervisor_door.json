@@ -1,0 +1,45 @@
+{
+  "q08_appeals_supervisor_door": {
+    "id": "q08_appeals_supervisor_door",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_appeals_supervisor_door",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Appeal Against a Cat"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Department of Reincarnation Appeals"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Knock on the Supervisor's Door",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Knock on the Supervisor's Door"
+          },
+          {
+            "type": "story",
+            "instruction": "APPEALS CHAIN (once): the clerk spirit hovers up with the hearing's ruling, beaming and then wilting: the noodle seller's appeal is won, but the order must be signed behind the Supervisor's Door, which has never opened. It points six hands at the bench of patient souls, the warm handle and the gold hair in the hinge, and asks the party to find the supervisor. Show the door in a few sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 325
+      }
+    }
+  }
+}

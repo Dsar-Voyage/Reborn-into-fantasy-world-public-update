@@ -1,0 +1,24 @@
+{
+  "Rabbit-for-Supper Shot": {
+    "id": "Rabbit-for-Supper Shot",
+    "components": {
+      "Ability": {
+        "name": "Rabbit-for-Supper Shot",
+        "description": "Take a slow breath and loose one careful aimed shot at a small, still target: piercing damage, and a horned rabbit, pheasant or duck comes down with the meat unspoiled, which every inn cook in Hajimari Village will pay 2 Gold more for. Costs a turn of aiming and one arrow. A moving target halves the benefit, a startled one is gone before you loose, and it does little more than annoy anything larger than a wolf.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "archery",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 224
+      }
+    }
+  }
+}

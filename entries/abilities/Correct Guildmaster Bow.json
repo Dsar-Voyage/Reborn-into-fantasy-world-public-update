@@ -1,0 +1,24 @@
+{
+  "Correct Guildmaster Bow": {
+    "id": "Correct Guildmaster Bow",
+    "components": {
+      "Ability": {
+        "name": "Correct Guildmaster Bow",
+        "description": "Greet anyone of rank with exactly the right bow, title and distance: a half bow and \"Guildmaster\" in the Aurelis guild hall, a full bow and \"Your Grace\" for a duke, three paces back from a bishop. Grants the bonus to etiquette and to the first social check of any meeting. Costs only attention and a slightly stiff back. It guarantees the first impression and nothing after it; if you open your mouth and say something foolish, the bow cannot save you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "etiquette",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1184
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Fishmonger": {
+    "id": "Fishmonger",
+    "components": {
+      "Trait": {
+        "name": "Fishmonger",
+        "description": "🐟 You buy and sell fish at the market or the quay, gut them fast, shout prices loudly and know every boat by its catch. You gain +10 fishing and +5 trade, learn Pond Line Patience, and start with a Fishmonger's Ice Box that keeps a catch fresh for a day. You can tell a three-day fish at ten paces and a painted sea serpent scale from a real one. The cost is the smell, which follows you into every ballroom, and the dawn hours, which follow you everywhere else.",
+        "traitNarrativeEffects": "Market folk read the subject as loud, honest and permanently damp: a fishmonger who cheats is found out by noon. A basket of mackerel sells for 1 Gold, a whole salmon for 3, and sailors gossip while unloading. The subject knows which captains go out at night for reasons that are not fish and when a catch is wrong: deep-water species in shallow nets, scales that should not exist, a serpent tooth in a cod's belly. That knowledge starts quests. Scenes play on a cold quay at dawn, or in a noble kitchen that needs a rare fish by tonight. Nobles wrinkle their noses; the fishermen's families of Port Town Marisol treat them as kin. In a fight they have a gutting knife and a strong arm; refined company, inland deserts and a broken ice box are the honest counters. Growth: a fishmonger the whole quay respects can close a port by refusing to buy. Portrait: a rubber-stiff oilcloth apron over rolled sleeves, tall wet boots, a gutting knife on the belt and a tin-lined ice box carried on a shoulder strap.",
+        "skills": [
+          {
+            "skill": "fishing",
+            "modifier": 10
+          },
+          {
+            "skill": "trade",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Pond Line Patience"
+        ],
+        "startingItems": [
+          {
+            "item": "Fishmonger's Ice Box",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 486
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Precise Shot": {
+    "id": "Precise Shot",
+    "components": {
+      "Ability": {
+        "name": "Precise Shot",
+        "description": "Aim and fire a single shot with the bonus at a small or distant target: a hand, a rope, a mana crystal, an eye. Smoke, a crack and the ring of the hit. Costs a shot and a turn of stillness. Reloading a flintlock takes another turn, so this is one shot, not a volley, and a barrier or thick plate stops the ball.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gunner",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 76
+      }
+    }
+  }
+}

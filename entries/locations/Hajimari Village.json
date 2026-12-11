@@ -1,0 +1,61 @@
+{
+  "Hajimari Village": {
+    "id": "Hajimari Village",
+    "components": {
+      "Location": {
+        "name": "Hajimari Village",
+        "basicInfo": "Hajimari Village is a farming village of about four hundred people at the edge of the Beginner's Forest, three days south-west of Aurelis by cart, and the Kingdom's most common first sight for a new Visitor. The village chief runs it from the Chief's House on the Village Square, and the visible sign of his office is the porch: a bench for petitioners, the Guild notice board nailed beside the door, and the chief himself writing in a leather ledger of every Visitor who has passed through, now in its fourth volume. The name is a Visitor's word for \"beginning\"; the villagers believe it was the founder's name and correct anyone who says otherwise.\n\nThe village is thatched roofs and timber around a packed-earth square with a stone well and an old oak. The Sleeping Slime Inn faces the square from the north, the Chief's House stands on the east side, and the Village Shrine sits on a low rise to the west with its single priestess. Farm Fields of wheat, turnips and purple blueroot run south and east to the stream; the Forest Edge, where the slimes come from, begins a few hundred paces west of the shrine. A cart track joins the Royal Road half a day north. The travelling Guild clerk comes every ten days and the Church's circuit priest once a month. Anyone may walk in, and a stranger will be fed, questioned and gossiped about within the hour.\n\nHajimari is cheap and kind. A bed with dinner at the inn costs 3 Gold and the tub is heated on Fifthday; the innkeeper pays 2 Gold a slime core at the bar; children pick Healing Herbs at the ditch for 1 Gold a bundle; F-rank requests on the board pay 5 to 20 Gold. The smith mends tools and blades, the general store sells rope, lanterns and black bread, the apothecary sells what the forest grows, and the chief can sell a Farm Deed to anyone willing to stay forever. The next cart to Aurelis leaves when it is full.\n\nRoosters start the day and the well-rope creaks by first light. Mornings are farmers in the fields, the smith's hammer and bread in the inn's oven; the square fills at noon with gossip at the well and a cart being loaded; children chase slimes with buckets in spring, and on Slime Day they race for it, the record standing at eleven. The shrine bell rings at dusk and the inn fills with farmers, a retired adventurer who drinks exactly two, a slow-life neighbour with vegetables to spare and, most springs, a new Visitor wondering where the rice is. Trouble here is gentle and seasonal: a goblin camp forms in the forest every few years, the chief worries about nobles noticing the village, the priestess has had a dream, and the inn's wall of scratched signatures holds a few names that did not come back.",
+        "hiddenInfo": "The chief's first ledger records a Visitor who came through forty years ago and left a sealed letter \"for the next one like me\", which the chief has never opened and keeps in the locked drawer of his front room. The shrine priestess has dreamed of the Goddess apologising for something that has not happened yet, three nights running. A small dungeon core is waking under the warm patch in the south field, which is why the slimes come earlier every spring; it is linked by a ley line to the First Dungeon's core and is drawing on the Hidden Spring to do it. The retired adventurer at the inn was once the Hero's Party's healer and left under a cloud he will not discuss; he is also the First Dungeon's Dungeon Master, bound to its core when he fell there forty years ago, which is why he walks south alone some nights and comes back days later.",
+        "x": -4,
+        "y": 36,
+        "radius": 2,
+        "region": "Hajimari Downs",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild",
+          "Holy Church of the Goddess"
+        ],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 8
+        },
+        "visualTags": [
+          "thatched farming village",
+          "wheat fields",
+          "village well",
+          "forest edge",
+          "slimes"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b5f114b-a7c1-47f6-ab01-77a8aa09bf93.png"
+          }
+        },
+        "initialKnown": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "areas": {
+          "Village Square": true,
+          "The Sleeping Slime Inn": true,
+          "Farm Fields": true,
+          "Chief's House": true,
+          "Forest Edge": true,
+          "Village Shrine": true,
+          "Summer Festival Grounds": true
+        }
+      },
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

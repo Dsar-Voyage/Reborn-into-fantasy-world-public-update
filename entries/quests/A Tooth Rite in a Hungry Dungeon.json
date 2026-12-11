@@ -1,0 +1,33 @@
+{
+  "A Tooth Rite in a Hungry Dungeon": {
+    "id": "A Tooth Rite in a Hungry Dungeon",
+    "components": {
+      "Quest": {
+        "name": "A Tooth Rite in a Hungry Dungeon",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a young oni warrior's family at the Cave Mouth Shrine",
+        "mainObjective": "Escort a young oni warrior through the awakened Troll King's Larder so she can take a troll's tooth for her rite",
+        "questLocation": "Troll King's Larder",
+        "questStatement": "Escort request: a young oni warrior's rite cannot wait for the larder to reopen, because her naming is at the autumn tournament, and with the keeper's door shut to young warriors, her family wants an outside party to sponsor her in and go with her. She must take the tooth herself, and the trolls are awake, hungry and off their usual patrols.",
+        "questDesignBrief": "An escort where the client must win her own fight. The Gnawed Galleries' patrols of three, the Stone Bridge sentry (B) that wants its toll in meat, and the Mushroom Farm's helpful and unhelpful caps lie between her and a tooth worth having. The tooth on a string in the Warm Niche is there for anyone who needs to prove they came, and taking it is the cowardly way and her choice to make. Fighting her battle for her shames her; letting her die is unthinkable. Trolls regrow what is cut unless it is burned or cut clean through.\nComplication: she is of Thunderdrum's ninth house, her brothers are among the young warriors who emptied the larder, and the hungry trolls know her house's smell.\nPays: her family pays 450 Gold, and the party's names are carved on the Warm Niche's wall beside hers.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The young warrior has come out of Troll King's Larder alive with a troll's tooth for her rite. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "0jiHAaWy",
+        "status": "hidden",
+        "objectives": {
+          "galleries": true,
+          "bridge": true,
+          "tooth": true,
+          "0jiHAaWy": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 260
+      }
+    }
+  }
+}

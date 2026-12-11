@@ -1,0 +1,49 @@
+{
+  "q03_haverly_chaff": {
+    "id": "q03_haverly_chaff",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_haverly_chaff",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haverly"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grain Exchange"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Chaff in the Crown Granary",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Haverly Grain Exchange floor, watching the trading, reading the board, or asking about work, prices or rumours?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Chaff in the Crown Granary"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the Grain Exchange floor a young clerk with ink on her fingers stops beside the party at the brass scales, counts them aloud without meaning to, apologises, and introduces herself as Wynne Barley. In a whisper she says she counted the Crown granary and found chaff where wheat should be, that she has proof under her bed, and that she does not know whom to trust. She offers 12 Gold, her savings. The player may refuse, and she will thank them anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 140
+      }
+    }
+  }
+}

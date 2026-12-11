@@ -1,0 +1,24 @@
+{
+  "Dark-Water Running": {
+    "id": "Dark-Water Running",
+    "components": {
+      "Ability": {
+        "name": "Dark-Water Running",
+        "description": "Douse every lantern, trim the sails silent and hush the crew, and run through dark water so pirates, Imperial patrols and sea serpents pass you by. Grants the bonus to the ship evading notice for the night. Costs a tense night and strict discipline. Once a voyage. The cook must not sing. Moonlit nights and phosphorescent seas betray you, and any lookout with a night-sight skill may spot your wake.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1107
+      }
+    }
+  }
+}

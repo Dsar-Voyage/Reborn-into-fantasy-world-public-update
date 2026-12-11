@@ -1,0 +1,49 @@
+{
+  "q08_brood_trench_clutch": {
+    "id": "q08_brood_trench_clutch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_brood_trench_clutch",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Brood Mother's Trench"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hatchling Shallows"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Forty Eggs and One Lantern",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Brood Mother's Trench near the Lodge observer's boat, or asking about the eggs, the missing brood mother or the waiting egg boat?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Forty Eggs and One Lantern"
+          },
+          {
+            "type": "story",
+            "instruction": "BROOD TRENCH OFFER (once): the Beast Tamer's Lodge observer, alone in a rowing boat among curious hatchlings, waves the party over with her lantern. The brood mother has been gone all season, forty eggs lie unguarded in the deep cut, and a Syndicate egg boat is waiting for the swell to drop. She asks for guards until the brood mother returns, for 500 Gold from the Lodge and 100 more if no serpent dies, and writes the offer in her notebook as she speaks. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 316
+      }
+    }
+  }
+}

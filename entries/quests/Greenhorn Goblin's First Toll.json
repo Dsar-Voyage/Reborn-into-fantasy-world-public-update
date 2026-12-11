@@ -1,0 +1,33 @@
+{
+  "Greenhorn Goblin's First Toll": {
+    "id": "Greenhorn Goblin's First Toll",
+    "components": {
+      "Quest": {
+        "name": "Greenhorn Goblin's First Toll",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Ear-Count Office's shaman notary, on the Toll-King's standing order",
+        "mainObjective": "Charge a traveller an honest toll from the crayon tariff, receipt it, and lay it before the Toll-King on the Copper Hoard within three days",
+        "questLocation": "Goblin Toll Warren",
+        "questStatement": "Warren custom, F-rank to the Guild and life or mushrooms to the goblins. Every new goblin has three days from their first count to charge a traveller a toll from the crayon tariff, issue a receipt and lay the toll before the Toll-King. A named goblin may hold a stamp; an unnamed one farms the Mushroom Galleries for life.",
+        "questDesignBrief": "Monster-start comedy with a purge coming. The tariff charges for crossing, for asking the price, for grudges by declaration and for 'surprises'; a toll must be paid willingly, so robbery earns a fine, not a name. Candidates: the party that bought permits to fight the player (a fighting party is a category of its own), Gatehold merchants in the market buying back their boots, the toll-master if she can be made to cross something, or the ore carts in the deep adits that have never paid. The Throne Pit lies below the Mushroom Galleries, whose spores make people laugh until they fall over.\nComplication: a Knight Order column is due at the mine mouth in six days, and a goblin with a name and a stamp is exactly who the Toll-King will send to meet it.\nPays: a name and a stamp, and a newcomer's share of the Hoard, about 15 Gold in copper and buttons; a fighting party pays 1 Gold if charged correctly.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has laid a willingly paid, receipted first toll on the Copper Hoard before the Toll-King in Goblin Toll Warren and been granted a name, or has openly refused the custom and left with the King's leave. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "certificate",
+        "status": "hidden",
+        "objectives": {
+          "certificate": true,
+          "tariff": true,
+          "toll": true,
+          "hoard": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 382
+      }
+    }
+  }
+}

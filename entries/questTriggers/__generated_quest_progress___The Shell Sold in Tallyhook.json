@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Shell Sold in Tallyhook": {
+    "id": "__generated_quest_progress__/The Shell Sold in Tallyhook",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Shell Sold in Tallyhook",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The eastern current's stolen offering has been recovered and placed back on the Flooded Altar of the Temple of the Two Currents. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Shell Sold in Tallyhook"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
+      }
+    }
+  }
+}

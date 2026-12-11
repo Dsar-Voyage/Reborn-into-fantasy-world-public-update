@@ -1,0 +1,35 @@
+{
+  "Minotaur's Great Axe": {
+    "id": "Minotaur's Great Axe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Minotaur's Great Axe",
+        "category": "Weapon",
+        "description": "A double-headed axe taller than a person, forged by a dungeon alongside the minotaur that carried it, its haft scarred with a century of hoof-prints and wall-strikes. It hits like a falling door and is so heavy that most adventurers can only drag it to the shop, which is why it sells for about 150 Gold. [ Labyrinth floor | Masterwork | Two-handed, very ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 6
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 6
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 10
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Weapon"
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
+  }
+}

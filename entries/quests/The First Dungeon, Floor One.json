@@ -1,0 +1,33 @@
+{
+  "The First Dungeon, Floor One": {
+    "id": "The First Dungeon, Floor One",
+    "components": {
+      "Quest": {
+        "name": "The First Dungeon, Floor One",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild's dungeon registry office",
+        "mainObjective": "Map the First Dungeon's first floor and bring back a Monster Core",
+        "questLocation": "The First Dungeon",
+        "questStatement": "E-rank request: the Guild's map of the First Dungeon's first floor has been wrong since the corridors shifted, and the registry wants the floor walked, corrected and certified. Two F-rank parties have already followed the old chalk arrows into dead ends this week.",
+        "questDesignBrief": "The party's first dungeon: lantern light, traps, a respawning monster pattern and the stair down. Dungeoneering, perception and a careful marching order matter more than raw power. The Monster Core proves the floor was walked, and the registry checks the corrected map against its own notes. Deaths are not permanent here, but retreating is a real and respectable choice, and the post clerk records it without comment.\nComplication: not every old chalk arrow was honest; someone has marked false routes to steer parties away from one part of the floor.\nPays: the registry pays 30 Gold for a corrected map, and the party keeps whatever drops.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has mapped the first floor, found the stair down, and turned in a corrected map and a Monster Core to the Guild registry. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "GqsLWuj4",
+        "status": "hidden",
+        "objectives": {
+          "core": true,
+          "GqsLWuj4": true,
+          "3Coaibso": true,
+          "1l4fWXB9": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  }
+}

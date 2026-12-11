@@ -1,0 +1,24 @@
+{
+  "Storm-Weathering Camp": {
+    "id": "Storm-Weathering Camp",
+    "components": {
+      "Ability": {
+        "name": "Storm-Weathering Camp",
+        "description": "Keep a whole party warm and dry through a mountain storm, choosing the lee of a rock, banking the fire, rigging cloaks and rotating the watch so nobody freezes: the rest still counts and nobody takes cold damage. The bonus applies to everyone's checks against the weather. Costs all your effort, a long sleepless night and a lot of firewood. If there is no wood or shelter at all, the storm still wins.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 445
+      }
+    }
+  }
+}

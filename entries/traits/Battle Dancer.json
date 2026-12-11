@@ -1,0 +1,58 @@
+{
+  "Battle Dancer": {
+    "id": "Battle Dancer",
+    "components": {
+      "Trait": {
+        "name": "Battle Dancer",
+        "description": "🪭 A fighter who turns a festival dance into a killing art, with folding iron fans that cut, block and throw a gust of wind. You gain +10 fan_combat, +5 performance, +5 acrobatics, +2 agility and +20 stamina, learn Fan Flick Slap and Hidden Blade Fan, and start with a Dancer's Iron Fan. You fight in rhythm, dodge in spins and inspire allies by sheer style, and mud, stairs and low ceilings hamper you badly. You take applause seriously and reviews personally.",
+        "traitNarrativeEffects": "Nobles book battle dancers for banquets and are alarmed to find the fans have edges; the Starlight Idol Troupe wants a word about recruitment; guards never search a fan, which is the point. The party learns the rhythm: a spin to dodge, a snap for a slashing cut, a flick for a humiliating slap that ends a duel with a rude noble faster than steel. The style inspires allies and rattles foes unused to being mocked mid-combat. Wet stone, deep mud, stairs or a low ceiling break the rhythm and leave an agile person with a fan; heavy hitters who take a few cuts and land one blow are the honest counter. A bad tavern review is a challenge, and so is a crowd that will not clap. The trait grows until a single dance can turn a battle. Portrait: a folding fan of thin iron ribs and silk painted with a crane, a flowing dancer's costume with sashes and wide sleeves, soft shoes, a poised, mid-turn stance.",
+        "skills": [
+          {
+            "skill": "fan_combat",
+            "modifier": 10
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Fan Flick Slap",
+          "Hidden Blade Fan"
+        ],
+        "startingItems": [
+          {
+            "item": "Dancer's Iron Fan",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 440
+      }
+    }
+  }
+}

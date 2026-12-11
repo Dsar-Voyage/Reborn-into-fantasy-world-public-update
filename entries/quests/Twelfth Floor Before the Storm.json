@@ -1,0 +1,33 @@
+{
+  "Twelfth Floor Before the Storm": {
+    "id": "Twelfth Floor Before the Storm",
+    "components": {
+      "Quest": {
+        "name": "Twelfth Floor Before the Storm",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the dive-master of Seamount Bell's Dive Hulk",
+        "mainObjective": "Bring the party of five up from the twelfth floor before the storm and the filed anchor chain give way together",
+        "questLocation": "Seamount Bell",
+        "questStatement": "B-rank request, chalked on the Dive Hulk's slate: four links of the bell's anchor chain have been filed halfway through, a storm is due in two days, and a party of five is on the twelfth floor and not due up for three. The dive-master wants them out before the bell goes; the Guild clerk wants the chain mended first, which takes a smith and a week.",
+        "questDesignBrief": "A rescue against two clocks. Divers go down past the Air Pocket Halls and the Pressure Galleries, where a pressure ward and a cord to a partner matter more than a sword, find the five and bring them up; or someone holds the chain with smithing, ice or rope while the porters swim messages down to the Divers' Pocket. Fighting through is possible and slow, and the anglerfish of the tenth floor punish anyone in a hurry who looks up. Hum on the way down; the dive-master is listening.\nComplication: the five do not want to come up early, because they are three floors from the organ and the salvage cutter anchored a kilometre off has offered to buy their map.\nPays: the Guild pays 600 Gold for all five brought up alive, 100 Gold less for each one left below, and waives the party's dive fee.",
+        "completionCondition": {
+          "type": "story",
+          "query": "All five divers from the twelfth floor are back in the Bell Mouth or on the Dive Hulk alive, and the bell has not fallen. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "chain",
+        "status": "hidden",
+        "objectives": {
+          "chain": true,
+          "five": true,
+          "ascend": true,
+          "QqEZQ6yG": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 246
+      }
+    }
+  }
+}

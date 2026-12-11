@@ -1,0 +1,50 @@
+{
+  "Bone Maestro": {
+    "id": "Bone Maestro",
+    "components": {
+      "Trait": {
+        "name": "Bone Maestro",
+        "description": "🎻 Bone Maestro (Skeleton capstone): every graveyard is your concert hall; the dead dance, then go back to bed. +2 charisma, +2 agility, +30 stamina, +10 sound_magic; learn Midnight Recital. The line ends here.",
+        "traitNarrativeEffects": "Concert halls send invitations; the Church sends someone to check the audience. Portrait: a gleaming skeleton with a chime rack of ribs and a ghostly baton in its fingers.",
+        "skills": [
+          {
+            "skill": "sound_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          },
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Slime Sidestep",
+          "Bone Xylophone",
+          "Midnight Recital"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1436
+      }
+    }
+  }
+}

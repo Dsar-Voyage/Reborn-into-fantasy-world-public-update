@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Proof Carried up the Palace Steps": {
+    "id": "__generated_quest_progress__/Proof Carried up the Palace Steps",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Proof Carried up the Palace Steps",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The proof of the generals' march plans and their dealings with the Syndicate has been delivered into Emperor Severan Aquilo's hands, and the party is alive to know it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Proof Carried up the Palace Steps"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Pitfall Grandmaster Kobold": {
+    "id": "Pitfall Grandmaster Kobold",
+    "components": {
+      "Trait": {
+        "name": "Pitfall Grandmaster Kobold",
+        "description": "🕳️ Pitfall Grandmaster Kobold (Kobold capstone): any floor you walk twice becomes a maze of traps, and Dungeon Cores send you complaint letters. +2 intelligence, +2 agility, +30 stamina, +10 dungeoneering; learn Grand Pitfall Gallery. The line ends here.",
+        "traitNarrativeEffects": "Kobolds bring the subject their traps for grading. Portrait: a dog-headed kobold with a grey ruff, digging paws and a coil of tripwire.",
+        "skills": [
+          {
+            "skill": "dungeoneering",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          },
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Pressure Plate Pattern",
+          "Pocket Deadfall",
+          "Grand Pitfall Gallery"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1424
+      }
+    }
+  }
+}

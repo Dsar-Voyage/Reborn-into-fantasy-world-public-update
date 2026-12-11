@@ -1,0 +1,49 @@
+{
+  "q05_saltpiling_council": {
+    "id": "q05_saltpiling_council",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_saltpiling_council",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Saltpiling"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Basking Deck"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Item Three Before the Midge Clock",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Basking Deck, petitioning the council, or asking about the serpent and the silting channel?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Item Three Before the Midge Clock"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a lizardfolk elder lying flat on the warm boards opens one eye at the party and, very slowly, asks a favour: find out what the serpent at the channel mouth is doing, then get it heard before the midge clock runs out, which has not happened in thirty years. The elders pay 50 Gold from the eel-tax and the pie barge a month of pies. A human boat-owner on a stool says it is a waste of time. The player may refuse; the elder goes back to sleep."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 199
+      }
+    }
+  }
+}

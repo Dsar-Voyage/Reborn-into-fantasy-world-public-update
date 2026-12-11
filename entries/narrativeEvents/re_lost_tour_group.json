@@ -1,0 +1,28 @@
+{
+  "re_lost_tour_group": {
+    "id": "re_lost_tour_group",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Floor-One Tour Group",
+        "targetTurns": 3,
+        "beats": "A guided tour of townsfolk has lost its guide, who ran when a goblin sneezed: a retired baker, two schoolchildren and their chaperone, a newly married couple, and an old man with a walking stick and strong opinions about slimes. They are on this floor, delighted, collecting 'souvenirs' (glowing moss, a goblin's sandal, a trap's pressure plate). They ask the player to lead them back to the entrance. On the way they wander off, poke a sleeping monster, and the old man insists on fighting a slime with his stick. Keep the danger real but small. The scene ends when the whole group is out of the dungeon, or safely handed to a responsible adventurer, and has been counted twice.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_lost_tour_group_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the tour group: the tour company pays the player 15 Gold as an emergency guide, and the old man gives them his walking stick ('it has killed three slimes'). The Guild notes the rescue, and one of the children now wants to be an adventurer exactly like the player."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

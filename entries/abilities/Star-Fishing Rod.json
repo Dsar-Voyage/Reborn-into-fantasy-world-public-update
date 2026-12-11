@@ -1,0 +1,24 @@
+{
+  "Star-Fishing Rod": {
+    "id": "Star-Fishing Rod",
+    "components": {
+      "Ability": {
+        "name": "Star-Fishing Rod",
+        "description": "On the clearest night of the year, cast your line straight up into the sky and pull down a falling star: a warm, humming stone of light that lands in your net. Every bard in the Kingdom sings it; the Royal Academy offers a fortune; the Church declares it a sign. Costs every scrap of mana and stamina and leaves you asleep for a day. Once a lifetime, and at most once a year. The star may be someone's wish, and the Goddess may send a note asking for it back.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 1051
+      }
+    }
+  }
+}

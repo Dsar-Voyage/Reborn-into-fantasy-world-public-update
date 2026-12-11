@@ -1,0 +1,24 @@
+{
+  "Mist Curtain": {
+    "id": "Mist Curtain",
+    "components": {
+      "Ability": {
+        "name": "Mist Curtain",
+        "description": "Breathe out and a thick white mist rolls up from the ground, hiding the whole party from sight for three turns; archers lose their aim and pursuers lose the trail. Smugglers in the Black Sand Coves pay to learn it. Costs mana to raise and deals no water damage. Wind magic blows it away in a breath, a creature that hunts by smell or mana ignores it, and in the mist your party cannot see each other either; someone always walks into a tree.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 506
+      }
+    }
+  }
+}

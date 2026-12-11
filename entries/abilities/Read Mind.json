@@ -1,0 +1,24 @@
+{
+  "Read Mind": {
+    "id": "Read Mind",
+    "components": {
+      "Ability": {
+        "name": "Read Mind",
+        "description": "Hear the surface thoughts of one person you can see for a turn: what they want, whether they lie, the name they are hiding. Their thoughts appear to you as faint drifting text. Costs mana and gives you a headache in crowds. Trained minds, those of higher level, Null Affinity holders and anyone with a mind ward are closed books, and reading a Demon Lord may read back.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Mind Reading",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 114
+      }
+    }
+  }
+}

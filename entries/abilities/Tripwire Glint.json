@@ -1,0 +1,24 @@
+{
+  "Tripwire Glint": {
+    "id": "Tripwire Glint",
+    "components": {
+      "Ability": {
+        "name": "Tripwire Glint",
+        "description": "Spot the glint of a tripwire, the edge of a pressure plate or a tight thread across a dark dungeon corridor before anyone steps on it, and point it out: the trap is found and can be avoided or disarmed. The bonus applies to the search. Costs a slow pace through the corridor. Magical traps without wire or moving parts are not seen, a trap hidden under deep dust is still a guess, and finding a trap is not the same as disarming it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "perception",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
+      }
+    }
+  }
+}

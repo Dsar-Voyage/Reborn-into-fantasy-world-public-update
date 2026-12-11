@@ -1,0 +1,49 @@
+{
+  "q08_mount_cinder_egg": {
+    "id": "q08_mount_cinder_egg",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_mount_cinder_egg",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mount Cinder"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Salamander Slopes"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Twenty Thousand for One Egg",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on Mount Cinder's Salamander Slopes or at the prospectors' stone shelter, or asking about the drake, its eggs or the burned camp?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Twenty Thousand for One Egg"
+          },
+          {
+            "type": "story",
+            "instruction": "MOUNT CINDER OFFER (once): at the stone shelter on the Salamander Slopes, soot-faced prospectors tell the party that an armed crew went up the tubes this morning for one of the drake's eggs, on a Syndicate contract worth 20,000 Gold, and that the last camp the drake burned was smaller than this one. They have no money worth offering, only the warning, and they beg the party to stop it. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 349
+      }
+    }
+  }
+}

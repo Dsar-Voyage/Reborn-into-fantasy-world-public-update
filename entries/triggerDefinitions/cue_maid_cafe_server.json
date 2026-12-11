@@ -1,0 +1,30 @@
+{
+  "cue_maid_cafe_server": {
+    "id": "cue_maid_cafe_server",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_maid_cafe_server",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Maid Cafe Server"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]erve|[Cc]afe|[Cc]ake|[Bb]ow\\b|[Gg]reet|[Ww]elcome|[Oo]rder|[Tt]ray|[Cc]ustomer)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_maid_cafe_server',T='Maid Cafe Server',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Maid Cafe Server: when the character serves, greets or deals with customers, the cafe training switches on: the bow, the practised welcome, an order remembered without writing it down. Extra result: a rude or tense guest is soothed by sheer professional warmth, and an unhappy noble leaves calmer and slightly confused about why. It is strictly customer service. Regulars recognise the bow across a street; a Visitor in the room may stare in recognition of something from home.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 378
+      }
+    }
+  }
+}

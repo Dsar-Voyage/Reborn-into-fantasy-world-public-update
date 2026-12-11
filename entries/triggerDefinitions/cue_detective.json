@@ -1,0 +1,30 @@
+{
+  "cue_detective": {
+    "id": "cue_detective",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_detective",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Detective"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ii]nvestigat|[Cc]lue|[Ee]xamin|[Qq]uestion|[Ww]itness|[Ss]uspect|[Ii]nspect|[Dd]educ|[Ss]earch"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ii]nvestigat|[Cc]lue|[Ee]xamin|[Qq]uestion|[Ww]itness|[Ss]uspect|[Ii]nspect|[Dd]educ|[Ss]earch)/.test(_A)){skip=true;}else{var K='cue_detective',T='Detective',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Detective: in a crime, mystery or tense room the character reads the small things: mud on boots, a cup set down too quickly, a witness who answers before the question ends. Extra result: they find one concrete clue that narrows the culprit, the method or the time, and can gather everyone in the drawing room at the end. In a fight they are an ordinary person with excellent timing. The Guard grumbles and listens; culprits sweat; a culprit with Time Stop is still the honest counter.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 371
+      }
+    }
+  }
+}

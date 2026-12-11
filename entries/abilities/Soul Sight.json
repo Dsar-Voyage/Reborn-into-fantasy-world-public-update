@@ -1,0 +1,24 @@
+{
+  "Soul Sight": {
+    "id": "Soul Sight",
+    "components": {
+      "Ability": {
+        "name": "Soul Sight",
+        "description": "See souls instead of bodies for a turn: the hidden Assassin glows, the illusion is empty, the possessed knight has two lights, the Living Armor has none. Your eyes go pale and unfocused. Grants the bonus to perception against hiding and illusion. Costs mana. It sees souls, not detail: you know someone is there, not who, and the soulless are blank.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spirit Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
+  }
+}

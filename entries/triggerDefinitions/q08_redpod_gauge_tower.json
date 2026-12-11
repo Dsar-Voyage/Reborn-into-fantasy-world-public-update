@@ -1,0 +1,49 @@
+{
+  "q08_redpod_gauge_tower": {
+    "id": "q08_redpod_gauge_tower",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_redpod_gauge_tower",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Redpod"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Tear Gauge Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Honest Tears at the Gauge Tower",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Redpod's Tear Gauge Tower, volunteering for the scholar, or asking about chilli grades?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Honest Tears at the Gauge Tower"
+          },
+          {
+            "type": "story",
+            "instruction": "REDPOD OFFER (once): at the top of the Tear Gauge Tower the horned, spectacled scholar hands a volunteer a sliver of Four-Tear, counts the drops, and, between sessions, shows the party a century of ledgers that stopped agreeing with the price board eleven years ago. She asks for help proving it, at 1 Gold and a loaf a session and 100 Gold from her savings for the grades put right. She glances nervously at the window. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 335
+      }
+    }
+  }
+}

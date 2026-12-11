@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Bronze Door Under the Black Pools": {
+    "id": "__generated_quest_progress__/The Bronze Door Under the Black Pools",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Bronze Door Under the Black Pools",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The bronze granary door under the Black Pools has been opened with the sleeper and the ogres both present and agreed, no ogre was killed for it, and the cutters have paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Bronze Door Under the Black Pools"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 209
+      }
+    }
+  }
+}

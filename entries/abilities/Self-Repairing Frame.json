@@ -1,0 +1,24 @@
+{
+  "Self-Repairing Frame": {
+    "id": "Self-Repairing Frame",
+    "components": {
+      "Ability": {
+        "name": "Self-Repairing Frame",
+        "description": "Add healing runes to every golem you build: cracks fill with fresh clay or stone dust overnight and lost fingers grow back. Your golems mend small damage on their own each night, so a golem that took a beating comes back to full condition by morning. Lasts the golem's life. Large damage, a lost limb, a broken core or a shattered body still needs you at the bench. Engineers find the idea offensive, the Arcanum Foundry wants the pattern, and your golems become a little smug about it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1035
+      }
+    }
+  }
+}

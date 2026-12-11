@@ -1,0 +1,49 @@
+{
+  "q04_moonwell_love": {
+    "id": "q04_moonwell_love",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_moonwell_love",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Moonwell Shrine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moonwell Basin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Moonwell Water Sold as Love",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Moonwell Shrine, resting, making an offering, talking to the well-keeper or asking what troubles the shrine, rather than just passing by?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Moonwell Water Sold as Love"
+          },
+          {
+            "type": "story",
+            "instruction": "MOONWELL SHRINE (once): Olvaneth, the well-keeper, is sweeping leaves from the basin rim when the party arrives, and stops, and asks whether they are going back to Lindmere. Someone there is selling her water as a love potion at 40 Gold, and two heirs who drank it are now quite certain they are engaged. She wants the seller found before the full moon and will pay in a favour from the Court. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 162
+      }
+    }
+  }
+}

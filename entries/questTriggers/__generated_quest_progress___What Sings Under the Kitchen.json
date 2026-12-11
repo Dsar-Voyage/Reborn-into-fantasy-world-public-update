@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/What Sings Under the Kitchen": {
+    "id": "__generated_quest_progress__/What Sings Under the Kitchen",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/What Sings Under the Kitchen",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The young fire elemental under Steamfloor Farm's kitchen has been moved to a new home or otherwise settled, the floor has stopped cracking, and the family has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "What Sings Under the Kitchen"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 340
+      }
+    }
+  }
+}

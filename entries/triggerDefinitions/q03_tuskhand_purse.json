@@ -1,0 +1,49 @@
+{
+  "q03_tuskhand_purse": {
+    "id": "q03_tuskhand_purse",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_tuskhand_purse",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Tuskhand Union Hall"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Contract Board"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Crew Boss Who Took a Purse",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Tuskhand Union Hall, reading the Contract Board, sitting in the Break Room, or asking the Union for work or about the strike?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Crew Boss Who Took a Purse"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): the Steward of the Union, an orc in a leather apron with a bone token on a cord, comes out onto the Contract Board porch with the goblin secretary and his two ledgers and asks the party to walk with her. Away from the crews she says it plainly: the strike begins in nine days, one crew's names no longer match its signatures, and somebody has taken a factor's purse. She wants the boss found and named before the bell is rung, and pays 45 Gold and a membership token, giving her word on it by the party's names. The player may refuse; she will not ask twice."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 110
+      }
+    }
+  }
+}

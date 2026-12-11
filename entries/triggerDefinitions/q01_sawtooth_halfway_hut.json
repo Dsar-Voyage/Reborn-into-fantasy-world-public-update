@@ -1,0 +1,49 @@
+{
+  "q01_sawtooth_halfway_hut": {
+    "id": "q01_sawtooth_halfway_hut",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_sawtooth_halfway_hut",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Sawtooth Traverse"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ice-Stair Head"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Stranded at the Halfway Hut",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Ice-Stair Head, reading the conditions board, buying rope or fish, or asking about crossing the ridge or about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Stranded at the Halfway Hut"
+          },
+          {
+            "type": "story",
+            "instruction": "STRANDED (once): a pin-warden in a stone shelter by the rope rack points the party at the board. Three people have been stuck in the Halfway Hut for two weeks, one with a broken ankle, one with a letter for the Moot, one with a cheat skill that has turned out to be a disappointment, and nobody has crossed in a month. The wardens will pay 300 Gold to bring their colleague home, and the Moot 200 for the letter. The party may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

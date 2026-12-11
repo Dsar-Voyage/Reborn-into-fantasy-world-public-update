@@ -1,0 +1,28 @@
+{
+  "re_rival_reincarnator": {
+    "id": "re_rival_reincarnator",
+    "components": {
+      "NarrativeEvent": {
+        "title": "A Rival Has Appeared!",
+        "targetTurns": 3,
+        "beats": "A dramatic voice calls the player out across the town square: a fellow reincarnator, or a native noble convinced they are the protagonist, with an absurd cheat skill and a tragic drawback (a flawless sword style that only works while singing, or bottomless mana and an allergy to grass), declares eternal rivalry. They demand a contest, never a fight to the death: a quest race, an eating contest, a cooking duel, or a reading of the Guild's appraisal orb. Their friends cheer from a balcony with a painted banner. Whatever happens, the rival is outrageous, then oddly endearing. The scene ends when the contest has a winner, or the player refuses and the rival declares it a moral victory.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_rival_reincarnator_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the rival: they become a recurring character who turns up every so often with a new challenge, a new drawback and grudging respect. If the player won, the rival pays the 20 Gold bet; if the player lost, the rival insists on paying for dinner anyway."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

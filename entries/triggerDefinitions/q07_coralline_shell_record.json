@@ -1,0 +1,49 @@
+{
+  "q07_coralline_shell_record": {
+    "id": "q07_coralline_shell_record",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_coralline_shell_record",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Coralline"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shell Library"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Shell Nobody Has Read",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party visiting the Shell Library, browsing its records, or asking the librarians about the city's history or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Shell Nobody Has Read"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the foot of the Shell Library's spiral ramp an old librarian with milky eyes and quick fingers is pinning up a notice: a reader of land and sea scripts wanted to find a record misshelved a century ago, 40 Gold. Hearing the party, she says the throne has been humming at night and she is sure one shell explains it, and that nobody upstairs will listen to her. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 292
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Audit: Contest the Findings": {
+    "id": "The Audit: Contest the Findings",
+    "components": {
+      "Quest": {
+        "name": "The Audit: Contest the Findings",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Auditor of Souls, who left an [Under Audit] title on the player's status",
+        "mainObjective": "Clear the [Under Audit] title by filing a formal appeal at the Grand Cathedral in Aurelis",
+        "questLocation": "Aurelis",
+        "questStatement": "The Auditor of Souls has found a discrepancy in the player's record and stamped [Under Audit] on their status, which every appraiser, Guild clerk and priest can now see. The Holy Church of the Goddess keeps the only earthly channel for appeals to the Office: a Divine Appeals box in the Grand Cathedral that opens once a week.",
+        "questDesignBrief": "Bureaucracy with angels. An appeal needs three witness statements from people who have seen the player act, a priest's seal and a written defence, and the box opens at the Tenthday service. Witnesses may be friends, enemies or a goat; the Auditor accepts the goat. The Grand Cathedral's clerks are delighted to process it and slow about it. A good defence is honest: the discrepancy is real or it is the Office's own mistake, and finding which is the quest.\nComplication: while [Under Audit] shows, shopkeepers ask for payment up front, the Guild withholds bonus rewards and one zealous priest wants to exorcise the title.\nPays: the Office refunds nothing because it charged nothing, but the Church pays 80 Gold for the most entertaining appeal of the year and the cleared title becomes [Audited and Found Mostly Fine].",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has filed an appeal at the Grand Cathedral in Aurelis with witness statements and a seal, and the Auditor of Souls has ruled on it so the [Under Audit] title is cleared, amended or formally accepted. A filing alone, before the ruling, does not count."
+        },
+        "activeObjectiveId": "zu9c5-4q",
+        "status": "hidden",
+        "objectives": {
+          "zu9c5-4q": true,
+          "ZjE49KY5": true,
+          "CUwyWkSt": true,
+          "SpitST5v": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 368
+      }
+    }
+  }
+}

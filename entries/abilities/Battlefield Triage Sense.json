@@ -1,0 +1,24 @@
+{
+  "Battlefield Triage Sense": {
+    "id": "Battlefield Triage Sense",
+    "components": {
+      "Ability": {
+        "name": "Battlefield Triage Sense",
+        "description": "Look over a fight once and know, with sick certainty, which ally will fall first and how many turns they have left; the order hangs in your mind like a queue at the Guild counter. Tell the party and they can rotate the wounded out before anyone drops. Costs no mana, only a turn of looking instead of acting. It reads bodies, not plans, so it cannot predict an ambush or a betrayal, and knowing that the cheerful Swordsman is two turns from death is a weight you carry for the rest of the evening.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 756
+      }
+    }
+  }
+}

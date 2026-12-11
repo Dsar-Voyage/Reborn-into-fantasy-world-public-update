@@ -1,0 +1,33 @@
+{
+  "Seventy-One Years Without a Fight": {
+    "id": "Seventy-One Years Without a Fight",
+    "components": {
+      "Quest": {
+        "name": "Seventy-One Years Without a Fight",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Union quartermaster of the Free Buoy Tavern",
+        "mainObjective": "Unmask whoever started the fight at the Neutral Table, without fighting aboard, before the Union's hearing",
+        "questLocation": "The Free Buoy Tavern",
+        "questStatement": "D-rank job, offered by the quartermaster with a receipt already written out: four nights ago the record board was wiped for the first time in seventy-one years, and a Union crew and an Army patrol each swear the other threw the first cup. Both are still aboard, refusing to leave, and the Elected Admiral's case for lawful toll authority, with the tavern's peace record as chief evidence, goes to the Merchant's Guild next month.",
+        "questDesignBrief": "A whodunit where nobody may raise a hand. Both sides tell the truth: a Black Market Syndicate agent with a Disguise skill sat at the table as an Army lieutenant and, ten minutes later, as a Union bosun, threw a cup each way, and is still aboard under a third face. Interviewing witnesses, finding the lieutenant the patrol never knew, a tab paid twice by one hand in the receipts, or a reconstruction at the Neutral Table all close in. Any punch sends the thrower over the side to swim once round the hulk, fined 10 Gold, name chalked on the board of shame, and a party that fights loses the case for the Union whoever wins.\nComplication: the agent will gladly start a second fight to bury the first, and a rum shortage sets off the Union strike rule.\nPays: the quartermaster pays 120 Gold, less the tavern's tenth as table fee, with a receipt; the patrol's captain adds 30 for her officers' names cleared.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Syndicate agent who started the fight at the Neutral Table has been unmasked, both the Union crew and the Army patrol accept it, and nobody in the party threw a punch aboard. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "_dDm7WNB",
+        "status": "hidden",
+        "objectives": {
+          "clue": true,
+          "unmask": true,
+          "_dDm7WNB": true,
+          "AM1SGyzB": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 301
+      }
+    }
+  }
+}

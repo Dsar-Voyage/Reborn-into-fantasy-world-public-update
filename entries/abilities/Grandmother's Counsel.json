@@ -1,0 +1,24 @@
+{
+  "Grandmother's Counsel": {
+    "id": "Grandmother's Counsel",
+    "components": {
+      "Ability": {
+        "name": "Grandmother's Counsel",
+        "description": "Light a candle, set an extra cup of tea on the table and call one ancestor's spirit for advice on a single problem. It is always sincere, often unhelpful, and asks whether you are eating properly and when you will marry. Costs mana and a quiet hour. Once in a while it knows something useful: an old family secret, a hidden key, a feud's real cause. It cannot see the future, and if you have no ancestors in this world, a random kindly ghost answers instead.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 683
+      }
+    }
+  }
+}

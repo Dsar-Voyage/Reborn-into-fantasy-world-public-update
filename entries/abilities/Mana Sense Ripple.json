@@ -1,0 +1,24 @@
+{
+  "Mana Sense Ripple": {
+    "id": "Mana Sense Ripple",
+    "components": {
+      "Ability": {
+        "name": "Mana Sense Ripple",
+        "description": "Close your eyes and let your mana spread like a ripple on a pond: for a breath you feel every source of mana within twenty paces, the hidden mage behind the curtain, the dungeon door leaking enchantment, the chest that is a mimic pretending very hard. Costs a little mana and your full attention for the turn. Strong mana nearby, a dragon or a Demon General, gives you a pounding headache and floods the sense. It tells you where mana is, not what it means, and a mage suppressing their presence reads as a dim smudge; it shows no curse or void at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 477
+      }
+    }
+  }
+}

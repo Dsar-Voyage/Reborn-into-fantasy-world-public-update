@@ -1,0 +1,24 @@
+{
+  "Mana Potion Refining": {
+    "id": "Mana Potion Refining",
+    "components": {
+      "Ability": {
+        "name": "Mana Potion Refining",
+        "description": "Grind and refine monster cores into mana potions that restore a fair share of an ally's mana, so a mage can cast again in the middle of a long dungeon dive. Requires an E-Rank Monster Core or better per potion, and an hour at the kit. The Alchemists' Circle pays twelve Gold each. Lower-rank cores just make glowing water. Drinking two in a row brings on mana nausea, and the potion tastes like licking a cold iron fence. It restores mana only, never health or stamina.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 864
+      }
+    }
+  }
+}

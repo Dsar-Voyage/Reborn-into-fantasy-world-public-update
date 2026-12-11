@@ -1,0 +1,24 @@
+{
+  "Collar Grab": {
+    "id": "Collar Grab",
+    "components": {
+      "Ability": {
+        "name": "Collar Grab",
+        "description": "Seize a foe by the collar, belt or sword arm and hang on, the way the Knight Order's arrest squads take a drunk off a tavern table: while you hold, they cannot step away, flee or draw a second weapon, a hard shake deals light bludgeoning damage, and the bonus applies to keeping the grip. Costs stamina every turn you hold, and both of you are busy. A foe much stronger than you shakes free, a slippery one like a lizardfolk smuggler or a slime simply is not there to grab, and their friends get free swings at you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 332
+      }
+    }
+  }
+}

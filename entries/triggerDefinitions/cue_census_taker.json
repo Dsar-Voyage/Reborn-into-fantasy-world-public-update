@@ -1,0 +1,30 @@
+{
+  "cue_census_taker": {
+    "id": "cue_census_taker",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_census_taker",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Census Taker"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Vv]illage|[Hh]amlet|[Ff]arm|[Kk]nock|[Dd]oor|[Ff]amil|[Hh]ousehold|[Nn]eighbou?r|[Rr]ecord)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_census_taker',T='Census Taker',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Census Taker: in villages, farms and door-to-door work the character knows how many people should live in each house, and notices when the count is wrong: an extra cot, a missing son, a goat nobody declared. Extra result: they learn one family secret or locate one person in the district in a single visit. Doors open to them because the Crown sent them; children follow them around asking to be counted twice.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 388
+      }
+    }
+  }
+}

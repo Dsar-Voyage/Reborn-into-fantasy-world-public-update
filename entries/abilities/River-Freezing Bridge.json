@@ -1,0 +1,24 @@
+{
+  "River-Freezing Bridge": {
+    "id": "River-Freezing Bridge",
+    "components": {
+      "Ability": {
+        "name": "River-Freezing Bridge",
+        "description": "Kneel at the bank and freeze a stream or narrow river into a bridge of solid ice strong enough for a laden cart and its horse. Caravans pay what a ferry would charge, about 5 Gold, and are glad of it. Costs a large share of mana and deals no ice damage. Lasts about an hour, then creaks ominously and begins to give. A wide river or a fast current is beyond it, the ice is slick for hooves, and a fire mage on the far bank can end the bridge at the worst moment.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 552
+      }
+    }
+  }
+}

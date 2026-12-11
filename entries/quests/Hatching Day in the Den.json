@@ -1,0 +1,33 @@
+{
+  "Hatching Day in the Den": {
+    "id": "Hatching Day in the Den",
+    "components": {
+      "Quest": {
+        "name": "Hatching Day in the Den",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Yuhana Innkeepers' Association, with the shrine keepers of Old Grandmother",
+        "mainObjective": "Protect the Salamander Mother's clutch through its hatching and lead the newborns to a new home",
+        "questLocation": "The Sulphur Warrens",
+        "questStatement": "With the contract withdrawn, the Association has reversed itself entirely and, in a letter of great dignity, asks the party to see the clutch safely hatched. Nine eggs as big as barrels, a mother the size of a riverboat, and a week in which every vent within a day's walk will turn.",
+        "questDesignBrief": "A boss chamber where the boss is the client and must not be fought. The Salamander Mother (high D, close to C when guarding) lies by her eggs on the tenth floor; she does not chase anyone who backs away, and she watches what the party does. Earning her tolerance takes calm, offerings of heat or fire magic, or the shrine keepers' words. During the hatching the vents turn, steam floods the upper floors and egg porters panic. Then nine newborn salamanders need a home: the Warrens' vents, Old Grandmother's crater, Monkeybath Shrine's bath or the cooling side-valley springs. Anyone who still wants the eggs for Fire Salt is a threat.\nComplication: a Black Market Syndicate buyer has learned that newborn salamander hearts sell for 200 Gold each in Port Noctara, and has hired help.\nPays: the Association pays 150 Gold and a season of free baths in Yuhana; the shrine keepers give a rice cake each and Grandmother's thanks, which may be audible.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Salamander Mother's clutch has hatched safely, the newborn salamanders have been led to a home the party chose, no egg or hatchling was taken by poachers, and the Association has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gpCT9QH-",
+        "status": "hidden",
+        "objectives": {
+          "hold": true,
+          "poachers": true,
+          "gpCT9QH-": true,
+          "_OD_K3zg": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
+  }
+}

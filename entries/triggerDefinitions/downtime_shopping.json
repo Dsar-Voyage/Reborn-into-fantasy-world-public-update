@@ -1,0 +1,25 @@
+{
+  "downtime_shopping": {
+    "id": "downtime_shopping",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_shopping",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]hopping|[Bb]rowse|[Bb]uy (a|an|some|the|new)\\b|[Pp]urchase|[Hh]aggle|[Tt]ry on"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_shopping',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, shopping: make the shop a place and the shopkeeper a person with a voice and a sales tactic. Describe two or three specific items with real prices from the world's anchors (Low Healing Potion 10 Gold, Iron Sword 60, Steel Longsword 180, leather armour 45, a bath 2, a meal 1), and one thing the party cannot afford. Haggling is a short social scene and can move a price by a tenth at most. Companions offer unsolicited opinions on outfits and gear; a gift chosen for someone says what the buyer has noticed about them. Nobody pays more Gold than they hold, and a promise or a tab pays nothing. Close with what was bought, the Gold spent and the balance left.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 439
+      }
+    }
+  }
+}

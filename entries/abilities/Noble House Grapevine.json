@@ -1,0 +1,24 @@
+{
+  "Noble House Grapevine": {
+    "id": "Noble House Grapevine",
+    "components": {
+      "Ability": {
+        "name": "Noble House Grapevine",
+        "description": "Learn a noble house's private troubles through its servants within a week: the debts, the cold marriage, the heir's gambling, the locked room in the east wing. Grants the bonus to gossip and leverage or sympathy with that house. Costs a week of tea in kitchens and about 20 Gold in small gifts. The house must never find out how you know, or every servant who talked loses their post and you lose every kitchen door in the city.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1299
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Argue the Crystal Before the King": {
+    "id": "__generated_quest_progress__/Argue the Crystal Before the King",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Argue the Crystal Before the King",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The salamander king has accepted a settlement over the cart-sized crystal at Crystal Rush Camp, given in his own court, and the crews have paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Argue the Crystal Before the King"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 349
+      }
+    }
+  }
+}

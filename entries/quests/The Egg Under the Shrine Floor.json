@@ -1,0 +1,33 @@
+{
+  "The Egg Under the Shrine Floor": {
+    "id": "The Egg Under the Shrine Floor",
+    "components": {
+      "Quest": {
+        "name": "The Egg Under the Shrine Floor",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the old keeper of Monkeybath Shrine, entered in his ledger by the offering box",
+        "mainObjective": "Return the fire salamander egg the monkeys hid under the shrine before its mother reaches the ridge",
+        "questLocation": "Monkeybath Shrine",
+        "questStatement": "E-rank request in the keeper's careful hand, entered under 'Expenses, unusual': the troop's young males have hidden a speckled fire salamander egg under the shrine floor to warm their bath, the floorboards smell of smoke, and something large and angry is coming up the ridge one day at a time. He would like the egg returned before its mother arrives.",
+        "questDesignBrief": "Monkey diplomacy on a deadline. The egg lies under the floorboards by the spring's inlet, and the troop of forty defends it as it defends its bath, with pine cones, mobbing and the theft of hats. Fruit buys patience; the keeper reads the leader his ledger every evening and she listens; and a party that finds another way to heat the bath (fire magic, hot stones, a pipe from a warmer crack) may win her consent. The egg must go back to its mother or Old Grandmother's vents, a long carry with something hot in a towel. The mother is a fire salamander at the high end of D, a bad fight on a narrow ridge, and the monkeys are protected by shrine law.\nComplication: the egg has begun to hatch in the warmth, and the troop has already named it.\nPays: the keeper pays 30 Gold of his own savings and a charm each; the troop's leader pays a basket of fruit a head, if she agrees.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fire salamander egg has been taken from under Monkeybath Shrine and returned to its mother or the vents before she reached the shrine, the troop's bath is warm by other means or its leader has accepted the loss, and the keeper has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gHfB9X8x",
+        "status": "hidden",
+        "objectives": {
+          "egg": true,
+          "troop": true,
+          "gHfB9X8x": true,
+          "vc_LIkUI": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
+  }
+}

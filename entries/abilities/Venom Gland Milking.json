@@ -1,0 +1,24 @@
+{
+  "Venom Gland Milking": {
+    "id": "Venom Gland Milking",
+    "components": {
+      "Ability": {
+        "name": "Venom Gland Milking",
+        "description": "Press a dead wyvern's, giant spider's or snake's venom gland just so and milk its poison into a stoppered vial, clean enough for an alchemist's antidote or a hunter's arrow. Grants the bonus to the harvest; a vial sells for twenty to eighty Gold. Costs gloves, a vial and nerve. A slip is poison damage to you and a long afternoon with an antidote, and the Church frowns on anyone selling venom without an Alchemists' Circle licence.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1069
+      }
+    }
+  }
+}

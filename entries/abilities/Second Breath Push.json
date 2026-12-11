@@ -1,0 +1,24 @@
+{
+  "Second Breath Push": {
+    "id": "Second Breath Push",
+    "components": {
+      "Ability": {
+        "name": "Second Breath Push",
+        "description": "When stamina runs completely dry, dig in and push on for three more turns as if it had not: run, climb, swing and haul at full effort, the bonus applying to the first of those turns. The cost moves to health, a little each turn, and the bill comes due tomorrow in legs that will not climb stairs. Healing magic restores the health but not the aching. It cannot be used twice in one fight, and if your health is already low it is a very bad idea.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 384
+      }
+    }
+  }
+}

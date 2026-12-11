@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Unclaimed at the Lost-and-Found Stall": {
+    "id": "__generated_quest_progress__/Unclaimed at the Lost-and-Found Stall",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Unclaimed at the Lost-and-Found Stall",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Goddess has signed the player's arrival at the Bogside Shrine of Ashring Field, or the player has otherwise lawfully escaped the Foundry's salvage claim, and the stallkeeper's ledger no longer lists them for sale. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Unclaimed at the Lost-and-Found Stall"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 380
+      }
+    }
+  }
+}

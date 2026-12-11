@@ -1,0 +1,25 @@
+{
+  "milestone_level_20": {
+    "id": "milestone_level_20",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_20",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=20,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the minor nobility has noticed. A steward of a small noble house (invent one) asks, through a third party, about the character's rates and whether they would consider a retainer; the offer is real and comes with strings. The Capital Broadsheet prints their name in a list of promising adventurers and spells it wrong. The rival from earlier has also levelled and makes sure everyone knows. The System begins to announce new titles in brackets when the character earns one. Mention it once, in scene.\"});effects.push({type:'write-boolean',key:\"ms_level_20_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 424
+      }
+    }
+  }
+}

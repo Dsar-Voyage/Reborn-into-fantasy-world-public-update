@@ -1,0 +1,41 @@
+{
+  "hc_arrive_act3": {
+    "id": "hc_arrive_act3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_arrive_act3",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Routing Marks",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Demon Lord's Castle"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "l5WCZ4xb"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "jG-LilBl"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 675
+      }
+    }
+  }
+}

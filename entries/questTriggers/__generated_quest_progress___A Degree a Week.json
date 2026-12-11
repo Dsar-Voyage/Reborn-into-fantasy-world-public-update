@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Degree a Week": {
+    "id": "__generated_quest_progress__/A Degree a Week",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Degree a Week",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The cause of the rising heat in Ember Springs' main spring has been found and dealt with or made known to the town, and someone has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Degree a Week"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
+      }
+    }
+  }
+}

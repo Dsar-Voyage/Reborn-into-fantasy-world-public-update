@@ -1,0 +1,30 @@
+{
+  "Visitor's Chopstick Wand": {
+    "id": "Visitor's Chopstick Wand",
+    "components": {
+      "ItemDefinition": {
+        "name": "Visitor's Chopstick Wand",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A single lacquered chopstick that channels mana like a wand, left behind by a Visitor who lost its pair. It is precise for small spells, lighting a candle across a room or flicking a coin, and useless as a weapon. Its holder keeps looking for the other one in every market, and every chopstick seller in Aurelis knows them by sight. About 35 Gold. [ Earth make, enchanted | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
+      }
+    }
+  }
+}

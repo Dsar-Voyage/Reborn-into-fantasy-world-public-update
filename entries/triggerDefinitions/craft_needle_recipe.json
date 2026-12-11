@@ -1,0 +1,30 @@
+{
+  "craft_needle_recipe": {
+    "id": "craft_needle_recipe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "craft_needle_recipe",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]ew|titch|ailor|[Ww]eav|[Kk]nit|[Tt]an|obbl|nchant|[Ii]mbu|nscri|[Rr]une|[Bb]ind|[Mm]ak|[Mm]end"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "A Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const H='tailoring:Dressmaker,Arachne;leatherwork:Monster Hide Tanner,Cobbler;enchanting:Enchanter;runes and scribing:Rune Knight,Bookbinder,Notary Scribe'.split(';').map(g=>g.split(':')),V=/\\b(sew|sewn|sewing|stitch|tailor|weav|knit|tann|tan (a|the)|cobbl|enchant|imbu|inscrib|rune|bind|rebind)/i,O=/\\b(cloak|robe|dress|gown|coat|shirt|costume|cloth|leather|hide|boots?|shoes?|belt|saddle|gloves|scroll|book|charm)/i,hit=t=>H.findIndex(g=>g[1].split(',').indexOf(t)>=0),W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>hit(t)>=0)),c=W[0],i=c?hit(TR[c].find(t=>hit(t)>=0)):-1,L=i>=0?H[i][0]:'',ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)/i.test(A)&&(V.test(A)||(/\\b(mak|made|prepar|craft|buil|fix|repair|mend)/i.test(A)&&O.test(A)))&&S.line!==T;const MT='hides=hide|pelt|leather|fur=Wolf Pelt, Ogre Hide or Crocodile Hide#fine skins=skin|membrane=Eel Skin, Salamander Skin or Wyvern Wing Membrane#silk=silk|thread|cloth|veil=Spider Silk, Larder Silk Spool or Wraith Veil#inks=\\\\bink=Kraken Ink or Self-Writing Ink#cores and shards=core|crystal|ember|shard=a graded Monster Core, a Magic Crystal or an Elemental Ember'.split('#').map(x=>x.split('=')),DM=[2,0,4,3];if(!ok){skip=true}else{const R=S.rec=S.rec||{},D=S.rcd=S.rcd||{},hv=(R[c]||'').split(','),m=MT.find(x=>new RegExp(x[1],'i').test(A))||MT[DM[i]];if(hv.indexOf(m[0])>=0||T<(D[c]==null?-99:D[c])+12){skip=true}else{D[c]=T;S.line=T;R[c]=hv.concat([m[0]]).filter(Boolean).join(',');effects.push({type:'story',instruction:'RECIPE DISCOVERED ('+L+', '+m[0]+'): working with '+m[2]+', '+c+' spots what no teacher mentioned: a new recipe for that material family, with a short Title Case name in a workbook or on the status screen. Knowledge, not an item: add nothing for it. '+c+' can repeat it with the same materials, tools and time.'+' Only if those materials are really in the work. It never costs them their own tools.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 625
+      }
+    }
+  }
+}

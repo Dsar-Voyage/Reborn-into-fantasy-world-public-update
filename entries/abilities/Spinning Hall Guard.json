@@ -1,0 +1,24 @@
+{
+  "Spinning Hall Guard": {
+    "id": "Spinning Hall Guard",
+    "components": {
+      "Ability": {
+        "name": "Spinning Hall Guard",
+        "description": "Spin the spear overhead and around your body so the shaft becomes a blurred wheel: arrows, thrown knives, sling stones and blows from every side are knocked away for one round. Popular on Port Town Marisol's docks during smuggler disputes. Costs stamina. You cannot attack, cast or move far while it spins, it does nothing to spells or breath, and indoors the first thing it hits is the lamp, followed shortly by the innkeeper's patience.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 206
+      }
+    }
+  }
+}

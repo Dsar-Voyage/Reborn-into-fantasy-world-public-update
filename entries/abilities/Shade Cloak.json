@@ -1,0 +1,24 @@
+{
+  "Shade Cloak": {
+    "id": "Shade Cloak",
+    "components": {
+      "Ability": {
+        "name": "Shade Cloak",
+        "description": "Pull the shadows round you like a cloak for a scene: in dim places, alleys, forests at dusk and torchlit dungeon halls, you are hard to see, a smudge at the edge of the eye. Thieves' Guild members get a discount on lessons. Costs mana to wrap and a trickle to hold, and deals no dark damage. Daylight makes it pointless, a light spell or a thrown lantern strips it, and anything that hunts by smell, mana or hearing finds you as easily as before.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 573
+      }
+    }
+  }
+}

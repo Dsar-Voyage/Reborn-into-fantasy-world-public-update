@@ -1,0 +1,40 @@
+{
+  "gparty_offer_form_start": {
+    "id": "gparty_offer_form_start",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_offer_form_start",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Blank Form P-1 (Register Your Own)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Signatures and a Name",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Signatures and a Name"
+          },
+          {
+            "type": "story",
+            "instruction": "BLANK FORM P-1 (once): the player carries a blank Form P-1, the Guild's party registration sheet. In one sentence let it be noticed (a clerk, a rival party or the player's own pocket): it wants a party name the clerk will accept, an emblem in one line, an address with a roof, three signatures and 1 Gold at a Guild Hall desk. Then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 561
+      }
+    }
+  }
+}

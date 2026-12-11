@@ -1,0 +1,43 @@
+{
+  "Glassblower": {
+    "id": "Glassblower",
+    "components": {
+      "Trait": {
+        "name": "Glassblower",
+        "description": "🫙 You blow glass: potion bottles for alchemists, window panes for nobles and lamp globes for everyone. You gain +10 jewelcrafting and +5 fire_magic, learn Glass From Gem, and start with a Glassblower's Pipe, tongs and a shaping pad. A little fire affinity keeps the furnace honest, and you can tell a cheap potion by its bottle. The cost is the furnace: scorched hands, long days in the heat and a trade where one dropped tray is a week's work gone.",
+        "traitNarrativeEffects": "A potion bottle sells for a fraction of a Gold, a window pane for 3, a lamp globe for 2, and the Alchemists' Circle buys by the crate. Orders are information: a merchant wanting copies of a famous label is a counterfeiter. They spot fake potions by the glass and paste gems by eye. Their fire magic heats a furnace, softens a bottle neck or keeps a forge lit in the rain: a working spark, not a war spell. Scenes play over a rush job or a broken bottle that held something it should not. Nobles want windows, dwarves lenses, and the Royal Academy of Magic wants glassware that will not crack under a ritual. In a fight they have a long iron pipe and a little fire; water magic, ice and a shattered workshop are the honest counters. Growth: coloured glass and lenses, which the Kingdom barely has. Portrait: a heavy leather apron and scorched sleeves, a long iron blowpipe in one hand, tongs at the belt and a scattering of small old burn marks on the forearms.",
+        "skills": [
+          {
+            "skill": "jewelcrafting",
+            "modifier": 10
+          },
+          {
+            "skill": "fire_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Glass From Gem"
+        ],
+        "startingItems": [
+          {
+            "item": "Glassblower's Pipe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 490
+      }
+    }
+  }
+}

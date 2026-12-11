@@ -1,0 +1,49 @@
+{
+  "q02_snoring_cask": {
+    "id": "q02_snoring_cask",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_snoring_cask",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gatehold"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Smithy Row"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Snoring Wine Cask",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Smithy Row in Gatehold, buying, having gear mended, or noticing the wine cask against a forge wall, rather than just walking through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Snoring Wine Cask"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a smith with soot to the eyebrows complains to the party that the cask against his wall snores, and that the toll-master has just sent a clerk with a reassessment notice pinned to it: 'surprise, under-declared, see Gudrun Tollmark'. The clerk says the Toll Hall will pay 40 Gold to whoever finds out what the surprise is before the carter comes at dawn. A faint 'sorry' comes from the bung-hole. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
+      }
+    }
+  }
+}

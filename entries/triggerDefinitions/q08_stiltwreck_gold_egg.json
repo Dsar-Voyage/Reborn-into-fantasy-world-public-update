@@ -1,0 +1,49 @@
+{
+  "q08_stiltwreck_gold_egg": {
+    "id": "q08_stiltwreck_gold_egg",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_stiltwreck_gold_egg",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Stiltwreck"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Egg Auction"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Gold-Flecked Egg",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Stiltwreck's Egg Auction platform, or asking about the auction, the eggs or what has been brushing the stilts, rather than passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Gold-Flecked Egg"
+          },
+          {
+            "type": "story",
+            "instruction": "STILTWRECK OFFER (once): while the party lingers at the Egg Auction, a grey-scaled lizardfolk matriarch of one of the senior salvage families draws them behind the net stalls. In a low voice she asks them to get the gold-flecked egg out of the locked iron basket by the capstan and back to the Brood Mother's Trench before the auction in three days, for 300 Gold from the families' purse and 50 more for discretion. She will explain only that 'she counts'. The player may refuse; she asks only that they keep quiet."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 313
+      }
+    }
+  }
+}

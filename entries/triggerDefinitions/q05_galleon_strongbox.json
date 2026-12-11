@@ -1,0 +1,44 @@
+{
+  "q05_galleon_strongbox": {
+    "id": "q05_galleon_strongbox",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_galleon_strongbox",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Frozen Galleon"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Race to the Strongbox of Winter",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the floe or the ship asking about the strongbox, the rival parties, or Guild work on the Frozen Galleon?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Race to the Strongbox of Winter"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a skin boat crewman who ferried the party out hands over a Guild notice from the Drakeford desk, damp and frozen stiff: D rank, 130 Gold for the frozen captain beaten and the strongbox recovered before the ship goes down, contents the finder's. Across the ice two rival parties are already roping up the hull. He says the ship has a month, perhaps less. The player may refuse; he rows back to wait at the edge."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 217
+      }
+    }
+  }
+}

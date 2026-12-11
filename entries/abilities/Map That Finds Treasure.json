@@ -1,0 +1,24 @@
+{
+  "Map That Finds Treasure": {
+    "id": "Map That Finds Treasure",
+    "components": {
+      "Ability": {
+        "name": "Map That Finds Treasure",
+        "description": "Sit with a quill, a blank sheet and a description of something lost, and your hand draws the way: a map to the place where it lies now, even if you have never been anywhere near it. Grants the bonus to finding it. Costs a full day of trance and most of your mana. Once a season. Treasure hunters across the Kingdom spread rumours of you, and things that were hidden on purpose are usually hidden behind traps and the people who hid them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 1086
+      }
+    }
+  }
+}

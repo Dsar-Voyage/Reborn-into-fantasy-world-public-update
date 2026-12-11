@@ -1,0 +1,33 @@
+{
+  "Ask the Sergeant the Right Question": {
+    "id": "Ask the Sergeant the Right Question",
+    "components": {
+      "Quest": {
+        "name": "Ask the Sergeant the Right Question",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Mab Riverwall, sergeant of the River Wall watch, by a look at her boot",
+        "mainObjective": "Ask Mab Riverwall the question that opens her honest log, and get it to the Order",
+        "questLocation": "Fort Greywatch",
+        "questStatement": "D-rank job no one posts: a catkin sergeant on Fort Greywatch's River Wall says 'nothing to report' with the rest of the garrison and looks pointedly at her left boot, which crackles. The Order's inspector is three days out on the Hajimari road, and the fort is rehearsing its surprise.",
+        "questDesignBrief": "A conversation puzzle inside a courteous conspiracy. Mab never lies and never says more than she is asked, so the work is finding the right question: about the boats, not the fishermen. The guided tour, Mess Hall gossip, a Fifthday dusk watch on the reed bank and her soldiers' nervous courtesy all point to it. Then the log must leave the fort and reach someone the Order will hear. Fighting inside the fort ruins the evidence; the commander will not harm a guest under his roof, but he will end the visit.\nComplication: Mab will not hand her log to anyone without standing, a beastkin's word against a noble commander needs a witness the Order respects, and the log also shows Imperial scouts sketching the hill.\nPays: the Order's inspector pays 120 Gold from the inspection purse for evidence that holds; Mab Riverwall pays nothing and owes everything.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Mab Riverwall's honest watch log has reached the Knight Order's inspector, or another Order officer who has acted on it, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "ask",
+        "status": "hidden",
+        "objectives": {
+          "ask": true,
+          "log": true,
+          "inspector": true,
+          "5MLSoo9R": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

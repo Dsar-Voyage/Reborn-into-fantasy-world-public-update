@@ -1,0 +1,29 @@
+{
+  "Bulwark": {
+    "id": "Bulwark",
+    "components": {
+      "Ability": {
+        "name": "Bulwark",
+        "description": "Become the wall: for a few turns every ally behind you is covered from attacks and breath from the front, and your shield checks gain the bonus. Your shield seems to grow and the floor cracks under your boots. Costs stamina each turn and you cannot move or attack. Flanks, flyers and gravity magic get around it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Shield Wall",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 20
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
+  }
+}

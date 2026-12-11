@@ -1,0 +1,33 @@
+{
+  "The Tenth Head Is Asking": {
+    "id": "The Tenth Head Is Asking",
+    "components": {
+      "Quest": {
+        "name": "The Tenth Head Is Asking",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the ferry families of Hydra Floodwood's Ferry Landing",
+        "mainObjective": "Settle the Hydra Wallow before the fire-arrow hunters do: raise and ring the shrine bell, or bring the hydra down",
+        "questLocation": "Hydra Floodwood",
+        "questStatement": "A-rank bounty, posted in Duskhollow's Night Bazaar: 3,000 Gold for the great hydra of Hydra Floodwood, whose new tenth head stopped a barge and spoke to its crew in an archaic dialect for a quarter of an hour. At the Ferry Landing the ferrymen's eldest says the head is asking for something, and that she has heard its words before, in her grandmother's prayers.",
+        "questDesignBrief": "A monster hunt with a prayer inside it. The talking head asks, every time, for the Sunken Shrine's bronze bell to be raised from three metres of mud and rung; diving for it while nine animal heads watch is the hard way, and someone who learns the old dialect from the ferry grandmothers can ask the tenth head itself for safe passage. The bounty is real and the hydra is S at the bottom of the band. Burning the stumps stops cut heads doubling, and wakes every treant in the floodwood at once.\nComplication: the hunters camped at the Ferry Landing with fire-arrows mean to go in tomorrow, and since the ferrymen will not carry them, they are building a raft.\nPays: the dark elf house pays 3,000 Gold in Duskhollow for the hydra's death; the ferry families pool 300 Gold and free crossings for life for the bell rung, and the hunters will want a share of either.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The hydra no longer threatens the floodwood's channels, because the shrine bell has been rung and its heads have gone quiet or because it is dead, and the ferry families know which. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "eldest",
+        "status": "hidden",
+        "objectives": {
+          "eldest": true,
+          "wallow": true,
+          "-9Nq1Rpg": true,
+          "S0bcstjT": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
+      }
+    }
+  }
+}

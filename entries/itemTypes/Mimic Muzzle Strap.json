@@ -1,0 +1,30 @@
+{
+  "Mimic Muzzle Strap": {
+    "id": "Mimic Muzzle Strap",
+    "components": {
+      "ItemDefinition": {
+        "name": "Mimic Muzzle Strap",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A thick leather strap with an iron buckle, sized to hold a chest mimic's lid shut. Buckled on fast, it turns a lunging mimic into a sulking box that can be carried home, studied or returned. It also secures luggage beautifully. A large mimic chews through it in a day, and nobody has yet made one for a door mimic. About 8 Gold. [ Beast Tamer's Lodge | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 265
+      }
+    }
+  }
+}

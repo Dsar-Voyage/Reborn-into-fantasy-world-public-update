@@ -1,0 +1,57 @@
+{
+  "The Runaway Cart's Overtime Line": {
+    "id": "The Runaway Cart's Overtime Line",
+    "components": {
+      "Location": {
+        "name": "The Runaway Cart's Overtime Line",
+        "basicInfo": "The Runaway Cart's Overtime Line is a Pop-Up Dungeon in the Ironhold Mountains, opening in a valley wall south of Hammerdeep Hall where a cart-rail siding runs along the rock. One ore cart on that siding has been rolling, on shift, for eleven years without a break, and Late-Lamp, the lesser god of overtime, seems to have opened a whole limited-time railway in its honour. The Tuskhand Union has filed a grievance about the dungeon, and a second one about the cart's hours.\n\nWhen it opens, a System window flashes across the valley, [Limited-Time Dungeon: The Runaway Cart's Overtime Line], with a countdown styled like a station clock. The Guild hangs its notice and sign-up sheet by the tunnel, and the registrar logs dives by the stop. The line runs from the Clocking-In Platform down the Downhill Switchback Rails to the Junction Box Cavern, past a Breakroom Siding where the dungeon enforces a rest, and ends at the Terminus Buffer Stop, whose keeper exists to stop things. The first party to beat it earns a first-clear bounty at the Guild counter. When the event timer runs out the whole line clocks off with a whistle, and anyone still aboard is carried gently back to the platform in an empty cart, belongings and all.\n\nThe Clans file every opening under rail maintenance. The cart, so far, has not been given its break.",
+        "hiddenInfo": "Happening now: The siding is open and its rails are shinier where the tunnel stood, and on still nights the carters swear they hear a bell far down, asking for a break. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Clocking-In Platform with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by the stop (7 in all) and pays the first-clear bounty at the counter.",
+        "x": 5,
+        "y": -32,
+        "radius": 5,
+        "region": "Ironhold Mountains",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 100
+        },
+        "visualTags": [
+          "tunnel mouth framed with a station clock",
+          "timecard rack of punched cards",
+          "cart rails on trestles over black drops",
+          "cavern of crossing lines and switch levers",
+          "huge oak buffer stop piled with wrecked carts"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/50ffadb3-4b12-40fa-a7f0-480689618a86.png"
+          }
+        },
+        "hidden": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Clocking-In Platform": true,
+          "Downhill Switchback Rails": true,
+          "Junction Box Cavern": true,
+          "Breakroom Siding": true,
+          "Terminus Buffer Stop": true
+        }
+      },
+      "Order": {
+        "order": 219
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Fire Affinity": {
+    "id": "Fire Affinity",
+    "components": {
+      "Trait": {
+        "name": "Fire Affinity",
+        "description": "🔥 Your mana burns: flame comes easily, warms your spells and answers your temper. You gain +10 fire_magic, +10 mana, resistance to fire and the spells Fireball and Flame Wall; you are vulnerable to ice. Fire is loud, obvious and bad for inns, barns, forests and friendships, and a mage with a fire affinity is the one the Guild sends away from the wheat fields.",
+        "traitNarrativeEffects": "Fire casters run warm, sleep without blankets and leave scorch marks when angry. Their spells are the genre's default violence: direct, bright and indiscriminate, which is a problem indoors and a disaster in dry season. Cold slows their casting and bites deeper into them. Water mages are the natural rivals and ice the natural counter; a frozen fire mage is a sad sight. Villagers love them in winter and fear them in August.",
+        "skills": [
+          {
+            "skill": "fire_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Fireball",
+          "Flame Wall"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "ice"
+        ],
+        "resistances": [
+          "fire"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 93
+      }
+    }
+  }
+}

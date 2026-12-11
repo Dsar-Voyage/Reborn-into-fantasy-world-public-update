@@ -1,0 +1,49 @@
+{
+  "q06_red_iron_real_club": {
+    "id": "q06_red_iron_real_club",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_red_iron_real_club",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Red Iron Hold"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Thunder Ring"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Bring Home the Real Red Iron Club",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Thunder Ring, watching challenges, wrestling or talking with the high chief?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Bring Home the Real Red Iron Club"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Gurrum Ironback, the high chief, puts an elbow on a sake barrel and offers a party member an arm-wrestle. Win or lose, afterwards he lowers his voice to a rumble, tells them the secret of the painted club across his knees, and asks them to bring the real one home from Duskhollow, won fairly. 600 Gold from the chiefs' chest, B-rank. 'Ask me again after,' he says. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 273
+      }
+    }
+  }
+}

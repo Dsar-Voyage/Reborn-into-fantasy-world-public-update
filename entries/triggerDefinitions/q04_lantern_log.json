@@ -1,0 +1,49 @@
+{
+  "q04_lantern_log": {
+    "id": "q04_lantern_log",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_lantern_log",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Cape Lantern Lighthouse"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lantern Room"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Lamp Log That Does Not Match",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Cape Lantern Lighthouse, climbing to the Lantern Room, reading to the spirit or talking to the keepers, rather than just passing the cape?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Lamp Log That Does Not Match"
+          },
+          {
+            "type": "story",
+            "instruction": "CAPE LANTERN LIGHTHOUSE (once): in the Lantern Room, while Old Wick flickers in its cage over a half-read novel, Nessa Lampwright closes the book on a bookmark, glances at the stair, and asks the party in a low voice whether they can keep a secret. The lamp log does not match the weather. She has 40 Gold of the household purse, and she does not want her father told yet. The party may decline; she will go back to reading aloud."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 188
+      }
+    }
+  }
+}

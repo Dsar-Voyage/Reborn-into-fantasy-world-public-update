@@ -1,0 +1,46 @@
+{
+  "Reincarnated as a Monster": {
+    "id": "Reincarnated as a Monster",
+    "components": {
+      "Trait": {
+        "name": "Reincarnated as a Monster",
+        "description": "🟢 You woke up in a cave with no hands, a new shape and a status screen that listed your race as something adventurers hunt for parts. You gain +5 monster_lore and +10 health from the hard first days. Any race is open, but the world will treat a talking monster as a monster first and a person on appeal.",
+        "traitNarrativeEffects": "The subject knows the monster side of the ecosystem from inside it: what slimes eat, how goblins organise, which dungeon floors breed what. Adventurers' first reaction is a drawn weapon; the Guild has paperwork for sapient monsters and uses it reluctantly, and villages need a sponsor or a very good first impression. Children and animals usually warm faster than adults. The subject's old body is gone for good, and small human habits (sitting in chairs, holding cups, eating with a face) may need new solutions. The Demon Continent, where monsters are citizens, treats them as ordinary.",
+        "skills": [
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 10
+          }
+        ],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Native Commoner",
+          "Native Noble",
+          "Native Orphan",
+          "Native Adventurer's Child",
+          "Native Merchant Heir",
+          "Native of the Demon Continent",
+          "Native Ex-Henchman",
+          "Native Shrine Child"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

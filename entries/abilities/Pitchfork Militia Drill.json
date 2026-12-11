@@ -1,0 +1,24 @@
+{
+  "Pitchfork Militia Drill": {
+    "id": "Pitchfork Militia Drill",
+    "components": {
+      "Ability": {
+        "name": "Pitchfork Militia Drill",
+        "description": "Spend one day drilling a village's farmers with pitchforks, scythes and a barricade of hay carts until they can hold a goblin raid for a night. Grants the bonus to leadership and turns villagers into a militia for one defence. Costs a full day and some Gold for spearheads, about 20. They fight much better near their own homes and break if marched anywhere else, and against anything stronger than a goblin warband they need real adventurers behind them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1248
+      }
+    }
+  }
+}

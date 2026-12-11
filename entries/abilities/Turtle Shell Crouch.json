@@ -1,0 +1,24 @@
+{
+  "Turtle Shell Crouch": {
+    "id": "Turtle Shell Crouch",
+    "components": {
+      "Ability": {
+        "name": "Turtle Shell Crouch",
+        "description": "Drop to one knee, tuck your head and get every part of you behind the shield: the next attack this turn mostly bounces off with a loud, satisfying clang. The Adventurer's Guild teaches it to every F-rank as the thing to do when you have no better idea. Costs nothing but the turn: you do nothing else at all. Your shins stick out, a foe behind you is unopposed, and anything big enough to lift you, shield and all, simply does.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 248
+      }
+    }
+  }
+}

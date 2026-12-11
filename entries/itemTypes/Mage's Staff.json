@@ -1,0 +1,35 @@
+{
+  "Mage's Staff": {
+    "id": "Mage's Staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Mage's Staff",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A tall staff of mana-treated ash with a Magic Crystal held in a silver claw at its head, glowing with the holder's affinity when mana flows. Academy graduates receive one; it steadies chants and sharpens aim, and a cracked crystal must be reset by an enchanter. A poor club. About 350 Gold. [ Royal Academy workshop | Fine | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "value": 6
+          },
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  }
+}

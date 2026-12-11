@@ -1,0 +1,24 @@
+{
+  "Toxin Dart": {
+    "id": "Toxin Dart",
+    "components": {
+      "Ability": {
+        "name": "Toxin Dart",
+        "description": "Fire a needle of condensed poison that deals poison damage and weakens the target's next check. A green glint and a hiss. Costs little mana. Armour the needle cannot pierce stops it, the undead and constructs shrug it off, and a Cure or Antidote ends the weakness early.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Poison Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 168
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Bell on the Anchor Rope": {
+    "id": "__generated_quest_progress__/The Bell on the Anchor Rope",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Bell on the Anchor Rope",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The great kraken below Gullcliff has heard a story it accepts and gone back down contented, the nets off Gullcliff are filling again, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Bell on the Anchor Rope"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 207
+      }
+    }
+  }
+}

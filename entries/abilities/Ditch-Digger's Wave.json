@@ -1,0 +1,24 @@
+{
+  "Ditch-Digger's Wave": {
+    "id": "Ditch-Digger's Wave",
+    "components": {
+      "Ability": {
+        "name": "Ditch-Digger's Wave",
+        "description": "Sweep a hand over the ground and the soil parts in a wave: a ditch, a posthole, a privy pit or a shallow well, about a metre a minute. Farmers adore you, and a village will feed a passing earth mage for a week for a new drainage ditch. Costs a little mana per metre and does no earth damage to anyone. It stops dead on bedrock, roots and paving, it leaves a heap of spoil somewhere, and it cannot make water appear at the bottom of the well unless water was already there.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 525
+      }
+    }
+  }
+}

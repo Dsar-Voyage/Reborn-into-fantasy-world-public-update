@@ -1,0 +1,33 @@
+{
+  "Why the Baths Are Cooling": {
+    "id": "Why the Baths Are Cooling",
+    "components": {
+      "Quest": {
+        "name": "Why the Baths Are Cooling",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the foxkin landlady of Moonfall Ryokan, through the Yuhana Innkeepers' Association",
+        "mainObjective": "Trace the cooling of Moonfall Ryokan's spring to its real source, and keep two hired parties from fighting",
+        "questLocation": "Moonfall Ryokan",
+        "questStatement": "E-rank request, posted through the Innkeepers' Association with the house rules attached: the spring under the Bamboo Fence Baths has cooled a few degrees a month since summer, and the landlady is certain the inn upstream has diverted her water. The upstream landlord is certain she has bribed a water mage. Both have hired parties to watch the other's pipes.",
+        "questDesignBrief": "An investigation underground and a grudge forty years deep. Following the water takes perception, geomancy or a long walk: the fissure feeding the spring runs north-west toward the Sulphur Warrens, where something is drawing heat from every vent within a day's walk. Meanwhile two hired parties camp in the woods spying on each other, and the daughters bet on which gets lost first; keeping them apart takes diplomacy or a trick. A fight between them costs Moonfall a lantern of its rating. Neither landlord will admit being wrong, so facts need face-saving words.\nComplication: the landlady and the upstream landlord were engaged forty years ago, the bamboo fence was his wedding gift, and every 'stolen water' letter either has written is really about that.\nPays: the landlady pays 40 Gold and two free nights with dinner, conditional on the house rules; the upstream landlord pays 20 if the truth embarrasses her more than him.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The real cause of the cooling spring at Moonfall Ryokan has been found and proven to both landlords, the hired parties have stood down without a fight, and the landlady has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "baths",
+        "status": "hidden",
+        "objectives": {
+          "baths": true,
+          "hhNo5LTK": true,
+          "9tmp3QmL": true,
+          "4ar3W_A8": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
+  }
+}

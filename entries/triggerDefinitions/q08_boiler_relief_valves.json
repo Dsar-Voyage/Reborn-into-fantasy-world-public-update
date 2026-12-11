@@ -1,0 +1,49 @@
+{
+  "q08_boiler_relief_valves": {
+    "id": "q08_boiler_relief_valves",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_boiler_relief_valves",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Boiler Bathhouse"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ticket Window"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Cool the Boiler Heart",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Boiler Bathhouse's Ticket Window, registering a dive or asking about the boiler, the knocking in the hill or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Cool the Boiler Heart"
+          },
+          {
+            "type": "story",
+            "instruction": "BOILER BATHHOUSE OFFER (once): at the trestle desk by the Ticket Window, the Guild clerk taps a gauge reading he has copied in red and admits that nobody will claim the boiler, so he has posted a C-rank contract himself: 300 Gold to open the relief valves and bring the boiler down. The skeleton attendant punches a ticket and says 'Enjoy your bath.' The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 331
+      }
+    }
+  }
+}

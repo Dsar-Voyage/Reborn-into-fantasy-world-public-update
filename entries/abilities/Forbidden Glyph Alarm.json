@@ -1,0 +1,24 @@
+{
+  "Forbidden Glyph Alarm": {
+    "id": "Forbidden Glyph Alarm",
+    "components": {
+      "Ability": {
+        "name": "Forbidden Glyph Alarm",
+        "description": "Spot a forbidden spell from a single glyph on a wall, a floor or a cultist's sleeve and know at once that everyone should run: soul-binding, plague-calling, the kind of work the Holy Church burns books over. The warning comes a turn before anyone else understands. Costs nothing but your nerve. You do not always know which way to run, and the cultist now knows that you know, which tends to make you the next target. It names the spell's family, not its exact effect.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 806
+      }
+    }
+  }
+}

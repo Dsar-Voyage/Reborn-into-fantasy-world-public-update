@@ -1,0 +1,40 @@
+{
+  "yuhana_inn_double_booking": {
+    "id": "yuhana_inn_double_booking",
+    "components": {
+      "TriggerDefinition": {
+        "name": "yuhana_inn_double_booking",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hot Spring Inn Lounge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hot Spring Double-Booking Contest",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hot Spring Double-Booking Contest"
+          },
+          {
+            "type": "story",
+            "instruction": "DOUBLE BOOKING (once): at the inn's front desk the clerk discovers the party's room has also been booked by another party, who are standing right there. The innkeeper declares the inn's tradition: the room goes to whoever wins the contests. Rom-com register, teen rated. A few lines."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

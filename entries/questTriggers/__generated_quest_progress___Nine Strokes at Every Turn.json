@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Nine Strokes at Every Turn": {
+    "id": "__generated_quest_progress__/Nine Strokes at Every Turn",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Nine Strokes at Every Turn",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The tide bell has been rung at every turn, on time and at the mooring, until the priestess took it back, with no turn missed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Nine Strokes at Every Turn"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 407
+      }
+    }
+  }
+}

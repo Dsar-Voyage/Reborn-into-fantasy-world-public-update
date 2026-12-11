@@ -1,0 +1,37 @@
+{
+  "Cannot Cook": {
+    "id": "Cannot Cook",
+    "components": {
+      "Trait": {
+        "name": "Cannot Cook",
+        "description": "🔥 Your cooking is a weapon: burnt outside, raw inside and occasionally still on fire. You lose 10 cooking and you resist poison damage, because years of eating your own food have given you a stomach of iron. You cannot also be a Street Food Vendor or a Caravan Cook. Monsters have been known to flee the smell.",
+        "traitNarrativeEffects": "Every party bans the subject from cooking duty, usually after the first stew; the Capital Sweets Tournament has a polite rule about them. Chefs and Visitors with a Divine Palate find their food a religious experience of the wrong kind. The iron stomach is real: spoiled rations, monster meat, poisoned wine and a venomous bite trouble them far less than anyone, and they can taste-test a suspicious feast for the party. The honest counters need food: a long expedition without a cook, a cooking contest. Play the kitchen disasters as comedy with real smoke and the poison resistance as a quiet, heroic payoff. They grow by finding a friend who cooks and learning one merely edible dish, slowly and under supervision; skill never comes naturally. Children dare each other to try their biscuits, and wolves sniff their cooking pot and leave. Portrait: an apron scorched along the hem and a sleeve singed brown at the cuff.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": -10
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Street Food Vendor",
+          "Caravan Cook"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 781
+      }
+    }
+  }
+}

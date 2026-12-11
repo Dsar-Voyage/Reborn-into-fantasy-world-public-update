@@ -1,0 +1,40 @@
+{
+  "bond_offer_squall_1": {
+    "id": "bond_offer_squall_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_squall_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Squall Highcote",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          },
+          {
+            "type": "quest-status",
+            "questId": "Squall: Sulking Wyverns, Sorted Mail",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Squall: Sulking Wyverns, Sorted Mail"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Squall Highcote trusts the party enough to ask for help with two sulking wyverns and the morning mail. Next time Squall shares a scene with them, Squall raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 518
+      }
+    }
+  }
+}

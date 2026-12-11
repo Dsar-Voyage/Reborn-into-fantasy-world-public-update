@@ -1,0 +1,45 @@
+{
+  "Caravan Cook": {
+    "id": "Caravan Cook",
+    "components": {
+      "Trait": {
+        "name": "Caravan Cook",
+        "description": "🍲 You cook for a merchant caravan on the long roads: stew at dusk, porridge at dawn and whatever the hunters bring in between. You gain +10 cooking and +5 survival, learn Black Bread Upgrade, and start with a Caravan Stewpot that feeds twenty. You know every road's sweet wells and every bandit crew's favourite meal. The cost: up an hour before everyone, the heaviest pot in the convoy and the blame for every bad day on the road.",
+        "traitNarrativeEffects": "Caravan masters rank the subject just after the guide and pay accordingly: 2 Gold a day and board on the Royal Roads, more on the desert run. A hot bowl after a 40 km cart day buys more goodwill than any speech. The subject knows which inns at Three Bells Crossroads water their ale and which bandit crews will take a meal and a small toll instead of the cargo; bandits who have eaten at their fire hesitate to rob it, a real negotiating tool. Scenes play around the evening fire: gossip, a merchant confessing his debts over seconds. In a fight they are a cook with a ladle and a knife, not a soldier; long sieges, spoiled supplies and an empty larder are the honest counters, and a hungry caravan turns on its cook first. Growth: a cook who has fed a route for a season is known at every stop. Portrait: a big dented iron stewpot on a folding tripod strapped across the back, a stained apron over road clothes, a ladle at the belt and a pouch of spices.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": 10
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Black Bread Upgrade"
+        ],
+        "startingItems": [
+          {
+            "item": "Caravan Stewpot",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Cannot Cook"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 483
+      }
+    }
+  }
+}

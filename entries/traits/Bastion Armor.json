@@ -1,0 +1,49 @@
+{
+  "Bastion Armor": {
+    "id": "Bastion Armor",
+    "components": {
+      "Trait": {
+        "name": "Bastion Armor",
+        "description": "🏰 Bastion Armor, stage III of the Living Armor line (the bastion path): your plate has grown into a walking wall, broad as a door and twice as thick, and your chest now opens like a cupboard so a friend can shelter inside you during the worst of a fight. The friend reports that it echoes. You gain +2 vitality, +1 strength, +30 health and +10 shield_defense; you keep Clanging Challenge and learn Hollow Keep. It replaces Gallant Armor, and at level 30 it grows into Walking Citadel Armor on its own, no window needed.",
+        "traitNarrativeEffects": "Narrate the Bastion as heavy, slow and immovable: floorboards creak, cobbles crack under its boots, and arrows ring off it like hail on a roof. It cares about the people behind it and turns to meet every threat first. When it opens its breastplate, the hollow inside is clean, dark and faintly lit by its own glow, roomy enough for one person to crouch in. Knights recruit it, castles want it at the gate and doorways remain a problem. It is proud of every dent and can tell the story of each one. Party members argue over whose turn it is to ride inside, and the subject keeps a cushion in there for guests. Portrait: a massive, broad-shouldered suit of thick plate armour standing on its own, a wide shield-like breastplate with visible hinges, a dark empty visor holding a steady glow, heavy layered pauldrons and greaves, scratches and dents worn proudly; no flesh visible anywhere.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "strength",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Clanging Challenge",
+          "Hollow Keep"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1379
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Sorrel: The Second Tail": {
+    "id": "__generated_quest_progress__/Sorrel: The Second Tail",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sorrel: The Second Tail",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Sorrel has shown the party the second tail on a lantern night and the two have settled what that trust means, as friends or as sweethearts by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sorrel: The Second Tail"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 438
+      }
+    }
+  }
+}

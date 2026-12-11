@@ -1,0 +1,56 @@
+{
+  "Three Bells Crossroads": {
+    "id": "Three Bells Crossroads",
+    "components": {
+      "Location": {
+        "name": "Three Bells Crossroads",
+        "basicInfo": "Three Bells Crossroads is a coaching inn and stable yard on open farmland in the south-west of the Crown Heartland, where the traffic of the West and South Royal Roads meets: the South-West Road from Aurelis to Hajimari crosses the carters' road that links Haverly on the West Royal Road with Marisol on the South. It lies half a day's cart north of the capital, two days from Marisol or Haverly and three from Hajimari Village, so every traveller between the capital and the south-west passes under its gate. The innkeeper and the stable master run it under a Merchant's Guild posting licence. Three bronze bells hang over the arched gate, and the gate-ringer rings a different pattern for every arriving coach according to its road, its company and, by long tradition, the driver's mood; regulars claim to read the patterns, and newcomers nod as if they do. The yard holds a long timber inn, a stable for sixty horses, a coach shed, a well and a notice board for loads and escort work. A bed with dinner costs 3 Gold, stabling 1, a meal 1, and a fresh horse hired on to the next posting inn 4. Play here is arrivals: escort jobs, lost luggage, a coach an hour overdue, runaway nobles and their pursuers, and a common room where strangers share tables because there are no other seats.",
+        "hiddenInfo": "Happening now: once every ten days a coach up from Marisol unloads crates marked 'turnips' that weigh like stone, and a closed carriage from the capital collects them after midnight without the bells being rung. They hold Magic Crystals out of a Warehouse Row cellar, and they end in the Castle Summoning Chamber in Aurelis, resupplying it on one noble house's order and nobody else's. The night ostler is paid 10 Gold a run to forget, and has started writing it down. Structurally, the inn belongs to the Merchant's Guild through a front: every month the innkeeper copies out the passenger book, each name, road and destination, and the Guild sells what it learns to whoever pays, the Crown and the Imperial Confederacy included.",
+        "x": 9,
+        "y": -2,
+        "radius": 2,
+        "region": "Crown Heartland",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Merchant's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 15
+        },
+        "visualTags": [
+          "coaching inn gate",
+          "three bronze bells",
+          "busy stable yard",
+          "crossroads signpost",
+          "dusty coaches"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/89015313-04f8-4a51-b1e1-cd60eeeabad3.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Bell Gate": true,
+          "Common Room": true,
+          "Stable Yard": true
+        }
+      },
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

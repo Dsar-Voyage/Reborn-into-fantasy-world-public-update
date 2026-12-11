@@ -1,0 +1,24 @@
+{
+  "Pickpocket Pin": {
+    "id": "Pickpocket Pin",
+    "components": {
+      "Ability": {
+        "name": "Pickpocket Pin",
+        "description": "Catch a wrist, twist it behind the back and press a human-sized foe face-first to the floor until the town guard arrives, usually with a notebook. Popular with Aurelis market wardens on pickpocket duty. Costs stamina every turn you hold. Anything stronger than you throws you off, oiled or slippery foes slide free, and while you hold the pin you cannot fight anyone else, so the pickpocket's friend gets a free kick.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 213
+      }
+    }
+  }
+}

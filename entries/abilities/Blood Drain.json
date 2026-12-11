@@ -1,0 +1,24 @@
+{
+  "Blood Drain": {
+    "id": "Blood Drain",
+    "components": {
+      "Ability": {
+        "name": "Blood Drain",
+        "description": "Bite a living target and drain their blood, dealing blood damage and restoring your own health by part of it. Fangs show, eyes redden, and the victim weakens visibly. Requires a grappled, willing or helpless target and a full turn; a struggling target gets a free strike. Undead, golems and anything without blood yield nothing, and holy water in the wound burns you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "IfwWhZWx",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
+  }
+}

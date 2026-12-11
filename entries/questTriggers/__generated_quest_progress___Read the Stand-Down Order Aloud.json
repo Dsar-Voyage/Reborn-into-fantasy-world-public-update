@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Read the Stand-Down Order Aloud": {
+    "id": "__generated_quest_progress__/Read the Stand-Down Order Aloud",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Read the Stand-Down Order Aloud",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The skeleton knights' captain has heard the stand-down order read aloud in its own script, and Regiment Zero has stopped marching. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Read the Stand-Down Order Aloud"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 278
+      }
+    }
+  }
+}

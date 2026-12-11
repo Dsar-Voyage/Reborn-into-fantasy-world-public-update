@@ -1,0 +1,56 @@
+{
+  "Hellhound Ravine": {
+    "id": "Hellhound Ravine",
+    "components": {
+      "Location": {
+        "name": "Hellhound Ravine",
+        "basicInfo": "Hellhound Ravine is a deep, narrow ravine in the lower southern Oni Mountains, a crack of red rock some two hundred metres deep and twelve kilometres long where hellhound packs den among the boulders and a sulphur spring steams at the bottom. Red Iron Hold is about 26 km east-south-east, a day by the switchback paths or under a day by horse on the Hold's lower road; Thunderdrum Terraces lie 29 km west, Troll King's Larder about 50 km north across the high country, two hard days, and the old forest road below Glowmoss Canopy Inn 61 km south, down through the tree line into the Night Forests. The ravine walls are rust-red, banded with grey, stained yellow round the spring and streaked black where hounds have breathed fire on them. Dwarf pines cling to the rim, and the afternoon thunderheads roll in from the east and fill it with echoes.\n\nThe Red Iron Houses hunt it for sport and winter meat, and one house, which holds the rim by a bout won two centuries ago, keeps the Hunters' Blind and books it a season ahead at 10 Gold a day and a jar of sake to the house. Outsiders may hunt the ravine with the house's leave, asked for at the blind and usually granted after a drink and a short wrestle. Hellhounds run in packs of eight to twenty: young hounds at D, grown hounds at C, pack alphas at B, black-furred with ember eyes, smoke breath and a bite that burns. Rock drakes (B) nest on the higher ledges, and griffin pairs pass over hunting goats. A pair of Hellhound Fangs fetches 12 Gold in Red Iron Hold, an alpha's pelt 40, a C-rank core 80, and the sulphur from the spring sells by the sack to alchemists and Duskhollow matchmakers.\n\nWho you meet: oni hunting parties with spears, nets and far too much sake; a house elder who keeps the booking book; alchemists' collectors filling sacks at the spring in wet-cloth masks; Guild parties from Duskhollow working the hound bounties; and goatherds who have lost goats. Play here is hunting, bounty work, escorting the sulphur collectors, recovering lost goats and lost hunters, and the occasional hound-taming contract for the Beast Tamer's Lodge, which pays well for a pup.\n\nThe running gag is that oni cannot hunt quietly. The blind is a stone hut on the rim built for stealth and is the loudest building in the mountains: the hunters sing, drink, wrestle for the best spot and shout advice across the ravine, and the hellhounds, who learned long ago that the blind means scraps, sit in a polite row underneath it every afternoon, wagging. It is still booked a season ahead.",
+        "hiddenInfo": "Happening now: the packs of the ravine have joined into one, sixty hounds strong, led by a three-headed great hellhound graded A that nobody had seen until this spring. Last week the pack took the mules of a sake caravan on the Hold's lower road and left the casks untouched, which the oni found more insulting than the theft. The house that keeps the blind has called a great hunt in three days and the whole of its village is coming, loudly. A Guild party out of Duskhollow has already arrived to claim the Guild's bounty first and is being wrestled for the privilege.\n\nThe structural secrets: the great hellhound was a pup that the blind's hunters fed with scraps twenty years ago and called Sake Cup, and it still sits under the blind at dusk and wags all three tails. It has gathered the packs because stone trolls from Troll King's Larder have come down early this year and are hunting the ravine's goats and its hounds; the pack is defending its dens, not raiding the roads, and took the mules because the trolls have taken everything else. The sulphur spring has doubled its flow since a quake last winter and runs warm with fire mana, which is why this year's pups are growing so quickly.\n\nIn play: lead the great hunt, or turn it against the trolls instead; tame Sake Cup for the Beast Tamer's Lodge or for the house that fed it; or follow the troll tracks up from the Bone Ford toward the high caves and find out why the larder is empty.",
+        "x": 4,
+        "y": -14,
+        "radius": 5,
+        "region": "Oni Mountains",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [
+          "The Red Iron Houses"
+        ],
+        "npcLevelRange": {
+          "min": 35,
+          "max": 60
+        },
+        "visualTags": [
+          "deep red rock ravine with steam",
+          "black hellhounds with ember eyes",
+          "yellow sulphur crust round a spring",
+          "stone hunting blind on a cliff rim"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d7262e7-5968-450d-9651-7c46e41dae1f.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Kennel Rocks": true,
+          "Bone Ford": true,
+          "Sulphur Spring": true,
+          "Hunters' Blind": true
+        }
+      },
+      "Order": {
+        "order": 160
+      }
+    }
+  }
+}

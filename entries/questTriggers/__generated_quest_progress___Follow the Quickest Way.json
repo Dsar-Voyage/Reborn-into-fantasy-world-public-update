@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Follow the Quickest Way": {
+    "id": "__generated_quest_progress__/Follow the Quickest Way",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Follow the Quickest Way",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The missing bead trader has been brought out of the grey ring and back to Signpost Crossing alive, nobody else was lost in the ring, and his sister has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Follow the Quickest Way"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
+  }
+}

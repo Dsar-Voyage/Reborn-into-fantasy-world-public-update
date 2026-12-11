@@ -1,0 +1,24 @@
+{
+  "Gunpowder Slow Moment": {
+    "id": "Gunpowder Slow Moment",
+    "components": {
+      "Ability": {
+        "name": "Gunpowder Slow Moment",
+        "description": "For one turn the world slows to a crawl: bullets, arrows and blades seem to hang in the air, and you fire first at every threat in sight, one shot each, before any of them can act. Costs most of your stamina and leaves you queasy and dizzy for the next scene. The world reacts: witnesses swear you moved like a ghost, and the Thieves' Guild puts out a rule about not crossing you. You still need loaded guns, and anything you did not see is not shot.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 270
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Black Star Orb": {
+    "id": "Black Star Orb",
+    "components": {
+      "Ability": {
+        "name": "Black Star Orb",
+        "description": "Condense your mana into a black marble of pull no bigger than a grape and throw it among your foes. It drags everything nearby toward itself, packing goblins, chairs and an unlucky table into one tight knot, then crushes the knot for gravity damage to the whole group. Once a fight, and it costs most of a full mana pool. Allies too close are pulled in as well. A stronger foe can brace and stay out, and the orb burns out after a single turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 616
+      }
+    }
+  }
+}

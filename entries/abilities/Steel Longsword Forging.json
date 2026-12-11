@@ -1,0 +1,24 @@
+{
+  "Steel Longsword Forging": {
+    "id": "Steel Longsword Forging",
+    "components": {
+      "Ability": {
+        "name": "Steel Longsword Forging",
+        "description": "Forge a steel longsword over two days: fold the billet, draw the blade, grind the fuller, harden and temper, fit the hilt. The result is a sound blade worth about sixty Gold that deals honest slashing damage and passes an Ironhold Clans inspection without the inspector sneering. Costs two days at a forge, good iron and a sack of charcoal. It is a fine sword, not a magic one or a masterwork, and a rushed temper makes it brittle. Dwarves will still tap it, listen, and say it is acceptable, which is high praise.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blacksmithing",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 911
+      }
+    }
+  }
+}

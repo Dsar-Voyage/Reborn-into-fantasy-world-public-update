@@ -1,0 +1,24 @@
+{
+  "Liquid Courage Ale": {
+    "id": "Liquid Courage Ale",
+    "components": {
+      "Ability": {
+        "name": "Liquid Courage Ale",
+        "description": "Brew an ale with a bitter herb that warms the chest: anyone who drinks a mug is cured of fear for a scene and gains a little boldness for their next check. A frightened village militia stands its ground against goblins, and a timid Visitor finally speaks to the guild master. Takes a week to ferment. Two mugs and they start challenging dragons, a third makes them fall asleep, and it does not work on minds held by magic. It is ale; it is served only to adults, and a party that drinks it before a dungeon walks in loudly.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1020
+      }
+    }
+  }
+}

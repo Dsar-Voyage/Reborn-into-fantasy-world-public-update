@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Proofread the Demon's Enlistment Forms": {
+    "id": "__generated_quest_progress__/Proofread the Demon's Enlistment Forms",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Proofread the Demon's Enlistment Forms",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The false clause in the Army's clan-tongue enlistment forms has been found and corrected, the young who signed under it have been released, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Proofread the Demon's Enlistment Forms"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 240
+      }
+    }
+  }
+}

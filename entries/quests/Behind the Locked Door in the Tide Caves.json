@@ -1,0 +1,33 @@
+{
+  "Behind the Locked Door in the Tide Caves": {
+    "id": "Behind the Locked Door in the Tide Caves",
+    "components": {
+      "Quest": {
+        "name": "Behind the Locked Door in the Tide Caves",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a frightened lizardfolk boatman at Smugglers' Landing",
+        "mainObjective": "Free the two Visitors held in the Tide Caves before the Confederacy ship arrives",
+        "questLocation": "Black Sand Coves",
+        "questStatement": "B-rank, said in a whisper over grilled fish: behind a new locked door in the Tide Caves are two Visitors taken from Marisol, waiting for a Confederacy ship due at the next new moon. The lizardfolk boatman who says so carries cargo for a living, and says this is not cargo.",
+        "questDesignBrief": "A rescue inside a smuggling ring that runs like a tidy office. Skell Varrow, boss of the cove crew, keeps immaculate books and has told himself it is only cargo; the broker who arranged it is held in the Demon Lord's Castle Dungeons and talking, which the crew does not know. The party can break in, slip in by the old Army flooded passage from the inlet, bargain, shake Skell with the news of the broker, or bring the Army's lizardfolk marines down on the coves early. The Visitors, whom the narrator names and gives fears, are unharmed and frightened. Bloodshed in the coves makes enemies of the whole crew; turning Skell, who has a conscience, gets the door opened.\nComplication: anyone who signals from Watchers' Cliff brings the Confederacy ship early, and the lookout reports everything literally to whoever asks.\nPays: the Visitors' Lodge pays 500 Gold for both Visitors brought to a safe port; Skell offers 300 to leave quietly with them and with his books unread.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The two abducted Visitors have been freed from the Tide Caves and brought somewhere safe before the Confederacy ship could take them, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "whisper",
+        "status": "hidden",
+        "objectives": {
+          "whisper": true,
+          "caves": true,
+          "free": true,
+          "safe": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 361
+      }
+    }
+  }
+}

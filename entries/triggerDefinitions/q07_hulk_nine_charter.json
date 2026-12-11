@@ -1,0 +1,45 @@
+{
+  "q07_hulk_nine_charter": {
+    "id": "q07_hulk_nine_charter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_hulk_nine_charter",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Declare the Immigrant Mimic"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Provisional Pending Charter",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Galley of the Lost Writ"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Provisional Pending Charter"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): after hours, when the hammocks are full and the imp has taken the stamps to bed, the customs captain asks the party to the Form Desk and shows them the smallest letters on a clearance: 'provisional pending Charter'. In a level voice she explains that the Charter of Passage never arrived, that it went down in the Galley of the Lost Writ, and that she will pay 350 Gold of her own to have it found, provided the Army never learns why. A few sentences; the player may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 287
+      }
+    }
+  }
+}

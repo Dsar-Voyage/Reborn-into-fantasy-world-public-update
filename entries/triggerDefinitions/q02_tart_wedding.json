@@ -1,0 +1,45 @@
+{
+  "q02_tart_wedding": {
+    "id": "q02_tart_wedding",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_tart_wedding",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Misfiled Note Under Recipes"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Hundred Tarts and One Envelope",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Hundred Tarts and One Envelope"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP OFFER: the framed exile, flour to the elbows, finds the party at the Penitents' Bakery half door. The bride's three hundred tarts sail for the wedding breakfast in Aurelis, and she wants them there on time with one envelope among the boxes, delivered to the person she names. She pays 80 Gold more when it is done. A few sentences; the party may decline, and she will ask the fishermen instead."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
+      }
+    }
+  }
+}

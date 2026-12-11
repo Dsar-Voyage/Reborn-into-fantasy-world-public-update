@@ -1,0 +1,54 @@
+{
+  "Winter Serpent Trench": {
+    "id": "Winter Serpent Trench",
+    "components": {
+      "Location": {
+        "name": "Winter Serpent Trench",
+        "basicInfo": "Winter Serpent Trench is the great trench at the centre of the Serpent Deep, where the sea serpents of the eastern sea dive at the end of autumn and coil on the bottom in their hundreds to sleep through the winter. It is about 32 km south-east of the Graveyard of Hulls and 35 km south-west of the Serpent Watchers' Raft, a few hours under sail to either; the Brood Mother's Trench on the reef is about 78 km north, most of a day; and Glitterinlet on the Black Sand Coast about 92 km north-east, most of a day for a ship that does not stop. Above the trench the sea looks like any deep water, blue-black under a warm surface, except that it hums.\n\nNobody runs it and nobody sane crosses it in winter. The Adventurer's Guild publishes a crossing notice every autumn from the raft, the Merchant's Guild adds a 50 Gold surcharge to any cargo insured through the Deep between the first frost and the spring rising, and the Demon Lord's Army sends its galleys the long way round. In spring the serpents rise and go north to the reef, and the trench is briefly safe enough for bone dredgers, serpent hunters, Guild scholars and merfolk who come to see who did not wake.\n\nWhat the trench is famous for is the sleep, and what it sells is the bone. Serpents that die in the winter sink to the slopes, and a dredged serpent rib fetches 20 Gold from carvers in Port Noctara, a whole vertebra 60 from an alchemist, and an elder serpent's skull, which nobody has dredged in a decade, more than a house. A cull or survey contract out of the raft pays C to B rank rates, 150 to 600 Gold, and serpent hunters work the spring rising for scales at 30 Gold each. Water-breathing charms rent for 15 Gold a dive at Stiltwreck and are not optional below the Lip.\n\nSea serpents (C) and elder serpents (B) sleep here, with the occasional older thing the Guild ranks at A, and the kraken is said to keep its bed in the lowest cut. The running gag is the quiet. Merfolk have moored buoys round the trench that read Quiet Please, Serpents Sleeping, and every crew that crosses obeys: sailors whisper, cooks muffle pans, the captain gives orders in mime and anyone who laughs is sent below, a hundred fathoms above the nearest serpent. Nobody has ever proved a shout would wake one. Nobody has tried. The Guild's crossing rules say, in this order, no anchors, no singing and no arguing with the cook.",
+        "hiddenInfo": "Happening now: the serpents are waking early. A dozen sea serpents have already risen in the depth of winter, sluggish and furious, and capsized a coaster that thought itself safe; the Boiling Bulge has been turning over twice a day instead of twice a week; and the hum has changed pitch. The scholar on the Serpent Watchers' Raft has asked the Guild for divers to go down to the Sleeping Coils and look at the floor, and has been told the contract pays A-rank rates because nobody will take it for less.\n\nThe structural secrets: the trench floor has cracked. A fault running west from the Black Smoker Spires in the Boiling Shallows has opened a new vent under the coils, and warm water rising through them is telling the serpents that spring has come. Below the vent, in the lowest cut, lies the kraken, which has slept here for three centuries under a blanket of serpents and does not like warm water either. The merfolk know about the kraken and have never told the Guild, because the Guild would want to grade it. The bone drift on the western slope holds the skull of an elder serpent killed by the last Hero's party two hundred years ago, with a sword still in it.\n\nIn play: take the A-rank diving contract and map the crack in the trench floor without waking the coils; dredge the Bone Drift for the skull with the sword in it before a Stiltwreck crew does; or escort a ship that must cross in winter, in absolute silence, with a cook who has never stopped talking in his life.",
+        "x": 4,
+        "y": -14,
+        "radius": 5,
+        "region": "Serpent Deep",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 40,
+          "max": 70
+        },
+        "visualTags": [
+          "sea serpents coiled in hundreds on a trench floor",
+          "surface bulging into a white dome",
+          "cork buoys with quiet signs",
+          "drifts of white serpent bone"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf71dc96-815d-49fb-bfc8-681dd647381e.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "The Sleeping Coils": true,
+          "Trench Lip": true,
+          "Boiling Bulge": true,
+          "Bone Drift": true
+        }
+      },
+      "Order": {
+        "order": 195
+      }
+    }
+  }
+}

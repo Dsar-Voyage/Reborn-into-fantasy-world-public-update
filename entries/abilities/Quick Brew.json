@@ -1,0 +1,24 @@
+{
+  "Quick Brew": {
+    "id": "Quick Brew",
+    "components": {
+      "Ability": {
+        "name": "Quick Brew",
+        "description": "Brew a Low Healing Potion, antidote or smoke flask in a single turn from herbs and jelly in your kit, bubbling it over a palm flame. Grants the bonus to alchemy. Costs the materials and a little mana; the result is rough and spoils by the next day. Mid or High potions cannot be rushed this way, and a fight is a bad place to measure drops.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Alchemist",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/GO HOME in the Knot Code": {
+    "id": "__generated_quest_progress__/GO HOME in the Knot Code",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/GO HOME in the Knot Code",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fleet's dawn hunt on the Kraken Rocks has been called off with no kraken spawn killed, the fleet knows the bites were a warning, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "GO HOME in the Knot Code"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 232
+      }
+    }
+  }
+}

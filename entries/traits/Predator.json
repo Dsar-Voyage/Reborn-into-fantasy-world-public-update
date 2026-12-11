@@ -1,0 +1,34 @@
+{
+  "Predator": {
+    "id": "Predator",
+    "components": {
+      "Trait": {
+        "name": "Predator",
+        "description": "🦷 Eat it and gain something of it: a monster's resistance, a beast's sense, a plant's toxin. You gain +5 monster_lore and the unique skill Devour. The gain is partial and temporary unless the meal was strong, eating people is a line the Goddess watches, and a party that sees you swallow a slime whole eats at a different table.",
+        "traitNarrativeEffects": "A slime grants a little flexibility, a wolf a keener nose, a dragon's scale something closer to a dragon. Gains fade unless the source was powerful or the meal repeated, and the body carries the weight of what it has eaten. Crossing the line at sapient beings changes how the Goddess, the Church and the party see them. Monster-race reincarnations find this natural; human companions find it horrifying. The Guild has no form for it.",
+        "skills": [
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Devour"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Rice That Will Not Grow North": {
+    "id": "__generated_quest_progress__/Rice That Will Not Grow North",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Rice That Will Not Grow North",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two paddy masters have made their choice knowing the truth about the spring, the headwoman has decided what to do with her family's name, and Saltrice's paddies still live. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Rice That Will Not Grow North"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 190
+      }
+    }
+  }
+}

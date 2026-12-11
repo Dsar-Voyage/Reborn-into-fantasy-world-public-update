@@ -1,0 +1,33 @@
+{
+  "The Bell on the Anchor Rope": {
+    "id": "The Bell on the Anchor Rope",
+    "components": {
+      "Quest": {
+        "name": "The Bell on the Anchor Rope",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the net-menders of Gullcliff, by way of the rope-holder at the crane",
+        "mainObjective": "Find what is emptying the nets off Gullcliff and send it back down the cliff contented",
+        "questLocation": "Gullcliff",
+        "questStatement": "Asked on the Kraken Bench: nets have come up empty all along the cliff since a boat came up the crane with an old brass bell tied to its anchor rope, and the oldest fisherman has left his chair for the first time in a year. Something larger than the harbour has been seen in the swell at dusk below the bench. The rope-holder wants the boats fishing again.",
+        "questDesignBrief": "Investigation, then storytelling. The bell is from the oldest fisherman's boat, lost when he was a boy; no Gullcliff boat has been lost to a monster in sixty years; the bench's stories carry down the rock to a sea cave. Below lives a B-rank kraken the boy once freed from a net, which has guarded the fleets ever since and has come up to complain that the stories have gone stale. The party can tell it a story good enough to send it back down, coach the village into better ones, or persuade the old man to tell his own true story at last. Attacking a chapel-sized kraken from a sixty-metre cliff ends sixty years of luck.\nComplication: a Syndicate buyer lodging at The Bitten Net has written to a Confederacy client about a kraken that comes when called, and a homesick kraken may come up the cliff in person, crane first.\nPays: the rope-holder and the smokehouse women pool 45 Gold, and a story the oldest fisherman judges true earns a free pint at The Bitten Net for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The great kraken below Gullcliff has heard a story it accepts and gone back down contented, the nets off Gullcliff are filling again, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bench",
+        "status": "hidden",
+        "objectives": {
+          "bench": true,
+          "HuDNIIlc": true,
+          "nSY5ncXh": true,
+          "33ZvTrLF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 207
+      }
+    }
+  }
+}

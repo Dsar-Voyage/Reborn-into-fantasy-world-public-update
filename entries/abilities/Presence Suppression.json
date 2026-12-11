@@ -1,0 +1,24 @@
+{
+  "Presence Suppression": {
+    "id": "Presence Suppression",
+    "components": {
+      "Ability": {
+        "name": "Presence Suppression",
+        "description": "Fold your mana inward like a cloak folded into a pack, until mages and monsters read you as a harmless villager with a basket. Wyverns lose interest, Guild examiners mark you as a beginner, and a demon's mana sense slides past. Lasts a scene and costs a slow trickle of mana to hold. Casting anything at all, even a spark, breaks it with a visible flare. It hides mana, not your body or your sword, so eyes and noses still find you, and a mage who touches you feels the folded weight underneath and knows; no void or dark ward is involved.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
+      }
+    }
+  }
+}

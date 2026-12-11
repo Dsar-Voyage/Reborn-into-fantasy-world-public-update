@@ -1,0 +1,33 @@
+{
+  "Find the Fleet's Commissioning Papers": {
+    "id": "Find the Fleet's Commissioning Papers",
+    "components": {
+      "Quest": {
+        "name": "Find the Fleet's Commissioning Papers",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the council of seven captains on the Captain's Raft",
+        "mainObjective": "Give the Lashed Fleet a lawful answer to the legion's boarding before the next new moon",
+        "questLocation": "The Lashed Fleet",
+        "questStatement": "D-rank job, shouted across the Captain's Raft: the legion's lawyers at Drumrock have ruled that two hundred boats tied together are a single vessel, and three galleys come at the next new moon to board it with the forty questions, two hundred times. The council is split three ways and has voted, by raised oars, to pay anyone who finds a better answer.",
+        "questDesignBrief": "Legal archaeology on water. The oldest hulk, under the Captain's Raft, is a legion patrol galley that deserted in a storm ninety years ago and was never struck from the rolls; its commissioning papers lie in a sealed tin under the Anchor Chapel's altar. The priest's berth register, the nailed hatch into the hulk and the forty-eight Drumrock deserters all point there. Cutting the fleet in two, declaring a city or hiring the union are the council's own answers, each with a cost. Fighting three legion galleys is a war the fleet loses.\nComplication: the papers make the fleet a legion escort formation, which stops the boarding and quietly puts the fleet under legion command if anyone reads to the end; the League's tax-free hulk moves hoarded pepper under the fleet's flag and wants no papers read at all.\nPays: the council pays 100 Gold from the rope tithe, voted by oars, and wipes the party's fishing-out tally clean.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Lashed Fleet has met the legion's boarding with a lawful answer, by the commissioning papers or another means the council accepts, the boarding has been stopped or made harmless, and the council has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "kXEUoabF",
+        "status": "hidden",
+        "objectives": {
+          "boarding": true,
+          "kXEUoabF": true,
+          "BrsOre7U": true,
+          "dnlpiret": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Axe-Lute": {
+    "id": "Axe-Lute",
+    "components": {
+      "ItemDefinition": {
+        "name": "Axe-Lute",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A single-bitted battle axe with lute strings strung along a hollow haft and a soundhole behind the head, playable and deadly. It deals slashing damage, and between fights it plays a ballad that sounds slightly menacing whatever the tune. Bards want it; warriors fear it; innkeepers ask for it to be left at the door. A hard parry knocks it out of tune. About 65 Gold. [ Ironhold luthier-smith | Fine | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "performance",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
+      }
+    }
+  }
+}

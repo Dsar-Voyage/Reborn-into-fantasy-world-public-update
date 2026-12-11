@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Guard the Thunderbird's Last Egg": {
+    "id": "__generated_quest_progress__/Guard the Thunderbird's Last Egg",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guard the Thunderbird's Last Egg",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The thunderbird and her egg are settled on a nest of struck glass in the Glassneedle Spires, and no egg hunter has taken the egg. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guard the Thunderbird's Last Egg"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 261
+      }
+    }
+  }
+}

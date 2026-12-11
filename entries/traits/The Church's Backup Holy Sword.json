@@ -1,0 +1,41 @@
+{
+  "The Church's Backup Holy Sword": {
+    "id": "The Church's Backup Holy Sword",
+    "components": {
+      "Trait": {
+        "name": "The Church's Backup Holy Sword",
+        "description": "✨ You carry the Church's backup holy sword, kept in the second drawer in case the real one is lost. You gain +3 swordsmanship and +3 light_magic and start with the Spare Holy Sword, Second Drawer, a plain bright blade that deals slashing and a little holy damage and glows faintly near undead. Its hilt still carries a Church tag: SPARE, DO NOT ISSUE. The cost is ownership: the Holy Church of the Goddess will want it back, and so far it has not noticed it is missing.",
+        "traitNarrativeEffects": "The sword glows, the undead flinch and priests bow until they read the tag. The Spare Holy Sword is a real holy weapon, blessed with the famous one and kept for emergencies that never came: it cuts undead well, unsettles demons and lights a crypt. The subject's light magic is its influence: a faint radiance in the hands and a knack for small holy rites. How they got it is the player's call: a sympathetic priest, a clerical error, an unlocked drawer. Scenes: a bishop squinting at the hilt, an inventory clerk in Aurelis finally opening the second drawer. The Church's reaction scales with fame: unknown, nobody checks; famous, a polite letter, then an inquisitor. Undead and demons read the glow as a threat and attack first. Counters: the tag, a Church that can claim it at any moment, and modest power beside the real holy sword. Growth: earning it by deeds the Church cannot ignore, or from discovering why the real sword needed a backup. Portrait: a plain bright longsword with a faint holy glow at the hip, a small paper Church tag tied to its hilt and white cloth wrapped around the grip.",
+        "skills": [
+          {
+            "skill": "swordsmanship",
+            "modifier": 3
+          },
+          {
+            "skill": "light_magic",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [
+          {
+            "item": "Spare Holy Sword, Second Drawer",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 510
+      }
+    }
+  }
+}

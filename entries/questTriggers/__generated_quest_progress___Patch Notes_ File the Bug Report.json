@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Patch Notes: File the Bug Report": {
+    "id": "__generated_quest_progress__/Patch Notes: File the Bug Report",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Patch Notes: File the Bug Report",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Error Who Learned to Talk has been registered in the System Anomaly Register at the Royal Academy of Magic and the Goddess's Office's patch or fix has been applied with the party present, whatever it did to the Error. A report that was never filed does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Patch Notes: File the Bug Report"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 378
+      }
+    }
+  }
+}

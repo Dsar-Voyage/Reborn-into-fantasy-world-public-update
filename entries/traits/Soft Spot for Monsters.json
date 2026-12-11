@@ -1,0 +1,36 @@
+{
+  "Soft Spot for Monsters": {
+    "id": "Soft Spot for Monsters",
+    "components": {
+      "Trait": {
+        "name": "Soft Spot for Monsters",
+        "description": "🐰 You cannot bring yourself to harm or butcher a monster with big eyes, and most of them have big eyes. You lose 10 monster_harvesting, because you will not cut up a horned rabbit or scoop a slime's core, and gain +3 animal_taming, because you befriend the creatures instead. Your loot haul is small, your pack full of monster treats and something small is usually following you home.",
+        "traitNarrativeEffects": "The subject completes the slime-clearing quest by escorting the slimes somewhere else. The Adventurer's Guild's harvesting yard is a place of tragedy for them; the Beast Tamer's Lodge recruits them at once. The honest counter is the economy: monster materials are half an adventurer's income, so every hunt pays them less, and cute but dangerous monsters, a mimic shaped like a plush chest, exploit the hesitation. Ugly monsters get no such mercy, which troubles them. Give them the choice to spare or strike, and the kindness repaid or betrayed. They grow by finding work that fits, learning which monsters can be reasoned with and accepting that sometimes a monster must be stopped. Children love them; farmers losing crops do not. Portrait: a bag of monster treats hanging at the belt and a few stray tufts of soft fur clinging to the sleeves.",
+        "skills": [
+          {
+            "skill": "monster_harvesting",
+            "modifier": -10
+          },
+          {
+            "skill": "animal_taming",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 772
+      }
+    }
+  }
+}

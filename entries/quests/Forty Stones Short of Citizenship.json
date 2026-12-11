@@ -1,0 +1,33 @@
+{
+  "Forty Stones Short of Citizenship": {
+    "id": "Forty Stones Short of Citizenship",
+    "components": {
+      "Quest": {
+        "name": "Forty Stones Short of Citizenship",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a grazing elder of the western clan at the Troll's Bridge in Mossbrae Bog",
+        "mainObjective": "Settle the boundary quarrel the troll's bridge has started before the hired blades arrive on the moonless night",
+        "questLocation": "Mossbrae Bog",
+        "questStatement": "D-rank trouble, passed along the causeway: the bog troll's bridge has taken the last of the old wall between two clans' grazing, and the boundary has moved four hundred paces by default. One clan has hired blades to kill the troll before the next moonless night, the other has hired guards to stop them, and both would pay a party that makes the problem go away instead.",
+        "questDesignBrief": "A boundary dispute with a law case, a ghost story and a polite troll who, addressed as 'citizen', recites its reference number. Digging in the Peat Diggings turns up the legion's boundary stones; the Census Hall ledgers at Cairnmoot hold the troll's grandmother's road-keeper contract; following the wisps through Wisp Hollow finds the half-sunk camp wall of a drowned legion cohort, forty-odd stones that belong to no clan at all. The troll is graded C and will not fight anyone who calls it citizen; killing it starts a feud between the clans and leaves the bridge forty stones short forever.\nComplication: the hired blades arrive on the moonless night regardless; the bridge follows a drowned legion road, and finishing it gives the wisps of the lost patrol somewhere to march.\nPays: each clan's grazing elder pays 50 Gold for a settlement their own clan accepts, 100 in all for one both accept; the troll pays in turnips and a citizen's thanks.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The boundary between the two clans' grazing at Mossbrae Bog has been settled in a way both clans accept, and the troll has neither been killed nor driven off. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "Kb4QbaSc",
+        "status": "hidden",
+        "objectives": {
+          "stones": true,
+          "Kb4QbaSc": true,
+          "KHS7uGsQ": true,
+          "3MmyA43x": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

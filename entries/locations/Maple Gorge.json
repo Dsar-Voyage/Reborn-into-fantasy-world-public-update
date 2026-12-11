@@ -1,0 +1,56 @@
+{
+  "Maple Gorge": {
+    "id": "Maple Gorge",
+    "components": {
+      "Location": {
+        "name": "Maple Gorge",
+        "basicInfo": "Maple Gorge is a deep, narrow chasm of red maples in the Yuhana Foothills, a day's walk west of Yuhana Hot Spring Town up a forest track, where a mountain river drops sixty metres down a waterfall called the Thunder Veil into a green plunge pool and runs on between grey cliffs. In autumn both walls turn scarlet and gold and half the Kingdom comes to look; in winter the falls freeze into blue columns. Nobody governs it: the Adventurer's Guild posts its work on a board at the trailhead, and the Yuhana inns run leaf-viewing excursions at 4 Gold a head with a lunch box. The track ends at the Leaf-Viewing Terrace on the eastern rim; the Old Rope Bridge spans the gorge just below the falls; and a ledge path from its far end leads behind the water to the Cave Behind the Falls. Harpies, D rank, nest on the western cliffs and are the gorge's whole personality: they mimic the viewers saying 'how beautiful' from the rocks, steal hairpins, fans, spectacles and rings, and keep everything in nests the Guild, after long experience, treats as a lost-and-found. Work here is recovering stolen valuables, culling the flock when it grows bold, escorting excursions and the occasional dire wolf on the track. In summer the plunge pool is a swimming hole for adventurers on leave from Yuhana, all swimsuits, cold water and shrieking; in autumn viewers in yukata and padded jackets crowd the terrace, and couples cross the bridge holding hands, because it is that kind of bridge.",
+        "hiddenInfo": "Happening now: the harpies have stolen an engagement ring from a noblewoman on an excursion, and two bounties for it hang side by side on the trailhead board: 80 Gold from her family to recover it, and 100 Gold, unsigned, from the bride herself to make sure it is never found. The ring is in the largest nest on the western cliff among three hundred hairpins and a bishop's spectacles. Structurally, the straight passage at the back of the cave is a dwarven survey tunnel cut two centuries ago by an Ironhold clan that wanted a road to Yuhana's baths and was outvoted at the Moot. The door bears that clan's mark, the tunnel beyond runs west for days, and the clan still holds the right of way and has never told the Innkeepers' Association.",
+        "x": -36,
+        "y": 20,
+        "radius": 4,
+        "region": "Yuhana Foothills",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 25
+        },
+        "visualTags": [
+          "scarlet maple gorge",
+          "thundering white waterfall",
+          "swaying rope bridge",
+          "harpies on grey cliffs",
+          "leaf viewers in yukata"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4b7dcb0-e4e8-46cc-81e4-0547b27a8443.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Leaf-Viewing Terrace": true,
+          "Old Rope Bridge": true,
+          "Cave Behind the Falls": true
+        }
+      },
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "bond_offer_ilsevaine_3": {
+    "id": "bond_offer_ilsevaine_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_ilsevaine_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Ilsevaine Orroluen",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ilsevaine: The Sapling in the Windowsill Pot",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Ilsevaine: The Wind Is Somebody"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ilsevaine: The Sapling in the Windowsill Pot"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Ilsevaine Orroluen trusts the party enough to ask them to help plant the sapling she has kept for eleven years. Next time Ilse shares a scene with them, Ilse raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 508
+      }
+    }
+  }
+}

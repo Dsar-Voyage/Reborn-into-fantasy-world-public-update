@@ -1,0 +1,24 @@
+{
+  "Single-Drop Resurrection": {
+    "id": "Single-Drop Resurrection",
+    "components": {
+      "Ability": {
+        "name": "Single-Drop Resurrection",
+        "description": "If you die, you do not stay dead. From a single drop of your spilled blood you rise again, fully healed, and those who killed you take heavy blood damage as you return. Once a year, and it needs one drop of your blood somewhere in the world. If every drop has been burned or blessed, nothing happens. The Vampire houses declare you an elder, the Holy Church sends its best paladins, and the Goddess's Office files the case under exceptions with an apologetic sticky note.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 643
+      }
+    }
+  }
+}

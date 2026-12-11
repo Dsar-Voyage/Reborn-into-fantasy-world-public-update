@@ -1,0 +1,24 @@
+{
+  "Black Cat Omen": {
+    "id": "Black Cat Omen",
+    "components": {
+      "Ability": {
+        "name": "Black Cat Omen",
+        "description": "Mark a target with a small black cat sign that only casters can see: for a scene their luck turns bad, so they miss more, trip on flat floors and drop things at awkward moments. Costs mana and a pinch of black cat hair, bought at the Night Bazaar for one Gold. Holders of Lucky Star simply shrug it off, as does anyone carrying a blessed charm. It cannot cause real disasters, only small ones, and cats themselves are entirely immune and look smug about it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 670
+      }
+    }
+  }
+}

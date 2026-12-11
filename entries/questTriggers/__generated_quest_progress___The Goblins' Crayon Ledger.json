@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Goblins' Crayon Ledger": {
+    "id": "__generated_quest_progress__/The Goblins' Crayon Ledger",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Goblins' Crayon Ledger",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Knight Order column has not purged the Goblin Toll Warren, the goblins' cart ledgers have reached someone in Gatehold who acts on them, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Goblins' Crayon Ledger"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
+  }
+}

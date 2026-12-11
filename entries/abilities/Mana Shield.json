@@ -1,0 +1,24 @@
+{
+  "Mana Shield": {
+    "id": "Mana Shield",
+    "components": {
+      "Ability": {
+        "name": "Mana Shield",
+        "description": "Raise a shimmering plate of mana in front of you that absorbs the next attack's damage up to its strength, then shatters like glass. Costs mana scaled to how much it absorbs. It covers one direction only, so a flank or a volley from above gets past, and a Mana Null Strike dissolves it on contact.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Mage",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

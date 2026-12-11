@@ -1,0 +1,24 @@
+{
+  "Threshold Walk": {
+    "id": "Threshold Walk",
+    "components": {
+      "Ability": {
+        "name": "Threshold Walk",
+        "description": "Step halfway into the spirit world to catch a soul that departed this very turn and lead it back into its body. Once a season, and only within a turn of death; after that the soul has joined the queue at the Goddess's Office. You return colder, with grey at your temples and a message from someone on the other side. Priests of the Holy Church call it heresy in public and ask how it is done in private, and the dead begin to recognise you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 689
+      }
+    }
+  }
+}

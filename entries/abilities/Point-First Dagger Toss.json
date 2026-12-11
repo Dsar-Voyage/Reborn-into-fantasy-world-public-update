@@ -1,0 +1,24 @@
+{
+  "Point-First Dagger Toss": {
+    "id": "Point-First Dagger Toss",
+    "components": {
+      "Ability": {
+        "name": "Point-First Dagger Toss",
+        "description": "Throw a knife so it lands point first every single time, spinning exactly the right number of turns for the distance: piercing damage at short range, and the dartboard in every tavern trembles. Costs one knife per throw. You must walk over and fetch it afterwards, which is awkward in the middle of a fight, and beyond short range the spin stops being reliable. Armour turns a thrown knife easily, and so does a raised shield.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 237
+      }
+    }
+  }
+}

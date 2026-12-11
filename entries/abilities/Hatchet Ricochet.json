@@ -1,0 +1,24 @@
+{
+  "Hatchet Ricochet": {
+    "id": "Hatchet Ricochet",
+    "components": {
+      "Ability": {
+        "name": "Hatchet Ricochet",
+        "description": "Throw a hatchet so it strikes a wall, a pillar or a boulder at the right angle and rebounds around a corner into a target you cannot see directly: slashing damage, and the foe has no idea where it came from. Costs stamina and a hatchet that ends up somewhere annoying. It needs a hard surface at the right angle, soft wood or mud swallows the hatchet, and a miss can rebound into your own party, which is how most practitioners learn it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 239
+      }
+    }
+  }
+}

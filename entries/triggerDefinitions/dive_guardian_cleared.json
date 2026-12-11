@@ -1,0 +1,35 @@
+{
+  "dive_guardian_cleared": {
+    "id": "dive_guardian_cleared",
+    "components": {
+      "TriggerDefinition": {
+        "name": "dive_guardian_cleared",
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "diveGuardian",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "defeat|beat|knock|fal|fell|collap|crumbl|burst|yield|surre|give|aside|ictor|pass|dead|die|kill"
+          },
+          {
+            "type": "story",
+            "query": "In this scene the floor boss blocking the party stops being a problem: it is killed, knocked out or broken into its core, runs off, gives up, agrees to let them through, or is snuck past."
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const S=storage.dive||{},r=S.run,L=S.cur,PD=storage.popDungeon;if(!r||!r.g||!L||check({type:'party-location'})!==L){storage.diveGuardian=false;skip=true;}else{const f=r.g,q=r.gq||{},lv=q.lv||1,i=lv<10?0:lv<20?1:lv<30?2:lv<40?3:lv<50?4:lv<70?5:lv<90?6:7,R=['F','E','D','C','B','A','S','Calamity'][i],pay=[10,30,100,250,600,2000,6000,15000][i];let first=false,ck='',s='DIVE LOG: the floor boss of '+(q.w||'floor')+' '+f+' in '+L+' is dealt with'+(q.nm?' ('+q.nm+')':'')+'. ';if(r.pop){first=!(PD&&PD.fc);if(PD){PD.fc=1;PD.done=check({type:'game-tick'});}}else{const Pd=(S.P=S.P||{})[L]=S.P[L]||{cp:0,best:0,fc:{}};Pd.fc=Pd.fc||{};first=!Pd.fc[f];Pd.fc[f]=1;if(q.k&&(Pd.cp||0)<f){Pd.cp=f;ck='Guild waymark set here: the registrar notes it, and later dives can start from it. ';}}r.gc[f]=1;r.g=0;storage.diveGuardian=false;s+=first?'Registrar\\'s note: first clear on record. The drop is '+R+'-rank with one piece a grade better'+(r.pop?', plus one event reward shaped like the dungeon\\'s theme':'')+', and the Guild counter pays a first-clear bounty of '+pay+' Gold when the party reports in with proof; add the Gold once, when it is paid. ':'This party has cleared it before: an ordinary '+R+'-rank drop and no bounty. ';s+=ck;if(q.t)s+=q.t+' opens behind it. ';s+=r.pop?'[Event cleared!] The System will close the event early once the party walks out; until then the rooms stay quiet.':(q.last?'Nothing lies beyond it in '+L+'.':'The way '+(q.u?'up':'down')+' unlocks.');effects.push({type:'story',instruction:s});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 594
+      }
+    }
+  }
+}

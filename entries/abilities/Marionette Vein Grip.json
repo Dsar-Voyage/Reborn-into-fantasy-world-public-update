@@ -1,0 +1,24 @@
+{
+  "Marionette Vein Grip": {
+    "id": "Marionette Vein Grip",
+    "components": {
+      "Ability": {
+        "name": "Marionette Vein Grip",
+        "description": "Reach out and seize a foe's body through the blood in their veins: for one turn they move as you move them, dropping a sword, stepping off a ledge or striking their own ally. Once a day, and holding a larger creature costs you health. Undead, golems and slimes have no blood to hold. Anyone who sees it done will never trust you again, the Holy Church posts your description in every chapel within a week, and the Vampire houses send a formal and slightly admiring invitation.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 641
+      }
+    }
+  }
+}

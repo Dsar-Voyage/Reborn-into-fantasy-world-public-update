@@ -1,0 +1,24 @@
+{
+  "Slime Sidestep": {
+    "id": "Slime Sidestep",
+    "components": {
+      "Ability": {
+        "name": "Slime Sidestep",
+        "description": "Shift your weight and sidestep one melee lunge, bite, spit or slime splash each turn: the attack misses you cleanly, as long as you saw it coming. The slimes of the Beginner's Forest are an excellent teacher, being slow and honest. Costs light stamina. A second attacker in the same turn catches you mid-step, attacks from behind or that you cannot see land normally, and a spray or area attack has nowhere to sidestep to.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 393
+      }
+    }
+  }
+}

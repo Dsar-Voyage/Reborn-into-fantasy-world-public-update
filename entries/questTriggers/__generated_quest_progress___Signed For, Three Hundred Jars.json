@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Signed For, Three Hundred Jars": {
+    "id": "__generated_quest_progress__/Signed For, Three Hundred Jars",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Signed For, Three Hundred Jars",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A descendant of the brewer has signed the Persistent Gull's bill of lading, the ghost captain has logged the ship as in port, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Signed For, Three Hundred Jars"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 108
+      }
+    }
+  }
+}

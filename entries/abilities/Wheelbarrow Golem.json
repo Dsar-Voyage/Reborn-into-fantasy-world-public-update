@@ -1,0 +1,24 @@
+{
+  "Wheelbarrow Golem": {
+    "id": "Wheelbarrow Golem",
+    "components": {
+      "Ability": {
+        "name": "Wheelbarrow Golem",
+        "description": "Build a squat golem of clay and timber with a wheelbarrow body and two strong arms: it hauls ore, firewood or luggage tirelessly at walking pace and carries twice a horse's load without complaint. A party, farm or mine gains a tireless carrier, and a miner's wages stretch further. Takes three days. It needs a mana crystal a week, about five Gold, and stops dead when it runs out, wherever it is. It cannot climb, swim or cross a rope bridge, and a hard rain softens it into a slow, sad lump.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1030
+      }
+    }
+  }
+}

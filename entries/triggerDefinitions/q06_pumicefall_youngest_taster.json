@@ -1,0 +1,49 @@
+{
+  "q06_pumicefall_youngest_taster": {
+    "id": "q06_pumicefall_youngest_taster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_pumicefall_youngest_taster",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Pumicefall Camp"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ash Tasters' Circle"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Listen to the Youngest Taster",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Ash Tasters' Circle, watching the council or talking with the elders?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Listen to the Youngest Taster"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): while the elders shout across the Ash Tasters' Circle, the youngest taster on the outermost cushion licks a finger, holds it up, and says very quietly to the party, the only people who seem to hear her, that the ash tastes of iron filings and forge smoke and the camp will be buried if it does not move. She asks for help being heard. The council will pay 250 Gold in water and a riding lizard to whoever saves the camp, C-rank. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 265
+      }
+    }
+  }
+}

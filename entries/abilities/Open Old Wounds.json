@@ -1,0 +1,24 @@
+{
+  "Open Old Wounds": {
+    "id": "Open Old Wounds",
+    "components": {
+      "Ability": {
+        "name": "Open Old Wounds",
+        "description": "Look at a wound you or someone else gave a foe and call it open again: old cuts split, healed scars weep and the foe takes blood damage each turn for three turns. Costs mana and a little of your own health. It only works where a wound already exists, so it is a finisher, not an opener. Undead, golems and slimes have nothing to reopen, a healer's spell closes the wounds at once, and the Church considers it among the rudest spells ever written down.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 635
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Afterimage Sidestep": {
+    "id": "Afterimage Sidestep",
+    "components": {
+      "Ability": {
+        "name": "Afterimage Sidestep",
+        "description": "Move so fast that the enemy strikes where you were a moment ago, hitting a blurred afterimage that fades a breath later: the attack misses completely, however good it was. Once a fight per foe, and the foe usually stares in confusion for a moment. Costs heavy stamina. It works only against an attack aimed at you; area spells, breath, a whole room on fire and attacks you did not see coming land normally, and a foe who senses mana instead of seeing is not fooled.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 400
+      }
+    }
+  }
+}

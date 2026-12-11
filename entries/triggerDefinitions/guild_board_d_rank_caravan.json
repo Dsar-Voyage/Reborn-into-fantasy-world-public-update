@@ -1,0 +1,45 @@
+{
+  "guild_board_d_rank_caravan": {
+    "id": "guild_board_d_rank_caravan",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_d_rank_caravan",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lost Caravan on the Forest Road",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lost Caravan on the Forest Road"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): a D-rank request is posted where the party will see it: a missing four-wagon caravan on the forest road, posted by the Merchant's Guild. A receptionist names the pay and the rank lock in a sentence or two, no cutscene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 682
+      }
+    }
+  }
+}

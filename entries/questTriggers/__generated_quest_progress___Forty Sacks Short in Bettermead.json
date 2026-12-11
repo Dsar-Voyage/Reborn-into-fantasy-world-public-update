@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Forty Sacks Short in Bettermead": {
+    "id": "__generated_quest_progress__/Forty Sacks Short in Bettermead",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Forty Sacks Short in Bettermead",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The cause of Colony Fourteen's missing grain is known and the new losses have stopped, and the old sixty-sack gap has been confessed, lawfully accounted for, or kept from the auditor by the party's choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Forty Sacks Short in Bettermead"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

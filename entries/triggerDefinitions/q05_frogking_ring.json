@@ -1,0 +1,49 @@
+{
+  "q05_frogking_ring": {
+    "id": "q05_frogking_ring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_frogking_ring",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Frogking's Mire Palace"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Swallowed Coin Pond"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Ring in the Frog King's Pond",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party waiting at the Swallowed Coin Pond, netting for coins, or talking with the people camped on its bank?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Ring in the Frog King's Pond"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): among the hopefuls on the bank a young woman in a muddy surveyor's coat, clutching a long-handled net she plainly cannot use, asks the party for help. The Frog King swallowed her master's seal ring, there is a paper folded inside it, and she will be dismissed without it. She pays 50 Gold. Across the pond the Visitor by the cooking pot says loudly that any ring that comes up is his. The player may refuse; she goes on waiting."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
+      }
+    }
+  }
+}

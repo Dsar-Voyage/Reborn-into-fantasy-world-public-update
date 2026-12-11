@@ -1,0 +1,24 @@
+{
+  "Rim-Strike Counter": {
+    "id": "Rim-Strike Counter",
+    "components": {
+      "Ability": {
+        "name": "Rim-Strike Counter",
+        "description": "Take the blow on the shield's face, then snap the rim forward into the attacker's nose, jaw or snout: bludgeoning damage, and a goblin sits down. Shieldmaidens in the Ironhold Clans call it saying hello. Costs stamina. It needs a shield with a hard metal or wooden edge, so a hide buckler or a pot lid will not do, it must follow a successful block, and a foe with reach, a spear or a long arm, is never close enough.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
+  }
+}

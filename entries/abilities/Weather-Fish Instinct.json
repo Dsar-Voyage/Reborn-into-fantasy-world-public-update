@@ -1,0 +1,24 @@
+{
+  "Weather-Fish Instinct": {
+    "id": "Weather-Fish Instinct",
+    "components": {
+      "Ability": {
+        "name": "Weather-Fish Instinct",
+        "description": "Look at the water for a moment, the light on it, the midges, the swallows skimming low, and know where the fish are feeding today: the deep bend, the shaded pier, the reeds on the far bank. Grants the bonus to finding a catch and tells the party which spot is worth the walk. Costs a few minutes of watching. Storms, floods and a fishing spell nearby scatter the fish and turn your instinct into a polite guess.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1042
+      }
+    }
+  }
+}

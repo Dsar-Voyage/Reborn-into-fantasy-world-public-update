@@ -1,0 +1,43 @@
+{
+  "Monster Hide Tanner": {
+    "id": "Monster Hide Tanner",
+    "components": {
+      "Trait": {
+        "name": "Monster Hide Tanner",
+        "description": "🦴 You tan monster hides into leather: wolf pelts, ogre hide, wyvern membrane. You gain +10 leatherworking and +5 monster_harvesting, learn Hide Scraping Basics, and start with a Tanner's Scraper. It smells terrible and pays well. You know which hides are strong, which are cursed and which are actually someone's coat, and the smell follows you into every inn.",
+        "traitNarrativeEffects": "The tannery sits downwind of town; hides from the butcher's yard become, weeks later, every adventurer's armour, boots and saddles. Honour monster hide's quirks: wolf leather is light and warm, ogre hide thick and stiff, wyvern membrane thin and fireproof, and cursed hides keep twitching on the frame and must be burned. Innkeepers seat the tanner by the window. Some hides are not monster hides at all, a beastkin's coat stolen and sold, and the tanner knows the difference and what to do about it. The monster harvesting takes a hide properly in the field, doubling its value. In a fight they are a strong-armed worker with a curved scraper who does not flinch. Limits: the smell, the slow work and hides too dangerous to tan. It grows into a name armourers ask for. Portrait: a curved iron scraper with a bone handle at the belt, a heavy leather apron and gauntlets, stained forearms, a cheerful face that has stopped noticing the smell.",
+        "skills": [
+          {
+            "skill": "leatherworking",
+            "modifier": 10
+          },
+          {
+            "skill": "monster_harvesting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Hide Scraping Basics"
+        ],
+        "startingItems": [
+          {
+            "item": "Tanner's Scraper",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 476
+      }
+    }
+  }
+}

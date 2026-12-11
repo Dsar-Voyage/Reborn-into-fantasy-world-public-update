@@ -1,0 +1,24 @@
+{
+  "Weightless Rune Sigil": {
+    "id": "Weightless Rune Sigil",
+    "components": {
+      "Ability": {
+        "name": "Weightless Rune Sigil",
+        "description": "Carve a feather rune into a cart, crate or travel bag and its weight halves until the rune is scraped off: two mules do the work of four, and a porter's back is spared. Half an hour of carving and a little mana. The rune does not stack, so two runes do nothing extra. Fragile wood splits under the chisel, so test on scrap first. The load still has its full size, and a lightened cart on a steep hill runs away faster than a heavy one.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 706
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "Tortoisekin": {
+    "id": "Tortoisekin",
+    "components": {
+      "Trait": {
+        "name": "Tortoisekin",
+        "description": "🐢 Shell-backed beastkin of the southern coves and old forests who live two centuries, walk at their own pace and remember three kings and their mistakes. Tortoisekin are the Kingdom's archivists, teachers and terrible people to queue behind. You gain +2 vitality, +1 willpower, +1 intelligence, +30 health, +10 history_lore and +5 to teaching and swimming, you resist bludgeoning and piercing, and you learn Shell Tuck. You are vulnerable to ice, you cannot run, and you will never, ever be hurried.",
+        "traitNarrativeEffects": "Tortoisekin carry a domed shell on the back and chest that turns arrows and clubs, swim far better than they walk. Everyone hurries them, and they reply with a long story that turns out to be relevant. humans treat them as living libraries. They are slow, not frail, and the narration should never make slowness a joke at their expense alone; the joke is usually the person tapping their foot. Their honest counters are cold, speed and anyone who flips them over. Scenes should give them memory: the tortoise who recalls the ruin's old name and the trap under its third stair. Portrait: human anatomy, usually stout, with a domed patterned tortoise shell covering the back and a flatter plate over the chest, leathery scaled skin on the head, neck, hands and forearms in olive, brown or grey, a blunt beak-like mouth, heavy-lidded wise eyes, no hair; clothing cut around the shell, never a full animal tortoise.",
+        "skills": [
+          {
+            "skill": "history_lore",
+            "modifier": 10
+          },
+          {
+            "skill": "teaching",
+            "modifier": 5
+          },
+          {
+            "skill": "swimming",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          },
+          {
+            "attribute": "intelligence",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Shell Tuck"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "ice"
+        ],
+        "resistances": [
+          "bludgeoning",
+          "piercing"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1401
+      }
+    }
+  }
+}

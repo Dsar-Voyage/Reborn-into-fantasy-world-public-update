@@ -1,0 +1,30 @@
+{
+  "cheat_pause_menu": {
+    "id": "cheat_pause_menu",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_pause_menu",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Pause Menu"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Pp]ause [Mm]enu|[Pp]ause (the )?(world|time|game)|[Ff]reeze (the )?(world|time)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Pause Menu\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.pause=S.pause||{};if(U(o,c)){effects.push({type:'story',instruction:'PAUSE MENU: today\\'s pause is spent; the world does not freeze. One line, then resolve the action normally.'});}else{o[c]={d:D,t:T};effects.push({type:'story',instruction:'PAUSE MENU: the world freezes into grey stillness around '+c+'. Before any action resolves, give a full, still picture of only what they can see from where they stand: positions, distances, faces, what hangs mid-motion, exits, odd details. They cannot move, speak, cast or touch anything while paused and learn nothing out of sight. End the turn paused so the player can plan; the world resumes when they act next. From outside, '+c+' only blinks.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 451
+      }
+    }
+  }
+}

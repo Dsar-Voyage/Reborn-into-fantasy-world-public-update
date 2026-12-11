@@ -1,0 +1,24 @@
+{
+  "Thousand-Pace Javelin Cast": {
+    "id": "Thousand-Pace Javelin Cast",
+    "components": {
+      "Ability": {
+        "name": "Thousand-Pace Javelin Cast",
+        "description": "Throw the spear like a lightning stroke at a target far beyond any ordinary throw, piercing damage that can drop a harpy from the sky or a bandit from a watchtower. Costs heavy stamina and the spear itself: it is gone until someone fetches it, which on Harpy Cliffs may take an afternoon. Once a fight. Without a second weapon you are now unarmed, and a strong crosswind or a shield raised in time turns the cast.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 208
+      }
+    }
+  }
+}

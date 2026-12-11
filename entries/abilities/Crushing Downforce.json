@@ -1,0 +1,24 @@
+{
+  "Crushing Downforce": {
+    "id": "Crushing Downforce",
+    "components": {
+      "Ability": {
+        "name": "Crushing Downforce",
+        "description": "Raise one hand and bring it down: gravity on a single foe rises tenfold, pressing them into the floor for heavy gravity damage and holding them still for a turn. Flagstones crack, floorboards give and the innkeeper sends a bill. Costs a large draw of mana and your full attention, so you cannot move or cast anything else that turn. A foe on a flying mount is pressed into the mount instead, and a strong will or a barrier spell weakens the press sharply.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 614
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "The King Barrow": {
+    "id": "The King Barrow",
+    "components": {
+      "Location": {
+        "name": "The King Barrow",
+        "basicInfo": "The King Barrow is the greatest of the old barrows of the Wyvern Moors, a long mound of turf and granite a hundred and twenty paces from end to end on a bare rise west of the moors' centre, and a D-rank dungeon since its dead started waking on still nights and stopped going back to sleep. It lies 56 km south-south-west of Shepherd's Rest, two days over the heather, and 17 km south-south-east of Wyvern Crag, half a day's walk with the wyverns watching; Thornwitch Cottage is about two days north-north-west, just inside the Heartwood. From Aurelis it is about three and a half days by cart and foot.\n\nNobody runs it. The Adventurer's Guild registers it and keeps its clerk at Shepherd's Rest, who stamps cards, sells holy water at 5 Gold a flask and posts the wind. The rule is absolute: the dead wake on still nights and drowse when the wind blows, so parties go in on windy nights and come out before it drops. A wind-flag at the Barrow Mouth shows the clerk's judgement, made by licking a finger. Parties are capped at six, need one member of D rank, and must put back anything taken from outside the Hoard.\n\nInside, the Barrow Mouth opens on the Grave Goods Passage, a low corridor of niches. The Bone Choir Chamber lies beyond it, the Drowned Barrow below, and the Barrow King's Hall at the end, with the Torque Hoard behind the throne. The dead are Restless Dead: plain skeletons of E rank in the passages, barrow wights of D in the choir, a drowned warrior at the top of D in the flooded chamber, and the Barrow King himself, a crowned skeleton in a mail coat graded at the low edge of C. They re-form a week after they fall, the Hoard restocks every month, and the King re-forms on the next still night of a full moon.\n\nWhat comes out: an E core sells for 8 Gold, a D core 25, Bone Dust 2 a pouch and a Wraith Veil 40 at the Alchemists' Circle. Bronze swords from the Hoard fetch 40 Gold from collectors in Aurelis, and a gold torque 300, if the buyer does not ask where it came from. The passage's grave goods dislike being moved: a pot lifted from its niche rattles until replaced, and a sword carried ten paces flies back to its shelf, as the Guild's sign at the mouth explains with a drawing.\n\nYou meet the Guild clerk on windy evenings, parties sitting in the lee of the standing stones waiting for a gale, a Church acolyte sent to pray at the mouth twice a month, shepherds who will not come within a hundred paces, and a Visitor scholar trying to prove the barrow is a burial of her own world's kind. The running gag is the wind: parties sit for days in perfect calm, buying holy water and arguing meteorology, and it always rises the moment they give up and go to bed.",
+        "hiddenInfo": "Happening now: the Barrow King has begun sending his dead out to count the sheep. On still nights a file of skeletons walks silently from the mouth across the moor to the nearest flock, touches every sheep on the nose and walks back; the shepherds cannot agree what it means. A flock at Shepherd's Rest has been counted three times, and last night the dead took one ewe, gently, and left a bronze bead in its place.\n\nStructural: the King is collecting a debt. At his burial his people swore the barrow one sheep a year at midwinter for as long as the moor kept sheep, an offering that lapsed about four hundred years ago when the drove road moved. The sheep of the moor are the descendants of his own flock, and his torques are a tally: every gold torque in the Hoard is a year's offering paid. By his reckoning the moor owes him four hundred sheep, and he has started counting what he is owed. The bronze beads are receipts. His dead are not hostile to anyone who brings a sheep to the mouth on a still night, and they part to let such a person walk to the throne. The Drowned Barrow's warrior was his steward, drowned with the accounts.\n\nIn play: work out the debt and broker a settlement between a skeleton king and nine generations of shepherds who have no intention of handing over four hundred sheep; walk into the hall on a still night with one ewe and see what a king says when he is finally paid; or recover the steward's drowned ledger before a sharp Syndicate buyer uses it to claim the moor's flocks.",
+        "x": -13,
+        "y": -4,
+        "radius": 5,
+        "region": "Wyvern Moors",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 30
+        },
+        "visualTags": [
+          "long turf barrow under a grey sky",
+          "stone doorway flanked by spiral standing stones",
+          "skeleton king in a gold torque crown",
+          "niches of pots and bronze swords",
+          "wind-flag on a pole over heather"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe49c706-be80-4933-b6a3-e937ba470663.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Barrow Mouth": true,
+          "Grave Goods Passage": true,
+          "Bone Choir Chamber": true,
+          "Drowned Barrow": true,
+          "Barrow King's Hall": true,
+          "Torque Hoard": true
+        }
+      },
+      "Order": {
+        "order": 134
+      }
+    }
+  }
+}

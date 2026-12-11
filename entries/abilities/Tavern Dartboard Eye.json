@@ -1,0 +1,24 @@
+{
+  "Tavern Dartboard Eye": {
+    "id": "Tavern Dartboard Eye",
+    "components": {
+      "Ability": {
+        "name": "Tavern Dartboard Eye",
+        "description": "Narrow your eyes and let the world go quiet: for the rest of the scene thrown items ignore poor light, smoke, shouting and distractions, and land where you look. Side effect: you win every darts game in the Kingdom, and tavern regulars at Three Bells Crossroads start refusing to bet against you, which costs you a reliable 5 Gold a night. Costs a turn of focus. It does nothing for range or force, and magical darkness still blinds you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Doorknob Static": {
+    "id": "Doorknob Static",
+    "components": {
+      "Ability": {
+        "name": "Doorknob Static",
+        "description": "Rub your sleeve, charge one fingertip and touch: light lightning damage, a sharp crack and a yelp, enough to make a goblin drop your purse or a pickpocket let go of your bag. It is also an excellent way to win arguments and lose friends; the Academy dormitories ban it after dark. Costs almost no mana. You must touch skin or metal, it does nothing through thick leather or rubbery slime, and it cannot knock anyone out. Doorknobs at the Red Tower are now wooden.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 536
+      }
+    }
+  }
+}

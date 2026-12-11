@@ -1,0 +1,24 @@
+{
+  "Core Extraction Precision": {
+    "id": "Core Extraction Precision",
+    "components": {
+      "Ability": {
+        "name": "Core Extraction Precision",
+        "description": "Find the mana core by the warmth under your palm and work it free from the chest or skull without a single crack, keeping its full value for the Guild or a mage. A cracked core sells for a third. Grants the bonus to extraction. Costs a quarter of an hour, steady hands and a little mana to feel for it. Some cores are fused to the bone and need a saw, and a core pulled from a monster that is not quite dead is a flash of raw mana to the face.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1068
+      }
+    }
+  }
+}

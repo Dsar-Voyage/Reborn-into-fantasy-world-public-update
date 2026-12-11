@@ -1,0 +1,33 @@
+{
+  "Who Stamped the Forged Permits": {
+    "id": "Who Stamped the Forged Permits",
+    "components": {
+      "Quest": {
+        "name": "Who Stamped the Forged Permits",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army commandant at the Abyss rim, through the permit office",
+        "mainObjective": "Find who forged the permits that sent the unregistered party down, and decide what the commandant is told",
+        "questLocation": "Haze Market",
+        "questStatement": "B-rank Army request, sent down from the rim: the unregistered party is up, but the commandant will not reopen the season's full quota of permits until the forger is named. The rescued will not say who stamped them, and the permit office's ledgers look clean.",
+        "questDesignBrief": "An investigation with a broken heart at the bottom. The forger is the senior permit clerk, whose grown daughter's party failed the level floor by a single level for the third season running; he stamped their permits after hours and has not slept since. The gravedigger's ledger, with a plot bought and returned three times, the clerk reading every crystal twice, the stamp's ink and a lamp seen late in the permit office all point the way. The party chooses what the commandant learns: a name, a confession, a fix, or a story that holds.\nComplication: the daughter now owes the party her life, and will lie for her father with great conviction.\nPays: the commandant pays 500 Gold for a name, and the clerk would give everything he has, 90 Gold, for the chance to tell it himself.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The commandant has been told who forged the permits, or told something the commandant accepts, and the permit office is open again. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "a-zXbP6i",
+        "status": "hidden",
+        "objectives": {
+          "plot": true,
+          "forger": true,
+          "a-zXbP6i": true,
+          "X2yrsFu7": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 268
+      }
+    }
+  }
+}

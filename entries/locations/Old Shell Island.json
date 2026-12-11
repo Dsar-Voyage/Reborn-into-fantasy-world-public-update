@@ -1,0 +1,60 @@
+{
+  "Old Shell Island": {
+    "id": "Old Shell Island",
+    "components": {
+      "Location": {
+        "name": "Old Shell Island",
+        "basicInfo": "Old Shell Island is a mossy, domed island in the middle of Sunward Bay, two kilometres long, that is the back of a giant sea turtle asleep for four hundred years. It lies 33 km west of Port Town Marisol, half a day by boat from the Festival Pier for 3 Gold each way; Seafoam Stage is 18 km north-north-west across the water, the Singing Dunes 62 km east-south-east, the Harpy Cliffs 16 km south-south-east, and Dolphin Light a day's sail south in the open sea. The island drifts about a pace a year, so the Adventurer's Guild dates its maps and fishermen take bearings from it with a correction.\n\nA dungeon core settled in the turtle's shell a century ago, and the Guild registers the island as an E-rank dungeon of three levels: the moss ridges and barnacle forests across the shell's top, the breathing caverns beneath its plates, and the deep chambers near the turtle's heart. A Guild post at Shell Beach stamps Guild Cards, records parties of up to six, sells the current dated map for 1 Gold and keeps a tremor log. Entry is free; parties below F rank are refused, the island closes when the tremor needle passes the red mark, and anyone overdue at dusk is searched for at first light.\n\nSpawns re-form from the core in days. Shell crabs, E rank and armoured in green plate, hold the moss ridges with moss slimes (F to E) that drop from overhangs; sea birds nest in their thousands in the barnacle forest, where a giant hermit crab at the top of E wears the hull of a fishing boat as its shell; and cave bats (E) roost in the breathing caverns, where the turtle's warm breath knocks the careless flat once an hour. The boss in the Dream Chamber near the turtle's heart is a guardian the core shapes from the turtle's dreams, different each season, at the low edge of D, re-forming about ten days after it falls.\n\nThe treasure is the turtle's own: every season it sheds door-sized scutes, which the dungeon gathers in a cave beyond the Dream Chamber; armourers in Marisol pay 80 Gold a plate, and a shield of scute turns a sea serpent's tooth. Shell crab plate sells at 5 Gold, an E-rank core at 25, and the moss itself, which never dries, at a copper a bundle to Marisol's florists.\n\nParties camp on Shell Beach, warm on the coldest night because the turtle is. The Guild's post-keeper, a retired diver, calls the turtle 'the old lady', apologises to it when parties are noisy and lets nobody light a fire on bare shell.\n\nYou meet F- and E-rank parties, the post-keeper with the tremor log, an armourer's buyer waiting for scutes, Academy students measuring the drift, fishermen sheltering in the lee, and, very occasionally, merfolk who come up beside the turtle's head to sing to it.",
+        "hiddenInfo": "Happening now: the turtle's breathing has quickened. The Lung Caverns blow every forty minutes instead of every hour, the tremor log's needle passed the red mark twice this month, and the fishermen say the old lady is waking. The Guild has not closed the island, because the scute harvest is due and the armourers' buyers have paid deposits, and it has not told parties why the needle moves.\n\nStructurally, the turtle is waking because it is hungry. It is an ancient sea turtle of the southern seas that sleeps four centuries at a time and wakes to eat kraken spawn, and this year the spawn in the Kelpwood, 91 km to the south-south-east, is the largest in memory and drifting in the current where the turtle can taste it. When it wakes it will swim to the Kelpwood, island and post and parties and all, eat for a month and sleep again wherever it stops. The core knows: this season the Dream Chamber's guardian has taken the shape of a vast kraken, which is the turtle dreaming of breakfast. The merfolk of the Court of the Pearl Throne know the turtle of old and would like it woken gently, by song, from the head, which no land party has ever reached.\n\nIn play: get the Guild to evacuate the island before the turtle swims, or ride it to the Kelpwood on purpose; slow the waking by stopping whatever is feeding the spawn; or reach the turtle's head with the merfolk's song and ask the old lady to wait.",
+        "x": -24,
+        "y": 22,
+        "radius": 5,
+        "region": "Sunward Coast",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 22
+        },
+        "visualTags": [
+          "mossy domed island that is a giant turtle's shell",
+          "barnacle forest taller than trees",
+          "breathing caverns with warm wind",
+          "driftwood hut on a mossy ledge",
+          "shed shell plates piled in a cave"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/813a98e8-4941-40d0-8506-805d6da64b2a.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Shell Beach": true,
+          "Moss Ridge Corridors": true,
+          "Barnacle Forest": true,
+          "Lung Caverns": true,
+          "Moss Hut": true,
+          "Dream Chamber": true,
+          "Shed Scute Hoard": true
+        }
+      },
+      "Order": {
+        "order": 125
+      }
+    }
+  }
+}

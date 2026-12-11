@@ -1,0 +1,24 @@
+{
+  "Pain Conversion": {
+    "id": "Pain Conversion",
+    "components": {
+      "Ability": {
+        "name": "Pain Conversion",
+        "description": "Turn the damage you took last turn into power: your next attack gains the bonus scaled by how badly you were hurt. Dark veins crawl up your arms and your eyes go red. Costs stamina and requires that you were actually struck. Healing yourself first wastes it, and if the foe simply does not hit you there is nothing to convert.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dark Knight",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

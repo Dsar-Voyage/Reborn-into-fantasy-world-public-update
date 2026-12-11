@@ -1,0 +1,29 @@
+{
+  "Beast Command": {
+    "id": "Beast Command",
+    "components": {
+      "Ability": {
+        "name": "Beast Command",
+        "description": "Direct a tamed companion to a task with a word or whistle: attack, fetch, guard, track, carry. The companion's eyes light and it moves at once, gaining the bonus. Costs stamina and the companion must hear or see you. A frightened or badly wounded beast may refuse, and a command it cannot understand gets a head tilt.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Beast Tamer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 10
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Audit: Field Inspector": {
+    "id": "The Audit: Field Inspector",
+    "components": {
+      "Quest": {
+        "name": "The Audit: Field Inspector",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Auditor of Souls, who offered the party a lanyard",
+        "mainObjective": "Help the Auditor of Souls shut down a counterfeit cheat broker on Halfway Isle",
+        "questLocation": "Halfway Isle",
+        "questStatement": "The Auditor of Souls has a worse case than the player: someone on Halfway Isle is selling forged Unique Skill scrolls to desperate adventurers, and the scrolls work just long enough to get people hurt. The Office cannot act on the mortal plane without a deputised inspector, and the Auditor would like to deputise the party.",
+        "questDesignBrief": "An investigation in a free harbour where nobody asks questions. The broker works out of the Halfway Market, moves stalls daily and has bought the harbour watch. The party carries an inspector's lanyard that glows when a forged scroll is near and is useless in a fight. Victims are embarrassed, and one of them is a child whose mother bought a scroll to save him. Arrest, exposure, a sting or a deal that ends the trade all count; the Auditor wants evidence, not corpses.\nComplication: the broker is a Visitor who was refused a cheat at the Office and has a real grievance against the paperwork, and the Auditor's ledger agrees that the refusal was a clerical error.\nPays: a per diem of 120 Gold in coins that smell faintly of incense, the lanyard as a keepsake and a note in the Office's ledger in the party's favour.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The counterfeit cheat broker on Halfway Isle has been caught, exposed or stopped and the forged scrolls taken out of trade, with evidence handed to the Auditor of Souls. An attempt or a lead does not count."
+        },
+        "activeObjectiveId": "-lFF3laf",
+        "status": "hidden",
+        "objectives": {
+          "victims": true,
+          "broker": true,
+          "-lFF3laf": true,
+          "xXAI4Q3n": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 369
+      }
+    }
+  }
+}

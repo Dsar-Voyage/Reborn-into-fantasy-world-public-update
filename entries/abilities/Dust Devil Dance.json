@@ -1,0 +1,24 @@
+{
+  "Dust Devil Dance": {
+    "id": "Dust Devil Dance",
+    "components": {
+      "Ability": {
+        "name": "Dust Devil Dance",
+        "description": "Dance in a tight circle, fans sweeping, until a small whirlwind lifts the dust, leaves and loose petals around you: foes within it take light wind damage from the grit and are blinded and the party is hidden behind the spinning curtain for two turns. Good for a dramatic exit from a ballroom. Costs heavy stamina, and you cannot attack while dancing. It needs loose dust, sand or leaves to lift; a marble floor polished by the palace maids gives almost nothing, and rain flattens it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 351
+      }
+    }
+  }
+}

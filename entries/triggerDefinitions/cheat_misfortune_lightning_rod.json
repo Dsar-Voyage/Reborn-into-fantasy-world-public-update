@@ -1,0 +1,30 @@
+{
+  "cheat_misfortune_lightning_rod": {
+    "id": "cheat_misfortune_lightning_rod",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_misfortune_lightning_rod",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Misfortune Lightning Rod"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "lessThanOrEqual",
+            "value": "E Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const N=\"Misfortune Lightning Rod\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const o=S.rod=S.rod||{};if(!W.length||Object.keys(TR).length<2||T<(o.off||0)||T<(o.t==null?-9:o.t)+3||Math.random()>=1/3){skip=true}else{o.t=T;effects.push({type:'story',instruction:'MISFORTUNE LIGHTNING ROD: if the character who just failed is not '+W.join(' or ')+', the bad luck jumps to '+W[0]+' instead: they trip, get rained on or step on the rake, a small bruising comic mishap (never a killing blow), and the other character\\'s result improves one step. If '+W[0]+' was the one who failed, ignore this note.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 468
+      }
+    }
+  }
+}

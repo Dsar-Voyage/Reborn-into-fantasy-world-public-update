@@ -1,0 +1,49 @@
+{
+  "q03_greyblade_letter": {
+    "id": "q03_greyblade_letter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_greyblade_letter",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Greyblade Hamlet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Last Round Tavern"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The General's Challenge Letter",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Greyblade's Last Round Tavern, listening to the pensioners' stories, or asking about work, rumours or what is troubling the hamlet?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The General's Challenge Letter"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Last Round Tavern the chairwoman bangs her minotaur-horn gavel on the corner table and reads the party a letter in an old military hand, sealed in black wax, while four pensioners correct her pronunciation. It is a challenge to the hamlet's swordswoman from the general she stopped at the pass, for a duel at the Memorial Oak at the full moon. The committee will pay 50 Gold to anyone who can 'handle' it. Somebody at the bar has already opened a book on the duel. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 114
+      }
+    }
+  }
+}

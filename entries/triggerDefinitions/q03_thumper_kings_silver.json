@@ -1,0 +1,45 @@
+{
+  "q03_thumper_kings_silver": {
+    "id": "q03_thumper_kings_silver",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_thumper_kings_silver",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Mend the Marches Causeway"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thumper Warren Hills"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Rabbit King's Silver",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Rabbit King's Silver"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): with the road mended, the old woman of the Carrot Thief's Garden finds the party at her gate, frying pan in hand, and invites them in for pan-fried rabbit. Over the plate she says she knows what they found under the causeway, that it leads to the Rabbit King's Mound, and that she would like a word before anyone digs there. She does not say why, yet. The player may decline the invitation."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 123
+      }
+    }
+  }
+}

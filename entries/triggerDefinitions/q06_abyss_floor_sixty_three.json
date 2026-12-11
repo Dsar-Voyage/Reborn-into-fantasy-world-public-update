@@ -1,0 +1,54 @@
+{
+  "q06_abyss_floor_sixty_three": {
+    "id": "q06_abyss_floor_sixty_three",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_abyss_floor_sixty_three",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Abyss"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rim Camp"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Notice Filed from Floor Sixty-Three",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Rim Camp, filing at the Army forms booth, reading the overdue list or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Notice Filed from Floor Sixty-Three"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the crimson-bannered forms booth, Kettrin Overdue holds up a Return Notice between two fingers: dated tomorrow, filed from Floor 63, in the handwriting of an S-rank party's leader. The Army will pay 4,000 Gold to whoever brings that leader up to sign it in person, she says, and the Guild 1,000 more for the maps. She will not accept it any other way. The party may refuse; she will chalk them as 'not yet'."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 258
+      }
+    }
+  }
+}

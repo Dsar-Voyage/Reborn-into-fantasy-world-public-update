@@ -1,0 +1,24 @@
+{
+  "Merfolk Sprint": {
+    "id": "Merfolk Sprint",
+    "components": {
+      "Ability": {
+        "name": "Merfolk Sprint",
+        "description": "Stretch out, kick hard and cut through the water as fast as a Merfolk sprinter for a short dash: across a harbour, after a thief's skiff or ahead of a shark. Grants the bonus to outswimming anything for a few turns. Costs a heavy burst of stamina. Once a scene. You will want a long nap on the sand afterwards. Real Merfolk are politely impressed, then swim twice as far, and anything chasing you will catch up when you stop.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1118
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "stamina": {
+    "id": "stamina",
+    "components": {
+      "Resource": {
+        "name": "stamina",
+        "initialValue": 45,
+        "maxValue": 45,
+        "rechargeRate": 4,
+        "restRechargeMultiplier": 3,
+        "color": "#22c55e",
+        "gainPerLevel": 5,
+        "isHealth": false,
+        "usageInstructions": "Stamina (SP) is spent by the body: sword techniques, sprinting, dodging, climbing, carrying, bracing a shield, a long day on the road, a martial artist's Ki Burst. Use integer values.\n\n--- STAMINA COST RANGES ---\nNo Cost (0): standing, talking, walking, eating, a slow careful search. A cheat whose own rule already charged it this turn (a Gacha Skill pull, Healing Light's Full Heal): never charge it again.\nMinor (2-4): a quick dodge, a short sprint, one light attack, vaulting a fence, a single sword swing.\nModerate (5-8): a normal melee exchange, repeated dodges, a weapon technique like Blade Flash or Shield Bash, climbing under pressure, carrying a wounded companion.\nHeavy (9-14): a prolonged fight at full effort, Rampage, a forced march, an all-out technique, hauling a cart out of mud.\nExtreme (15+): fighting past exhaustion, a desperate final technique, running a dungeon floor without rest.\nAt 0 SP the character is winded: no techniques, slower movement, penalties until they rest.\n\n--- RECOVERY ---\nStamina returns each turn, quickly when resting, eating or sleeping. Stamina Potion restores 25. A hearty meal from a Chef restores more. Elves and Catkin tire slower; Dwarves and Oni carry further."
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

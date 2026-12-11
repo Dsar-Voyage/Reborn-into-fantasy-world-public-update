@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Two Loose Bolts Above the Weir": {
+    "id": "__generated_quest_progress__/Two Loose Bolts Above the Weir",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Two Loose Bolts Above the Weir",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Tuskhand Union's payroll strongbox has reached its miners safely or been recovered, the salvage crew's plot is stopped, and the ogres and trolls of Stonejaw Gorge have not gone to war with the carters. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Two Loose Bolts Above the Weir"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
+  }
+}

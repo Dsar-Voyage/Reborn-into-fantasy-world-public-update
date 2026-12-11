@@ -1,0 +1,49 @@
+{
+  "q04_dolphin_schooner": {
+    "id": "q04_dolphin_schooner",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_dolphin_schooner",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Dolphin Light"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Dolphin Steps"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Schooner the Dolphins Refuse",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the rock at Dolphin Light, eating soup, sleeping over, feeding the dolphins or talking to the keeper, rather than just sailing past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Schooner the Dolphins Refuse"
+          },
+          {
+            "type": "story",
+            "instruction": "DOLPHIN LIGHT (once): at the Dolphin Steps a merchant captain in a sea-soaked coat is shouting at the merfolk keeper, offering double fish, while thirty dolphins in a row watch him and do not move. When he storms off, the keeper says to the party, low, that the dolphins click at that schooner the way they click at a kraken. He will pay 20 Gold and a barrel of fish to know why. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 183
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Far Sight": {
+    "id": "Far Sight",
+    "components": {
+      "Ability": {
+        "name": "Far Sight",
+        "description": "See a place or person you know from afar for a turn, as though through a window: the next room, the Capital's gate, a party member a day's walk away. Your eyes turn milky and you go still. Costs mana scaled to distance. Warded rooms, dungeon floors and anyone with a mind ward are dark, and the vision shows, it does not hear.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Clairvoyance",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
+  }
+}

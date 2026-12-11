@@ -1,0 +1,49 @@
+{
+  "q06_basilisk_treaty_satchel": {
+    "id": "q06_basilisk_treaty_satchel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_basilisk_treaty_satchel",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Basilisk Ravines"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Mirror Ledge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Treaty Under the Crowned Basilisk",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting on the Mirror Ledge, scanning the ravines through the mirrors or talking with other parties there?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Treaty Under the Crowned Basilisk"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the Mirror Ledge a Guild runner and an Army runner, who are not speaking to each other, both hand the party the same request: the treaty satchel under the crowned basilisk, twelve days left, 1,500 Gold from each side, A-rank. Through the mirrors the party can see the nest, two officers in stone and a satchel strap under grey-green coils. The party may refuse; both runners will note it, separately."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 260
+      }
+    }
+  }
+}

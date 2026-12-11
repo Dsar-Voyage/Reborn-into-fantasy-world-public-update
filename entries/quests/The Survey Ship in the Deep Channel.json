@@ -1,0 +1,33 @@
+{
+  "The Survey Ship in the Deep Channel": {
+    "id": "The Survey Ship in the Deep Channel",
+    "components": {
+      "Quest": {
+        "name": "The Survey Ship in the Deep Channel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "two quiet men in fishermen's smocks, each claiming to be a fisherman",
+        "mainObjective": "Find the sunken Confederacy survey ship and decide who gets its harbour soundings",
+        "questLocation": "The Buoy Line",
+        "questStatement": "D-rank follow-up, offered twice by two men who each think the other is a fisherman: the eagle-stamped hook from the Sardine King's crown, with the gig's name board in the Pearl Cache, can find the Confederacy survey ship that sank in the deep channel near the Buoy Line's south end. It went down last winter with soundings of every Verdanian harbour aboard.",
+        "questDesignBrief": "A deep dive with spies on the boat. Kraken spawn hunt the deep channel in autumn and a sea serpent passes in season. Breathing charms, sounding lines, the fishermen's knowledge of where nets snag and the number on the hook and board all find the wreck. Then the choice: hand the soundings to the Knight Order agent, return them to the legion agent, burn them, or give the fishermen a say. The agents may turn on each other or on the party once the case comes up.\nComplication: if either realm gets the soundings the Buoy Line stops being a quarrel and becomes a front line, and the survey crew's families still wait in Marchford for something to bury.\nPays: the Knight Order agent offers 120 Gold for the soundings and the legion agent 120 to have them back; burning them pays nothing, and the fishermen remember it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The survey ship has been found, its harbour soundings have been recovered and given to a side of the party's choosing or destroyed, and the party has been paid or knowingly refused payment. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "clues",
+        "status": "hidden",
+        "objectives": {
+          "clues": true,
+          "vatFgNqL": true,
+          "6oiriACu": true,
+          "fXZ69coa": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  }
+}

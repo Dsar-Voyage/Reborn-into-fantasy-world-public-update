@@ -1,0 +1,33 @@
+{
+  "Seal the Charter into Force": {
+    "id": "Seal the Charter into Force",
+    "components": {
+      "Quest": {
+        "name": "Seal the Charter into Force",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ozzra Quaywell, harbourmaster of Port Noctara, at the Writ Office",
+        "mainObjective": "Have the Charter of Passage sealed into force a century late, before the Syndicate's petition voids every clearance on the eastern sea",
+        "questLocation": "Port Noctara",
+        "questStatement": "Told at her own window in the Writ Office: Ozzra Quaywell has heard that the Charter of Passage has been found, and means to seal it into force a century late. She needs the Charter, its finders, three witnesses of different peoples and the correct form, which does not exist, before the Syndicate's petition to void a century of clearances is heard in nine days.",
+        "questDesignBrief": "A legal climax in the port of forms. The sealing needs the Charter, or the seal carried to it, which means the harbourmaster in full dress climbing the Barnacle Ram at low tide; three witnesses, ideally a demon, a merchant and a merfolk, since the Merchant's Guild and the merfolk court signed it; and a form for late sealings, drafted and approved under Form One, a real Intelligence task. The Syndicate fights with filings, a bribed clerk and, at night on the Lantern Steps, knives. Violence in the Writ Office is a crime with its own window.\nComplication: sealing the Charter inside the galley lets the drowned crew rest at their posts and keeps the dungeon, while sealing it ashore ends it; the harbourmaster follows the finders' choice, in writing.\nPays: the Writ Office pays a statutory finder's fee of 200 Gold on sealing; the Hulk Nine captain adds 100 and a crimson pennant.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Charter of Passage has been sealed into force by the Writ Office of Port Noctara, ashore or aboard the galley, and the Syndicate's petition to void past clearances has failed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "C8rSKY0H",
+        "status": "hidden",
+        "objectives": {
+          "witnesses": true,
+          "seal": true,
+          "C8rSKY0H": true,
+          "T1xv9JR4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 299
+      }
+    }
+  }
+}

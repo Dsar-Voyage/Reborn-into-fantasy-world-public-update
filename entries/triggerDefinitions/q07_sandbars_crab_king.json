@@ -1,0 +1,49 @@
+{
+  "q07_sandbars_crab_king": {
+    "id": "q07_sandbars_crab_king",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_sandbars_crab_king",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Wandering Sandbars"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sunbathing Spit"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A New Castle for the Crab King",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Wandering Sandbars, picnicking on the Sunbathing Spit, or asking the merfolk lifeguard what is happening on the water?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A New Castle for the Crab King"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the merfolk lifeguard on the Sunbathing Spit lowers her spyglass and waves the party over: a bar has moved across the packet lane overnight, a pleasure boat full of nobles under parasols is stuck on it with water coming in, and the harbour office's memo says, in full, 'It is the crabs'. The office pays 40 Gold for the lane clear before tomorrow's packet. Two or three sentences, beach-episode light; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 294
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_red_iron_benna_guest": {
+    "id": "q06_red_iron_benna_guest",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_red_iron_benna_guest",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Red Iron Hold"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Brewery Terraces"
+          },
+          {
+            "type": "quest-status",
+            "questId": "One Guest Too Many for Benna",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Brewery Terraces, drinking, contesting or talking with the oni there?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "One Guest Too Many for Benna"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the drinking hall falls silent as Benna Lullaby's evening song rises from the lowest terrace, and when it ends she climbs up with a sleeping baby on one shoulder, sits beside the party and nods at a well-dressed guest buying rounds for young warriors. She wants him gone before the new moon, honourably and without waking anyone. 300 Gold from the sweets fund. The party may refuse; she will pat their heads anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 272
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Doggy Paddle Survival": {
+    "id": "Doggy Paddle Survival",
+    "components": {
+      "Ability": {
+        "name": "Doggy Paddle Survival",
+        "description": "Kick, paddle, splutter and stay afloat in deep water for an hour, even in boots and a travelling cloak, until help or the shore arrives. Grants the bonus to staying alive in water. Costs stamina and all your dignity. Not graceful, very alive, and Reedwater's children cheer. It keeps your head up and nothing more: you will not get anywhere fast, cold water still drains you, and a hungry pike in the river sees an easy target.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1112
+      }
+    }
+  }
+}

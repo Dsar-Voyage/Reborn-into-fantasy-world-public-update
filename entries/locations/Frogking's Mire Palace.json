@@ -1,0 +1,59 @@
+{
+  "Frogking's Mire Palace": {
+    "id": "Frogking's Mire Palace",
+    "components": {
+      "Location": {
+        "name": "Frogking's Mire Palace",
+        "basicInfo": "Frogking's Mire Palace is an E-rank dungeon in the reed beds of the northern Silverreed Delta, a sprawl of mud domes, reed walls and lily-pad halls about half a league across, where the frog-men of the reeds found a Dungeon Core in the mud, crowned a king and built him a palace around it. It lies 67 km north-north-east of Reedwater, two days by punt up the side channels or along the dikes; the Mistwillow Islands are under half a day south-east through the mist, Saltpiling three days south-south-east, and Blackpool Peat Cuttings under two days north on the moors.\n\nThe Adventurer's Guild registers it and runs it from a stilt hut at the Lily Gate with a single clerk, who stamps cards and issues earplugs. Entry needs a Guild Card of at least E rank, a party of no more than six and a pair of wax earplugs for everyone, 1 Gold a pair from the clerk, because the frog-men's dusk chorus stops conversation in Reedwater, two days away, and knocks people flat inside the Singing Mud Halls. Nobody enters in the hour before sunset.\n\nInside the gate lie the Leech Pools, the Singing Mud Halls and the Mud Moat around the inner palace; across the moat the Frog King holds court on the Throne Pad, and behind him lies the Swallowed Coin Pond. Frog-men are E rank, bandy-legged and armed with fish spears and reed shields; giant frogs are E and swallow anything up to the size of a goat; giant leeches are F in the pools and E in swarms. The Frog King himself, a frog-man the size of an ox in a crown of woven reeds and a cape of lily pads, is graded at the low edge of D. Frog-men re-form in three days and the King every ten.\n\nThe King swallows everything, coins by preference, and every few days coughs a mouthful into the pond behind his throne: Gold, copper, rings, keys, a Guild clerk's stamp, three spectacles, half a sword. Parties wait at the pond with nets. The Guild keeps a lost property table at Reedwater's Ferry Steps for the things nobody claims. An E core sells for 8 Gold, frog legs for 1 Gold a string, a giant frog skin for 6 Gold to cloak-makers and leeches for 1 Gold a jar to the Alchemists' Circle.\n\nYou meet the Guild clerk with a basket of earplugs, F- and E-rank parties from Reedwater and Aurelis on their first marsh dive, eel fishers who come to complain, lizardfolk who regard the frog-men with distaste, and a Visitor who once lost a ring to the King and has camped at the pond for a season waiting for it to come back. This month the King has declared war on Reedwater over a fishing net. The declaration, a dead pike left on the Ferry Steps with a loud croak, has been formally received by the Reedwater council and placed under consideration.",
+        "hiddenInfo": "Happening now: every dusk the chorus has started marching. Two hundred frog-men leave the Lily Gate in file, singing, and walk south along the dikes toward Reedwater, turning back at midnight a little further on each time; last night they reached the red survey flags in the reed beds north of town and pulled up every one before going home. The Reedwater council is still considering the declaration, and the Guild has posted a defence quest at 40 Gold a head that nobody has taken.\n\nStructural: the fishing net is not a fishing net. It is a survey boom strung across the King's spawning channel by the surveyors of a noble house in Aurelis, who mean to dike and drain the reed beds for rice paddies, and the frog-men's war is against the drainage, not the town. Reedwater's lizardfolk, pulling up the same flags by night for the same reason, have an ally they do not want. The core is inside the King, who swallowed it as an ordinary frog-man years ago, which is why the others crowned him and why he swallows coins: the core craves metal and he feeds it. A party that made him cough it up would end the dungeon within a month and leave the frog-men ordinary marsh folk, and the Guild, which earns well from the place, would be very cross.\n\nIn play: stop the march before it reaches the town, or join it and find the boom; prove to the Reedwater council that its enemy and its lizardfolk want the same thing; or wait at the Swallowed Coin Pond for the one thing a client swears the King swallowed, a ring with a noble house's seal and a drainage contract folded inside it.",
+        "x": -27,
+        "y": 45,
+        "radius": 5,
+        "region": "Silverreed Delta",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 12,
+          "max": 22
+        },
+        "visualTags": [
+          "mud domes among tall silver reeds",
+          "frog-men with fish spears and reed shields",
+          "giant frog king on a lily pad throne",
+          "brown leech pools between mud walls",
+          "pond glinting with coughed-up coins"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e5e4881-5013-4934-b10b-df18125fe66a.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Lily Gate": true,
+          "Leech Pools": true,
+          "Singing Mud Halls": true,
+          "Mud Moat": true,
+          "Frog King's Throne Pad": true,
+          "Swallowed Coin Pond": true
+        }
+      },
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "One Fish and Two Contracts": {
+    "id": "One Fish and Two Contracts",
+    "components": {
+      "Quest": {
+        "name": "One Fish and Two Contracts",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army and Guild boards in Haze Market, and the ferryman's slate",
+        "mainObjective": "Settle the fate of the vast clear shape in the Steam Lake before the Army survey team returns with a mage",
+        "questLocation": "The Steaming Dead Lakes",
+        "questStatement": "B-rank, twice over: something vast and clear has started living in the middle of the Steaming Dead Lakes, and fish have appeared there for the first time in four centuries. The Army has posted 500 Gold to destroy it; a Guild scholar has posted 400 to keep it alive for study. At the Boneskiff Jetty the ferryman's slate now reads 'There is now one fish.'",
+        "questDesignBrief": "Two contracts and a third answer. The shape is an awakened acid slime, shy, memoryless and a person, that has been eating the lake's acid; it speaks in patterns of bubbles, and the silent ferryman has been rowing out at night to teach it his slate. Destroying it pays and kills the lake again; studying it makes it a specimen; teaching it enough words to speak for itself to the survey team makes it neither. Trailing a hand anywhere deep costs skin.\nComplication: the ferryman is one of the lake-fishers drowned by the first mana storm, the only one who kept his mind; he believes the fishers walking the wraith marsh will rest if the lakes live, and he will not ferry the survey mage.\nPays: the Army pays 500 Gold for the slime's death and the Guild scholar 400 for it alive and studied; either can be argued into paying for a slime that speaks for itself.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fate of the slime in the Steam Lake has been settled, destroyed, kept for study or speaking for itself, and the Army survey team has accepted the outcome. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "jetty",
+        "status": "hidden",
+        "objectives": {
+          "jetty": true,
+          "shape": true,
+          "words": true,
+          "p7uoFauC": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 272
+      }
+    }
+  }
+}

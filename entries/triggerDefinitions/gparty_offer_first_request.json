@@ -1,0 +1,40 @@
+{
+  "gparty_offer_first_request": {
+    "id": "gparty_offer_first_request",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_offer_first_request",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Three Signatures and a Name"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Party's First Request",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Party's First Request"
+          },
+          {
+            "type": "story",
+            "instruction": "FIRST REQUEST (once): the party's Form P-1 is stamped, and the desk that registered it slides one request across the counter, chosen for its members and priced at its rank, and says no party forgets its first. A sentence or two, using the party name, emblem and members the story has established."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 563
+      }
+    }
+  }
+}

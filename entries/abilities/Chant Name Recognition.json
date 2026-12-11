@@ -1,0 +1,24 @@
+{
+  "Chant Name Recognition": {
+    "id": "Chant Name Recognition",
+    "components": {
+      "Ability": {
+        "name": "Chant Name Recognition",
+        "description": "Hear the first three words of a chant and know which common spell is coming, then shout the warning in time for the party to duck: 'Fireball, left!' Gives allies a chance to dodge or raise a barrier before it lands. Costs nothing but your voice. Self-written chants take longer, partly because they are unique and partly because they are so embarrassing that you lose a moment to second-hand shame. Silent casting, Cheat Skills and monster spells with no chant give you nothing to hear.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 800
+      }
+    }
+  }
+}

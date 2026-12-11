@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Fifty-Two Bowls for Levy Week": {
+    "id": "__generated_quest_progress__/Fifty-Two Bowls for Levy Week",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Fifty-Two Bowls for Levy Week",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The welcome feast for the Army's champion has been served at the Guest Longhouse with every guest fed, and the player knows where the meat used to come from. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Fifty-Two Bowls for Levy Week"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 413
+      }
+    }
+  }
+}

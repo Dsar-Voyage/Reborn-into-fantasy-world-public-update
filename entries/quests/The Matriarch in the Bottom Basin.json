@@ -1,0 +1,33 @@
+{
+  "The Matriarch in the Bottom Basin": {
+    "id": "The Matriarch in the Bottom Basin",
+    "components": {
+      "Quest": {
+        "name": "The Matriarch in the Bottom Basin",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Valcastra bounty notice nailed to the Lock-Keeper's Bridge at the Nine Locks",
+        "mainObjective": "Reopen the bottom lock of the Nine Locks, where a scarred crocodile matriarch has stopped all barges",
+        "questLocation": "The Nine Locks",
+        "questStatement": "C-rank bounty posted by Valcastra: a scarred crocodile matriarch longer than a barge has taken the bottom basin of the Nine Locks and the barges have stopped. The purse is 300 Gold for her, three barges of wine above lock eight will turn if they wait another week, and the lock-keepers refuse to open the bottom gates for anyone with a harpoon.",
+        "questDesignBrief": "A monster hunt where the monster has a grievance. The matriarch, C-rank, rules every crocodile on the lower canal and came up from the coast because the canal's crocodiles are hungry: the lock-keepers have fed them at the printed hours for four generations, and the Canal Board printed a new timetable this spring without asking. Killing her claims the bounty and brings every crocodile on the canal up the flight, unfed. Feeding her on the old schedule, carrying the keepers' petition to the Canal Board, or a beast tamer's long patience opens the gate without that.\nComplication: the Canal Board in Valcastra never admits a timetable was wrong, and a party from the capital arrives tomorrow to try for the bounty.\nPays: the Valcastra bounty pays 300 Gold for her, dead or driven back to the coast; the wine factors pay 60 to move their barges before the wine turns; the keepers can pay only in fish.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bottom lock of the Nine Locks is open and barges are moving again, because the matriarch has been killed, driven back to the coast, or satisfied by the old feeding hours restored. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "basin",
+        "status": "hidden",
+        "objectives": {
+          "basin": true,
+          "timetable": true,
+          "sfXk1N4C": true,
+          "PXZn4Y9-": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
+      }
+    }
+  }
+}

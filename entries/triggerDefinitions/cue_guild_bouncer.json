@@ -1,0 +1,30 @@
+{
+  "cue_guild_bouncer": {
+    "id": "cue_guild_bouncer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_guild_bouncer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Guild Bouncer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]rawl|[Ff]ight\\b|[Tt]hrow (him|her|them)|[Dd]runk|[Bb]reak (it )?up|[Ss]eparat|[Ss]cuffle"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Bb]rawl|[Ff]ight\\b|[Tt]hrow (him|her|them)|[Dd]runk|[Bb]reak (it )?up|[Ss]eparat|[Ss]cuffle)/.test(_A)){skip=true;}else{var K='cue_guild_bouncer',T='Guild Bouncer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Guild Bouncer: when a brawl, a drunk or a quarrel starts, the character reads the room the way the Guild hall's door does: who throws the first punch, who is bluffing, which table will break. Extra result: they can stop a fight before the furniture goes, or carry someone out gently enough that the person comes back to thank them, with no Guard called and no fine. Hotheads recognise the stance and sit down; barkeeps pour them a free one afterwards.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 387
+      }
+    }
+  }
+}

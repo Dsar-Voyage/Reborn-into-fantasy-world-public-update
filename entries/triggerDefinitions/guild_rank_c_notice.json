@@ -1,0 +1,29 @@
+{
+  "guild_rank_c_notice": {
+    "id": "guild_rank_c_notice",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_rank_c_notice",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "GUILD RANK: level 30 is the Guild's C-rank band, the first rank most adventurers never reach. Promotion comes with a steel card, access to dungeon floors below the fifth, and the attention of nobles who hire. Rivals and recruiters begin to appear. Mention it once, in scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

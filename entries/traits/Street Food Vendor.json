@@ -1,0 +1,45 @@
+{
+  "Street Food Vendor": {
+    "id": "Street Food Vendor",
+    "components": {
+      "Trait": {
+        "name": "Street Food Vendor",
+        "description": "🍢 You grill skewers, fry dough and ladle soup at market corners and festival nights, and you know which corner sells best in the rain. You gain +10 cooking and +5 trade, learn Black Bread Upgrade, and start with a Folding Skewer Grill. A Gold buys three skewers and the queue is the advertising. You cannot take the Cannot Cook flaw. You are no restaurant chef but the stall everyone eats from on the way somewhere, and rent day comes for you too.",
+        "traitNarrativeEffects": "Street food is the town's pulse: the vendor knows when a caravan has come in by the queue, when the Guild has paid out by the orders, and when there is trouble by the people who suddenly do not stop. Guards eat there every shift, market wardens charge a pitch fee, rival vendors fight a war of smells. A festival night is the vendor's battlefield and best payday: heat, smoke and a queue around the square. A Visitor may cry over an Earth taste, and an Earth recipe learned from one makes a small fortune or a feud with local cooks. In a fight the vendor has skewers, hot coals and a crowd that likes them. Limits: weather, rent, rival stalls and a guild of cooks who think the street is beneath them. It grows from one stall to a famous corner, perhaps a shop the town queues for. Portrait: a folding charcoal grill box on a shoulder strap with skewers and tongs, a stained apron, a headscarf, smoke on the sleeves.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": 10
+          },
+          {
+            "skill": "trade",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Black Bread Upgrade"
+        ],
+        "startingItems": [
+          {
+            "item": "Folding Skewer Grill",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Cannot Cook"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 458
+      }
+    }
+  }
+}

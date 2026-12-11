@@ -1,0 +1,45 @@
+{
+  "q02_burning_hero": {
+    "id": "q02_burning_hero",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_burning_hero",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Galley That Rowed Home Empty"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Hero Who Burns the Sardines",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Lashed Fleet"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Hero Who Burns the Sardines"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP OFFER: in the Lashed Fleet a fishing-out boy hands the party a letter from Drumrock's prefect, on the correct form: the galley's missing passenger, 'one hero, summoned, sealed orders', is still unaccounted for, and he will pay 80 Gold to know where. The boy adds, unasked, that a kitchen boat on Galley Kitchen Row has a new cook who burns everything and apologises like a legion galley-boy. The party may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
+  }
+}

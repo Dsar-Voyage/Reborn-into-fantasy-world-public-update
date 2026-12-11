@@ -1,0 +1,24 @@
+{
+  "Lucky Find": {
+    "id": "Lucky Find",
+    "components": {
+      "Ability": {
+        "name": "Lucky Find",
+        "description": "There is always something useful within reach when you need it, and luck decides what: a broom, a bottle, a ladder, a rake, a loose cobble, a very stale loaf of black bread. Once a scene, name what you are hoping for and roll; the better the roll, the closer you get, and the item is a weapon in your hand at once, dealing bludgeoning, slashing or piercing damage as befits it. Costs nothing but your luck. It cannot produce something that could not plausibly be there, such as a sword in a bathhouse.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
+      }
+    }
+  }
+}

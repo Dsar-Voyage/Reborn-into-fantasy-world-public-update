@@ -1,0 +1,45 @@
+{
+  "q08_redpod_final": {
+    "id": "q08_redpod_final",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_redpod_final",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Who Poisoned the Champion"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Redpod"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Nine-Tear Final",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Nine-Tear Final"
+          },
+          {
+            "type": "story",
+            "instruction": "REDPOD CHAIN (once): outside the unsealed Spice Tolerance Arena the Visitor challenger finds the party, still pale with relief, and asks them to second her in tomorrow's final, or to enter and beat her fairly. She has heard the bookmaker has put in his own entrant. She offers 60 Gold from her savings win or lose, and half the 100 Gold purse if she wins. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 334
+      }
+    }
+  }
+}

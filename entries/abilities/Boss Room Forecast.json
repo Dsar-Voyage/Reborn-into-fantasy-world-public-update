@@ -1,0 +1,24 @@
+{
+  "Boss Room Forecast": {
+    "id": "Boss Room Forecast",
+    "components": {
+      "Ability": {
+        "name": "Boss Room Forecast",
+        "description": "Read the corridor leading to the boss: the claw marks, the size of the doors, the bones, the smell, the scorch patterns, and predict what is waiting and how the room is laid out. Grants the bonus to the party's preparation and first turn of the fight. Costs a few minutes of study at the door. The boss may disagree: dungeons enjoy surprises, mid-bosses swap rooms, and a sleeping dragon looks a lot like a pile of rocks.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1152
+      }
+    }
+  }
+}

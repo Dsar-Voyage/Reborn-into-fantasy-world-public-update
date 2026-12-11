@@ -1,0 +1,24 @@
+{
+  "Dungeon Role Call": {
+    "id": "Dungeon Role Call",
+    "components": {
+      "Ability": {
+        "name": "Dungeon Role Call",
+        "description": "Before a dungeon, assign a new party's roles clearly: who walks first, who checks for traps, who holds the torch, who carries the potions and who absolutely does not open chests. Grants the bonus to leadership, and to perception against the dungeon's first trap for everyone. Costs ten minutes and the patience to explain it twice. It lasts one dungeon, and someone will still argue about the loot split at the end, usually the Thief.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1244
+      }
+    }
+  }
+}

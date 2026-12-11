@@ -1,0 +1,25 @@
+{
+  "mo_copycat": {
+    "id": "mo_copycat",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_copycat",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 150
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const sc=(M.sc&&M.sc.t>=T-1)?M.sc:{};const Q=[].concat(check({type:'quests-completed'})||[]);if(Q.length>=3&&sc.c&&!sc.f&&storage.diveGuardian!==true&&!(typeof M.cc==='number'&&T<M.cc+240)&&Math.random()<0.12){M.cc=T;const X=[\"a child in a homemade costume of one party member, duelling a hedge with a stick\",\"a smooth talker using a party member's name to eat free at the inn\",\"a street troupe acting out the party's last deed with a different ending\",\"a stall selling carved likenesses of the party, badly carved and overpriced\",\"a rookie adventurer copying one party member's stance and catchphrase, very earnestly\",\"a ballad about them to a tune everyone knows, with one verse wildly invented\"],i=Math.floor(Math.random()*X.length);effects.push({type:'story',instruction:'COPYCAT: the party\\'s deeds have travelled further than they have. In this town, in the next scene that suits it, someone is being them: '+X[i]+'. It gets the details charmingly wrong, drawn only from deeds the story has shown. The player decides what to do about it; the copycat reacts in character (embarrassed, defiant, delighted, or trying to sell them something). Teen rated: nobody comes to harm unless the player\\'s own choices make it so.'});log('[MO] copycat '+i);skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 644
+      }
+    }
+  }
+}

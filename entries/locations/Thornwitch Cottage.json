@@ -1,0 +1,54 @@
+{
+  "Thornwitch Cottage": {
+    "id": "Thornwitch Cottage",
+    "components": {
+      "Location": {
+        "name": "Thornwitch Cottage",
+        "basicInfo": "Thornwitch Cottage is a crooked house of black timber and green-glass windows in a clearing of brambles in the south-west of the Heartwood, two days east of Lindmere on foot, under two days south-south-east of Sylvaran and about two days north of Wyvern Crag. The chimney leans, the smoke comes out in colours depending on what is brewing, and the path through the brambles opens for customers and closes behind anyone who annoys the proprietor. A forest witch lives there and sells potions and curses in equal measure, and her talking cat, black with one white sock, handles prices and complaints and considers itself the actual proprietor. The menu is chalked on a slate by the door. Potions: Low Healing Potion 9 Gold (undercutting the Alchemists' Circle by one, out of spite), Mid 38, a tea that cures hangovers and honesty 4, love philtre 'not sold, do not ask'. Curses: Mild Inconvenience 5, Hiccups for a Week 12, Your Rival's Bread Always Lands Butter-Side Down 20, Bespoke on application. Every curse comes with its counter-curse at double the price, and the cat recommends the bundle. The Court tolerates the witch and the Church disapproves from a safe distance. Play here is buying and lifting curses, gathering ingredients in the surrounding wood, and losing an argument to a cat.",
+        "hiddenInfo": "An inspector from the Alchemists' Circle came last month to examine the witch's unstamped potions and is currently a hedgehog in a basket by the hearth; the witch insists it was a misunderstanding, the cat insists it was a curse sold at full price, and the Circle has sent a second inspector, who is lost in the brambles and getting hungry. The real secret is the cat. It was the original Thornwitch, cursed into a cat by a rival eighty years ago, and the 'witch' is her former apprentice, who has never found the counter-curse and runs the shop in her teacher's name. The cat wants the curse lifted; the apprentice is not sure she wants to be demoted.",
+        "x": -12,
+        "y": -35,
+        "radius": 2,
+        "region": "Heartwood",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 45
+        },
+        "visualTags": [
+          "crooked black-timber cottage",
+          "bramble clearing",
+          "coloured chimney smoke",
+          "black cat with one white sock",
+          "chalked curse menu"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e77b0933-d78d-49f4-885b-ced5336b4861.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Opening Brambles": true,
+          "The Cat's Counter": true,
+          "Colour-Smoke Kitchen": true
+        }
+      },
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

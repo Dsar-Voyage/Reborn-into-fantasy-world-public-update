@@ -1,0 +1,62 @@
+{
+  "Chef": {
+    "id": "Chef",
+    "components": {
+      "Trait": {
+        "name": "Chef",
+        "description": "🍳 A knife, a fire and a world that has never tasted mayonnaise. Chefs feed parties, open restaurants and win nobles with a single bowl. You gain +10 cooking, +5 herbalism, +5 trade, +2 intelligence and +20 stamina, and start with a Kitchen Knife and Cooking Kit. Ingredients are what the world has, not what you remember, and a fight is just a very fast kitchen.",
+        "traitNarrativeEffects": "Hot food, meal buffs and edible monster meat change a party's mornings. In a Kingdom of bread, stew and salt a Visitor chef is a sensation, and one Earth recipe can found a fortune or start a feud with local cooks. In combat they are a knife-fighter with excellent reflexes and no armour. Soy sauce does not exist and this is a plot. Portrait: a cook's apron over practical clothes, sleeves rolled, a kitchen knife in a sheath, a kit of pans or spices at the belt, a cloth or bandana at the head; capable hands.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": 10
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          },
+          {
+            "skill": "trade",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Hearty Meal",
+          "Knife Work"
+        ],
+        "startingItems": [
+          {
+            "item": "Kitchen Knife",
+            "quantity": 1
+          },
+          {
+            "item": "Cooking Kit",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  }
+}

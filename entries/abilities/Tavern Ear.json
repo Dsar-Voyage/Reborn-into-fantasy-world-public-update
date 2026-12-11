@@ -1,0 +1,24 @@
+{
+  "Tavern Ear": {
+    "id": "Tavern Ear",
+    "components": {
+      "Ability": {
+        "name": "Tavern Ear",
+        "description": "Overhear a whispered conversation across a crowded tavern without turning your head, by knowing exactly which words carry and how to read the speakers' faces in the mirror behind the bar. Grants the bonus to gossip and perception to catch what is said. Costs a drink and your full attention, which leaves you open to pickpockets. Loud bards ruin it, a privacy charm stops it, and two people speaking a language you do not know remain a mystery.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1296
+      }
+    }
+  }
+}

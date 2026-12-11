@@ -1,0 +1,24 @@
+{
+  "Swallow the Curse": {
+    "id": "Swallow the Curse",
+    "components": {
+      "Ability": {
+        "name": "Swallow the Curse",
+        "description": "Take a curse off an ally by pulling it into yourself and breaking it inside your own body: the ally is cured at once and you take curse damage in their place. Once a day. It tastes awful, roughly of burnt hair and old pennies, and leaves you shaky for a scene. Very strong curses may leave a mark on you for a week. Priests who see you do it call it a miracle, which annoys them, since you are not a priest, and the Church sends a polite letter asking what you are.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 678
+      }
+    }
+  }
+}

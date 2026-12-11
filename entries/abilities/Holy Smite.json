@@ -1,0 +1,29 @@
+{
+  "Holy Smite": {
+    "id": "Holy Smite",
+    "components": {
+      "Ability": {
+        "name": "Holy Smite",
+        "description": "Strike with your weapon wrapped in holy light, adding holy damage that burns undead, demons and the cursed. The blade or mace flares gold at the moment of impact. Costs mana and needs a weapon in hand. Against a living, unblessed, uncursed target it is only an ordinary hit, and a Dark Affinity caster's shadow bind can snuff the light before it lands.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Paladin",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

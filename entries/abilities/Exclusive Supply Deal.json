@@ -1,0 +1,24 @@
+{
+  "Exclusive Supply Deal": {
+    "id": "Exclusive Supply Deal",
+    "components": {
+      "Ability": {
+        "name": "Exclusive Supply Deal",
+        "description": "Negotiate an exclusive supply contract with a guild, circle or noble house: you are their only source of moonherbs, slime jelly or ironwood for a season, at a steady price. Grants the bonus to trade and secures regular income, from 50 to 300 Gold a month by the goods. Costs a week of talks and a written contract with a penalty clause. You must deliver every month, and the competition will hate you, undercut you and possibly sabotage your carts.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1237
+      }
+    }
+  }
+}

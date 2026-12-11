@@ -1,0 +1,60 @@
+{
+  "Galley of the Lost Writ": {
+    "id": "Galley of the Lost Writ",
+    "components": {
+      "Location": {
+        "name": "Galley of the Lost Writ",
+        "basicInfo": "The Galley of the Lost Writ is a C-rank dungeon in the hull of a sunken Army war galley on a reef ledge in the south of the Eastern Sea Approaches, 61 km west of Port Noctara: two-thirds of a day by ship. Customs Hulk Nine lies a little under half a day north-east, Stiltwreck on the Serpent Reef two-thirds of a day south-west, and Reefwarden Light a day and a half south-south-east. The galley sank a century ago carrying a sealed writ of command, and its core raised the wreck until the upper deck stands just clear of the water, black and dripping, its bronze ram jutting out at low tide and the decks below still flooded.\n\nIts crew are drowned marines in rusted black-and-crimson harness, Restless Dead who still keep the ship's routine: they stand watch, pull at broken oars, drill on the half-drowned deck and demand to see the papers of anyone who comes aboard. A party that shows a Guild Card or a Writ is sometimes waved through; a party that shows nothing is boarded. The writ, sealed in the drowned admiral's cabin, commands the crew: whoever holds it can order them, inside the hull at least. The Army wants it back and the Black Market Syndicate wants it more.\n\nThe Adventurer's Guild's eastern Hall grades the galley C and the Army claims it as Army property, so entry needs a Guild Card and an Army salvage permit, 5 Gold from the Writ Office in Port Noctara or from Customs Hulk Nine. Parties are capped at six. The only way in is over the ram at low tide, twice a day for about three hours; a party still below when the water rises spends the tide in the Dry Map Room, the safe room. Inside lie the Oar Deck, the Flooded Brig, the Paymaster's Office, the Dry Map Room, the admiral's cabin at the stern and the cargo hold beneath it. Drowned marines and rowers run D to C, the paymaster is a C-rank wraith, kraken spawn and shock eels haunt the flooded holds, and the boss is the drowned admiral, a dread wraith at the low edge of B. The marines re-form with each tide, the hold restocks each new moon.\n\nThe hold pays a century's back wages in old Army silver, sold by weight at about 30 Gold a purse, with sealed wine, bolts of sea-silk at 50, rust-proof cutlasses at 90 and C cores at 80. The Army offers 2,000 Gold for the writ returned unopened; the Syndicate's offer is not written down anywhere. A boat out from Port Noctara costs 10 Gold a seat.\n\nThe running gag is the papers. Drowned marines check them with total seriousness, a Visitor's school identity card has been accepted twice and a dinner menu once, and a party with nothing is stopped by a skeleton holding out its bony hand and waiting, as long as it takes.",
+        "hiddenInfo": "Happening now: an Army salvage squad and a Syndicate crew are both inside, one on the Oar Deck and one in the Paymaster's Office, each with forged papers good enough to fool the marines, and neither knows the other is aboard. The Port Noctara Guild Hall has taken commissions from both to 'escort a recovery team', and the party answering the posting will learn which team it escorts when the tide traps everyone together in the Dry Map Room.\n\nThe writ is the original Charter of Passage, the document by which the Demon Lord of a century ago, the Merchant's Guild and the merfolk court agreed that ships of every flag may cross the eastern sea under one set of papers. The galley was carrying it to Port Noctara to be sealed into force when it struck the ledge. Every ship's papers since have been issued under a copy, and copies have no force; the Customs Hulk's captain knows. For a century every eastern-sea captain obeying the Charter's rules fed it, and the core is no crystal but the Charter itself, glowing faintly in its case. Take the writ out of the cabin and the dungeon dies within a day, the drowned crew with it. The prisoners in the Flooded Brig are mindful dead, the officers who tried to turn the galley away from the ledge, and they will tell anyone who listens.\n\nIn play: decide whether to take the Charter out and end the galley or carry the crew's last orders to the Castle; free the brig's prisoners, who are owed a hearing; catch a Syndicate forger printing marine-proof papers at 30 Gold a set in Stiltwreck.",
+        "x": -7,
+        "y": -27,
+        "radius": 5,
+        "region": "Eastern Sea Approaches",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 30,
+          "max": 45
+        },
+        "visualTags": [
+          "sunken black war galley on a reef",
+          "barnacled bronze ram at low tide",
+          "drowned marines in rusted crimson harness",
+          "flooded oar deck in green light",
+          "admiral's cabin with glowing writ case"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a6fe3bcd-20cf-4bd5-81f0-08dd83b2633a.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Barnacle Ram": true,
+          "Oar Deck": true,
+          "Flooded Brig": true,
+          "Paymaster's Office": true,
+          "Dry Map Room": true,
+          "Drowned Admiral's Cabin": true,
+          "Unclaimed Cargo": true
+        }
+      },
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

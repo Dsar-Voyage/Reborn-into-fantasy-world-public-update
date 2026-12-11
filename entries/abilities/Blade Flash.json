@@ -1,0 +1,24 @@
+{
+  "Blade Flash": {
+    "id": "Blade Flash",
+    "components": {
+      "Ability": {
+        "name": "Blade Flash",
+        "description": "A single fast cut that lands before the enemy's guard is set, dealing slashing damage with the bonus. The blade leaves a bright afterimage in the air, the classic one-line slash. Costs stamina and must be delivered from within a step. Heavy armour and shields blunt it, and a foe who has seen it once can read the draw.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Swordsman",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  }
+}

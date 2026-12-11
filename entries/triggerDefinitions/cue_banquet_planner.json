@@ -1,0 +1,30 @@
+{
+  "cue_banquet_planner": {
+    "id": "cue_banquet_planner",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_banquet_planner",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Banquet Planner"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Bb]anquet|[Ff]east|[Ss]eat|[Dd]inner|[Pp]arty\\b|[Mm]enu|[Bb]all\\b|[Ww]edding|[Tt]oast)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_banquet_planner',T='Banquet Planner',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Banquet Planner: at feasts, dinners and formal gatherings the character reads the room as a seating plan: who must never sit near whom, which course is late, which feud is about to start over the salt. Extra result: they can quietly rearrange a table, a toast or a guest list to defuse a quarrel or set one up, and they know the real cost of a dinner for forty to within 10 Gold. Stewards and cooks defer to them; nobles remember who seated them badly.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 380
+      }
+    }
+  }
+}

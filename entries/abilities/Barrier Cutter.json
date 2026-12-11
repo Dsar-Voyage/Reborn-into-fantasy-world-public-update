@@ -1,0 +1,24 @@
+{
+  "Barrier Cutter": {
+    "id": "Barrier Cutter",
+    "components": {
+      "Ability": {
+        "name": "Barrier Cutter",
+        "description": "Run your fingers along an enemy's ward and feel for the seam, the clumsy join where its maker tied the threads. Pull, and the barrier opens from outside like a curtain, long enough for the party to step through. Costs a fair draw of mana and a full turn of concentration. Fails against barriers older than you are, which are tied too tightly, and against wards anchored in holy ground. The maker usually feels it go, so expect company.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 793
+      }
+    }
+  }
+}

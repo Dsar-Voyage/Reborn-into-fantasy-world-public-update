@@ -1,0 +1,24 @@
+{
+  "Venom Cloud": {
+    "id": "Venom Cloud",
+    "components": {
+      "Ability": {
+        "name": "Venom Cloud",
+        "description": "Breathe out a green cloud that lingers a few paces wide for a few turns, dealing poison damage each turn to those who breathe it. It drifts with the air and smells of bitter almonds. Costs mana. Wind blows it onto your own party, the undead and golems do not breathe, a wet cloth halves it, and antidotes and Cure clear it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Poison Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 167
+      }
+    }
+  }
+}

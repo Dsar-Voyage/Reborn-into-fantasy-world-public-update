@@ -1,0 +1,24 @@
+{
+  "Camouflage": {
+    "id": "Camouflage",
+    "components": {
+      "Ability": {
+        "name": "Camouflage",
+        "description": "Blend into the terrain with cloak, mud and stillness, granting the bonus to stealth outdoors for the scene as long as you stay still or move slowly. You seem to become part of the hedge. Costs stamina. Moving fast, attacking or being touched breaks it, and it does nothing on a bare street or in a lit hall.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ranger",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cue_caravan_cook": {
+    "id": "cue_caravan_cook",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_caravan_cook",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Caravan Cook"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Cc]ook|[Cc]amp|[Ss]tew|[Ff]ire\\b|[Pp]orridge|[Mm]eal|[Rr]ation|[Pp]ot\\b|[Ss]upper)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_caravan_cook',T='Caravan Cook',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Caravan Cook: when the party camps, eats or runs low on food, the character feeds people the caravan way: stew at dusk from whatever the hunters brought, porridge at dawn, nothing wasted. Extra result: they stretch a day's rations to two, turn a rabbit and roots into a meal that restores spirits after a hard march, and know where on this road the water is good. Guards and drivers grow loyal; a bandit's lookout has been known to drift towards the smell.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 402
+      }
+    }
+  }
+}

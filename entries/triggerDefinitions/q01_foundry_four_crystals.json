@@ -1,0 +1,49 @@
+{
+  "q01_foundry_four_crystals": {
+    "id": "q01_foundry_four_crystals",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_foundry_four_crystals",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Arcanum Foundry"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Gate Bastion"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Four Magic Crystals Short",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Foundry's Gate Bastion, asking for a pass, offering supplies, or asking about contracts or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Four Magic Crystals Short"
+          },
+          {
+            "type": "story",
+            "instruction": "SUPPLY CONTRACT (once): at the long oak counter a clerk in a grey tunic, stamp hovering, looks at the slate of expected deliveries and then at the party. The Foundry needs four Magic Crystals within four days, the broker is late, and any contractor who delivers is paid 40 Gold a crystal and passed inside. He stamps a form in blue ink before they answer. The party may refuse it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

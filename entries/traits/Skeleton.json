@@ -1,0 +1,68 @@
+{
+  "Skeleton": {
+    "id": "Skeleton",
+    "components": {
+      "Trait": {
+        "name": "Skeleton",
+        "description": "💀 A full set of bones held together by a soul and stubbornness, with no skin, no flesh and two small lights where the eyes used to be. Skeletons are the F-rank graveyard monster, and unlike the Undead you have nothing left to bruise. You gain +2 agility, +1 willpower, +20 health, +20 stamina, +10 acrobatics and +5 to stealth and intimidation, you are immune to poison and resist piercing and ice, and you learn Bone Reassembly. You are vulnerable to holy and bludgeoning, and every dog in the Kingdom thinks you are a present.",
+        "traitNarrativeEffects": "A skeleton sees by the lights in its sockets and never eats, sleeps or tires, though it rattles when it runs and creaks when it sits. Priests reach for holy water and graveyard keepers for shovels; children scream, then ask if they may count the ribs. Arrows pass between the ribs and frost does little, but a mace or a hammer scatters the subject across the floor. Potions do nothing; cracked bones knit over a night's rest in cool earth. Losing a bone is a running problem: a dog runs off with a shin, a crow takes a finger. The Guild has a form for sapient skeletons and asks the subject to fill in the line marked Cause of Death. Scenes should give them the sentry who never sleeps and the friend who picks a lock with a rib. Portrait: a complete human skeleton of ordinary adult height, clean ivory or old yellowed bone, two small glowing points of light in the eye sockets, a jaw that hangs slightly open; scraps of a cloak, a belt or a helmet only, never skin, muscle or organs.",
+        "skills": [
+          {
+            "skill": "acrobatics",
+            "modifier": 10
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Bone Reassembly"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy",
+          "bludgeoning"
+        ],
+        "resistances": [
+          "piercing",
+          "ice"
+        ],
+        "immunities": [
+          "poison"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1394
+      }
+    }
+  }
+}

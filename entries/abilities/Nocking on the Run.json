@@ -1,0 +1,24 @@
+{
+  "Nocking on the Run": {
+    "id": "Nocking on the Run",
+    "components": {
+      "Ability": {
+        "name": "Nocking on the Run",
+        "description": "Draw, nock and loose while walking at a steady pace without losing aim: piercing damage as normal from a moving archer, so the party can retreat and shoot at the same time. Elven rangers of the Court of the Deep Wood consider this the bare minimum of manners. Costs a little stamina. A full sprint, a climb or a swim breaks it, as does a horse's gallop, which belongs to mounted combat, and uneven ground still trips you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "archery",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 225
+      }
+    }
+  }
+}

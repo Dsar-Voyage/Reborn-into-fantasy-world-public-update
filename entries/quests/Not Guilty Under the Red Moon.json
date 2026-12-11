@@ -1,0 +1,33 @@
+{
+  "Not Guilty Under the Red Moon": {
+    "id": "Not Guilty Under the Red Moon",
+    "components": {
+      "Quest": {
+        "name": "Not Guilty Under the Red Moon",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the book the player once read, and their own instinct for survival",
+        "mainObjective": "Clear your name of the Crimsonroot heir's disappearance before the heroine accuses you at the succession ball",
+        "questLocation": "Crimsonroot Manor",
+        "questStatement": "Court: the missing heir's glove was planted in your luggage, and the book you once read says the heroine finds it at midnight under the red moon, three nights from now, and that you are never invited anywhere again. Find who planted it and have an answer ready, without dragging into the light anyone who does not want to be found.",
+        "questDesignBrief": "A framing mystery under etiquette law. Every room needs an invitation, so the player works through donors' certificates, errands, a footman's goodwill and the book's half-remembered scenes. The footman with biscuit crumbs was bribed with real biscuits by a rival house's agent who wants the player's house blamed and its seat at the dowager's table vacated. The heir is safe below stairs, hidden by the butlers; proving innocence by exposing her would cost the player the butlers' trust and the heir her freedom.\nComplication: the heroine is honest, believes in the book's kind of justice, and will make the accusation in the Moonlit Ballroom unless she is given a better truth first.\nPays: an invitation of the player's own in the dowager's hand, which opens every Long Night door; 400 Gold from the player's grateful house; and the heroine as an ally instead of an accuser.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At the succession ball the accusation against the player has failed, been withdrawn or never been made because the player proved who planted the glove, and the player is still received at Crimsonroot Manor. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "glove",
+        "status": "hidden",
+        "objectives": {
+          "glove": true,
+          "footman": true,
+          "ball": true,
+          "tocqUy6n": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 409
+      }
+    }
+  }
+}

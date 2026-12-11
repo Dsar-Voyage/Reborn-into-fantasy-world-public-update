@@ -1,0 +1,24 @@
+{
+  "Barricade Breaker": {
+    "id": "Barricade Breaker",
+    "components": {
+      "Ability": {
+        "name": "Barricade Breaker",
+        "description": "Smash a door, palisade, stacked crates or a raised shield in one swing: bludgeoning damage to the structure and to whoever was braced behind it, and the way is open. Guild parties in the First Dungeon hire heavy fighters mostly for this. Costs heavy stamina. Magically warded doors, dungeon boss gates and proper castle walls laugh at it, and the noise tells every monster on the floor exactly where the party is standing now.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 189
+      }
+    }
+  }
+}

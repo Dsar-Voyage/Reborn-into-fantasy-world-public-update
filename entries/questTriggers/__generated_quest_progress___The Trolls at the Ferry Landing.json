@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Trolls at the Ferry Landing": {
+    "id": "__generated_quest_progress__/The Trolls at the Ferry Landing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Trolls at the Ferry Landing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Troll Gorge rope ferry is running again, the troll pair has left the east landing or been dealt with, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Trolls at the Ferry Landing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 341
+      }
+    }
+  }
+}

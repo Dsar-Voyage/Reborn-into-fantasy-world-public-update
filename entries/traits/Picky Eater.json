@@ -1,0 +1,36 @@
+{
+  "Picky Eater": {
+    "id": "Picky Eater",
+    "components": {
+      "Trait": {
+        "name": "Picky Eater",
+        "description": "🥬 You will not eat that. You gain +3 cooking, because the only way to get food you like is to make it, and lose 5 survival, because you would rather be hungry than eat a grub. Travel rations are your enemy and a good inn is a shrine.",
+        "traitNarrativeEffects": "The subject inspects every dish, refuses most of them and cooks the rest themselves. They are a fine judge of quality and a poor forager, and a dungeon crawl on Black Bread is misery. Chefs find them a challenge; gluttons find them baffling; natives find them a spoiled noble whatever their birth. The genre gives them the dish they finally love in the place they least expected.",
+        "skills": [
+          {
+            "skill": "cooking",
+            "modifier": 3
+          },
+          {
+            "skill": "survival",
+            "modifier": -5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
+      }
+    }
+  }
+}

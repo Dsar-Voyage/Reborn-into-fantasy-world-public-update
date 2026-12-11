@@ -1,0 +1,45 @@
+{
+  "yuhana_shrine_wyvern": {
+    "id": "yuhana_shrine_wyvern",
+    "components": {
+      "TriggerDefinition": {
+        "name": "yuhana_shrine_wyvern",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Mountain Shrine Overlook"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          },
+          {
+            "type": "quest-status",
+            "questId": "Rogue Wyvern over the Mountain Shrine",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Rogue Wyvern over the Mountain Shrine"
+          },
+          {
+            "type": "story",
+            "instruction": "WYVERN SIGHTING (once): a shadow crosses the Mountain Shrine Overlook and a wyvern wheels above the shrine roof. A shrine attendant tells the party the Innkeepers' Association has a C-rank request out for it, and names the bounty. Show the wyvern and the request in a few sentences; no fight starts unless the player starts it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
+  }
+}

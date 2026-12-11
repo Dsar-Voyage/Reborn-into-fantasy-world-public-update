@@ -1,0 +1,49 @@
+{
+  "Door Mimic": {
+    "id": "Door Mimic",
+    "components": {
+      "Trait": {
+        "name": "Door Mimic",
+        "description": "🚪 Door Mimic (Mimic, door path): you can stand as a tall oak door with iron hinges, and everyone trusts a door. +2 agility, +1 luck, +30 stamina, +10 stealth; learn Wrong Door. At level 30 it becomes Grand Gate Mimic.",
+        "traitNarrativeEffects": "Knocking becomes a delicate social question. Portrait: a free-standing oak door with iron hinges, an eye in the keyhole and a tongue for a handle.",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "luck",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Stolen Apple Fib",
+          "Wrong Door"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1430
+      }
+    }
+  }
+}

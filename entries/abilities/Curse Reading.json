@@ -1,0 +1,24 @@
+{
+  "Curse Reading": {
+    "id": "Curse Reading",
+    "components": {
+      "Ability": {
+        "name": "Curse Reading",
+        "description": "Hold a cursed person or object and read the curse like a letter: who cast it, roughly when, what it does, what feeds it and how it can be broken. One curse at a time, and it takes a few minutes of quiet and some mana. Old or layered curses may need an hour. You learn how to break it but not always how to do it safely, and reading a powerful curse leaves a bitter taste for a day. Shopkeepers at the Night Bazaar hate you, since cursed stock suddenly cannot be sold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 672
+      }
+    }
+  }
+}

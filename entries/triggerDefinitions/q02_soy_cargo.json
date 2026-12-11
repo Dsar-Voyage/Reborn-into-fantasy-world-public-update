@@ -1,0 +1,49 @@
+{
+  "q02_soy_cargo": {
+    "id": "q02_soy_cargo",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_soy_cargo",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wreck of the Persistent Gull"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Captain's Cabin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Signed For, Three Hundred Jars",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Captain's Cabin of the Persistent Gull and talking with the ghost captain, reading his log or asking why he writes 'Make port tomorrow', rather than only fighting him?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Signed For, Three Hundred Jars"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: before any Form of Contest is filled in, the ghost captain sets down his quill, turns his log so the party can read sixty years of 'Make port tomorrow', and asks, with great formality, whether they would act as his agents ashore. The cargo has never been signed for. He offers what is in his strongbox for a consignee, and writes the request in triplicate. The party may decline; he will fill in the Form of Contest instead."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
+  }
+}

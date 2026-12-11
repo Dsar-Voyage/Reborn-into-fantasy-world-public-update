@@ -1,0 +1,62 @@
+{
+  "Scroll Scribe": {
+    "id": "Scroll Scribe",
+    "components": {
+      "Trait": {
+        "name": "Scroll Scribe",
+        "description": "📜 A copyist who writes spells into scrolls that anyone can read aloud once, which makes you the party's bank of emergency magic and its slowest member at camp. You gain +10 scribing, +5 spellcasting, +5 arcane_lore, +2 intelligence and +20 mana, learn Spell Scroll Inking and Neat Hand Copying, and start with a Quill and Ledger and a Mage Robe. One smudge and the fireball becomes a firefly.",
+        "traitNarrativeEffects": "A scroll scribe works in the evenings so the party can be powerful in the mornings, and the narration should make the scrolls real items: written, carried, read and gone. Scribes are welcome at the Royal Academy of Magic, at every Guild counter that needs forms and at every temple that needs copies. They are poor fighters and know it, so a scribe in combat reads a scroll, ducks and starts the next. Rain, fire, a torn satchel and running out of ink are honest counters. Misreading a hurried scroll is a comedy beat and never a lethal one. The trait grows from simple scrolls to sealed spells that outlast their writer. Portrait: a plain mage robe with ink-blotted cuffs, a quill behind one ear, a satchel of rolled scrolls tied with coloured ribbon, a ledger under one arm.",
+        "skills": [
+          {
+            "skill": "scribing",
+            "modifier": 10
+          },
+          {
+            "skill": "spellcasting",
+            "modifier": 5
+          },
+          {
+            "skill": "arcane_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Spell Scroll Inking",
+          "Neat Hand Copying"
+        ],
+        "startingItems": [
+          {
+            "item": "Quill and Ledger",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1412
+      }
+    }
+  }
+}

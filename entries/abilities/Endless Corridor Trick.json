@@ -1,0 +1,24 @@
+{
+  "Endless Corridor Trick": {
+    "id": "Endless Corridor Trick",
+    "components": {
+      "Ability": {
+        "name": "Endless Corridor Trick",
+        "description": "Stretch an enclosed corridor, alley or street so that it goes on and on: pursuers walk and walk and never reach the end, while you leave by a side door. The watch of Aurelis has lost a whole patrol this way for an hour. Lasts a scene and costs mana to set. It deals no space damage. The walls must enclose the way, open fields cannot be stretched, and a pursuer who stops, turns round and walks back gets out at once. Cats see through it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 590
+      }
+    }
+  }
+}

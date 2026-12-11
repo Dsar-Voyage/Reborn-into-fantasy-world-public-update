@@ -1,0 +1,54 @@
+{
+  "The Steaming Dead Lakes": {
+    "id": "The Steaming Dead Lakes",
+    "components": {
+      "Location": {
+        "name": "The Steaming Dead Lakes",
+        "basicInfo": "The Steaming Dead Lakes are a chain of five dead lakes in a long hollow of the south-eastern Abyssal Highlands, clear, still and lifeless, that steam every morning and taste of copper after the mana storms. Nobody governs them; the Guild classifies them as 'Dead (Steaming)' and the Army as 'Lakes (Dead)', and the two have corresponded about it for forty years. The Abyss lies about 19 km north, under a day on foot; the forest road from Duskhollow passes a few kilometres to the south, with Glowmoss Canopy Inn 95 km west-north-west in the Night Forests; Haze Market is 47 km west-south-west and The Horned Maze 54 km north-north-west. The lakes sit in bowls of grey and violet stone, ringed by shores of pitted pebbles and reed marshes, with the column of haze from the Abyss standing over them to the north.\n\nThe water is perfectly clear for twenty metres and then green-black; it is fresh enough to drink at the surface, acid at the bottom, and contains no fish, no weed and no frogs, and never has in living memory. At dawn steam rises off it in white sheets and hangs for an hour. After mana storms copper hail lies on the shores and dread wraiths walk the marshes, B rank and A in the worst storms, their lights moving in the reeds. Griffin pairs (B) drink here, carefully, and leave.\n\nThe Boneskiff Jetty on the southern shore is the only crossing point, where skiffs of whitened bone are poled across the lakes by a silent undead ferryman for 3 Gold a crossing; the alternative is three days round the shore through the wraith marshes. Collectors come for copper hail, which sells by the bag to alchemists at 5 Gold, and for the lakes' glass-clear water, which Academy buyers pay 2 Gold a bottle for as a reference. Parties pass through on the way from the forest to the Abyss and are told not to trail their hands. Play here is crossings, wraith hunts after storms, hail collecting, escort work for scholars and, lately, finding out what has started living in the water.\n\nThe running gag is the ferryman's slate. He never speaks. He writes the fare on a slate, then the rules ('No talking. No trailing hands. No fishing; there are no fish.'), then, on longer crossings, a series of increasingly detailed opinions on the passengers' boots. This month a new line has appeared under the rules, in chalk: 'There is now one fish.'",
+        "hiddenInfo": "Happening now: something has started living in the water of the middle lake. Fish have appeared, small and silver, the first in four centuries; weed is growing on the jetty's piles; and a party crossing last week saw a vast clear shape move under the skiff, the size of a barn. An Army survey team from Haze Market has classed it an Abyss anomaly and posted a 500 Gold contract to destroy it; a Guild scholar has posted a 400 Gold contract to keep it alive for study, and the two hang side by side on Haze Market's board.\n\nThe structural secrets: the shape is a slime, an enormous clear acid slime that woke at the bottom of the middle lake a year ago with a mind and no memory, an awakened monster, and has been eating the acid ever since, which is why the lake is coming alive. It is shy, communicates by blowing patterns of bubbles, and the ferryman has been rowing out at night teaching it to read his slate. And the dread wraiths of the marshes are the Restless Dead of a town of lake-fishers killed four centuries ago by the first mana storm off the Abyss, the storm that killed the lakes. The ferryman was one of them, the only one who kept his mind. He believes that if the lakes live again, the fishers may rest.\n\nIn play: take the Army contract or the Guild's, or find a third answer before the survey team returns with a mage; help the ferryman teach the slime enough words to speak for itself; or walk the wraith marsh after a storm and hear what the fishers are still trying to catch.",
+        "x": 20,
+        "y": -10,
+        "radius": 5,
+        "region": "Abyssal Highlands",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 40,
+          "max": 70
+        },
+        "visualTags": [
+          "chain of dead lakes steaming at dawn",
+          "skiffs made of bone at a jetty",
+          "violet pebble shore pitted by hail",
+          "wraith lights moving in reeds"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17b018cd-2333-49f8-89b1-1b2ca4d1fd55.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Copper Hail Shore": true,
+          "Steam Lake": true,
+          "Boneskiff Jetty": true,
+          "Wraith Marsh": true
+        }
+      },
+      "Order": {
+        "order": 167
+      }
+    }
+  }
+}

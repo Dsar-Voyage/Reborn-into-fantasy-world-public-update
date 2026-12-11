@@ -1,0 +1,24 @@
+{
+  "Laundry Day Whirl": {
+    "id": "Laundry Day Whirl",
+    "components": {
+      "Ability": {
+        "name": "Laundry Day Whirl",
+        "description": "Toss the party's laundry into the air and a floating whirl of soapy water spins it clean, rinses it and wrings it out in a minute while everyone watches politely. Removes grime, blood and the smell of a dungeon, and clears a filthy or stinking status that makes innkeepers refuse a room. Saves the 1 Gold the laundress at Three Bells Crossroads charges. Costs a little mana. Delicate silks and enchanted cloaks prefer the old way; a careless whirl does a little water damage to lace and shrinks wool.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 502
+      }
+    }
+  }
+}

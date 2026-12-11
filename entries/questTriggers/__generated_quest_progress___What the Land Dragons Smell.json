@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/What the Land Dragons Smell": {
+    "id": "__generated_quest_progress__/What the Land Dragons Smell",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/What the Land Dragons Smell",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Syndicate's dig in the land dragons' bone field has ended, the dead are reburied or left in peace, a caravan has passed the ridge on the western route, and the caravan master has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "What the Land Dragons Smell"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 223
+      }
+    }
+  }
+}

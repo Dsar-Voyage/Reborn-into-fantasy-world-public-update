@@ -1,0 +1,24 @@
+{
+  "Charm Gaze": {
+    "id": "Charm Gaze",
+    "components": {
+      "Ability": {
+        "name": "Charm Gaze",
+        "description": "Meet a person's eyes and they find you very agreeable for the scene: they trust, help and forgive, and your persuasion checks gain the bonus. Pink light flickers in your pupils. Costs mana. Charm is not control: they will not harm themselves or those they love. Those of higher level, Pacifists on principle and anyone already in love shake it off, and the charmed remember afterwards.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Charm",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

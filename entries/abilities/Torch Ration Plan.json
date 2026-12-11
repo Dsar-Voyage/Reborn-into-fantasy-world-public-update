@@ -1,0 +1,24 @@
+{
+  "Torch Ration Plan": {
+    "id": "Torch Ration Plan",
+    "components": {
+      "Ability": {
+        "name": "Torch Ration Plan",
+        "description": "Before going under, count torches, rations and water by floor so the party never runs out in the dark: a torch every hour, a meal every six, a full turn back at half supplies. Grants the bonus to supply checks underground. Costs an evening of planning and about ten Gold of torches and rations. Getting lost ruins the plan, a pit fall splits the supplies, and a party member with a bottomless stomach ruins it faster.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1149
+      }
+    }
+  }
+}

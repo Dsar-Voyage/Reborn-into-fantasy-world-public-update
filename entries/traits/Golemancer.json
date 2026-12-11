@@ -1,0 +1,62 @@
+{
+  "Golemancer": {
+    "id": "Golemancer",
+    "components": {
+      "Trait": {
+        "name": "Golemancer",
+        "description": "🧱 A golem-maker who starts with a knee-high clay helper and dreams of a walking fortress. You gain +10 golem_crafting, +5 engineering, +5 mining, +2 intelligence and +20 mana, learn Clay Doll Helper and Command Word Inscription, and start with a Clay Golem Core and Leather Gloves. Your first golem follows you like a loyal, very heavy dog. Weak alone, strong with time, clay and a workshop, and a golem follows orders exactly, which is the problem.",
+        "traitNarrativeEffects": "The first golem carries buckets, sweeps floors and is curious about cats; it is slow and loyal, crumbles in heavy rain, and rebuilding it from the core takes an hour and a bucket of clay. Treat it as a companion with a personality, not a soldier. Command words do exactly what they say: \"guard the door\" means it stands in the doorway while the house burns. The Royal Academy of Magic respects the discipline, the Ironhold Clans want to sell better stone, and villagers hire the golem to dig a well and complain it dug three. Bigger golems need bigger cores, ore, time and a workshop: bucket-carrier, gatekeeper, the walking fortress in the margins. In a fight the golemancer stands behind something heavy; enemies who go around it, water and a broken command rune are the honest counters. Guards ask whether the golem has papers; it does not. Portrait: supple leather gloves stained with clay, a work apron with chisels and a stone-headed hammer, a rune-etched stone heart in a belt pouch, a small clay golem at heel.",
+        "skills": [
+          {
+            "skill": "golem_crafting",
+            "modifier": 10
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "mining",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Clay Doll Helper",
+          "Command Word Inscription"
+        ],
+        "startingItems": [
+          {
+            "item": "Clay Golem Core",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Gloves",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 449
+      }
+    }
+  }
+}

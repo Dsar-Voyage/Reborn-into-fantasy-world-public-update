@@ -1,0 +1,33 @@
+{
+  "Watchtower Bandits": {
+    "id": "Watchtower Bandits",
+    "components": {
+      "Quest": {
+        "name": "Watchtower Bandits",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild notice board, posted at the request of the Hajimari village chief",
+        "mainObjective": "Free the forest road from the bandits at the Old Watchtower",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "E-rank request: a band has taken the Old Watchtower on the forest road and is charging travellers a toll, and the Hajimari village chief wants the road free before the harvest carts roll. Two carters have already turned back, and the village cannot sell what it cannot move.",
+        "questDesignBrief": "Human opponents with reasons: deserters, debtors, or a crew working for someone in the Capital. A siege, stealth, a duel, a bluff or an honest offer of work all resolve it. Turning the band over to the Knight Order adds a bounty; letting them go earns a debt of gratitude or a grudge. Mind the watchtower's spiral stair and its broken roof.\nComplication: the band is guarding a cache in the cellar for whoever hired them, and the same cellar holds a Confederacy border marker from a war the Kingdom's maps do not show.\nPays: the chief or the Guild pays 50 Gold, and the Knight Order adds its bounty for any bandit handed over.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bandits no longer hold the Old Watchtower or tax the road, and the village chief or the Guild has paid the fee. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pqiVAR2I",
+        "status": "hidden",
+        "objectives": {
+          "pqiVAR2I": true,
+          "eIhpydkM": true,
+          "GalBsZvd": true,
+          "CKVeOi45": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

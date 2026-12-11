@@ -1,0 +1,28 @@
+{
+  "re_guild_audit": {
+    "id": "re_guild_audit",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Guild Audit",
+        "targetTurns": 3,
+        "beats": "An auditor from the Adventurer's Guild head office in Aurelis arrives unannounced at the local branch (in a village, its notice-board office) with an abacus and a grim smile. The receptionist panics: three requests on the books are marked completed and nobody remembers doing them, a cat rescue, a count of the sewer slimes and a ladder returned to the bell tower. She begs the player to prove the work was done before the auditor shuts the branch for a week. Each has a silly truth: the cat rescues itself and comes back to be rescued for treats, the slimes were counted twice because they split, and the ladder is now part of somebody's chicken coop. The scene ends when the auditor signs off, finds a real fault, or is talked into a compromise.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_guild_audit_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the Guild audit: the receptionist owes the player a favour; one request of their choice at this branch gets priority. If the branch passed, the auditor nods once and leaves; if it failed, the branch posts double rewards for a week to win back its name."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bubble Prison": {
+    "id": "Bubble Prison",
+    "components": {
+      "Ability": {
+        "name": "Bubble Prison",
+        "description": "Trap a small foe in a floating bubble of water the size of a barrel: they thrash, take water damage and cannot breathe for two turns, then the bubble bursts and drops them coughing. Goblins, kobolds and horned rabbits fit; ogres do not. Costs a solid slice of mana and both hands held out to keep the bubble round. Fails on fish, Merfolk and anything that does not breathe, a sharp weapon pops it from inside, and an ally caught in it by mistake is very wet and very cross.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 503
+      }
+    }
+  }
+}

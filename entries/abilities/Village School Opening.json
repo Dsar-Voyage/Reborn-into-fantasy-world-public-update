@@ -1,0 +1,24 @@
+{
+  "Village School Opening": {
+    "id": "Village School Opening",
+    "components": {
+      "Ability": {
+        "name": "Village School Opening",
+        "description": "Teach reading and numbers to a village's children over one season, in a barn with slates and a borrowed abacus. Grants the bonus to teaching, and the village gains a generation that can read contracts, count change and sign their own names. Costs a season and about 50 Gold in slates and chalk. The village changes forever: fewer swindles, more letters, better harvest records. Some elders object, and you must teach their grandchildren anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "teaching",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1308
+      }
+    }
+  }
+}

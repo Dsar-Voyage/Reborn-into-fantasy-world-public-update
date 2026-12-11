@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/False Lights on the Ghost Light Deck": {
+    "id": "__generated_quest_progress__/False Lights on the Ghost Light Deck",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/False Lights on the Ghost Light Deck",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The false lights over the Graveyard of Hulls have stopped, the trapped coaster crew have been brought up alive, and the Salvage Rights Office has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "False Lights on the Ghost Light Deck"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

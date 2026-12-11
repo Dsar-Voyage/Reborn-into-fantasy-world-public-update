@@ -1,0 +1,30 @@
+{
+  "cheat_inn_to_inn_travel": {
+    "id": "cheat_inn_to_inn_travel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_inn_to_inn_travel",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Inn-to-Inn Fast Travel"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ii]nn\\b|[Tt]avern|[Ww]aypoint|[Rr]oom door|[Rr]oom key|[Ii]nn-to-[Ii]nn"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Inn-to-Inn Fast Travel\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||!/\\b(door|key|step through|waypoint|inn-to-inn)\\b/i.test(AT)){skip=true}else{const c=W[0],v=((S.inns||{})[c])||[],l=check({type:'party-location'})||'',a=check({type:'party-area'})||'',q=AT.toLowerCase();let g=null;for(const x of v){if(x.l===l&&x.a===a)continue;if((x.a&&q.indexOf(x.a.toLowerCase())>=0)||q.indexOf(x.l.toLowerCase())>=0){g=x;if(x.a&&q.indexOf(x.a.toLowerCase())>=0)break;}}if(!g){skip=true}else{const ni=(storage.cheatInnNight!=null&&T<=storage.cheatInnNight+3)||/\\b(night|midnight|tonight)\\b/i.test(AT);if(!ni){effects.push({type:'story',instruction:'INN-TO-INN FAST TRAVEL: it is not night, so the room door opens on the same corridor as ever. The waypoint to '+(g.a||g.l)+' only works at night. One line.'});}else{effects.push({type:'party-location',operator:'set',value:g.l});if(g.a)effects.push({type:'party-area',operator:'set',value:g.a});effects.push({type:'story',instruction:'INN-TO-INN FAST TRAVEL: '+c+' steps through their room door and out of a room door at '+(g.a||g.l)+' in '+g.l+', a waypoint they have slept at. No journey and no travel time pass. They arrive in their nightclothes; only someone holding their sleeve came with them; no cart, no horse. The innkeeper may find them in a room they did not pay for.'});}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 450
+      }
+    }
+  }
+}

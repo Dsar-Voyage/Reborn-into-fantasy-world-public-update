@@ -1,0 +1,25 @@
+{
+  "route_demon_castle_to_port_noctara": {
+    "id": "route_demon_castle_to_port_noctara",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_demon_castle_to_port_noctara",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "let E=null;try{E=JSON.parse(triggers['route_port_noctara_to_demon_castle'].script.slice(2,-2)+triggers['route_aurelis_to_haverly'].script.slice(2,-2)+triggers['route_haverly_to_aurelis'].script.slice(2,-2)+triggers['route_haverly_to_menmura'].script.slice(2,-2)+triggers['route_menmura_to_haverly'].script.slice(2,-2)+triggers['route_menmura_to_gatehold'].script.slice(2,-2)+triggers['route_gatehold_to_menmura'].script.slice(2,-2));}catch(e){}if(!E){skip=true;}else{const T=check({type:'game-tick'})||0,S=(storage.ev&&typeof storage.ev==='object')?storage.ev:(storage.ev={n:12,h:[],f:-1,fh:-1}),L=check({type:'party-location'})||'',A=[].concat(check({type:'action-text'})||[]).join(' ').toLowerCase(),LV=Math.max(1,...Object.values(check({type:'player-level'})||{}).map(Number).filter(x=>x>0));let say=null;storage.evx={T:T,c:E.x[L]||'',LV:LV,cb:/\\b(attack|fight|strike|stab|slash|shoot|cast|block|dodge|parry|flee|charge|punch|kick|duel)/.test(A),rt:storage.routeTick===T};const fi=T>=30?Math.floor((T-30)/50):-1,ph=T>=30?(T-30)%50:99,F=fi>=0?E.f[fi%8]:null;if(F&&ph<12&&fi!==S.f){S.f=fi;if(L===F[1]){S.fh=fi;say='FESTIVAL: '+F[0]+' is on here in '+F[1]+'. '+F[2]+' Show it around the party this turn; joining in is their choice.';}else{say='FESTIVAL NEWS: '+F[3]+' ('+F[0]+', at '+F[1]+', for the next few days.) One sentence, at a natural moment.';}log('[FEST] '+F[0]+' @'+T);}else if(F&&ph<12&&L===F[1]&&S.fh!==fi){S.fh=fi;say='FESTIVAL: the party is in '+F[1]+' during '+F[0]+'. '+F[2]+' Show it this turn; joining in is their choice.';}else if(T>=6&&T>=S.n&&storage.routeTick!==T&&!/\\b(attack|fight|strike|stab|slash|shoot|cast|block|dodge|parry|flee|charge|punch|kick|duel)/.test(A)){const c=E.x[L]||'';if(c){const C=E.c.filter(k=>(k[1]===c||k[1]==='a')&&LV>=k[2]&&S.h.indexOf(k[0])<0);if(C.length){let t=0;C.forEach(k=>{t+=k[3];});let v=Math.random()*t,q=C[0];for(const k of C){v-=k[3];if(v<=0){q=k;break;}}S.h.push(q[0]);if(S.h.length>40)S.h.shift();S.n=T+8+Math.floor(Math.random()*5);say='RANDOM EVENT (offer it, never force it): '+q[4]+' Bring it in at a natural moment this turn, in one or two sentences; the party may take it up or ignore it.';log('[EV] '+q[0]+' @'+T);}}}if(say){effects.push({type:'story',instruction:say});}else{skip=true;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 653
+      }
+    }
+  }
+}

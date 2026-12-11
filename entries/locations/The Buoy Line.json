@@ -1,0 +1,54 @@
+{
+  "The Buoy Line": {
+    "id": "The Buoy Line",
+    "components": {
+      "Location": {
+        "name": "The Buoy Line",
+        "basicInfo": "The Buoy Line is a double row of buoys running south across the Western Gulf from the mouth of the Marchwater, Verdanian blue on the west and Imperial red a hundred paces to the east of it, marking fishing grounds both realms claim. It begins a few hours' sail below the river mouth and runs about forty kilometres south over the shallow sandy floor. Marchford, the last ford on the river, is a day upstream by fishing boat; the Field of the Unending Muster lies four days north on foot; the Grotto of the Sardine King is half a day's sail east-south-east; and Brineholt Convent half a day's sail south-west in the gulf's light, fickle wind.\n\nEach line was laid as a fleet's forward claim, and forty years of each side moving its buoys a few paces further every spring has carried the two lines past each other: Verdania's blue now stands a hundred paces west of the Confederacy's red, each fleet fishes beside its own buoys on what the other calls its water, and the hundred-pace strip between them is, by the paperwork, claimed by both. The sardines prefer it. Nobody rules the line. Verdanian boats from the river villages work the west side under stag pennants, Confederacy boats from the coast cities work the east side under eagle pennants, and both shout across the gap with great formality: 'Good morning, trespassers', 'Good morning, thieves', and on feast days a song.\n\nThe line is famous for the dawn run, when the sardine shoals boil to the surface and cross it without paperwork, and both fleets net them at once with elbows. A basket of fresh sardines sells to the river traders for 1 Gold, a barrel salted for 8, and a boat with a crew of three can be hired for a day's fishing or a day's looking for something for 5 Gold. Sea slimes and giant crabs (F to E) ride the buoys, kraken spawn (D) come up the deeper channel in autumn, and a sea serpent (C) passes in serpent season, when both fleets go home and the line is left to the gulls.\n\nIn the gap stands one unpainted buoy, older than either line, on which a sea slime the size of a bathtub basks in the sun. Both fleets leave it offerings, a fish or a heel of bread, and it has never been known to choose a side. You meet river fishermen in blue caps, coast fishermen in red ones, net-menders on the boats, a Knight Order officer and a legion marine officer watching each other through spyglasses, and the odd Guild party hired to clear slimes off the chains. The running gag is the shouting: the fleets have been insulting each other across a hundred paces of water for forty years, and know each other's children's names.",
+        "hiddenInfo": "Happening now: someone has been moving the buoys at night, a few paces at a time, and over the summer the strip between the lines has wandered east and west by half a kilometre. This week it moved twenty paces west in one night, and the Verdanian fleet has armed its boats with boathooks and slingshots for the dawn. The Confederacy fleet has done the same. A Knight Order officer and a legion marine officer are both out to observe, so for the first time in forty years the fleets must fight for real, because someone important is watching.\n\nStructural: the fleets do not truly hate each other. They meet in the gap at night, trade catch and split the profit, and the daytime quarrel is partly for the patrols' benefit. The sea slime on the neutral buoy is moving them: in forty years it has learned that buoys mean food, and slowly nudges the chains toward whichever fleet left the better offering that day, so the border of two realms is drawn by snacks. Last week a Verdanian net-mender left it a whole cheese. A Confederacy survey ship sank in the deep channel near the line's south end last winter with soundings of every Verdanian harbour aboard, and a lost hook from its boat is now in the crown of the Sardine King.\n\nIn play: find the culprit before dawn and explain it to two officers who need someone to blame; stop the fight without exposing the night trade; or bribe the slime with something so good it moves the line to wherever you choose.",
+        "x": 5,
+        "y": 14,
+        "radius": 5,
+        "region": "Western Gulf",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 25
+        },
+        "visualTags": [
+          "two rows of blue and red buoys on calm water",
+          "fishing boats with stag and eagle pennants",
+          "slime basking on an unpainted buoy",
+          "silver sardine shoals boiling at dawn"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbcfc17a-b1ab-4d31-bba0-1493ae356d6d.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Blue Buoys": true,
+          "Red Buoys": true,
+          "The Neutral Buoy": true,
+          "Sardine Shoals": true
+        }
+      },
+      "Order": {
+        "order": 79
+      }
+    }
+  }
+}

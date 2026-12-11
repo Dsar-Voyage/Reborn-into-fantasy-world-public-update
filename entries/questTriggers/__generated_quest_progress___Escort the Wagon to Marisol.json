@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Escort the Wagon to Marisol": {
+    "id": "__generated_quest_progress__/Escort the Wagon to Marisol",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Escort the Wagon to Marisol",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The wagon and its cargo have arrived in Port Town Marisol and the merchant has paid the escort fee. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Escort the Wagon to Marisol"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

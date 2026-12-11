@@ -1,0 +1,49 @@
+{
+  "q03_ant_young_queen": {
+    "id": "q03_ant_young_queen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_ant_young_queen",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ant Queen's Granary"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Collapsed Furrow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Take the Young Queen Alive",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Collapsed Furrow talking with the Guild clerk or other parties, or asking about escort work or the new ant queen?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Take the Young Queen Alive"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): a young Academy student in a mud-spattered robe, carrying a hatbox with air holes big enough for a pony's head, is arguing politely with the Guild clerk at the Collapsed Furrow about her research permit. Seeing the party she brightens: she needs an escort to the Queen's Chamber, because she wants the new queen alive, and she pays 45 Gold for a live queen and 15 if it goes wrong. On his bucket the farmer goes pale. The player may refuse; she will look for another party, or go down alone."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
+  }
+}

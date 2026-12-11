@@ -1,0 +1,33 @@
+{
+  "Hessa: Hold My Sash, Do Not Pull": {
+    "id": "Hessa: Hold My Sash, Do Not Pull",
+    "components": {
+      "Quest": {
+        "name": "Hessa: Hold My Sash, Do Not Pull",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Hessa Longstride, champion of the Wrestling Grounds, between bouts",
+        "mainObjective": "Second Hessa in a grazing-dispute bout and help the two clans accept the boundary",
+        "questLocation": "Thousand Tents",
+        "questStatement": "Two clans without a champion are quarrelling over the same grazing by the Ford Pools, and they have asked Hessa to settle it in the ring for a meal at her fire. She needs a second to hold her sash, keep the crowd back and walk the boundary afterwards with both elders. She would also like someone to stop the Visitor in the borrowed felt jacket from rehearsing a rescue speech at her.",
+        "questDesignBrief": "The first bond quest. The player learns that Hessa wants to be judged by how she wrestles and by nothing else: fair, patient, impossible to move. The bout settles the claim, but the elders still have to agree where the line runs, and a clever second can find a split both clans can live with. The Visitor means well; the player can redirect them, introduce them to the ring the way Hessa would, or let her pin them gently and completely.\nComplication: one clan has quietly hired a ringer from the Horse Fair; Hessa knows, and wrestles anyway.\nPays: trust. A seat at her fire, a share of the meal and her sash to hold at her next bout, an honour on the steppe (a story token); no Gold changes hands.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The grazing dispute has been settled at the Wrestling Grounds and both clans have accepted the boundary, with the party as Hessa's second. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "sash",
+        "status": "hidden",
+        "objectives": {
+          "sash": true,
+          "visitor": true,
+          "kF7W4hTX": true,
+          "03vlr0k6": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 442
+      }
+    }
+  }
+}

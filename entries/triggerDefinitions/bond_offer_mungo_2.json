@@ -1,0 +1,45 @@
+{
+  "bond_offer_mungo_2": {
+    "id": "bond_offer_mungo_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_mungo_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Mungo Underbridge",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Mungo: The Book That Is Very Overdue",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Mungo: A Harvest Poem for Three Bells"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mungo: The Book That Is Very Overdue"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Mungo Underbridge trusts the party enough to ask them to read the slip in his overdue book. Next time Mungo shares a scene with them, Mungo raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 531
+      }
+    }
+  }
+}

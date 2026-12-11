@@ -1,0 +1,49 @@
+{
+  "q08_salamander_seconds": {
+    "id": "q08_salamander_seconds",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_salamander_seconds",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Salamander Kings' Court"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lava Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Seconds for the Demon Lord",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Lava Gate of the Salamander Kings' Court, camping outside or preparing to enter, or asking about the king's duel challenge?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seconds for the Demon Lord"
+          },
+          {
+            "type": "story",
+            "instruction": "SALAMANDER COURT OFFER (once): beside the Guild's warning plaque at the Lava Gate sits a soot-blackened Army courier with a sealed scroll, who has waited a week without an invitation while the salamander guards stand to attention. He asks the party, as quietly as a man can in that heat, to carry the War Council's reply to the king as the office's seconds, for 2,000 Gold paid deniably and 1,000 more for peace. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 339
+      }
+    }
+  }
+}

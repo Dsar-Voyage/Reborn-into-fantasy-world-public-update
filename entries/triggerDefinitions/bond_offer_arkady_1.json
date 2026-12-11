@@ -1,0 +1,40 @@
+{
+  "bond_offer_arkady_1": {
+    "id": "bond_offer_arkady_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_arkady_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Arkady Sorokin",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Arkady: Claim Forms in the Ash",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Arkady: Claim Forms in the Ash"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Arkady Sorokin trusts the party enough to ask for help gathering his storm-scattered claim forms. Next time Arkady shares a scene with them, Arkady raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 521
+      }
+    }
+  }
+}

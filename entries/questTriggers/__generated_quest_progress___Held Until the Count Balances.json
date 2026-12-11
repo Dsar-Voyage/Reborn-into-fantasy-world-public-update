@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Held Until the Count Balances": {
+    "id": "__generated_quest_progress__/Held Until the Count Balances",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Held Until the Count Balances",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Both held parties have left the Counted Cellars, and no other party or person has been left trapped by the count in their place. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Held Until the Count Balances"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 58
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Rabbit-Horn Spear": {
+    "id": "Rabbit-Horn Spear",
+    "components": {
+      "ItemDefinition": {
+        "name": "Rabbit-Horn Spear",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A short spear tipped with a horned rabbit's horn, the first weapon of many village children turned adventurers. It deals piercing damage. Light, cheap and nostalgic; veterans smile when they see one. The horn snaps on armour. About 20 Gold. [ Hajimari Village | Crude | One or two hands ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 341
+      }
+    }
+  }
+}

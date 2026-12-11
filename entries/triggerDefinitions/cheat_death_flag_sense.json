@@ -1,0 +1,30 @@
+{
+  "cheat_death_flag_sense": {
+    "id": "cheat_death_flag_sense",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_death_flag_sense",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Death Flag Sense"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Death Flag Sense\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.dfs=S.dfs||{},p=o[c]=o[c]||{},k=(check({type:'party-location'})||'')+'>'+(check({type:'party-area'})||''),s=String(check({type:'story'})||'');if(p.k===k||T<(p.t==null?-99:p.t)+12||!/\\b(ambush|trap|tripwire|pressure plate|assassin|poison|venom|boss|dragon|wyvern|lich|demon general|cave-in|collapse|cliff edge|crumbling|lethal|deadly|killing intent|murder|too quiet|blade at)\\w*/i.test(s)){skip=true}else{p.k=k;p.t=T;effects.push({type:'story',instruction:'DEATH FLAG SENSE: a cold prickle tells '+c+' that something here is about to go lethally wrong. It says nothing about what or how to avoid it. One line, then continue the scene; this is the only warning for this scene.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 488
+      }
+    }
+  }
+}

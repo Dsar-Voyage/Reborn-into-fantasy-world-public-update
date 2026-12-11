@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Walk the Warden's Round": {
+    "id": "__generated_quest_progress__/Walk the Warden's Round",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Walk the Warden's Round",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has walked the warden's round until the moon-finch chicks fledged, the nest was never moved, the grove warden is walking its round again, and the Court has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Walk the Warden's Round"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 204
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "The Swan Boat Incident, Rescheduled": {
+    "id": "The Swan Boat Incident, Rescheduled",
+    "components": {
+      "Quest": {
+        "name": "The Swan Boat Incident, Rescheduled",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the book the player remembers",
+        "mainObjective": "Get through the book's summer chapter at Kestrel Lake without capsizing anyone, or rewrite how it ends",
+        "questLocation": "Kestrel Lake",
+        "questStatement": "No posting: the plot. In the book the player remembers, the villainess rams the heroine's swan boat off Heron Islet at sunset, the fiancé dives in, the lake warden writes it up, and the villainess is sent to Lakeshore Convent across the lake by nightfall. The booking is already in the hire book, in her hand.",
+        "questDesignBrief": "A villainess day on the water. Approaches: befriend the heroine before sunset; break the booking with the swan's help; give the fiancé a reason to be elsewhere; reach the islet first; or let it happen and make the convent the better ending, since the Abbess is kinder than the book. The book pushes back with small coincidences (a loose oar, a gust, a misdelivered note) and the swan undoes them. The heart is the heroine, a commoner companion who never asked to be in a book either.\nComplication: the water off Heron Islet has been churned brown at dawn and something large moves past the swimming raft, so at sunset someone really does go in, and it is not the heroine.\nPays: the player's standing on the Villa Shore, the heroine's friendship or the fiancé's respect, and, if the convent happens anyway, a summer of the Kingdom's best honey and a room with a view.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Sunset on the day of the swan boat booking has passed at Kestrel Lake, and the player's version of the summer chapter has ended, with or without the convent. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "booking",
+        "status": "hidden",
+        "objectives": {
+          "booking": true,
+          "heroine": true,
+          "promenade": true,
+          "sunset": true,
+          "0sXKVHsb": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 401
+      }
+    }
+  }
+}

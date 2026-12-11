@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Signpost Appeal": {
+    "id": "__generated_quest_progress__/The Signpost Appeal",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Signpost Appeal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's own clerical-error appeal has been stamped Granted by the golem and the signpost assignment is corrected, or the player has knowingly chosen to keep it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Signpost Appeal"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 419
+      }
+    }
+  }
+}

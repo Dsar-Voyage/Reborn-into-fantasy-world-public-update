@@ -1,0 +1,33 @@
+{
+  "Mungo: The Book That Is Very Overdue": {
+    "id": "Mungo: The Book That Is Very Overdue",
+    "components": {
+      "Quest": {
+        "name": "Mungo: The Book That Is Very Overdue",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Mungo, who has hidden from three overdue notices",
+        "mainObjective": "Find a lawful way for Mungo to settle his overdue book without reviving his old bounty",
+        "questLocation": "The Soft Paw and Feather",
+        "questStatement": "In the staff room of the Soft Paw and Feather sits a library book, very overdue, with a Guild slip folded inside it. Three notices have come and Mungo has hidden from all of them. He asks the player, after a very long pause, to read the slip and tell him whether returning the book would make him a monster in law again.",
+        "questDesignBrief": "The thing he does not talk about. Eleven autumns ago he was a young ogre under a stream bridge with a subjugation posted on him, until a Visitor sat on the parapet and read him poems; he copied them, the Guild cancelled the bounty, and he chose his name from page forty and the place he lived. The slip says the bounty is lifted 'while the loan is in force', and he is terrified that returning the book revives it. The player can read the slip closely and ask a Guild clerk, the library whose stamp is in the cover, a Church notary or the Visitors' Lodge for the lawful answer: a renewal, a new slip, a ruling, or the book bought outright.\nComplication: Osric Barlowe of the watch would have to enforce any revived bounty, and Osric weeps at Mungo's poems.\nPays: trust; Mungo reads the player a poem he has never read aloud, and pays any fine himself from his slice of every cake (story only).",
+        "completionCondition": {
+          "type": "story",
+          "query": "Mungo's book has been renewed, returned or bought lawfully and his bounty confirmed lifted for good, with the party's help. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "slip",
+        "status": "hidden",
+        "objectives": {
+          "slip": true,
+          "tell": true,
+          "G6AaC0rE": true,
+          "ITYd6ik4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 458
+      }
+    }
+  }
+}

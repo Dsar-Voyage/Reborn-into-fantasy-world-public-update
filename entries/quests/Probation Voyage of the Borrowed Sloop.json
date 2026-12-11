@@ -1,0 +1,34 @@
+{
+  "Probation Voyage of the Borrowed Sloop": {
+    "id": "Probation Voyage of the Borrowed Sloop",
+    "components": {
+      "Quest": {
+        "name": "Probation Voyage of the Borrowed Sloop",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Elected Admiral of the Saltwind Captains' Union",
+        "mainObjective": "Sail the Union's probation sloop on one lawful toll voyage and bring back a receipt in triplicate to earn the party's Union cards",
+        "questLocation": "Port Tallyhook",
+        "questStatement": "Probation, in writing: a new crew earns Union cards by sailing the probation sloop out of Port Tallyhook, stopping one merchant ship under the charter, taking a fair tenth with no ship sunk and no sailor harmed, and returning with all three copies of the receipt. With ships being sunk under the Union's pennant this month, every pirate on the quay is watching what a new crew does at sea.",
+        "questDesignBrief": "A pirate comedy with real stakes. Approaches: pick the right merchant (the retired captains will advise for a cup of punch, mostly wrongly); board politely; value the cargo fairly at the Plunder Tariff Office's rates; and get the merchant captain to sign. Some pay before they are asked; some fight and are fined double and lectured. The heart is the sloop's old sailing master, who has sailed probation with forty crews and wants to see one more do it right.\nComplication: on the way home the party finds a boat of sailors set adrift by the sinkers, who say the ship that sank them flew the blue pennant and had no number on its bow, and when the party tows them in, the quay wants to know why a new crew found them.\nPays: Union cards at 5 Gold a year each, 2 Gold a day and a share of the tenth at Union rates, and the Admiral's attention.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has returned to Port Tallyhook from the probation voyage and the Grievance Hall has granted or refused their Union cards. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "RUGHLkW4",
+        "status": "hidden",
+        "objectives": {
+          "sloop": true,
+          "receipt": true,
+          "cards": true,
+          "RUGHLkW4": true,
+          "az-NQHjj": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 404
+      }
+    }
+  }
+}

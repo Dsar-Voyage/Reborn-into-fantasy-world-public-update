@@ -1,0 +1,45 @@
+{
+  "q03_warrens_hatching": {
+    "id": "q03_warrens_hatching",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_warrens_hatching",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Eggs, Accounts, Miscellaneous"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Sulphur Warrens"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hatching Day in the Den",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hatching Day in the Den"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): a runner in Association colours meets the party at the Sulphur Mouth with a sealed letter of great dignity: having read the records, the Association withdraws its contract and asks the party to see the clutch safely hatched, for 150 Gold and a season of free baths. The vent at the cliff foot coughs a long plume of steam as the runner speaks, warmer than it has been all season. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
+      }
+    }
+  }
+}

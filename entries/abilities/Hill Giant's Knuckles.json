@@ -1,0 +1,24 @@
+{
+  "Hill Giant's Knuckles": {
+    "id": "Hill Giant's Knuckles",
+    "components": {
+      "Ability": {
+        "name": "Hill Giant's Knuckles",
+        "description": "Slam your palm on the floor and a fist of rock bursts upward under a foe, punching them into the air: earth and bludgeoning damage, and a goblin sent over a fence. One punch per casting, from the ground straight up. Costs a good slice of mana. On wooden floors the fist comes out of whatever stone is under the boards, weakly; on a ship it does nothing at all. A foe who sees the floor crack can step aside, and flyers are out of reach.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 529
+      }
+    }
+  }
+}

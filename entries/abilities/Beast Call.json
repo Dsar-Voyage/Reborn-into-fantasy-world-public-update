@@ -1,0 +1,24 @@
+{
+  "Beast Call": {
+    "id": "Beast Call",
+    "components": {
+      "Ability": {
+        "name": "Beast Call",
+        "description": "Call the animals of the area to your side for a few turns: birds to distract, wolves to harry, a bear to hold a door. A long note and rustling from every direction. Costs mana and the local wildlife's existence; a city has pigeons and rats. The animals are not tamed, only asked, and they leave if the fight turns bad.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Nature Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 156
+      }
+    }
+  }
+}

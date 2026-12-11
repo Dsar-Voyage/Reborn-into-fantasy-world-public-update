@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Who Stamped the Forged Permits": {
+    "id": "__generated_quest_progress__/Who Stamped the Forged Permits",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Who Stamped the Forged Permits",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The commandant has been told who forged the permits, or told something the commandant accepts, and the permit office is open again. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Who Stamped the Forged Permits"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 268
+      }
+    }
+  }
+}

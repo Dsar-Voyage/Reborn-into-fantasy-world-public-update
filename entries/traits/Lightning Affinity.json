@@ -1,0 +1,44 @@
+{
+  "Lightning Affinity": {
+    "id": "Lightning Affinity",
+    "components": {
+      "Trait": {
+        "name": "Lightning Affinity",
+        "description": "⚡ Mana leaps from your fingers as thunder: fast, bright, impossible to dodge, impossible to hold. You gain +10 lightning_magic, +10 mana, resistance to lightning and the spells Thunderbolt and Lightning Step; you are vulnerable to earth. Lightning is the loudest magic there is and the hardest on your own body; grounded, armoured foes shrug it and earth magic drains it away.",
+        "traitNarrativeEffects": "Lightning casters are twitchy, quick and hard on furniture. Their bolts strike first and strike true and leave the caster hot and shaking; a long fight burns them out. Earth, grounding and thick stone eat their spells, and anything wearing nothing metal takes less than it should. They are brilliant against armoured knights and water mages. Dungeons with iron doors are a gift; thunderstorms are a party. Children follow them for the sparks.",
+        "skills": [
+          {
+            "skill": "lightning_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Thunderbolt",
+          "Lightning Step"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "earth"
+        ],
+        "resistances": [
+          "lightning"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tazza: Three Grievances Before Lunch": {
+    "id": "__generated_quest_progress__/Tazza: Three Grievances Before Lunch",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tazza: Three Grievances Before Lunch",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Three small grievances, and the fourth against the party, have been heard and settled under the charter in the Grievance Hall, and the Admiral has eaten lunch. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tazza: Three Grievances Before Lunch"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 439
+      }
+    }
+  }
+}

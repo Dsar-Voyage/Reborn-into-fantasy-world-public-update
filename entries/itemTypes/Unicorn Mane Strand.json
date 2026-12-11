@@ -1,0 +1,30 @@
+{
+  "Unicorn Mane Strand": {
+    "id": "Unicorn Mane Strand",
+    "components": {
+      "ItemDefinition": {
+        "name": "Unicorn Mane Strand",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A single strand of silver unicorn mane, given freely and worn braided at the wrist, which turns aside poison for a year before it fades. It cannot be bought, sold or taken: a forger's fake costs 5 Gold and does nothing, and a cut strand is a crime in the Deep Wood. [ Freely given | Rare | Any wrist ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "value": 2
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 5
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 438
+      }
+    }
+  }
+}

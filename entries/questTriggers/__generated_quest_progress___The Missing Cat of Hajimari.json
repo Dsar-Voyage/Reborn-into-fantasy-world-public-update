@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Missing Cat of Hajimari": {
+    "id": "__generated_quest_progress__/The Missing Cat of Hajimari",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Missing Cat of Hajimari",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The missing cat is back with its household, or the household knows where it is and why, and they are content with the outcome. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Missing Cat of Hajimari"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

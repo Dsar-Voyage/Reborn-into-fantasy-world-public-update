@@ -1,0 +1,49 @@
+{
+  "q04_undersewers_casket": {
+    "id": "q04_undersewers_casket",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_undersewers_casket",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis Undersewers"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Outflow Grate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Small Box, No Questions",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Undersewers outflow grate, signing in, preparing to go down or asking the Guild clerk about work, rather than just passing along the bank?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Small Box, No Questions"
+          },
+          {
+            "type": "story",
+            "instruction": "AURELIS UNDERSEWERS (once): the Guild clerk at the grate stamps the party's cards, sells them nose-pegs at a copper each and taps two notices on the lost-property board with a pencil: two requests, two seals, one 'small box, no questions'. Double sanitation rate, and the last two parties came back early. A noble's steward is waiting on the bank pretending to look at the reeds. The party may decline and do ordinary rat work."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 167
+      }
+    }
+  }
+}

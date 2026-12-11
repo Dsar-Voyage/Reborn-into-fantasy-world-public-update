@@ -1,0 +1,24 @@
+{
+  "Ore Vein Spotting": {
+    "id": "Ore Vein Spotting",
+    "components": {
+      "Ability": {
+        "name": "Ore Vein Spotting",
+        "description": "Run a thumb along a rock face and tell the streaks apart: rusty red iron, green-stained copper, the grey shine of silver, and the bright yellow fool's gold that has ruined a thousand Visitor fortunes. Grants the bonus to finding ore in any wall. Costs a few minutes and a chipped fingernail. Saves a week of digging the wrong wall, but it only reads what is near the surface, and an illusion or a mimic wall fools you like anyone else.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mining",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1052
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Let Go: Back Pay at the Teahouse": {
+    "id": "Let Go: Back Pay at the Teahouse",
+    "components": {
+      "Quest": {
+        "name": "Let Go: Back Pay at the Teahouse",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Party That Let You Go, who came to hire a replacement",
+        "mainObjective": "Find the enchanter the party dismissed and win them their unpaid shares at Guild arbitration",
+        "questLocation": "Switchback Pass Teahouse",
+        "questStatement": "The enchanter the Party That Let You Go dismissed now runs a small tea stall at Switchback Pass Teahouse, and the party's run of bad luck is no coincidence: every piece of their gear was held together by enchantments that have been fading for a year. The enchanter was never paid their last two shares.",
+        "questDesignBrief": "A quiet revenge story where the revenge is paperwork and a cup of tea. The enchanter is calm, unhurried and does not want revenge, only their due and an apology. Getting them to arbitration means convincing them it is worth it, collecting the old Guild contract, and persuading a Guild arbiter who likes the Party That Let You Go. The company will plead, threaten and finally beg for the enchanter back. A full apology, back pay and a choice for the enchanter is the best ending.\nComplication: the company's leader truly believes support work is not real work, and says so in front of the arbiter.\nPays: the arbiter awards the enchanter 900 Gold in back shares and the party a finder's fee of 400 Gold; the enchanter's tea is free for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The enchanter dismissed by the Party That Let You Go has been found at Switchback Pass Teahouse and their unpaid shares have been decided at Guild arbitration or settled to the enchanter's satisfaction. A plan or a conversation does not count."
+        },
+        "activeObjectiveId": "w4EYse5-",
+        "status": "hidden",
+        "objectives": {
+          "persuade": true,
+          "arbitration": true,
+          "w4EYse5-": true,
+          "fWOthk0R": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 374
+      }
+    }
+  }
+}

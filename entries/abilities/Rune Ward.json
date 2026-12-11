@@ -1,0 +1,29 @@
+{
+  "Rune Ward": {
+    "id": "Rune Ward",
+    "components": {
+      "Ability": {
+        "name": "Rune Ward",
+        "description": "Carve a glowing rune on a door, floor or wall that holds a barrier or triggers a burst of your affinity when crossed. The rune glows for a moment, then dims to a faint tracing. Costs mana and a full turn with the Rune Chisel; the ward lasts until triggered or the day ends. A rune can be read and disarmed by Arcane Insight or Trap Sense, and it does not move.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Enchanter",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "amount": 10
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Six-Strike Coordination": {
+    "id": "Six-Strike Coordination",
+    "components": {
+      "Ability": {
+        "name": "Six-Strike Coordination",
+        "description": "Coordinate up to six allies so their attacks land in the same breath, overwhelming one strong foe such as a troll or a dungeon boss. Grants the bonus to leadership and to every coordinated attack for one fight, and the damage of each ally's attack, slashing, fire or otherwise, lands at once. Costs a turn spent calling the timing, and it needs a shared plan before the fight. A foe that splits the party or silences you breaks the rhythm.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1247
+      }
+    }
+  }
+}

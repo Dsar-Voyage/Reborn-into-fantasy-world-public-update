@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Writ in the Oldest Bead": {
+    "id": "__generated_quest_progress__/The Writ in the Oldest Bead",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Writ in the Oldest Bead",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned what the oldest bead holds and has either told the Army lawyer or agreed with the elders to keep it sealed, and the dispute has gone on or ended accordingly. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Writ in the Oldest Bead"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 277
+      }
+    }
+  }
+}

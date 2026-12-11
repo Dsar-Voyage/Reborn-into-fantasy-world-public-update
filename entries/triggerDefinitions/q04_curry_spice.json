@@ -1,0 +1,49 @@
+{
+  "q04_curry_spice": {
+    "id": "q04_curry_spice",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_curry_spice",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Cliffside Curry House"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Wind-Battered Terrace"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ten Days of Spice Left",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party eating at the Cliffside Curry House, sitting on its terrace or talking to the owner, rather than just passing on the cliff path?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ten Days of Spice Left"
+          },
+          {
+            "type": "story",
+            "instruction": "CLIFFSIDE CURRY HOUSE (once): the owner sets the party's lidded bowls down on the terrace, ties the lids on, and, instead of leaving, looks at the slate where the Lantern grade has been rubbed out. Her spice comes by a boat that is not coming. Ten days left. She does not ask for help so much as state, fiercely, that she would pay 40 Gold and a bowl for life to anyone who fixed it. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 187
+      }
+    }
+  }
+}

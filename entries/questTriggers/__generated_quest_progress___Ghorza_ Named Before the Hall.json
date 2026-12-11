@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ghorza: Named Before the Hall": {
+    "id": "__generated_quest_progress__/Ghorza: Named Before the Hall",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ghorza: Named Before the Hall",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The naming anniversary has been kept in the Union hall and Ghorza has named the party before the hall as a friend of the Union. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ghorza: Named Before the Hall"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 462
+      }
+    }
+  }
+}

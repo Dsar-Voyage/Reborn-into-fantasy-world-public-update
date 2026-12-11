@@ -1,0 +1,55 @@
+{
+  "Waystation Seven": {
+    "id": "Waystation Seven",
+    "components": {
+      "Location": {
+        "name": "Waystation Seven",
+        "basicInfo": "Waystation Seven is a Demon Lord's Army waystation on the basalt road across the Ash Plains, in the north of the plains about 145 km east of the Demon Lord's Castle: four days on foot from Port Noctara or two by horse. It is a walled compound of black basalt the size of a village square, holding a bunkhouse, a forms office, a canteen, stables for riding lizards and a signal tower that flies grey pennants when an ash storm is coming. A sergeant runs it with a garrison of a dozen dragonkin and mindful undead. Westerners with a Writ or a Guild Card get a bunk; those without get an escort and, eventually, a bunk. A bed costs 2 Gold, a meal 1 and stabling 1, and forms for onward travel, storm shelter, lost property and complaints are free and come in triplicate. The cook is an elderly oni with opinions about everything, chiefly the spice tolerance of westerners, the Demon Lord's policies and the correct way to hold a spoon, and serves nothing that has not first been argued with. The Obsidian Fields lie a day and a half south-south-west, the Abyss two days north and Mount Cinder four days south. Play here is shelter from storms, caravan escort and Army courier work, and when a storm closes the road everyone in the compound is stuck together for days.",
+        "hiddenInfo": "Right now the forms office holds a backlog of one hundred and twelve stamped Return Notices from the Abyss, left by adventurers who never came back for their copies, and the sergeant has started a quiet side business delivering them to next of kin for a fee. The cook has been feeding a stray ash wraith that drifts up to the kitchen door in every storm, and it has started standing politely in the queue. The historical secret: Waystation Seven is the only one of the twelve waystations never rebuilt, because it began as a temple of the people who farmed the plains before they burned, and the bunkhouse walls still carry their carved prayers under the whitewash.",
+        "x": 20,
+        "y": 42,
+        "radius": 2,
+        "region": "Ash Plains",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 60
+        },
+        "visualTags": [
+          "walled black basalt compound",
+          "grey storm pennants on a tower",
+          "riding lizards in stables",
+          "ash haze on a straight road"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26df045d-ab75-4ee9-997f-b8c45fd3bf8f.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Forms Office": true,
+          "Canteen": true,
+          "Signal Tower": true
+        }
+      },
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

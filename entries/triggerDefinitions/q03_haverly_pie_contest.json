@@ -1,0 +1,49 @@
+{
+  "q03_haverly_pie_contest": {
+    "id": "q03_haverly_pie_contest",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_haverly_pie_contest",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haverly"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Harvest Fairground"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Pie-Eating Contest, Graded E",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Haverly's Harvest Fairground, enjoying the fair, eating at the stalls, or asking about the contests or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Pie-Eating Contest, Graded E"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the Harvest Fairground a Guild clerk and a committee member in a flower crown are nailing a notice to the pie stage: PIE-EATING CONTEST, GRADED E, ENTRANTS MUST SIGN THE WAIVER. A flour-dusted baker stands beside it looking ill. The clerk names the purse, 30 Gold to the winner and 15 for a referee who can spot a Storage skill, and mentions last year's casualties without detail. The player may refuse, and may still buy a pie."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
+      }
+    }
+  }
+}

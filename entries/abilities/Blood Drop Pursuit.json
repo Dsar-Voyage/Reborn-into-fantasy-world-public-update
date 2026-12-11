@@ -1,0 +1,24 @@
+{
+  "Blood Drop Pursuit": {
+    "id": "Blood Drop Pursuit",
+    "components": {
+      "Ability": {
+        "name": "Blood Drop Pursuit",
+        "description": "Follow a wounded quarry, a bleeding wolf, a fleeing bandit, a stabbed assassin, by the drops of blood it leaves across grass, stone and town streets until you find it. The bonus applies to closing the distance. Costs time and a strong stomach. A healer who stops the bleeding stops your trail, rain on a cobbled street erases it, and anything with green, black or no blood at all, like a slime, leaves something else entirely.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 456
+      }
+    }
+  }
+}

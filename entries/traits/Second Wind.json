@@ -1,0 +1,39 @@
+{
+  "Second Wind": {
+    "id": "Second Wind",
+    "components": {
+      "Trait": {
+        "name": "Second Wind",
+        "description": "🌬️ When you should be done, you are not. You gain +20 stamina, +5 athletics and the skill Catch Breath. A moment to breathe and you are back in it, which has saved more adventurers than any potion. It is wind, not healing: wounds stay, and a second second wind is not on offer.",
+        "traitNarrativeEffects": "The subject recovers between exchanges in a way that frustrates opponents who thought they were winning. A pause, a breath, and the shaking stops. It makes them the one who finishes the long fight and the long march. Blood still runs out and mana does not come back with it. Veterans know the trick and try not to give the pause.",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Catch Breath"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

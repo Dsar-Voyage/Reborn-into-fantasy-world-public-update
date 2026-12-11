@@ -1,0 +1,31 @@
+{
+  "gparty_roll_silver_whistle_tryout": {
+    "id": "gparty_roll_silver_whistle_tryout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_roll_silver_whistle_tryout",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Tryout: The Silver Whistle"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "guildParty",
+            "operator": "set",
+            "value": "The Silver Whistle"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 581
+      }
+    }
+  }
+}

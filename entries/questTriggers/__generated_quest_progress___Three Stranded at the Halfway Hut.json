@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Stranded at the Halfway Hut": {
+    "id": "__generated_quest_progress__/Three Stranded at the Halfway Hut",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Stranded at the Halfway Hut",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All three travellers from the Halfway Hut have been brought safely off the Sawtooth Traverse, and the courier's letter has gone on toward the Clan Moot. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Stranded at the Halfway Hut"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
+  }
+}

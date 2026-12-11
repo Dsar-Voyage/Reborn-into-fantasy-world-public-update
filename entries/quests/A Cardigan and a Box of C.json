@@ -1,0 +1,33 @@
+{
+  "A Cardigan and a Box of C": {
+    "id": "A Cardigan and a Box of C",
+    "components": {
+      "Quest": {
+        "name": "A Cardigan and a Box of C",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the archivist, who hands out cardigans",
+        "mainObjective": "Sort a box beginning with C and bring back the volunteer lost in the stacks",
+        "questLocation": "Lost Souls Archive",
+        "questStatement": "Not a Guild posting: offering to help the archivist earns a grey cardigan, a sleeve garter and a box labelled Cats, Assorted; Car Keys; Confessions Never Made. He mentions in passing that the last volunteer went to shelve Confessions two years ago, by his count, and has not been seen since.",
+        "questDesignBrief": "Slow-life sorting with a rescue in the middle. Each thing in the box has an owner somewhere: a small soul-cat that wants its person, a ring of car keys from Earth whose owner waits in the Office's queue, and a sealed confession that must reach the one it was never made to, or be shelved unread. Sorting well teaches the Archive: brass letters end at C, the shelves beyond say Later, and a soul without a tag on its wrist may be filed. The lost volunteer is on the Confessions shelf, kilometres in, reading every one and unable to stop; bringing her back means reaching her, persuading her and finding the way out without being filed.\nComplication: one confession in the box is addressed to a member of the party.\nPays: no Gold; the archivist moves his alphabet chart a hair further into C, and the Returns Chute sends each party member one thing they once lost, which may be worth up to 50 Gold or nothing at all.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The box of C has been sorted and shelved and the lost volunteer has been brought back to the Lost Property Counter. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "box",
+        "status": "hidden",
+        "objectives": {
+          "box": true,
+          "sort": true,
+          "volunteer": true,
+          "back": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 339
+      }
+    }
+  }
+}

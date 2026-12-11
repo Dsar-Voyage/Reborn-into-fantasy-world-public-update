@@ -1,0 +1,30 @@
+{
+  "cue_dressmaker": {
+    "id": "cue_dressmaker",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_dressmaker",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Dressmaker"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Dd]ress|[Gg]own|[Cc]loth|[Ss]ew|[Ff]itting|[Oo]utfit|[Tt]ailor|[Ss]uit|[Ff]abric|[Bb]all\\b"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Dd]ress|[Gg]own|[Cc]loth|[Ss]ew|[Ff]itting|[Oo]utfit|[Tt]ailor|[Ss]uit|[Ff]abric|[Bb]all\\b)/.test(_A)){skip=true;}else{var K='cue_dressmaker',T='Dressmaker',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Dressmaker: around clothes, fittings and formal events the character reads cloth and cut instantly: real silk or market copy, last season or next, who sewed it and how much it cost. Extra result: they spot a disguise by its seams, alter an outfit in an hour so the party passes at a ball, and pick up one piece of gossip about an event before it happens. Tailors respect them; nobles in borrowed finery grow very nervous under their gaze. Garments only.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 410
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Master-Disciple Bond": {
+    "id": "Master-Disciple Bond",
+    "components": {
+      "Ability": {
+        "name": "Master-Disciple Bond",
+        "description": "Take one disciple as your own: every skill you share grows faster for them, and once a fight they can borrow your signature technique for a single turn. Grants the bonus to teaching and to the disciple's checks in skills you share. Lasts a lifetime; costs a real duty of care, because their failures are now yours. They will call you Master in public, loudly. You may have only one, and breaking the bond ends it forever.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "teaching",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1311
+      }
+    }
+  }
+}

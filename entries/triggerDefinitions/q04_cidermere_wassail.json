@@ -1,0 +1,49 @@
+{
+  "q04_cidermere_wassail": {
+    "id": "q04_cidermere_wassail",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_cidermere_wassail",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Cidermere"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Press House"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Toast for the Wrong Tree",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Cidermere, drinking cider, staying the night or asking about work or what is wrong with the orchards, rather than just passing through on the coach?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Toast for the Wrong Tree"
+          },
+          {
+            "type": "story",
+            "instruction": "CIDERMERE REQUEST (once): the press-master, a tasting cup chained to his desk, notices the party and asks without preamble whether any of them can talk to a tree. The oldest tree has started frowning, the south rows have gone sour, the Wassail is nine days off and the cider is merely cider, which here is a disaster. He offers 60 Gold and a stone bottle of the old reserve, and he looks as if he has not slept. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
+  }
+}

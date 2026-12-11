@@ -1,0 +1,49 @@
+{
+  "q03_moonfall_cooling": {
+    "id": "q03_moonfall_cooling",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_moonfall_cooling",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Moonfall Ryokan"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bamboo Fence Baths"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Why the Baths Are Cooling",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Moonfall Ryokan, soaking in the baths, talking with the landlady or her daughters, or asking about work or why the water is cold?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Why the Baths Are Cooling"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): by the Bamboo Fence Baths the landlady, ears flat, kneels with a thermometer of carved bone and a printed sheet of conditions, and informs the party, in the tone of article thirty, that the inn upstream is stealing her water. She would like it proven. She pays 40 Gold and two free nights with dinner, subject to the house rules, and mentions that two parties are already camped in the woods, one of them hers. A daughter behind her is taking bets. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
+  }
+}

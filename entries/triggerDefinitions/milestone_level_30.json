@@ -1,0 +1,25 @@
+{
+  "milestone_level_30": {
+    "id": "milestone_level_30",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_30",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=30,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the character is now worth imitating. A street stall somewhere starts selling a snack or a charm named after them without asking; a young adventurer copies their outfit and poses; one faction (the Merchant's Guild, the Knight Order, the Academy or someone shadier) sends a polite letter that is really a recruitment offer. The rival from earlier is now genuinely good and proposes a public contest. The Goddess, briefly visible in a reflection, gives an apologetic thumbs-up. Work in one of these per scene, not all at once.\"});effects.push({type:'write-boolean',key:\"ms_level_30_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 426
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_perch_herring": {
+    "id": "q05_perch_herring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_perch_herring",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wyvern Perch Light"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Herring Platform"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Herring for Twenty Wyverns",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the lighthouse, having tea with the keeper or asking about the wyverns, the herring or the fishing boats?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Herring for Twenty Wyverns"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at dawn the keeper in her oilskin throws the last scoop of herring up into a storm of wings, calling names nobody answers but a small grey wyvern, and then shows the party the empty barrels. A smiling trader rowed out yesterday offering herring at half price; she is tempted, and asks the party to find her an honest supply instead. She pays 30 Gold and two Wyvern Scales. The player may refuse; she looks at the trader's sample for a long time."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 220
+      }
+    }
+  }
+}

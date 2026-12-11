@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Champion of the Spring Shearing": {
+    "id": "__generated_quest_progress__/Champion of the Spring Shearing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Champion of the Spring Shearing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The spring shearing contest at Shepherd's Rest is over, the party has sheared for the widow's farm, and her fleece has sold at a price that lets her keep her flock. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Champion of the Spring Shearing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 235
+      }
+    }
+  }
+}

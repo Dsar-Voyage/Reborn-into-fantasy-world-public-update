@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Thunder Beast on the Summit Shrine": {
+    "id": "__generated_quest_progress__/The Thunder Beast on the Summit Shrine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Thunder Beast on the Summit Shrine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The raiju is gone from the Summit Shrine of Red Iron Hold, alive or not, the clans' gathering has heard an account of the sign that the high chief accepts, and he has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Thunder Beast on the Summit Shrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 494
+      }
+    }
+  }
+}

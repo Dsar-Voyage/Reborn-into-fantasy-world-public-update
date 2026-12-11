@@ -1,0 +1,24 @@
+{
+  "Market Value Overlay": {
+    "id": "Market Value Overlay",
+    "components": {
+      "Ability": {
+        "name": "Market Value Overlay",
+        "description": "Look at an item and see what it would sell for in three different markets today: the Capital, Port Town Marisol and the Black Market Syndicate's back rooms. Grants the bonus to selling at the right place and the right price. Costs a moment. Your trade gets much easier and haulers stop being cheated at the Guild counter. Prices change daily, so you see today's only, and a buyer who knows you can read prices may decline to bid at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1179
+      }
+    }
+  }
+}

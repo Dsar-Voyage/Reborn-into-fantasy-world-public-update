@@ -1,0 +1,24 @@
+{
+  "Chainmail Field Repair": {
+    "id": "Chainmail Field Repair",
+    "components": {
+      "Ability": {
+        "name": "Chainmail Field Repair",
+        "description": "Mend chainmail on a dungeon floor between fights: lay the shirt across your knees, cut out the broken rings with pliers and close in spares one by one. A shirt torn by a blade regains its protection against slashing damage before the party moves on. Takes an hour per shirt and a pouch of spare rings that you must already carry. It cannot rebuild a shirt that was ripped half apart, and an hour in a dungeon is an hour for something to find you. Someone has to keep watch, and someone always falls asleep.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blacksmithing",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 912
+      }
+    }
+  }
+}

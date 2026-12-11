@@ -1,0 +1,49 @@
+{
+  "q08_appeals_cat_grant": {
+    "id": "q08_appeals_cat_grant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_appeals_cat_grant",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Department of Reincarnation Appeals"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Appeals Counter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Appeal Against a Cat",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Department of Reincarnation Appeals, queueing at the counter or talking with the clerk spirit, rather than only passing along the stepping stones?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Appeal Against a Cat"
+          },
+          {
+            "type": "story",
+            "instruction": "APPEALS OFFER (once): at window four the six-handed clerk spirit stamps the party's form Received, offers a biscuit, then leans across the counter and whispers that it has made a terrible mistake. A cat appeal three centuries old was granted last week, and its Visitor is alive in Port Noctara, selling noodles. Someone with standing must appeal before the Gate turns, and the clerk may not. It cannot offer Gold, only gratitude and a [Title]. The player may refuse; the clerk will offer another biscuit."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 324
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Gravedigger": {
+    "id": "Gravedigger",
+    "components": {
+      "Trait": {
+        "name": "Gravedigger",
+        "description": "⚰️ You dig graves and tend the churchyard, and in a world where the dead sometimes sit up, you also make sure they stay down. You gain +10 mining and +5 necromancy, learn Ore Vein Spotting (a spade that has hit every stone in the churchyard knows rock), and start with a Gravedigger's Spade with a small warning bell on the handle. You know every plot, every ghost and the rites that keep the restless at rest, and the town's necromancers are very polite to you. The cost is the company: the living avoid you, the dead do not, and the Church watches anyone who knows that much about corpses.",
+        "traitNarrativeEffects": "Villagers find the subject gloomy and run to them first when something scratches inside a coffin. A grave costs a family 3 Gold to dig and tend, a reburial with rites 10. Their spade knows soil and stone, hence their first trick of reading ore veins. Their necromancy is the caretaker's kind: sensing restless dead, quieting a ghost, binding a body back into its grave. Scenes play at a fresh grave that should not be empty, or with a necromancer renting a plot for unclear reasons. The Holy Church of the Goddess trusts them in practice and suspects them in theory. Undead respect the only living person who visits regularly. In a fight they have a long spade and a bell that makes the restless hesitate; holy suspicion, a mass rising and grave robbers with better weapons are the honest counters. Growth: older graveyards and the trust of the dead. Portrait: a long dark work coat stained with soil, a wide-brimmed hat, heavy boots and a long iron spade with a small bell hung from the handle.",
+        "skills": [
+          {
+            "skill": "mining",
+            "modifier": 10
+          },
+          {
+            "skill": "necromancy",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Ore Vein Spotting"
+        ],
+        "startingItems": [
+          {
+            "item": "Gravedigger's Spade",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 502
+      }
+    }
+  }
+}

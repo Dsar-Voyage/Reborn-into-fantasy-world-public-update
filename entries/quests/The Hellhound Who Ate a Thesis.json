@@ -1,0 +1,33 @@
+{
+  "The Hellhound Who Ate a Thesis": {
+    "id": "The Hellhound Who Ate a Thesis",
+    "components": {
+      "Quest": {
+        "name": "The Hellhound Who Ate a Thesis",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a final-year student of the Basalt Academy, by a notice on the Black Gate Quad",
+        "mainObjective": "Recover the runaway hellhound pup and whatever is left of the thesis before he reaches the Horned Fiend Hills",
+        "questLocation": "Basalt Academy of the Dark Arts",
+        "questStatement": "D-rank request on the Black Gate Quad's slate notice wall: 'Lost, one hellhound pup, answers to Footnote, last seen eating my thesis. Do not frighten him. Do not let him reach the hills.' The student's thesis defence is in four days, and the only copy is inside the pup, who bolted south-east with the last chapter in his mouth.",
+        "questDesignBrief": "A chase toward the Horned Fiend Hills, a day south-east on foot. Tracking finds scorched paw prints and chewed pages; taming, grilled meat or his favourite stall-mate calls him; a wild pack at the Hellhound Kennels, fighting at C here, may have adopted him. Ember breath means the pages are half-cooked, so the second half is reconstruction: copying fragments, interviewing the examiners, or persuading the Dean that a thesis eaten by a familiar counts as field work. Killing hellhounds is legal and pays at the Army post; doing it in front of the pup ends his bond for good.\nComplication: the Army means to burn out the pack's den this week, and the student's rival has filed a Form of Intent to Report the loss.\nPays: the student pays 30 Gold and the Familiar Stables 60 when the pup is back in his stall, and the student adds 20 if the thesis is defended on time.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The hellhound pup is back at the Familiar Stables, or safely settled in a bond the student accepts, and her thesis has been recovered or rebuilt in time for the defence. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "track",
+        "status": "hidden",
+        "objectives": {
+          "track": true,
+          "thesis": true,
+          "qzjnHYSu": true,
+          "gcKs_5lO": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Rescue Contract Through the Hatch": {
+    "id": "__generated_quest_progress__/Rescue Contract Through the Hatch",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Rescue Contract Through the Hatch",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The unregistered party is back up from the Abyss alive and accounted for before the commandant closes the rim. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Rescue Contract Through the Hatch"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 266
+      }
+    }
+  }
+}

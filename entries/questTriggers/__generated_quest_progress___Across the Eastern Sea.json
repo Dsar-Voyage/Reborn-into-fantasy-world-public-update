@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Across the Eastern Sea": {
+    "id": "__generated_quest_progress__/Across the Eastern Sea",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Across the Eastern Sea",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Hero has stood before the Demon Lord and the confrontation has been resolved by battle, treaty or another choice the player made. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Across the Eastern Sea"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

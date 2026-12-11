@@ -1,0 +1,24 @@
+{
+  "Lone Scout Scatter": {
+    "id": "Lone Scout Scatter",
+    "components": {
+      "Ability": {
+        "name": "Lone Scout Scatter",
+        "description": "One shout, sharp and sudden, sends a lone goblin, kobold or bandit scout running back to camp with its weapon forgotten in the grass. Grants the bonus to intimidation against a single weak scout. Costs a little stamina and your element of surprise. A group is braver and holds, anything stronger than you ignores it, and the scout tells the whole camp about you, so the raid that follows comes in bigger and expecting a fight.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1209
+      }
+    }
+  }
+}

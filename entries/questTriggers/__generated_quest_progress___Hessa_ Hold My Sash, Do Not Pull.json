@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hessa: Hold My Sash, Do Not Pull": {
+    "id": "__generated_quest_progress__/Hessa: Hold My Sash, Do Not Pull",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hessa: Hold My Sash, Do Not Pull",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The grazing dispute has been settled at the Wrestling Grounds and both clans have accepted the boundary, with the party as Hessa's second. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hessa: Hold My Sash, Do Not Pull"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 442
+      }
+    }
+  }
+}

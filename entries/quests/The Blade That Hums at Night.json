@@ -1,0 +1,33 @@
+{
+  "The Blade That Hums at Night": {
+    "id": "The Blade That Hums at Night",
+    "components": {
+      "Quest": {
+        "name": "The Blade That Hums at Night",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "forge-master Hild Steelword at the Hundred Forges of Hammerdeep Hall",
+        "mainObjective": "Find why mithril from the sealed shaft holds enchantments nobody put in it, and what the humming blade is singing",
+        "questLocation": "Hammerdeep Hall",
+        "questStatement": "B-rank commission from forge-master Hild Steelword: since the oldest clan's deepest shaft was sealed a year ago behind riveted iron, mithril refined from it holds enchantments no smith put there, two smiths have stopped sleeping, and a blade on the racks hums at night in a key the Brewhouse singers cannot match. She wants to know why before her forges are blamed.",
+        "questDesignBrief": "An investigation into something old under a hall that would rather not say. The humming blade can be listened to, tested or carried, and it answers to some places more than others. Kurr Nightanvil sits awake in the Brewhouse Gallery and will tell what he hears to someone who listens; the oldest clan's records, the Moot's slate and the tenth black seat give clues; the iron door at the back of the Hundred Forges can be opened by Moot vote, by the oldest clan's key or by stealth. The narrator should keep what lies below consistent with the hall's secrets and with the sleeper on Skyfang Peak. Forcing the door without leave earns a grudge from every clan.\nComplication: the oldest clan is stalling the Moot to keep the door shut, and Hild's best clients are buying the enchanted mithril at triple price.\nPays: Hild pays 700 Gold from the forge fund for the cause found and told to her, and puts her own mark on a blade for the party.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has learned what is causing the enchanted mithril and the humming blade in Hammerdeep Hall, has seen what is behind the sealed shaft's door or learned it beyond doubt, and has told Hild Steelword. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "blade",
+        "status": "hidden",
+        "objectives": {
+          "blade": true,
+          "smiths": true,
+          "VfbKF19F": true,
+          "janpEWDo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_seal_ring": {
+    "id": "q02_seal_ring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_seal_ring",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Pepperwind Headland"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Olive Terraces"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Matriarch's Seal Ring",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the olive terraces of Pepperwind Headland, reading the reward board, talking to the farmer or asking about the harpies, rather than just passing along the cliff road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Matriarch's Seal Ring"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the olive farmer, sling at her belt, taps the League's reward board on her gatepost with an olive stone: 500 Gold for the great seal ring, which the harpy matriarch wears in the lamp room. She says the League's squad climbs tonight and will fall off, that smugglers land below at midnight, and that she knows things for the price of asking politely. Note her own sign, 'No Climbing Without Asking'. The party may refuse; she goes back to counting her spoons."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
+  }
+}

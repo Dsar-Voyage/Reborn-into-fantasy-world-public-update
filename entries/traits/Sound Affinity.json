@@ -1,0 +1,44 @@
+{
+  "Sound Affinity": {
+    "id": "Sound Affinity",
+    "components": {
+      "Trait": {
+        "name": "Sound Affinity",
+        "description": "🎶 Mana sings: bursts that stagger, a whisper that carries a mile, a note that cracks glass. You gain +10 sound_magic, +10 mana, resistance to sonic and the spells Sonic Burst and Whisper Wind; you are vulnerable to void. Sound is loud, it tells everyone where you are, silence and void magic leave you with nothing, and inns dislike you on principle.",
+        "traitNarrativeEffects": "Sound casters are bards with teeth: a shout that knocks a line of goblins down, a lullaby that carries into a tower, a message whispered across a battlefield. Silence spells, void magic and a vacuum unmake them, and stealth is not their gift. Beastkin with sharp ears suffer near them and say so. Festivals hire them; libraries ban them. The subject hears things others miss and is rarely surprised from behind.",
+        "skills": [
+          {
+            "skill": "sound_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Sonic Burst",
+          "Whisper Wind"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "void"
+        ],
+        "resistances": [
+          "sonic"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 108
+      }
+    }
+  }
+}

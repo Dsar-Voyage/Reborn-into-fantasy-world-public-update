@@ -1,0 +1,49 @@
+{
+  "Ore Hound Kobold": {
+    "id": "Ore Hound Kobold",
+    "components": {
+      "Trait": {
+        "name": "Ore Hound Kobold",
+        "description": "⛏️ Ore Hound Kobold (Kobold, ore path): your nose follows iron, silver and mithril through solid rock. +2 vitality, +1 luck, +30 health, +10 appraisal; learn Vein Reading. At level 30 it becomes Motherlode Kobold.",
+        "traitNarrativeEffects": "Miners who chased kobolds off now offer the subject a share, nervously. Portrait: a dog-headed kobold with a longer snout and a gleaming black nose, digging paws and a miner's lamp.",
+        "skills": [
+          {
+            "skill": "appraisal",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "luck",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Pressure Plate Pattern",
+          "Vein Reading"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1425
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Squall: Thunder Over Stormcrown": {
+    "id": "__generated_quest_progress__/Squall: Thunder Over Stormcrown",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Squall: Thunder Over Stormcrown",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Squall and the party have reached the place over the Stormcrown Highlands where his father fell, he has said what he needed to say there, and they have come home. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Squall: Thunder Over Stormcrown"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 446
+      }
+    }
+  }
+}

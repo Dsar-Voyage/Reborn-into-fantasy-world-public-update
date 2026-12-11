@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Who Moves the Buoys at Night": {
+    "id": "__generated_quest_progress__/Who Moves the Buoys at Night",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Who Moves the Buoys at Night",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The dawn fight at the Buoy Line has been prevented or ended without serious harm, both officers have accepted an explanation for the moving buoys, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Who Moves the Buoys at Night"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
+  }
+}

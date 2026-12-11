@@ -1,0 +1,33 @@
+{
+  "Guests With Bad Intent": {
+    "id": "Guests With Bad Intent",
+    "components": {
+      "Quest": {
+        "name": "Guests With Bad Intent",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Bertram Ossley, butler of Vell Manor, in the Servants' Hall",
+        "mainObjective": "Stop the hired party taking the Vell seal ring from the sealed tomb in the crypt",
+        "questLocation": "Vell Manor",
+        "questStatement": "Not a Guild contract: the butler asks it in the Servants' Hall after recording the party's names and intent. A party hired by the noble house holding the deed in escrow stated an intent at the front door to 'recover property' from the sealed tomb in the crypt, and the staff, who cannot go down, would be grateful if the Vell seal ring stayed where it is.",
+        "questDesignBrief": "A haunted-house heist in reverse. The rival party (D) wants the seal ring, which still carries House Vell's vacant seat on the Council of twelve, for their employer. The crypt's mindless dead (skeletons, zombies, two ghouls at the sealed tomb) slow both parties. The rivals can be beaten to the tomb, outtalked, misled by the staff's ledger or bought off; a lawful purpose stated to Bertram makes the staff step aside, so naming one is a weapon either side can use. Killing the rivals in the crypt is murder in a house that keeps a ledger.\nComplication: the tombs that look empty are not, and a careless hand on the sealed tomb starts a forty-year-old minute running.\nPays: Bertram pays 60 Gold in forty-year-old coin from the household float, entered in the ledger; the Church pays its bonus for each restless dead laid to rest, which the staff pretend not to see.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The hired party has left Vell Manor without the Vell seal ring, the ring remains in the sealed tomb or in the household's keeping, and Bertram has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gXvVhMo3",
+        "status": "hidden",
+        "objectives": {
+          "crypt": true,
+          "gXvVhMo3": true,
+          "hQSJbP49": true,
+          "iN-YkVpP": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
+  }
+}

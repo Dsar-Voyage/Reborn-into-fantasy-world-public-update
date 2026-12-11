@@ -1,0 +1,49 @@
+{
+  "q02_blue_line": {
+    "id": "q02_blue_line",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_blue_line",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Field of the Unending Muster"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Picnic Ridge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hold the Blue Line Nine Dusks",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Picnic Ridge above the Field of the Unending Muster, watching the dusk charge, talking to the priest or the families, or asking about the red line's advance, rather than walking on?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hold the Blue Line Nine Dusks"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: as the dusk horn sounds, the Church's priest stops ringing his bell long enough to point at the trampled line well past the ford and say that it was at the ford a month ago. The red officer has told him that the war resumes when his line takes the far trench, in about nine dusks. The families of the fallen have given him 90 Gold for anyone who stops it. Chestnuts are a copper a cone. The party may refuse; he goes back to his bell."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
+  }
+}

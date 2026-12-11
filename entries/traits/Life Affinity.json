@@ -1,0 +1,44 @@
+{
+  "Life Affinity": {
+    "id": "Life Affinity",
+    "components": {
+      "Trait": {
+        "name": "Life Affinity",
+        "description": "🌱 Living things mend near you: wounds close, seeds sprout, the dying hold on a little longer. You gain +5 healing_magic, +10 mana, resistance to poison and the spells Vital Mend and Bloom; you are vulnerable to curse. Life magic cannot harm anything directly, curses turn your own gift against you, and a village that discovers a healer does not let the healer leave.",
+        "traitNarrativeEffects": "Life casters heal, grow and soothe, and are the reason a party's pharmacist sleeps at night. Their magic is gentle: it does nothing to an enemy except, perhaps, heal it by mistake, and it does nothing at all to the undead. Curses rot their mana and sicken them. Villages adopt them, nobles collect them and the Church wants them licensed. Druidic elves treat the affinity as sacred. The subject cannot fight with it and should stand behind someone who can.",
+        "skills": [
+          {
+            "skill": "healing_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Vital Mend",
+          "Bloom"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "curse"
+        ],
+        "resistances": [
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

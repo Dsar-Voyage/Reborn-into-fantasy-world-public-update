@@ -1,0 +1,30 @@
+{
+  "Clan Tartan Cloak": {
+    "id": "Clan Tartan Cloak",
+    "components": {
+      "ItemDefinition": {
+        "name": "Clan Tartan Cloak",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A heavy cloak of oiled wool woven in one of the eleven clan tartans of Cairnmoot, the warmest in the west and nearly rainproof. A good one is 12 Gold in the market, and a worse one is sold to Imperial officers for 20. Wearing the wrong clan's tartan to the autumn moot starts a quarrel. [ Hill Clans of Stormcrown | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "value": 2
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 5
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
+      }
+    }
+  }
+}

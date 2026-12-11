@@ -1,0 +1,24 @@
+{
+  "Grapple and Board": {
+    "id": "Grapple and Board",
+    "components": {
+      "Ability": {
+        "name": "Grapple and Board",
+        "description": "Bring your ship alongside an enemy vessel, hurl the grapnels, haul the hulls together and lead the crew over the rail in one turn. Grants the bonus to the boarding and your first strike on the enemy deck, slashing damage with a cutlass. Costs stamina, grapnels and a willing crew. The other ship's crew gets a say: they cut lines, repel boarders and might just be stronger, and a ship on fire is a poor deck to land on.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1106
+      }
+    }
+  }
+}

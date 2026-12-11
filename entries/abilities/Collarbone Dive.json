@@ -1,0 +1,24 @@
+{
+  "Collarbone Dive": {
+    "id": "Collarbone Dive",
+    "components": {
+      "Ability": {
+        "name": "Collarbone Dive",
+        "description": "Watch a big weapon begin its swing and slip in under it, right against the wielder's collarbone, into the space where an axe or greatsword cannot reach: no damage yet, but next turn you strike at close range while they are still holding a weapon too large to use. Costs stamina. A second attacker punishes you for standing in the open, a foe who drops the weapon and grapples wins, and you will feel very silly if they simply step back.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dagger_fighting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 275
+      }
+    }
+  }
+}

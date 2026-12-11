@@ -1,0 +1,33 @@
+{
+  "One Cask, Black Sauce, Do Not Open": {
+    "id": "One Cask, Black Sauce, Do Not Open",
+    "components": {
+      "Quest": {
+        "name": "One Cask, Black Sauce, Do Not Open",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the carved inventory over the Lost Pirate Vault door",
+        "mainObjective": "Open the Lost Pirate Vault under Smugglers' Grotto and decide who gets the pirate queen's hoard",
+        "questLocation": "Smugglers' Grotto",
+        "questStatement": "The round iron door at the end of the Pirate Tunnels has not opened in three hundred years. Its inventory lists gold, a Hero's sword and 'one cask, black sauce, Earth recipe, do not open until ready', and its speaking-tube waits for a password in a language nobody on this coast speaks.",
+        "questDesignBrief": "A dungeon delve and a treasure run with a riddle at the end. The vault belonged to a pirate queen who was a Visitor, and the password is in her own language, which the harpy matriarch at the Harpy Cliffs still sings at dusk. Approaches: delve the tunnels past bats, slimes, mimics posing as sea chests and pirate skeletons that still stand their watches, D rank near the vault; follow the true carvings of a ship and crowned skull; climb the Hoard Ledges at dusk to hear the password; or find a Visitor who speaks the queen's language. Then the hoard: the Syndicate claims a third by dock law, and the sword is a Hero's.\nComplication: the black sauce is ready, three hundred years ready, and every Visitor on the coast will want it.\nPays: the vault's gold, worth about 300 Gold after the cave boss takes his third; the Visitors' Lodge offers 200 Gold for the cask unopened; the Church will pay for the sword and ask how it was found.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Lost Pirate Vault has been opened, its contents are in the party's hands or shared out by their choice, and the party has left the Pirate Tunnels alive. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "eUYR9GJ4",
+        "status": "hidden",
+        "objectives": {
+          "password": true,
+          "share": true,
+          "eUYR9GJ4": true,
+          "5u8PpYca": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 201
+      }
+    }
+  }
+}

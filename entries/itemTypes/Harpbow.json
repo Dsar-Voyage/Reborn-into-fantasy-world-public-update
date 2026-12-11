@@ -1,0 +1,30 @@
+{
+  "Harpbow": {
+    "id": "Harpbow",
+    "components": {
+      "ItemDefinition": {
+        "name": "Harpbow",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A curved maple bow strung with a harp's strings beside its bowstring, so its owner can play a tune between shots. It deals piercing damage like any good hunting bow, and played after a fight it soothes the wounded and impresses the tavern. Bards envy it; archers think it is showing off. The strings drift out of tune in damp air, and a snapped bowstring silences the song as well. About 60 Gold. [ Sylvaran bowyer | Fine | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "performance",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 319
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_power_nap": {
+    "id": "cheat_power_nap",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_power_nap",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Power Nap"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Nn]ap|[Dd]oze|[Ss]nooze|[Ff]orty winks|[Pp]ower [Nn]ap"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Power Nap\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.nap=S.nap||{};if(U(o,c)){effects.push({type:'story',instruction:'POWER NAP: today\\'s power nap is spent; this is an ordinary nap that restores nothing special. '+c+' needs real sleep like everyone else.'});}else{o[c]={d:D,t:T};A('stamina',30,c);A('health',10,c);effects.push({type:'story',instruction:'POWER NAP: '+c+' is asleep the instant they settle and wakes ten minutes later as if from a full night: stamina restored and a little health (already applied; do not add more). If the scene interrupts it, narrate the interruption as they wake.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 476
+      }
+    }
+  }
+}

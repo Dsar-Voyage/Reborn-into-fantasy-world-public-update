@@ -1,0 +1,31 @@
+{
+  "cheat_next_day_delivery_arrive": {
+    "id": "cheat_next_day_delivery_arrive",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_next_day_delivery_arrive",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Next-Day Delivery"
+          },
+          {
+            "type": "read-boolean",
+            "key": "cheatNddPending",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Next-Day Delivery\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const o=S.ndd=S.ndd||{};let out=[],left=0;for(const c in o){const v=o[c]||[],k=[];for(const p of v){if(D>p.d||T>=p.t+24)out.push(c+': \"'+p.x+'\"');else k.push(p);}o[c]=k;left+=k.length;}if(!left)storage.cheatNddPending=false;if(!out.length){skip=true}else{effects.push({type:'story',instruction:'NEXT-DAY DELIVERY: this morning each parcel that actually vanished arrives on its recipient\\'s doorstep with a knock and a polite request for a signature; fragile contents arrive rattling, and the recipient knows exactly who sent it. Resolve each briefly (a reply, a reaction or a consequence when it fits). Sent: '+out.slice(0,3).join(' | ')});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 454
+      }
+    }
+  }
+}

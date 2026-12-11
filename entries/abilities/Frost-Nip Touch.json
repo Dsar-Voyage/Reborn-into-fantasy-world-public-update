@@ -1,0 +1,24 @@
+{
+  "Frost-Nip Touch": {
+    "id": "Frost-Nip Touch",
+    "components": {
+      "Ability": {
+        "name": "Frost-Nip Touch",
+        "description": "Touch a foe's hand, arm or weapon with a palm gone white with frost: ice damage, numb fingers and, on a good roll, a dropped sword clattering on the stones. Goblins tend to cry. Costs a little mana. You must touch them, which means being close enough to be stabbed, gloves and gauntlets blunt the cold, and anything that lives in fire or snow shrugs it off. Repeated use on a friend's neck as a joke is a social price paid in full.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 549
+      }
+    }
+  }
+}

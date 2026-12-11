@@ -1,0 +1,62 @@
+{
+  "Spirit Mage": {
+    "id": "Spirit Mage",
+    "components": {
+      "Trait": {
+        "name": "Spirit Mage",
+        "description": "🍃 You speak to the spirits in wind, water, stone and flame and ask them, politely, to help. Spirit Mages are the elven tradition of magic and the Kingdom's rarest caster. You gain +10 summoning, +5 mana_control, +5 survival, +2 willpower and +30 mana, and start with a Mage's Staff and Traveler's Cloak. Spirits are moody, scarce in cities and absent in deep dungeons, where you are a traveller with a nice staff.",
+        "traitNarrativeEffects": "Strongest under open sky, weakest under stone: the forest answers, the Capital barely, a dungeon's fourth floor not at all. Spirits have opinions, and treated as tools they leave. Elves respect the tradition, the Academy calls it folk magic and farmers ask for rain. The magic is flexible and slow, bargained rather than cast. Portrait: a travelling cloak and layered natural fabrics, a staff of living or carved wood, charms of feather, shell and stone, small motes or wisps of elemental light near the hands; no heavy armour.",
+        "skills": [
+          {
+            "skill": "summoning",
+            "modifier": 10
+          },
+          {
+            "skill": "mana_control",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Spirit Call",
+          "Elemental Pact"
+        ],
+        "startingItems": [
+          {
+            "item": "Mage's Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Four Magic Crystals Short": {
+    "id": "Four Magic Crystals Short",
+    "components": {
+      "Quest": {
+        "name": "Four Magic Crystals Short",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the supply clerks at the Gate Bastion of Arcanum Foundry",
+        "mainObjective": "Deliver four Magic Crystals to Arcanum Foundry before the next summoning, and decide what to do with what is seen inside",
+        "questLocation": "Arcanum Foundry",
+        "questStatement": "C-rank supply contract: the Foundry's next summoning is in four days, it is four Magic Crystals short, and its usual broker is late. The clerks will pass any contractor who delivers, at 40 Gold a crystal, through the gate and into the yard of the Summoning Floor, where the crystals go.",
+        "questDesignBrief": "A delivery job that is also the only legal way in. Crystals can be bought from the Merchant's Guild at a loss, cut from a dungeon core, chased from the late broker on the road, or faked, which the assessors may test. Inside, a contractor sees the domed hall, the engineers at their lecterns, and the iron hatch under which a captured dungeon core is fed crystals; a sharp eye or a talk with the Refectory cooks learns that the circle has the Goddess's consent line chiselled out, and that the Heroes it calls arrive without a Unique Skill. The party can deliver and leave, deliver and spy, deliver duds and wreck the summoning, or refuse. Fighting the legion cohort inside the walls is a short story.\nComplication: Prefect Quintus Mavro signs every pass himself and never lets a summoning start late; a contractor seen asking questions is offered a commission, then watched.\nPays: the Prefect's contractor fund pays 40 Gold a crystal, 160 for four, on delivery, and the late broker offers 100 to claim the delivery.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Four Magic Crystals have been delivered to Arcanum Foundry before the summoning and paid for, or the party has knowingly delivered false ones or withheld them, and has seen what the crystals feed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "VYIfjSaB",
+        "status": "hidden",
+        "objectives": {
+          "crystals": true,
+          "VYIfjSaB": true,
+          "w6gIziKG": true,
+          "VsqUoXSK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  }
+}

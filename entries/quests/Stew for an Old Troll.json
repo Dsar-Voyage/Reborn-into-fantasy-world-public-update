@@ -1,0 +1,33 @@
+{
+  "Stew for an Old Troll": {
+    "id": "Stew for an Old Troll",
+    "components": {
+      "Quest": {
+        "name": "Stew for an Old Troll",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the reed cutters' committee at the Reed Cutters' Camp",
+        "mainObjective": "Stop the Tenthday burning of the fen's troll by working out what its gifts mean",
+        "questLocation": "Bog Troll Fen",
+        "questStatement": "Asked at the Reed Cutters' Camp: the fen's troll has been leaving gifts by the cutters' fire, the latest an old iron pot scrubbed clean, and the committee cannot agree whether it means courtship, rent or fattening. Four bounty hunters from Aurelis plan to drive it from its larder with fire oil on Tenthday. The youngest cutter thinks it is just being nice and would like someone to prove it.",
+        "questDesignBrief": "A slow-life puzzle with an old troll at the edge of C rank at the end of it. The troll has lost its teeth, cannot chew its larder, and has smelled the cutters' stew every evening for years without tasting it; the pot is a request. The party can watch it, read the gifts, talk the committee into cooking, carry a bowl to the larder along a sinking causeway, and talk the hunters out of a bounty that is paid only on a body that stays down a month. Fighting a regenerating troll is long and pointless without fire, and fire in a reed bed is its own disaster.\nComplication: Lantern Cape smugglers use the causeway at night and have been chased off by the troll for years; they would be glad to see it burned.\nPays: the committee pays 30 Gold and a bowl of stew, and the Guild clerk pays 80 on a ruling that the troll is no longer a threat.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The troll of Bog Troll Fen has been given the cutters' stew, the bounty party has called off the burning, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gifts",
+        "status": "hidden",
+        "objectives": {
+          "gifts": true,
+          "committee": true,
+          "bowl": true,
+          "rF2-k-vq": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 220
+      }
+    }
+  }
+}

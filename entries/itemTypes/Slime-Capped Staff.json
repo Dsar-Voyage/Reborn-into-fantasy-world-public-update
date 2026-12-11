@@ -1,0 +1,35 @@
+{
+  "Slime-Capped Staff": {
+    "id": "Slime-Capped Staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Slime-Capped Staff",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A wooden staff topped with a small living blue slime that wobbles happily when its holder casts. The staff deals bludgeoning blows, the slime softens blows taken on the head of the staff and stores a little mana. It must be fed a spoonful of jelly once a week or it slides off in search of some. Fire makes it sulk. About 45 Gold. [ Beginner's Forest, adopted | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "resource",
+            "variable": "dj67YMBP",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 321
+      }
+    }
+  }
+}

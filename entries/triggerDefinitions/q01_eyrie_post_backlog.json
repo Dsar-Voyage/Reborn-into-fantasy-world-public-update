@@ -1,0 +1,49 @@
+{
+  "q01_eyrie_post_backlog": {
+    "id": "q01_eyrie_post_backlog",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_eyrie_post_backlog",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Eyrie of the Ninth Wing"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Air Post Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Post Backlog Through the Gale",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Eyrie's air post office, buying a ticket, sending a letter, or asking about flights, delays or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Post Backlog Through the Gale"
+          },
+          {
+            "type": "story",
+            "instruction": "BACKLOG (once): behind the post office counter, sacks are stacked to the ceiling and the clerk in sleeve-guards is striking through another departure in chalk. He looks at the party, weighs them with his eyes as if they were parcels, and asks whether they would fly the post in weather the riders will not, for 250 Gold, if a griffin will have them. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_barrow_ledger": {
+    "id": "q05_barrow_ledger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_barrow_ledger",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The King Barrow"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grave Goods Passage"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Steward's Drowned Ledger",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering in the Grave Goods Passage, talking with the scholar copying the walls, or asking what lies deeper in the barrow?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Steward's Drowned Ledger"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a Visitor scholar with charcoal on her fingers looks up from the sheep drawings and asks the party, rather too eagerly, whether they swim. The steward's accounts lie in a stone chest under the Drowned Barrow's black water, a Syndicate buyer has hired a party to fetch them, and she will pay 90 Gold for a reading first. She does not mention that she means to publish. The player may refuse; she goes back to copying sheep."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 195
+      }
+    }
+  }
+}

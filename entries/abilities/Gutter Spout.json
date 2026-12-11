@@ -1,0 +1,24 @@
+{
+  "Gutter Spout": {
+    "id": "Gutter Spout",
+    "components": {
+      "Ability": {
+        "name": "Gutter Spout",
+        "description": "Spit a hard jet of stored rainwater at a foe: water damage with the bonus, a human-sized foe knocked off their feet, and a fire or a torch put out. Costs stamina and stored water, which a rain refills. Three jets empty you in dry weather, and the jet is useless on anything that likes being wet.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gargoyle Pup",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1406
+      }
+    }
+  }
+}

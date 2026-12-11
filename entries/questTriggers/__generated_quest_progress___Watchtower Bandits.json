@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Watchtower Bandits": {
+    "id": "__generated_quest_progress__/Watchtower Bandits",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Watchtower Bandits",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The bandits no longer hold the Old Watchtower or tax the road, and the village chief or the Guild has paid the fee. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Watchtower Bandits"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

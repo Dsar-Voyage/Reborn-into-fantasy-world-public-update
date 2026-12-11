@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Summer Festival Preparations": {
+    "id": "__generated_quest_progress__/Summer Festival Preparations",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Summer Festival Preparations",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The third night of the Hajimari Summer Festival has ended with the closing lanterns, and the festival went ahead with its stalls and lanterns running. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Summer Festival Preparations"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

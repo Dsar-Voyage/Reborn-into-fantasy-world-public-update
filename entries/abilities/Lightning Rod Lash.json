@@ -1,0 +1,24 @@
+{
+  "Lightning Rod Lash": {
+    "id": "Lightning Rod Lash",
+    "components": {
+      "Ability": {
+        "name": "Lightning Rod Lash",
+        "description": "Swing a metal chain overhead in a thunderstorm until a bolt finds it, then lash the captured lightning out at a foe: lightning damage, loud and very bright. Sailors of the Northern Strait tell the story and do not recommend it. It works only in a real thunderstorm and only with a metal chain or whip. Costs heavy stamina and some of your own health, because you were holding the chain, and a lightning ward on the target sends it to the ground.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 304
+      }
+    }
+  }
+}

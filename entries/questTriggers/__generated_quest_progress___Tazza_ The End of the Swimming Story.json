@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tazza: The End of the Swimming Story": {
+    "id": "__generated_quest_progress__/Tazza: The End of the Swimming Story",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tazza: The End of the Swimming Story",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Tazza and Tobb have spoken aloud about the night in the cove with the party's help, and the swimming story finally has its ending between them. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tazza: The End of the Swimming Story"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 440
+      }
+    }
+  }
+}

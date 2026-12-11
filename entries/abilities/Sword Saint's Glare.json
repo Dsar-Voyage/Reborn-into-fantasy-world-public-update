@@ -1,0 +1,24 @@
+{
+  "Sword Saint's Glare": {
+    "id": "Sword Saint's Glare",
+    "components": {
+      "Ability": {
+        "name": "Sword Saint's Glare",
+        "description": "Plant the feet, settle the blade at the eye line and simply look: a weaker swordsman hesitates a full beat before attacking, and a clearly stronger one bows politely and gets on with it. Bandits sometimes reconsider their career. Costs no mana, but a whole turn of standing perfectly still while everyone stares at you. It does nothing to monsters, mindless undead or anyone who cannot see your face, and if the stare fails you have wasted a turn being dramatic.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 180
+      }
+    }
+  }
+}

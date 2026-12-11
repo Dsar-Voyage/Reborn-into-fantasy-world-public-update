@@ -1,0 +1,30 @@
+{
+  "Gnome Repeater Crossbow": {
+    "id": "Gnome Repeater Crossbow",
+    "components": {
+      "ItemDefinition": {
+        "name": "Gnome Repeater Crossbow",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A compact crossbow with a box magazine and a crank, built by a gnome inventor. It fires three quick piercing bolts before reloading and jams on a bad roll; the gnome's warranty has expired. Lighter and faster than a war crossbow. About 85 Gold. [ Gnome inventor | Masterwork | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "archery",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
+      }
+    }
+  }
+}

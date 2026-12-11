@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/First Expedition of the Hero": {
+    "id": "__generated_quest_progress__/First Expedition of the Hero",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/First Expedition of the Hero",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Hero's expedition has returned from the First Dungeon with proof of a cleared objective, and the herald's report has reached the court. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "First Expedition of the Hero"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

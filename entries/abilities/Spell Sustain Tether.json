@@ -1,0 +1,24 @@
+{
+  "Spell Sustain Tether": {
+    "id": "Spell Sustain Tether",
+    "components": {
+      "Ability": {
+        "name": "Spell Sustain Tether",
+        "description": "Keep a spell running past its duration by feeding it a steady thread of your own mana: a flame wall that should have died holds the gate all night, a barrier stays up, an ice bridge refuses to melt. The spell keeps its own fire, ice or earth damage while you feed it. Drains mana every turn and you can cast nothing else while you hold it. You must stay within sight of the spell. Breaking your concentration, by a hit or a bad joke, drops it at once, and a spell nobody else cast cannot be tethered.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 482
+      }
+    }
+  }
+}

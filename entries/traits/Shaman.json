@@ -1,0 +1,62 @@
+{
+  "Shaman": {
+    "id": "Shaman",
+    "components": {
+      "Trait": {
+        "name": "Shaman",
+        "description": "🥁 A spirit-talker of the steppes and hill villages who drums, dances and bargains with the spirits of places. You gain +10 spirit_channeling, +5 herbalism, +5 medicine, +2 willpower and +20 mana, learn Graveside Whisper and Borrowed Voice Seance, and start with a Spirit Drum and a Herb Pouch. You heal, warn and ask favours of the river or the wind, and every favour costs offerings. Spirit Mages command; shamans negotiate, and you think the difference matters more than power.",
+        "traitNarrativeEffects": "A shaman hears what the world mutters: ghosts complaining about descendants, a river spirit annoyed by a new mill. They heal with herbs and patience, warn villages of what the spirits fear, and lend their voice to the dead for one conversation, hoarse for a day after. The Beastkin Steppe and the hill country trust them over priests; the Holy Church of the Goddess calls them folk practitioners and sends a cleric to watch; Spirit Mages find them quaint. Name each favour's price: bread, a promise kept, a song at the right stone at dusk. Spirits are scarce in cities and absent from deep dungeons, where a shaman is a healer with a drum. Combat is indirect and slow, and anything indifferent to ghosts or bargains, such as a golem, is an honest counter. The trait grows until a whole region's spirits know them by name. Portrait: a round hide drum on a birch frame painted with river and wind spirits, layered wool and fur garments with feather and bone charms, a waxed herb pouch at the belt.",
+        "skills": [
+          {
+            "skill": "spirit_channeling",
+            "modifier": 10
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Graveside Whisper",
+          "Borrowed Voice Seance"
+        ],
+        "startingItems": [
+          {
+            "item": "Spirit Drum",
+            "quantity": 1
+          },
+          {
+            "item": "Herb Pouch",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 442
+      }
+    }
+  }
+}

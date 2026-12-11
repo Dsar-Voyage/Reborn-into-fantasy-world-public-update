@@ -1,0 +1,30 @@
+{
+  "cue_quest_board_clerk": {
+    "id": "cue_quest_board_clerk",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_quest_board_clerk",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Quest Board Clerk"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Qq]uest|[Nn]otice|[Bb]oard\\b|[Rr]equest|[Bb]ount|[Jj]ob|[Cc]lient|[Pp]oster)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_quest_board_clerk',T='Quest Board Clerk',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Quest Board Clerk: when the character reads a request or talks to a client, they check it the way notices are checked at the Guild: is the wolf really that small, is the pay right for the rank (F 5 to 20 Gold, E 20 to 60, D 60 to 150), who is the client actually. Extra result: they spot one misrated or dishonest detail and can push the pay up to the honest rate. Clients who tried to underpay grow nervous; Guild staff trust their read of a job.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 382
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q04_kestrel_swan_race": {
+    "id": "q04_kestrel_swan_race",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_kestrel_swan_race",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Kestrel Lake"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Swan Boat Jetty"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Beat the Swan in the Swan-Boat Race",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Swan Boat Jetty, hiring a boat, watching the water or asking about the regatta, rather than just walking past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Beat the Swan in the Swan-Boat Race"
+          },
+          {
+            "type": "story",
+            "instruction": "KESTREL LAKE (once): at the Swan Boat Jetty a servant in a Villa Shore house's livery is measuring the party with his eyes, then approaches to ask whether they can pedal. His house will pay 60 Gold to a crew that wins the swan-boat race, and he gestures at a white swan boat with a bronze ceremonial ram bolted to its beak. On the jetty's end post the champion swan watches the conversation. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
+  }
+}

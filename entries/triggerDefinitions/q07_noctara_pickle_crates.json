@@ -1,0 +1,49 @@
+{
+  "q07_noctara_pickle_crates": {
+    "id": "q07_noctara_pickle_crates",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_noctara_pickle_crates",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Noctara"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Customs Quay"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Volcanic Pickle Crates",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party passing through customs on the Customs Quay, waiting on the quay, or asking the clerks about the port or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Volcanic Pickle Crates"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): as he stamps the party's papers, the smallest customs clerk on the quay, Pikk Stampwell, apologises to the stamp, then to the party, and whispers that he needs help and cannot ask anyone in uniform. Certain crates, volcanic pickles, a cart in Army livery that the Army does not own. He can pay 10 Gold, half his month, and the harbourmaster pays for proof. Two or three nervous sentences; the player may refuse, and he will apologise for asking."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 311
+      }
+    }
+  }
+}

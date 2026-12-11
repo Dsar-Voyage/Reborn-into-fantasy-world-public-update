@@ -1,0 +1,49 @@
+{
+  "q02_older_dig": {
+    "id": "q02_older_dig",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_older_dig",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Old Vessaro"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Museum of Being First"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hold the Dig Under the Museum",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Museum of Being First in Old Vessaro, asking about the roped-off stair, the dig or work, or noticing the guards' nerves, rather than just touring past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hold the Dig Under the Museum"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: while a plumed guard pretends not to watch the roped-off stair, a cheerful Thieves' Guild runner falls into step with the party and delivers, verbally, a decree the archons have not voted yet. Something is walking the buried street under the museum at night; the city wants it held below until the count is done. The archons' clerk pays 140 Gold, advanced by the Guild, and 10 Gold a guardian core. Mention a scrape of stone below. The party may refuse; the runner bows and is gone down the Thieves' Steps."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
+  }
+}

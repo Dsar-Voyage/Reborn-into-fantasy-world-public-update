@@ -1,0 +1,24 @@
+{
+  "Seal and Signature Check": {
+    "id": "Seal and Signature Check",
+    "components": {
+      "Ability": {
+        "name": "Seal and Signature Check",
+        "description": "Look at a seal, signature or guild stamp and spot a forgery at a glance: the wrong pressure, the ink too fresh, the wax mixed with cheaper tallow, the flourish a little too careful. Grants the bonus to detecting forged documents. Costs a minute and good light. The forger will hate you; the Adventurer's Guild and the Merchant's Guild will hire you. A forgery made with the real seal is not a forgery to you, only a crime.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scribing",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1127
+      }
+    }
+  }
+}

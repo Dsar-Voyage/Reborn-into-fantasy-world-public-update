@@ -1,0 +1,30 @@
+{
+  "cue_village_brewer": {
+    "id": "cue_village_brewer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_village_brewer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Village Brewer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Aa]le\\b|[Bb]eer|[Cc]ider|[Bb]rew|[Bb]arrel|[Dd]rink|[Tt]avern|[Hh]ops|[Mm]ug"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_village_brewer',T='Village Brewer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Village Brewer: around ale, cider and taverns the character tastes the barrel and knows the brewer, the water and whether it has been watered. Extra result: they spot a watered or doctored drink before anyone swallows it, judge a fair price (a mug for a copper, a cask for 3 to 6 Gold), and talk shop with landlords who then pour from the good barrel. Every tavern for a day's walk knows their name; at harvest they are everyone's friend, and when the barrels run out, nobody's.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 414
+      }
+    }
+  }
+}

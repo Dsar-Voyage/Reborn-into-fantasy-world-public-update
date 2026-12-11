@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Void Contract Number Eight": {
+    "id": "__generated_quest_progress__/Void Contract Number Eight",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Void Contract Number Eight",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The princess's eighth contract is void, or she has a way to dry land that does not cost her voice, and she has chosen freely whether to sing at the choosing song. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Void Contract Number Eight"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 302
+      }
+    }
+  }
+}

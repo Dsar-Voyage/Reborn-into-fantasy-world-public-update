@@ -1,0 +1,49 @@
+{
+  "q07_apology_gift_vault_treaty": {
+    "id": "q07_apology_gift_vault_treaty",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_apology_gift_vault_treaty",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Dungeon of Sincere Apologies"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Tea Room"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Treaty in the Gift Vault",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Tea Room on the fifth floor, or exploring the dungeon's lowest floor near the boss chamber?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Treaty in the Gift Vault"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the low table in the Tea Room, beside the tin of biscuits, lies a grey note in a careful old hand: there is a gift the dungeon has never given, it is sorry the gift is not a scarf, and would the party please come to the dais and not hurt the gargoyle more than necessary. Through the curtain the gargoyle can be heard weeping quietly. The Guild pays 120 Gold for the guardian defeated or pacified. Two or three sentences; the player may leave it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 279
+      }
+    }
+  }
+}

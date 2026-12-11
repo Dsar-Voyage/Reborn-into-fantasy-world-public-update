@@ -1,0 +1,49 @@
+{
+  "q08_salamander_crown": {
+    "id": "q08_salamander_crown",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_salamander_crown",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Salamander Kings' Court"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cooling Grotto"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Crown of Fused Crystal",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Cooling Grotto or diving the Salamander Kings' Court as a dungeon, or asking about the king or his Treasury?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Crown of Fused Crystal"
+          },
+          {
+            "type": "story",
+            "instruction": "SALAMANDER COURT OFFER (once): in the Cooling Grotto, propped under the old survey stake marked Not Paid Enough, the party finds a Guild contract slate left by a party that turned back: an A-rank contract from the eastern Hall, 3,000 Gold for the king's crown or the flawless stone in his Treasury, delivered to Port Noctara. Show it in a few sentences; the player may leave it where it is."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 340
+      }
+    }
+  }
+}

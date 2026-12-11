@@ -1,0 +1,45 @@
+{
+  "q08_salamander_crystal_case": {
+    "id": "q08_salamander_crystal_case",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_salamander_crystal_case",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Four Claims on One Crystal"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Crystal Rush Camp"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Argue the Crystal Before the King",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Argue the Crystal Before the King"
+          },
+          {
+            "type": "story",
+            "instruction": "CRYSTAL RUSH CHAIN (once): the salamander herald, smoking, has announced from the tube mouth that the king does not accept rulings made in tents, and the camp has gone very quiet. The crew representatives find the party together and ask them to carry the case into the Salamander Kings' Court and settle it with the king himself, for 1,200 Gold between them from the crystal's first sale. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 338
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Snoring Wine Cask": {
+    "id": "The Snoring Wine Cask",
+    "components": {
+      "Quest": {
+        "name": "The Snoring Wine Cask",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Gudrun Tollmark, toll-master of Gatehold, at the Toll Hall counter",
+        "mainObjective": "Free the Visitor sleeping in the 'surprise' wine cask before it goes west",
+        "questLocation": "Gatehold",
+        "questStatement": "E-rank request, issued at the Toll Hall counter as a reassessment: a wine cask stencilled 'Imperial Red: Surprise' stands against a forge wall on Smithy Row awaiting a westbound carter, and the smith says the wine is snoring. Gudrun Tollmark has decided the surprise was under-declared.",
+        "questDesignBrief": "A rescue in a town where every act is receipted. The cask holds Watanabe Kou, a drugged Visitor the Black Market Syndicate has sold to an Imperial buyer, and the carter with a legion haversack comes for it at dawn. The party can open it on the spot, swap it for a cask of real wine, follow the carter to the buyer, or let Gudrun reassess the toll in front of witnesses. Syndicate heavies are about; brawling in Gatehold is a toll category and six crossbows answer the Toll Hall's bell.\nComplication: Kou's real gift is a map of every road and every person within a day, the buyer will not stop wanting it, and Kou wants out, an explanation and never to be in a barrel again, in that order.\nPays: Gudrun Tollmark pays 40 Gold, the surprise toll refunded under category three hundred and nine as 'surprise, unlawful'; Kou has nothing yet and owes a favour.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Watanabe Kou is out of the cask and free of the Black Market Syndicate's sale, the carter has not taken him west, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "cask",
+        "status": "hidden",
+        "objectives": {
+          "cask": true,
+          "yrNjWMml": true,
+          "c7Ks4XS8": true,
+          "D8qcRGO9": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      }
+    }
+  }
+}

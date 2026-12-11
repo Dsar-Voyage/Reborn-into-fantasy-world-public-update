@@ -1,0 +1,25 @@
+{
+  "cheat_regeneration": {
+    "id": "cheat_regeneration",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_regeneration",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Regeneration"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Regeneration\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}if(!W.length){skip=true}else{const c=W[0],x=R('health',c),s=String(check({type:'story'})||'');if(x[0]<=0||x[0]>=x[1]||/\\b(poison|venom|curse|cursed|hex)\\w*/i.test(s)){skip=true}else{let n=Math.max(3,Math.round(x[1]*0.04));if(/\\b(fire|flame|burn|holy|sacred|radiant)\\w*/i.test(s))n=Math.ceil(n/2);if(!A('health',n,c)){skip=true}else{const st=R('stamina',c)[0];if(st>=2)effects.push({type:'player-resource',resource:'stamina',operator:'subtract',value:2,target:'satisfyingPlayers'});}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
+      }
+    }
+  }
+}

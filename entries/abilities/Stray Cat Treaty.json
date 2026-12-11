@@ -1,0 +1,24 @@
+{
+  "Stray Cat Treaty": {
+    "id": "Stray Cat Treaty",
+    "components": {
+      "Ability": {
+        "name": "Stray Cat Treaty",
+        "description": "Crouch, blink slowly, offer the back of a hand and one sardine: any stray cat or dog in a town decides you are acceptable. It follows you around town, sleeps by your door and warns of strangers with a hiss or a growl, so nobody sneaks up on the party while you are in that town. Costs a moment and a fish. You now owe it fish daily, and it reports missed payments by sitting on your face at dawn. It stays in its own town, it will not fight anything bigger than a rat, and the inn may object to the guest.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 945
+      }
+    }
+  }
+}

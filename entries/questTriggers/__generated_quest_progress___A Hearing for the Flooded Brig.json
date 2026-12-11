@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Hearing for the Flooded Brig": {
+    "id": "__generated_quest_progress__/A Hearing for the Flooded Brig",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Hearing for the Flooded Brig",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The officers in the Flooded Brig have been freed or have chosen to stay, and their sworn account has been delivered to the Castle and accepted for a hearing. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Hearing for the Flooded Brig"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
+      }
+    }
+  }
+}

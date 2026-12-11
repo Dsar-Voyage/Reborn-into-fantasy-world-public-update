@@ -1,0 +1,31 @@
+{
+  "gparty_roll_heros_party": {
+    "id": "gparty_roll_heros_party",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_roll_heros_party",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Party Roll: The Hero's Party"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "guildParty",
+            "operator": "set",
+            "value": "The Hero's Party"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 586
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Second Favourite for the Song": {
+    "id": "Second Favourite for the Song",
+    "components": {
+      "Quest": {
+        "name": "Second Favourite for the Song",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the player's own house at the Court of the Pearl Throne",
+        "mainObjective": "Discover what your family arranged for the choosing song, and see the song sung on terms you chose",
+        "questLocation": "Coralline",
+        "questStatement": "Court whisper: the player is second favourite to be sung onto the Pearl Throne at the next full moon, and the chief courtier, their own parent or guardian, says it is arranged. The princess favoured to win does not want the throne, and the shell-story the player half remembers ends with the second favourite cast out to the outer reef.",
+        "questDesignBrief": "Court intrigue with a song at the end. The arrangement is a payment to the sea witch, made so the princess's contract would hold and her voice be gone by choosing night; proof sits in the house accounts and in the witch's own receipts. The player can win honestly, throw the song to whoever deserves it, help the princess reach dry land some other way, or expose their own house. The Singing Amphitheatre's echo answers late and in another key.\nComplication: exposing the courtier disgraces the player's house and voids the player's own candidacy under the choosing law.\nPays: the throne, the princess's lifelong friendship or a house saved, and 300 Gold of pearls from whichever side the player saved.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The choosing song has been sung at the full moon and a Monarch chosen, with the player knowing what their house arranged and having acted on it by their own choice. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "arranged",
+        "status": "hidden",
+        "objectives": {
+          "arranged": true,
+          "princess": true,
+          "f2NeZHNT": true,
+          "lEkCoc5c": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 423
+      }
+    }
+  }
+}

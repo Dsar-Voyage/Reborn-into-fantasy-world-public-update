@@ -1,0 +1,24 @@
+{
+  "Killing Intent Leak": {
+    "id": "Killing Intent Leak",
+    "components": {
+      "Ability": {
+        "name": "Killing Intent Leak",
+        "description": "Let a sliver of real menace leak out, a pressure in the air the System registers as killing intent: weaker foes freeze for a turn and stronger ones start taking you seriously. Deals no damage but presses mind fear on everyone near. Grants the bonus to intimidation. Once a scene; costs mana and stamina, and leaves you jumpy. Animals and slimes flee too, which ruins taming and fishing, and undead, constructs and the fearless feel nothing at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1215
+      }
+    }
+  }
+}

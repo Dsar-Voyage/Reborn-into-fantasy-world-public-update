@@ -1,0 +1,24 @@
+{
+  "Half-Beat Haste": {
+    "id": "Half-Beat Haste",
+    "components": {
+      "Ability": {
+        "name": "Half-Beat Haste",
+        "description": "Touch an ally's shoulder and speed their next action by half a heartbeat: they act first this turn, ahead of the goblin's swing or the rival's spell, and their strike lands its own slashing or fire damage before the foe moves. Costs mana each use. Doing it every turn gives everyone involved a splitting headache and the feeling that lunch happened twice. It works on one ally at a time, never on yourself, and a foe also hurried by time magic simply ties.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 597
+      }
+    }
+  }
+}

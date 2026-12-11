@@ -1,0 +1,24 @@
+{
+  "Death's Chill Touch": {
+    "id": "Death's Chill Touch",
+    "components": {
+      "Ability": {
+        "name": "Death's Chill Touch",
+        "description": "Touch a living foe with a hand wrapped in grave cold: they take dark damage, shiver hard and lose a turn of warmth, so their next action is clumsy. Costs mana and needs bare skin or a gap in armour. The chill lasts an hour, during which they cannot get warm by any fire. Undead are immune, being already rather cold, and so are fire elementals, dragons and anyone standing in a hot spring. A strong willpower shakes the shiver off early.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "necromancy",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 696
+      }
+    }
+  }
+}

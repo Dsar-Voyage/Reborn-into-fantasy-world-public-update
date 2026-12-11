@@ -1,0 +1,66 @@
+{
+  "Beast Tamer": {
+    "id": "Beast Tamer",
+    "components": {
+      "Trait": {
+        "name": "Beast Tamer",
+        "description": "🐾 Monsters are not enemies; they are future friends who have not been fed yet. Beast Tamers bond with animals and monsters and fight through them. You gain +10 animal_taming, +5 monster_lore, +5 survival, +2 charisma and +20 stamina, and start with a Tamer's Whistle, Whip and Leather Armor. Your partner eats, panics and is banned from most inns, and alone you are an average fighter with a whip.",
+        "traitNarrativeEffects": "Tamers travel with company that bites. The Beast Tamer's Lodge licenses them and argues endlessly with the Guild about what counts as a monster. A well-trained partner is a second fighter, scout and mount; a dead one is grief. Villages welcome the tamer and bar the beast. Summoners are their rivals and cheats. Portrait: hardy leather gear with reinforced gloves and arm guards, a whistle on a cord, a coiled whip at the hip, satchels of feed, often a companion animal or small monster in frame.",
+        "skills": [
+          {
+            "skill": "animal_taming",
+            "modifier": 10
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Tame",
+          "Beast Command"
+        ],
+        "startingItems": [
+          {
+            "item": "Tamer's Whistle",
+            "quantity": 1
+          },
+          {
+            "item": "Whip",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

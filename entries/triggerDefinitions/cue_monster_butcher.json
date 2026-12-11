@@ -1,0 +1,30 @@
+{
+  "cue_monster_butcher": {
+    "id": "cue_monster_butcher",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_monster_butcher",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Monster Butcher"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Hh]arvest|[Cc]arv|[Bb]utcher|[Ss]kin\\b|[Gg]ut\\b|[Cc]ore|[Hh]ide|[Pp]elt|[Mm]eat|[Ff]ang)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_monster_butcher',T='Monster Butcher',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Monster Butcher: when a defeated monster is harvested, the character works fast and clean: core out without a crack, hide off in one piece, fangs bagged, the good meat set aside for the pot. Extra result: the haul is worth about half again what a careless party would get (a clean Wolf Pelt at 5 Gold instead of 3 with an arrow hole), and they name one part the Guild counter will pay extra for. Other adventurers wince and admire; the cook asks for the tail.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 389
+      }
+    }
+  }
+}

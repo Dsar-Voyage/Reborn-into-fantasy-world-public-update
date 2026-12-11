@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Nine-Tear Final": {
+    "id": "__generated_quest_progress__/The Nine-Tear Final",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Nine-Tear Final",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Nine-Tear Final has been eaten to its last gong without tampering, a winner holds the belt, and the party has been paid as seconds or entrants. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Nine-Tear Final"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 345
+      }
+    }
+  }
+}

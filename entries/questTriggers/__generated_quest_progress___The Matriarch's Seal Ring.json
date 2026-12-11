@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Matriarch's Seal Ring": {
+    "id": "__generated_quest_progress__/The Matriarch's Seal Ring",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Matriarch's Seal Ring",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The League's great seal ring has been returned to the Pepper Coast League in Portamarra and the party has been paid the reward. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Matriarch's Seal Ring"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
+  }
+}

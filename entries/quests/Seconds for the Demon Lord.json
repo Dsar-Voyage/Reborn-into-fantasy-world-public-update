@@ -1,0 +1,33 @@
+{
+  "Seconds for the Demon Lord": {
+    "id": "Seconds for the Demon Lord",
+    "components": {
+      "Quest": {
+        "name": "Seconds for the Demon Lord",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a soot-blackened courier of the Demon Lord's War Council at the Lava Gate",
+        "mainObjective": "Carry the Demon Lord's reply into the Salamander Kings' Court and come out again",
+        "questLocation": "Salamander Kings' Court",
+        "questStatement": "A-rank commission, offered by a courier who has stood outside the Lava Gate for a week without an invitation: the salamander king has challenged the Demon Lord to a duel, and the War Council needs deniable seconds to carry the office's reply to the throne. The reply is sealed; the courier does not know what it says and has been told not to want to.",
+        "questDesignBrief": "Courier work in a dungeon that observes etiquette absolutely. The party must get an invitation or be announced as uninvited, survive the herald reading its titles at full volume, cross the Herald's Hall without interrupting, and deliver the reply at the Salamander King's Throne. The narrator chooses what it says: a refusal in perfect form, an acceptance naming a champion, or a counter-offer. Under the Army's oldest code, whoever beats the Demon Lord in an accepted duel may claim the office, the king knows it, and the War Council of Lava has debated his succession for three centuries. Fighting the court is possible, and turns a message into a war the office cannot admit to.\nComplication: if the king insists on fighting, the reply names the party as the office's champions, and the courier was not told.\nPays: the War Council pays 2,000 Gold on delivery, deniably, through the courier, and 1,000 more if the king's answer is peace.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Demon Lord's sealed reply has been delivered to the salamander king on his throne, his answer has been carried back out of the Court, and the courier has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "invite",
+        "status": "hidden",
+        "objectives": {
+          "invite": true,
+          "zghXs91y": true,
+          "INMEr2e2": true,
+          "uq0XwJUe": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 350
+      }
+    }
+  }
+}

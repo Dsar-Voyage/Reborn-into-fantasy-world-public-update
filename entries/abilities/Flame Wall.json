@@ -1,0 +1,29 @@
+{
+  "Flame Wall": {
+    "id": "Flame Wall",
+    "components": {
+      "Ability": {
+        "name": "Flame Wall",
+        "description": "Raise a wall of fire a few paces long that blocks a corridor or road for a few turns, dealing fire damage to anything that crosses it. A roaring curtain of flame with a shimmer above. Costs mana to raise and more each turn to hold. Water, ice and wind spells break it, flyers go over, and it burns your side of the room as well.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Fire Affinity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 10
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 134
+      }
+    }
+  }
+}

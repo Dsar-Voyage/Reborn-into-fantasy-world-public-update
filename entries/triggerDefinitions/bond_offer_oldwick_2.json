@@ -1,0 +1,45 @@
+{
+  "bond_offer_oldwick_2": {
+    "id": "bond_offer_oldwick_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_oldwick_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Old Wick",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Old Wick: The Village the Sea Took",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Old Wick: A Book That Ends Well"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Old Wick: The Village the Sea Took"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Old Wick trusts the party enough to ask whether anything of its drowned village still shows at low tide. Next time Old Wick shares a scene with them, Old Wick raises it in its own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 540
+      }
+    }
+  }
+}

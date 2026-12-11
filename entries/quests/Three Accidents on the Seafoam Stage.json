@@ -1,0 +1,33 @@
+{
+  "Three Accidents on the Seafoam Stage": {
+    "id": "Three Accidents on the Seafoam Stage",
+    "components": {
+      "Quest": {
+        "name": "Three Accidents on the Seafoam Stage",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Visitor stage manager of Seafoam Stage, with a clipboard",
+        "mainObjective": "Catch whoever is sabotaging the Seafoam Stage before a dancer is badly hurt, and decide what to do with what they say",
+        "questLocation": "Seafoam Stage",
+        "questStatement": "E-rank stage security request: in ten days a footlight crystal has cracked, a curtain rope has been cut and the Main Stage boards were loosened so a dancer fell through on the last chorus. The Troupe blames the rival Coral Crown Revue, and the fan club's S-rank members have formed a guard of their own.",
+        "questDesignBrief": "A backstage mystery with a debt contract at its heart. The saboteur is the Troupe's eldest idol, twenty-nine, in the last year of a seven-year contract that renews itself if the season completes; the Merchant's Guild has privately ruled such contracts half unenforceable, and the stage manager keeps that ruling in his drawer. Approaches: watch the Dressing Room Corridor and its frayed rope; question the Revue's spy, a B-rank fan who now cries at ballads; work out whom a broken season helps; or set a trap on show night. Exposing her in public ends her career and helps nobody.\nComplication: the fan club's guard is sure it is the Revue and is about to do something stupid on the pier.\nPays: the stage manager pays 50 Gold and two front-row cushions; the Troupe's directors pay 40 more for a culprit named in public; the idol, if helped instead, can pay nothing and asks for nothing.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sabotage on the Seafoam Stage has stopped, the party knows who did it and why, and nobody else was hurt. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "scene",
+        "status": "hidden",
+        "objectives": {
+          "scene": true,
+          "suspects": true,
+          "culprit": true,
+          "AF6WYjXp": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 183
+      }
+    }
+  }
+}

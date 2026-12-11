@@ -1,0 +1,24 @@
+{
+  "Card House Endurance": {
+    "id": "Card House Endurance",
+    "components": {
+      "Ability": {
+        "name": "Card House Endurance",
+        "description": "Play the capital's card houses for a full week and finish ahead, a few hundred Gold richer, by knowing when to sit and when to leave. Grants the bonus to gambling for the week. Costs your sleep and a starting purse of at least 100 Gold. The house will put a man on you by day four, then a pretty dealer, then a polite request to never return, and a losing streak can still eat the purse if you ignore it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gambling",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1274
+      }
+    }
+  }
+}

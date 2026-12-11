@@ -1,0 +1,54 @@
+{
+  "Cidermere": {
+    "id": "Cidermere",
+    "components": {
+      "Location": {
+        "name": "Cidermere",
+        "basicInfo": "Cidermere is an orchard village of about three hundred on the North Royal Road in the north-east of the Northroad Vale, where the valley's slopes are apple trees from the river to the skyline. The North Royal Road coach reaches it in a day and a half from Kestrel Lake, 63 km south-west, for 4 Gold, and goes on two more days to Lindmere, 70 km north-north-east at the end of the road, for 4 more; Willowbank Wharf on the river is a day south by cart, and Aurelis about four and a half days south. The village is whitewashed cob and thatch along a single street, with a chapel bell, a Guild notice board, a press house at the top of the street and orchards behind every garden wall.\n\nIts cider is famous across the Kingdom for being strong enough that the Knight Order rides through Cidermere at a canter, by standing order, so that no patrol is offered a cup in the street; the order dates from a summer when a patrol of twelve was offered twelve and arrived at Lindmere a week late, singing. Apples sell at a copper a basket, cider at 1 Gold a jug and the old reserve, which comes in a stone bottle with a warning tied to the neck, at 5. A bed with supper at the press house's loft is 3 Gold.\n\nThe press-master runs Cidermere by the simple authority of owning the press, and judges the autumn Wassail, the village's great night: the oldest tree in the orchards is toasted, sung to, hung with ribbons and cups and has cider poured on its roots, and then the whole village tries to stay awake until dawn, which nobody has managed in living memory. Visitors are welcome, given a cup and a ribbon, and found asleep in hedges in the morning. The Adventurer's Guild pays F and E rates here, 5 to 40 Gold, for killer-bee nests in the orchards in high summer, for goblins at harvest, for escorting cider carts to the wharf, and for wolves in winter, when the snow brings them down out of the Deep Wood after the windfalls.\n\nThrough the year the place smells of blossom, then green apples, then pressing, then woodsmoke and spice. Carts piled with apples roll down the street to the wharf from late summer, half-elf pickers come down from the north for the harvest, and the press groans from first light. The running joke is the canter: every child in the village can tell the time by the Knight Order's hoofbeats, and the knights wave without slowing.\n\nYou meet the press-master, orchard families, pickers, carters bound for the wharf, a Guild buyer haggling over barrels, travellers on the coach waiting for the horses to be changed, and, on Wassail night, everyone.",
+        "hiddenInfo": "Happening now: the Wassail is nine days away and the oldest tree has started to frown. This month a face has risen in its bark, unmistakably displeased, the south rows' apples have soured on the branch, and their cider comes out at the strength of ordinary cider, which in Cidermere counts as a disaster. The press-master has quietly posted a request in Lindmere for 'someone who can talk to a tree', with a fee of 60 Gold and a stone bottle of the reserve, and a Merchant's Guild buyer has started asking what the whole orchard would sell for if the old tree came down.\n\nStructurally, the tree is a dryad, and the village has got her wrong for four centuries. She is an apple tree. A royal surveyor wrote her into the first charter as 'the Wassail Oak', the name stuck, and every Wassail since the village has toasted her as an oak, sung oak songs and hung acorn charms on an apple tree. She is not tired of being toasted, only of being toasted as the wrong tree. The strength of the cider is her doing, a little of her own mana in every apple, and she will withdraw it, orchard by orchard, until someone stays awake at the Wassail to hear the toast she gives back at dawn, where every year she asks to be called by her name.\n\nIn play: stay awake through the Wassail and hear the dryad's dawn toast; convince the press-master to amend a four-hundred-year-old charter; or keep the Guild buyer's axe crew out of the orchard before the face in the bark stops frowning and starts weeping.\n\nRegion secret: the press-master has not been told that the oldest tree is a dryad.",
+        "x": 11,
+        "y": 45,
+        "radius": 2,
+        "region": "Northroad Vale",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 15
+        },
+        "visualTags": [
+          "orchard village of whitewashed cob and thatch",
+          "apple carts on a country road",
+          "great oak screw press",
+          "ancient apple tree hung with ribbons and cups",
+          "knights cantering past without stopping"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc59ea72-085d-42b1-ac1b-4af122d1678b.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Press House": true,
+          "Apple Cart Yard": true,
+          "The Wassail Oak": true
+        }
+      },
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

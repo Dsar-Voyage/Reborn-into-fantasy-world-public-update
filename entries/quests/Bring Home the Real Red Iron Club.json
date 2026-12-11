@@ -1,0 +1,33 @@
+{
+  "Bring Home the Real Red Iron Club": {
+    "id": "Bring Home the Real Red Iron Club",
+    "components": {
+      "Quest": {
+        "name": "Bring Home the Real Red Iron Club",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Gurrum Ironback, high chief of Red Iron Hold, in confidence",
+        "mainObjective": "Win back the real Red Iron Club, fairly, from the Duskhollow house that holds it, and hang it in the Hall of Asking unnoticed",
+        "questLocation": "Red Iron Hold",
+        "questStatement": "Confidential request, after an arm-wrestle: the Red Iron Club every high chief swears on is painted pine round an iron core. The real one was lost two centuries ago in a drinking contest with a dark elf of Duskhollow and now hangs in a house there above a plaque reading 'Won. Fairly.' Gurrum Ironback wants it home, and it must be won back the same way or it is not worth having.",
+        "questDesignBrief": "A heist that must not be a heist. The Duskhollow house is four days south by the switchbacks, and dark elves are frank: they will state the club's price, which is a rematch on the original terms. Drinking contests, a sober head, trading something the house wants more, or winning a debt of honour in another contest are all routes. Theft makes the oath worthless and would end Gurrum Ironback's chieftainship if known. The secret must stay a secret, in both cities.\nComplication: the house knows exactly what the club is, and the dark elf who won it is still alive and still undefeated.\nPays: Gurrum Ironback pays 600 Gold from the chiefs' chest and owes the party a favour in the Thunder Ring, which in the Hold is worth more.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The real Red Iron Club has been won back fairly from the Duskhollow house and hangs in the Hall of Asking, with the secret kept. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tsydRlbA",
+        "status": "hidden",
+        "objectives": {
+          "house": true,
+          "win": true,
+          "hang": true,
+          "tsydRlbA": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 284
+      }
+    }
+  }
+}

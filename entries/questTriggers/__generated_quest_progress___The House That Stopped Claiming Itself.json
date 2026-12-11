@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The House That Stopped Claiming Itself": {
+    "id": "__generated_quest_progress__/The House That Stopped Claiming Itself",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The House That Stopped Claiming Itself",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned what became of the diver of hull-room forty-one, her house's claim has been settled at the Salvage Rights Office, and the clerk has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The House That Stopped Claiming Itself"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 326
+      }
+    }
+  }
+}

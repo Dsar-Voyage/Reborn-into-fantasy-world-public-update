@@ -1,0 +1,30 @@
+{
+  "cue_chronomancer": {
+    "id": "cue_chronomancer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_chronomancer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Chronomancer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]ime\\b|[Ss]low|[Hh]aste|[Ss]peed|[Cc]lock|[Rr]ewind|[Ll]ate\\b|[Ee]arly|[Ss]econd|[Ff]reeze"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Tt]ime\\b|[Ss]low|[Hh]aste|[Ss]peed|[Cc]lock|[Rr]ewind|[Ll]ate\\b|[Ee]arly|[Ss]econd|[Ff]reeze)/.test(_A)){skip=true;}else{var K='cue_chronomancer',T='Chronomancer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Chronomancer: when speed, timing or time itself matters, the character feels it like a draught: an ally can be hastened, a foe slowed, a falling teacup sent back five seconds. Extra result: a precise moment is caught or bought, at a heavy cost in mana. Nothing they do can rewrite a death, and the Academy is very clear on that. They are always slightly late or slightly early and blame the other one; clockmakers find them disturbing company.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 364
+      }
+    }
+  }
+}

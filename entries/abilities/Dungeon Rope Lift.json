@@ -1,0 +1,24 @@
+{
+  "Dungeon Rope Lift": {
+    "id": "Dungeon Rope Lift",
+    "components": {
+      "Ability": {
+        "name": "Dungeon Rope Lift",
+        "description": "Rig a pulley lift with rope, a beam and a counterweight down a dungeon shaft, a well or a cliff, so the party and its gear descend and climb back safely. Grants the bonus to vertical travel and hauling. Costs an hour to rig and fifty metres of good rope at ten Gold. It creaks horribly and every monster on the floor below hears you coming. Overload it and the rope snaps, and anything that climbs can use your lift too.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1162
+      }
+    }
+  }
+}

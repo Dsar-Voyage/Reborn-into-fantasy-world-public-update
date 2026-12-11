@@ -1,0 +1,33 @@
+{
+  "Restock the Cool Room": {
+    "id": "Restock the Cool Room",
+    "components": {
+      "Quest": {
+        "name": "Restock the Cool Room",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild post at the Sulphur Mouth, with the Innkeepers' Association",
+        "mainObjective": "Carry the month's supplies down to the Cool Room and restring the guide rope across the Sauna Floor",
+        "questLocation": "The Sulphur Warrens",
+        "questStatement": "D-rank delivery, posted at the Sulphur Mouth: the Cool Room off the ninth floor is overdue its monthly restock of towels, water skins and salt biscuits, and the Guild's guide rope through the Sauna Floor has been cut in places. Parties are coming up soaked, lost and hungry.",
+        "questDesignBrief": "A delivery to a floor, which means nine floors of carrying. Vent beetles (E) in the Egg-Boiling Gallery steal anything edible; the Lava-Light Halls hold fire salamanders (D), steam traps and thin lava crusts; the fifth-floor matriarch can be fought or slipped by a party that keeps to the walls. The Sauna Floor is the real job: rope restrung by touch in steam so thick a lantern lights a hand's breadth, while fire spirits (D) hunt by body warmth. Cold magic, wet cloth and good rope-work all help. Dropping the supplies to fight is the usual way to lose them.\nComplication: the rope was not cut by monsters: a D-rank party trapped on the eighth floor cut it for a stretcher, and they are still down there.\nPays: the post pays 70 Gold for a full restock with the rope restrung; the Association adds 20 Gold for each member of the trapped party brought up alive.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Cool Room has been fully restocked, the guide rope across the Sauna Floor has been restrung, and the party has come back up to the Sulphur Mouth and been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "load",
+        "status": "hidden",
+        "objectives": {
+          "load": true,
+          "rope": true,
+          "cool": true,
+          "dMJPg8v4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
+      }
+    }
+  }
+}

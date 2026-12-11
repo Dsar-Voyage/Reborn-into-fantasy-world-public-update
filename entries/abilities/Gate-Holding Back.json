@@ -1,0 +1,24 @@
+{
+  "Gate-Holding Back": {
+    "id": "Gate-Holding Back",
+    "components": {
+      "Ability": {
+        "name": "Gate-Holding Back",
+        "description": "Brace your back and arms against a collapsing gate, a falling portcullis or a crumbling tunnel roof and hold it open while the whole party escapes underneath: it stays up as long as you hold, with the bonus to the strength check each turn. Costs health every turn you hold, not only stamina, and you must be the last one through or let go and leap. Anything collapsing faster than a gate, or a whole dungeon floor, is beyond even you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 388
+      }
+    }
+  }
+}

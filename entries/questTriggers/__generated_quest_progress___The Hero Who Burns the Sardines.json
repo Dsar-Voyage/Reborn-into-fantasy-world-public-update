@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Hero Who Burns the Sardines": {
+    "id": "__generated_quest_progress__/The Hero Who Burns the Sardines",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Hero Who Burns the Sardines",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The summoned hero from the empty galley has been found, his sealed orders have been opened or refused by his own choice, the prefect has been told where he stands, and the prefect has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Hero Who Burns the Sardines"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 86
+      }
+    }
+  }
+}

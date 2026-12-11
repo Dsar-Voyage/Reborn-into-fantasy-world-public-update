@@ -1,0 +1,33 @@
+{
+  "Destinies Sold Here: The Recall": {
+    "id": "Destinies Sold Here: The Recall",
+    "components": {
+      "Quest": {
+        "name": "Destinies Sold Here: The Recall",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant of Destinies, who left a jar on approval",
+        "mainObjective": "Recall a batch of Doomed Village destinies sold at Reedwater before the doom arrives",
+        "questLocation": "Reedwater",
+        "questStatement": "The Merchant of Destinies sold a crate of destinies at the Reedwater floating market last season, mislabelled as Prosperous Harvest. They were Doomed Village. The flood they promise is three weeks out, and the jars are on forty kitchen shelves.",
+        "questDesignBrief": "A recall notice with a deadline. Every household that bought a jar has to be found, persuaded and parted from it, and some have grown fond of their jar. The doom is a real, coming flood on the delta, and destiny is stubborn: the more jars recalled, the smaller it gets, and the last few are the hardest. Breaking a jar releases its thread wildly; returning it to the merchant ends it cleanly. The party can also fight the flood itself, with levees, magic or a deal with whatever lives in the river.\nComplication: the Merchant of Destinies will buy the recalled jars back at full price, and a Reedwater councillor is quietly reselling them.\nPays: the Reedwater council pays 1,500 Gold for the village, and the Merchant of Destinies refunds the jars and offers the party one destiny at cost.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Doomed Village destinies sold at Reedwater have been recalled, broken or neutralised and the coming flood has been prevented or survived with the village intact. A plan or a partial recall does not count."
+        },
+        "activeObjectiveId": "R6AYW_vC",
+        "status": "hidden",
+        "objectives": {
+          "recall": true,
+          "flood": true,
+          "R6AYW_vC": true,
+          "LLsyk_kD": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 376
+      }
+    }
+  }
+}

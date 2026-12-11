@@ -1,0 +1,29 @@
+{
+  "Shadow Strike": {
+    "id": "Shadow Strike",
+    "components": {
+      "Ability": {
+        "name": "Shadow Strike",
+        "description": "Strike from hiding or from behind for heavy piercing damage with the bonus, aiming for the gap in the armour. You seem to step out of the target's own shadow. Costs stamina and requires that the target not be aware of you this turn. Once seen you cannot use it until you hide again, and a Living Armor has no vitals to find.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Assassin",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 10
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

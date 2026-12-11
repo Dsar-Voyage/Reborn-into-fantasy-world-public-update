@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Lesser God's Complaint": {
+    "id": "__generated_quest_progress__/A Lesser God's Complaint",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Lesser God's Complaint",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The god's name has come off the Temple of the Fortunate Pull's rate-up banner, or the god has accepted another settlement, and the god has left the borrowed body satisfied. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Lesser God's Complaint"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 402
+      }
+    }
+  }
+}

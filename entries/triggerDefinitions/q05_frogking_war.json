@@ -1,0 +1,49 @@
+{
+  "q05_frogking_war": {
+    "id": "q05_frogking_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_frogking_war",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Frogking's Mire Palace"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lily Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Earplugs for the Frog War",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Lily Gate asking the Guild clerk for work, buying earplugs, or asking about the frog-men's war on Reedwater?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Earplugs for the Frog War"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Guild clerk at the stilt hut taps the defence notice nobody has taken, 40 Gold a head, E rank, and sells the party earplugs while explaining: two hundred frog-men march on Reedwater every dusk, singing, a little further each night, over a fishing net. He would like to know which net. Behind him a frog-man guard croaks a challenge and accepts the answer 'hello'. The player may refuse; the clerk sells earplugs regardless."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 201
+      }
+    }
+  }
+}

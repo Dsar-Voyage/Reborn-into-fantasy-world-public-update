@@ -1,0 +1,25 @@
+{
+  "Dungeon Mop": {
+    "id": "Dungeon Mop",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dungeon Mop",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A long-handled mop with a wheeled bucket and a folding sign reading WET FLOOR in four scripts. It cleans dungeon floors of slime, blood and the residue of failed fireballs, and slimes fear it on sight, oozing away from the bucket. The sign has saved adventurers from slipping into pit traps at least twice. About 5 Gold. [ The First Dungeon maintenance office | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "value": 4
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 259
+      }
+    }
+  }
+}

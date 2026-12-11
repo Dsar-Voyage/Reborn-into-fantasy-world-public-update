@@ -1,0 +1,66 @@
+{
+  "Town Guard": {
+    "id": "Town Guard",
+    "components": {
+      "Trait": {
+        "name": "Town Guard",
+        "description": "🏮 A member of the town watch with a spear, a lantern and a list of people banned from the bakery. You know every alley, every drunk and every shortcut, and you have seen everything at least twice. You gain +10 spear_fighting, +5 perception, +5 intimidation, +2 vitality and +20 health, learn Goblin-Distance Poke and Drunk-Dispersal Stare, and start with an Iron Spear, Leather Armor and a Lantern. The pay is poor and the paperwork worse.",
+        "traitNarrativeEffects": "A town guard is local law: shopkeepers wave, children ask to hold the spear and thieves cross the street. The narration should make the town the guard's dungeon, full of known faces, small crimes and the occasional monster in the sewers. Their authority ends at the town wall, and nobles, adventurers with a high Guild rank and the guard captain's nephew test it constantly. They hold a doorway well and keep drunks moving, but a real monster or a skilled fighter is beyond a watchman's training. The trait grows from night rounds to sergeant to the one guard the town trusts when the dungeon overflows. Portrait: a stiff leather jerkin with a town badge, an iron spear, a lit lantern on a pole hook, a helmet with a dented crest and tired, kind eyes.",
+        "skills": [
+          {
+            "skill": "spear_fighting",
+            "modifier": 10
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Goblin-Distance Poke",
+          "Drunk-Dispersal Stare"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Spear",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          },
+          {
+            "item": "Lantern",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1421
+      }
+    }
+  }
+}

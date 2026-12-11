@@ -1,0 +1,49 @@
+{
+  "q04_willowbank_crate": {
+    "id": "q04_willowbank_crate",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_willowbank_crate",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Willowbank Wharf"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Timber Quay"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Crate That Walks Upstream",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Willowbank quay, waiting for a barge, working or asking for work or news, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Crate That Walks Upstream"
+          },
+          {
+            "type": "story",
+            "instruction": "WILLOWBANK REQUEST (once): the wharf-master leans out of his tarred hut, raises his brass speaking-trumpet and addresses the party across ten paces of quay at full volume: does anyone here know where a crate goes? A pale elven crate, 'do not open', consigned to the Crown Prince, aboard every barge for a month, never arrived. 40 Gold, E rank, and he will lower the trumpet if they say yes. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
+  }
+}

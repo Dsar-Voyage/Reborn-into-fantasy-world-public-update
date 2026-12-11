@@ -1,0 +1,24 @@
+{
+  "Chairman Out-Trading": {
+    "id": "Chairman Out-Trading",
+    "components": {
+      "Ability": {
+        "name": "Chairman Out-Trading",
+        "description": "Sit across from the Merchant's Guild chairman and beat them at a deal: the shipping rights, the guild seat, the dowry contract. Grants the bonus to trade against the most skilled merchant in the room, and wins one major contract. Once a year; costs weeks of preparation and every favour you hold. The chairman never forgets a loss and will spend a year trying to win it back, and the whole Guild now treats you as a rival power rather than a customer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 1242
+      }
+    }
+  }
+}

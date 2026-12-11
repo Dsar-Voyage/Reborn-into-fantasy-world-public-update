@@ -1,0 +1,29 @@
+{
+  "Arcane Insight": {
+    "id": "Arcane Insight",
+    "components": {
+      "Ability": {
+        "name": "Arcane Insight",
+        "description": "Read a spell, ritual, curse or magical device as it is cast or on sight: its school, its weakness, its counter. Your eyes glow and glyphs scroll faintly in the air before you. Grants the bonus to arcane_lore and to your next counter. Costs mana and a turn of study. A spell you have never seen before yields only guesses, and the cheats of Visitors read as static.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sage",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 15
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

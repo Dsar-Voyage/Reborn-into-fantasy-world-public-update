@@ -1,0 +1,49 @@
+{
+  "q01_hammerdeep_humming_blade": {
+    "id": "q01_hammerdeep_humming_blade",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_hammerdeep_humming_blade",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hammerdeep Hall"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hundred Forges"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Blade That Hums at Night",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Hundred Forges, commissioning work, watching the smiths, or asking about the hall's mithril or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Blade That Hums at Night"
+          },
+          {
+            "type": "story",
+            "instruction": "A HUM ON THE RACKS (once): forge-master Hild Steelword, walking the terraces with a lamp, stops by a rack of finished blades and holds up a hand for quiet. One of the swords is humming in a key nothing else in the cavern matches. She tells the party bluntly that the mithril has been strange since the deep shaft was sealed, and she will pay 700 Gold for the reason. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
+  }
+}

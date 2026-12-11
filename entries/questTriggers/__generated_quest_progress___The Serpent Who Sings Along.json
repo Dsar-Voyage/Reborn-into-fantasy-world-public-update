@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Serpent Who Sings Along": {
+    "id": "__generated_quest_progress__/The Serpent Who Sings Along",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Serpent Who Sings Along",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A full show night at Seafoam Stage has been played with the young sea serpent kept off the pier end, nobody was hurt, and the serpent was not killed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Serpent Who Sings Along"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 184
+      }
+    }
+  }
+}

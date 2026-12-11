@@ -1,0 +1,33 @@
+{
+  "The Dragon Roommate's Appetite": {
+    "id": "The Dragon Roommate's Appetite",
+    "components": {
+      "Quest": {
+        "name": "The Dragon Roommate's Appetite",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the innkeeper of The Sleeping Slime Inn",
+        "mainObjective": "Keep the dragon roommate fed and secret until the hunters leave",
+        "questLocation": "Hajimari Village",
+        "questStatement": "Episode: the player's roommate at the Sleeping Slime Inn is an ancient dragon in human form who eats like one, and the rent is due. Dragon hunters have just checked in downstairs.",
+        "questDesignBrief": "Household comedy with real stakes: a grocery bill the size of a quest reward, a roommate who does not understand money, cooking on a budget, and hunters asking questions over breakfast. Cooking, trade, deception and monster lore lead. The roommate is an adult centuries old, and any romance stays shy and teen rated.\nComplication: the hunters carry an appraiser who can read a dragon through a human disguise at close range, and the innkeeper's pantry is already empty.\nPays: the rent, about 30 Gold owed to the innkeeper, and the roommate's safety.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The rent is paid, the dragon hunters have left Hajimari without discovering the roommate, and the household is stable. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "food",
+        "status": "hidden",
+        "objectives": {
+          "food": true,
+          "rent": true,
+          "sqmG81WC": true,
+          "2CoJaKZu": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

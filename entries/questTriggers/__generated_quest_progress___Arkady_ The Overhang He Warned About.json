@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Arkady: The Overhang He Warned About": {
+    "id": "__generated_quest_progress__/Arkady: The Overhang He Warned About",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Arkady: The Overhang He Warned About",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The digger crew has moved out from under the glass overhang, or it has been made safe, because Arkady's warning was believed in time, and nobody was hurt. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Arkady: The Overhang He Warned About"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 449
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Tunnel Shoring": {
+    "id": "Tunnel Shoring",
+    "components": {
+      "Ability": {
+        "name": "Tunnel Shoring",
+        "description": "Cut and fit timber posts and lintels so a tunnel holds: the shoring that keeps a mine standing and a party alive. Grants the bonus to securing any underground passage. Costs an hour and a load of timber per section, about three Gold in wood. Never skip one: the section you did not shore is the one that falls. Shoring holds against settling earth, not against a burrowing worm, an earth mage or a giant stamping overhead.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mining",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1054
+      }
+    }
+  }
+}

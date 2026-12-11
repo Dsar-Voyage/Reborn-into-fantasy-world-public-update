@@ -1,0 +1,33 @@
+{
+  "Audit a Demon's Tax Return": {
+    "id": "Audit a Demon's Tax Return",
+    "components": {
+      "Quest": {
+        "name": "Audit a Demon's Tax Return",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Writ Office of Port Noctara, by a posting at window nine",
+        "mainObjective": "Audit a retired Demon General's tax return, which declares his manor a hobby, and find the truth before his retainers' pensions are cut",
+        "questLocation": "Port Noctara",
+        "questStatement": "D-rank posting at the Writ Office: 'Required, one outside auditor of any people, literate, unrelated to the taxpayer. Fee per form.' A retired Demon General has declared his manor up the coast a hobby, his forty retainers 'friends who visit' and his wyvern a dependant; if the return is false his estate is fined, and the first thing a fined estate cuts is pensions.",
+        "questDesignBrief": "Arithmetic as an adventure: three hundred pages in demon script need a translator, Intelligence or a long night at The Salt Horn. The manor, half a day up the coast road, holds the retainers and the General, a charming old soldier who thinks taxes are tribute and pays them in full in the wrong currency. The truth is kind and messy: the 'friends who visit' are old soldiers he took in when the Army pensioned them badly, and declaring them retainers would make him liable for wages he already pays from his own pocket. A fair audit, a creative one within the law, or a new form for a 'veterans' household' all count. Bribery comes with tea and makes the auditor a criminal.\nComplication: the General's nephew wants the estate fined to buy it cheap, and has submitted a helpful second copy of the return with different numbers.\nPays: the Writ Office pays 80 Gold for an audit filed correctly; the General pays nothing, but his wyvern gives rides.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The retired Demon General's tax return has been audited, the audit filed and accepted at the Writ Office, and his retainers' pensions settled by its result. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "window",
+        "status": "hidden",
+        "objectives": {
+          "window": true,
+          "visit": true,
+          "aVPo8YDh": true,
+          "czfMUJyd": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 323
+      }
+    }
+  }
+}

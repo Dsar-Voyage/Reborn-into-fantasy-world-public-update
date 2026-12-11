@@ -1,0 +1,24 @@
+{
+  "Phoenix Cloak": {
+    "id": "Phoenix Cloak",
+    "components": {
+      "Ability": {
+        "name": "Phoenix Cloak",
+        "description": "Wrap yourself in a cloak of living flame for a scene: melee attackers take fire damage every time they strike you, and cold, frost and ice damage cannot touch you. Drains mana each turn. Your outer cloak and boots are ash by the end unless they are fire-cured, which the tailors of Ember Springs sell for 40 Gold a set. Water spells strip the cloak in a hiss of steam, ranged attackers ignore the danger, and anyone you hug while wearing it will not want another hug.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 496
+      }
+    }
+  }
+}

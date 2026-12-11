@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Over the Bar at Spring Tide": {
+    "id": "__generated_quest_progress__/Over the Bar at Spring Tide",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Over the Bar at Spring Tide",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stranded cargo ship has crossed the bar and is tied up inside Saltpiling's harbour, the serpent's nest was not torn open, and the captain has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Over the Bar at Spring Tide"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 211
+      }
+    }
+  }
+}

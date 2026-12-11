@@ -1,0 +1,49 @@
+{
+  "q01_rattlecart_mail_rider": {
+    "id": "q01_rattlecart_mail_rider",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_rattlecart_mail_rider",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rattlecart Junction"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Switching Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Rider in the Moot Mail Sack",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the junction's switching tower or platform, helping with the sort, watching the carts, or asking about work or the mail?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Rider in the Moot Mail Sack"
+          },
+          {
+            "type": "story",
+            "instruction": "A TICKETLESS RIDER (once): the switch-dwarf swings off her last lever, sees the party and shouts down the speaking-tube for them to come up. In a few lines: someone has ridden the night carts into Hammerdeep for a month in the Moot's mail, and if the Moot hears, it will be her fault. 30 Gold to catch them, and a free bunk for the night sort. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Stamina Spring": {
+    "id": "Stamina Spring",
+    "components": {
+      "Ability": {
+        "name": "Stamina Spring",
+        "description": "Throw a burst of green-gold light at an ally and watch their breathing ease: their stamina refills mid-fight, legs stop shaking, sword arm rises again. Costs mana equal to the stamina given, so a warrior who has run up a mountain can drain a healer dry in one cast. It never fills past their maximum and does nothing for wounds. Overuse on the same ally in one day gives them a jittery, over-caffeinated feeling, and they start talking very fast about their childhood.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 755
+      }
+    }
+  }
+}

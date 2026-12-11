@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Write Down the One-Egg Rule": {
+    "id": "__generated_quest_progress__/Write Down the One-Egg Rule",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Write Down the One-Egg Rule",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The one-egg rule has been written into both of the Salvage Rights Office's ledgers, signed by both clerks and marked with a brood mother's scale, and the families have paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Write Down the One-Egg Rule"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 325
+      }
+    }
+  }
+}

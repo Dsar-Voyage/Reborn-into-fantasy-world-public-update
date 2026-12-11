@@ -1,0 +1,24 @@
+{
+  "Potato Row Planting": {
+    "id": "Potato Row Planting",
+    "components": {
+      "Ability": {
+        "name": "Potato Row Planting",
+        "description": "Plant a field of potatoes, turnips or beans in a single day with a hoe, a sack of seed and pure stubbornness: straight furrows, the right depth, manure where it matters. In a season the crop comes up like everyone else's, just straighter, feeding a household through the winter or selling for a few Gold a sack. Costs a day of back-breaking work and the seed. It does not make anything grow faster, cannot rescue bad soil or drought, and slimes, rabbits and the neighbour's goats will treat the field as a buffet unless someone fences it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "farming",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 932
+      }
+    }
+  }
+}

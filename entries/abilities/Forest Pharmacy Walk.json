@@ -1,0 +1,24 @@
+{
+  "Forest Pharmacy Walk": {
+    "id": "Forest Pharmacy Walk",
+    "components": {
+      "Ability": {
+        "name": "Forest Pharmacy Walk",
+        "description": "Walk any forest for an hour and come back with exactly what the party's injuries and ailments need: willow for pain, moss for bleeding, a bitter root for fever, a cool leaf for burns. Everyone is treated as if a well-stocked Herb Pouch had been at hand. Only if it grows there at all; deserts are not forests, and neither is a dungeon. Takes the hour and leaves you scratched by brambles. It treats ordinary harm, not curses or rare monster venom, and the party must be safe while you search.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 878
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q07_silt_bar_muddy_promise": {
+    "id": "q07_silt_bar_muddy_promise",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_silt_bar_muddy_promise",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Silt Plume Bar"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Packet Lane"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Float the Muddy Promise",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time near the Silt Plume Bar or the packet lane, talking to pilots or fisherfolk, or asking what has run aground?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Float the Muddy Promise"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): heeled over in the mud by the red buoys sits the delta trader 'Muddy Promise', forty passengers on her deck, and a rowing boat puts out from her carrying a Merchant's Guild factor and a sheaf of letters. He offers 100 Gold from the Guild purse to whoever floats her on the spring tide in three days, and mentions that something keeps touching the hull at night. Two or three sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 289
+      }
+    }
+  }
+}

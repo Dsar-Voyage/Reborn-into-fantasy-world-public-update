@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Better Cradle for the Core": {
+    "id": "__generated_quest_progress__/A Better Cradle for the Core",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Better Cradle for the Core",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A new rooting place for the briar treant's core has been agreed with those who must agree, the maze has carried the core there without closing the Yuhana trail, the core is unbroken, and the Court has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Better Cradle for the Core"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 148
+      }
+    }
+  }
+}

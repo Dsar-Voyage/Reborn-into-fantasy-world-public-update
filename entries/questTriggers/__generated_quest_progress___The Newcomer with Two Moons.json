@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Newcomer with Two Moons": {
+    "id": "__generated_quest_progress__/The Newcomer with Two Moons",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Newcomer with Two Moons",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Lodge has formally recognised the newcomer as a Visitor, or she has freely chosen another standing, and the Army clerk's pending file on her has been closed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Newcomer with Two Moons"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 292
+      }
+    }
+  }
+}

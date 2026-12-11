@@ -1,0 +1,24 @@
+{
+  "Spooked Horse Whisper": {
+    "id": "Spooked Horse Whisper",
+    "components": {
+      "Ability": {
+        "name": "Spooked Horse Whisper",
+        "description": "Calm a frightened horse, ox or donkey in one turn: step in at the shoulder, not the face, lower your voice, put a flat hand on its neck and breathe slowly until it copies you. A bolting cart stops, a rearing mount settles and the rider stays aboard. Costs your turn and the risk of a hoof. It works on domestic beasts frightened by noise, fire or monsters; a horse that has just seen a dragon takes several turns, and a wild animal is a different conversation. A rider who keeps whipping the horse undoes it immediately.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 944
+      }
+    }
+  }
+}

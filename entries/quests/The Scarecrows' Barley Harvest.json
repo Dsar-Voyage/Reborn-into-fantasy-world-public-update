@@ -1,0 +1,33 @@
+{
+  "The Scarecrows' Barley Harvest": {
+    "id": "The Scarecrows' Barley Harvest",
+    "components": {
+      "Quest": {
+        "name": "The Scarecrows' Barley Harvest",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the dead farmer's nephew, a Haverly clerk, at the Leaning Scarecrow",
+        "mainObjective": "Get the barley of the Scarecrow Fields harvested without burning the scarecrows",
+        "questLocation": "Scarecrow Fields",
+        "questStatement": "F-rank request from the farmer's nephew, who inherited the deed and cannot reach the farmhouse: get the barley in before it spoils, by any means that leaves him a farm. He has already hired a cheaper party to burn the scarecrows tonight, and would honestly prefer something else.",
+        "questDesignBrief": "A negotiation with three hundred people who cannot talk. The scarecrows chase anyone off the lane, fight boars with a fury the Guild will not grade, and follow the farm year the dead farmer carved into the Harvest Stone, passed down the rows each morning by the Leaning Scarecrow. Reading the stone takes scholarship or patience, and a new line carved into its spiral can schedule a harvest. Working beside them, clearing the boars of Haywain Hollow or returning a hat earns trust. Burning works, ruins the best barley on the plain and costs every neighbouring farm its boar guard. Touching the Leaning Scarecrow's hat brings the whole farm.\nComplication: the cheap Menmura party goes in tonight with torches and lamp oil, and the scarecrows have posted sentries with water buckets; somebody gets hurt unless the party gets there first.\nPays: the nephew pays 15 Gold and a cartload of barley, which Haverly brewers buy at 30 Gold; the Guild pays 8 Gold a head for Haywain Hollow boars.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The barley of the Scarecrow Fields has been harvested or shared by an arrangement the scarecrows accept, the scarecrows have not been burned, and the nephew has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "EUjZYQhM",
+        "status": "hidden",
+        "objectives": {
+          "EUjZYQhM": true,
+          "6KQIjVIx": true,
+          "8mCrFTyY": true,
+          "ZuwBtlq5": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q07_academy_hellhound_thesis": {
+    "id": "q07_academy_hellhound_thesis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_academy_hellhound_thesis",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Basalt Academy of the Dark Arts"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Black Gate Quad"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Hellhound Who Ate a Thesis",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering on the Black Gate Quad, reading the slate notice wall, or asking the Academy's students about field work or what has gone wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Hellhound Who Ate a Thesis"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a dark elf student in a singed hooded robe is pinning a notice to the slate wall by the gate: a lost hellhound pup called Footnote, last seen eating her thesis and heading south-east for the hills. Seeing the party, she asks, very politely and close to tears, whether they take D-rank familiar recoveries: 30 Gold from her and 60 from the Familiar Stables for the pup home, 20 more if the thesis is saved. Two or three sentences; the player may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 277
+      }
+    }
+  }
+}

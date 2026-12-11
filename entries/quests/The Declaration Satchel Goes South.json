@@ -1,0 +1,33 @@
+{
+  "The Declaration Satchel Goes South": {
+    "id": "The Declaration Satchel Goes South",
+    "components": {
+      "Quest": {
+        "name": "The Declaration Satchel Goes South",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Declaration keeper at Declaration House in Cairnmoot",
+        "mainObjective": "Escort the clans' Declaration of Independence from Cairnmoot to the petitions office in Valcastra, or bring it home knowing what it is",
+        "questLocation": "Cairnmoot",
+        "questStatement": "D-rank escort: the western chief will carry the clans' two-hundred-year-old Declaration of Independence to Valcastra this autumn, rain or no rain, and wants guards who will not turn back. It is about six days by coach and carriage through Arcanum Foundry, and people on both sides would rather it never arrived.",
+        "questDesignBrief": "A journey with a trap for cargo. The satchel must stay dry, sealed and in hand through rain, the legion checkpoint on the Foundry road and eastern clansmen who want it to fail quietly. Weather sense, diplomacy and guard work carry it; fighting legion couriers on the road is a crime. The heart of it is the paper. The Declaration is written on the back of the original census return, so handing it in also hands in a completed census, which every keeper has known. The party may learn it from the keeper's journal or a damp corner; which side they show the clerk, or whether they carry it home, is the real ending.\nComplication: the keeper rides along and keeps finding reasons to stop; an eastern rider shadows the party to see the census side read.\nPays: the western chief pays 120 Gold on delivery and 30 more if the satchel arrives dry; the keeper offers her own savings of 20 Gold, honestly, if the party learns the truth and turns back.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Declaration has been handed in at the petitions office in Valcastra, either side up, or the party has deliberately brought it home knowing what its back is, and the western chief has been told. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "depart",
+        "status": "hidden",
+        "objectives": {
+          "depart": true,
+          "eJ-flNsI": true,
+          "-KnDo4og": true,
+          "alHOka2f": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  }
+}

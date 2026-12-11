@@ -1,0 +1,24 @@
+{
+  "Gentle Witness Questions": {
+    "id": "Gentle Witness Questions",
+    "components": {
+      "Ability": {
+        "name": "Gentle Witness Questions",
+        "description": "Question a witness so kindly, slowly and without leading, that they remember what they forgot: the colour of the cloak, a smell of horses, the one word the thief said. Grants the bonus to investigation with witnesses and recovers one forgotten detail. Costs half an hour. Frightened witnesses need tea first, lying witnesses are not cured of lying, and a witness under a memory charm remembers only what the charm allows.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1329
+      }
+    }
+  }
+}

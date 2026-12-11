@@ -1,0 +1,24 @@
+{
+  "Poultice of Drawn Venom": {
+    "id": "Poultice of Drawn Venom",
+    "components": {
+      "Ability": {
+        "name": "Poultice of Drawn Venom",
+        "description": "Chew a mouthful of plantain and snakeweed and pack it into a wound to draw out arrow poison or snakebite before it spreads, the poultice turning green as it pulls. The patient must rest an hour with the poultice in place. Costs the herbs, usually free in any meadow. Magical poisons resist it, monster venom of high rank only slows down, and a patient who keeps moving spreads the poison anyway. It does nothing for the wound itself; a medic still needs to dress it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 874
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "A Slime's First Level": {
+    "id": "A Slime's First Level",
+    "components": {
+      "Quest": {
+        "name": "A Slime's First Level",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the System itself",
+        "mainObjective": "Survive the Beginner's Forest as a slime and reach your first level up",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "Monster start: a newly reincarnated slime in the Beginner's Forest has a status screen, a Unique Skill and level 1, and everything bigger than a mushroom wants to eat it. F-rank parties are culling slimes in the meadow today.",
+        "questDesignBrief": "Monster-start onboarding: absorbing things, learning what the Unique Skill does, avoiding adventurers on slime-culling requests, and meeting a creature that does not want to eat it. Levels come from doing things, not only killing. An awakened slime that can state its name is a person under Verdanian law, which no F-rank party in the meadow knows yet.\nComplication: goblin scouts from the hollow and a culling party from the meadow are both closing in, and a slime that talks is the strangest thing either has seen.\nPays: no Gold, since slimes carry no purse; the stake is the first level up and the first evolution or skill choice.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The slime has reached its first level up and chosen what its first new skill or evolution will be. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "eat",
+        "status": "hidden",
+        "objectives": {
+          "eat": true,
+          "danger": true,
+          "level": true,
+          "Ph4uyqZb": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

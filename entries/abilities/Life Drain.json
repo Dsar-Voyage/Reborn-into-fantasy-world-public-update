@@ -1,0 +1,29 @@
+{
+  "Life Drain": {
+    "id": "Life Drain",
+    "components": {
+      "Ability": {
+        "name": "Life Drain",
+        "description": "Reach out and pull life from a living target as dark damage, restoring part of it to yourself as health. Black-red threads run from them to your hand. Costs mana and a clear line within a few paces; it does not work on the undead, golems or spirits. Holy wards block it, and a Life Affinity healer can reverse the flow mid-drain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Necromancer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 10
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
+  }
+}

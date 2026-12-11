@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Hundred Grudges Bought Cheap": {
+    "id": "__generated_quest_progress__/Three Hundred Grudges Bought Cheap",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Hundred Grudges Bought Cheap",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned what the Merchant's Guild factor means to do with his three hundred bought grudges, and the call-in has been stopped, exposed to the Thane or the Moot, or bought off. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Hundred Grudges Bought Cheap"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Poison Garden Antidote": {
+    "id": "Poison Garden Antidote",
+    "components": {
+      "Ability": {
+        "name": "Poison Garden Antidote",
+        "description": "Read a poison from its victim's lips, nails and breath, then search what grows nearby and brew an antidote from it within an hour. Wyvern venom, nightshade, the Black Market Syndicate's tea and a Demon Continent sting all have answers in the hedgerows if you know where to look. One patient, one hour; failure costs them time and health. It needs living plants within reach, so it fails in a dungeon or on a ship, and a magical poison or curse ignores herbal medicine.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 879
+      }
+    }
+  }
+}

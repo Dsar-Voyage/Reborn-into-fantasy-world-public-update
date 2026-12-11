@@ -1,0 +1,33 @@
+{
+  "Eight Days to Light the Seventh Smokehouse": {
+    "id": "Eight Days to Light the Seventh Smokehouse",
+    "components": {
+      "Quest": {
+        "name": "Eight Days to Light the Seventh Smokehouse",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the smokehouse women of Gullcliff's cliff stair",
+        "mainObjective": "Light the seventh smokehouse, smoke and sell its first batch of herring, and hold it at the Herring Fair against the buyer's offer",
+        "questLocation": "Gullcliff",
+        "questStatement": "Slow Life: by the row's custom, a smokehouse on Gullcliff's stair that has not smoked by the Herring Fair goes back to the row, and the seventh has been cold since spring. The fair is eight days off, the boats are coming up the crane light, and a smiling buyer at The Bitten Net has offered 900 Gold for the lease.",
+        "questDesignBrief": "A craft and village story. Peat that draws, salt in the right measure, split fish hung by the hundred on rods and a fire watched through the night are the work; herring must be bought from boats with little to sell, caught from a hired boat at 10 Gold a day, or fetched from the Codbank Shoals a day east. The six other houses help a smoker who listens and freeze out one who lectures. A string sells for 1 Gold and a barrel for 15, and a first batch of a hundred strings is the row's test. The empty nets have their own cause under the Kraken Bench, which is another tale; this quest needs only herring enough to prove the house.\nComplication: the buyer is a Black Market Syndicate agent who wants the seventh house because its back wall stands over a sea cave, and he will quietly spoil a batch if he cannot buy the lease.\nPays: the seventh smokehouse kept for good, the row's welcome, a free pint at The Bitten Net whatever the bench says, and the takings of the first batch.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The seventh smokehouse has smoked and sold its first batch of herring and is still held by the player after the Herring Fair, or the player has knowingly sold the lease. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "fire",
+        "status": "hidden",
+        "objectives": {
+          "fire": true,
+          "batch": true,
+          "fair": true,
+          "qsFaafcj": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 406
+      }
+    }
+  }
+}

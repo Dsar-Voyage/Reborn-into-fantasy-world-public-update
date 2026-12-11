@@ -1,0 +1,24 @@
+{
+  "Pack Leader Recognition": {
+    "id": "Pack Leader Recognition",
+    "components": {
+      "Ability": {
+        "name": "Pack Leader Recognition",
+        "description": "Live among the wild animals of one region until they accept you as their pack leader: hunt with them, keep their territory, win a challenge from the old leader. For a season the region's wolves, bears, deer and birds follow simple orders: watch this road, drive off those goblins, show us the path. Costs a season of living as they do. They expect you to lead the hunt and settle their disputes, and if you leave they move on. They will not attack people without a reason, and monsters or tamed beasts are not your pack.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 952
+      }
+    }
+  }
+}

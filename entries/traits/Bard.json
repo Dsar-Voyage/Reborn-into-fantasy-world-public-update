@@ -1,0 +1,62 @@
+{
+  "Bard": {
+    "id": "Bard",
+    "components": {
+      "Trait": {
+        "name": "Bard",
+        "description": "🎵 Songs that lift a party's heart and lull a guard to sleep, and a knack for every rumour in town. Bards are welcome at every inn and trusted at none. You gain +10 performance, +5 persuasion, +5 history_lore, +2 charisma and +20 mana, and start with a Dagger and Traveler's Cloak. You cannot fight your way out of much, and nobles treat you as furniture that talks.",
+        "traitNarrativeEffects": "A bard walks into a tavern and the room reorganises: news, gossip, a free meal, a jealous spouse. Their songs carry mana, steadying allies and softening enemies, and do nothing to what cannot hear. At court they are tolerated entertainment who hear everything. The Thieves' Guild uses them as ears and the Crown as propaganda. The dagger is for show and emergencies. Portrait: colourful or finely cut travelling clothes, a hat with a feather possibly, an instrument slung at the back or in hand, a dagger at the belt, rings; an expressive, open bearing.",
+        "skills": [
+          {
+            "skill": "performance",
+            "modifier": 10
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Inspiring Song",
+          "Lullaby"
+        ],
+        "startingItems": [
+          {
+            "item": "Dagger",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Nine Strokes at Every Turn": {
+    "id": "Nine Strokes at Every Turn",
+    "components": {
+      "Quest": {
+        "name": "Nine Strokes at Every Turn",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the lizardfolk priestess's note on the tide slate",
+        "mainObjective": "Ring the Floating Shrine's tide bell at every turn of the water until its priestess returns, and keep the raft at its mooring while you do",
+        "questLocation": "Floating Shrine of Small Tides",
+        "questStatement": "Shrine duty: the priestess of the Floating Shrine of Small Tides has gone to Reedwater and left a note on the slate: ring the bell at every turn, nine strokes, never late. She will be back after the midnight turn, or the morning one. The fisherfolk say their small tides depend on it, and the mooring rope has been cut twice this month.",
+        "questDesignBrief": "A gentle duty under pressure. Four turns a day are chalked on the slate, each rung in a slow pattern of nine strokes that carries a league along the channel; the pattern's last line has worn off, and the fisherfolk, the eels and the small god remember it differently. Pilgrims arrive between turns and the eels judge their offerings. A missed turn, or a turn rung from a raft that has drifted, counts as the bell rung somewhere else, and the next spring tide would come up the channel in full over hamlets that never built high.\nComplication: a swimmer from the east will cut the mooring again at the midnight turn, and the raft will drift with the bell aboard unless someone watches the post and the bell at once.\nPays: 30 Gold from the offering box and a knotted-reed tide charm from the priestess, fish from the fisherfolk, and one favour from the small god, who will resent owing it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The tide bell has been rung at every turn, on time and at the mooring, until the priestess took it back, with no turn missed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bjm3aZCr",
+        "status": "hidden",
+        "objectives": {
+          "pattern": true,
+          "handover": true,
+          "bjm3aZCr": true,
+          "djF8aUJM": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 407
+      }
+    }
+  }
+}

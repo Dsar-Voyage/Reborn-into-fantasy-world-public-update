@@ -1,0 +1,29 @@
+{
+  "Parallel Cast": {
+    "id": "Parallel Cast",
+    "components": {
+      "Ability": {
+        "name": "Parallel Cast",
+        "description": "Run two minds at once: cast two spells in one turn, or cast while reading, talking or fighting. Your eyes focus on two different points and both hands glow. Costs the mana of both spells and extra stamina. Both spells are cast slightly worse than alone, you cannot run three, and a mind-affinity attack hits both minds at once.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Parallel Thought",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 10
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 117
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "church_village_shrine_revive_short": {
+    "id": "church_village_shrine_revive_short",
+    "components": {
+      "TriggerDefinition": {
+        "name": "church_village_shrine_revive_short",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Shrine"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Hh]eal|[Rr]evive|[Rr]esurrect|[Rr]ais(e|ing)|[Cc]ure|[Pp]ray|[Ss]ave)"
+          },
+          {
+            "type": "npc-health",
+            "npc": "anyPartyNPC",
+            "operator": "lessThanOrEqual",
+            "value": 0
+          },
+          {
+            "type": "player-item",
+            "item": "Gold",
+            "operator": "lessThan",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "CHURCH HEALING: raising a fallen companion here asks 30 Gold and the party holds less, so no rite is performed and no Gold changes hands. The priest still stabilises the companion for free, says the offering is 30 Gold, and points to work that pays."
+          }
+        ],
+        "recurring": true
+      },
+      "Template": {},
+      "Order": {
+        "order": 692
+      }
+    }
+  }
+}

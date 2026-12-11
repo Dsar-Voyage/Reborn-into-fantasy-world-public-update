@@ -1,0 +1,24 @@
+{
+  "Core Crystal Tuning": {
+    "id": "Core Crystal Tuning",
+    "components": {
+      "Ability": {
+        "name": "Core Crystal Tuning",
+        "description": "Open a golem's chest, take out the core and re-cut its facets and rune channels with a fine diamond file until it hums at the right note. The golem runs a week longer on one crystal and can follow two or three linked orders instead of one. An hour per core. Cracked cores explode when they are touched wrongly, dealing lightning damage to everyone at the bench, and the golem is offline the whole time. The Arcanum Foundry charges twenty Gold for this service and will be annoyed to hear you do it yourself.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1032
+      }
+    }
+  }
+}

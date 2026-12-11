@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Four Claims on One Crystal": {
+    "id": "__generated_quest_progress__/Four Claims on One Crystal",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Four Claims on One Crystal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Ownership of the cart-sized crystal has been ruled on at the Claim Office or agreed among the crews without a war at the tube mouth, and the assayer has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Four Claims on One Crystal"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
+      }
+    }
+  }
+}

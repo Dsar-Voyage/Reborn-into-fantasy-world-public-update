@@ -1,0 +1,49 @@
+{
+  "q04_lindmere_hood": {
+    "id": "q04_lindmere_hood",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_lindmere_hood",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lindmere"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Dappled Stag Inn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Hood Up in the Dappled Stag",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at the Dappled Stag Inn, eating, drinking or asking for work or rumours there, rather than just passing through Lindmere?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Hood Up in the Dappled Stag"
+          },
+          {
+            "type": "story",
+            "instruction": "LINDMERE (once): in the Dappled Stag's common room the hooded silk buyer at the corner table sets a stack of exact change in front of an empty chair and looks at the party until one of them sits in it. A Church inquisitor is asking about hooded guests; she would like a few days of other people's attention while she waits for an answer that is late. 80 Gold. She says nothing about who she is. The party may decline, and she will put the coins away without counting."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 160
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "re_misdelivered_cheat": {
+    "id": "re_misdelivered_cheat",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Misdelivered: One Cheat Skill",
+        "targetTurns": 3,
+        "beats": "With a whistle and a thump, a crate stamped THE GODDESS'S OFFICE / FRAGILE / DELIVER TO: TANAKA, H. lands in front of the player and cracks a boulder. In the straw sits a glowing orb labelled [Cheat Skill: Infinite Harvest]. Tanaka is a Visitor two days away who has spent three months without his cheat, failing to grow turnips. A panicked delivery-clerk soul appears, and so does a rival party that wants to sell the orb. If the player tries to use it, the orb refuses, sulks and rolls toward its owner. The player can carry it to Tanaka, send it back through a shrine, sell it, or hand it to the clerk. The scene ends when the player has decided what happens to the orb and acted on it.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_misdelivered_cheat_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the misdelivery: if the orb reached Tanaka, he sends the player a cart of enormous vegetables every season and calls them his best friend. If it went back through a shrine or the clerk, the Goddess's Office sends a thank-you note and a 10 Gold delivery fee. If it was sold, the player is now on a very polite list."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Double-Edged Tempo": {
+    "id": "Double-Edged Tempo",
+    "components": {
+      "Ability": {
+        "name": "Double-Edged Tempo",
+        "description": "Each successful pair of strikes speeds up the next pair, as if the blades were teaching each other: up to three turns of building tempo, and by the third the foe cannot keep up. Costs stamina each turn of the build. Missing once resets it, being knocked down ends it, and heavy armour on you stops you building it at all. Foes who simply back off and make you chase starve it, as do any long pauses to drink a potion.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 290
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Diagnose": {
+    "id": "Diagnose",
+    "components": {
+      "Ability": {
+        "name": "Diagnose",
+        "description": "Examine a patient and name what is wrong, how long they have, and what will fix it, granting the bonus to medicine and herbalism. You check the pulse, the eyes, the tongue, and nod. Costs a turn of examination. Curses and magical afflictions show as 'something is wrong' without detail, and an unwilling patient must be held still.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pharmacist",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
+      }
+    }
+  }
+}

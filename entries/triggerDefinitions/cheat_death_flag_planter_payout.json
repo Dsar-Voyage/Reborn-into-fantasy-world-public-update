@@ -1,0 +1,31 @@
+{
+  "cheat_death_flag_planter_payout": {
+    "id": "cheat_death_flag_planter_payout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_death_flag_planter_payout",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Death Flag Planter"
+          },
+          {
+            "type": "read-boolean",
+            "key": "cheatDfpOn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Death Flag Planter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}const o=S.dfp=S.dfp||{},s=String(check({type:'story'})||''),k=(s.match(/\\b(attack|strike|struck|blade|sword|claw|fang|fight|battle|swing|arrow|parr|dodg|lunge|bite|slash|stab|spell|blow|charg)\\w*/gi)||[]).length;let pay=[],live=0;for(const c in o){const f=o[c];if(!f)continue;if(k>=2){f.f=1;f.q=0;}else if(f.f)f.q++;const h=R('health',c)[0];if(f.f&&(f.q>=2||T>f.t+15)){if(h>0&&W.indexOf(c)>=0)pay.push(c);delete o[c];}else if(T>f.t+30){delete o[c];}else live=1;}if(!live)storage.cheatDfpOn=false;if(!pay.length){skip=true}else{const L=(check({type:'player-level'})||{})[pay[0]]||1;effects.push({type:'player-experience',operator:'add',value:40+8*L,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'DEATH FLAG PLANTER: '+pay.join(' and ')+' planted a death flag and is still standing now the fight is over. The world pays out: a burst of experience and a feeling of smug triumph. One line; companions may groan.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 471
+      }
+    }
+  }
+}

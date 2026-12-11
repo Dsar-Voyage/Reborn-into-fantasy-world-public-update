@@ -1,0 +1,43 @@
+{
+  "Courier": {
+    "id": "Courier",
+    "components": {
+      "Trait": {
+        "name": "Courier",
+        "description": "✉️ You run letters and parcels between towns on foot, trusted by Guilds and lovers alike. You gain +10 navigation and +5 athletics, learn Capital Road Finder, and start with a Courier's Satchel. You know every shortcut, toll bridge and dog on the route. The badge opens gates and buys right of way; bandits know couriers carry little Gold and often a lot of secrets, and a sealed letter is sometimes worth more than a life.",
+        "traitNarrativeEffects": "A courier on foot covers 30 km a day and more when it matters, and gate guards wave the badge through. Make the satchel a box of hooks: the letter the recipient refuses to open, the parcel that ticks, the sealed packet three people want to intercept. Couriers never read what they carry, officially; they know what it is from its weight, its seal and the face that handed it over. The Adventurer's Guild and the Merchant's Guild hire them; the Wyvern Post looks down on them as slow; the Thieves' Guild ambushes them for the secrets. In a fight a courier runs, and is very hard to catch. Limits: weather, bandits, blisters and the occasional letter that should never have been delivered. It grows from local runs to cross-kingdom deliveries that change history by arriving a day early. Portrait: a waxed leather satchel with a Guild courier badge on the strap across the chest, light layered travelling clothes, worn running boots, a lean, ready stance.",
+        "skills": [
+          {
+            "skill": "navigation",
+            "modifier": 10
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Capital Road Finder"
+        ],
+        "startingItems": [
+          {
+            "item": "Courier's Satchel",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
+      }
+    }
+  }
+}

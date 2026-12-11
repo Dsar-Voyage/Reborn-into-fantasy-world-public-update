@@ -1,0 +1,30 @@
+{
+  "cue_idol_manager": {
+    "id": "cue_idol_manager",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_idol_manager",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Idol Manager"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]ooking|[Cc]ontract|[Ss]how|[Pp]erform|[Cc]oncert|[Tt]roupe|[Ss]chedul|[Ss]tage\\b|[Ff]ans\\b"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Bb]ooking|[Cc]ontract|[Ss]how|[Pp]erform|[Cc]oncert|[Tt]roupe|[Ss]chedul|[Ss]tage\\b|[Ff]ans\\b)/.test(_A)){skip=true;}else{var K='cue_idol_manager',T='Idol Manager',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Idol Manager: around shows, stages, fans and contracts the character's mind turns to logistics: who is late, who is hungry, which clause steals the gate money, how many seats are left. Extra result: they renegotiate a booking a few Gold upward, move a crowd, get a performer (or a party member) on stage and off again on time, and tell a duke the show is sold out without starting a feud. Performers rely on them; promoters dread them; fans try to bribe them for a backstage pass.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 415
+      }
+    }
+  }
+}

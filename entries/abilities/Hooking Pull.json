@@ -1,0 +1,24 @@
+{
+  "Hooking Pull": {
+    "id": "Hooking Pull",
+    "components": {
+      "Ability": {
+        "name": "Hooking Pull",
+        "description": "Hook the curved blade behind a foe's shield, leg or neck and pull hard: they are dragged off balance, their guard opens for the party, and the blade nicks them for light slashing damage as it comes free. Costs stamina. Strong or heavy foes, ogres, minotaurs and armoured knights, may not move at all, in which case you are hooked to them, and a foe with nothing to hook, a slime or a swarm of insects, ignores it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 309
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Wax Copy of the League Seal": {
+    "id": "__generated_quest_progress__/The Wax Copy of the League Seal",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Wax Copy of the League Seal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The wax copy of the League's seal has been found and destroyed or surrendered to the League, the forged permits have been traced to the crew and whoever protected them, and the League has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Wax Copy of the League Seal"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
+  }
+}

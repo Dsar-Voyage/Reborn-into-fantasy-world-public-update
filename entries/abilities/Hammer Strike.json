@@ -1,0 +1,24 @@
+{
+  "Hammer Strike": {
+    "id": "Hammer Strike",
+    "components": {
+      "Ability": {
+        "name": "Hammer Strike",
+        "description": "Swing the smith's hammer with a forger's precision, dealing bludgeoning damage and denting the target's armour so it protects less for the scene. The blow lands with the ring of an anvil. Costs stamina and must hit metal or shell to dent anything; against cloth, scales and flesh it is an ordinary hammer blow. Slow, and an agile foe sidesteps it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blacksmith",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 63
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "visit_recruiter_offer_fallback": {
+    "id": "visit_recruiter_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_recruiter_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_recruiter",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Excellent Benefits: Return to Sender",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Excellent Benefits: Probationary Period",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Excellent Benefits: Return to Sender"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Excellent Benefits: Probationary Period"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_recruiter",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Recruiter With Excellent Benefits: \"Excellent Benefits: Return to Sender\" (stand against them) and \"Excellent Benefits: Probationary Period\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 499
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Sticky Fingers Reflex": {
+    "id": "Sticky Fingers Reflex",
+    "components": {
+      "Ability": {
+        "name": "Sticky Fingers Reflex",
+        "description": "Snatch a dropped key, a thrown dagger, a falling ring, a tossed coin purse or a rolling gemstone out of the air before anyone else can touch it. Once a turn, the bonus applies to the grab, and in a scramble for loot you come up with the best piece. Costs light stamina. It only works on small things within arm's reach, a thrown dagger still cuts if you misjudge the handle, and a mimic disguised as a treasure chest is no longer small.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 420
+      }
+    }
+  }
+}

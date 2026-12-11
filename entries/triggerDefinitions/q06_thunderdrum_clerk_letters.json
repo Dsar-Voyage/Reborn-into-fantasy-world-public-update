@@ -1,0 +1,45 @@
+{
+  "q06_thunderdrum_clerk_letters": {
+    "id": "q06_thunderdrum_clerk_letters",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_thunderdrum_clerk_letters",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Throw the Army's Champion"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Levy Clerk's Unsent Letters",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Red Iron Hold"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Levy Clerk's Unsent Letters"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): after the feast, the slight demon levy clerk comes to the party with ink on his fingers and a small key, and unlocks the second drawer of his desk: letters to the Castle, never sent, proving the double levy was written by a Demon General's staff. He asks them to carry the letters to the high chief at Red Iron Hold before the new-moon vote; the high chief, he has heard, pays for the truth. The party may refuse; he will lock the drawer again, sadly."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 246
+      }
+    }
+  }
+}

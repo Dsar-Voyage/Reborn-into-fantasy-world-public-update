@@ -1,0 +1,24 @@
+{
+  "Rewind the Spill": {
+    "id": "Rewind the Spill",
+    "components": {
+      "Ability": {
+        "name": "Rewind the Spill",
+        "description": "Point at one small object and undo its last few seconds: a dropped vase leaps back to the shelf, a spilled healing potion pours itself back into the bottle, a cracked cup knits whole. Alchemists' Circle members weep with joy. Costs a little mana and deals no damage, though it can save you the acid damage of a dropped flask. Only small things, only the last few seconds, and only once per object per day. People, alive or dead, are out of reach, as are wounds, spells and anything enchanted, and nobody believes you about the vase.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 599
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Withheld Tithe of Colony Nine": {
+    "id": "The Withheld Tithe of Colony Nine",
+    "components": {
+      "Quest": {
+        "name": "The Withheld Tithe of Colony Nine",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild bounty board at the Granary Hatch",
+        "mainObjective": "Defeat the grain golem in the silo and bring out the Tithe Strongroom's treasure intact",
+        "questLocation": "The Counted Cellars",
+        "questStatement": "D-rank treasure run posted by the Guild: the Tithe Strongroom behind the grain golem's silo holds a century of withheld tithe in coin and seed-gold, grain that grows a full crop in a season. The core is worth 60 Gold, the treasure a great deal more, and parties keep coming out without their boots.",
+        "questDesignBrief": "A full dungeon clear with a cursed exit. The party fights or bargains down five floors: rats, the rat king, the Ant Lattice with its collapsing grain walls, then the grain golem at the top of D, which sheds grain as it fights until the floor rises to the waist and ants stream in to rebuild it. Fire works and is dangerous in a silo; breaking the iron hoops works; sabotaging the ants' supply works slowly. Then the strongroom subtracts whatever is carried out from the boards, and lately from the people carrying it, boots first. Declaring the haul on the boards, leaving the coin, or carrying only seed-gold for Colony Fourteen's poor fields are all ways out.\nComplication: the legion tally clerk considers every coin legion property, the Guild considers it loot, and the tithe ledger says it was hidden to feed a starving colony.\nPays: the Guild pays 60 Gold for the core and 15 for the rat king's tails; what the party keeps from the strongroom is between them, the clerk and the boards.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The grain golem has been defeated or bargained with, and the party has come out of the Counted Cellars with treasure from the Tithe Strongroom and all their belongings, boots included. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "sriRiJQk",
+        "status": "hidden",
+        "objectives": {
+          "strongroom": true,
+          "exit": true,
+          "sriRiJQk": true,
+          "FxJG-Yiq": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
+  }
+}

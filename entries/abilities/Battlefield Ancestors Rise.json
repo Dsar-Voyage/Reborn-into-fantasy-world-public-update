@@ -1,0 +1,24 @@
+{
+  "Battlefield Ancestors Rise": {
+    "id": "Battlefield Ancestors Rise",
+    "components": {
+      "Ability": {
+        "name": "Battlefield Ancestors Rise",
+        "description": "Stand on an old battleground and call every spirit that died there to fight beside you: ghostly soldiers rise in rows and strike your foes with holy and mind damage for two turns. Once a day, and it costs most of your mana. The spirits want to be remembered, so you must learn their names and see them honoured, or they come back to complain every night for a month. On ground with no old deaths, nothing answers, and soldiers who see the ghosts rise rarely stay to finish the fight.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 688
+      }
+    }
+  }
+}

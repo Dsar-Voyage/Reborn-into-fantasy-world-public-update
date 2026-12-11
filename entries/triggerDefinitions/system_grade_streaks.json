@@ -1,0 +1,25 @@
+{
+  "system_grade_streaks": {
+    "id": "system_grade_streaks",
+    "components": {
+      "TriggerDefinition": {
+        "name": "system_grade_streaks",
+        "conditions": [
+          {
+            "type": "action-success-level",
+            "operator": "greaterThanOrEqual",
+            "value": "F Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const L=['F Rank','E Rank','D Rank','C Rank','B Rank','A Rank','S Rank'];\nlet g=null;for(const v of L){if(check({type:'action-success-level',operator:'equals',value:v})){g=v[0];}}\nconst T=check({type:'game-tick'}),S=storage.grade=storage.grade||{h:[],c:0,lt:-999,ct:-999,st:-999};\nif(!g){skip=true}else{const prev=S.h.length?S.h[S.h.length-1]:null;S.h.push(g);if(S.h.length>5)S.h.shift();\nconst hi=g==='A'||g==='S',lo=g==='E'||g==='F';S.c=hi?S.c+1:0;S.lo=lo?(S.lo||0)+1:0;let say=null;\nif(prev==='F'&&(g==='C'||g==='B'||hi)&&T-S.lf<=10){say=\"GRADE: a comeback. Right after a wipeout, the party's action has come good; the System notices in one small window, for example [Comeback logged. Style points: yes.]. One line, no reward, no number changes.\";}\nelse if(hi&&S.c===3&&T-S.ct>20){S.ct=T;say=\"GRADE: three A Rank or better results in a row. The System opens a small combo counter in the corner of everyone's vision, [Combo x3], and keeps it until the streak breaks. One line; it grants nothing.\";}\nelse if(hi&&S.c===5&&T-S.st>200){S.st=T;say=\"GRADE: five A Rank or better results in a row. The System is visibly excited: [Combo x5] and [Title acquired: On a Roll], a Title only, worth nothing but bragging and a nickname at the next tavern. One or two lines.\";}\nelse if(lo&&S.lo===3&&T-S.lt>30){S.lt=T;say=\"GRADE: three misses or wipeouts in a row. The System, gently and never mocking, shows one tutorial tip that fits what keeps going wrong in this scene (a better angle, a skill the character has but has not used, a reminder of the enemy's tell). One line; advice only, no bonus.\";}\nif(g==='F')S.lf=T;\nif(say){effects.push({type:'story',instruction:say});}else{skip=true;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 646
+      }
+    }
+  }
+}

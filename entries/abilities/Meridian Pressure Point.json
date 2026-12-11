@@ -1,0 +1,24 @@
+{
+  "Meridian Pressure Point": {
+    "id": "Meridian Pressure Point",
+    "components": {
+      "Ability": {
+        "name": "Meridian Pressure Point",
+        "description": "Strike a precise point on a foe's arm, leg or neck and numb the limb for two turns: a sword drops, a leg buckles, or a charging bandit forgets how to run. Costs a little stamina and needs a clean hit on a living body. Works on humans, elves, beastkin and most people. Dragons, demons and golems have different meridians or none at all, and thick armour hides the points. A strong healer undoes it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "qi_cultivation",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 719
+      }
+    }
+  }
+}

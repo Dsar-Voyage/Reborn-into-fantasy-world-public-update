@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Undo the Charm Malfunction": {
+    "id": "__generated_quest_progress__/Undo the Charm Malfunction",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Undo the Charm Malfunction",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Every misfired Charm in Central Market has been undone by sunset and the market is back to normal. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Undo the Charm Malfunction"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

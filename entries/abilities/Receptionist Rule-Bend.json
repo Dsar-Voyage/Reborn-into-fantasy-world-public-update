@@ -1,0 +1,24 @@
+{
+  "Receptionist Rule-Bend": {
+    "id": "Receptionist Rule-Bend",
+    "components": {
+      "Ability": {
+        "name": "Receptionist Rule-Bend",
+        "description": "Lean on the guild counter and talk the receptionist into bending one small rule: an F-rank on an E-rank herb quest, a deadline moved a day, a late report accepted without the fine. Grants the bonus to persuasion with guild, shop and office staff. Costs a sincere reason and a favour owed. She writes your name in a small book under the counter, and the next time she needs a volunteer for the sewer rats, you are it. Big rules, such as rank limits on monster hunts, do not bend.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1196
+      }
+    }
+  }
+}

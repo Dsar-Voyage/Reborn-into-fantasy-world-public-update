@@ -1,0 +1,24 @@
+{
+  "Shadow Puppet Scout": {
+    "id": "Shadow Puppet Scout",
+    "components": {
+      "Ability": {
+        "name": "Shadow Puppet Scout",
+        "description": "Peel your shadow off the floor and send it ahead flat along the ground to peek round a corner, under a door or into a goblin camp, then call it back to whisper what it saw. Costs mana and your own sight while it scouts. It can be trodden on, and you feel it in your foot, like a stubbed toe that takes dark damage of a small kind. It cannot cross bright light, cannot pick anything up, and a light mage who spots it can pin it in place until you beg.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 574
+      }
+    }
+  }
+}

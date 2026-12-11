@@ -1,0 +1,24 @@
+{
+  "Slime Ceasefire": {
+    "id": "Slime Ceasefire",
+    "components": {
+      "Ability": {
+        "name": "Slime Ceasefire",
+        "description": "Stop an attacking slime, horned rabbit or small beast in its tracks: freeze, crouch, make a low clicking sound and hold its gaze without threat. It stops attacking and stares at you, confused, for a few turns, long enough for the party to walk around it or for a novice to escape. Costs your turn and your whole attention; you cannot attack while it holds. Hungry, wounded or cornered beasts may still bite, anything above a small beast ignores you, and the moment someone else strikes it the ceasefire is over.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 946
+      }
+    }
+  }
+}

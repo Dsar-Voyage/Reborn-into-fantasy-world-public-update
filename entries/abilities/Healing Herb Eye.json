@@ -1,0 +1,24 @@
+{
+  "Healing Herb Eye": {
+    "id": "Healing Herb Eye",
+    "components": {
+      "Ability": {
+        "name": "Healing Herb Eye",
+        "description": "Spot Healing Herbs from ten paces by the silver underside of their leaves and pick them at the stem without bruising, so the Adventurer's Guild pays full rate, about a Gold for five, on F-rank gathering quests. Their poisonous twin, the itching nettle-look-alike, no longer fools you. Costs nothing but walking. It works only where the herbs grow, mostly Beginner's Forest edges and meadows, and over-picking one patch leaves nothing for next week, which other gatherers will remember.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 872
+      }
+    }
+  }
+}

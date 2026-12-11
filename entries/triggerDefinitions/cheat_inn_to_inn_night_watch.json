@@ -1,0 +1,25 @@
+{
+  "cheat_inn_to_inn_night_watch": {
+    "id": "cheat_inn_to_inn_night_watch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_inn_to_inn_night_watch",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Inn-to-Inn Fast Travel"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const s=String(check({type:'story'})||''),n=(s.match(/\\b(night|midnight|moonlight|moonlit|dusk|nightfall|after dark|evening|lamplight|candlelight|starlight)\\b/gi)||[]).length,d=(s.match(/\\b(dawn|morning|sunrise|noon|midday|afternoon|daylight|sunlit|sunshine)\\b/gi)||[]).length,T=check({type:'game-tick'});if(n>d)storage.cheatInnNight=T;else if(d>n)storage.cheatInnNight=-99;"
+      },
+      "Template": {},
+      "Order": {
+        "order": 448
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "bond_offer_sorrel_2": {
+    "id": "bond_offer_sorrel_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_sorrel_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sorrel Moonhearth",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sorrel: The Man Who Was Given a Purse",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Sorrel: The Kind Half of a Cartload"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sorrel: The Man Who Was Given a Purse"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Sorrel Moonhearth trusts the party enough to ask them to walk the road toward Hajimari with them and say why. Next time Sorrel shares a scene with them, Sorrel raises it in their own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 510
+      }
+    }
+  }
+}

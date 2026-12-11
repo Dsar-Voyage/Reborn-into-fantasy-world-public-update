@@ -1,0 +1,30 @@
+{
+  "cue_cultivator": {
+    "id": "cue_cultivator",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_cultivator",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Cultivator"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Mm]editat|[Cc]ultivat|[Qq]i\\b|[Bb]reakthrough|[Pp]ill|[Ww]aterfall|[Jj]unior|[Bb]reath|[Pp]alm"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Mm]editat|[Cc]ultivat|[Qq]i\\b|[Bb]reakthrough|[Pp]ill|[Ww]aterfall|[Jj]unior|[Bb]reath|[Pp]alm)/.test(_A)){skip=true;}else{var K='cue_cultivator',T='Cultivator',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Cultivator: when the character trains, meditates or fights with bare hands, they talk about inner energy, refine their breath and call strangers 'this junior'. Extra result: meditation recovers stamina faster than ordinary rest, a palm strike lands with more force than their build suggests, and they judge a stranger's real strength from their breathing. Sect elders would approve; ordinary people find the vocabulary exhausting; a pill of questionable origin is always somewhere in their sleeve.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 366
+      }
+    }
+  }
+}

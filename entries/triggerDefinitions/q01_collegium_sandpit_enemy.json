@@ -1,0 +1,49 @@
+{
+  "q01_collegium_sandpit_enemy": {
+    "id": "q01_collegium_sandpit_enemy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_collegium_sandpit_enemy",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Imperial Collegium of War"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Siege Sandpit"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hired to Lose in the Sandpit",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Siege Sandpit, watching the cadets dig, talking with the instructors, or asking about the hired-enemy work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hired to Lose in the Sandpit"
+          },
+          {
+            "type": "story",
+            "instruction": "HIRED ENEMY (once): a siege instructor with sand to the elbows climbs out of a trench, looks the party up and down and asks whether they would like to be the enemy for three days. 20 Gold a day, 40 more if they take the castle, which nobody has. He adds that the spades are free and the sand is not. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
+  }
+}

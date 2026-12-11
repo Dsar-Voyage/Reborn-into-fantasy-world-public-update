@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: The Frost Raid": {
+    "id": "__generated_quest_progress__/Tryout: The Frost Raid",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: The Frost Raid",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate kept pace on Sigrun's dawn run, finished a field practical with every junior safe, got Rufus through a written paper, and both signed Form P-2 and gave them the emblem. Signing up without the work does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: The Frost Raid"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 481
+      }
+    }
+  }
+}

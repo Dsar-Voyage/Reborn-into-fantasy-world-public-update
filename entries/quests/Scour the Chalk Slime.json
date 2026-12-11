@@ -1,0 +1,33 @@
+{
+  "Scour the Chalk Slime": {
+    "id": "Scour the Chalk Slime",
+    "components": {
+      "Quest": {
+        "name": "Scour the Chalk Slime",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the shepherd of the Sheep Walk, repeating a Guild notice left untaken at Hajimari",
+        "mainObjective": "Raise enough hands to scour the chalk slime figure before the next still night, and settle the barrow dead",
+        "questLocation": "Chalk Giant Hill",
+        "questStatement": "E-rank request, the shepherd's version of a Guild notice that hangs untaken at Hajimari: the spring scouring of the chalk figure was missed, one eye has closed over, and the barrow dead walk further every still night. Last week they barred his sheepfold with a bronze spear. He wants the figure scoured before the next still night.",
+        "questDesignBrief": "A work party with ghosts. Scouring two hundred paces of trench takes hands, hoes and chalk rubble: the party can recruit from the three villages with free cider and persuasion, hire F-rank parties from Hajimari, coax the wild slimes or use earth magic. The barrow dead (E) fight anyone who enters the ring with a weapon drawn, but they rise because the figure is fading and have forgotten how to ask; a party that speaks to them, or scours under their watch, learns what they want. Cutting them down works for a night. Heavy rain turns the trench to slick paste on a slope that ends at the cliffs.\nComplication: an Academy scholar has come to measure the runes in the figure's eyes and wants to test them with a mana probe, and the dew pond on the summit has begun to ripple with no wind.\nPays: the villages pay 25 Gold between them, cider and a scourer's ribbon; the Guild at Hajimari pays 15 Gold for proof the dead have gone back to their mounds.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The chalk slime figure on Chalk Giant Hill has been scoured clean with both eyes open, the barrow dead have returned to their mounds, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "shepherd",
+        "status": "hidden",
+        "objectives": {
+          "shepherd": true,
+          "hands": true,
+          "dead": true,
+          "scour": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 132
+      }
+    }
+  }
+}

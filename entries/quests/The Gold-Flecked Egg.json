@@ -1,0 +1,33 @@
+{
+  "The Gold-Flecked Egg": {
+    "id": "The Gold-Flecked Egg",
+    "components": {
+      "Quest": {
+        "name": "The Gold-Flecked Egg",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a senior salvage family of Stiltwreck, by word at the Egg Auction",
+        "mainObjective": "Return the gold-flecked egg to the Brood Mother's Trench before the Egg Auction",
+        "questLocation": "Stiltwreck",
+        "questStatement": "C-rank work, never posted: the oldest of Stiltwreck's salvage families wants the gold-flecked egg out of the auction's locked iron basket and back in the Brood Mother's Trench before the bell rings in three days. Something the size of a sail circles the town at dusk, the stilts are brushed every night, and nobody in the family will say the word 'count' aloud.",
+        "questDesignBrief": "A heist played as a homecoming. The egg sits in the locked iron basket by the auctioneer's capstan, watched by two noble agents in the wrong shoes and a Syndicate broker who has bought half the lot list. It can be stolen, outbid, swapped for a painted fake, or released by persuading the auctioneer that the office's debts are smaller than a town. Getting it home means a pilot and half a day of reef with a barrel-sized egg that rocks. Fighting the agents' hired guards in public makes the party the story of the auction; the brood mother, if met, can count and will notice who brought it back.\nComplication: the egg is close to hatching, and if it hatches in the boat the hatchling imprints on whoever is holding it.\nPays: the family's head pays 300 Gold from the three senior families' shared purse, 50 more if nobody learns who took it; the noble agents would pay 600 for the egg itself, which settles nothing.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The gold-flecked serpent egg has been taken out of the Stiltwreck auction and returned to the clutch in the Brood Mother's Trench, and the salvage family that asked has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "basket",
+        "status": "hidden",
+        "objectives": {
+          "basket": true,
+          "DfYZ4HN8": true,
+          "fr8LoVwl": true,
+          "HlCvdFow": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 324
+      }
+    }
+  }
+}

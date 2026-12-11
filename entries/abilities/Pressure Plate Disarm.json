@@ -1,0 +1,24 @@
+{
+  "Pressure Plate Disarm": {
+    "id": "Pressure Plate Disarm",
+    "components": {
+      "Ability": {
+        "name": "Pressure Plate Disarm",
+        "description": "Kneel by a mechanical trap, a pressure plate, a tripwire crossbow, a swinging blade in a dungeon corridor, slide a dagger into the mechanism and hold your breath until it clicks safe: the trap is disarmed and the party walks through. The bonus applies to the check. Costs time, a dagger tip that may snap, and sweat. Magical traps without moving parts need arcane skills or dungeoneering, and a failed roll sets the trap off on you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 419
+      }
+    }
+  }
+}

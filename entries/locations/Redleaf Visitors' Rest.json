@@ -1,0 +1,55 @@
+{
+  "Redleaf Visitors' Rest": {
+    "id": "Redleaf Visitors' Rest",
+    "components": {
+      "Location": {
+        "name": "Redleaf Visitors' Rest",
+        "basicInfo": "Redleaf Visitors' Rest is a Visitors' Lodge safehouse in a narrow valley of red-leaf trees on the Basalt Coast, on the old valley road that branches east off the basalt road from Port Noctara to Ember Springs. It lies 83 km east of Port Noctara: a day and a half by horse, two days by carriage or three on foot. The Demon Lord's Castle is two days west-north-west on foot, the Horned Fiend Hills half a day west-south-west, and Ember Springs four days south on foot or two by horse. Lodge members on the eastern side call it the Rest, and newly arrived Visitors are sent here from the port with a card that says 'Ask for the clerk'.\n\nThe house is a long timber building with a deep roof of black slate, a veranda facing the stream and a garden of glowing blue night-ferns, built forty years ago by homesick Visitors from memory. The Lodge clerk, a long-standing Visitor squinting permanently from reading demon script, runs it; a demon cook keeps the kitchen. Here a newcomer learns the forms, the customs, which bow means what and which spices to avoid: the red paste sold in Ember Springs is one, the black pepper of Port Noctara is two, and anything the cook describes as 'gentle' is three.\n\nA bunk with dinner costs 2 Gold; newly arrived Visitors stay their first three nights free. A meal is 1 Gold, the Eastern edition of the Newcomer's Primer is 3, and the clerk translates any Army form for a copper, or free for Visitors, with notes in the margin. The Rest keeps a drawer of chopsticks, a kettle that never goes cold, a cedar tub on the veranda heated with stones from the stream, free to guests because baths on this continent are ordinary, and a guest book in which each arrival writes the name of the place they died, or were taken from, so that others can find someone from home.\n\nYou meet newcomers in the clothes they arrived in, Visitors passing through on their way to the baths, Lodge couriers carrying letters to the Castle office, a demon postal runner who is in love with the cook's dumplings, and now and then an Army clerk who comes to ask a newcomer their level, politely, with tea. Work here is guiding new arrivals to Ember Springs or the port, collecting lost Visitors from the hills, delivering Lodge letters and fetching ingredients the cook needs for an experiment.\n\nThe running gag is the cook's home food. Every Visitor who stays describes a dish from home, the cook tries it from the description alone with demon ingredients, and a board by the kitchen door records the attempts: 'Miso soup, attempt two hundred and fourteen: close.' Nobody has ever written more than 'close'. Nobody has ever left one uneaten either.",
+        "hiddenInfo": "Happening now: a newcomer arrived four days ago in strange clothes, a coat of fish-scale cloth and boots with no laces, saying she comes from a world with two moons and no paperwork, and nobody at the Rest has heard of it. Her status reads Human (Otherworlder) with a small mark after it that the clerk has never seen. The Lodge's charter admits anyone of otherworld origin, but every member until now came from the same one, and the elders in the Castle office are arguing by letter whether she counts. She, meanwhile, is delighted by forms and has filled in every one in the house. An Army clerk from the Writ Office has twice asked her level and twice got a number nobody's status uses, so he filed her under 'pending' too, and his sergeant wants to know why the pending file is growing.\n\nThe deeper secret is the Homesick Shelf: some of its objects were brought by nobody. Every spring a few things appear in the red leaves of the valley road as if dropped from a height, a key on a ring, a photograph, a school badge, a single shoe, and the clerk has labelled them 'owner pending' for twenty years. They are luggage the Goddess lost between worlds, belonging to souls she misplaced, and three of the pending owners have since arrived and found their things waiting. The newcomer came with something too: a brass compass from her world, found on the road that morning, pointing steadily west toward the White Void.\n\nIn play: help the newcomer prove she is a Visitor before the elders decide she is not; return an 'owner pending' photograph to the Visitor in Port Noctara it obviously belongs to; follow the brass compass west and find out who is calling it.",
+        "x": 37,
+        "y": 14,
+        "radius": 2,
+        "region": "Basalt Coast",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "The Visitors' Lodge"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 45
+        },
+        "visualTags": [
+          "long timber house under black slate",
+          "red-leaf valley with blue night-ferns",
+          "veranda over a stream",
+          "shelf of labelled keepsakes"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c6c408f-1a69-414e-bd35-885e833aeb55.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Tatami Common Room": true,
+          "Translation Desk": true,
+          "Homesick Shelf": true
+        }
+      },
+      "Order": {
+        "order": 175
+      }
+    }
+  }
+}

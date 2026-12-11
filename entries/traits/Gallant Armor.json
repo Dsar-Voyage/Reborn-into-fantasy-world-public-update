@@ -1,0 +1,48 @@
+{
+  "Gallant Armor": {
+    "id": "Gallant Armor",
+    "components": {
+      "Trait": {
+        "name": "Gallant Armor",
+        "description": "🛡️ Gallant Armor, stage II of the Living Armor line: your plate has thickened and polished itself, your helm has sprouted a plume you never asked for and now cannot live without, and your voice rings like a bell in a cathedral. When you challenge a monster, it listens. You gain +1 strength, +1 willpower, +20 health and +5 shield_defense, and you learn Clanging Challenge. You keep your Living Armor body, its immunity to poison and its trouble with lightning. At level 20 the System opens a path window: say \"bastion path\" for Bastion Armor or \"phantom path\" for Phantom Armor.",
+        "traitNarrativeEffects": "Narrate the Gallant Armor as a suit of plate that has decided to be heroic: it stands straighter, clanks with purpose and polishes itself when nervous. The faint glow in the helm is brighter now and shows mood, warm when pleased and flickering when insulted. Knights find it inspiring or deeply unsettling, children ask to knock on it, and smiths offer free maintenance in exchange for watching the joints move on their own. There is still nothing inside, and it is sensitive about that. It salutes everyone, including doors, and keeps a growing collection of polishing cloths gifted by admirers. Portrait: a tall suit of polished articulated plate armour standing on its own, a dark empty gap at the visor and the joints, a warm glow inside the helm, a bright plume on the crest and a short tabard; no flesh visible anywhere.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 1
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Clanging Challenge"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1378
+      }
+    }
+  }
+}

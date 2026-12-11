@@ -1,0 +1,34 @@
+{
+  "Article Forty-Three": {
+    "id": "Article Forty-Three",
+    "components": {
+      "Quest": {
+        "name": "Article Forty-Three",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the landlady of Moonfall Ryokan",
+        "mainObjective": "Survive a trial week on Moonfall Ryokan's night desk and write the house rule that covers it",
+        "questLocation": "Moonfall Ryokan",
+        "questStatement": "No posting: a condition of employment. The landlady keeps the player on as night clerk if, by the last morning of a week's trial, they can write article forty-three, the new house rule covering everything that went wrong on their watch. Two rival parties are under her roof in false names, the Association's chair is inspecting the five lanterns, and something walks the squeaky corridor after the tenth bell.",
+        "questDesignBrief": "Inn comedy with a hidden romance. Approaches: hold the silence after the tenth bell; run the desk, the slippers and the bedding; referee the paddle ball final; unmask the two hired parties without a fight in the corridor; and follow the night walker, who is the upstream landlord, coming down the stream path to stand at the bamboo fence he built forty years ago as a wedding gift. The heart is whether the clerk tells the landlady. Why the baths are cooling is not this quest's to solve.\nComplication: the Association's chair counts misbehaviours on her abacus, and if the count passes the inn's lanterns Moonfall loses its fifth.\nPays: a place on the staff at 1 Gold a night with board, free baths, 20 Gold from the landlady's own purse at the week's end, and the player's article on the fence board for good.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has finished the trial week on Moonfall Ryokan's night desk and the landlady has accepted their article forty-three, or dismissed them for good. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "desk",
+        "status": "hidden",
+        "objectives": {
+          "desk": true,
+          "parties": true,
+          "final": true,
+          "walker": true,
+          "article": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 397
+      }
+    }
+  }
+}

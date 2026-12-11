@@ -1,0 +1,49 @@
+{
+  "q05_griffin_token": {
+    "id": "q05_griffin_token",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_griffin_token",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Griffin Ridge"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Summer Pastures"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Naming Token on the Eyrie Rocks",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the Summer Pastures, talking with the herders, or asking about the shouting family, the griffins or work on the ridge?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Naming Token on the Eyrie Rocks"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the foot of the scree a wolfkin family is shouting four different pieces of advice up at a small figure on a ledge far above, two griffins circling over it. The mother sees the party's weapons, stops shouting and asks for help: the youth went up after a stolen naming token with a tin plate and is due at Howling Stones at the full moon. They pay 120 Gold and good felt, C rank. The player may refuse; the shouting resumes."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 214
+      }
+    }
+  }
+}

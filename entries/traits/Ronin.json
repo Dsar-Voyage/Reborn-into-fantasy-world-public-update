@@ -1,0 +1,62 @@
+{
+  "Ronin": {
+    "id": "Ronin",
+    "components": {
+      "Trait": {
+        "name": "Ronin",
+        "description": "🗡️ A masterless swordsman who bows to everyone, pays every debt to the last Gold and tells why they left their last lord after the third drink. You gain +10 swordsmanship, +5 etiquette, +5 survival, +2 agility and +20 stamina, learn Slime-Splitter Cut and Wooden Sword Discipline, and start with an Iron Sword and a Traveler's Cloak. No shortcut, no bribe, never the last dumpling: the code costs you every time.",
+        "traitNarrativeEffects": "A ronin announces themselves, waits for the other side to draw and ends it in one or two clean strokes, with a courtesy that unsettles bandits. Guards read them as trouble that pays its tab; the Knight Order of Verdania watches with envy and suspicion, because a ronin answers to nobody. Innkeepers love them, since a ronin who cannot pay chops firewood until the debt is settled. The code is gag and heart: no ambushes, no striking a fleeing foe, no payment for a kindness, and each refusal is a scene with a cost. A former lord remembers why they left. Excellent against one or two foes, stretched by many and without heavy armour; an archer or mage who keeps distance is the honest counter. The trait grows through duels, debts repaid and the choice of whether to serve again. Portrait: a plain iron sword worn at the hip, a travel-worn hooded grey cloak over practical clothes, hair tied back, a straight, formal posture even at rest.",
+        "skills": [
+          {
+            "skill": "swordsmanship",
+            "modifier": 10
+          },
+          {
+            "skill": "etiquette",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Slime-Splitter Cut",
+          "Wooden Sword Discipline"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 434
+      }
+    }
+  }
+}

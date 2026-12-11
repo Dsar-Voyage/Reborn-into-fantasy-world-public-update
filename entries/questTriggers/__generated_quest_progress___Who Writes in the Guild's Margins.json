@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Who Writes in the Guild's Margins": {
+    "id": "__generated_quest_progress__/Who Writes in the Guild's Margins",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Who Writes in the Guild's Margins",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Guild's rim office knows who annotates its maps and how they reach him, and the party has decided what becomes of the route. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Who Writes in the Guild's Margins"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 270
+      }
+    }
+  }
+}

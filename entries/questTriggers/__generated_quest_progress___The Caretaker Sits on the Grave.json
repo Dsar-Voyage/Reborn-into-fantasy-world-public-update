@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Caretaker Sits on the Grave": {
+    "id": "__generated_quest_progress__/The Caretaker Sits on the Grave",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Caretaker Sits on the Grave",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The dispute at the Grave of the Third Hero is settled: either the sword stays buried with the priest's writ withdrawn, or it has been raised with the caretaker's consent, and nobody was dragged from the grave. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Caretaker Sits on the Grave"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
+  }
+}

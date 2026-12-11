@@ -1,0 +1,49 @@
+{
+  "q05_grove_round": {
+    "id": "q05_grove_round",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_grove_round",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Eldest Grove"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moonlamp Glade"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Walk the Warden's Round",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the ranger post in the Moonlamp Glade asking to enter the grove, offering a reason, or asking why the warden has stopped walking?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Walk the Warden's Round"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the rangers at the post confer in low voices with an elder from Sylvaran, then put an unusual reason to the party: someone must walk the warden's round in its place while a moon-finch nest sits in its crown, ten days at a treant's pace and the right way round, with old soldiers on the bridges at dusk. The Court pays 600 Gold and a reason it likes for the Forbidden Spring. The player may refuse; the rangers write the refusal on the bark strip, politely."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 193
+      }
+    }
+  }
+}

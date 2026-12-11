@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Rabbit King's Silver": {
+    "id": "__generated_quest_progress__/The Rabbit King's Silver",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Rabbit King's Silver",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has reached the Crown payroll under the Rabbit King's Mound, the Rabbit King has been defeated, tamed or befriended, and the payroll's fate has been decided with the old woman and carried out. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Rabbit King's Silver"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 134
+      }
+    }
+  }
+}

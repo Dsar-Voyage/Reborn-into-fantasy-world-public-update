@@ -1,0 +1,33 @@
+{
+  "The Understudy at the Succession Trial": {
+    "id": "The Understudy at the Succession Trial",
+    "components": {
+      "Quest": {
+        "name": "The Understudy at the Succession Trial",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the eastern clans' dog handler at the Sheepdog Trial Field in Cairnmoot",
+        "mainObjective": "Get the eastern chief's understudy dog through the succession trial and find who planted the thorn",
+        "questLocation": "Cairnmoot",
+        "questStatement": "E-rank work as the clans grade it, offered by hand at the trial field: the eastern chief's champion dog went lame three days ago with a thorn nobody can account for, and the succession trial for the high chief's seat runs on the first dry morning. The handler needs someone to ready the understudy, a young dog called Thistle who freezes in front of crowds, and to learn who nobbled the champion before they try again.",
+        "questDesignBrief": "A sports drama over a whodunnit. Animal taming, patience and a good whistle ready Thistle in the days left; perception, tracking and gossip at the Wool Market and the Sideways Rain Inn trace the thorn to a moor hawthorn that grows on the western side, which is exactly where someone wanted it to point. Both camps are hiring outsiders, so the party may be offered more to lose than to win. Brawling on the field costs a fleece; nobbling a western dog back is how feuds start.\nComplication: the trial sheep are census-tagged and a lost one is the prefect's business; the thorn was planted by the eastern chief's own nephew, who loves the Declaration and would rather his uncle lost the seat than signed the census.\nPays: the eastern handler pays 40 Gold if Thistle runs a clean course, win or lose, and 15 more for the culprit's name; a western go-between offers 50 to make sure she does not run at all.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The understudy dog has run the succession trial with the party's help, and the party has learned who planted the thorn in the champion's paw and told the eastern handler or the Moot. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "KS7eS5Ub",
+        "status": "hidden",
+        "objectives": {
+          "thorn": true,
+          "KS7eS5Ub": true,
+          "W7wDOOet": true,
+          "YhBqy96O": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

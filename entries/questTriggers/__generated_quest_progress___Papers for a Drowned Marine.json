@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Papers for a Drowned Marine": {
+    "id": "__generated_quest_progress__/Papers for a Drowned Marine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Papers for a Drowned Marine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player holds papers the drowned marines accept, knows the name their past self served under, and has left the galley over the ram as a mindful person. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Papers for a Drowned Marine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 431
+      }
+    }
+  }
+}

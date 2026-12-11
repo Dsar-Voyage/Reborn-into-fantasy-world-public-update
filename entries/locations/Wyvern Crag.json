@@ -1,0 +1,56 @@
+{
+  "Wyvern Crag": {
+    "id": "Wyvern Crag",
+    "components": {
+      "Location": {
+        "name": "Wyvern Crag",
+        "basicInfo": "Wyvern Crag is a granite tor rising a hundred metres out of the heather in the west of the Wyvern Moors, and the nesting ground of the largest wyvern colony in the Kingdom, about forty animals. It lies two days' walk south-west of Shepherd's Rest over open moor, or a day on horseback; from Aurelis it is two and a half days by horse or about four by cart and foot, and Lindmere is four days' walk north-north-west. Nobody runs it, but the Adventurer's Guild posts its work at Shepherds' Approach, the boulder field at the foot, in a lead box set into a cairn. Above it the Nesting Ledges ring the tor's upper faces, and the flat top is the Summit Stone.\n\nThe colony is young and grown wyverns, C rank, with rock lizards, moor wolves and giant ravens (E) in the heather below. The Guild posts egg retrieval for the Beast Tamer's Lodge, which pays about 1,000 Gold an egg delivered whole and warm, and cull quests when the colony grows past forty; a Wing Membrane sells for 200 Gold and a Venom Sac for 80. The shepherds of the moor hate the Crag with the passion of nine generations of lost sheep, and several flocks now graze in tin sheep-armour sold by a Visitor salesman, which the wyverns treat as tinned food.\n\nThe Summit Stone's view on a clear morning takes in the Deep Wood, the eastern sea and, on the best days, the Academy's floating tower. Couples from Aurelis hire guides to picnic there and come down a good deal faster than they went up.",
+        "hiddenInfo": "Happening now: someone has been taking eggs from the ledges at night with a rope and a hooded lantern, two pleasant 'naturalists' lodging at Shepherd's Rest, who sell to a Syndicate buyer for Confederacy breeders. The wyverns blame the moor, and raids on the hamlet's flocks have doubled since spring; a young shepherd has seen the lantern on the Crag and is too frightened to say so. Structural: the Summit Stone is an ancient elven beacon platform. Under its turf lies a beacon-stone that still holds a slow warmth, which is why the colony nests here and nowhere else on the moor. Lit with fire mana it would draw every wyvern within a day's flight; cracked, the colony would scatter across the whole moor and the shepherds would get their wish in the worst possible way.",
+        "x": -22,
+        "y": 10,
+        "radius": 4,
+        "region": "Wyvern Moors",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 38
+        },
+        "visualTags": [
+          "granite tor above purple heather",
+          "wyverns wheeling over grey ledges",
+          "lead notice box in a stone cairn",
+          "sheep in tin armour",
+          "mist on the moor below the summit"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3647f67d-06ea-4a3b-9db7-2f1e6f20549e.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Shepherds' Approach": true,
+          "Nesting Ledges": true,
+          "Summit Stone": true
+        }
+      },
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

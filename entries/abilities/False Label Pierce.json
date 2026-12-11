@@ -1,0 +1,24 @@
+{
+  "False Label Pierce": {
+    "id": "False Label Pierce",
+    "components": {
+      "Ability": {
+        "name": "False Label Pierce",
+        "description": "See through a false label or an illusion to a magic item's true name and stats: the plain-looking sword that is a Demon Blade, the jewelled crown that is worthless paste. Grants the bonus to identifying disguised items. Costs a careful look and a little mana. It does not work on true artefacts, which hide their own nature behind a polite blank window, and knowing an item's true name does not make it safe to use.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1178
+      }
+    }
+  }
+}

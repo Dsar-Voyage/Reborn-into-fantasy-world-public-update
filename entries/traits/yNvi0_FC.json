@@ -1,0 +1,65 @@
+{
+  "yNvi0_FC": {
+    "id": "yNvi0_FC",
+    "components": {
+      "Trait": {
+        "name": "Kobold",
+        "description": "🐕 A knee-high, dog-headed digger with a wet nose for ore, a magpie's love of anything metal and the instinct to build a trap wherever a corridor narrows. Kobolds are the E-rank pest of every mine, and you are now one. You gain +2 agility, +1 luck, +20 health, +20 stamina, +10 mining and +5 to dungeoneering and crafting, you resist earth and poison, and you learn Metal Sniff. You are vulnerable to sonic: a bell or a shout in a tunnel rings through your skull, and you yip when startled.",
+        "traitNarrativeEffects": "A kobold smells metal the way others see colour, and a shiny thing in reach is very hard to ignore; play it as comedy, never as theft the narration forces. They see well in tunnels and squint in bright sun. Miners, the Ironhold Clans and the Guild see a kobold and reach for a broom or a bounty slip; dwarves are the hardest to win over and the most loyal once won. Kobolds copy what they see, so a kobold who watches a knight for a week starts saluting. Traps come by instinct: a tripwire, a pit, a loose ceiling, built fast and labelled badly. Their honest counters are loud noise, open ground and anyone who brings a bell. Portrait: a small upright humanoid about knee-to-waist height with a dog-like head and snout, upright pointed ears, a short furred or finely scaled hide in brown, rust or slate, a short tail, clawed digging hands and bare clawed feet, bright dark eyes; scavenged leather and a stolen helmet, never a human with dog ears.",
+        "skills": [
+          {
+            "skill": "mining",
+            "modifier": 10
+          },
+          {
+            "skill": "dungeoneering",
+            "modifier": 5
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "luck",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Metal Sniff"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "sonic"
+        ],
+        "resistances": [
+          "earth",
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1506
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_narrows_floe": {
+    "id": "q05_narrows_floe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_narrows_floe",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Serpent Narrows"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Whale Road"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lantern on the Floe Graveyard",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the water in the Narrows, talking with the skin boat crews, or asking about the missing barge, the fog or the elder serpent?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lantern on the Floe Graveyard"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a sealkin skin boat crew lying off the Whale Road with paddles raised, greeting each passing whale by name, waves the party over and points north to a lantern blinking on the Floe Graveyard. It is a sake barge crew, twelve oni, and the ice is moving. The Red Iron Houses pay 140 Gold, D rank, and 2 a barrel. The crew will not go near the fog themselves. The player may refuse; the lantern keeps blinking."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
+  }
+}

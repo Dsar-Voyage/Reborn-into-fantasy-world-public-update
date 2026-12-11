@@ -1,0 +1,24 @@
+{
+  "Bone Reassembly": {
+    "id": "Bone Reassembly",
+    "components": {
+      "Ability": {
+        "name": "Bone Reassembly",
+        "description": "When a blow lands, let yourself fall apart into a clattering heap so the hit finds nothing to break, then pull yourself back together over the next turn with the bonus to any check made while reassembling. Costs stamina and the whole of the next turn. A bone that lands out of reach is missing until fetched, a dog or a crow will try to take one, and holy damage or a hammer on the skull stops the reassembly cold.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Skeleton",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1364
+      }
+    }
+  }
+}

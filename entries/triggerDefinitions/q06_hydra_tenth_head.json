@@ -1,0 +1,49 @@
+{
+  "q06_hydra_tenth_head": {
+    "id": "q06_hydra_tenth_head",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_hydra_tenth_head",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hydra Floodwood"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ferry Landing"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Tenth Head Is Asking",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Ferry Landing, hiring a punt, reading the head-count board or asking the ferrymen what is wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Tenth Head Is Asking"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the board at the Ferry Landing reads 'Heads today: 10. One talks.' The ferrymen's eldest, an old lizardfolk woman, tells the party literally and without hurry that hunters mean to burn the hydra tomorrow, that a dark elf house pays 3,000 Gold for its death, and that the ferry families would pay 300 Gold and free crossings for life to have the old shrine bell rung instead. She asks which the party are. They may refuse both."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 242
+      }
+    }
+  }
+}

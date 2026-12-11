@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Against the West Tide": {
+    "id": "__generated_quest_progress__/Against the West Tide",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Against the West Tide",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Court warden has reached the Flooded Altar, taken her measurements and returned to the surface alive with the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Against the West Tide"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 315
+      }
+    }
+  }
+}

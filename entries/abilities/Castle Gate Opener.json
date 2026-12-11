@@ -1,0 +1,24 @@
+{
+  "Castle Gate Opener": {
+    "id": "Castle Gate Opener",
+    "components": {
+      "Ability": {
+        "name": "Castle Gate Opener",
+        "description": "The siege joke made real: one swing breaks a fortress gate, a portcullis, a Demon Knight's plate or a golem's chest in a single bludgeoning blow. Once a day; the weapon may crack and needs a smith, around 80 Gold. The world reacts: sieges stop being sieges, the Knight Order of Verdania wants you on retainer, and every gatekeeper in the Kingdom quietly adds a second bar. Warded gates still hold for a turn, and the defenders inside are now very awake.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 197
+      }
+    }
+  }
+}

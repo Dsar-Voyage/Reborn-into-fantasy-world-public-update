@@ -1,0 +1,43 @@
+{
+  "Hot Spring Inspector": {
+    "id": "Hot Spring Inspector",
+    "components": {
+      "Trait": {
+        "name": "Hot Spring Inspector",
+        "description": "🌡️ You inspect hot springs for the inn associations: temperature, minerals, cleanliness and whether that extra hot pool is actually a sleeping fire salamander. You gain +10 investigation and +5 swimming, learn Clue Gathering, and start with a Spring Thermometer Rod. Innkeepers bribe you with dinner and you decline politely, then eat the dinner. Your report can close an inn for a season.",
+        "traitNarrativeEffects": "The Yuhana Innkeepers' Association fears the rod, marked pleasant, healing and cooked, and every inn in the Hot Spring Valleys rolls out its best dinner. The job is half science, half detective work: a spring suddenly hotter, a crust the wrong colour, a pool that ripples with nobody in it. Mostly it is paperwork and a damp hat; once a season it is a fire salamander asleep under the gravel, a thief using the steam to hide, or an innkeeper watering down a healing spring. The inspections are of water and stone, rules and records, and the narration plays them as steam, notebooks and comic dinners, never bathers. Rivals hire them to sink a competitor; travellers get an honest answer about the best spring. The swimming is for checking the inlet. In a fight they have a brass rod and know where the slippery stones are. Limits: bribery, local politics and springs that are hotter than the rod. It grows until their word makes or ruins a valley's reputation. Portrait: a long brass thermometer rod with a marked window, a damp oilskin coat over practical clothes, a notebook in a waxed cover, steam-curled hair.",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 10
+          },
+          {
+            "skill": "swimming",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Clue Gathering"
+        ],
+        "startingItems": [
+          {
+            "item": "Spring Thermometer Rod",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 460
+      }
+    }
+  }
+}

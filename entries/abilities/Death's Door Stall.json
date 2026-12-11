@@ -1,0 +1,24 @@
+{
+  "Death's Door Stall": {
+    "id": "Death's Door Stall",
+    "components": {
+      "Ability": {
+        "name": "Death's Door Stall",
+        "description": "Sit beside a dying patient and keep them alive for a full day with no magic at all: pressure, warmth, water, breathing, a steady voice and every trick you know. Long enough for a Phoenix Feather, a healer or a miracle to arrive. Adventurer's Guild halls tell stories of the medic who held a mercenary's hand from dusk to dusk. Exhausting, and you cannot leave their side or sleep. It buys time only; if no help comes, the patient dies at the end of the day, and so might your nerve.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 857
+      }
+    }
+  }
+}

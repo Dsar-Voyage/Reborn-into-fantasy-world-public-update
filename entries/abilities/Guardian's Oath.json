@@ -1,0 +1,24 @@
+{
+  "Guardian's Oath": {
+    "id": "Guardian's Oath",
+    "components": {
+      "Ability": {
+        "name": "Guardian's Oath",
+        "description": "Name one ally and swear to shield them: for a few turns you may take any hit aimed at them if you are within a step, and your shield checks gain the bonus. Your armour gives a faint white gleam over the heart. Costs stamina each turn and you cannot attack while covering. The oath breaks if you are separated, and area spells hit you both.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Knight",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  }
+}

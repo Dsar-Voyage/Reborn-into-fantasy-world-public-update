@@ -1,0 +1,24 @@
+{
+  "Living Wood Armour": {
+    "id": "Living Wood Armour",
+    "components": {
+      "Ability": {
+        "name": "Living Wood Armour",
+        "description": "Grow a coat of living bark over your skin for a scene: slashing damage you take is reduced, and you creak gently when you walk. Costs mana to grow and leaves you a little slower and stiffer while it holds. Piercing and bludgeoning blows still hurt, and fire is a very bad idea: burning bark spreads and deals extra fire damage to you until you shed it, which takes a whole turn. The bark falls away as dry flakes at the end, and the innkeeper will want it swept up.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 625
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Knot Mastery": {
+    "id": "Knot Mastery",
+    "components": {
+      "Ability": {
+        "name": "Knot Mastery",
+        "description": "Tie every sailor's knot, bowline, clove hitch, sheet bend, the one nobody can name, in the dark, in a storm or in a hurry, with numb fingers and a wave coming. Grants the bonus to securing cargo, rigging, lines and climbers. Costs a moment and some rope. Saves lives at sea and is surprisingly useful in dungeons and rescues. Knots do not make bad rope good: rotten line still snaps, and magic fire still burns it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1101
+      }
+    }
+  }
+}

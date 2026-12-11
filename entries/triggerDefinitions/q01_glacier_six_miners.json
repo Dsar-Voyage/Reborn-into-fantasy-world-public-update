@@ -1,0 +1,49 @@
+{
+  "q01_glacier_six_miners": {
+    "id": "q01_glacier_six_miners",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_glacier_six_miners",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glacierheart Vault"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Miners' Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Six Miners and a Seated Troll",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the vault's mouth, asking the Ice Warden for a permit, watching the cutting crews, or asking about work or why cutting has stopped?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Six Miners and a Seated Troll"
+          },
+          {
+            "type": "story",
+            "instruction": "RESCUE (once): the Ice Warden, a broad dwarf in a sheepskin coat, is arguing with two brewery factors by the night bell when she sees the party's rank tags. She cuts the argument short: six miners trapped on the third floor behind a seated troll, five hours to the bell, 600 Gold from the fellowship to whoever brings them out. She is already writing the permit. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

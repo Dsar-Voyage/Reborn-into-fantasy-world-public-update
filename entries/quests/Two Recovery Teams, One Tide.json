@@ -1,0 +1,33 @@
+{
+  "Two Recovery Teams, One Tide": {
+    "id": "Two Recovery Teams, One Tide",
+    "components": {
+      "Quest": {
+        "name": "Two Recovery Teams, One Tide",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Eastern Guild Hall in Port Noctara, by a posting for the Galley of the Lost Writ",
+        "mainObjective": "Escort a recovery team through the Galley of the Lost Writ and survive the tide that traps both teams together",
+        "questLocation": "Galley of the Lost Writ",
+        "questStatement": "C-rank posting from the Eastern Guild Hall: 'Escort required for a recovery team, Galley of the Lost Writ, one low tide in and out. Army salvage permit supplied.' The Hall took the same commission twice, from an Army salvage squad and from a Syndicate crew, and the party learns which one it escorts only when the tide traps everyone in the Dry Map Room.",
+        "questDesignBrief": "A dungeon escort that turns into a locked-room standoff. Getting in means climbing the Barnacle Ram at low tide and showing papers to drowned marines who check them with total seriousness. The Oar Deck's rowers and the paymaster wraith run D to C. When the water rises, the Army squad and the Syndicate crew, both with forged marine-proof papers, share the safe room for six hours. The party can keep the peace by Guild rule, broker a split of the hold, expose the forged papers, or side openly with one team. A fight in the Dry Map Room breaks the safe-room peace for everyone, and then the marines come in.\nComplication: both teams want the writ in the admiral's cabin, and neither knows that taking it out kills the dungeon and its drowned crew within a day.\nPays: the Guild pays 250 Gold for the escort completed with the client alive; the Army sergeant offers 100 more to see the Syndicate crew arrested.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party's recovery team has come out of the Galley of the Lost Writ alive after the tide, and the standoff in the Dry Map Room ended without the safe room being broken. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "f2kP9oEh",
+        "status": "hidden",
+        "objectives": {
+          "f2kP9oEh": true,
+          "QiJ43LZh": true,
+          "xQErUPLJ": true,
+          "EiiU5bnK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 296
+      }
+    }
+  }
+}

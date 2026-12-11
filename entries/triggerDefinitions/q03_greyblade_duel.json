@@ -1,0 +1,45 @@
+{
+  "q03_greyblade_duel": {
+    "id": "q03_greyblade_duel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_greyblade_duel",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The General's Challenge Letter"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Greyblade Hamlet"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Duel Under the Memorial Oak",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Duel Under the Memorial Oak"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): the full moon is near and the general's party is seen on the hedged lane: an old demon with a cane, walking slowly, and two tall grandsons in travelling armour who look at every pensioner as if counting them. The chairwoman finds the party and appoints them seconds, referees and peacekeepers for the meeting at the Memorial Oak, at 150 Gold. The swordswoman is sharpening her cane sword. The player may refuse the appointment."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

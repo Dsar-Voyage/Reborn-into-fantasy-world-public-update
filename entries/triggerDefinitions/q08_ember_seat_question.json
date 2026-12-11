@@ -1,0 +1,49 @@
+{
+  "q08_ember_seat_question": {
+    "id": "q08_ember_seat_question",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_ember_seat_question",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Pilgrims' Ember Seat"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pilgrim Tents"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Question in Fresh Ash",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at the Pilgrims' Ember Seat, sharing tea at the tents or sitting with the pilgrims, rather than passing on the cairn path?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Question in Fresh Ash"
+          },
+          {
+            "type": "story",
+            "instruction": "EMBER SEAT OFFER (once): at dusk by the cistern the oldest pilgrim pours tea for the party and says nothing. He looks at a young copper-scaled dragonkin woman packing a water skin and cloak, then up at the summit where the drake circles, then sets a heavy purse beside the party's cups: 400 Gold her family left for her safe return. The narrator shows this without dialogue. The player may leave the purse where it lies."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 336
+      }
+    }
+  }
+}

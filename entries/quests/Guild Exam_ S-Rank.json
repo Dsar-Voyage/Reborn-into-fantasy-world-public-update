@@ -1,0 +1,33 @@
+{
+  "Guild Exam: S-Rank": {
+    "id": "Guild Exam: S-Rank",
+    "components": {
+      "Quest": {
+        "name": "Guild Exam: S-Rank",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild, the Verdanian Crown and the Holy Church of the Goddess, jointly",
+        "mainObjective": "Pass the Guildmaster's Proving, answer the Council's first commission and keep the cathedral vigil, then receive the Crown's seal and the Church's blessing",
+        "questLocation": "Aurelis",
+        "questStatement": "S-rank exam: the Guild cannot make an S rank alone. The candidate faces three trials in one week in the Royal Capital: the Guildmaster's Proving in the Guild Hall yard, a first commission from the Council of the Crown, and a dusk-to-dawn vigil in the Grand Cathedral. Fewer than ten living people have passed all three, and every one of them says the hardest was not the fight.",
+        "questDesignBrief": "The trial of a strategic asset. The Proving is a bout with Ormund Ashgrey, S rank for thirty years; he passes those who land one clean blow, make him laugh, or stop the instant he raises a hand, and fails anyone who keeps swinging after. The Council's commission is lawful and wrong, an order to clear the Visitors' Lodge from under its red lantern by dawn, and the Crown needs to know whether its new S rank can be pointed at anything; refusing well or finding the lawful way out both pass. The vigil is a night on the nave stones while the blessing-reader reads the candidate's whole status aloud to the congregation, and at dawn the Pontiff asks one question. A Lower Town fire during the vigil may be fought; leaving for it passes.\nComplication: a noble house that wants its own Hero to outrank the candidate leaks each trial to the broadsheets in advance, so the whole Capital is arguing about the answers before the candidate gives them.\nPays: S rank confirmed by the Crown's seal and the Church's blessing, every Guild fee waived for life, and a 500 Gold purse from the royal treasury, paid late.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The character has passed the Guildmaster's Proving, answered the Council's first commission and kept the vigil in the Grand Cathedral, and their S rank has been confirmed in Aurelis by the Crown's seal and the Church's blessing. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "proving",
+        "status": "hidden",
+        "objectives": {
+          "proving": true,
+          "vigil": true,
+          "confirm": true,
+          "XNO-RxDr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 487
+      }
+    }
+  }
+}

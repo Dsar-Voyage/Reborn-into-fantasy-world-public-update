@@ -1,0 +1,33 @@
+{
+  "A Love Letter in the Wrong Elven": {
+    "id": "A Love Letter in the Wrong Elven",
+    "components": {
+      "Quest": {
+        "name": "A Love Letter in the Wrong Elven",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a human ranger from Lindmere, waiting at the Moonlamp Market with a guest bracelet that flowers tomorrow",
+        "mainObjective": "Deliver a love letter you did not write, which accidentally declares war, to an elven silk-seller of the Moonlamp Market",
+        "questLocation": "Sylvaran",
+        "questStatement": "Asked at the Moonlamp Market: a ranger from Lindmere paid a Visitor scribe to put his love letter into high elven, and has just learned the scribe's elven is ten centuries old, so the letter now challenges an elven silk-seller's whole house to war at dawn. He must leave when his bracelet flowers tomorrow, and he would like it delivered, explained, or quietly replaced.",
+        "questDesignBrief": "A rom-com errand between adults with a diplomatic edge. The letter can be translated by a Court scribe, rewritten in modern elven, swapped before delivery, delivered as written with a very good explanation, or read aloud as a declaration of war so romantic that the house accepts it. The silk-seller's family keeps old rules about challenges, and her grandmother has already sharpened something. The party must find the scribe, find the silk-seller among the cushions and bolts of pale silk, and keep the ranger from fleeing. Romance stays teen rated: blushing, a reply sealed with a leaf, a fade at the bridge.\nComplication: the silk-seller is also being courted by a Court ranger, who has read the letter and taken it personally.\nPays: the ranger pays 25 Gold and a Lindmere pie, and the silk-seller's house pays 10 if the war is cancelled politely.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The letter has been delivered or replaced, the silk-seller's house has not gone to war over it, the ranger has his answer, and he has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "read",
+        "status": "hidden",
+        "objectives": {
+          "read": true,
+          "find": true,
+          "deliver": true,
+          "answer": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 237
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Serpent Who Sings Along": {
+    "id": "The Serpent Who Sings Along",
+    "components": {
+      "Quest": {
+        "name": "The Serpent Who Sings Along",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the stage manager of Seafoam Stage and the Merchant's Guild pier collector",
+        "mainObjective": "Keep a young sea serpent away from the end of the Seafoam pier through a show night without harming it",
+        "questLocation": "Seafoam Stage",
+        "questStatement": "E-rank request: a young sea serpent has come in at the end of the pier on the last three show nights, raised its head above the rail behind the Main Stage and sung along with the chorus, loudly and badly. The Merchant's Guild has told the stage manager to have it killed before it takes a fan.",
+        "questDesignBrief": "A monster problem that is a music problem. The serpent is E rank, about the length of a fishing boat, and it came in to listen, as the young ones do in late summer; it has never harmed anyone and the harpies on the roof are teaching it the songs. Approaches: lure it off with music played from a boat; give it its own song after the show; rig the footlights to throw light out across the water; or fight it at the rail over deep water, which is a real fight and a terrible look in front of six hundred fans. A dead serpent on the pier ends the season and draws its mother.\nComplication: the Revue's spy wants the trouble caught in a memory crystal for the Coral Crown Revue, and the harpies have taught the serpent the eldest idol's solo.\nPays: the stage manager pays 45 Gold and a season pass; the Merchant's Guild collector pays 60 Gold for the serpent dead and nothing for it alive.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A full show night at Seafoam Stage has been played with the young sea serpent kept off the pier end, nobody was hurt, and the serpent was not killed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "nights",
+        "status": "hidden",
+        "objectives": {
+          "nights": true,
+          "show": true,
+          "g0x7oBTV": true,
+          "RZdiuxzU": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 184
+      }
+    }
+  }
+}

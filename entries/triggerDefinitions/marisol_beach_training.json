@@ -1,0 +1,40 @@
+{
+  "marisol_beach_training": {
+    "id": "marisol_beach_training",
+    "components": {
+      "TriggerDefinition": {
+        "name": "marisol_beach_training",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Golden Sand Beach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Mandatory Beach Training",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mandatory Beach Training"
+          },
+          {
+            "type": "story",
+            "instruction": "BEACH TRAINING (once): a Guild instructor with a whistle and a clipboard is mustering new ranks at Golden Sand Beach for three days of mandatory Beach Training, and the party is on the list. Comedy register, teen rated: swimwear described as garments in one plain sentence. Two or three sentences."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  }
+}

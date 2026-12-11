@@ -1,0 +1,62 @@
+{
+  "Temple Monk": {
+    "id": "Temple Monk",
+    "components": {
+      "Trait": {
+        "name": "Temple Monk",
+        "description": "🧘 A mountain-temple fighter who uses a plain staff to end fights without killing anyone. You gain +10 staff_fighting, +5 qi_cultivation, +5 medicine, +2 willpower and +20 stamina, learn Quarterstaff Rap and Both-Ends Rhythm, and start with a Wooden Staff and Cloth Trousers. You are slow to anger, very hard to knock down and deliver a sermon after every win; your honest counter is anything you refuse to hurt, which is a great deal.",
+        "traitNarrativeEffects": "A temple monk meditates at dawn, sweeps the courtyard of whatever inn they slept in and sets the bones of anyone who loses to them. Villagers offer rice, a bed and a sick grandmother; the Holy Church of the Goddess, unsure whether a mountain temple is a rival faith, has decided to be polite. Bandits mock the staff until the first blow. The fighting is bludgeoning and balance, to disarm, trip and end, never a killing blow while another way exists: superb for taking prisoners, endangered by monsters that do not stop. Medicine follows every fight, for friend and foe, then a short, sincere, unbearable sermon. Plate armour, blades with real reach and enemies who use the monk's mercy as a shield are the honest counters. The trait grows toward a test of the vow. Portrait: a shoulder-high iron-shod wooden staff, loose cloth trousers and a wrapped temple tunic, a simple prayer cord at the wrist, a shaved or tied-back head and a calm, rooted stance.",
+        "skills": [
+          {
+            "skill": "staff_fighting",
+            "modifier": 10
+          },
+          {
+            "skill": "qi_cultivation",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Quarterstaff Rap",
+          "Both-Ends Rhythm"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Cloth Trousers",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 437
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Nine Dark Nights for the Moon Moths": {
+    "id": "__generated_quest_progress__/Nine Dark Nights for the Moon Moths",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Nine Dark Nights for the Moon Moths",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The moon moth swarm no longer smothers the Glowmoss Canopy Inn, the rope lift runs safely again, and the bounty has been paid through the Guild. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Nine Dark Nights for the Moon Moths"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 489
+      }
+    }
+  }
+}

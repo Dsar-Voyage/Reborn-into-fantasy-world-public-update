@@ -1,0 +1,25 @@
+{
+  "Guild Bestiary": {
+    "id": "Guild Bestiary",
+    "components": {
+      "ItemDefinition": {
+        "name": "Guild Bestiary",
+        "category": "Tool",
+        "description": "A thick, battered field guide to monsters from horned rabbits to hydras, with ranks, habits, weak points and margin notes from a century of adventurers ('do NOT open the third chest'). The Guild sells it to every new rank. About 30 Gold. [ Adventurer's Guild press | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "value": 4
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Tool"
+      },
+      "Template": {},
+      "Order": {
+        "order": 201
+      }
+    }
+  }
+}

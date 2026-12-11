@@ -1,0 +1,62 @@
+{
+  "Card Sharp": {
+    "id": "Card Sharp",
+    "components": {
+      "Trait": {
+        "name": "Card Sharp",
+        "description": "🃏 A professional gambler who knows the odds of every tavern game and the face of every dealer who cheats. You gain +10 gambling, +5 deception, +5 perception, +2 luck and +20 stamina, learn Tavern Dice Luck and One of Three Doors, and start with Playing Cards and a Dagger. You win most nights, lose some on purpose, and leave by the back door either way.",
+        "traitNarrativeEffects": "A card sharp reads a table the way a scout reads a trail, and the narration should make every game a scene: the tell, the bluff, the sore loser reaching for a knife. Taverns welcome them until they win too much; the Thieves' Guild keeps a polite eye on them. They spot cheats, run cons and talk their way out of debts, and the Gold won is real and never more than the table holds. In a fight they are a person with a dagger and an exit planned. Honest counters are a rigged game, a lucky drunk and a debtor with friends. The trait grows from tavern tables to a noble's private card room, where the stakes are not money. Portrait: a sharp waistcoat with a deck of cards tucked in the pocket, rolled shirtsleeves, a slim dagger at the belt, a knowing half-smile and a card between two fingers.",
+        "skills": [
+          {
+            "skill": "gambling",
+            "modifier": 10
+          },
+          {
+            "skill": "deception",
+            "modifier": 5
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "luck",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Tavern Dice Luck",
+          "One of Three Doors"
+        ],
+        "startingItems": [
+          {
+            "item": "Playing Cards",
+            "quantity": 1
+          },
+          {
+            "item": "Dagger",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1414
+      }
+    }
+  }
+}

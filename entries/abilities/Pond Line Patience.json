@@ -1,0 +1,24 @@
+{
+  "Pond Line Patience": {
+    "id": "Pond Line Patience",
+    "components": {
+      "Ability": {
+        "name": "Pond Line Patience",
+        "description": "Cast a line into any pond, stream or river and land supper within the hour: a couple of trout, a perch, or an eel that does not want to come. Grants the bonus to fishing checks for the meal. Costs an hour of sitting still and a worm. The water knows when you are desperate: if the party is truly starving, nothing bites until you stop staring at the float, and a fouled or monster-held pond gives nothing at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1040
+      }
+    }
+  }
+}

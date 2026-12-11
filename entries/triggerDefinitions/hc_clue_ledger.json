@@ -1,0 +1,67 @@
+{
+  "hc_clue_ledger": {
+    "id": "hc_clue_ledger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_ledger",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Chief's House"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct1Clue",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]edger|[Cc]op(y|ies)|[Cc]arbon|[Yy]ellow|[Rr]ecord|[Rr]egist|[Cc]ompare|[Nn]ames|[Bb]ook"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): the party compares the copies with Bram Inkstone's Visitor Ledger. Every copy matches an arrival in his book to the day, his misspellings aside, including Visitors forty years dead who could never have been handed one. Turned over, each copy carries one short line on the back in square brackets, in no clerk's hand, such as [You were very brave about the truck.] or [Your mother got the money.] Bram knows the System's brackets, goes quiet and says only that the System never writes to anyone, so someone ought to ask it. Do not explain it."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct1Ledger",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "2I5sPwGK"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "xWijkLIw"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 604
+      }
+    }
+  }
+}

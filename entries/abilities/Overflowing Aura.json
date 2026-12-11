@@ -1,0 +1,24 @@
+{
+  "Overflowing Aura": {
+    "id": "Overflowing Aura",
+    "components": {
+      "Ability": {
+        "name": "Overflowing Aura",
+        "description": "Let your full mana pressure out at once: the air turns heavy, cups rattle off tables, weaker monsters flee, weaker mages faint, and anyone stubborn enough to stay takes mind damage from the sheer weight. Guild halls go silent and the receptionist quietly reaches for the rank paperwork. Lasts one turn and leaves you drained for the next. Allies feel it too and must brace. Anyone of your strength or greater feels only a strong breeze, and those without mana sense at all, golems and some beasts, notice nothing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
+      }
+    }
+  }
+}

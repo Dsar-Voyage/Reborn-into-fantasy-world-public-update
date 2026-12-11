@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Six Miners and a Seated Troll": {
+    "id": "__generated_quest_progress__/Six Miners and a Seated Troll",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Six Miners and a Seated Troll",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All six trapped miners have been brought out of Glacierheart Vault alive before the night bell sealed the passages. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Six Miners and a Seated Troll"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Faultline Stomp": {
+    "id": "Faultline Stomp",
+    "components": {
+      "Ability": {
+        "name": "Faultline Stomp",
+        "description": "Lift a foot high and stomp: the ground lurches like a ship's deck, everyone nearby takes earth damage and falls flat, and dust rises from every crack. Allies fall too, unless they jumped. Costs a large share of mana. The inn's crockery does not survive and the innkeeper will present a bill of about 30 Gold. Flyers and anything levitating ignore it, and in a dungeon it brings down loose ceilings onto everyone, so the Guild asks earth mages to stop doing it on the lower floors.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 532
+      }
+    }
+  }
+}

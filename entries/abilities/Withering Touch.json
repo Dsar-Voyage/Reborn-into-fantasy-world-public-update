@@ -1,0 +1,24 @@
+{
+  "Withering Touch": {
+    "id": "Withering Touch",
+    "components": {
+      "Ability": {
+        "name": "Withering Touch",
+        "description": "Touch a foe with a hand wrapped in curse mana: their limbs go heavy, they take curse damage and their stamina drains away faster for a scene, so they tire long before you do. Costs mana and a little of your own vitality, which you feel as a chill that lasts until you eat something warm. You must touch skin or a weak point in armour. Golems, slimes and the undead have no stamina to sap and laugh at you, in their own ways.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 673
+      }
+    }
+  }
+}

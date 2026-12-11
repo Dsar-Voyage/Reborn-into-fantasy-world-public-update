@@ -1,0 +1,24 @@
+{
+  "Glacier Coffin": {
+    "id": "Glacier Coffin",
+    "components": {
+      "Ability": {
+        "name": "Glacier Coffin",
+        "description": "Point at a foe and frost races up from the ground to seal them in a block of clear ice: ice damage and two turns of total helplessness while they glare at you through it. Trolls, orcs and the Demon Lord's lesser officers have been displayed this way. Costs a heavy share of mana. Strong or fiery foes crack free early, and a hammer from outside breaks them loose. The coffin also protects the target from your allies' attacks until it breaks, which is either a mercy or a mistake.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 555
+      }
+    }
+  }
+}

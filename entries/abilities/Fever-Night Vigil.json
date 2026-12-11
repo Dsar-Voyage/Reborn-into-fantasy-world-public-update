@@ -1,0 +1,24 @@
+{
+  "Fever-Night Vigil": {
+    "id": "Fever-Night Vigil",
+    "components": {
+      "Ability": {
+        "name": "Fever-Night Vigil",
+        "description": "Keep a fevered or badly wounded patient warm, watered and alive through a night in the wild: cool cloths, the right herbs boiled from what is around, and a steady fire. They survive the night and the bonus applies to their next recovery check. Costs your whole night and your sleep. Medicine skills do more; you keep them breathing. It cannot cure a curse, a poison you do not recognise or a wound that needs a healer's magic.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 447
+      }
+    }
+  }
+}

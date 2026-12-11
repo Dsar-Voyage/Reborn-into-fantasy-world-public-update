@@ -1,0 +1,24 @@
+{
+  "Goblin Ear Trimming": {
+    "id": "Goblin Ear Trimming",
+    "components": {
+      "Ability": {
+        "name": "Goblin Ear Trimming",
+        "description": "Trim the Guild's proof parts, goblin ears, kobold tails, wolf fangs, cleanly from any F-rank kill in under a minute, so the receptionist pays full rate instead of the sighing half-rate for mangled ones. Grants the bonus to the trim and to the bounty claim. Costs a sharp knife and a strong stomach. Fast, grim and very practical. Proof cut from a kill that was not yours is fraud, and the Guild's receptionists remember faces.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1065
+      }
+    }
+  }
+}

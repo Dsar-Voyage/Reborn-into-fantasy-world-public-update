@@ -1,0 +1,33 @@
+{
+  "The Northern Run to the Starting Cairns": {
+    "id": "The Northern Run to the Starting Cairns",
+    "components": {
+      "Quest": {
+        "name": "The Northern Run to the Starting Cairns",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the bearkin caravan master of Drakeford",
+        "mainObjective": "Cook for the northern caravan and bring it, dragons willing, from Drakeford to the Starting Cairns of Moon Run Plain before the Moon Run opens",
+        "questLocation": "Drakeford",
+        "questStatement": "Caravan work: a day's walk north by land dragon, six wagons of runners, spectators, bookmakers and sake, and a cook's wage of 30 Gold. The dragons will not walk past onions, yellow or a certain drover, and someone aboard wants the caravan to arrive late.",
+        "questDesignBrief": "A road comedy with very large, very particular animals. Stew keeps the dragons walking and singing keeps them cheerful, and the hide map's notes must be obeyed on the move: a yellow wagon side, a drover, an onion crate, a stream crossed on the wrong day of the week. Wild running drakes in the eastern hills and dire wolves trailing the wagons are the road's ordinary dangers. Each Moon Run bookmaker favours a runner, and one has hidden onions in the luggage to stall the caravan carrying a rival's runner, a young rabbitkin racer who trains alone.\nComplication: if the caravan reaches the Starting Cairns after they close at sunset, the racer is out of the run, and the bookmaker will try a second trick if the onions fail.\nPays: 30 Gold for the run and a 10 Gold bonus for arriving on time, the caravan master's charcoal note on the hide map ('likes this one'), and the racer's gratitude at the Starting Cairns.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The northern caravan has reached the Starting Cairns of Moon Run Plain before they closed, with its passengers delivered and its dragons walking. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "stew",
+        "status": "hidden",
+        "objectives": {
+          "stew": true,
+          "cairns": true,
+          "ejiK6oHp": true,
+          "knNyuo_8": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 416
+      }
+    }
+  }
+}

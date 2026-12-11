@@ -1,0 +1,30 @@
+{
+  "cue_privateer": {
+    "id": "cue_privateer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_privateer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Privateer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]hip|[Ss]ail|[Dd]eck|[Rr]igging|[Pp]irate|[Ss]muggl|[Ss]ea\\b|[Cc]aptain|[Hh]arbou?r)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_privateer',T='Privateer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Privateer: on ships, docks and anything to do with the sea the character reads the wind, the rigging and the crew at once. Extra result: they spot a smuggler's hidden hold or a false flag, swing on rigging to board or escape, and know what the Crown letter allows them to take, read creatively. On dry land they still walk as though the floor is moving. Harbour officials distrust them; smugglers know their sail; anyone who says the word pirate is told, at length, that it is slander.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 372
+      }
+    }
+  }
+}

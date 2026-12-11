@@ -1,0 +1,35 @@
+{
+  "Tower Shield": {
+    "id": "Tower Shield",
+    "components": {
+      "ItemDefinition": {
+        "name": "Tower Shield",
+        "category": "Weapon",
+        "description": "A door-sized rectangle of iron-bound oak with a viewing slit, built to be planted in the ground in front of a party. Behind it a healer can work in peace; in front of it, everything breaks. It is exhausting to carry and nearly impossible to run with. About 150 Gold. [ Knight Order armoury | Fine | Off hand, planted ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 35
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "value": 6
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 10
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Weapon"
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
+  }
+}

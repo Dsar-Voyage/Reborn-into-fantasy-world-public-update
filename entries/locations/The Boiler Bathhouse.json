@@ -1,0 +1,61 @@
+{
+  "The Boiler Bathhouse": {
+    "id": "The Boiler Bathhouse",
+    "components": {
+      "Location": {
+        "name": "The Boiler Bathhouse",
+        "basicInfo": "The Boiler Bathhouse is a C-rank dungeon of the Intermediate grade in an abandoned public bathhouse on a hill in the north of the Hot Spring Valleys, above a hamlet of fifty rice farmers. The Demon Lord's Army built it two centuries ago as a soldiers' bath; the great copper boiler in its cellar grew a core, and within a year each bathing floor had become a dungeon floor of a different temperature. Ember Springs is about 49 km east, a little over a day on foot or a day by carriage; Steamfloor Farm about 9 km south-south-west, a short walk; the Redleaf Visitors' Rest on the basalt road about 127 km north-east; and Port Noctara about 89 km north, two and a half days. Its tall brick chimney still smokes.\n\nThe Adventurer's Guild registers dives through its eastern Hall at Port Noctara and a desk in Ember Springs; the Army's bathhouse inspectorate still inspects the building every morning, as it inspects every public bath in the valleys, and its inspector reads the boiler gauge from a safe distance. Entry rules: a Guild Card shown at the Ticket Window, a ticket bought from the attendant for a copper, parties of up to six, a party leader of D rank or better, and the dungeon's own rule, which the Guild prints in red: rinse before entering any water. The monsters observe bathhouse etiquette absolutely and rinse before attacking; a party that skips the rinse is attacked by every monster on the floor at once.\n\nBelow the entrance lie the Changing Halls, the Lukewarm Floor of bath slimes (D), the Scalding Floor of fire spirits (C), the Sauna Labyrinth of steam and salamanders (C), the Cold Plunge that serves as the safe room, the Boiler Heart where the boss waits, and the Lost Towel Treasury. The boss is a boiler elemental, a roaring thing of fire and steam graded high in B rank. Monsters re-form in three days and the Treasury refills every week. A C core sells for 80 Gold at the Ember Springs desk, Fire Salt for 10 a pouch, Slime Jelly for half a Gold a jar, and a C-rank contract here pays 150 to 400.\n\nFrom outside it is a grand bathhouse gone shabby: a curved tiled roof with missing tiles, a painted mountain mural peeling over the entrance, a noren curtain gone grey and the chimney breathing smoke. Inside it is warm, damp, tiled and echoing, and smells of sulphur, soap and something burning. The running gag is the inspection. Every morning at dawn an Army inspector with a clipboard walks the first floor, checks the screens, measures the water, notes the towel stock and writes the dungeon up, and the dungeon, which takes etiquette very seriously, has improved its screens every year.",
+        "hiddenInfo": "Happening now: the boiler is overheating. The inspector's gauge has crept into the red over a season, the Scalding Floor's water has started to boil outright, cracks in the chimney glow at night, and the rice farmers in the hamlet below have been woken twice by a deep knocking in the hill. The inspectorate filed the reading and was told by Ember Springs the boiler is a dungeon and so not its department; the Guild was told it is a bathhouse and so not its department. If the boiler bursts, it takes the hill and the hamlet with it.\n\nThe structural secrets: the core is in the boiler, and it is growing because it is being fed. The Treasury fills each week with towels, coins and valuables lost in every bathhouse within a hundred kilometres, Ember Springs included, and each lost thing brings a little of its bath's heat with it; the rising heat at Ember Springs has doubled the feed. The skeleton attendant at the Ticket Window is the old stoker, who died at his post the year the core grew and has sold tickets since. He knows the relief valves are in the deepest corner of the Sauna Labyrinth and will tell anyone who buys a ticket and asks politely, being still on shift. The boss is weaker when the valves are open.\n\nIn play: find the relief valves in the Sauna Labyrinth before the gauge reaches the end of the dial; get the Guild and the inspectorate to agree whose department a bursting dungeon is; or return the Treasury's lost things to their owners in Ember Springs to starve the core, one towel at a time.",
+        "x": -39,
+        "y": 12,
+        "radius": 5,
+        "region": "Hot Spring Valleys",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 30,
+          "max": 45
+        },
+        "visualTags": [
+          "abandoned bathhouse with a smoking brick chimney",
+          "skeleton attendant at a ticket window",
+          "steaming tiled pools with fire spirits",
+          "great copper boiler glowing in a cellar",
+          "towers of folded lost towels"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c5dfdb7-1952-4e64-87e3-c52c6da3da96.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Ticket Window": true,
+          "Changing Halls": true,
+          "Lukewarm Floor": true,
+          "Scalding Floor": true,
+          "Sauna Labyrinth": true,
+          "Cold Plunge": true,
+          "Boiler Heart": true,
+          "Lost Towel Treasury": true
+        }
+      },
+      "Order": {
+        "order": 204
+      }
+    }
+  }
+}

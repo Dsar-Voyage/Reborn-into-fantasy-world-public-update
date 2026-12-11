@@ -1,0 +1,43 @@
+{
+  "Dressmaker": {
+    "id": "Dressmaker",
+    "components": {
+      "Trait": {
+        "name": "Dressmaker",
+        "description": "👗 You make gowns, suits and festival clothes for the town and, on good weeks, the nobility. You gain +10 tailoring and +5 etiquette, learn Invisible Mend, and start with a Dressmaker's Pin Cushion on a wrist strap, with needles, chalk and a tape measure. At fittings everyone tells you their gossip, so you know every scandal before it leaks. The cost is the client: impossible deadlines, nobles who pay late and the danger of knowing too much about the wrong family.",
+        "traitNarrativeEffects": "Townsfolk read the subject as fashionable, discreet and very well informed. A festival dress costs 15 Gold, a noble gown 100 or more, and a ball season keeps the workshop sewing through the night. Fittings are confessions: a nervous young countess talks while pinned, a merchant's wife names her husband's debts. The subject stays quiet; discretion is their reputation and their trade. They spot a disguise across a room. Scenes play at a fitting or with a secret sewn into a hem. Nobles court them, rivals sabotage them and the Thieves' Guild wants their client list. Fan service stays the beach-episode kind: garments as garments, a client flustered by a mirror, never beyond the teen-rated rules. In a fight they have pins and scissors and should not be in one; a ruined fabric shipment, a client scandal and a deadline are the honest counters. Growth: a gown that sets a season's fashion. Portrait: a well-cut working dress or waistcoat with a tape measure around the neck, a tomato-shaped pin cushion on the wrist and chalk marks on the sleeves.",
+        "skills": [
+          {
+            "skill": "tailoring",
+            "modifier": 10
+          },
+          {
+            "skill": "etiquette",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Invisible Mend"
+        ],
+        "startingItems": [
+          {
+            "item": "Dressmaker's Pin Cushion",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

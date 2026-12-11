@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Expired Pity Card": {
+    "id": "__generated_quest_progress__/The Expired Pity Card",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Expired Pity Card",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The farming family has got back a substantial part of their seed money from the temple, has left without a riot, and the son has stopped pulling. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Expired Pity Card"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
+      }
+    }
+  }
+}

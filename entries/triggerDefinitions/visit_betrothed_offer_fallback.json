@@ -1,0 +1,58 @@
+{
+  "visit_betrothed_offer_fallback": {
+    "id": "visit_betrothed_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_betrothed_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_betrothed",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Broken Engagement: Settle It in Court",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Broken Engagement: A Season of Pretending",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: Settle It in Court"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: A Season of Pretending"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_betrothed",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Former Betrothed: \"The Broken Engagement: Settle It in Court\" (stand against them) and \"The Broken Engagement: A Season of Pretending\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 502
+      }
+    }
+  }
+}

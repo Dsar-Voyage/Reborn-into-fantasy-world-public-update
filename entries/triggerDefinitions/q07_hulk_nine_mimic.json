@@ -1,0 +1,49 @@
+{
+  "q07_hulk_nine_mimic": {
+    "id": "q07_hulk_nine_mimic",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_hulk_nine_mimic",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Customs Hulk Nine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Form Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Declare the Immigrant Mimic",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party aboard Customs Hulk Nine filling in forms, waiting on an inspection, or asking the customs officers what is holding things up?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Declare the Immigrant Mimic"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the Form Desk the customs captain, ledger chained to her wrist, lays a declaration in front of the party: 'one, mimic, awake, wishing to immigrate', signed in a tidy hand, and no mimic found aboard. The 'Gull's Patience' cannot sail until it is closed, and two oni with boarding ropes are offering to search their way. She asks the party to find it first; the trader's captain pays 80 Gold to sail. Two or three dry sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 283
+      }
+    }
+  }
+}

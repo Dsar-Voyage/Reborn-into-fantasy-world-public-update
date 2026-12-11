@@ -1,0 +1,33 @@
+{
+  "The Night Trainee Under the Falls": {
+    "id": "The Night Trainee Under the Falls",
+    "components": {
+      "Quest": {
+        "name": "The Night Trainee Under the Falls",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the shrine monk of the Cold Veil, at the Plunge Pool",
+        "mainObjective": "Find whoever trains under the falls at night and help her before the waterfall freezes for good",
+        "questLocation": "Shrine of the Cold Veil",
+        "questStatement": "E-rank request from the monk, who has never posted one before: someone trains under the falls at night, leaving coppers for towels, and on still nights a column of blue ice grows up from the pool toward the lip. Last night it reached halfway. Gamblers in Yuhana are taking bets on the top, and the monk would like the night trainee found first.",
+        "questDesignBrief": "A gentle mystery with a frozen deadline. The trainee is a young Visitor woman with a Unique Skill of ice she cannot turn off, driven from a plains village after she froze its well, who comes to learn discipline under the falls and leaves before dawn. A night watch, the bare footprints in the frost, or a kind note left by the towels finds her; she runs from anyone who looks like a hunter. Helping her takes patience, a teacher's insight, the monk's training or magic theory, and the party may have to sit under the falls beside her. Breaking the ice column by force cracks the training rock.\nComplication: if the falls freeze to the top, the river stays frozen and the mule track to Ironhold floods behind the ice, and the gamblers have bet on exactly that night.\nPays: the monk pays 30 Gold and a certificate signed with his full name, the second he has ever signed; she has no money and offers to sweep the hall forever.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The night trainee at the Shrine of the Cold Veil has been found and helped to hold her ice in, the falls have stopped freezing upward, and the monk has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pool",
+        "status": "hidden",
+        "objectives": {
+          "pool": true,
+          "help": true,
+          "thaw": true,
+          "S21i9781": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
+  }
+}

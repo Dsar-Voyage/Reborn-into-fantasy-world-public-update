@@ -1,0 +1,24 @@
+{
+  "Gravity Press": {
+    "id": "Gravity Press",
+    "components": {
+      "Ability": {
+        "name": "Gravity Press",
+        "description": "Multiply gravity over a target or a small area for a turn: foes are crushed to their knees for gravity damage and cannot fly. The air warps and dust flattens. Costs heavy mana. Very strong or large foes shrug it off, anything with no body is unaffected, and pressing an area your allies share pins them too.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gravity Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 151
+      }
+    }
+  }
+}

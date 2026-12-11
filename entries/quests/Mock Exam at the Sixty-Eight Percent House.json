@@ -1,0 +1,33 @@
+{
+  "Mock Exam at the Sixty-Eight Percent House": {
+    "id": "Mock Exam at the Sixty-Eight Percent House",
+    "components": {
+      "Quest": {
+        "name": "Mock Exam at the Sixty-Eight Percent House",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the owner of the Sixty-Eight Percent House, a cram academy in the Cram Lanes",
+        "mainObjective": "Get the centurion candidate through the academy's public mock exam in ten days, honestly, and keep the pass rate on the door",
+        "questLocation": "Corvenna",
+        "questStatement": "Tutoring contract, E-rank by the Guild's scale and life-or-death by the lane's. The academy's star candidate, a retired centurion of fifty who needs a civil post for his pension, sits the public mock exam in ten days before an Exam Board examiner. The academy's number lives or dies by his result.",
+        "questDesignBrief": "Teaching as a quest. The centurion learns like a soldier: law taught as marching orders, cases as drill, and a mnemonic sung to a legion cadence will stick where lectures fail. The Lamplit Libraries' past papers cost 1 Gold an hour and are guarded by retired legionaries enforcing silence; the Retakers will tutor the tutor in exchange for gossip; the rival academy's public disputation tomorrow at dusk sets the lane's opinion. Touts sell 'this year's papers' at 200 Gold, the fastest and worst plan: buyers are named at the Results Wall.\nComplication: the owner has already promised the centurion's pass to his old legion's prefect in writing, and a fail now costs her the academy's licence as well as the number.\nPays: 10 Gold a week in wages, a 50 Gold bonus if he passes, and the tutor's name on the door; losing the disputation costs the player the plaque and the academy a repaint.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The centurion candidate has sat the Sixty-Eight Percent House's public mock exam in Corvenna's Cram Lanes and passed without bought papers, and the academy's pass rate still stands on its door. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "assess",
+        "status": "hidden",
+        "objectives": {
+          "assess": true,
+          "method": true,
+          "disputation": true,
+          "mock": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 391
+      }
+    }
+  }
+}

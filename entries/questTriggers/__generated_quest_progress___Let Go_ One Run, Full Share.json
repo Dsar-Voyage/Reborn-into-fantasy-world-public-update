@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Let Go: One Run, Full Share": {
+    "id": "__generated_quest_progress__/Let Go: One Run, Full Share",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Let Go: One Run, Full Share",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has run The Abyss with the Party That Let You Go to the Fiftieth Floor Gate or ended the contract in the dungeon, and returned to the surface with the haul divided. An attempt abandoned on the first floors does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Let Go: One Run, Full Share"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 375
+      }
+    }
+  }
+}

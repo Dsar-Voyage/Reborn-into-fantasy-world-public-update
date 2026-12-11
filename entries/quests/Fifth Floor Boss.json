@@ -1,0 +1,33 @@
+{
+  "Fifth Floor Boss": {
+    "id": "Fifth Floor Boss",
+    "components": {
+      "Quest": {
+        "name": "Fifth Floor Boss",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild notice board in Aurelis",
+        "mainObjective": "Defeat the guardian of the First Dungeon's fifth floor",
+        "questLocation": "The First Dungeon",
+        "questStatement": "D-rank request: the First Dungeon's fifth-floor guardian has re-formed stronger than the registry's notes, and two parties have already retreated from its doors. The Guild is paying for a confirmed kill before a less careful party tries.",
+        "questDesignBrief": "A proper boss fight with a learnable pattern. Reaching floor five is part of the job: supplies, the Safe Room, and the choice to push on or rest. The guardian has re-formed at the low edge of D rank, a step above its floor, in whatever shape the core prefers this season; appraisal and monster lore read its pattern. A wipe means rescue, debt or a Church bill, never a dead end.\nComplication: the new pattern punishes exactly the tactics the registry's notes recommend, and the iron doors stay shut until the fight ends or the guardian permits a retreat.\nPays: the Guild pays 150 Gold for the confirmed kill, and the guardian's drop is the party's.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fifth-floor guardian has been defeated and the party has proved it at the Guild and been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "CY9GXxOC",
+        "status": "hidden",
+        "objectives": {
+          "prepare": true,
+          "boss": true,
+          "CY9GXxOC": true,
+          "16pyyIxq": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
+  }
+}

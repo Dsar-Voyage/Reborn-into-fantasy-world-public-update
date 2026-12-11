@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tell the Turtle the War Is Over": {
+    "id": "__generated_quest_progress__/Tell the Turtle the War Is Over",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tell the Turtle the War Is Over",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The island turtle has been told the war is over and has turned away from the Cape Waters reefs, and the castaways know what their island is. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tell the Turtle the War Is Over"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 318
+      }
+    }
+  }
+}

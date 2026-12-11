@@ -1,0 +1,26 @@
+{
+  "cheat_rage_gauge": {
+    "id": "cheat_rage_gauge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_rage_gauge",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Rage Gauge"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "phase": "planning",
+        "script": "const N=\"Rage Gauge\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}if(!W.length){skip=true}else{const c=W[0],o=S.rage=S.rage||{},g=o[c]=o[c]||{n:0},h=R('health',c)[0];if(g.h!=null&&h<g.h&&!g.r)g.n=(g.n||0)+1;g.h=h;if(g.r&&T>g.rt){g.r=false;g.n=0;effects.push({type:'story',instruction:'RAGE GAUGE: the red gauge is full and this action comes with a roar: whatever '+c+' does now lands with a large bonus, one success step better than rolled and one damage band harder, and then the gauge empties. Make it loud and earned.'});}else if(!g.r&&g.n>=3){g.r=true;g.rt=T;effects.push({type:'story',instruction:'RAGE GAUGE: the red gauge only '+c+' can see is full: an eye twitches, teeth clench, a low noise like a kettle. Their next action will carry the bonus. One line.'});}else skip=true;}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 460
+      }
+    }
+  }
+}

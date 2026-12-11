@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/All in Order for the Inspector": {
+    "id": "__generated_quest_progress__/All in Order for the Inspector",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/All in Order for the Inspector",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Order's inspection of Fort Greywatch has taken place and ended in the outcome the party chose, a spotless deception, a confession or an exposure, and the party has been paid by whoever they served. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "All in Order for the Inspector"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 116
+      }
+    }
+  }
+}

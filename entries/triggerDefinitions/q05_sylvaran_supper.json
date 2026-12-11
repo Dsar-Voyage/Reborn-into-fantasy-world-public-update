@@ -1,0 +1,49 @@
+{
+  "q05_sylvaran_supper": {
+    "id": "q05_sylvaran_supper",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_sylvaran_supper",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Sylvaran"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Root Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Four Hundred Rules and One Exception",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Root Gate waiting for an escort, signing the guest ledger, or asking the guest clerk about audiences or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Four Hundred Rules and One Exception"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Tamsiel Ferngate finishes his eleven-minute welcome in ten and a half and, with visible excitement, produces a petition eleven years old: a village near Lindmere wants water from a border spring, he has booked an audience at last, and its bearer must first survive supper with the elder who will hear it. The village pays 70 Gold. He hands over a list of the rules, which is long. The player may refuse; he files the petition again, sadly."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 225
+      }
+    }
+  }
+}

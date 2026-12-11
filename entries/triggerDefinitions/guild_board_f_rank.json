@@ -1,0 +1,45 @@
+{
+  "guild_board_f_rank": {
+    "id": "guild_board_f_rank",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_f_rank",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "quest-status",
+            "questId": "Slime Culling at Slime Meadow",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Slime Culling at Slime Meadow"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): on the Guild Hall's notice board an F-rank request catches the eye in passing: slime culling in Slime Meadow in the Beginner's Forest, with its pay. A receptionist may point at it. Do not read the whole board or stop the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

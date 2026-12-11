@@ -1,0 +1,35 @@
+{
+  "Iron Plate Armor": {
+    "id": "Iron Plate Armor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Iron Plate Armor",
+        "category": "Armor",
+        "slot": "body",
+        "description": "A full harness of articulated iron plate over mail and padding, enamelled green under the silver stag for the Knight Order or left bare for Guild heavies. It shrugs off blades and arrows, exhausts the wearer on a march, sinks a swimmer and draws lightning. Straps and rivets need a smith after a hard fight. About 600 Gold. [ Knight Order armoury | Common | Fitted to the wearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 60
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 40
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

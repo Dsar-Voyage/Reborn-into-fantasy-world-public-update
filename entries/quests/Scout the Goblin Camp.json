@@ -1,0 +1,33 @@
+{
+  "Scout the Goblin Camp": {
+    "id": "Scout the Goblin Camp",
+    "components": {
+      "Quest": {
+        "name": "Scout the Goblin Camp",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild notice board in Hajimari, copied onto the Sleeping Slime Inn's wall",
+        "mainObjective": "Scout the goblin camp and report its numbers to the Guild",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "F-rank request: smoke has been seen over the old goblin hollow in the Beginner's Forest, and the Guild needs a head count and a map before it posts a subjugation request. A goblin band given time to dig in costs three times as much to clear.",
+        "questDesignBrief": "A scouting job, not a fight. Stealth, perception and tracking are the tools: approach unseen, count the goblins, mark their leaders and sketch the camp. Starting a battle is allowed and has consequences, since the camp scatters or digs in and the Guild is not pleased. The goblins can be seen doing something that makes the player think twice about them, such as minding their young or bargaining.\nComplication: goblin scouts change watch at dawn and dusk and walk the Forest Path, and one who spots the party may ask, in words, what they want.\nPays: the Guild counter pays 15 Gold for a report, 5 more for a good map or a count of the leaders.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has brought the Guild a report on the goblin camp's numbers and layout and has been paid for it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "approach",
+        "status": "hidden",
+        "objectives": {
+          "approach": true,
+          "D3Jhv3hK": true,
+          "9Q-r1sR9": true,
+          "O-kI7Trz": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

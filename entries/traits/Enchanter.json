@@ -1,0 +1,66 @@
+{
+  "Enchanter": {
+    "id": "Enchanter",
+    "components": {
+      "Trait": {
+        "name": "Enchanter",
+        "description": "✨ Magic that lives in things: runes on a blade, a ward on a door, a ring that keeps a baby warm. Enchanters are the Kingdom's most employable casters and its worst duelists. You gain +10 enchanting, +5 crafting, +5 appraisal, +2 intelligence and +20 mana, and start with a Rune Chisel, Mage Robe and a Magic Crystal. Your work takes time, tools and materials, none of which a monster will wait for.",
+        "traitNarrativeEffects": "Enchanters make the gear the party fights with, and merchants, smiths and nobles queue for them. In a fight they did their casting yesterday: buffed weapons, a warded camp, a trapped doorway; caught unprepared they are fragile and slow. Magic Crystals are costly and a rushed enchantment fails or worse. The Academy and the Merchant's Guild both want them. Portrait: a working robe or apron over mage clothes, a rune chisel and small tools at the belt, ink-stained or glowing fingertips, a crystal or ringed hand, spectacles possibly; no weapon of note.",
+        "skills": [
+          {
+            "skill": "enchanting",
+            "modifier": 10
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          },
+          {
+            "skill": "appraisal",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Imbue Weapon",
+          "Rune Ward"
+        ],
+        "startingItems": [
+          {
+            "item": "Rune Chisel",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          },
+          {
+            "item": "Magic Crystal",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

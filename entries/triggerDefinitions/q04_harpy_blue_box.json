@@ -1,0 +1,49 @@
+{
+  "q04_harpy_blue_box": {
+    "id": "q04_harpy_blue_box",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_harpy_blue_box",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Harpy Cliffs"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Trailhead"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Ring in a Blue Box",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Harpy Cliffs Trailhead, reading the board, talking to the man who minds it or asking for work, rather than just driving past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Ring in a Blue Box"
+          },
+          {
+            "type": "story",
+            "instruction": "HARPY CLIFFS (once): on the Trailhead bounty board, behind glass, a notice in a careful hand offers 400 Gold for 'a ring in a blue box', D rank, no name. The retired adventurer with the eyepatch who minds the board sees the party reading it and says that a man in a good coat was asking about the same box yesterday, and paid him a Gold to say so. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 178
+      }
+    }
+  }
+}

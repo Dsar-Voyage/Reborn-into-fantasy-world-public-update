@@ -1,0 +1,25 @@
+{
+  "downtime_cooking": {
+    "id": "downtime_cooking",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_cooking",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]ook|[Bb]ake\\b|[Rr]oast|[Ss]tew\\b|([Pp]repare|[Mm]ake) (a meal|dinner|lunch|breakfast)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_cooking',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, cooking: give this a proper scene. Name real ingredients and their cost (a meal's worth from the market is about 1 Gold, monster meat is free if someone butchered it well), one specific technique, the smell that reaches everyone, and the result. Companions react in character: one hovers and criticises, one helps chop and stands a little too close, one eats three servings and calls it adequate. A good meal restores spirits and stamina and becomes a small relationship moment; a disaster becomes comedy everyone remembers. A Visitor's Earth dish may cause a sensation, a riot or a business proposal. Keep it warm and short enough to return to play.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 436
+      }
+    }
+  }
+}

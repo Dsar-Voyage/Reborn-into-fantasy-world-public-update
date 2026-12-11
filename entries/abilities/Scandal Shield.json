@@ -1,0 +1,24 @@
+{
+  "Scandal Shield": {
+    "id": "Scandal Shield",
+    "components": {
+      "Ability": {
+        "name": "Scandal Shield",
+        "description": "Kill a rumour about you or a friend before it spreads by giving the town a juicier one: the mayor's cat has a secret second family across the river, everyone go and look. Grants the bonus to gossip and clears a scandal or bad rumour from the town's talk. Once a week; costs a little creativity. The new rumour must be harmless, or it becomes cruelty, and a rumour that is actually true and has proof behind it cannot be drowned.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1297
+      }
+    }
+  }
+}

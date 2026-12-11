@@ -1,0 +1,34 @@
+{
+  "Mild, Which Is Hot": {
+    "id": "Mild, Which Is Hot",
+    "components": {
+      "Quest": {
+        "name": "Mild, Which Is Hot",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the owner of the Cliffside Curry House",
+        "mainObjective": "Cook a pot of Mild the Cliffside Curry House will serve, and earn the owner's recipe",
+        "questLocation": "Cliffside Curry House",
+        "questStatement": "No posting but the notice in Earth script: APPRENTICE WANTED. The owner will teach the player her curry if they can cook one pot of the Mild grade she is willing to serve to the fishing crews at dusk. She will not say what is in it, the spice jars are nearly empty and rationed, and the gale takes anything not tied down.",
+        "questDesignBrief": "Cooking at the edge of the world. Approaches: watch her work and steal the method with your eyes; source what can be found locally (rice from Saltrice, fish from the cove, cape mutton, wild herbs on the headland); grind the spices in the bucket-sized mortar without losing them to the wind; serve the crews at dusk and take their verdict. The heart is the owner, who arrived in her apron nine years ago and has taught nobody, because the curry is the last thing she brought from home.\nComplication: one jar holds an eastern chilli the owner will let nobody touch, and the Mild needs a pinch; using it costs a day of her ration, and she knows something about that chilli and the sea that she has not said.\nPays: 1 Gold a day with board and a bowl, the recipe and the right to cook it, and, if the player ever finishes a bowl of Lantern, their name on the plank.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fishing crews have eaten a pot of Mild cooked by the player at the Cliffside Curry House, and the owner has either taught them the recipe or sent them away. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "VcsXqro6",
+        "status": "hidden",
+        "objectives": {
+          "grind": true,
+          "recipe": true,
+          "VcsXqro6": true,
+          "-v7D76UB": true,
+          "sgcx8y8V": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 405
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_dry_ledge": {
+    "id": "q02_dry_ledge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_dry_ledge",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Grotto of the Sardine King"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Tidal Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Off the Dry Ledge Before the Tide",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Tidal Mouth of the Grotto of the Sardine King, checking the tide table, talking to the boatman or the waiting families, or asking why the mouth is closed, rather than just passing?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Off the Dry Ledge Before the Tide"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a woman from the families on the boatman's smack sees the party reading the tide table and wades out across the rocks to them. Her son and three friends went in on a forged stamp and are trapped; the boatman will not open the mouth for two days. The families have pooled 45 Gold, all they have, and the boatman says nothing and looks at the water. The party may refuse; she will go back to the smack and keep watching the arch."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
+      }
+    }
+  }
+}

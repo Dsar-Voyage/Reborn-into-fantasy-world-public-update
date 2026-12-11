@@ -1,0 +1,49 @@
+{
+  "q07_academy_exchange_student": {
+    "id": "q07_academy_exchange_student",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_academy_exchange_student",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Basalt Academy of the Dark Arts"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Exchange Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Exchange Student's Hidden Line",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Basalt Academy, at the Exchange Office or among the students, or asking about the new Verdanian exchange student or for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Exchange Student's Hidden Line"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): an unsigned notice on the Exchange Office counter asks for a discreet party to help a foreign student with a status reading, curse-breaking experience preferred. The Verdanian exchange student herself is at the counter filling in a form in a careful hand, and a mature student with a notebook is watching her a little too closely. The Dean pays 200 Gold from the visiting researcher fund when the line is read; the student offers her own 40. Show it in two or three sentences; the player may ignore it or refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 276
+      }
+    }
+  }
+}

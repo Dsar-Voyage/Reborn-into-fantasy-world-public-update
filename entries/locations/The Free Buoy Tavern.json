@@ -1,0 +1,55 @@
+{
+  "The Free Buoy Tavern": {
+    "id": "The Free Buoy Tavern",
+    "components": {
+      "Location": {
+        "name": "The Free Buoy Tavern",
+        "basicInfo": "The Free Buoy Tavern is an old merchant hulk moored on a single great chain in the free sea north-east of Halfway Isle, run as a tavern by the Saltwind Captains' Union and painted, end to end, in the Union's colours of sea-green and receipt-white. It lies 67 km from Halfway Isle, three-quarters of a day's sail north-east; Skua Rocks are a little over half a day east, the Silt Plume Bar two-thirds of a day west, and the Codbank Shoals' fleets three-quarters of a day north-west. It is the one place on the eastern sea where pirates, Army officers, Guild captains, merchant masters and smugglers drink at the same table under a single rule, painted in letters a metre high along the rail: no fighting aboard.\n\nA Union quartermaster runs it for the Elected Admiral at Port Tallyhook, a broad old pirate with a tin ear and perfect memory, keeping the peace with a bosun's whistle, a ledger and two large oni deckhands. Anyone who throws a punch is put over the side to swim once around the hulk, fined 10 Gold, and has their name chalked on the board of shame by the ladder, which some captains regard as a credential. The hulk was a Confederacy grain ship the Union took sixty years ago, issued a receipt for, and found no use for until a captain moored her here as somewhere to drink that nobody owned. Her figurehead, a carved woman holding out a cup, has been repainted so often she now has the face of every quartermaster the tavern has had. The record board at the bar shows the days since the last fight: until this week it read seventy-one years.\n\nRum is 1 Gold a cup, fish stew 1, a hammock below for the night 2, and a bottle of Oni Mountains sake, smuggled, 6. Boats tie up at a floating stage on the hulk's lee side, and a lamp burns at her masthead every night as a mark for ships between Halfway Isle and the Approaches. Business is done here that cannot be done anywhere else: prisoner exchanges, ransom talks, Union crew hiring at union rates, Army patrols buying information from smugglers and Guild captains selling escort to anyone. The quartermaster takes a tenth of any deal struck aboard as table fee, and issues a receipt.\n\nYou meet Union pirates in sea-green sashes with membership cards on cords, Army officers in black and crimson out of uniform and fooling no one, merchant captains, smugglers, Guild sea-wardens, the odd merfolk courier from the Court of the Pearl Throne, and Visitors who heard about it and could not believe it. The running gag is the strike. Whenever the hulk's rum ration is cut, the Union crews aboard stop pirating at once and sit on the deck in protest, and merchant captains present have been known to buy a barrel for the house simply to keep the strike going until their own ships are past.",
+        "hiddenInfo": "Happening now: four nights ago a fight broke out at the Neutral Table between a Union crew and an Army patrol's officers, and the record board was wiped for the first time in seventy-one years. Each side swears the other threw the first cup. Next month the Elected Admiral puts the Union's case for recognition as a lawful toll authority to the Merchant's Guild, with the tavern's peace record as chief evidence, and has sent word that someone will be held responsible. Both parties are still aboard in hammocks at opposite ends of the deck, each refusing to leave until the other apologises, and the quartermaster charges both for the hammocks.\n\nBoth are telling the truth. A Black Market Syndicate agent with a Disguise skill sat at the table that night as an Army lieutenant and, ten minutes later, as a Union bosun, throwing a cup each way, because a Union collecting lawful tolls would end smuggling on the eastern sea. He is still aboard as a third face. The older secret is in the hold: the tavern is built around the original Free Buoy, a great iron float that marked the start of the free sea when the Merchant's Guild charter was signed. Under the charter's wording, wherever the buoy floats is free sea, and the hulk's chain is long enough to tow it. The quartermaster and the Admiral know, and have agreed that if recognition fails the Union may simply take the free sea for a walk.\n\nIn play: unmask the agent before the hearing, without fighting aboard; carry the quartermaster's evidence to Port Tallyhook ahead of the Syndicate's version; find the Free Buoy in the hold and decide who should know what it can do.",
+        "x": 36,
+        "y": 22,
+        "radius": 2,
+        "region": "Halfway Isle Waters",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Saltwind Captains' Union"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 35
+        },
+        "visualTags": [
+          "old hulk painted sea-green and white",
+          "rope ladder to a lantern-lit deck",
+          "barrels used as tables",
+          "masthead lamp over open sea"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/47a2487f-5307-4f16-89cd-0eefbd98070b.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Rope Ladder Bar": true,
+          "Neutral Table": true,
+          "Hammock Deck": true
+        }
+      },
+      "Order": {
+        "order": 181
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Treaty in the Gift Vault": {
+    "id": "The Treaty in the Gift Vault",
+    "components": {
+      "Quest": {
+        "name": "The Treaty in the Gift Vault",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the gargoyle guardian of the Dungeon of Sincere Apologies, by a note in the Tea Room",
+        "mainObjective": "Win the weeping gargoyle's trust, receive the unsigned treaty from the Apology Gift Vault and decide where it goes",
+        "questLocation": "The Dungeon of Sincere Apologies",
+        "questStatement": "Told, not posted: a grey note waits in the fifth-floor Tea Room beside the biscuits. 'There is a gift we have never given. We are sorry it is not a scarf. Please do not hurt the gargoyle more than necessary.' The Guild registers the guardian as a D-rank boss kill at the edge of C.",
+        "questDesignBrief": "A boss fight that can be a conversation. The gargoyle bows before every blow, weeps between rounds and fights at the edge of C; beating it earns the usual gifts but not the treaty, which the core gives only to someone it trusts to deliver it. Trust comes from refusing to strike a bowing foe, a sincere apology for something real, or sitting with the gargoyle in the Tea Room and letting it pour. The treaty is a truce two centuries unsigned with a Verdanian delegation who died in the trap corridor. Then the choice: the Demon Lord's Castle, a long day south, or Aurelis across the sea; each road has people who want it burned.\nComplication: a Syndicate crew stripping the vault of scarves would take the treaty too if they knew what it was.\nPays: the Guild pays 120 Gold for the guardian defeated or pacified, confirmed at the gate; the vault's gifts are the party's to keep, and the treaty is not for sale.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The gargoyle guardian has been defeated or has given its trust, the unsigned treaty from the Apology Gift Vault is in the party's hands, and the party has delivered it to the Castle, to Aurelis or to someone else of their choosing. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tearoom",
+        "status": "hidden",
+        "objectives": {
+          "tearoom": true,
+          "gargoyle": true,
+          "treaty": true,
+          "Adq_MVtz": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 290
+      }
+    }
+  }
+}

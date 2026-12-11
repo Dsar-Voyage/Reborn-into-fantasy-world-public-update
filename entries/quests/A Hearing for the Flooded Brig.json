@@ -1,0 +1,33 @@
+{
+  "A Hearing for the Flooded Brig": {
+    "id": "A Hearing for the Flooded Brig",
+    "components": {
+      "Quest": {
+        "name": "A Hearing for the Flooded Brig",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the drowned officers in the Flooded Brig of the Galley of the Lost Writ",
+        "mainObjective": "Free the mindful dead officers in the Flooded Brig and carry their account to the Castle",
+        "questLocation": "Galley of the Lost Writ",
+        "questStatement": "Told through the bars, chest-deep in black water: three drowned officers in the rags of their coats say they tried to turn the galley away from the ledge a century ago, were put in irons for it, and have waited ever since for a hearing. They ask the party to carry their account to the Demon Lord's Castle and to unlock the brig, in that order or the other.",
+        "questDesignBrief": "Ghost justice in a flooded dungeon. The officers are mindful dead, owed what the Army calls a hearing: names, account, ruling. The brig's keys hang on the drowned admiral's belt in the stern cabin, so freeing them means a fight with a dread wraith at the low edge of B, a trick worthy of the papers gag, or picking century-rusted locks under water among shock eels. Their account can be taken down in the Dry Map Room and must reach the Castle archives in the correct form. The paymaster wraith holds the crew roll that proves who was in irons, and pays a witness fee from the back wages if asked properly.\nComplication: an Army historian who wants old embarrassments buried has the archive's ear, and the account says the admiral ran onto the ledge on purpose.\nPays: the drowned paymaster pays three purses of old Army silver, about 90 Gold, as witness fees; the Castle archive pays 150 Gold for a sworn statement in the correct form.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The officers in the Flooded Brig have been freed or have chosen to stay, and their sworn account has been delivered to the Castle and accepted for a hearing. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "listen",
+        "status": "hidden",
+        "objectives": {
+          "listen": true,
+          "keys": true,
+          "account": true,
+          "castle": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
+      }
+    }
+  }
+}

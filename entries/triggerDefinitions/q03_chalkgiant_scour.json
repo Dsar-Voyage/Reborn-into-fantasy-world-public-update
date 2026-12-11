@@ -1,0 +1,49 @@
+{
+  "q03_chalkgiant_scour": {
+    "id": "q03_chalkgiant_scour",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_chalkgiant_scour",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Chalk Giant Hill"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sheep Walk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Scour the Chalk Slime",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Sheep Walk of Chalk Giant Hill, resting at the shepherd's hut, looking at the chalk figure, or asking about work or the barrow dead?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Scour the Chalk Slime"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at his hut on the Sheep Walk the shepherd offers the party bread, cheese and a seat on the bench facing the sea, then points up the slope at the chalk slime: grass has crept into the outline and one eye is green. He shows them a bronze spear that barred his fold from outside. The villages will pay 25 Gold and cider to whoever gets the figure scoured before the next still night, and the Guild 15 more for laying the dead. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 121
+      }
+    }
+  }
+}

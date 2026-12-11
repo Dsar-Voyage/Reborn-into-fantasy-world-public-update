@@ -1,0 +1,62 @@
+{
+  "Dark Knight": {
+    "id": "Dark Knight",
+    "components": {
+      "Trait": {
+        "name": "Dark Knight",
+        "description": "🌑 Heavy armour, a greatsword and a willingness to bleed for power. Dark Knights trade their own health for strength, tolerated by the Guild and watched by the Church. You gain +10 heavy_weapons, +5 dark_arts, +5 intimidation, +2 strength and +20 health, and start with a Greatsword and Iron Plate Armor. Villains will try to recruit you and priests to redeem you.",
+        "traitNarrativeEffects": "A dark knight looks like a villain and is judged accordingly: black-painted plate, an oversized blade and an aura the Church can feel. Their power runs on pain, so on their last legs they are most dangerous and most likely to die. Holy magic bites, healers hesitate to touch them and the Demon Lord's Army sends recruiters. Children are terrified or delighted. Portrait: dark or blackened plate armour with sharp edges, a greatsword across the back, a heavy cloak; a faint dark aura or glowing eye-slits may show; no holy symbols.",
+        "skills": [
+          {
+            "skill": "heavy_weapons",
+            "modifier": 10
+          },
+          {
+            "skill": "dark_arts",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Dark Slash",
+          "Pain Conversion"
+        ],
+        "startingItems": [
+          {
+            "item": "Greatsword",
+            "quantity": 1
+          },
+          {
+            "item": "Iron Plate Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  }
+}

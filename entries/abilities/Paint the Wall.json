@@ -1,0 +1,24 @@
+{
+  "Paint the Wall": {
+    "id": "Paint the Wall",
+    "components": {
+      "Ability": {
+        "name": "Paint the Wall",
+        "description": "Pass your hand over a wall, floor or door and paint it with a thin illusion: a crack looks mended, a stain vanishes, a hole looks like solid plaster, or a perfect wall looks badly cracked. Lasts a day and costs a little mana. It fools the eye only, so anyone who touches it knows at once, and a cat will stare at it all afternoon. Landlords, students before inspections and young nobles who broke a vase in Vell Manor pay a few Gold for it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 656
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hokkra: An Honest Judge's Answer": {
+    "id": "__generated_quest_progress__/Hokkra: An Honest Judge's Answer",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hokkra: An Honest Judge's Answer",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Hokkra has told the party the truth about the three lost bouts and sent Morag Fellhall an honest answer with their help. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hokkra: An Honest Judge's Answer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 464
+      }
+    }
+  }
+}

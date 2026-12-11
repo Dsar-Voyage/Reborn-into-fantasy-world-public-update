@@ -1,0 +1,33 @@
+{
+  "Over the Bar at Spring Tide": {
+    "id": "Over the Bar at Spring Tide",
+    "components": {
+      "Quest": {
+        "name": "Over the Bar at Spring Tide",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the captain of the Guild cargo ship anchored outside the bar, by way of the Shipping Office",
+        "mainObjective": "Bring the stranded cargo ship over Saltpiling's silted bar at the top of a night spring tide, past the serpent",
+        "questLocation": "Saltpiling",
+        "questStatement": "D-rank request at the Shipping Office: a Merchant's Guild cargo ship has waited outside the bar for weeks with a hold of goods going bad, and its captain will not wait for the council. The next spring tide crests after dark in three nights, and he wants a pilot, lights and guards to bring her over at the top of it, past whatever lies along the silt.",
+        "questDesignBrief": "A night escort on the water. The party needs a pilot who knows the channel, the depth chalked on the slate, the Mouth Beacon lit and watched, punts sounding ahead, and a plan for a nervous C-rank mother serpent whose eggs lie a hand under the bank the ship must cross. Hooded lamps and a wide berth around the nest is one route; distracting her with live eels from the market another; lightening the ship onto punts a third. Fighting the serpent at night over her own nest is the worst idea on the delta, and it is the captain's first.\nComplication: kraken spawn come in from the outer flats on the same tide, and the boat-owners' hired hunters mean to use the ship as bait.\nPays: the captain pays 140 Gold when the ship ties up inside the harbour, and the Shipping Office gives the party free passage to Halfway Isle.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The stranded cargo ship has crossed the bar and is tied up inside Saltpiling's harbour, the serpent's nest was not torn open, and the captain has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pilot",
+        "status": "hidden",
+        "objectives": {
+          "pilot": true,
+          "beacon": true,
+          "dock": true,
+          "26Km5fro": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 211
+      }
+    }
+  }
+}

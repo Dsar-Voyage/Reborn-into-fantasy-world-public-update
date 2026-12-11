@@ -1,0 +1,24 @@
+{
+  "Slime Jelly Scoop": {
+    "id": "Slime Jelly Scoop",
+    "components": {
+      "Ability": {
+        "name": "Slime Jelly Scoop",
+        "description": "Kneel over a burst slime before it soaks into the ground and scoop its jelly, intact and wobbling, into a glass jar with a wooden spoon. Whole jelly fetches twice the splattered kind from alchemists and Hajimari's dessert stall. Grants the bonus to the harvest. Costs ten minutes and a jar at half a Gold. Wear gloves: acid slimes still sting, acid damage for bare hands, and a slime that is only mostly dead is very embarrassing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1064
+      }
+    }
+  }
+}

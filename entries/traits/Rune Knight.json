@@ -1,0 +1,66 @@
+{
+  "Rune Knight": {
+    "id": "Rune Knight",
+    "components": {
+      "Trait": {
+        "name": "Rune Knight",
+        "description": "🪨 A knight who carves runes into blade, shield and armour before battle, so the gear does the magic and the knight the hitting. You gain +10 rune_carving, +5 swordsmanship, +5 shield_defense, +2 intelligence and +20 mana, learn Stay-Lit Rune and Ward Stone Etching, and start with a Rune Chisel, an Iron Sword and Chainmail. You hold a line and outlast mages, but runes take time, and a surprise attack finds you chisel in hand.",
+        "traitNarrativeEffects": "The evening before a fight a rune knight carves a ward into a gatepost, an edge-rune into a sword, a stay-lit rune into the lantern, and the preparation pays off: a door that stings intruders with lightning, a shield line that holds while mages run dry. The Ironhold Clans taught the first ones and still expect royalties; the Royal Academy of Magic finds the method crude and effective; the Knight Order of Verdania quietly employs several. They fight as steady sword-and-shield, their mana spent on runes, not spells. The cost is time: minutes per rune, weather wears wards away, and an ambush finds half-carved armour. Anything that strikes first and fast is the honest counter, and so is rain. The trait grows from carving for the party to carving a town's walls. Portrait: knee-length chainmail with runes scratched into the rings, an iron sword with carved runes along the fuller, a crystal-handled rune chisel in a belt loop, stone dust on the gloves.",
+        "skills": [
+          {
+            "skill": "rune_carving",
+            "modifier": 10
+          },
+          {
+            "skill": "swordsmanship",
+            "modifier": 5
+          },
+          {
+            "skill": "shield_defense",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Stay-Lit Rune",
+          "Ward Stone Etching"
+        ],
+        "startingItems": [
+          {
+            "item": "Rune Chisel",
+            "quantity": 1
+          },
+          {
+            "item": "Iron Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Chainmail",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 444
+      }
+    }
+  }
+}

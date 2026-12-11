@@ -1,0 +1,24 @@
+{
+  "Dragon-Pinning Thrust": {
+    "id": "Dragon-Pinning Thrust",
+    "components": {
+      "Ability": {
+        "name": "Dragon-Pinning Thrust",
+        "description": "Drive the point through a wing, a foot or a tail and on into the ground: piercing damage, and a large monster is pinned in place for a turn while the party does terrible things to it. Wyvern Crag's hunters swear by it. Costs heavy stamina and your spear, which stays in the monster. The shaft may snap on something strong enough to tear free, and it works poorly on anything that flies higher than you can reach.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 207
+      }
+    }
+  }
+}

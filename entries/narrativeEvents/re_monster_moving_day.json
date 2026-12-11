@@ -1,0 +1,28 @@
+{
+  "re_monster_moving_day": {
+    "id": "re_monster_moving_day",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Monster Moving Day",
+        "targetTurns": 3,
+        "beats": "A family of kobolds (a grandmother, two parents, five children and a handcart of pots) is moving house because adventurers keep clearing their burrow for the bounty. They must cross the hunting grounds and a farm road to reach a quiet hill, and the grandmother asks the player, very politely and in careful Common, for an escort. On the way come a hunting party that sees only monsters, a farmer whose turnips the children keep stealing, and a cart wheel that comes off. The player can escort them, negotiate safe passage, find them a better home, or refuse. The scene ends when the family reaches a new home, is turned back, or strikes a deal with the locals.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_monster_moving_day_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, moving day: if the kobolds found a home, the grandmother sends the player a clay charm against pickpockets (in the inventory), and kobolds of that clan greet them as a friend. Locals talk about the adventurer who escorted monsters; some approve and some do not."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

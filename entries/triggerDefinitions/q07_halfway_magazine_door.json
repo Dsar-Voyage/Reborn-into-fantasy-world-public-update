@@ -1,0 +1,49 @@
+{
+  "q07_halfway_magazine_door": {
+    "id": "q07_halfway_magazine_door",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_halfway_magazine_door",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Halfway Isle"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Serpent-Watch Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Door Under the Serpent-Watch",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party visiting the Serpent-Watch Tower, talking to the keeper, or asking about serpents or the tower?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Door Under the Serpent-Watch"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the top of the Serpent-Watch Tower the keeper, a Visitor surveyor with a theodolite and nine years of logs, shows the party a page: an elder serpent closer every night this week. Then he leads them down to an iron door in the rock under the tower and asks them to hold a hand near it. It is hot. Behind it, he says, are the old fort's fire-spell shells; the harbourmaster will pay 300 Gold to have them made safe quietly. A few sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 299
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mo_companion_news": {
+    "id": "mo_companion_news",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_companion_news",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ww]alk|[Tt]ravel|[Rr]oad|[Ss]troll|[Ww]ander|[Ss]hop|[Mm]arket|[Rr]est|[Hh]ead|inn\\b"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const A=[].concat(check({type:'action-text'})||[]).join(' ');const sc=(M.sc&&M.sc.t>=T-1)?M.sc:{};const C=[\"Ilsevaine Orroluen\",\"Sorrel Moonhearth\",\"Tazza Hookhaven\",\"Hessa Longstride\",\"Squall Highcote\",\"Arkady Sorokin\",\"Sskel Broadshield\",\"Kessrin Hemm\",\"Mungo Underbridge\",\"Ghorza Plainspoke\",\"Hokkra Saltfist\",\"Old Wick\"],GP={\"First Watch\":[\"Garrick Emberly\",\"Vaelis Drowsewen\",\"Mags Blacktip\"],\"Barrowmead Carting and Culling\":[\"Ulf Barrowmead\",\"Harl Greyfield\",\"Marigold Thrush\",\"Bramble\"],\"The Soup Line\":[\"Sskel Broadshield\",\"Nim Fernhollow\",\"Tamlin Ashcroft\"],\"The Teal Wing\":[\"Corvan Teal\",\"Rosamund Halley\"],\"The Silver Whistle\":[\"Calanthe Seawarden\",\"Blub\"],\"The Frost Raid\":[\"Sigrun Frostmark\",\"Rufus Hearthstone\"],\"Counter and Curse\":[\"Sock\",\"Bettany Crook\"],\"The Hero's Party\":[\"Kurose Daiki\",\"Wynnael Saffrine\",\"Brindle Quayside\"]},E=[\"a small promotion or a new duty at work, announced with more pride than it strictly deserves\",\"a letter from family with news from home, some of it good and most of it ordinary\",\"a new hobby taken up badly and with total commitment\",\"a petty grudge with a neighbour, a rival or a stall-keeper over something tiny\",\"a scraped knee or a sprained thumb from something silly, healing fine\",\"a prize at a local contest (pickles, darts, the loudest shout) and a ribbon to prove it\",\"a new pet, or a pot plant they are worried about\",\"a quarrel with a friend that has just been made up\",\"a little money put by for something they want and will not name\",\"a lesson learned the hard way at their own trade\",\"word that they have been asking after the party, by name\",\"a bad haircut or a new hat that everyone has an opinion about\"],bd=(storage.bond&&typeof storage.bond==='object')?storage.bond:{},gpn=String(check({type:'read-string',key:'guildParty'})||'');if(!(/\\b(attack|fight|strike|slash|stab|cast|shoot|parry|dodge|block|charge|flee|ambush|kill|duel|draw (my|a) (sword|blade|weapon))\\b/i.test(A)||sc.f||storage.diveGuardian===true||(typeof M.cn==='number'&&T<M.cn+48))){const K=[];for(const n of C)if((storage.met||{})[n])K.push([n,'someone the party knows']);for(const n of (GP[gpn]||[]))if(!K.some(k=>k[0]===n))K.push([n,'on the Form P-1 of '+gpn+', the party\\'s Guild roll']);const Q=K.filter(k=>k[0]!==M.cl);if(Q.length){const p=Q[Math.floor(Math.random()*Q.length)],n=p[0];let i=Math.floor(Math.random()*E.length);if(i===M.ce)i=(i+1)%E.length;M.cn=T;M.cl=n;M.ce=i;effects.push({type:'story',instruction:'COMPANION NEWS: '+n+' ('+p[1]+') has had a small development in their own life: '+E[i]+'. The party hears of it secondhand now (a letter, a traveller, gossip at a counter, a notice), unless '+n+' is already in the scene and mentions it. Fit it to '+n+'\\'s established record, work and home, a line or two. '+n+' is not summoned and does not come to the party for it; it changes no score, starts no quest and implies no romance. Then return to the player\\'s action.'});log('[MO] news '+n+' '+i);skip=false}}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 634
+      }
+    }
+  }
+}

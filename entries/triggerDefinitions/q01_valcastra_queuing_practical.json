@@ -1,0 +1,49 @@
+{
+  "q01_valcastra_queuing_practical": {
+    "id": "q01_valcastra_queuing_practical",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_valcastra_queuing_practical",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Valcastra"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Exam Halls"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Queuing Practical",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Exam Halls, watching the candidates, sitting or asking about the civil exam, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Queuing Practical"
+          },
+          {
+            "type": "story",
+            "instruction": "A WORRIED LANDLADY (once): outside the colonnade of the Exam Halls a stout landlady with a rent book catches the party's sleeve. Her lodger, a Visitor, has failed the queuing practical twice and cannot fail a third time, and she will pay 20 Gold to anyone who teaches the girl to stand in a line. The lodger is visible across the steps, helpfully reorganising a queue. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 63
+      }
+    }
+  }
+}

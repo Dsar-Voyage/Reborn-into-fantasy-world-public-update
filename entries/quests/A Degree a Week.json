@@ -1,0 +1,33 @@
+{
+  "A Degree a Week": {
+    "id": "A Degree a Week",
+    "components": {
+      "Quest": {
+        "name": "A Degree a Week",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Drask Thermwell of the Army bathhouse inspectorate, off the record",
+        "mainObjective": "Find what is heating Ember Springs' main spring before the Festival of Ember Lanterns",
+        "questLocation": "Ember Springs",
+        "questStatement": "C-rank, asked off the record at dawn: the main spring under the Great Public Baths has risen a degree a week since spring, the vent salamanders below have doubled, and the bathhouse council has ordered the senior inspector, in writing, to keep the figure quiet until after the festival. He will not lie to anyone, and he would like someone else to go down into the deep cellar.",
+        "questDesignBrief": "A cellar dive under a town that wants to keep smiling. The deep cellar where the springs rise is too hot to enter without a ward, crawls with vent salamanders, and a fire elemental has been seen walking there. The cause runs deeper: Mount Cinder's lava tubes feed the valley, so the answer is a cooling, a diverted hot channel, a bargain with the elemental, or proof strong enough to make the council warn the town. The bathers' register in the cellar holds an older secret about Yuhana that the party may find on the way. Drask wants the truth told, the council wants the festival, and a panic empties the town.\nComplication: the council's written order makes anyone who publishes the figure an enemy of every bathhouse keeper in town, and Drask has signed every reading.\nPays: Drask pays 200 Gold from the inspectorate's fund for the cause found and the cellar made safe; the council offers 300 to find it quietly and say nothing.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The cause of the rising heat in Ember Springs' main spring has been found and dealt with or made known to the town, and someone has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "readings",
+        "status": "hidden",
+        "objectives": {
+          "readings": true,
+          "cellar": true,
+          "cause": true,
+          "deal": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
+      }
+    }
+  }
+}

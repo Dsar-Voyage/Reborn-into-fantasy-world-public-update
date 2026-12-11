@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Dragon on the Cathedral Roof": {
+    "id": "__generated_quest_progress__/The Dragon on the Cathedral Roof",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Dragon on the Cathedral Roof",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The bronze dragon has left Aurelis with her claim settled, cancelled or defeated, the city is standing, and the Crown's payment has been made through the Guild. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Dragon on the Cathedral Roof"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 496
+      }
+    }
+  }
+}

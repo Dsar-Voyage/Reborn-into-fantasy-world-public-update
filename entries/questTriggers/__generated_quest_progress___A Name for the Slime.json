@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Name for the Slime": {
+    "id": "__generated_quest_progress__/A Name for the Slime",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Name for the Slime",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The cafe's slime has chosen a name it truly likes and its status screen shows it, the bounty is void, and the bounty hunters have left without harming anyone. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Name for the Slime"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

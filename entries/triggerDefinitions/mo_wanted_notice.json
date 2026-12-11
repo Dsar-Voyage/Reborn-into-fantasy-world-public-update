@@ -1,0 +1,40 @@
+{
+  "mo_wanted_notice": {
+    "id": "mo_wanted_notice",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_wanted_notice",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Ww]anted|[Ww]arrant|[Cc]rimes?\\b|[Ff]ugitive|[Oo]utlaw|[Aa]rrest|[Hh]ostile"
+          },
+          {
+            "type": "read-boolean",
+            "key": "moNoticeHold",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "story",
+            "query": "The party has just done something, or been publicly blamed for something, that the law or an organised faction would answer by posting a reward for their capture."
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const RK=l=>l<10?'F':l<20?'E':l<30?'D':l<40?'C':l<50?'B':l<70?'A':l<90?'S':'Calamity',LV=Math.max(1,...Object.values(check({type:'player-level'})||{}).map(Number).filter(x=>x>0));const s=String(check({type:'story'})||'');const R=String(check({type:'party-region'})||''),F=[[\"Knight Order|knights of Verdania\",\"the Knight Order of Verdania\"],[\"\\\\bCrown\\\\b|the king'?s\\\\b|royal court|noble house\",\"the Verdanian Crown\"],[\"Church|Cathedral|priest|inquisit\",\"the Holy Church of the Goddess\"],[\"Demon Lord'?s Army|\\\\bthe Army\\\\b|legionnaire of the Army\",\"the Demon Lord's Army\"],[\"Confederacy|Imperial|legion\",\"the Imperial Confederacy\"],[\"Merchant'?s Guild\",\"the Merchant's Guild\"],[\"Adventurer'?s Guild|\\\\bthe Guild\\\\b|Guild Hall\",\"the Adventurer's Guild\"]];let who='';for(const f of F)if(new RegExp(f[0],'i').test(s)){who=f[1];break}if(!who)who=/Confederacy|Imperial|Western Gulf|Stormcrown|Pepper/.test(R)?'the Imperial Confederacy':/Basalt|Ash Plains|Night Forests|Abyssal|Cinder|Oni Mountains|Black Sand|Boiling/.test(R)?\"the Demon Lord's Army\":'the Knight Order of Verdania';const r=RK(LV),b={F:20,E:60,D:150,C:400,B:1000,A:3000,S:10000,Calamity:30000}[r],g=/treason|kidnap|regicide|murder|desecrat|heresy|heretic|massacre/i.test(s)?5:/theft|stole|stolen|robb|assault|arson|jailbreak|broke out|smuggl|forger|forged/i.test(s)?2:1,O=M.bo||{},up=!!O.on,sum=Math.max(b*g,up?(O.sum||0):0)+(up?b:0);M.bo={on:1,t:T,sum:sum,who:who,hu:up?(O.hu||0):0};storage.moBounty=true;storage.moNoticeHold=true;(M.h=M.h||{}).moNoticeHold=T+120;effects.push({type:'story',instruction:'PRICE ON THEIR HEAD: word of what the party did has reached '+who+'. At the next Guild request board, guard post or town gate they pass, a notice goes up'+(up?', pinned over the old one with the sum raised':'')+': WANTED, a badly drawn likeness of each member involved (the wrong nose, a heroic chin, one ear too big), the charge in one plain line from what the story shows, about '+sum+' Gold for delivery alive and unharmed, and the seal of '+who+'. Lower the sum if the deed was smaller than it sounds, never raise it. Onlookers react in character: a clerk pretending not to recognise them, a child comparing faces. It can be paid off at the posting office, pardoned, disproved with witnesses or cleared by putting the wrong right. Never write what the player says or decides. Teen rated: wanted alive, no executions.'});log('[MO] notice '+sum+' '+who);skip=false;}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 632
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Tazza: The End of the Swimming Story": {
+    "id": "Tazza: The End of the Swimming Story",
+    "components": {
+      "Quest": {
+        "name": "Tazza: The End of the Swimming Story",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Tazza, who leaves the room whenever Tobb starts the swimming story",
+        "mainObjective": "Learn what happened the night in the cove and help Tazza and Tobb finally say it to each other",
+        "questLocation": "Port Tallyhook",
+        "questStatement": "Every newcomer at the Peg and Patch hears Tobb Barrelstave's opening: forty years at sea and never learned to swim, ask me about the leg. Nobody ever hears the ending, and whenever he begins it the Admiral discovers a meeting she has to attend. Tazza asks the player, not quite directly, whether Tobb has ever told them how it ends.",
+        "questDesignBrief": "The thing she does not talk about: the night a kraken spawn took Tobb's leg in a cove, when she was his captain and pulled him out by the beard. He tells the story to everyone and never the ending; she has never let anyone ask. The player hears her half, then his at the bar, and can bring them somewhere quiet (the Careening Beach at low tide, the Retired Captains' Veranda, the cove itself by boat) so the ending is said aloud for once. What she carries is hers to name: guilt, fear, or that she would do it again. Do not use this quest to resolve the Union's sinkings.\nComplication: Tobb makes a joke of everything, and the Admiral would rather call a meeting than cry in public.\nPays: trust. Tazza tells the player one true thing she has told nobody, and Tobb waives their 1 Gold cup for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Tazza and Tobb have spoken aloud about the night in the cove with the party's help, and the swimming story finally has its ending between them. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hers",
+        "status": "hidden",
+        "objectives": {
+          "hers": true,
+          "his": true,
+          "together": true,
+          "ending": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 440
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Refit Lot Nine": {
+    "id": "__generated_quest_progress__/Refit Lot Nine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Refit Lot Nine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The coaster from lot nine has been raised, refitted and launched as the player's working boat, and the Syndicate's handling charge has been settled without losing her. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Refit Lot Nine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
+      }
+    }
+  }
+}

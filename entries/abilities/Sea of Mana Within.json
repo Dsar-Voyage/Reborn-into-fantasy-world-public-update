@@ -1,0 +1,24 @@
+{
+  "Sea of Mana Within": {
+    "id": "Sea of Mana Within",
+    "components": {
+      "Ability": {
+        "name": "Sea of Mana Within",
+        "description": "Capstone. For one day your mana simply does not run out: every spell is paid before you think of it, and the sky above you tints faintly blue with the pressure for a mile around. Farmers look up, mages in three towns feel it and stop mid-sentence, and the Demon Lord's Army files a report. Once a year. Afterwards your mana channels are raw and for a week you cannot cast at all, not even a palm light, and void or dark damage hits you harder while they heal. Anti-magic fields still cut you off.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 487
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Sanctuary of Mercy": {
+    "id": "Sanctuary of Mercy",
+    "components": {
+      "Ability": {
+        "name": "Sanctuary of Mercy",
+        "description": "Kneel, plant your palms on the floor and bless a room: the air turns faintly gold, allies inside heal a little at the start of every turn, and undead or demons crossing the threshold take holy damage with a sound like frying bacon. Lasts one scene and costs a large draw of mana up front. You must stay inside and keep praying; step out and the sanctuary goes dark at once. A curse-bearer, a Null Affinity user or a determined demon who simply walks through and eats the damage can still reach you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 760
+      }
+    }
+  }
+}

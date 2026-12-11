@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Short and One Long": {
+    "id": "__generated_quest_progress__/Three Short and One Long",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Short and One Long",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned what is knocking behind the Sealed Lower Gallery and told Vigdis Deephelm the truth, the seal is intact or was opened only with her consent, and she has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Short and One Long"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 113
+      }
+    }
+  }
+}

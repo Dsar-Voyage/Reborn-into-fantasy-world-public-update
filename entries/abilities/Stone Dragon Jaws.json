@@ -1,0 +1,24 @@
+{
+  "Stone Dragon Jaws": {
+    "id": "Stone Dragon Jaws",
+    "components": {
+      "Ability": {
+        "name": "Stone Dragon Jaws",
+        "description": "Raise two great slabs of rock from the ground on either side of a large foe and slam them shut like a dragon's jaws: heavy earth damage and a crush that pins until it breaks free. Land dragons, ogres and siege golems have been stopped this way, and the bards give you a name with 'stone' in it. Once a day; it needs open ground and a moment of kneeling. Costs most of your mana. Something stronger than rock pushes the jaws apart, and a foe who flies or leaps away leaves you two slabs.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 534
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Broken Engagement: Settle It in Court": {
+    "id": "__generated_quest_progress__/The Broken Engagement: Settle It in Court",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Broken Engagement: Settle It in Court",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Council registry hearing over the Former Betrothed's claim has been decided or settled with the party taking part, and the claim is withdrawn, paid, reduced or overturned. A filing or a delay does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Broken Engagement: Settle It in Court"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 372
+      }
+    }
+  }
+}

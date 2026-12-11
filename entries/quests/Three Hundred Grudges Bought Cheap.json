@@ -1,0 +1,33 @@
+{
+  "Three Hundred Grudges Bought Cheap": {
+    "id": "Three Hundred Grudges Bought Cheap",
+    "components": {
+      "Quest": {
+        "name": "Three Hundred Grudges Bought Cheap",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the archive clerk at Kettleforge's Grudge Archive",
+        "mainObjective": "Trace the Merchant's Guild factor's grudge purchases and stop the call-in",
+        "questLocation": "Kettleforge Hall",
+        "questStatement": "D-rank research job from the archive clerk: the index ledgers show the same buyer's mark against hundreds of transferred grudges over twenty years, all sold by poor families for 5 to 50 Gold each. The buyer is the Merchant's Guild factor at the cart-rail platform, and the clerk wants to know why before something terrible and legal happens.",
+        "questDesignBrief": "An accounting thriller in a hall of brass plates. Archive research traces the transfers; the families who sold, hop pickers and widows mostly, give sad reasons; the factor's office by the platform holds the plan: the Guild holds three hundred grudges, enough to demand settlement from half the halls of Ironhold on the same day. The party can buy grudges back, persuade families to apologise and close them, get the Thane or the Moot to rule on whether grudges may be sold, or out-trade the factor by filing a grudge against the Guild itself. Burgling the office is theft and gets filed; striking the factor gets filed twice.\nComplication: the factor is not a villain by his own lights: he thinks a market in grudges will end feuds by pricing them, and some of the families he paid are glad of the Gold.\nPays: the clerk pays 150 Gold from the Archive's filing fees for the call-in stopped or exposed, and files the party's name under 'helpful', which is rare.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has learned what the Merchant's Guild factor means to do with his three hundred bought grudges, and the call-in has been stopped, exposed to the Thane or the Moot, or bought off. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "index",
+        "status": "hidden",
+        "objectives": {
+          "index": true,
+          "pDLo6iZw": true,
+          "bjjX6SSf": true,
+          "Xo3IYeuD": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

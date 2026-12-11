@@ -1,0 +1,36 @@
+{
+  "Health Bar Vision": {
+    "id": "Health Bar Vision",
+    "components": {
+      "Trait": {
+        "name": "Health Bar Vision",
+        "description": "❤️ A thin coloured bar over every creature's head shows how hurt it is: green when healthy, amber when worn, red when close to falling. You gain +5 perception and +5 monster_lore. You know when to press, when to retreat and when the boss is faking a stagger. Hard limits: the bars show health and nothing else, not rank, skills, intent or who is about to stab you from behind. Side effect: you cannot stop seeing them, including over friends, sleeping children and the patient you are visiting.",
+        "traitNarrativeEffects": "The subject has an uncanny sense of when a fight is won, and leaders listen when they say \"It is nearly down\" or \"We are not winning this.\" Healers value them for seeing at a glance who needs help most. Monster scholars want to know what the bars look like on undead (grey) and slimes (wobbly). Describe the bars as coloured lines, never numbers, and let the player use them to choose targets, call retreats, spot a fake surrender and see whether a poison works. Monster lore grows: which beasts heal, which enrage at red, which hide a second bar until the first is empty. The bars make the subject a bad liar about a friend's injuries and a poor visitor at sickbeds. Honest counters: ambushes, illusions wearing fake bars, threats that ignore health, such as curses and politics, and everything the bars refuse to show. Portrait: nothing visible.",
+        "skills": [
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 579
+      }
+    }
+  }
+}

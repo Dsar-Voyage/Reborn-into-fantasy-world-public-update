@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Run the Moon Run Beside the Herd": {
+    "id": "__generated_quest_progress__/Run the Moon Run Beside the Herd",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Run the Moon Run Beside the Herd",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Moot has agreed to run the Moon Run beside the aurochs herd, the race has been run with no racer or calf trampled, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Run the Moon Run Beside the Herd"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 221
+      }
+    }
+  }
+}

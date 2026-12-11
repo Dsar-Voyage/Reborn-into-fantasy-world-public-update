@@ -1,0 +1,24 @@
+{
+  "Campfire Salamander": {
+    "id": "Campfire Salamander",
+    "components": {
+      "Ability": {
+        "name": "Campfire Salamander",
+        "description": "Call a hand-sized salamander out of a spark: it lights campfires in one breath, warms a tent all night and, if anyone threatens you, bites for small fire damage. Lasts a scene and costs a modest draw of mana. It needs something to burn or it gets bored and wanders off, it sulks and goes out in rain or snow, and water damage dismisses it with a sad hiss. Innkeepers charge a two-Gold 'fire hazard fee' the moment they see it on your shoulder.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "summoning",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 765
+      }
+    }
+  }
+}

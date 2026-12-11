@@ -1,0 +1,62 @@
+{
+  "Debtors' Jailer": {
+    "id": "Debtors' Jailer",
+    "components": {
+      "Trait": {
+        "name": "Debtors' Jailer",
+        "description": "⛓️ A former jailer of the Crown's debtors' prisons whose weighted chain snares, trips and disarms. You gain +10 flexible_weapons, +5 intimidation, +5 perception, +2 agility and +20 stamina, learn Whip-Crack Warning and Disarming Lash, and start with a Warden's Chain and a Whip. Superb at taking people alive and hopeless at killing anything quickly, you keep a running list of everyone who owes anyone money.",
+        "traitNarrativeEffects": "Thieves recognise the chain and run. The warden learned the trade escorting debtors and knows every debt contract, bailiff and family hiding a cousin in the cellar; the Thieves' Guild respects them as a professional on the other side. Commoners are nervous, merchants delighted and quietly broke nobles avoid their eye. The chain wraps a hand, leg or arm and pulls; the whip cracks beside an ear. Damage is light and bludgeoning: a warden stops a bandit, pickpocket or duelist cold and takes a very long time to put down an ogre. Big monsters, two-handed grips and enemies who do not care about being tripped are the honest counters. When someone in a scene owes money, the warden knows it. The trait grows from jailer to hunter of runaways to judge of which debts are just. Portrait: a coiled length of iron chain with a weighted end worn across the body, a braided whip at the hip, a dark buttoned coat with a faded Crown prison badge, watchful eyes.",
+        "skills": [
+          {
+            "skill": "flexible_weapons",
+            "modifier": 10
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Whip-Crack Warning",
+          "Disarming Lash"
+        ],
+        "startingItems": [
+          {
+            "item": "Warden's Chain",
+            "quantity": 1
+          },
+          {
+            "item": "Whip",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 441
+      }
+    }
+  }
+}

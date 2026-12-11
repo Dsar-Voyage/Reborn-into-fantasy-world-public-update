@@ -1,0 +1,24 @@
+{
+  "Spell Flaw Finder": {
+    "id": "Spell Flaw Finder",
+    "components": {
+      "Ability": {
+        "name": "Spell Flaw Finder",
+        "description": "Watch an enemy's spell take shape and spot the flaw in its weave, then tell an ally exactly where to strike to break it: 'Hit the third ring of the barrier, low and left!' The ally's next attack against that spell or barrier gains a great advantage and may shatter it outright. Costs a turn of focus. One spell per turn. Spells cast by Cheat Skills or by the Goddess have no flaws you can see, and a canny enemy caster will change the weave once they hear you shouting.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 807
+      }
+    }
+  }
+}

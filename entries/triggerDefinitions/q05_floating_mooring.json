@@ -1,0 +1,49 @@
+{
+  "q05_floating_mooring": {
+    "id": "q05_floating_mooring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_floating_mooring",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Floating Shrine of Small Tides"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Prayer Raft"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Cuts the Shrine's Mooring",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Prayer Raft, praying, making an offering or asking the priestess what is wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Cuts the Shrine's Mooring"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the lizardfolk priestess, a boat hook propped beside her stool, asks the party in a low voice whether they will sit up for the midnight tide. Someone has cut her mooring twice, cleanly, and left webbed footprints and a silver badge the eels will not touch. She cannot leave the bell at the turns. She pays 15 Gold from the offering coins and a tide charm, F rank. The player may refuse; she will sit up alone again."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 205
+      }
+    }
+  }
+}

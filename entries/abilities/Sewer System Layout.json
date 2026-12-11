@@ -1,0 +1,24 @@
+{
+  "Sewer System Layout": {
+    "id": "Sewer System Layout",
+    "components": {
+      "Ability": {
+        "name": "Sewer System Layout",
+        "description": "Lay out a sewer system for a town or a city quarter: gradients, cisterns, outfalls, manholes, all drawn on parchment. Built over about a year, it ends plague and smell, and the quarter's property prices double. Costs a month of surveying and the backing of a lord with money. The builders will skimp on materials, slimes will move in, and the first heavy rain shows every mistake. It is a plan, not construction: engineering, labour and a large budget still need to arrive.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_knowledge",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 843
+      }
+    }
+  }
+}

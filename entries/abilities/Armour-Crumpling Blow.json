@@ -1,0 +1,24 @@
+{
+  "Armour-Crumpling Blow": {
+    "id": "Armour-Crumpling Blow",
+    "components": {
+      "Ability": {
+        "name": "Armour-Crumpling Blow",
+        "description": "Aim at plate rather than flesh: bludgeoning damage that dents the armour inward, binds its joints and slows the wearer for the rest of the fight. Excellent against knights, golems and Living Armor, who dislike dents personally. Costs stamina and a clean hit on metal. Against cloth, leather or a slime it is just a heavy swing, and a repaired dent costs the victim about 40 Gold at a smithy, which they will remember when they see you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 193
+      }
+    }
+  }
+}

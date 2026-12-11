@@ -1,0 +1,49 @@
+{
+  "q04_temple_unloaded_capsule": {
+    "id": "q04_temple_unloaded_capsule",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_temple_unloaded_capsule",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Temple of the Fortunate Pull"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Capsule Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Capsule Nobody Loaded",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Capsule Hall of the temple, queuing, pulling at the prayer wheel or watching others pull, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Capsule Nobody Loaded"
+          },
+          {
+            "type": "story",
+            "instruction": "TEMPLE OF THE FORTUNATE PULL (once): on one of the party's pulls at the great prayer wheel the chime sounds wrong, softer, and the capsule that rolls into the velvet tray is silver-white, warm to the touch and not a colour the temple uses. A clerk stares. Within a minute a priest arrives smiling to offer 100 Gold for it unopened. The Rare Pull Bell does not ring. If the party has not pulled, a pilgrim's child hands them one off the floor. The party may sell it, keep it or ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Lid Check": {
+    "id": "Lid Check",
+    "components": {
+      "Ability": {
+        "name": "Lid Check",
+        "description": "Tap the hinge, sniff the lock, watch the brass for breathing: tell a mimic from honest furniture before anyone opens it, and if it is one, slam the lid and strap it before it lunges. Grants the bonus to spotting a mimic and to holding its lid shut with a muzzle strap or bare hands. Takes a turn of staring that merchants find insulting. A mimic that has learned the wrangler's habits, a monster that imitates a whole room or a person, and an honest chest with a bad temper are beyond a single check.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1416
+      }
+    }
+  }
+}

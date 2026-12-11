@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_frost_raid": {
+    "id": "gparty_tryout_offer_frost_raid",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_frost_raid",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ff]rost [Rr]aid|[Jj]oin\\w*.{0,30}Sigrun|Sigrun.{0,30}([Jj]oin|[Tt]ry ?out)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: The Frost Raid",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "The Frost Raid"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: The Frost Raid"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining the Frost Raid (address of record: Royal Academy of Magic). Sigrun Frostmark has a sign-up sheet out before the sentence ends: keep pace on her dawn run, finish one field practical with every junior safe, and get her cousin Rufus through a written paper. Decide now. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 569
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Waypoint Gate": {
+    "id": "Waypoint Gate",
+    "components": {
+      "Ability": {
+        "name": "Waypoint Gate",
+        "description": "Open a shimmering oval gate to a place you have stood before, up to a day's travel away, and step through with the party: home from a dungeon's depths, to an inn in Yuhana, to the Guild hall to report. Once a day. Costs most of your mana. Arrivals are slightly crooked, a few paces off and sometimes a hand's width above the floor. You cannot gate into warded places or somewhere you have only heard about, and the gate deals space damage to anything caught in its edge as it closes.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 591
+      }
+    }
+  }
+}

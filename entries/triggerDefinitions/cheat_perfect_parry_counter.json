@@ -1,0 +1,30 @@
+{
+  "cheat_perfect_parry_counter": {
+    "id": "cheat_perfect_parry_counter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_perfect_parry_counter",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Perfect Parry Counter"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "greaterThanOrEqual",
+            "value": "A Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Perfect Parry Counter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||!/\\b(block|parr|guard|deflect|shield|defend|brace|catch the blow)\\w*/i.test(AT)){skip=true}else{const c=W[0];effects.push({type:'story',instruction:'PERFECT PARRY COUNTER: '+c+'\\'s block is clean, and their body answers on its own before their mind catches up: an instant counterstroke lands fast and clean on whoever struck at them (a standard hit for their level). It fires whether they wanted it or not; if the attacker was a friend, a noble or someone holding a hostage, that is now a problem.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 458
+      }
+    }
+  }
+}

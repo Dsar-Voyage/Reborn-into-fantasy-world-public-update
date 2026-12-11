@@ -1,0 +1,29 @@
+{
+  "Anti-Magic Field": {
+    "id": "Anti-Magic Field",
+    "components": {
+      "Ability": {
+        "name": "Anti-Magic Field",
+        "description": "Spread a field of null mana a few paces around you for a few turns: inside it no spell can be cast, no enchantment works, barriers fall and summons flicker out. The air goes flat and colourless. Costs most of your mana to raise and all your own magic too; you can only fight with steel inside it. It does nothing to arrows, swords or a dragon's teeth.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Null Affinity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 15
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
+      }
+    }
+  }
+}

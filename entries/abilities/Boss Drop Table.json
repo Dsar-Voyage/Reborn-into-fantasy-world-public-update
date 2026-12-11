@@ -1,0 +1,24 @@
+{
+  "Boss Drop Table": {
+    "id": "Boss Drop Table",
+    "components": {
+      "Ability": {
+        "name": "Boss Drop Table",
+        "description": "Know what a dungeon boss drops and how often, from its gear to its rare core, saving days of farming on the First Dungeon's boss floor. You can tell the party whether to fight it ten more times for a rare blade or leave now. Costs nothing; the knowledge is from Guild records and drinking songs. The dungeon may change its mind on a whim, especially after a festival, and a boss that has been killed too often sometimes starts dropping insulting notes instead.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 818
+      }
+    }
+  }
+}

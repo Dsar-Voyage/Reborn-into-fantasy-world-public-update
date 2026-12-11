@@ -1,0 +1,24 @@
+{
+  "Banshee Shriek": {
+    "id": "Banshee Shriek",
+    "components": {
+      "Ability": {
+        "name": "Banshee Shriek",
+        "description": "Open your mouth and let out a shriek that would embarrass a harpy: everything in front of you takes sonic damage and small creatures such as horned rabbits, kobolds and goblins are stunned for a turn. Costs mana, and your throat is raw for the rest of the scene, so other sound spells cost more until you rest. Allies within arm's reach flinch too. Deaf creatures, golems and anything already shouting louder than you shrug it off.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 645
+      }
+    }
+  }
+}

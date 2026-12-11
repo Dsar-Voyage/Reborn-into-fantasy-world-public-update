@@ -1,0 +1,30 @@
+{
+  "cue_bookbinder": {
+    "id": "cue_bookbinder",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_bookbinder",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Bookbinder"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Bb]ook|[Rr]ead\\b|[Ll]ibrar|[Pp]age|[Ss]croll|[Tt]ome|[Ss]pine|[Gg]rimoire|[Ss]tud(y|ies))"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_bookbinder',T='Bookbinder',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Bookbinder: when a book, scroll or library is in the scene, the character reads the binding before the text: the glue, the stitching, whether a page was cut out or a whole chapter added later. Extra result: they spot a forgery, a hidden compartment in a cover or a forbidden text dressed as a cookbook, and can repair a damaged book so it reads again. Scholars and the Academy trust them; a librarian guarding something gets cagey; the book itself sometimes seems relieved.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 412
+      }
+    }
+  }
+}

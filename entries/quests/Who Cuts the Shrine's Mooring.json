@@ -1,0 +1,33 @@
+{
+  "Who Cuts the Shrine's Mooring": {
+    "id": "Who Cuts the Shrine's Mooring",
+    "components": {
+      "Quest": {
+        "name": "Who Cuts the Shrine's Mooring",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the lizardfolk priestess of the Floating Shrine of Small Tides",
+        "mainObjective": "Catch whoever keeps cutting the shrine's mooring at the midnight tide, and find out why",
+        "questLocation": "Floating Shrine of Small Tides",
+        "questStatement": "F-rank request, posted by the Church: twice this month someone has cut the Floating Shrine's mooring rope in the night, cleanly, and twice the raft drifted half a league east before the priestess stopped it. She cannot leave the tide bell at the turns to stand guard, and the next cut is expected at the midnight tide.",
+        "questDesignBrief": "A night watch with a gentle twist. Clues: wet webbed footprints on the deck, a fish-spear cut, and a silver pilgrim's badge three centuries old in the offering net that the eels will not eat. The cutter is the awakened frog-man of the Drowned Shrine, a Visitor the Goddess put in the wrong body, trying to bring the shrine, its priestess and its statue to someone holy who can understand croaking. The party can lie in wait at the mooring post, follow the swimmer east, trace the badge, or ask the priestess, the only priest in the delta who speaks a croaking language, to listen. Spearing the cutter in the dark would kill a person.\nComplication: the bell must be rung at every turn of the water by the priestess on this raft; if the shrine drifts too far, the next spring tide floods hamlets that have never built high.\nPays: the priestess pays 15 Gold from the offering coins and a tide-reckoning charm worth 2.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has found the mooring-cutter and learned that it is the awakened frog-man of the Drowned Shrine trying to be heard, the cutting has stopped, and the shrine is moored with its bell ringing at every turn. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "L_pbE9Xd",
+        "status": "hidden",
+        "objectives": {
+          "cutter": true,
+          "moor": true,
+          "L_pbE9Xd": true,
+          "_rdVGA_o": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Fishing Rod Flail": {
+    "id": "Fishing Rod Flail",
+    "components": {
+      "Ability": {
+        "name": "Fishing Rod Flail",
+        "description": "Fight with a fishing rod: crack the rod like a whip, cast the line to snare a wrist or ankle, and rip the hook back for slashing damage. A snared foe is pulled off balance and loses their next step. The fishermen of Port Town Marisol cheer whenever they see it and will buy you a drink. Costs stamina and fishing line, which snaps if the foe is heavier than a big man. Spiny or armoured hides shed the hook, and the rod breaks against a sword.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 363
+      }
+    }
+  }
+}

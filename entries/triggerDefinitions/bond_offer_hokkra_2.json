@@ -1,0 +1,45 @@
+{
+  "bond_offer_hokkra_2": {
+    "id": "bond_offer_hokkra_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_hokkra_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Hokkra Saltfist",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hokkra: An Honest Judge's Answer",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hokkra: An Honest Excuse for Red Iron Hold"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hokkra: An Honest Judge's Answer"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Hokkra Saltfist trusts the party enough to show the party Morag Fellhall's letter and ask for help answering it. Next time Hokkra shares a scene with them, Hokkra raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 537
+      }
+    }
+  }
+}

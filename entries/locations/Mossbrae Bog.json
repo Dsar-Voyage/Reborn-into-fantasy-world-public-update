@@ -1,0 +1,56 @@
+{
+  "Mossbrae Bog": {
+    "id": "Mossbrae Bog",
+    "components": {
+      "Location": {
+        "name": "Mossbrae Bog",
+        "basicInfo": "Mossbrae Bog is a wide brown and white stretch of blanket bog in the south-east of the Stormcrown Highlands, some fourteen kilometres across, where the uplands sag into black pools, peat hags and quaking ground below the first grey shoulders of the Ironhold foothills. The legion road crosses its western fringe on a timber and stone causeway, and the rest is bog cotton, sphagnum moss in red and green, and water the colour of strong tea. It lies under a day's walk east of Cairnmoot, about two days on foot west of the Eyrie of the Ninth Wing by the foothill tracks and the ice-stairs, and a day and a half by cart north of Arcanum Foundry down the road. Nobody runs it. Three clans graze its edges, and their drystone walls run down into the moss and stop where the ground gives up.\n\nIt is famous across the uplands for its troll. A hill troll, grey, mossy and the size of a hay wain, has spent thirty years building a bridge across the bog out of the clans' stone walls, taken one stone at a time, usually at night and always politely: it leaves a turnip in place of each stone. The bridge runs straight out from the eastern edge and stops in the middle of the bog. Nailed to its last stone, in an oilcloth pouch, is the troll's application for Confederacy citizenship, filed with the census office at Cairnmoot twenty-two years ago and still being processed. The troll can quote its reference number.\n\nThe bog is also the clans' peat field and a famous place to lose a sheep. Monsters run E to C: giant leeches in the pools (E), bog wisps that lead travellers astray at dusk (E to D), highland wolves and dire wolves along the dry ridges (E to D), and the troll (C), who will not fight anyone who addresses it as 'citizen'. A shepherd guide costs 2 Gold a day and knows the safe line by the cairns; the Adventurer's Guild has no branch nearer than the Foundry road, so bounties are paid by the clans in Gold, wool or mutton.\n\nTravellers meet peat-cutting families in summer, shepherds hunting strays, wool carters on the causeway, legion surveyors with very long poles, and on clear evenings the troll itself, sitting on the end of its bridge with its feet in the water. Play here is guiding and rescue, wisp and leech culls, recovering lost sheep and lost legion relics from the peat, and the slow-burning boundary quarrel the bridge has started. The running gag is the turnips: every clan in the south-east has a store of them, nobody will eat them because they are evidence, and they are sprouting.",
+        "hiddenInfo": "Happening now: last week the troll took the last stretch of the old wall between two clans' grazing, and the line between their pastures has moved four hundred paces in the eastern clan's favour by default. The western clan says the eastern clan bribed the troll with turnips; the eastern clan says nobody bribes a citizen. One is hiring outsiders to kill the troll before the next moonless night, the other to guard it, and the Moot at Cairnmoot, busy with a succession, will not hear the case until spring.\n\nStructurally, the bridge is not going nowhere. It follows, stone for stone, the line of the first legion road across the uplands, built eight centuries ago and swallowed by the bog in a wet decade, and the troll's grandmother held a legion contract as its road-keeper, paid in salt and promised citizenship on completion. The troll is finishing the road to claim the promise as her heir, and it is forty stones short. The legion helmets in the peat diggings belong to the cohort drowned when the old road sank, and the wisps in the hollows are their lanterns, still walking the patrol at dusk; if the bridge reaches the far side, the patrol will finally have somewhere to march to.\n\nIn play: settle the boundary quarrel before the hired blades arrive, by trial, by law or by finding the original survey stones in the peat; help the troll find its last forty stones without moving any more borders, or prove its grandmother's contract in the Census Hall ledgers; follow the wisps on a still night to the drowned cohort's milestone and learn what the patrol is waiting for.",
+        "x": 36,
+        "y": -28,
+        "radius": 5,
+        "region": "Stormcrown Highlands",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 40
+        },
+        "visualTags": [
+          "white bog cotton over black pools",
+          "drystone causeway ending mid-bog",
+          "mossy grey hill troll on a bridge",
+          "pale wisps over reeds at dusk",
+          "peat stacks drying in the wind"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20888349-8e50-410e-94cb-b5a0dd981604.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Bog Cotton Flats": true,
+          "The Drowned Fold": true,
+          "The Troll's Bridge": true,
+          "Peat Diggings": true,
+          "Wisp Hollow": true
+        }
+      },
+      "Order": {
+        "order": 54
+      }
+    }
+  }
+}

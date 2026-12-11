@@ -1,0 +1,24 @@
+{
+  "Parry and Punish": {
+    "id": "Parry and Punish",
+    "components": {
+      "Ability": {
+        "name": "Parry and Punish",
+        "description": "Parry an incoming blow with one blade and strike back with the other in the same motion: slashing damage as a counter, and the foe learns that attacking you is expensive. Knight Order instructors in Aurelis grade it harshly and fairly. Costs stamina per counter. It fails against two attackers at once, since both blades are busy, and a blow too heavy to parry, a troll's fist or a minotaur's axe, gets through before the counter can.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 289
+      }
+    }
+  }
+}

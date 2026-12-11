@@ -1,0 +1,49 @@
+{
+  "q07_deepwatch_kraken_window": {
+    "id": "q07_deepwatch_kraken_window",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_deepwatch_kraken_window",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Deepwatch Pearl Station"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Air Dome"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Kraken at the Watch Window",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party inside Deepwatch Pearl Station's Air Dome, resting, having a permit sung, or asking the wardens what is wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Kraken at the Watch Window"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the two broad old wardens in shell armour answer the party's greeting with a ballad in two-part harmony, four verses long: oysters cracked open in the night, a third of the pens empty, a scholar who will not come out from behind the beaded curtain, and harpoons coming on the tenth day. The last verse is the request, and the Court pays 200 Gold. Two or three sentences, with the singing; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 310
+      }
+    }
+  }
+}

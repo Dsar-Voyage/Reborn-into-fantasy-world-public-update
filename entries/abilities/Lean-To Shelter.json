@@ -1,0 +1,24 @@
+{
+  "Lean-To Shelter": {
+    "id": "Lean-To Shelter",
+    "components": {
+      "Ability": {
+        "name": "Lean-To Shelter",
+        "description": "Build a shelter for the whole party out of branches, leaves and a stretched cloak in ten minutes: a lean-to that keeps off wind and light rain and makes a rest in the wild almost as good as one in an inn. The bonus applies to resting there. Costs ten minutes and a cloak you will not be wearing. A storm still gets in, heavy snow collapses it, and anything large that wants to come in will come in through the cloak.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 442
+      }
+    }
+  }
+}

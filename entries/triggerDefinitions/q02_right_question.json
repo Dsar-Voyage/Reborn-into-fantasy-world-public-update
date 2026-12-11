@@ -1,0 +1,49 @@
+{
+  "q02_right_question": {
+    "id": "q02_right_question",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_right_question",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Fort Greywatch"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "River Wall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ask the Sergeant the Right Question",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the River Wall of Fort Greywatch, talking with the sentries or the catkin sergeant, or asking about the boats on the river, rather than just following the tour?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ask the Sergeant the Right Question"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: when the party asks for news on the River Wall, every soldier in earshot says 'nothing to report' in perfect unison, and the catkin sergeant says it with them while looking pointedly down at her left boot, which crackles. Later, alone at a crenel, she says only: 'You asked if I saw fishermen. Ask me what was in the boats.' No pay is offered by her; the Order's inspector, three days out, would pay for proof. The party may let it go."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 104
+      }
+    }
+  }
+}

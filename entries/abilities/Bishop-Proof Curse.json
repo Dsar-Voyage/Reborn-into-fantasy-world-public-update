@@ -1,0 +1,24 @@
+{
+  "Bishop-Proof Curse": {
+    "id": "Bishop-Proof Curse",
+    "components": {
+      "Ability": {
+        "name": "Bishop-Proof Curse",
+        "description": "Weave a curse so tight that only you can lift it. Not a priest, not a bishop, not the Lakeshore Convent's best healers, not even you if you forget how you made it. Once a season, and it costs a large share of your mana and a drop of your own blood. The curse itself is no stronger than usual, but it is permanent until you release it. The Holy Church keeps a file on everyone who knows this spell and now keeps one on you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 676
+      }
+    }
+  }
+}

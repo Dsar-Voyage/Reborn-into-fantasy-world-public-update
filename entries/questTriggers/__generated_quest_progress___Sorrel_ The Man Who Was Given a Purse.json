@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Sorrel: The Man Who Was Given a Purse": {
+    "id": "__generated_quest_progress__/Sorrel: The Man Who Was Given a Purse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sorrel: The Man Who Was Given a Purse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Sorrel and the party have found where the man rests, Sorrel has read his status in full there, and what was owed to his memory has been done. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sorrel: The Man Who Was Given a Purse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 437
+      }
+    }
+  }
+}

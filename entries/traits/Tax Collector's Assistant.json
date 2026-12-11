@@ -1,0 +1,43 @@
+{
+  "Tax Collector's Assistant": {
+    "id": "Tax Collector's Assistant",
+    "components": {
+      "Trait": {
+        "name": "Tax Collector's Assistant",
+        "description": "🧾 You carry the ledger for the Crown's tax collector and do the counting while they do the frowning. You gain +10 trade and +5 intimidation, learn Two-Gold Haggle, and start with a Tax Ledger. Every village knows your face and hides its chickens. You are good with numbers and the ledger makes enemies on sight.",
+        "traitNarrativeEffects": "The assistant is the Verdanian Crown's arithmetic, and everyone on the tax road knows it. Villages see the grey ledger and suddenly have fewer goats; nobles dine the collector and feed the assistant in the kitchen. The assistant's real skill is spotting the hidden chicken, the second barn, the \"already paid\" that was never paid, and choosing what to do about it, because the ledger holds the power to ruin a family or let a bad harvest slide. Give them that choice. They know trade: every price on the route and who is quietly broke. The intimidation is the ledger's, not theirs; a kind assistant is still the face of the Crown at the door. The Thieves' Guild hates them, the Merchant's Guild uses them, and the collector they serve may be honest, greedy or terrified of their own superiors. In a fight they are a clerk who has learnt to duck. Limits: a job nobody likes, a boss with power and a ledger worth stealing. It grows into deciding how the Crown's weight falls on a region. Portrait: a thick grey leather ledger with the Crown's seal under one arm, a sober buttoned coat, an ink bottle at the belt, a weary, apologetic expression.",
+        "skills": [
+          {
+            "skill": "trade",
+            "modifier": 10
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Two-Gold Haggle"
+        ],
+        "startingItems": [
+          {
+            "item": "Tax Ledger",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 465
+      }
+    }
+  }
+}

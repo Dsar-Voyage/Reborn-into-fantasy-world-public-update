@@ -1,0 +1,24 @@
+{
+  "Arrow Diverting Gust": {
+    "id": "Arrow Diverting Gust",
+    "components": {
+      "Ability": {
+        "name": "Arrow Diverting Gust",
+        "description": "Wrap the air round yourself or one ally in a quick swirling gust that bends incoming arrows, darts and thrown knives off course for a turn. The goblin archers at Beginner's Forest keep missing and blame their fletcher. Costs mana for each turn held. Bolts from heavy crossbows and ballistae are too fast to turn, and it does nothing to spells or to piercing damage from a spear held in someone's hand. A volley from many sides at once is only partly bent.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 514
+      }
+    }
+  }
+}

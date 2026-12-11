@@ -1,0 +1,33 @@
+{
+  "Signed For on Calmeye": {
+    "id": "Signed For on Calmeye",
+    "components": {
+      "Quest": {
+        "name": "Signed For on Calmeye",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Squall Highcote's delivery docket, and the System",
+        "mainObjective": "Find someone on Calmeye Sky Island with the authority to sign for your delivery, and get the signature properly made",
+        "questLocation": "Calmeye Sky Island",
+        "questStatement": "Delivery: the System has posted you to Calmeye by wyvern post, signature required, and until someone authorised signs, every line of your status reads [Pending]. The postman will not be docked for a parcel nobody accepts, the scholars want to measure you first, and the only signing seal on the island is lost in the Cloud Orchard.",
+        "questDesignBrief": "A comic errand on a sunny island inside a storm. Who may sign is a matter of the Academy's Writ: the head scholar signs for instruments, the cook for provisions and the Army liaison officer for 'persons and other liabilities', with his seal, which he dropped among the cloud-fruit trees while gardening. A small storm is loose in the orchard this week, out of a broken jar from the Rain Archive, and every fruit it touches lifts gently out of reach. The scholars will trade a signature for a week of measurements, the cook for a sorbet tasting, and the postman for a flight the player will not enjoy.\nComplication: the junior scholar who let the little storm out did it to ground the sorbet export, and will keep anyone who might tell out of the orchard.\nPays: arrival, with the System's [Title: Delivered]; a free observatory bed for a month; and the postman's friendship, with a seat on his next flight to Red Iron Hold or Haze Market, worth 60 Gold.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Someone with authority on Calmeye has signed for the player's delivery with a valid seal or signature, and the System has marked the player as arrived. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "label",
+        "status": "hidden",
+        "objectives": {
+          "label": true,
+          "signed": true,
+          "NPF-hQtl": true,
+          "Rv2_sXvr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 415
+      }
+    }
+  }
+}

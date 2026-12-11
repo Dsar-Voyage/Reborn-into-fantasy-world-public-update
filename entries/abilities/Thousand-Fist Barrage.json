@@ -1,0 +1,24 @@
+{
+  "Thousand-Fist Barrage": {
+    "id": "Thousand-Fist Barrage",
+    "components": {
+      "Ability": {
+        "name": "Thousand-Fist Barrage",
+        "description": "A storm of punches too fast to count, each one landing before the last has finished: bludgeoning damage many times over to one target, and the onlookers start counting aloud. Costs heavy stamina, and your arms are lead for two turns afterwards, so the fight had better be over. It is wasted on golems, Living Armor and anything with a stone hide, and a foe who simply steps back after the first few blows takes the rest from the air.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

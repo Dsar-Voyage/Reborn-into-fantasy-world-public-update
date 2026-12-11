@@ -1,0 +1,24 @@
+{
+  "Rune Circle Barrier": {
+    "id": "Rune Circle Barrier",
+    "components": {
+      "Ability": {
+        "name": "Rune Circle Barrier",
+        "description": "Carve a ring of interlocking runes on the ground around a camp, a doorway or a wagon: when finished it becomes a shimmering barrier that stops fire and piercing damage for a scene. Takes ten minutes of uninterrupted carving and a fair share of mana. Anyone inside can step out but nothing can fire in. It does not stop bludgeoning blows, mind spells or a foe simply walking up to the line and scuffing it with a boot.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 710
+      }
+    }
+  }
+}

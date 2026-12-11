@@ -1,0 +1,31 @@
+{
+  "gparty_roll_frost_raid_tryout": {
+    "id": "gparty_roll_frost_raid_tryout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_roll_frost_raid_tryout",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Tryout: The Frost Raid"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "guildParty",
+            "operator": "set",
+            "value": "The Frost Raid"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 583
+      }
+    }
+  }
+}

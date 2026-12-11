@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Acolytes on a Drowned Field Trip": {
+    "id": "__generated_quest_progress__/Acolytes on a Drowned Field Trip",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Acolytes on a Drowned Field Trip",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The four acolytes have sung the service at the Drowned Shrine's altar and all four are back at the Tide Gate alive, and the Church has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Acolytes on a Drowned Field Trip"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 219
+      }
+    }
+  }
+}

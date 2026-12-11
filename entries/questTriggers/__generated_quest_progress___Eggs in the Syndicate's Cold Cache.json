@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Eggs in the Syndicate's Cold Cache": {
+    "id": "__generated_quest_progress__/Eggs in the Syndicate's Cold Cache",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Eggs in the Syndicate's Cold Cache",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stolen griffin eggs have been brought back to the Egg Gallery at the Eyrie of the Ninth Wing, or have hatched with chicks that chose their riders and came home, and the Wing-Captain has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Eggs in the Syndicate's Cold Cache"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  }
+}

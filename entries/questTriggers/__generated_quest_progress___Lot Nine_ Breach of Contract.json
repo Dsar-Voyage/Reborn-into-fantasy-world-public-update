@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Lot Nine: Breach of Contract": {
+    "id": "__generated_quest_progress__/Lot Nine: Breach of Contract",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Lot Nine: Breach of Contract",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Hero of Lot Nine has been legally released from their Foundry service contract through the petition, or has left the Foundry by another route the party chose and has been brought safely out of Confederacy hands. An attempt, a promise or a plan does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Lot Nine: Breach of Contract"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 365
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Wheat Field Sweep": {
+    "id": "Wheat Field Sweep",
+    "components": {
+      "Ability": {
+        "name": "Wheat Field Sweep",
+        "description": "Swing the scythe low and wide at knee height like a farmer taking the first row of the harvest: slashing damage to everything standing in front of you, and slimes, horned rabbits and goblins go down together. Hajimari's farmers do this every autumn and are quietly dangerous. Costs stamina. It needs room to swing, so indoors, in a corridor or a crowded tavern it hits the walls and the furniture first, and anything taller than you takes it in the shins.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 308
+      }
+    }
+  }
+}

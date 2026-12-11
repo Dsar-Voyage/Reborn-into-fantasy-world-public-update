@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Nine In, Nine Out": {
+    "id": "__generated_quest_progress__/Nine In, Nine Out",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Nine In, Nine Out",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All nine sightseers of the morning shell walk are back on Shell Beach, or accounted for, and the evening boat has left. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Nine In, Nine Out"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 403
+      }
+    }
+  }
+}

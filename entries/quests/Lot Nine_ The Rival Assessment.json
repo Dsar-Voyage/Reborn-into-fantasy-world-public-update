@@ -1,0 +1,33 @@
+{
+  "Lot Nine: The Rival Assessment": {
+    "id": "Lot Nine: The Rival Assessment",
+    "components": {
+      "Quest": {
+        "name": "Lot Nine: The Rival Assessment",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hero of Lot Nine, who came to find the party with a Foundry file",
+        "mainObjective": "Meet the Hero of Lot Nine in the Foundry's sanctioned rival bout at Treaty Bridge and settle the ranking",
+        "questLocation": "Treaty Bridge",
+        "questStatement": "The Arcanum Foundry has ranked the player as a rival to its newest Hero and wants a measured comparison on neutral ground. A Foundry adjudicator will run a sanctioned bout at Treaty Bridge, where Verdania and the Confederacy meet, and the result goes into both files.",
+        "questDesignBrief": "A rival duel played as a sports fixture: a Confederacy adjudicator with a stopwatch and a rulebook, a border crowd selling grilled corn, Verdanian knights watching from one end of the bridge and Imperial legionaries from the other. The Hero of Lot Nine fights to a score, not to the death, and is better than they look. Winning, losing gracefully, out-thinking the rulebook or exposing that the Foundry rigged the scoring all count; refusing to show up is recorded as a forfeit. The bout is three rounds of agreed rules and a winner by points or yield.\nComplication: the adjudicator's contract includes a recruitment rider, and whoever wins is offered a Confederacy commission on the spot, in front of both crowds.\nPays: the adjudicator pays a 50 Gold purse to the winner and 15 to the loser; the Foundry file on the player is re-stamped, and the border crowd remembers the name.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Hero of Lot Nine's rival bout at Treaty Bridge has been fought or otherwise settled before the Foundry adjudicator, the result has been recorded, and the party has dealt with the recruitment rider. A plan or a postponement does not count."
+        },
+        "activeObjectiveId": "4IA04QGO",
+        "status": "hidden",
+        "objectives": {
+          "adjudicator": true,
+          "rider": true,
+          "4IA04QGO": true,
+          "gCqzCSQr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 364
+      }
+    }
+  }
+}

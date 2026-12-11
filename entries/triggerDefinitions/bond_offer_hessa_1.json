@@ -1,0 +1,40 @@
+{
+  "bond_offer_hessa_1": {
+    "id": "bond_offer_hessa_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_hessa_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Hessa Longstride",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hessa: Hold My Sash, Do Not Pull",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hessa: Hold My Sash, Do Not Pull"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Hessa Longstride trusts the party enough to ask them to second her in a grazing-dispute bout. Next time Hessa shares a scene with them, Hessa raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 515
+      }
+    }
+  }
+}

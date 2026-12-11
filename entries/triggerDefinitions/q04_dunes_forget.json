@@ -1,0 +1,49 @@
+{
+  "q04_dunes_forget": {
+    "id": "q04_dunes_forget",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_dunes_forget",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Singing Dunes"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Dune Ridge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Teach the Dunes to Forget",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Singing Dunes ridge, walking, camping, listening to the sand or asking what is happening, rather than just passing along the shore?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Teach the Dunes to Forget"
+          },
+          {
+            "type": "story",
+            "instruction": "SINGING DUNES (once): on the ridge, under the hum, the wind repeats a stranger's proposal in his own voice, then an apology, then a boy's confession about a fish. A red-eared fishmonger's apprentice scrambles up the sand to the party, holding a purse, and begs them to make it stop: 35 Gold from half the couples in Marisol. The party may decline; the dunes will go on singing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
+  }
+}

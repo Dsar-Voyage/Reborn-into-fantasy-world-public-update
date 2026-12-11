@@ -1,0 +1,25 @@
+{
+  "mo_ledger": {
+    "id": "mo_ledger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_ledger",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const s=String(check({type:'story'})||'');const D=storage.dive||{},G=storage.diveGuardian===true,gq=(D.run&&D.run.gq)||{},bm=s.match(new RegExp(\"\\\\b(boss|floor guardian|guardian of|heavenly king|demon lord|dungeon master|warlord|chieftain|matriarch|alpha|elite|(goblin|orc|kobold|slime|bandit|lich|ogre|troll) (king|queen|lord|chief)|named (monster|beast)|ancient dragon|elder dragon|Ashdown|Gertrude|Eustace|Hekkara|Vorrhak|Dakka|Morikawa|Ossiander|Hortense)\\\\b\",'i')),rm=s.match(/\\b([FEDCBAS]|Calamity)-rank\\b/);M.sc={t:T,c:new RegExp(\"\\\\b(crowds?|onlookers?|villagers|townsfolk|passers-?by|customers|patrons|guards|market|square|audience|spectators|children|clerks?|merchants?|students|knights|queue|everyone (stares|turns|gasps|watches)|people (stare|gasp|watch|whisper))\\\\b\",'i').test(s)?1:0,f:new RegExp(\"\\\\b(attacks?|strikes?|slash\\\\w*|swing\\\\w*|lunges?|charges?|claws?|fangs|bites?|arrows?|parr(y|ies|ied)|dodg\\\\w*|ambush\\\\w*|combat|fight\\\\w*|battle\\\\w*|roars?|blows?|spell (hits|slams|lands))\\\\b\",'i').test(s)?1:0,b:(bm||G)?{k:G&&gq.nm?String(gq.nm).slice(0,60):(bm?bm[0]:'boss'),r:G&&gq.lv?'L'+gq.lv:(rm?rm[1]:'')}:0};const H=M.h=M.h||{};for(const k of Object.keys(H))if(T>=H[k]){storage[k]=false;delete H[k]}const B=M.bo;let out='';if(B&&B.on){if(new RegExp(\"\\\\b(pardon(s|ed)?|acquitt\\\\w*|charges? (are |were )?dropped|(notice|bounty|warrant)s? (is |was |are |were |has been )?(lifted|withdrawn|cancell?ed|revoked|torn down|taken down|paid off)|paid (off )?the (fine|bounty|reward)|clear(s|ed)? (their|our|his|her|my|your) names?|names? (is |are |was |were )?cleared)\\\\b\",'i').test(s)){B.on=0;storage.moBounty=false;out='WANTED NOTICE LIFTED: the story has settled what the notice was about. Where it hung it is gone or stamped WITHDRAWN in red, and a clerk or guard says so in one line; any hunter stands down once shown proof. This moves no Gold or standing.';}else if(!B.hu&&T>=B.t+24&&!M.sc.f&&Math.random()<0.2){B.hu=1;out='BOUNTY HUNTER: the notice from '+B.who+' has drawn a professional. In the next scene or two, at a moment that suits it (a road, an inn yard, a queue), a hunter finds the party: generated within about five levels of them with a name, a code and a reason for this job, or an authored NPC whose own record makes them a hunter of people. They want the party alive and unhurt for the '+B.sum+' Gold, and can be talked down, bargained with, shown proof, outrun, outwitted or beaten; they never kill or harm bystanders. Never decide the party\\'s answer. Teen rated.';}}if(out){effects.push({type:'story',instruction:out});log('[MO] ledger '+out.slice(0,20));skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 633
+      }
+    }
+  }
+}

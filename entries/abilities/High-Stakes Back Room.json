@@ -1,0 +1,24 @@
+{
+  "High-Stakes Back Room": {
+    "id": "High-Stakes Back Room",
+    "components": {
+      "Ability": {
+        "name": "High-Stakes Back Room",
+        "description": "Get a seat at the Thieves' Guild's private high-stakes game in Aurelis and beat professionals who cheat for a living. Grants the bonus to gambling against cheats and wins a pot of 500 to 2,000 Gold. Once a season; costs a buy-in of at least 300 Gold and your safety. Winning too big has its own risks, such as being followed home, and a table that decides you are cheating does not call the watch; it calls someone with a knife and a very long memory.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gambling",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1276
+      }
+    }
+  }
+}

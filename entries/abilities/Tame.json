@@ -1,0 +1,24 @@
+{
+  "Tame": {
+    "id": "Tame",
+    "components": {
+      "Ability": {
+        "name": "Tame",
+        "description": "Approach a wild animal or monster and offer the bond: food, calm, a name. On success it stops fighting and may follow you. Your hand stays open and the beast's ears come forward. Costs a full turn and the beast must not be enraged or far above your level. Undead, golems and summoned creatures cannot be tamed, and a hungry dragon is a conversation, not a tame.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Beast Tamer",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
+  }
+}

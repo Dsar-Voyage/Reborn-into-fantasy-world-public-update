@@ -1,0 +1,24 @@
+{
+  "Sunless Dome": {
+    "id": "Sunless Dome",
+    "components": {
+      "Ability": {
+        "name": "Sunless Dome",
+        "description": "Raise a dome of darkness over the party: for three turns nothing outside can see in, scrying mirrors show black, and seeking spells lose the thread. Smugglers and rebels pay well for it. Costs a large share of mana. Light magic burns holes in it, one hole per spell, and through every hole the party is seen. It is also obvious from the outside: a huge black dome in a field tells everyone exactly where something is hidden, and deals no dark damage to anyone who walks in.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 579
+      }
+    }
+  }
+}

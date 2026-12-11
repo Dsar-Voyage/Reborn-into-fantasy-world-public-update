@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Holder's Copy: The Apology Across the Desk": {
+    "id": "__generated_quest_progress__/Holder's Copy: The Apology Across the Desk",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Holder's Copy: The Apology Across the Desk",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At the Goddess's Desk the Goddess has read her own yellow copy, and Records Order 0 has been settled one of three ways: corrected through Errata, made inapplicable because the System accepted a name, or run on an empty tray after the last copies were handed out by hand."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Holder's Copy: The Apology Across the Desk"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 473
+      }
+    }
+  }
+}

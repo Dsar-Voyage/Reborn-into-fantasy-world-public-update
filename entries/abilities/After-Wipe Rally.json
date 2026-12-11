@@ -1,0 +1,24 @@
+{
+  "After-Wipe Rally": {
+    "id": "After-Wipe Rally",
+    "components": {
+      "Ability": {
+        "name": "After-Wipe Rally",
+        "description": "After a death or a party wipe, hold a shattered guild team together: sit with them, divide the dead's share, write to the family, and make them fight again within a week. Grants the bonus to leadership and lifts the despair and fear that would otherwise disband them. Costs your own grief time, which you put off and will pay later. It cannot restore trust broken by betrayal, and a member who blames you will leave anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1249
+      }
+    }
+  }
+}

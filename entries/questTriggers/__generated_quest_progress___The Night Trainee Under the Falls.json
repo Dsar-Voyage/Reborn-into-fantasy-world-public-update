@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Night Trainee Under the Falls": {
+    "id": "__generated_quest_progress__/The Night Trainee Under the Falls",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Night Trainee Under the Falls",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The night trainee at the Shrine of the Cold Veil has been found and helped to hold her ice in, the falls have stopped freezing upward, and the monk has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Night Trainee Under the Falls"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
+  }
+}

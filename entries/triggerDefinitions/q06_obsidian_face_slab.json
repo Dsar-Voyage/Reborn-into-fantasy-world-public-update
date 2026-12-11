@@ -1,0 +1,49 @@
+{
+  "q06_obsidian_face_slab": {
+    "id": "q06_obsidian_face_slab",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_obsidian_face_slab",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Obsidian Fields"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Diggers' Camp"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Face in the Obsidian Slab",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Diggers' Camp, round the brazier, buying water or asking the diggers about the fields?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Face in the Obsidian Slab"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the brazier a heavy-set Visitor scratches a diagram in the ash and explains, unprompted, why the fields are not volcanic, then, lower, that the slab another digger is hiding under oilcloth has a face in it that blinks, and that its buyer comes before the next storm. Arkady Sorokin offers 200 Gold, C-rank, to get it away from the buyer. The party may refuse; the lecture will continue regardless."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 275
+      }
+    }
+  }
+}

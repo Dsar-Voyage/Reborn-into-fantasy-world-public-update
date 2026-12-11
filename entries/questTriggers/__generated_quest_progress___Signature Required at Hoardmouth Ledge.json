@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Signature Required at Hoardmouth Ledge": {
+    "id": "__generated_quest_progress__/Signature Required at Hoardmouth Ledge",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Signature Required at Hoardmouth Ledge",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Moot's delivery receipt for the parcel 'To the Tenth Seat' carries a mark from the sleeping dragon of Skyfang Peak, given without waking him, or the player has carried the parcel back down the Offering Stair with a reason the Moot accepts. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Signature Required at Hoardmouth Ledge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 390
+      }
+    }
+  }
+}

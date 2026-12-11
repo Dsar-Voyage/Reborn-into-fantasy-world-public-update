@@ -1,0 +1,49 @@
+{
+  "q02_toll_king": {
+    "id": "q02_toll_king",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_toll_king",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Goblin Toll Warren"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Crayon Toll Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Unseat the Toll-King, With Receipts",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Crayon Toll Gate of the Goblin Toll Warren, reading the Guild notice, paying the toll or asking about diving the Warren, rather than just looking in?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Unseat the Toll-King, With Receipts"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the Guild notice nailed beside the crayon tariff board has a fresh request pinned over it: the Toll-King's crown has grown again and the Gatehold branch pays 100 Gold for a confirmed defeat. The goblin in the dwarf's helmet in the toll cart reads it upside down, stamps the party's hands, and says permits to fight are sold inside, 1 Gold a goblin. The party may refuse and simply pay the copper to look around."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 89
+      }
+    }
+  }
+}

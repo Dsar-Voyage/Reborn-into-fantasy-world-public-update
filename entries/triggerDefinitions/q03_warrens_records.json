@@ -1,0 +1,49 @@
+{
+  "q03_warrens_records": {
+    "id": "q03_warrens_records",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_warrens_records",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Sulphur Warrens"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sulphur Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Eggs, Accounts, Miscellaneous",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Sulphur Mouth, at the Guild post, with the egg porters, or asking about work, the cooling vents or the clutch contract?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Eggs, Accounts, Miscellaneous"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Guild post in the Sulphur Mouth the clerk stamps the party's cards, then lowers her voice under the hiss of the vent: the 600 Gold contract to break the Salamander Mother's clutch has been taken by an Aurelis party who go down in three days, and she does not trust the scholars who wrote it. There is a crate in the post's cellar nobody has opened in ninety years. She offers 25 Gold of post funds to whoever reads it in time. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_skeleton_road_stand_down": {
+    "id": "q06_skeleton_road_stand_down",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_skeleton_road_stand_down",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Skeleton Knight Road"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Knights' Muster Ground"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Read the Stand-Down Order Aloud",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Knights' Muster Ground, talking with the Army watch or watching the knights, rather than hurrying through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Read the Stand-Down Order Aloud"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Army watchman in the stone hut on the Muster Ground shows the party the muster log, in which the last three entries no longer read 'no change'. Regiment Zero is standing across the junction facing the coast, and the Army will pay 2,000 Gold, A-rank, to whoever makes it stand down. Across the field a thousand skeleton knights salute a passing cart in perfect step. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 267
+      }
+    }
+  }
+}

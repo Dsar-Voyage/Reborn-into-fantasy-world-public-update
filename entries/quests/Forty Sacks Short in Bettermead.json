@@ -1,0 +1,33 @@
+{
+  "Forty Sacks Short in Bettermead": {
+    "id": "Forty Sacks Short in Bettermead",
+    "components": {
+      "Quest": {
+        "name": "Forty Sacks Short in Bettermead",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the colony prefect of Colony Fourteen, at the Fortified Granary",
+        "mainObjective": "Find where Bettermead's missing grain is going and settle the count before the auditor arrives",
+        "questLocation": "Colony Fourteen",
+        "questStatement": "E-rank job, offered by the prefect himself: the gap between the legion tally and the villagers' cord count has grown to forty sacks this autumn, the granary door was found barred from inside with nobody in it, and an auditor from Valcastra arrives in six days. He wants the thief found. The villagers suspect the prefect.",
+        "questDesignBrief": "A farm mystery with a confession at the bottom of it. A night in the granary with the payroll cat hears scratching that keeps time; the trapdoor opens on an old legion drain, and armoured ants, E-rank, carry grain down it toward the Counted Cellars a day south-west. Following them, collapsing the drain, or striking a bargain at the far end stops the new loss. The old gap is harder: nine years ago, in a hard winter, the prefect carried sixty sacks by night to starving Colony Eleven and wrote nothing down. Colony Eleven's memory, or asking him kindly, gets the truth. A lawful receipt from Colony Eleven would square the books; exposing him would cost the colony its best man.\nComplication: the prefect will not confess to anyone he thinks will tell the auditor, and the ants are not stealing by their own lights: every sack is recorded on a board somewhere below.\nPays: the prefect pays 30 Gold for the count settled, and the villagers pay 15 between them, plus a seat at the naming parade.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The cause of Colony Fourteen's missing grain is known and the new losses have stopped, and the old sixty-sack gap has been confessed, lawfully accounted for, or kept from the auditor by the party's choice. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "sit",
+        "status": "hidden",
+        "objectives": {
+          "sit": true,
+          "ants": true,
+          "sixty": true,
+          "audit": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

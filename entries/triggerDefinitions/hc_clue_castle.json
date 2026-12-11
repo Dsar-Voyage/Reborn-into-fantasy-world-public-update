@@ -1,0 +1,61 @@
+{
+  "hc_clue_castle": {
+    "id": "hc_clue_castle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_castle",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Routing Marks",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Demon Lord's Castle"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Aa]udience|[Ff]orms?\\b|[Cc]lerk|[Pp]aper|[Hh]ekkara|[Cc]op(y|ies)|[Pp]etition"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): a castle clerk checking the party's audience papers sees their yellow copy and gasps: the filing marks along its edge match those on the Army's Form 1, the oldest form in the castle archive, copied four centuries ago from a page that fell out of the sky. Only the Demon Lord, chief clerk of the War Council for sixty years, has ever read those marks. The clerk moves the party's audience form to the top of the in-tray, which has never happened before."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct3Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "l5WCZ4xb"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "jG-LilBl"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "1QItWr-F"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 608
+      }
+    }
+  }
+}

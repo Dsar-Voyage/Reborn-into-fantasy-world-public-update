@@ -1,0 +1,24 @@
+{
+  "Drop-Bound Tracking": {
+    "id": "Drop-Bound Tracking",
+    "components": {
+      "Ability": {
+        "name": "Drop-Bound Tracking",
+        "description": "Hold a drop of someone's blood on your tongue or in a glass vial and feel a gentle pull toward them, as long as they are within a day's travel. Useful for lost children, runaway debtors and anyone who cut themselves while robbing you. The drop must be under a day old and goes dark when it spoils, and the pull gives direction, not distance. A barrier ward, deep water or a strong holy charm blurs it, and Vampires can smell their own blood being used and dislike it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 634
+      }
+    }
+  }
+}

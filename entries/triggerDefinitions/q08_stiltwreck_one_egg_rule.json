@@ -1,0 +1,45 @@
+{
+  "q08_stiltwreck_one_egg_rule": {
+    "id": "q08_stiltwreck_one_egg_rule",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_stiltwreck_one_egg_rule",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Gold-Flecked Egg"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Stiltwreck"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Write Down the One-Egg Rule",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Write Down the One-Egg Rule"
+          },
+          {
+            "type": "story",
+            "instruction": "STILTWRECK CHAIN (once): the lizardfolk matriarch who hired the party for the egg finds them on the Wreckwood Platforms with a dinner invitation scratched on a piece of hull. The three senior families want the one-egg rule written into both of the office's ledgers, signed by both clerks and by the brood mother, before next season, and they pay 250 Gold and a hull-room registered as Not A Wreck. Deliver it in a few sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
+      }
+    }
+  }
+}

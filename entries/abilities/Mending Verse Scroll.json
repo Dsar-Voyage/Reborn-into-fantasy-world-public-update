@@ -1,0 +1,24 @@
+{
+  "Mending Verse Scroll": {
+    "id": "Mending Verse Scroll",
+    "components": {
+      "Ability": {
+        "name": "Mending Verse Scroll",
+        "description": "Write a healing verse on blessed paper in holy ink, so that when anyone reads it aloud over a wound, even a farmer with no magic, the wound closes and some health returns. Grants the bonus to the healing. Costs a day of careful work and holy ink at twenty Gold a bottle. One use each. It mends cuts and bruises, not poison, curses or lost limbs, and the reader must pronounce the words properly, which is harder than it sounds.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scribing",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1129
+      }
+    }
+  }
+}

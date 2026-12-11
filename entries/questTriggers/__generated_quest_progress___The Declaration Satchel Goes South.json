@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Declaration Satchel Goes South": {
+    "id": "__generated_quest_progress__/The Declaration Satchel Goes South",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Declaration Satchel Goes South",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Declaration has been handed in at the petitions office in Valcastra, either side up, or the party has deliberately brought it home knowing what its back is, and the western chief has been told. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Declaration Satchel Goes South"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  }
+}

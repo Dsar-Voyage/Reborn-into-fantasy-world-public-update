@@ -1,0 +1,62 @@
+{
+  "Twin-Blade Duelist": {
+    "id": "Twin-Blade Duelist",
+    "components": {
+      "Trait": {
+        "name": "Twin-Blade Duelist",
+        "description": "⚔️ A showy fighter with a blade in each hand who treats every fight as a duel with an audience. You gain +10 dual_wielding, +5 acrobatics, +5 performance, +2 agility and +20 stamina, learn Off-Hand Habit and Cross-Guard Catch, and start with Twin Daggers and Leather Armor. You strike fast and often and lose badly to anything that hits harder than it moves; you bow before fighting and are offended when goblins do not.",
+        "traitNarrativeEffects": "Every brawl becomes theatre: a bow, a flourish, a parry with one hand while the other cuts. Crowds earn them tips at festivals and enemies at court; nobles hire them as champions in affairs of honour and refuse to pay if they lose. The light blades bite often, slashing and piercing: deadly against the lightly armoured, frustrated by plate, shells and anything big enough to ignore small cuts. Defence is movement, and mud, ice, narrow stairs and unmoving crowds strip it away. Opponents who honour the duel's etiquette give the duelist the first exchange; those who ignore it get the first blow. The trait grows from performer to master, and from fighting for applause to fighting for someone. Portrait: a matched pair of slim curved daggers in a cross-draw harness, close-fitting leather armour over a bright shirt, a flourished scarf or sash, a balanced, showy stance.",
+        "skills": [
+          {
+            "skill": "dual_wielding",
+            "modifier": 10
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Off-Hand Habit",
+          "Cross-Guard Catch"
+        ],
+        "startingItems": [
+          {
+            "item": "Twin Daggers",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 435
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Fog Forest Crossing": {
+    "id": "Fog Forest Crossing",
+    "components": {
+      "Ability": {
+        "name": "Fog Forest Crossing",
+        "description": "Cross a forest in thick fog or full darkness without getting lost, by the slope of the ground, the moss, the sound of water and an old habit of counting steps. Grants the bonus to the party moving through blind terrain together. Costs slow, careful going, about half speed. The Beginner's Forest is no longer a maze. Fairy circles, illusion mists and Court of the Deep Wood paths still confuse you on purpose, and they enjoy it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1139
+      }
+    }
+  }
+}

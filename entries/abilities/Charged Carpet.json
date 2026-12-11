@@ -1,0 +1,24 @@
+{
+  "Charged Carpet": {
+    "id": "Charged Carpet",
+    "components": {
+      "Ability": {
+        "name": "Charged Carpet",
+        "description": "Kneel and press both palms to the floor: static spreads across it in a faint blue web, and for two turns anyone who moves on it takes lightning damage and twitches. Charging goblins dance. Costs mana and a turn on your knees. Your own party must stand still or share the dance, rubber boots, if anyone had them, would help, and dry stone floors carry it poorly while a flooded cellar carries it wonderfully and everywhere. Flyers and those who leap ignore it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 539
+      }
+    }
+  }
+}

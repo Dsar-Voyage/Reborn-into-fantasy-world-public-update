@@ -1,0 +1,33 @@
+{
+  "The Matriarch's Seal Ring": {
+    "id": "The Matriarch's Seal Ring",
+    "components": {
+      "Quest": {
+        "name": "The Matriarch's Seal Ring",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Pepper Coast League's reward board on the olive farmer's gatepost",
+        "mainObjective": "Recover the League's great seal ring from the harpy matriarch on Pepperwind Headland",
+        "questLocation": "Pepperwind Headland",
+        "questStatement": "C-rank reward, nailed to the olive farmer's gatepost on Pepperwind Headland: the Pepper Coast League's great seal ring was taken by the harpies a month ago, and the League will pay 500 Gold for its return. A League squad with nets climbs to the lamp room tonight, a smuggler boat lands in the cove at midnight, and the matriarch has learned that the price goes up every time someone climbs.",
+        "questDesignBrief": "A recovery with three rival parties on one cliff. The matriarch is C rank and broods in the Ruined Lighthouse's lamp room with the ring on a cord of fishing line; the D-rank flock dives on metal and sneezes on the pepperwind. The stair, a bargain for something shinier, the olive farmer's knowledge of the smugglers' whistle, or catching the smugglers in Sneezing Cove with a forged permit all lead to the ring. Killing the matriarch is possible; it costs the farmer's goodwill, the flock's fury and every stolen thing on the ledges, which goes into the sea.\nComplication: the ring was stolen to order by smugglers with a trained harpy, they already took a wax copy, and the only thing on the coast shinier than the ring is the doge's hat.\nPays: the League pays the posted 500 Gold less its recovery fee of 150, so 350 Gold in coin at the League Counting House in Portamarra; the farmer gives a basket of olives and her opinion of the League.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The League's great seal ring has been returned to the Pepper Coast League in Portamarra and the party has been paid the reward. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "farmer",
+        "status": "hidden",
+        "objectives": {
+          "farmer": true,
+          "4scyknyn": true,
+          "yieqmXpx": true,
+          "Jn42P_BU": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
+  }
+}

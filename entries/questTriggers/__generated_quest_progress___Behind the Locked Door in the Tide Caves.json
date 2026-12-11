@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Behind the Locked Door in the Tide Caves": {
+    "id": "__generated_quest_progress__/Behind the Locked Door in the Tide Caves",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Behind the Locked Door in the Tide Caves",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two abducted Visitors have been freed from the Tide Caves and brought somewhere safe before the Confederacy ship could take them, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Behind the Locked Door in the Tide Caves"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 361
+      }
+    }
+  }
+}

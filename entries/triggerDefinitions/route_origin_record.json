@@ -1,0 +1,25 @@
+{
+  "route_origin_record": {
+    "id": "route_origin_record",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_origin_record",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": -1
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "storage.routeFrom=check({type:'party-location'})||storage.routeFrom||'';var P=String(check({type:'story-text'})||''),M=storage.met=storage.met||{},N=[\"Ilsevaine Orroluen\",\"Sorrel Moonhearth\",\"Tazza Hookhaven\",\"Hessa Longstride\",\"Squall Highcote\",\"Arkady Sorokin\",\"Sskel Broadshield\",\"Kessrin Hemm\",\"Mungo Underbridge\",\"Ghorza Plainspoke\",\"Hokkra Saltfist\",\"Old Wick\"];for(var i=0;i<N.length;i++)if(P.indexOf(N[i])>=0)M[N[i]]=1;if(storage.routePaid&&storage.routeFrom===storage.routePaid.b)storage.routePaid='';"
+      },
+      "Template": {},
+      "Order": {
+        "order": 671
+      }
+    }
+  }
+}

@@ -1,0 +1,1554 @@
+{
+  "acrobatics": {
+    "id": "acrobatics",
+    "components": {
+      "Skill": {
+        "name": "acrobatics",
+        "type": "utility",
+        "attribute": "agility",
+        "description": "Used for agile, balanced, evasive movement: dodging, rolling, flipping, running rooftops, landing a fall and the mid-air twist every anime fight scene demands. Covers body-based defense when there is no shield.\nNot: endurance, lifting and climbing by strength (athletics); striking after the dodge (the weapon skill); moving unseen (stealth).\nSimple: rolling clear of a slime's lunge, hopping a fence to escape a market guard, landing a drop from a hayloft.\nModerate: running a dungeon ledge while kobolds throw spears, flipping over a knight's lance at the joust, dodging a troll's club at arm's length.\nHard: dodging a dragon's tail sweep and the breath that follows, running a collapsing bridge as it falls, weaving through a Demon General's sword combo with no armor.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  },
+  "athletics": {
+    "id": "athletics",
+    "components": {
+      "Skill": {
+        "name": "athletics",
+        "type": "utility",
+        "attribute": "vitality",
+        "description": "Used for sustained bodily effort: running, climbing, swimming, jumping, lifting, hauling and carrying a wounded party member out of a dungeon. Covers the raw physical work a Visitor's old office body was never built for.\nNot: flips, balance and evasive tumbling (acrobatics); surviving weather and hunger (survival); the swing of a weapon (its combat skill); swimming, when the character holds swimming.\nSimple: climbing the village well rope, running goblin ears back to the Guild before closing, swimming the river by Hajimari Village.\nModerate: hauling a passed-out dwarf up three dungeon floors, outrunning wolves to the tree line, climbing the Academy's bell tower by hand.\nHard: holding a collapsing dungeon gate open while the party escapes, swimming a storm strait to Port Town Marisol, climbing a dragon's back as it takes off.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  },
+  "intimidation": {
+    "id": "intimidation",
+    "components": {
+      "Skill": {
+        "name": "intimidation",
+        "type": "utility",
+        "attribute": "charisma",
+        "description": "Used to frighten and pressure: staring down a bandit, making a noble back off, projecting a Berserker's menace, letting a Demon's horns do the talking, and the line that makes a guild hall go quiet. Covers threat, presence and implied violence.\nNot: honest persuasion (persuasion); lies (deception); orders to allies (leadership); a fear spell (dark_arts).\nSimple: scaring off a drunk bothering the Healer, making a goblin scout flee, staring down a market cheat.\nModerate: making a bandit gang stand down without a fight, cowing a corrupt guard captain, silencing a mocking court with one look.\nHard: making a Demon General hesitate, frightening a dragon into retreat, making the Thieves' Guild return what they stole.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  },
+  "investigation": {
+    "id": "investigation",
+    "components": {
+      "Skill": {
+        "name": "investigation",
+        "type": "utility",
+        "attribute": "intelligence",
+        "description": "Used to solve mysteries: searching scenes, questioning witnesses, checking alibis, reading ledgers and naming the culprit. Guard captains, guild inspectors and the occasional Visitor detective use it with a notebook, a lens and much tea; the Aurelis watch keeps a small, underfunded office for it. Covers reasoning from evidence.\nNot: noticing things in the moment (perception); following tracks (tracking); collecting rumours (gossip); reading an item's stats (appraisal); history and records (history_lore).\nSimple: finding the dropped button in a ransacked Haverly shop, getting a frightened stable boy to remember a colour, checking a merchant's alibi on a map.\nModerate: finding the fraud in a Reedwater toll ledger, reconstructing a Vell Manor study after a theft, tracing which cup at a banquet was poisoned.\nHard: following a missing maid to a conspiracy, solving a decades-old murder, unmasking a plot against the Crown with proof.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  },
+  "performance": {
+    "id": "performance",
+    "components": {
+      "Skill": {
+        "name": "performance",
+        "type": "utility",
+        "attribute": "charisma",
+        "description": "Used to perform: singing, playing, dancing, storytelling, oratory, stage magic, the Bard's inspiring song and the Idol's old routine turned loose on a tavern. Covers holding a crowd and the craft of music and acting.\nNot: lying off stage (deception); formal manners (etiquette); a song cast as a spell (spellcasting, with performance as flavor).\nSimple: singing for coins in Hajimari Village's square, telling a campfire story that keeps the party awake, playing a lute at the inn.\nModerate: holding a noble court through a full ballad, getting a festival crowd to chant an Earth idol song, acting a role that makes a Demon spy forget the door.\nHard: performing for the King and the Demon Lord's envoy at once, playing a song that holds a dungeon boss still, singing the Goddess herself to tears.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  },
+  "persuasion": {
+    "id": "persuasion",
+    "components": {
+      "Skill": {
+        "name": "persuasion",
+        "type": "utility",
+        "attribute": "charisma",
+        "description": "Used to convince honestly: arguing a case, pleading, inspiring, negotiating a peace, talking a guild receptionist into bending a rule and asking the Goddess for a favor. Covers reason, sincerity and emotional appeal.\nNot: threats (intimidation); lies (deception); prices (trade); commanding a party in battle (leadership); formal manners (etiquette).\nSimple: talking the receptionist into letting an F-rank take an E-rank herb quest, convincing a villager to lend a cart, calming an angry customer.\nModerate: convincing a noble to fund the party, talking a bandit into surrendering, persuading the Academy to admit a beastkin student.\nHard: convincing the King to spare a Demon envoy, talking the Hero out of a duel, persuading the Goddess the clerical error was her fault.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  },
+  "survival": {
+    "id": "survival",
+    "components": {
+      "Skill": {
+        "name": "survival",
+        "type": "utility",
+        "attribute": "vitality",
+        "description": "Used to stay alive outdoors: finding water, making fire and shelter, foraging, weathering storms, knowing which berries kill and crossing the Beginner's Forest without a map. Covers campcraft and hardship.\nNot: following tracks (tracking); the herb's medical use (herbalism); finding the way to a named place (navigation); a dungeon's traps (dungeoneering).\nSimple: lighting a fire in light rain, finding clean water near Hajimari Village, building a lean-to for the party.\nModerate: lasting a week in the Beginner's Forest with no supplies, keeping a fever patient warm through a mountain storm, finding winter food without a bow.\nHard: crossing the Demon Continent's ash wastes on foot, surviving a night on a frozen peak with no fire, keeping six people alive on a drifting raft for ten days.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  },
+  "swordsmanship": {
+    "id": "swordsmanship",
+    "components": {
+      "Skill": {
+        "name": "swordsmanship",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with swords of every length: longswords, katanas, rapiers and the wooden training sword every Swordsman starts with. Covers cuts, thrusts, parries, footwork and the sword skills listed under this Job.\nNot: axes, hammers and greatswords swung for weight (heavy_weapons); daggers thrown rather than held (throwing); a blade cast as a spell (spellcasting).\nSimple: cutting down a slime in the Beginner's Forest, parrying a goblin's rusty knife, passing the Guild's E-rank sword test.\nModerate: holding a dungeon corridor against three kobolds, dueling a knight captain to first blood, deflecting an orc chief's club without losing the blade.\nHard: cutting a fired arrow out of the air, dueling a Demon General twenty levels higher, landing a clean strike where a dragon's scales overlap.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  },
+  "heavy_weapons": {
+    "id": "heavy_weapons",
+    "components": {
+      "Skill": {
+        "name": "heavy_weapons",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Used to fight with weapons that win by weight: battle axes, warhammers, greatswords, mauls and the Blacksmith's own hammer in a pinch. Covers breaking shields and carrying a swing through armor.\nNot: swords fought for speed and edge (swordsmanship); spears and polearms (spear_fighting); lifting the weapon at all (athletics).\nSimple: splitting a slime's core with one axe blow, breaking a goblin camp's barricade, swinging a warhammer in the yard without dropping it.\nModerate: shattering a knight's shield in a tournament bout, holding a dungeon doorway against a troll with a greatsword, cleaving a stone golem's arm at the joint.\nHard: knocking a charging ogre off its feet with one swing, breaking a Demon Knight's enchanted plate, keeping a guard while a wyvern pulls at the weapon.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
+  },
+  "spear_fighting": {
+    "id": "spear_fighting",
+    "components": {
+      "Skill": {
+        "name": "spear_fighting",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with spears, lances, halberds, glaives, naginatas and staves used as polearms. Covers reach control, thrusts, sweeps, bracing against charges and the lance from horseback.\nNot: swords (swordsmanship); heavy axes and hammers (heavy_weapons); a mage's staff used to channel rather than strike (spellcasting).\nSimple: spearing a slime from safe reach, holding a goblin at spear point until it runs, drilling thrusts with the Knight Order recruits.\nModerate: bracing a spear to stop a charging boar, keeping two bandits at bay in a narrow alley, unhorsing a rival at the Capital's joust.\nHard: pinning a wyvern's wing to the ground mid-landing, holding a dungeon bridge alone against a column of undead, threading a thrust past a Demon General's guard before the lance breaks.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
+  },
+  "unarmed_combat": {
+    "id": "unarmed_combat",
+    "components": {
+      "Skill": {
+        "name": "unarmed_combat",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Used to fight with the body: punches, kicks, throws, grapples, joint locks, ki-hardened strikes and the iron knuckles a Martial Artist wraps on before a brawl. Covers disarming, pinning and fighting when the sword is gone.\nNot: evasion without striking (acrobatics); ki shaped into a projected blast (mana_control); wrestling a beast to tame it (animal_taming); holds and throws, when the character holds grappling.\nSimple: knocking out a drunk mercenary in the tavern, pinning a pickpocket until the guards arrive, breaking boards at a dojo exhibition.\nModerate: throwing an armored knight by his own momentum, disarming a bandit's dagger bare-handed, trading blows with an orc without losing a hand.\nHard: punching through a stone golem's chest, catching a Demon General's blade between two palms, taking a dragon's claw strike and remaining upright.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  },
+  "archery": {
+    "id": "archery",
+    "components": {
+      "Skill": {
+        "name": "archery",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to shoot bows and crossbows: shortbows, longbows, the Ranger's hunting bow and the Guild's crossbow racks. Covers draw, aim, lead on a moving target and shooting from cover or horseback.\nNot: guns (firearms); knives, axes and stones thrown by hand (throwing); an arrow of light cast rather than shot (spellcasting).\nSimple: shooting a slime from the tree line, hitting a still target at the Guild range, bringing down a rabbit for the campfire.\nModerate: shooting a goblin archer off a ledge at fifty paces, hitting a fleeing bandit from the saddle, putting an arrow through a harpy's wing in a crosswind.\nHard: threading an arrow into a dragon's eye at full gallop, cutting a hostage's noose with a shot across a square, loosing three arrows before the first is noticed.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
+  },
+  "throwing": {
+    "id": "throwing",
+    "components": {
+      "Skill": {
+        "name": "throwing",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to throw weapons and objects with intent: daggers, hatchets, spears thrown rather than held, sling stones, shuriken and the Alchemist's flasks lobbed at a monster's feet. Covers range, lead and the spin that lands a blade point-first.\nNot: bows and crossbows (archery); guns (firearms); what the flask does on landing (alchemy); lifting the boulder (athletics).\nSimple: pegging a slime with a stone, sticking a dagger in a tavern dartboard, lobbing a lantern into a goblin woodpile.\nModerate: putting a dagger into a fleeing thief's leg across the market, landing a flask in a troll's open mouth, pinning a bandit's sleeve to a door.\nHard: spearing a wyvern in flight, skipping a shuriken off a wall to cut a hostage's gag, hurling a boulder that stops a charging ogre cold.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  },
+  "shield_defense": {
+    "id": "shield_defense",
+    "components": {
+      "Skill": {
+        "name": "shield_defense",
+        "attribute": "vitality",
+        "type": "combat",
+        "description": "Used to fight with a shield: blocking, deflecting, bracing against a charge, covering a party member and the bash a Knight uses to open a guard. Covers tower shields, bucklers, improvised doors and a Living Armor's own plates.\nNot: magical barriers and wards (barrier_magic); heavy weapons swung two-handed (heavy_weapons); enduring a hit with no shield (athletics).\nSimple: blocking a goblin's club, covering the party's Healer while she chants, bracing against a boar's charge.\nModerate: holding a dungeon corridor against a kobold volley, deflecting a knight's lance at a tournament, catching a fireball on an enchanted shield.\nHard: holding the line alone against a troll's full swing, covering four allies from a dragon's breath, bashing a Demon General off balance for the Hero's strike.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  },
+  "firearms": {
+    "id": "firearms",
+    "components": {
+      "Skill": {
+        "name": "firearms",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to shoot guns, rare Visitor-taught oddities here: flintlock pistols, hunting rifles, the Gunner's mana-fed revolver and the odd Earth gun that came through with its owner. Covers aim and reloading under pressure.\nNot: bows and crossbows (archery); how a gun works or how to build one (earth_knowledge, engineering); a mana bullet cast as a spell (spellcasting).\nSimple: shooting a slime at ten paces, hitting a hanging target at the Visitors' Lodge range, loading a flintlock without wasting powder.\nModerate: shooting a goblin shaman's hand mid-chant, reloading while a bandit closes, shooting a harpy out of the air.\nHard: hitting a Demon General's eye slit at two hundred paces, firing twice before a charging knight closes, shooting the mana crystal out of a golem's chest.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  },
+  "spellcasting": {
+    "id": "spellcasting",
+    "components": {
+      "Skill": {
+        "name": "spellcasting",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast an owned spell: aiming, timing, chanting, and getting the fireball to go where the status screen says it will. Covers attack and utility spells of every affinity the character holds.\nNot: shaping or restraining raw mana (mana_control); knowing what a spell is (arcane_lore); healing (healing_magic); barriers (barrier_magic); summons (summoning); curses (dark_arts); a school the character holds (fire_magic, water_magic, wind_magic, earth_magic, lightning_magic, ice_magic, light_magic, shadow_magic, space_magic, time_magic, gravity_magic, nature_magic, blood_magic, sound_magic, illusion_magic).\nSimple: casting a fireball at a slime, lighting a lantern with a spark, passing the Academy's first-year practical.\nModerate: hitting a flying harpy with a wind cutter, casting while a goblin pulls at the robe, chaining three ice lances in one breath.\nHard: landing a grand spell on a Demon General in a crowded hall without hitting an ally, casting silently under a muffle field, holding aim on a dragon.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
+  },
+  "healing_magic": {
+    "id": "healing_magic",
+    "components": {
+      "Skill": {
+        "name": "healing_magic",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to cast healing and restoration spells: closing wounds, curing poison and disease, restoring stamina, and the resurrection rites the Church charges so dearly for. Covers life and holy healing, the Healer's and Priest's Job spells.\nNot: bandages and herbs with no magic (medicine, herbalism); blessing a weapon or warding a room (enchanting, barrier_magic); diagnosing without casting (medicine).\nSimple: closing a cut from a slime's acid, curing a party member's mild poison, soothing a child's fever in Hajimari Village.\nModerate: healing a Swordsman mid-fight while goblins press in, curing the plague in one patient, regrowing a finger lost to a trap.\nHard: reviving an ally who died this turn, purging a Demon Lord's curse from a knight, healing a whole village in one casting.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  },
+  "mana_control": {
+    "id": "mana_control",
+    "components": {
+      "Skill": {
+        "name": "mana_control",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to handle raw mana as a thing: sensing it, circulating it, suppressing an overflow, sustaining a spell past its duration, shaping ki into a burst and holding a casting steady when it wants to escape. The inner side of magic.\nNot: casting the spell (spellcasting); knowing the theory (arcane_lore); the barrier's structure (barrier_magic).\nSimple: lighting mana in the palm on Academy day one, sensing which dungeon door leaks magic, calming an overflow before it cracks the floor.\nModerate: holding a flame wall up for a whole battle, hiding one's mana signature from a demon, feeding mana steadily into a dying ally's ring.\nHard: containing a Mana Overflow that could level a street, holding a time stop one heartbeat longer, forcing a Demon Lord's mana out of a possessed knight.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  },
+  "summoning": {
+    "id": "summoning",
+    "components": {
+      "Skill": {
+        "name": "summoning",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to call and bind summoned creatures and spirits: familiars, spirit contracts, elemental pacts, dragon contracts. Covers drawing the circle, holding the pact and commanding the summon.\nNot: taming a living beast by trust and food (animal_taming); raising the dead (dark_arts); shaping the mana that fuels the circle (mana_control).\nSimple: calling a small fire spirit to light the campfire, summoning a familiar to fetch a dropped guild card, dismissing a summon cleanly.\nModerate: holding a water spirit pact through a goblin fight, summoning a wolf pack to screen a retreat, negotiating a new contract with a mountain spirit.\nHard: binding a greater elemental on the dungeon's lowest floor, calling a contracted dragon into battle, holding three summons against a Demon General.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  },
+  "enchanting": {
+    "id": "enchanting",
+    "components": {
+      "Skill": {
+        "name": "enchanting",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to put magic into things: imbuing a sword with flame, carving runes into a ward stone, enchanting armor and knowing why a cheap enchanted ring is cursed. Covers the Rune Chisel.\nNot: brewing potions (alchemy); forging the sword itself (blacksmithing); casting the flame directly (spellcasting); identifying an existing enchantment (appraisal); carving runes, when the character holds rune_carving.\nSimple: enchanting a lantern to burn without oil, carving a basic rune ward on a door, giving a dagger a minor edge enchantment.\nModerate: imbuing the party's weapons with holy damage before a ghoul fight, enchanting boots for silence, repairing an heirloom ring's fading enchantment.\nHard: carving a rune array that holds a Demon General, enchanting mithril plate against dragon fire, re-enchanting a Holy Sword without the Goddess's help.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  },
+  "barrier_magic": {
+    "id": "barrier_magic",
+    "components": {
+      "Skill": {
+        "name": "barrier_magic",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to raise and hold magical barriers: shields, wards, domes over a village, sealed doors, anti-magic fields. Covers structure, anchoring, holding under attack and dispelling from outside.\nNot: a physical shield (shield_defense); sustaining the mana that feeds the barrier (mana_control); holy blessings on a person (healing_magic).\nSimple: raising a mana shield against a slime's acid spit, warding a tent against night insects, sealing a dungeon door behind the party.\nModerate: holding a dome over a wagon as harpies dive, dispelling a goblin shaman's ward, anchoring a barrier that lets arrows out but not in.\nHard: shielding a village from a dragon's breath, holding a Demon General's grand spell for three heartbeats, breaking the Demon Lord's Castle wards from outside.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  },
+  "dark_arts": {
+    "id": "dark_arts",
+    "components": {
+      "Skill": {
+        "name": "dark_arts",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast dark, curse and death magic: shadow binds, drains, curses, necromancy, raising skeletons, hexes and the Necromancer's spell list. Covers reading a curse as well as casting it.\nNot: casting with other affinities (spellcasting); undoing a curse on an ally (healing_magic); a curse's history (arcane_lore); a vampire's natural bite (its racial ability); a curse cast by a curse_magic holder (curse_magic); raising the dead by a necromancy holder (necromancy).\nSimple: raising a single skeleton from a dungeon pile, binding a goblin's shadow to the floor, hexing a rival's quill to blot in class.\nModerate: cursing a bandit captain's sword arm, draining life from a troll mid-fight, commanding six skeletons in formation.\nHard: raising a fallen knight as a death knight that keeps its skill, placing a curse a bishop cannot lift, casting a death spell at a Demon General who has one of his own.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  },
+  "stealth": {
+    "id": "stealth",
+    "components": {
+      "Skill": {
+        "name": "stealth",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Used to move unseen and unheard: sneaking past guards, hiding from a monster, tailing a noble through the Capital, blending into a crowd and the Assassin's and Servant's silent step. Covers hiding one's presence, not one's mana.\nNot: picking locks and lifting purses (thievery); hiding a mana signature (mana_control); lying to someone's face (deception).\nSimple: creeping past a sleeping slime, tailing a merchant through the market, hiding in a hayloft from an angry farmer.\nModerate: slipping through a goblin camp at night, following a hooded noble through the Capital's back alleys, hiding from a Ranger in open forest.\nHard: walking past a Demon General's honor guard, entering the Royal Treasury under enchanted lanterns, staying hidden from a dragon whose nose finds mice.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  },
+  "thievery": {
+    "id": "thievery",
+    "components": {
+      "Skill": {
+        "name": "thievery",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Used for the Thief's trade: picking locks, lifting purses, disarming traps by hand, palming a guild card, rigging a chest, sleight of hand and reading a mark. Covers the hands, not the feet.\nNot: moving unseen (stealth); spotting a trap you did not set (perception, dungeoneering); talking the mark into handing it over (deception, persuasion).\nSimple: picking a tavern lockbox, lifting a drunk's coin purse, palming a loaded die at the gambling table.\nModerate: disarming a dungeon pressure plate with a dagger, stealing a noble's signet ring at a ball, opening a merchant's enchanted strongbox.\nHard: picking the Royal Treasury's seven-pin lock under guard, lifting the Demon Lord's Writ from a General's belt, swapping a Holy Sword for a fake in the Church's reliquary.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  },
+  "perception": {
+    "id": "perception",
+    "components": {
+      "Skill": {
+        "name": "perception",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to notice things: the goblin in the bushes, a trap's click, the seam in an illusion, a liar's tell, the mood of a ballroom and the hidden door in a dungeon wall. Covers all senses and attention.\nNot: reading a status screen or an item's stats (appraisal); following a trail (tracking); knowing what the thing you noticed is (the matching lore skill).\nSimple: spotting a slime in the grass before it jumps, noticing a dicer's palmed coin, hearing someone outside the tent.\nModerate: catching the glint of a tripwire in a dark corridor, seeing through a Foxkin's fox fire illusion, noticing which noble flinched at the Demon Lord's name.\nHard: spotting an Assassin with Vanish active, hearing a dragon's wingbeat over a battle, catching the single wrong detail in a perfect shapeshifter.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  },
+  "tracking": {
+    "id": "tracking",
+    "components": {
+      "Skill": {
+        "name": "tracking",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to read and follow sign: footprints, broken twigs, blood, the trail of a kidnapped villager, the path a monster took back to its den. Covers reading ground and knowing how fresh a trail is.\nNot: fighting what you find (combat skills); surviving while you follow (survival); knowing what left the print (monster_lore); seeing it at all (perception).\nSimple: following a goblin raiding party's muddy trail to camp, finding where a lost sheep wandered, counting bandits at a crossroads.\nModerate: tracking a wounded boar across rock, following a kidnapper through the Capital by scuffs and dropped buttons, telling a wolf's trail from a wolfkin's.\nHard: tracking a wyvern by its kills across a province, following an Assassin over rooftops, reading a three-day-old trail through rain.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  },
+  "riding": {
+    "id": "riding",
+    "components": {
+      "Skill": {
+        "name": "riding",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Used to ride and drive: horses, wagons, the Beast Tamer's bonded wolf, a griffin saddle, and a dragon if the contract allows. Covers staying mounted in a fight, jumping obstacles, racing and handling a frightened animal.\nNot: taming or befriending the animal (animal_taming); the lance strike itself (spear_fighting); knowing the road (navigation).\nSimple: riding a rented horse from Hajimari Village to the Capital, driving a merchant's wagon, staying in the saddle at a trot.\nModerate: galloping through a goblin ambush without being thrown, jumping a fallen tree on a panicked horse, racing a noble's prize stallion at the festival.\nHard: riding a griffin through a lightning storm, staying mounted while a dragon rolls, driving a wagon down a mountain road with the brake gone.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  },
+  "herbalism": {
+    "id": "herbalism",
+    "components": {
+      "Skill": {
+        "name": "herbalism",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to know plants and fungi: identifying herbs, gathering them without ruining them, preparing teas and poultices and knowing which flower is actually a monster. Covers the Herb Pouch's contents.\nNot: brewing herbs into a potion (alchemy); treating the wound after the poultice (medicine); growing herbs in rows (farming); cooking with them (cooking).\nSimple: gathering healing herbs for the Guild's F-rank quest, telling a healing herb from its poisonous lookalike, brewing a sleep tea.\nModerate: finding a moonflower in the forest at night, making a poultice that draws out arrow poison, recognizing a mandrake before it screams.\nHard: identifying a Demon Continent plant no Verdanian has catalogued, harvesting a dragon lily that blooms in fire, making a curse-plant antidote from memory.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  },
+  "alchemy": {
+    "id": "alchemy",
+    "components": {
+      "Skill": {
+        "name": "alchemy",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to brew and transmute: healing potions, mana potions, antidotes, explosive flasks, elixirs and the slow refinement of base metal toward mithril. Covers the Alchemy Kit and knowing why the flask turned black.\nNot: knowing which herb to gather (herbalism); Earth chemistry from a textbook (earth_knowledge); enchanting an object (enchanting); cooking (cooking).\nSimple: brewing a Low Healing Potion from healing herbs and slime jelly, making an antidote to snake venom, mixing a smoke flask.\nModerate: brewing a Mid Healing Potion to the Circle's standard, making an explosive flask that will not go off in the bag, refining monster cores into mana potions.\nHard: brewing an Elixir that regrows a limb, transmuting iron to mithril, curing a plague the Church has never seen.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  },
+  "cooking": {
+    "id": "cooking",
+    "components": {
+      "Skill": {
+        "name": "cooking",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to make food that matters: campfire stew, a tavern roast, recreating ramen without soy sauce, inventing mayonnaise, and the Chef's meals that buff a party before a dungeon. Covers taste, technique and presentation.\nNot: knowing the herb (herbalism); brewing medicine (alchemy); growing the food (farming); selling the restaurant's output (trade).\nSimple: cooking a stew for the party at camp, grilling dried meat so it tastes of something, baking black bread that does not break teeth.\nModerate: recreating a rice bowl with Kingdom grain, cooking a noble feast on a day's notice, selling out a slime jelly dessert at the festival.\nHard: cooking a meal that moves a Demon General to tears, inventing soy sauce from scratch, outclassing the royal chef at the King's banquet.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  },
+  "blacksmithing": {
+    "id": "blacksmithing",
+    "components": {
+      "Skill": {
+        "name": "blacksmithing",
+        "attribute": "strength",
+        "type": "utility",
+        "description": "Used to forge and repair metal: swords, armor, horseshoes, hinges, a dwarven masterwork and the Blacksmith's field repairs between dungeon floors. Covers the Smithing Tools, the forge and knowing when a blade is quenched.\nNot: putting magic into the blade (enchanting); gears and machines (engineering); wood, leather and everything not metal (crafting); mining the ore (mining); plate armour, when the character holds armorsmithing.\nSimple: sharpening the party's iron swords, repairing a dented helmet, forging a set of horseshoes.\nModerate: forging a steel longsword that passes the Ironhold Clans' inspection, repairing chainmail in a dungeon camp, reforging a broken heirloom blade without a seam.\nHard: forging mithril plate, reforging a Holy Sword's shattered blade, smithing a dragon-scale weapon that holds an edge.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  },
+  "crafting": {
+    "id": "crafting",
+    "components": {
+      "Skill": {
+        "name": "crafting",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to make things that are not metal and not magic: leatherwork, woodwork, bows, arrows, rope, tents, stick-and-string traps, clothing, a maid uniform mended overnight. Covers improvised tools and the hobby skills a Shut-in Gamer never knew they had.\nNot: metalwork (blacksmithing); machines and mechanisms (engineering); enchanting the finished item (enchanting); potions (alchemy); a craft the character holds (tailoring, leatherworking, jewelcrafting, woodworking, golem_crafting).\nSimple: fletching arrows for the party's Archer, patching a torn traveler's cloak, carving a wooden training sword.\nModerate: making leather armor from a wolf pelt, building a wagon wheel on the road, sewing a ball gown from market cloth.\nHard: building a dungeon-grade trap from forest materials, making a longbow from a treant's heartwood, crafting a disguise that fools a noble's own maid.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  },
+  "farming": {
+    "id": "farming",
+    "components": {
+      "Skill": {
+        "name": "farming",
+        "attribute": "vitality",
+        "type": "utility",
+        "description": "Used to work the land: planting, tending, harvesting, raising chickens and goats, repairing a barn, reading the season's weather and running the inherited farm that is the whole point of a slow-life route. Covers the Farming Tools and the Farm Deed.\nNot: knowing a wild herb (herbalism); taming a wild animal (animal_taming); cooking the harvest (cooking); selling it (trade).\nSimple: planting a potato field, milking a goat, repairing a fence the slimes knocked down.\nModerate: bringing in a harvest before the autumn storms with two hands and a hoe, nursing a sick horse through winter, planting Earth seeds that came through with the player.\nHard: turning a cursed field fertile, feeding a village through a famine from one farm, growing a mana-rich crop that sells to the Academy.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  },
+  "animal_taming": {
+    "id": "animal_taming",
+    "components": {
+      "Skill": {
+        "name": "animal_taming",
+        "attribute": "charisma",
+        "type": "utility",
+        "description": "Used to win animals and monsters over: calming a horse, bonding with a wolf, convincing a slime to follow, raising a dragon hatchling and the Beast Tamer's whole Job. Covers trust, food, patience, body language and the Tamer's Whistle.\nNot: a magical summoning contract (summoning); riding the beast once tamed (riding); knowing the monster's habits from a book (monster_lore).\nSimple: calming a spooked horse, befriending a stray cat in the Capital, getting a slime to stop attacking.\nModerate: taming a forest wolf as a party companion, bonding with a griffin at the Beast Tamer's Lodge, calming a rampaging bull in the market.\nHard: taming a wyvern without a contract, befriending a dungeon boss, winning a wild dragon's trust before it decides you are lunch.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  },
+  "appraisal": {
+    "id": "appraisal",
+    "components": {
+      "Skill": {
+        "name": "appraisal",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to read what the System knows: another person's status screen, an item's name and stats, a monster's level, a potion's grade, a cursed ring's hidden line. Covers the Status Crystal and the Appraisal Eye cheat.\nNot: noticing the item at all (perception); its history (history_lore); what a spell does in theory (arcane_lore); setting its price (trade).\nSimple: reading a slime's level, checking a Low Healing Potion's grade before buying, confirming a guild card is genuine.\nModerate: reading a bandit captain's skill list before the fight, spotting the curse on a bargain ring, judging a Demon Blade's true stats under a false label.\nHard: appraising a Demon General whose status is hidden, reading a Hero's Unique Skills without permission, reading the Goddess's charm and surviving it.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  },
+  "arcane_lore": {
+    "id": "arcane_lore",
+    "components": {
+      "Skill": {
+        "name": "arcane_lore",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to know magic as theory: what a spell is, what it costs, which affinity counters which, how a summoning circle is drawn and what the runes on a dungeon door say.\nNot: casting (spellcasting); handling mana (mana_control); identifying an item's stats (appraisal); historical events involving mages (history_lore).\nSimple: naming a spell by its chant, knowing water beats fire, passing the written half of the Academy entrance exam.\nModerate: identifying a Demon Continent curse from its symptoms, working out a rune lock's logic, recognizing a forbidden spell from one glyph.\nHard: reconstructing a lost resurrection rite from fragments, knowing the Goddess's summoning well enough to argue with her, finding the flaw in a Demon Lord's grand spell.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  },
+  "monster_lore": {
+    "id": "monster_lore",
+    "components": {
+      "Skill": {
+        "name": "monster_lore",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to know monsters: a slime's weak point, a goblin tribe's habits, what a dungeon boss drops, which part of a dragon is worth money, a wyvern from a drake at range, and what the Guild's bestiary leaves out. Covers the Monster Core Pendant's whispers.\nNot: tracking the monster (tracking); taming it (animal_taming); fighting it (combat skills); reading its exact level (appraisal).\nSimple: knowing a slime's core is the weak point, knowing goblins fear fire, harvesting a goblin ear the Guild will accept.\nModerate: identifying a mimic before it bites, knowing which troll regenerates, harvesting a wyvern's venom gland intact.\nHard: predicting a dragon's breath from its scale color, knowing a Demon General's weakness from legend, identifying an unrecorded monster from tracks and smell.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  },
+  "history_lore": {
+    "id": "history_lore",
+    "components": {
+      "Skill": {
+        "name": "history_lore",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to know the past and the present it made: the noble houses, the Hero's Party's lineage, old Demon Lord wars, Church doctrine and what the Imperial Confederacy wants. Covers law, heraldry and politics.\nNot: magical theory (arcane_lore); monsters (monster_lore); modern Earth facts (earth_knowledge); behaving correctly at the ball (etiquette).\nSimple: naming the King and crown prince, matching a crest to its house, knowing the Church's holy day.\nModerate: recalling the treaty that ended the last Demon Lord war, spotting a forged lineage claim, knowing why the Ironhold Clans hate a certain duke.\nHard: finding the loophole that voids a villainess's engagement, knowing the first Hero's true fate, reading a pre-Kingdom inscription on the dungeon's lowest floor.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  },
+  "etiquette": {
+    "id": "etiquette",
+    "components": {
+      "Skill": {
+        "name": "etiquette",
+        "attribute": "charisma",
+        "type": "utility",
+        "description": "Used to behave correctly in society: table manners at a noble house, bowing to a duke, the Household Servant's perfect service, addressing the King, dancing at the engagement ball. Covers court, Church and guild protocol.\nNot: convincing someone (persuasion); the house's history (history_lore); lying about who you are (deception); performing on stage (performance).\nSimple: greeting a guildmaster correctly, eating at a knight's table without offense, bowing to a bishop.\nModerate: dancing a full set at a noble ball without a misstep, serving tea to a duchess as her new maid, addressing the King at court.\nHard: carrying off a royal audience as a beastkin, hosting the Demon Lord's envoy to the Crown's satisfaction, correcting a prince's manners and keeping your head.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  },
+  "deception": {
+    "id": "deception",
+    "components": {
+      "Skill": {
+        "name": "deception",
+        "attribute": "charisma",
+        "type": "utility",
+        "description": "Used to mislead: lying, bluffing, disguises, false identities, forged guild cards, hiding that you are a Visitor. Covers acting a part.\nNot: being unseen (stealth); honest argument (persuasion); the forged document's craft (crafting); magical illusions (spellcasting).\nSimple: lying to a guard about a stolen apple, bluffing a goblin into thinking the party is bigger, hiding one's rank from a pushy recruiter.\nModerate: passing as a noble's servant at a ball, convincing the Guild a core came from a different dungeon, keeping a secret identity through an interrogation.\nHard: fooling a Mind Reading cheat, posing as a Demon General's envoy inside the Demon Lord's Castle, convincing the Church a resurrected undead is alive.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  },
+  "trade": {
+    "id": "trade",
+    "components": {
+      "Skill": {
+        "name": "trade",
+        "attribute": "charisma",
+        "type": "utility",
+        "description": "Used to buy, sell and haggle: pricing goods, reading a market, running a shop, negotiating a merchant contract and judging what a dungeon haul will fetch. Covers money sense and the Quill and Ledger.\nNot: reading the item's stats (appraisal); persuasion not about money (persuasion); stealing it instead (thievery); making the stock (crafting, farming).\nSimple: haggling a potion down two Gold, selling goblin ears to the Guild at fair rate, buying rations unswindled.\nModerate: selling a dungeon haul to the right buyer for double, winning exclusive supply with the Alchemists' Circle, pricing mayonnaise for a market that has never seen it.\nHard: cornering the Capital's grain market before a famine, out-trading the Merchant's Guild chairman, selling the Demon Lord's Army its own supplies.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  },
+  "leadership": {
+    "id": "leadership",
+    "components": {
+      "Skill": {
+        "name": "leadership",
+        "attribute": "charisma",
+        "type": "utility",
+        "description": "Used to lead people: commanding a party in a dungeon, rallying a village against a goblin raid, keeping a guild team together after a death and holding an army's line. Covers tactics and morale.\nNot: convincing one person (persuasion); frightening them into line (intimidation); knowing the enemy (monster_lore, history_lore).\nSimple: assigning dungeon roles to a new party, keeping a village work crew on task, calming a panicked crowd during a fire.\nModerate: coordinating six adventurers against a troll, organizing Hajimari Village's defense against a goblin raid, holding a Guild team together after a wipe.\nHard: commanding a battle line against the Demon Lord's Army, uniting beastkin and knights under one banner, leading a raid where one mistake kills everyone.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  },
+  "medicine": {
+    "id": "medicine",
+    "components": {
+      "Skill": {
+        "name": "medicine",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to treat the body without magic: bandaging, splinting, surgery, diagnosis, dosing, the Pharmacist's compounds and the Nurse's Earth training that outclasses the Kingdom's barbers. Covers triage and bedside manner.\nNot: healing spells (healing_magic); identifying the herb (herbalism); brewing the potion (alchemy); a disease's history (history_lore).\nSimple: bandaging a slime burn, splinting a fall from a hayloft, diagnosing a cold.\nModerate: setting a knight's broken arm so it heals straight, diagnosing the plague before the Church does, dosing a child's fever medicine safely.\nHard: performing surgery by lantern on a dungeon floor, naming a Demon Continent poison from symptoms, keeping a dying mercenary alive long enough for a Phoenix Feather.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  },
+  "navigation": {
+    "id": "navigation",
+    "components": {
+      "Skill": {
+        "name": "navigation",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to find the way: reading the Map of the Kingdom, following stars, estimating travel time and charting a sea route to the Demon Continent. Covers land, sea and the World Map cheat's practical use.\nNot: surviving the journey (survival); following a creature's trail (tracking); a dungeon's traps and layout (dungeoneering); handling the horse or ship (riding, crafting).\nSimple: finding the road from Hajimari Village to the Capital, reading a guild map, estimating a day's walk.\nModerate: crossing the Beginner's Forest in fog, charting a coastal route to Port Town Marisol, finding the Thieves' Guild from a riddle of landmarks.\nHard: crossing the eastern sea by stars alone, navigating a dungeon whose corridors move, finding the Goddess's hidden shrine from an ancient map.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  },
+  "dungeoneering": {
+    "id": "dungeoneering",
+    "components": {
+      "Skill": {
+        "name": "dungeoneering",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to work a dungeon: reading its layout, spotting trap patterns, finding the hidden floor, judging a boss room, rationing torches by floor and knowing which loot drops where. Covers the dungeon as a system.\nNot: disarming the trap by hand (thievery); fighting the monsters (combat skills); knowing the monster (monster_lore); finding the way overland (navigation).\nSimple: spotting the pressure plates on The First Dungeon's first floor, retreating before torches run out, finding the stairs down.\nModerate: finding a hidden treasure room from a draft, predicting a boss room from a corridor's shape, mapping a floor so the party never doubles back.\nHard: solving a floor whose traps reset every turn, finding the dungeon core, surviving a labyrinth that rewrites itself when the party rests.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  },
+  "earth_knowledge": {
+    "id": "earth_knowledge",
+    "components": {
+      "Skill": {
+        "name": "earth_knowledge",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used for everything the Visitor brought from Earth: modern science, medicine theory, recipes, farming, economics, how a gun or engine works in principle, and the Smartphone's contents. Covers knowing, not doing.\nNot: building the machine (engineering); brewing the chemistry (alchemy); cooking the recipe (cooking); handling the gun (firearms); this world's own history (history_lore).\nSimple: knowing germ theory, remembering a mayonnaise recipe, explaining to a dwarf what a bicycle is.\nModerate: designing crop rotation for a Verdanian farm, teaching the Merchant's Guild bookkeeping, recognizing the dungeon as a game-like system.\nHard: deriving gunpowder proportions from memory, laying out a sewer for the Capital, recalling the exact plot of the game this world turned out to be.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  },
+  "engineering": {
+    "id": "engineering",
+    "components": {
+      "Skill": {
+        "name": "engineering",
+        "attribute": "intelligence",
+        "type": "utility",
+        "description": "Used to build and fix mechanisms: pulleys, mills, clockwork, siege engines, magic-powered contraptions, the Engineer's turret and the bridge Hajimari Village needs. Covers design, construction and repair.\nNot: the Earth theory behind it (earth_knowledge); plain metalwork (blacksmithing); woodwork and simple items (crafting); enchanting the mechanism (enchanting).\nSimple: fixing a mill wheel, building a hand pump for a village well, rigging a rope lift into a dungeon.\nModerate: building a water wheel that powers a forge, assembling a magic-crystal turret in a dungeon camp, designing a drawbridge for a frontier fort.\nHard: building a steam engine with Kingdom materials, repairing a dungeon core's ancient mechanism, breaching the Demon Lord's Castle wall with a siege engine.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  },
+  "gambling": {
+    "id": "gambling",
+    "components": {
+      "Skill": {
+        "name": "gambling",
+        "attribute": "luck",
+        "type": "utility",
+        "description": "Used for games of chance and the luck behind them: dice, cards, bets on the tournament, the Gacha Skill's pull and the pure coin flip when nothing else applies. Covers reading odds and letting fortune decide.\nNot: cheating at the table (thievery); bluffing an opponent (deception); appraising the chest's contents (appraisal).\nSimple: winning a round of dice at the tavern, picking the unlocked door of three, guessing which goblin holds the key.\nModerate: breaking even at the Capital's card houses for a week, backing the right tournament dark horse, picking the one chest of five that is not a mimic.\nHard: winning the Thieves' Guild's high-stakes game, pulling a legendary from a one-in-ten-thousand gacha, calling a coin flip against a Demon General who controls fate.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
+  },
+  "dagger_fighting": {
+    "id": "dagger_fighting",
+    "components": {
+      "Skill": {
+        "name": "dagger_fighting",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with a knife or dagger held in the hand: stabs, short slashes, reverse grips, guards at hugging distance and the strike from behind. Thieves, Assassins and Chefs learn it first; the Thieves' Guild in Aurelis runs the only honest school, 3 Gold a lesson. Covers stilettos, kitchen knives and parrying daggers.\nNot: swords of any length (swordsmanship); knives thrown rather than held (throwing); picking locks and purses with the same blade (thievery); a dagger in each hand as a style (dual_wielding).\nSimple: stabbing a horned rabbit in the Beginner's Forest, slipping a goblin's club at arm's length, gutting a fish for the cook.\nModerate: fighting a bandit in a Marisol alley too narrow for swords, slicing a harpy's tether, parrying a knight's sword with a parrying dagger.\nHard: dropping a Demon General's bodyguard from behind at a ball, cutting free of an arachne's web mid-fall, finding the seam in a Living Armor's neck.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  },
+  "dual_wielding": {
+    "id": "dual_wielding",
+    "components": {
+      "Skill": {
+        "name": "dual_wielding",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with a weapon in each hand: timing two blades, guarding with one while the other strikes, switching leads and not stabbing yourself. A specialty laid over the weapon's own skill; Blade Dancers and duellists train it in the Knight Order's yard at Aurelis and in Duskhollow's fighting pits.\nNot: the weapon's own technique, cuts and thrusts (swordsmanship, dagger_fighting); a shield in the off hand (shield_defense); two heavy weapons swung for weight (heavy_weapons).\nSimple: fighting a goblin with a short sword and a knife, catching a kobold's spear in crossed blades, drawing both weapons without dropping one.\nModerate: holding off two bandits at a Three Bells Crossroads tavern, parrying an orc's axe while cutting its wrist, keeping the rhythm on a rocking ship deck.\nHard: matching a Demon Knight's speed blade for blade, cutting through a harpy flock in one spin, guarding the Hero's back against six cultists.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
+  },
+  "flexible_weapons": {
+    "id": "flexible_weapons",
+    "components": {
+      "Skill": {
+        "name": "flexible_weapons",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with whips, chains, rope darts, chain sickles and weighted cords: lashing, snaring, disarming and swinging across gaps. Beast Tamers, circus folk and dark elf duellists favour them; Marisol's sailors fight with knotted ropes; the Beast Tamer's Lodge sells a training whip for 8 Gold.\nNot: rigid hafted weapons and flails swung for weight (heavy_weapons); the rope used for climbing (athletics); tying up a prisoner afterwards (grappling); a rope thrown as a lasso from horseback (riding).\nSimple: cracking a whip to scare off a forest wolf, snagging a goblin's ankle with a rope dart, swinging across a ditch on a whip.\nModerate: disarming a bandit captain in a Marisol tavern, reeling a harpy down out of the air, wrapping a kobold's spear at ten paces.\nHard: binding a minotaur's horns long enough for the party to strike, lashing a fire bolt aside in a Duskhollow duel, swinging across the First Dungeon's collapsing bridge.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  },
+  "scythe_fighting": {
+    "id": "scythe_fighting",
+    "components": {
+      "Skill": {
+        "name": "scythe_fighting",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Used to fight with the war scythe and the harvest scythe used in anger: wide sweeps, hooking pulls, spins, haft work and very dramatic poses. Goldenfield farmers learn the basics at harvest; Necromancers and chuunibyou mercenaries learn the rest because it looks wonderful, and a war scythe costs about 45 Gold at a Valcastra smithy.\nNot: spears and polearms used for reach thrusts (spear_fighting); axes and greatswords swung for weight (heavy_weapons); cutting wheat (farming); the reaping of souls as a spell (necromancy).\nSimple: sweeping a row of slimes out of a wheat field, hooking a goblin's shield aside, posing on a hill at sunset without dropping it.\nModerate: reaping a kobold patrol in an open cavern, hooking a harpy out of the air by the leg, spinning clear of three bandits on a farm track.\nHard: hooking a Demon Knight off his horse, reaping a skeleton horde at the Obsidian Fields, cutting a hydra's neck where the heads branch.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
+  },
+  "staff_fighting": {
+    "id": "staff_fighting",
+    "components": {
+      "Skill": {
+        "name": "staff_fighting",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with the quarterstaff, the bo and the pilgrim's walking stick: strikes with both ends, spins, sweeps, vaults and the walking guard. Lakeshore Convent monks drill it at dawn on the jetty, teahouse keepers teach pilgrims on the Yuhana road, and practical mages learn it the day a spell fizzles. An oak staff costs 5 Gold.\nNot: bladed polearms and reach thrusts (spear_fighting); a mage's staff used only to channel a spell (spellcasting); heavy clubs and maces (heavy_weapons).\nSimple: rapping a horned rabbit in the Beginner's Forest, tripping a pickpocket in Aurelis, keeping a stray dog off the cart.\nModerate: holding the Maple Gorge rope bridge against two harpies, disarming a bandit's sword at Switchback Pass Teahouse, sparring a convent monk on the wet jetty.\nHard: holding off a dire wolf pack in the high pines, parrying an oni's club at Red Iron Hold without the staff snapping, sweeping a Demon Army knight off a wall top.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  },
+  "grappling": {
+    "id": "grappling",
+    "components": {
+      "Skill": {
+        "name": "grappling",
+        "attribute": "strength",
+        "type": "combat",
+        "description": "Used to hold, throw, pin, choke out and escape: the wrestling side of a fight, from a tavern hip toss to a suplex on a troll. A specialty of unarmed_combat for when you already have hold of someone. Oni in Red Iron Hold's Thunder Ring are its masters, Thousand Tents runs bouts nightly for 1 Gold a ticket, and Knight Order arrest squads drill it.\nNot: punches, kicks and strikes (unarmed_combat); escaping by tumbling clear (acrobatics); raw lifting with no fight in it (athletics); restraining a beast to tame it (animal_taming).\nSimple: pinning a pickpocket in Aurelis, throwing a drunk out of a Hajimari tavern, slipping a goblin's grab in the Beginner's Forest.\nModerate: wrestling a bearkin to a draw at Thousand Tents, holding an orc's arm while the party strikes, escaping a snap-vine's coils.\nHard: suplexing a stone troll, holding a wyvern's jaws shut on Wyvern Crag, lasting three falls against an oni champion in the Thunder Ring.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      }
+    }
+  },
+  "fan_combat": {
+    "id": "fan_combat",
+    "components": {
+      "Skill": {
+        "name": "fan_combat",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight with iron fans, war fans and bladed folding fans: strikes, parries, catching thrown knives, pushing air and hiding a fight inside a dance. Court ladies, Foxkin dancers and villainess daughters train it in Aurelis, where carrying a sword to a ball is rude and a fan is not; an iron-ribbed fan costs 40 Gold.\nNot: the wind spell a fan seems to call (wind_magic); a dance performed only to please a crowd (performance); manners with the fan at court (etiquette); thrown fans (throwing).\nSimple: slapping a rude baron's wrist, catching a thrown fork at a banquet, fanning smoke out of a burning kitchen.\nModerate: winning a fan duel in the Aurelis ballroom, catching an assassin's dart on the palace terrace, blinding bandits with a dust whirl at Three Bells Crossroads.\nHard: fighting three assassins unnoticed at a masked ball, cutting a wyvern's wing tether with a wind crescent, holding a ship's deck against harpies with two fans.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
+      }
+    }
+  },
+  "improvised_weapons": {
+    "id": "improvised_weapons",
+    "components": {
+      "Skill": {
+        "name": "improvised_weapons",
+        "attribute": "luck",
+        "type": "combat",
+        "description": "Used to fight with whatever is to hand: chairs, frying pans, ladders, bottles, mops, wagon wheels and once, famously, a fish. Tavern brawlers, maids, Villagers and anyone whose sword broke in the First Dungeon learn it the hard way, and luck decides what is within reach. Covers finding the right object and keeping it in one piece for one more blow.\nNot: a real weapon used as intended (its own combat skill); objects thrown at range (throwing); a weapon built properly from scraps (crafting, blacksmithing).\nSimple: breaking a stool over a drunk mercenary, clanging a goblin with a frying pan in a Hajimari kitchen, tripping a thief with a mop.\nModerate: holding a tavern door against five bandits with a bench, fighting off kobolds with a ladder, winning a Port Town Marisol dock brawl with a fishing rod.\nHard: parrying an orc chief's axe with a pan, swinging a garden statue at a stone troll, beating a Demon General's knight with a broom.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 55
+      }
+    }
+  },
+  "mounted_combat": {
+    "id": "mounted_combat",
+    "components": {
+      "Skill": {
+        "name": "mounted_combat",
+        "attribute": "agility",
+        "type": "combat",
+        "description": "Used to fight from the saddle with any weapon: the couched lance charge, the horse archer's turn, trampling, cavalry wedges and duels on griffins and wyverns. A specialty of the weapon skill for any strike made while mounted. The Knight Order drills it outside Aurelis, the steppe clans teach it at the Horse Fair in Thousand Tents, and the Beast Tamer's Lodge teaches it on griffins.\nNot: staying in the saddle and handling the mount (riding); taming or bonding with it (animal_taming); the same weapon on foot (swordsmanship, spear_fighting, archery).\nSimple: cutting down a goblin from the saddle, trampling a slime, shooting a horned rabbit from a trotting pony.\nModerate: unhorsing a rival at the Aurelis joust, breaking a bandit ambush on the North Royal Road, shooting back at wolves at a gallop.\nHard: diving a griffin onto a wyvern over Wyvern Crag, leading a wedge through a Demon Army shield line, dueling a griffin knight in a storm.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  },
+  "fire_magic": {
+    "id": "fire_magic",
+    "components": {
+      "Skill": {
+        "name": "fire_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast fire spells: flame, heat, smoke and embers, and the Guild's usual end to a slime problem. A specialty of spellcasting; a caster who holds fire_magic rolls it for fire spells, one who does not rolls spellcasting. Taught in the Royal Academy's Red Tower beside sand buckets, and by Mount Cinder's cults, who skip the buckets.\nNot: spells of other elements or general spellcraft (spellcasting); raw mana handling (mana_control); a blade enchanted with flame (enchanting); explosive flasks (alchemy).\nSimple: lighting a damp campfire in Beginner's Forest, warming a bath at a Yuhana inn, scorching a slime off a cellar wall.\nModerate: lashing a charging forest wolf, burning a goblin barricade but not the village, holding a heat mirage under archer fire.\nHard: raising a fire pillar in the First Dungeon without dropping the ceiling, outburning a fire salamander on Mount Cinder, setting a wyvern's wing alight in flight.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
+      }
+    }
+  },
+  "water_magic": {
+    "id": "water_magic",
+    "components": {
+      "Skill": {
+        "name": "water_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast water spells: conjuring, shaping and pushing water, mist and rain, and walking on rivers like roads. A specialty of spellcasting; a caster who holds water_magic rolls it for water spells, one who does not rolls spellcasting. The Merfolk of Mermaid Lagoon teach it singing, the keepers of the Drowned Shrine teach it in silence, and Reedwater's rain-callers teach it for a fee.\nNot: other elements and general spellcraft (spellcasting); healing with water (healing_magic); ice (ice_magic); swimming in it (swimming).\nSimple: filling a cauldron at a dry camp, putting out a kitchen fire in Port Town Marisol, knocking a horned rabbit off its feet.\nModerate: walking across Kestrel Lake under a harpy's eye, hiding a party in mist on a smugglers' beach, trapping a goblin in a bubble.\nHard: cutting a stone door with a pressure jet, binding a sea serpent off Serpent Reef, calling rain over a drought without drowning the village.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 58
+      }
+    }
+  },
+  "wind_magic": {
+    "id": "wind_magic",
+    "components": {
+      "Skill": {
+        "name": "wind_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast wind spells: breezes, gusts, blades of air, updrafts, flight and messages whispered on the air. A specialty of spellcasting; a caster who holds wind_magic rolls it for wind spells, one who does not rolls spellcasting. The windcallers of Harpy Cliffs teach it on ledges, the elf rangers of the Heartwood teach it in the treetops, and the sky-shamans of the Beastkin Steppe teach it at Thousand Tents.\nNot: other elements and general spellcraft (spellcasting); sound and voices carried on air (sound_magic); a fan swung to push air (fan_combat); sailing by the real wind (sailing).\nSimple: drying laundry at an inn, blowing a smoke cloud off a goblin camp, knocking a horned rabbit back a step.\nModerate: bending a volley of goblin arrows, landing softly off Harpy Cliffs, cutting a forest wolf from range.\nHard: choking a chanting Demon General's spell, flying through a storm over Howling Stones, raising a cyclone in a crowded square.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  },
+  "earth_magic": {
+    "id": "earth_magic",
+    "components": {
+      "Skill": {
+        "name": "earth_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast earth spells: stone, soil, sand and mud shaped by will, from ditches to ramparts, roads and earthquakes. A specialty of spellcasting; a caster who holds earth_magic rolls it for earth spells, one who does not rolls spellcasting. The stone-speakers of the Ironhold Clans teach it in Hammerdeep Hall, and nearly every farming village has a hedge-mage who learned it to dig wells.\nNot: other elements and general spellcraft (spellcasting); digging ore by hand (mining); weight and pull (gravity_magic); plants growing in the soil (nature_magic).\nSimple: digging a posthole for a farmer in Haverly, flicking pebbles at a slime, raising a step to a high shelf.\nModerate: miring an orc raiding party in mud, raising a camp rampart before nightfall, hearing a kobold tunnel under Deepforge Mine.\nHard: raising a road over Switchback Pass in a day, closing stone jaws on a land dragon, stomping a faultline without dropping the inn.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
+  },
+  "lightning_magic": {
+    "id": "lightning_magic",
+    "components": {
+      "Skill": {
+        "name": "lightning_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast lightning spells: sparks, bolts, static, thunderstorms and nerves made faster than thought. A specialty of spellcasting; a caster who holds lightning_magic rolls it for lightning spells, one who does not rolls spellcasting. The storm hermits of Skyfang Peak teach it by standing pupils on the summit in bad weather, the Imperial Confederacy's Arcanum Foundry studies it with copper coils, and Visitors learn it to charge their phones.\nNot: other elements and general spellcraft (spellcasting); charging a device by its design (engineering); thunder as pure sound (sound_magic).\nSimple: recharging a mana lantern, jolting a goblin who grabs your staff, sparking a fuse at Gatehold.\nModerate: forking a bolt through three kobolds, charging a flooded cellar floor, outrunning an orc's swing on reflexes.\nHard: calling a storm over Skyfang Peak and surviving it, striking a griffin in flight, bolting a foe in armour beside an ally.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  },
+  "ice_magic": {
+    "id": "ice_magic",
+    "components": {
+      "Skill": {
+        "name": "ice_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast ice spells: frost, hail and cold, and ice shaped into walls, bridges, armour and the occasional palace. A specialty of spellcasting; a caster who holds ice_magic rolls it for ice spells, one who does not rolls spellcasting. The frost witches of the far north teach it in snow huts, and the ice-makers of Port Town Marisol's fish market teach it to apprentices very profitably, at a Gold a block.\nNot: other elements and general spellcraft (spellcasting); liquid water (water_magic); surviving a blizzard without magic (survival).\nSimple: freezing a block for a fishmonger in Port Town Marisol, chilling a feverish brow, numbing a goblin's knife hand.\nModerate: sheeting a road with ice under a charging orc, freezing a stream so a cart can cross, raising an ice pane against goblin arrows.\nHard: holding a glacier coffin on a troll, raising an ice palace before winter guests arrive, freezing a field without freezing yourself.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 62
+      }
+    }
+  },
+  "light_magic": {
+    "id": "light_magic",
+    "components": {
+      "Skill": {
+        "name": "light_magic",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to cast light spells: illumination, radiance, blinding flashes, holy beams and the glow undead flee. A specialty of spellcasting; a caster who holds light_magic rolls it for light spells, one who does not rolls spellcasting. The Holy Church of the Goddess trains it beside healing at the Lakeshore Convent, Moonwell Shrine teaches it by night, and Angelkin are born with a feel for it.\nNot: other elements and general spellcraft (spellcasting); healing and resurrection (healing_magic); a blessing laid on a weapon (enchanting); wards (barrier_magic).\nSimple: lighting the First Dungeon's dark floors, dazzling a goblin in a cave, steadying a scared apprentice on a night watch.\nModerate: opening daylight in a vampire's cellar, burning through a shadow mage's armour, stepping from beam to beam in Aurelis.\nHard: sanctifying a graveyard full of restless dead, spotlighting a Demon General through a storm, flying on wings of light over a riot.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 63
+      }
+    }
+  },
+  "shadow_magic": {
+    "id": "shadow_magic",
+    "components": {
+      "Skill": {
+        "name": "shadow_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast shadow spells: hiding in shadows, moving through them, and shaping them into hounds, blades and pockets. A specialty of spellcasting; a caster who holds shadow_magic rolls it for shadow spells, one who does not rolls spellcasting. The dark elves of Duskhollow teach it openly, in classrooms with the curtains drawn, and the assassins of Aurelis teach it less openly, in rooms nobody admits exist.\nNot: drains, dread and dark rites (dark_arts); curses (curse_magic); hiding without magic (stealth); illusions of light (illusion_magic).\nSimple: tucking a letter into your shadow, wrapping in shade on a moonless street, sending your shadow round a corner.\nModerate: pinning a fleeing thief by the shadow, hiding a party from a scrying mirror, setting a night hound on a goblin trail.\nHard: raising a shadow legion in a torchlit hall, walking through Duskhollow's walls unseen, spearing every foe in a room at once.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
+      }
+    }
+  },
+  "space_magic": {
+    "id": "space_magic",
+    "components": {
+      "Skill": {
+        "name": "space_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast space spells: folding distance, opening pockets, short blinks, linked doors, gates and cuts in the world itself. A specialty of spellcasting; a caster who holds space_magic rolls it for space spells, one who does not rolls spellcasting. The Royal Academy of Magic guards it closely in a tower that is larger inside than out, and the Teleportation and Item Box cheats are its natural cousins.\nNot: other elements and general spellcraft (spellcasting); time (time_magic); weight and pull (gravity_magic); finding the way (navigation).\nSimple: folding a pocket for camp gear, blinking past a goblin's club, grabbing a key off a guard's belt across the room.\nModerate: linking two doors in the Guild hall, pinning a teleporting thief, stretching an alley so the Aurelis watch never reaches you.\nHard: opening a gate home from the First Dungeon's depths, cutting a land dragon along a seam, holding a caravan gate open in a storm.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
+      }
+    }
+  },
+  "time_magic": {
+    "id": "time_magic",
+    "components": {
+      "Skill": {
+        "name": "time_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast time spells: haste, slowing, rewinding small things, glimpsing a few seconds ahead and, at the very top, stopping time. A specialty of spellcasting; a caster who holds time_magic rolls it for time spells, one who does not rolls spellcasting. Rare and feared, it is studied in one locked wing of the Royal Academy of Magic whose professors are, every single time, late for meetings.\nNot: other schools and general spellcraft (spellcasting); space and distance (space_magic); seeing the future as prophecy (divination); the theory of time (arcane_lore).\nSimple: boiling a kettle in a moment, saving a dropped potion from the floor, hurrying a sluggish ally into the fight.\nModerate: slowing a goblin charge to a crawl, aging a rope bridge out from under bandits, catching a breath outside time to plan.\nHard: dodging a Demon General's blow by a glimpse, rewinding a burning room, stopping time on a wyvern without paying for it.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
+  },
+  "gravity_magic": {
+    "id": "gravity_magic",
+    "components": {
+      "Skill": {
+        "name": "gravity_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast gravity spells: making loads light or foes heavy, pulling, pushing, wall-walking and pressing things flat. A specialty of spellcasting for the gravity school. Demon Continent battle-mages train it in Duskhollow, the Royal Academy of Magic teaches it in a room with bolted furniture, and Hammerdeep Hall's builders lift beams with it and deny it.\nNot: other schools and general spellcraft (spellcasting); space and distance (space_magic); lifting by muscle (athletics); stone and soil (earth_magic).\nSimple: floating a crate of turnips onto a cart in Hajimari Village, pinning a horned rabbit in place, walking up the wall of a Valcastra warehouse.\nModerate: pulling a goblin archer off the Harpy Cliffs, making the party weightless across a chasm in The First Dungeon, flattening an ogre.\nHard: dragging a falling boulder off course above Gatehold, crushing a wyvern out of the sky, holding a minotaur flat while the party runs.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
+      }
+    }
+  },
+  "nature_magic": {
+    "id": "nature_magic",
+    "components": {
+      "Skill": {
+        "name": "nature_magic",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to cast nature spells: coaxing growth, raising vines and thorns, releasing spores, growing bark and hearing plants and small animals. A specialty of spellcasting for the nature school. The elves of Sylvaran teach it, the fairies of Fairy Ring Glade teach it badly, and Thornwitch Cottage's witch teaches it for a price.\nNot: other schools and general spellcraft (spellcasting); knowing herbs (herbalism); ordinary crops (farming); winning a beast's trust (animal_taming); healing the body (healing_magic).\nSimple: reviving a wilted bed of Goldenfield cabbages, tangling a horned rabbit in grass, asking a hedge who walked past.\nModerate: binding a forest wolf pack in brambles, waking a sleeping oak in Mossback Grove, filling a goblin tunnel with sleep spores.\nHard: holding a troll in living roots, turning the Heartwood against a Demon Lord's raiders, growing a bridge across Maple Gorge overnight.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
+  },
+  "blood_magic": {
+    "id": "blood_magic",
+    "components": {
+      "Skill": {
+        "name": "blood_magic",
+        "attribute": "vitality",
+        "type": "magic",
+        "description": "Used to cast blood spells: shaping, hardening, tracking and drawing power from blood, almost always your own, paid for in health rather than mana alone. A specialty of spellcasting for the blood school. The Vampire houses of the Night Forests teach it in salons near Duskhollow, a few Dark Knights pick it up the hard way, and the Holy Church frowns at all of it from every pulpit.\nNot: life drains and dark rites (dark_arts); curses (curse_magic); medicine and bleeding wounds (medicine); healing (healing_magic).\nSimple: warding an inn door at the Dappled Stag with one drop, flicking a blood needle at a goblin, tracking a pickpocket by a cut on the knife.\nModerate: forming a blood blade mid-fight with an orc, reopening a troll's half-healed wounds, binding two partners with a pulse pact.\nHard: drawing a minotaur's blood across a hall into your veins, holding a Vampire lord's body still by its own blood, raining needles on a bandit camp.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
+  },
+  "sound_magic": {
+    "id": "sound_magic",
+    "components": {
+      "Skill": {
+        "name": "sound_magic",
+        "attribute": "charisma",
+        "type": "magic",
+        "description": "Used to cast sound spells through the voice: whispers sent across a room, shrieks, silence, echo maps and songs that crack stone. A specialty of spellcasting for the sound school, fed by charisma, since the spell rides on how well you carry a note. The Starlight Idol Troupe trains it between rehearsals, and the wind-singers of the Howling Stones teach anyone who can out-sing a gale.\nNot: other schools and general spellcraft (spellcasting); singing or playing for a crowd (performance); hearing well (perception); wind (wind_magic).\nSimple: whispering to one ally across Aurelis market, shrieking a horned rabbit senseless, hushing the party's boots on a manor stair.\nModerate: humming a map of The First Dungeon, cracking a crystal golem's core, throwing a voice into a statue to fool goblins.\nHard: silencing a harpy flock over the Harpy Cliffs, splitting into a choir before a minotaur, singing a rockslide down onto an orc warband.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
+  },
+  "illusion_magic": {
+    "id": "illusion_magic",
+    "components": {
+      "Skill": {
+        "name": "illusion_magic",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to cast illusion spells: false images, borrowed faces, phantom pain, mirrored decoys and whole villages hidden in plain sight. A specialty of spellcasting for the illusion school. Foxkin learn it at their mother's knee; the Royal Academy of Magic teaches it with a lot of disclaimers and a signed promise not to fake exam results.\nNot: lying in words (deception); a physical disguise of clothes and paint (disguise); seeing through an illusion (perception); shadows (shadow_magic).\nSimple: hiding a wine stain on a Vell Manor wall, sending a phantom cat to distract a Haverly guard, wearing a borrowed face to the Aurelis market.\nModerate: filling a goblin den with copies of the party, hiding a cart on the Gatehold road, making a bandit flinch from a wound that is not there.\nHard: marching a phantom army over Windmill Hill, cloaking Saltrice Village as a ruin, holding an orc warlord in a waking nightmare.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 71
+      }
+    }
+  },
+  "curse_magic": {
+    "id": "curse_magic",
+    "components": {
+      "Skill": {
+        "name": "curse_magic",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to lay and read curses and hexes: petty jinxes, wilting hexes, bad-luck marks, doom countdowns, and reading a curse and turning it back. A specialty of dark_arts for curses: a caster who holds curse_magic rolls it for a curse, and one without rolls dark_arts. The witch of Thornwitch Cottage is its most famous living practitioner and sells lessons by the hour; Duskhollow's Undervault Library keeps the rest.\nNot: drains, dread and shadow rites (dark_arts); lifting a curse on an ally by holy power (healing_magic); raising the dead (necromancy); a curse's history (arcane_lore).\nSimple: jinxing a rival's bootlace at the Royal Academy, reading a cursed ring at the Night Bazaar, souring a goblin's aim.\nModerate: withering an orc's sword arm, reflecting a hedge witch's hex, marking a bandit camp's ground.\nHard: laying a curse no bishop of the Holy Church can lift, eating a Demon General's curse off a knight, dooming a dragon.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
+  },
+  "spirit_channeling": {
+    "id": "spirit_channeling",
+    "components": {
+      "Skill": {
+        "name": "spirit_channeling",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to speak with spirits and ghosts and let them work through your own body by consent: seances, an ancestor's counsel, exorcism by persuasion and borrowed skill. Moonwell Shrine's mediums keep the practice, the shamans of the Beastkin Steppe keep it at the Howling Stones, and the Holy Church tolerates it nervously because it quiets haunted houses.\nNot: binding a spirit by contract and circle (summoning); raising a body (necromancy); holy healing (healing_magic); knowing the spirit's lore (arcane_lore).\nSimple: hearing a ghost grumble in a Haverly cellar, asking a will-o'-wisp the way through Silverreed, calming a ghost in Vell Manor.\nModerate: letting a dead swordsman fight through you against an orc, sending on the Drowned Shrine's ghost, shielding a friend from a hex.\nHard: raising the ancestors of an old battlefield against the Demon Lord's Army, fetching back a soul that just left, borrowing a spirit king's fire.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
+      }
+    }
+  },
+  "necromancy": {
+    "id": "necromancy",
+    "components": {
+      "Skill": {
+        "name": "necromancy",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to raise, command and question the dead: skeletons, death knights, bone constructs and the honest interview of a corpse. A specialty of dark_arts for the undead: a caster who holds necromancy rolls it for raising, and one without rolls dark_arts. The Necromancer Job begins here, Duskhollow's Oathstone Court licenses it for thirty Gold a year, and the Holy Church sends paladins after everyone else.\nNot: drains, dread and other dark rites (dark_arts); curses (curse_magic); speaking with a ghost by consent (spirit_channeling); turning undead with holy light (healing_magic).\nSimple: raising a crow skeleton to scout Beginner's Forest, asking a dead bandit where the loot is, holding a skeleton squad in line.\nModerate: raising a death knight in the Obsidian Fields, firing a bone volley across a goblin warren, hiding your life in a jar.\nHard: assembling a bone dragon at Skyfang Peak, raising Fort Greywatch's dead, refusing your own death.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
+  },
+  "rune_carving": {
+    "id": "rune_carving",
+    "components": {
+      "Skill": {
+        "name": "rune_carving",
+        "attribute": "intelligence",
+        "type": "magic",
+        "description": "Used to carve runes into stone, metal, wood or skin so they hold a spell: wards, traps, lights, weightless crates and weapon inscriptions. A specialty of enchanting for runes: a carver who holds rune_carving rolls it with a Rune Chisel, and one without rolls enchanting. The rune-masters of Hammerdeep Hall teach it over seven patient years, and every dungeon door in the world is a free textbook.\nNot: other enchantments laid without runes (enchanting); forging the blade first (blacksmithing); reading what a rune means in theory (arcane_lore); writing spell scrolls (scribing).\nSimple: carving a stay-lit rune on a Haverly forge, etching a ward on a Hajimari gatepost, lightening a peddler's cart.\nModerate: frost-runing a quiver before the Wyvern Moors, reading an old door in The First Dungeon, ringing a camp with a barrier.\nHard: inscribing a mithril blade with lightning, carving an array around Fort Greywatch, unmaking a Demon Lord's seal.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
+  },
+  "qi_cultivation": {
+    "id": "qi_cultivation",
+    "components": {
+      "Skill": {
+        "name": "qi_cultivation",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to cultivate qi through breath, posture and meditation: hardening the body, lightening the step, striking pressure points and the slow climb toward each breakthrough. Martial Artists learn it from their first master, the Oni monks of the Oni Mountains teach it under waterfalls at dawn, and the hermits on the slopes above Switchback Pass Teahouse teach it for free tea; every one of them has a bottleneck.\nNot: raw mana handling and spell sustain (mana_control); the punch itself (unarmed_combat); casting a spell (spellcasting); holding still for a long time out of patience (survival).\nSimple: recovering after a long Yuhana road, leaping a fence at Windmill Hill, numbing a drunk's arm in a Valcastra tavern.\nModerate: taking an orc's axe on a Golden Bell Body, burning off basilisk venom, pushing a goblin line back with qi.\nHard: breaking a year-old bottleneck, drawing qi from Mount Cinder in a fight, enduring heavenly lightning.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 76
+      }
+    }
+  },
+  "divination": {
+    "id": "divination",
+    "components": {
+      "Skill": {
+        "name": "divination",
+        "attribute": "willpower",
+        "type": "magic",
+        "description": "Used to read the future and the hidden: tea leaves, cards, stars, pendulums, dreams and the threads of fate. Fortune tellers in every market practise a little and charge a Gold a reading; the seers of Lakeshore Convent practise rather more and lock their prophecies away, and the Goddess's own clerks keep the rest, filed, mostly, under the wrong year.\nNot: noticing what is present (perception); knowing magical theory (arcane_lore); reading a status screen (appraisal); luck at the table (gambling); time magic (time_magic).\nSimple: reading a traveller's tea at the Three Bells Crossroads, dowsing for a lost goat near Hajimari Village, forecasting rain for a Goldenfield harvest.\nModerate: drawing cards for a merchant in Port Town Marisol, sensing a death flag before The First Dungeon, foreseeing a bandit's blow.\nHard: reading the stars over Aurelis for the Crown, untangling a traitor's fate-thread, rewording a prophecy about the Hero.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
+  },
+  "tailoring": {
+    "id": "tailoring",
+    "components": {
+      "Skill": {
+        "name": "tailoring",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Used to cut, sew, mend and alter clothes: cloaks, uniforms, ball gowns, festival robes and arachne-silk armour. A specialty of crafting for cloth. Aurelis's dressmakers' street and Duskhollow's silk weavers take apprentices, and any good maid knows half of it. Covers shears, needle and pattern, and how a garment moves in a fight or a ballroom.\nNot: other non-metal crafts (crafting); leather goods (leatherworking); a disguise worn to deceive (disguise); putting magic into cloth (enchanting).\nSimple: darning a torn cloak at the Dappled Stag Inn, letting out a Swordsman's tunic, sewing a hidden pocket for a guild card.\nModerate: a waxed cloak for the Wyvern Moors, a festival robe for Yuhana's fireworks, a household uniform overnight.\nHard: turning a plain dress into a gown that silences the royal ball, weaving mana thread into a mage robe, sewing armour from a friendly arachne's silk.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
+  },
+  "leatherworking": {
+    "id": "leatherworking",
+    "components": {
+      "Skill": {
+        "name": "leatherworking",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Used to cure hides and make leather goods: boots, belts, saddles, jerkins, waterskins, holsters and monster-scale armour. A specialty of crafting for leather. Thousand Tents' saddlers and Haverly's tanneries are where it is learned, by smell first; apprentices spend a month scraping hides before they touch an awl. Covers the fleshing knife, salt and bark tan, the awl, waxed thread and knowing which hide will hold.\nNot: other non-metal crafts (crafting); skinning the beast (monster_harvesting); metal armour (armorsmithing); cloth garments (tailoring).\nSimple: curing a horned rabbit pelt, stitching a belt pouch for the market in Haverly, resoling a Swordsman's boots.\nModerate: making a wolf-hide jerkin that turns a goblin knife, fitting a saddle to a steppe pony at Thousand Tents, sewing waterskins that do not leak in a river.\nHard: stitching basilisk scales into armour, making a coat of wyvern hide, tanning a dragon's hide into a mantle.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 79
+      }
+    }
+  },
+  "jewelcrafting": {
+    "id": "jewelcrafting",
+    "components": {
+      "Skill": {
+        "name": "jewelcrafting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Used to cut gems and make jewellery: rings, lockets, signet seals, brooches, crowns and the settings that hold mana crystals safely against the skin. A specialty of crafting for gems and fine metalwork. The Ironhold Clans' gem halls under Hammerdeep Hall and the Merchant's Guild's jewellers in Aurelis take apprentices, who spend their first year sweeping gold dust off the floor. Covers the loupe, the cutting wheel, the jeweller's saw and knowing a flaw before the stone does.\nNot: reading an item's stats (appraisal); enchanting the jewel (enchanting); forging plain metal (blacksmithing); digging the gem out (mining).\nSimple: spotting coloured glass in a Port Noctara market tray, resizing a ring, polishing a rough garnet.\nModerate: setting a mana crystal in a mage's brooch, engraving a noble's signet seal, cutting a gem that focuses fire.\nHard: restoring the Verdanian crown, faceting a fallen star, cutting a gem from a Calamity's hoard.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
+  },
+  "woodworking": {
+    "id": "woodworking",
+    "components": {
+      "Skill": {
+        "name": "woodworking",
+        "attribute": "strength",
+        "type": "profession",
+        "description": "Used for carpentry and joinery: spoons, furniture, carts, barricades, bow staves, riverboats and treehouses. A specialty of crafting for wood. Lindmere's carpenters teach it in their yards off the high street, and the Heartwood's elven woodwrights teach it only with the tree's consent, which can take a season to obtain. Covers the axe, adze, saw, chisel and plane, seasoning timber, mortise and tenon, and knowing which wood will bend and which will split.\nNot: other non-metal crafts (crafting); metal fittings (blacksmithing); machines and mechanisms (engineering); felling trees with no craft (athletics).\nSimple: carving a spoon by a campfire, whittling a training sword for the Guild, splinting a leg with branches.\nModerate: building a bed for the Dappled Stag Inn, shaping a yew bow stave, barricading a tavern door against goblins.\nHard: framing a riverboat at Reedwater, carving a treant-wood staff with consent, raising a church roof.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
+      }
+    }
+  },
+  "armorsmithing": {
+    "id": "armorsmithing",
+    "components": {
+      "Skill": {
+        "name": "armorsmithing",
+        "attribute": "strength",
+        "type": "profession",
+        "description": "Used to forge armour: chainmail, plate, helms, gauntlets, shields and the fitting that makes them wearable for a full day's march. A specialty of blacksmithing for armour. Gatehold's armourers and the Knight Order of Verdania's smiths train it, and a knight who neglects their smith loses a pauldron mid-duel. Covers the planishing hammer, the riveting stake, the ring mandrel, padding and knowing where a body bends.\nNot: weapons and general metalwork (blacksmithing); enchanting the plate (enchanting); leather armour (leatherworking); fighting with the shield (shield_defense).\nSimple: replacing a broken buckle at Fort Greywatch, popping the dents out of a helm, riveting a shield boss.\nModerate: weaving a chainmail shirt, forging a breastplate fitted to one knight, mending a Living Armor adventurer.\nHard: forging mithril plate at Deepforge Mine, layering dragon scales over plate, forging armour that stops a Demon General.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
+      }
+    }
+  },
+  "brewing": {
+    "id": "brewing",
+    "components": {
+      "Skill": {
+        "name": "brewing",
+        "attribute": "intelligence",
+        "type": "profession",
+        "description": "Used to make drink: barley tea, small beer, ale, mead, cider, rice wine and the stronger things dwarves insist on. Innkeepers, monks and every grandmother in Hajimari Village know some; Yuhana's breweries and the rice-wine houses of Saltrice Village teach the rest, for a season's work in the vats. Covers the kettle, mash tun, cask, yeast and patience, and knowing when a brew has turned from good to vinegar.\nNot: potions and elixirs (alchemy); food (cooking); growing the barley (farming); selling it (trade).\nSimple: brewing barley tea for a homesick Visitor, a batch of small beer for the village, a hangover tonic for the Guild hall.\nModerate: casking honey mead for the Dappled Stag Inn, brewing rice wine from Saltrice grain, a stout good enough for Hammerdeep Hall.\nHard: brewing a whole festival's drink, a spirit-wine under the full moon, a cup the gods would steal.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
+  },
+  "golem_crafting": {
+    "id": "golem_crafting",
+    "components": {
+      "Skill": {
+        "name": "golem_crafting",
+        "attribute": "intelligence",
+        "type": "profession",
+        "description": "Used to build and command golems: knee-high clay helpers, stone guardians, iron butlers and war golems with mana-crystal cores. The Imperial Confederacy's Arcanum Foundry and the Ironhold Clans' rune-masters build them for a price, and Dungeon Masters grow their own. Covers shaping the body, setting the Magic Crystal core, cutting the command rune and phrasing orders so a golem cannot misread them, which is the hard part.\nNot: machines without a core (engineering); enchanting objects without making them move (enchanting); summoning a spirit to animate it (summoning); runes (rune_carving).\nSimple: shaping a clay helper to sweep the Royal Academy workshop, inscribing a command word, tuning a cracked core before it pops.\nModerate: building a stone guardian for a farm gate, an iron butler that serves tea, a golem that hauls ore at Deepforge Mine.\nHard: forging a war golem at the Arcanum Foundry, giving a golem a mind, raising a titan.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 84
+      }
+    }
+  },
+  "fishing": {
+    "id": "fishing",
+    "components": {
+      "Skill": {
+        "name": "fishing",
+        "attribute": "willpower",
+        "type": "profession",
+        "description": "Used to catch fish: rod and line, a cast net from a pier, eel traps in the reeds and long lines off a boat and the patience to sit while nothing happens. Hajimari fishes the river for supper, Reedwater's lizardfolk weave the best traps in the Kingdom, and Kestrel Lake's idle nobles treat an afternoon with a rod as a serious social occasion.\nNot: handling the boat (sailing); going in after the catch (swimming); cooking it (cooking); hunting sea monsters for their parts (monster_harvesting).\nSimple: catching trout in the river by Hajimari Village, tying a hook from a bent pin, baiting an eel trap in the Reedwater shallows.\nModerate: landing a giant catfish from the Kestrel Lake pier, netting enough mackerel off Port Town Marisol to feed a festival, fishing through winter ice at Lindmere.\nHard: hooking a young sea serpent off Serpent Reef, landing the lake lord of Kestrel Lake, pulling a sunken crown from the Drowned Shrine's pool.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
+  },
+  "mining": {
+    "id": "mining",
+    "components": {
+      "Skill": {
+        "name": "mining",
+        "attribute": "strength",
+        "type": "profession",
+        "description": "Used to dig ore, gems and stone: reading a vein, swinging a pick all day, shoring a tunnel, smelling bad air and getting out before the roof comes down. The Ironhold Clans of Hammerdeep Hall and Deepforge Mine are its masters, and the Adventurer's Guild hires miners to cut through dungeon walls.\nNot: smelting and forging the ore (blacksmithing); earth spells (earth_magic); raw hauling and lifting (athletics); a dungeon's traps and layout (dungeoneering).\nSimple: telling iron ore from fool's gold, filling a cart in a day at Deepforge Mine, propping a sagging beam with a spare post.\nModerate: smelling a gas pocket before the lamp finds it, cracking a gem seam without shattering the stones, digging out a trapped dwarf after a cave-in.\nHard: finding a mithril vein under Skyfang Peak, breaching a wall of The First Dungeon into a hidden chamber, delving to a mountain's heart crystal under Mount Cinder.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 86
+      }
+    }
+  },
+  "monster_harvesting": {
+    "id": "monster_harvesting",
+    "components": {
+      "Skill": {
+        "name": "monster_harvesting",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Used to take usable parts from a slain monster: mana cores, pelts, horns, venom, scales, blood and the Guild's proof parts, cut clean and kept fresh enough to sell. Every adventurer learns a little at the Guild's back counter; Hajimari's butcher and the Alchemists' Circle teach it properly, with gloves, jars and salt.\nNot: knowing what the monster is (monster_lore); cooking the meat (cooking); brewing the parts (alchemy); fighting it first (combat skills); tanning the hide (leatherworking).\nSimple: scooping slime jelly into a jar, trimming goblin ears for the Guild's bounty, skinning a horned rabbit without tearing the pelt.\nModerate: pulling a dire wolf's core uncracked, milking a dead giant spider's venom gland, salting a week's haul for the walk back from the Beginner's Forest.\nHard: bottling troll blood before it crawls back, stripping a Wyvern Crag wyvern into a cart of parts, salvaging a dragon's scales without chipping one.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
+  },
+  "cartography": {
+    "id": "cartography",
+    "components": {
+      "Skill": {
+        "name": "cartography",
+        "attribute": "intelligence",
+        "type": "profession",
+        "description": "Used to make maps: pacing and measuring, sighting landmarks, sketching coasts and dungeon floors, and inking it so a stranger can use it. The Adventurer's Guild buys floor maps by the sheet, ship captains pay for honest charts, and the Crown's survey office in Aurelis trains mapmakers with chains, compasses and a rule about smudges.\nNot: finding the way with a map (navigation); copying and lettering text (scribing); a dungeon's traps and layout as a system (dungeoneering).\nSimple: sketching Hajimari Village from one walk around it, copying a guild map without adding mistakes, pacing the road to Three Bells Crossroads.\nModerate: charting the coves and reefs between Port Town Marisol and Cape Lantern Lighthouse, marking the smugglers' paths to Smugglers' Grotto, mapping The First Dungeon by floor.\nHard: surveying a whole region's borders for the Crown, charting the passes of the Demon Continent, drawing a map that updates itself.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
+  },
+  "housekeeping": {
+    "id": "housekeeping",
+    "components": {
+      "Skill": {
+        "name": "housekeeping",
+        "attribute": "agility",
+        "type": "profession",
+        "description": "Used to run a household: cleaning, laundry, bedmaking, tidying, airing, mending small things and arranging any room into a safe, pleasant place to rest. Household Servants and maids learn it below stairs at Vell Manor and in the great houses of Aurelis, and it is the quiet secret power of every slow-life protagonist who ever turned a ruin into a home.\nNot: serving, manners and precedence (etiquette); cooking (cooking); repairing furniture (woodworking); fighting with the broom (improvised_weapons).\nSimple: tidying an inn room in five minutes, getting slime out of a cloak, making a bed that does not sag.\nModerate: turning a damp dungeon cell into a safe place to sleep, doing a whole party's laundry before breakfast, noticing which teacup at a noble's table has been tampered with.\nHard: cleaning a haunted house until the ghosts leave happy, restoring a ruined manor in a week, cleaning a whole castle in one night without being seen.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 89
+      }
+    }
+  },
+  "sailing": {
+    "id": "sailing",
+    "components": {
+      "Skill": {
+        "name": "sailing",
+        "attribute": "agility",
+        "type": "utility",
+        "description": "Used to handle boats and ships: rowing, knots, reefing and trimming sail, holding a helm in a storm, coming alongside a dock and boarding an enemy deck. Port Town Marisol's sailors, Halfway Isle's captains and Merfolk pilots from Mermaid Lagoon teach it, and seasickness is the first exam everyone takes, usually over the rail.\nNot: finding the route by stars and charts (navigation); swimming (swimming); building or repairing the hull (woodworking); fishing from the deck (fishing).\nSimple: rowing a skiff across Kestrel Lake, tying a bowline in the dark, bringing a fishing boat into Port Town Marisol's harbour without hitting the pier.\nModerate: holding a merchant ship's course through a squall, threading the shallows by Black Sand Coves, boarding a pirate sloop with the crew behind you.\nHard: sailing through Serpent Reef in breeding season, crossing the eastern sea to Halfway Isle in record time, keeping a fleet together through a storm.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
+  },
+  "swimming": {
+    "id": "swimming",
+    "components": {
+      "Skill": {
+        "name": "swimming",
+        "attribute": "vitality",
+        "type": "utility",
+        "description": "Used in the water: swimming, treading water, diving, holding breath, reading currents, towing the drowning to shore and fighting without flailing. It is athletics' specialty for water. The Merfolk of Mermaid Lagoon swim before they walk, and the children of Reedwater teach Visitors who cannot, with great patience and a lot of laughing.\nNot: running, climbing and hauling on land (athletics); water spells (water_magic); handling a boat (sailing).\nSimple: swimming the river by Hajimari Village, staying afloat after falling off the Kestrel Lake pier, diving for a dropped key under a dock at Port Town Marisol.\nModerate: crossing a flooded river in spring, towing a drowning sailor through surf to the beach, swimming in chainmail without sinking.\nHard: swimming a storm strait between islands, escaping a whirlpool off Serpent Reef, diving to the Drowned Shrine's lowest chamber and coming back up.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
+  },
+  "scribing": {
+    "id": "scribing",
+    "components": {
+      "Skill": {
+        "name": "scribing",
+        "attribute": "intelligence",
+        "type": "profession",
+        "description": "Used to write as a craft: copying books and letters, drafting contracts and records, taking minutes, checking seals, and penning spell scrolls in the mana inks that hold magic on a page. Church scribes, guild clerks and Royal Academy scroll-writers practise it at slanted desks, and a Visitor with neat handwriting finds work in a day.\nNot: maps and charts (cartography); carving runes into stone or metal (rune_carving); enchanting objects (enchanting); a lie written into a forged document (deception).\nSimple: copying a letter for a villager who cannot write, filling in a guild quest form correctly, writing a fair copy of a shop's ledger.\nModerate: drafting a Merchant's Guild contract with no loopholes, spotting a forged seal on a noble's letter, penning a fire scroll that works first time.\nHard: writing a spellbook that teaches a spell, drafting a treaty the Crown and the Imperial Confederacy both sign, writing a grimoire that thinks.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 92
+      }
+    }
+  },
+  "charm": {
+    "id": "charm",
+    "components": {
+      "Skill": {
+        "name": "charm",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Used to be genuinely likeable: warmth, sincerity, remembering names, a smile that lands and the sparkle every protagonist seems to carry. Bards, Innkeepers, Starlight Idol Troupe idols and kind Villagers have it naturally; nobody teaches it, though Aurelis finishing tutors charge 5 Gold an hour to try. Covers first impressions and friendship.\nNot: arguing a case (persuasion); performing for a crowd (performance); court manners (etiquette); false warmth (deception); the Charm cheat's gaze (its own ability).\nSimple: getting an Aurelis gate guard to smile back, remembering the Hajimari innkeeper's favourite pie, earning a free apple at Haverly market.\nModerate: turning a rival adventurer's sneer into a shared drink, sparkling at a Yuhana festival until strangers offer help, a fan club in Reedwater.\nHard: softening a Demon General mid-battle with one kind act, ending a clan feud at Thousand Tents, befriending the Demon Lord.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 93
+      }
+    }
+  },
+  "gossip": {
+    "id": "gossip",
+    "components": {
+      "Skill": {
+        "name": "gossip",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Used to collect and spread rumours: who owes whom, who likes whom, who saw what at the well. Maids, washerwomen, stable hands, innkeepers and grandmothers are its masters, the currency is cake and attention, and Three Bells Crossroads is where the whole Kingdom's news changes horses.\nNot: honest investigation with evidence (investigation); persuading someone (persuasion); noticing things yourself (perception); spreading lies on purpose (deception).\nSimple: learning the three things Hajimari Village is talking about, hearing who the Haverly miller owes money to, overhearing a table at the Aurelis guild bar.\nModerate: planting a rumour that crosses Reedwater in a day, learning a noble house's troubles from its laundry maids, drowning a scandal with a juicier one.\nHard: hearing every important rumour in the capital within a day, turning a grandmothers' tea circle into a spy network, knowing which half of a rumour is true.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
+  },
+  "teaching": {
+    "id": "teaching",
+    "components": {
+      "Skill": {
+        "name": "teaching",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Used to teach any skill to someone else: explaining, drilling, correcting and encouraging until they get it. Royal Academy of Magic lecturers, village schoolteachers, Martial Artist masters on Ironhold slopes and Visitors who were teachers on Earth use it, with slates, chalk and endless tea. Good teachers are rarer than dragons, and the Academy pays them like it.\nNot: commanding people (leadership); performing for an audience (performance); the skill being taught (its own skill); persuading someone to try (persuasion).\nSimple: explaining a sword stance to a new F-rank, setting up archery drills at Hajimari Village, spotting why an apprentice's potion keeps curdling.\nModerate: opening a reading school in Saltrice Village, seeing a farm girl's hidden mana talent, running a training week for a Guild party.\nHard: lecturing a full Academy hall so even the sleeper learns, teaching a goblin raider a new path, training a future Hero.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  },
+  "disguise": {
+    "id": "disguise",
+    "components": {
+      "Skill": {
+        "name": "disguise",
+        "attribute": "charisma",
+        "type": "social",
+        "description": "Used to change how you look: clothes, makeup, wigs, posture, accent and fake ears, tails or horns. Spies, Assassins, actors and runaway princesses use it, the Thieves' Guild sells kits for 15 Gold in Aurelis's back alleys, and every good disguise starts with how you walk. Covers looking like someone else, or like nobody at all, until someone looks closely.\nNot: the lie told while disguised (deception); moving unseen (stealth); an illusion of a face (illusion_magic); sewing the costume (tailoring).\nSimple: passing a gate guard in a hood and a stoop, looking like a Haverly farmhand with soot and rags, wearing a wig past a bounty poster.\nModerate: walking a Vell Manor corridor in borrowed livery, passing as a foxkin in Thousand Tents with fake ears, a whole new look in one turn of a corner.\nHard: fooling a noble's own guards as that noble, entering the Demon Lord's Castle as a Demon General, a disguise that deceives an Appraisal Eye.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

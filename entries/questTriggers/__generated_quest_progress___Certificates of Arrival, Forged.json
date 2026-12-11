@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Certificates of Arrival, Forged": {
+    "id": "__generated_quest_progress__/Certificates of Arrival, Forged",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Certificates of Arrival, Forged",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The forged Certificates of Arrival have been found and withdrawn or exposed, the Goddess's messenger has been answered, the Beginner Office's books are clear of them, and the clerk has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Certificates of Arrival, Forged"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
+      }
+    }
+  }
+}

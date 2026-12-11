@@ -1,0 +1,30 @@
+{
+  "Traveler's Cloak": {
+    "id": "Traveler's Cloak",
+    "components": {
+      "ItemDefinition": {
+        "name": "Traveler's Cloak",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A hooded cloak of oiled grey wool that keeps off rain, hides a face and a Guild tag, and marks the wearer as someone passing through. Every Visitor buys one in the first week. It is no armour and it snags on brambles. About 12 Gold. [ Market tailor | Common | Any wearer, wing slit on request ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

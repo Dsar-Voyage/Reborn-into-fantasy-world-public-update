@@ -1,0 +1,30 @@
+{
+  "cue_lost_and_found_keeper": {
+    "id": "cue_lost_and_found_keeper",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_lost_and_found_keeper",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lost and Found Keeper"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]ost\\b|[Ff]ound\\b|[Ss]earch|[Ff]ind|[Mm]issing|[Ss]helf|[Ss]ort|[Oo]rgani[sz]|[Cc]lutter"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ll]ost\\b|[Ff]ound\\b|[Ss]earch|[Ff]ind|[Mm]issing|[Ss]helf|[Ss]ort|[Oo]rgani[sz]|[Cc]lutter)/.test(_A)){skip=true;}else{var K='cue_lost_and_found_keeper',T='Lost and Found Keeper',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Lost and Found Keeper: when something is lost, searched for or piled in clutter, the character's eye sorts it in seconds: what is valuable, what is cursed, what belongs to whom and why they will not come back for it. Extra result: they find the missing thing (or prove it was never there) in half the time, and notice one odd object in the pile worth asking about. Owners are grateful out of all proportion; the box that hums seems to approve of them.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 386
+      }
+    }
+  }
+}

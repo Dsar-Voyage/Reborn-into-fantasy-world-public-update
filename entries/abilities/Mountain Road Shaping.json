@@ -1,0 +1,24 @@
+{
+  "Mountain Road Shaping": {
+    "id": "Mountain Road Shaping",
+    "components": {
+      "Ability": {
+        "name": "Mountain Road Shaping",
+        "description": "Over a day of slow, careful work, reshape a hillside into a road, a stair, a culvert or a small dam, stone packed and drained. Villages beg for it and trade roads move to follow you. The Ironhold Clans will arrive within a week to inspect it, criticise the drainage and then grudgingly offer a guest seat in Hammerdeep Hall. Once a week, costs all your mana each day of work, and deals no earth damage. It cannot cut through enchanted stone, and a badly placed dam floods someone.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 533
+      }
+    }
+  }
+}

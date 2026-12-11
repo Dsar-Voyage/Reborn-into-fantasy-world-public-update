@@ -1,0 +1,60 @@
+{
+  "Briarknot Labyrinth": {
+    "id": "Briarknot Labyrinth",
+    "components": {
+      "Location": {
+        "name": "Briarknot Labyrinth",
+        "basicInfo": "The Briarknot Labyrinth is an E-rank dungeon, a Beginner dungeon on the Guild's register though it has no floors, in the north of the Fairy Hollows: a hedge maze of living bramble half a day's walk across, grown up out of a beech clearing over the last forty years by a briar treant around a dungeon core it found as a sapling and refuses to give back. Honeyhum Meadows are a day and a half's walk south, Fairy Ring Glade a little more than a day west, Mossback Grove under half a day west, and the Shrine of the Cold Veil three days south down the ranger trail into the Yuhana Foothills, the only track between the Hollows and Yuhana. From a ridge the maze looks like a vast green thumbprint of hedges, shoulder high at the edge and twice a man's height at the centre, starred with wild roses.\n\nIts corridors rearrange each night, the brambles creaking and sliding like a hundred people pulling on gloves, so no map lasts until morning. The fairies sell maps anyway at the Rose Gate, a song each, always wrong; the fairies say they are always right for yesterday. The Guild posts work here from Lindmere and Yuhana and the Court of the Deep Wood allows entry on three conditions, painted on a board at the gate: no fire, no blades on the living hedge, and nothing taken from the heart but honey. Entry is by Guild Card, E rank and above, parties capped at six, and the Guild post is a ranger with a ledger who visits twice a month.\n\nMonsters are E rank. Snap-vines lie coiled under the hedges in the Thorn Corridors, thorn saplings shuffle along the walls at dusk, mandrakes grow in rows in the dead ends and scream in harmony at intruders, and giant bees (E) hold the central hall and its combs. The boss is the briar treant itself, coiled round the core in the Heart of Thorns, a young treant small for its kind and graded high E, with D-rank caution notes for its lashing vines. The treasure is in the Honeycomb Vault: Royal Honey at 20 Gold a jar, giant bee stingers at 3, Mandrake Root at 30 from the dead ends, E-rank cores at 8, and the lost charms and keepsakes of travellers the maze has turned around. The maze resets every night, its monsters within days and its honey within a week. People met here are the fairy map-sellers, E-rank parties with earmuffs and long sleeves, herb gatherers, an elven ranger, and lost travellers who came in for a short cut. The running gag is the maps: every party buys one, knows it is wrong and follows it anyway, because it is the only map they have. Play here is mapping, mandrake harvests, honey raids, rescuing the lost, and the maze's sudden appetite for the south.",
+        "hiddenInfo": "Happening now: the brambles have started growing toward the Yuhana trail. For three nights running the outer hedge has advanced a dozen paces south, swallowing a stand of birches and a ranger's waymark, and at this rate it will cross the trail within the month and close the only track between the Hollows and Yuhana. The Guild in Yuhana has posted a 300 Gold contract to cut and burn a firebreak; the Court of the Deep Wood has forbidden it and sent two elven envoys to talk to the treant, who have not come out in four days. The fairies at the Rose Gate are selling maps at double price and seem very pleased about something.\n\nStructurally, the treant is not hoarding the core. It found it as a seed core, a newborn dungeon core no bigger than an acorn, and has raised it like a child for forty years, growing the maze around it as a cradle. The core has grown and now wants to root properly, and it is pulling the maze south toward the warm volcanic ground of the foothills, where it would become a true dungeon of many floors. The treant is moving it there, one night at a time, because it does not know what else to do. The fairies' maps are wrong on purpose: the treant asked them, long ago, to keep anyone from reaching the core, and pays them in honey.\n\nIn play: reach the Heart of Thorns and find the elven envoys; offer the treant a better place for its core than the middle of the Yuhana trail; decide whether a newborn dungeon is something to plant, move or break.",
+        "x": -7,
+        "y": 16,
+        "radius": 5,
+        "region": "Fairy Hollows",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Court of the Deep Wood",
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 19
+        },
+        "visualTags": [
+          "living bramble hedge maze",
+          "rose and thorn entrance arch",
+          "mandrakes screaming in rows",
+          "giant bees on golden combs",
+          "coiled briar treant around a glowing core"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/03c34152-af6e-4f61-8493-62780c06a864.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Rose Gate": true,
+          "Thorn Corridors": true,
+          "Mandrake Choir": true,
+          "Giant Bee Hall": true,
+          "Heart of Thorns": true,
+          "Honeycomb Vault": true
+        }
+      },
+      "Order": {
+        "order": 109
+      }
+    }
+  }
+}

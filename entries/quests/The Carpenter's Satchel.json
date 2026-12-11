@@ -1,0 +1,33 @@
+{
+  "The Carpenter's Satchel": {
+    "id": "The Carpenter's Satchel",
+    "components": {
+      "Quest": {
+        "name": "The Carpenter's Satchel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Visitors' Lodge clerk at the Keeper's Lodge, countersigned by the Church keeper",
+        "mainObjective": "Get the returned carpenter, his satchel and his message safely to one table with the keeper and the clerk",
+        "questLocation": "Shrine of the Way Back",
+        "questStatement": "E-rank request, written by the Lodge clerk and countersigned, after an argument, by the Church keeper: a Visitor carpenter who stepped into the Chalk Gate twelve years ago has walked back out of it with a satchel of letters and a message he will give only to both of them at once. The Church wants him in Aurelis and a Syndicate buyer wants the satchel.",
+        "questDesignBrief": "Protection and diplomacy in a very small place. The carpenter is calm and immovable; the keeper and the clerk each want the message first and will not sit until the other does. Persuasion, a neutral table such as the Waiting Bench, or a shared crisis gets them seated. The Syndicate buyer has offered 2,000 Gold for the satchel and will try theft, bribery or a forged Church summons; perception and a night watch stop him. Fighting either side in the hollow is fighting the Church or the Lodge.\nComplication: the bench Visitors have heard one sentence, 'They do arrive', and if the satchel holds letters for people living in this world, every homesick Visitor on the downs will be at the gate by nightfall.\nPays: the Lodge pays 35 Gold and the Church a 5 Gold blessing each, which the clerk calls a discount and the keeper calls generous.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The returned carpenter has delivered his message to the Church keeper and the Lodge clerk together at one table, the satchel is safe from the Syndicate buyer, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "carpenter",
+        "status": "hidden",
+        "objectives": {
+          "carpenter": true,
+          "guard": true,
+          "bOtusYpd": true,
+          "_o5ufFId": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_hellhound_sake_cup": {
+    "id": "q06_hellhound_sake_cup",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_hellhound_sake_cup",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hellhound Ravine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hunters' Blind"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Great Hunt for Sake Cup",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Hunters' Blind, booking a day, drinking with the hunters or asking about the hounds?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Great Hunt for Sake Cup"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the loud stone hut on the rim, the house elder with the booking book slams it shut on a finger, roars, and tells the party about the great hunt in three days, the stolen mules, the insult to the casks and the Guild's 700 Gold. Below the window a row of hellhounds sits politely, wagging. The elder asks the party to join, and whether they wrestle. The party may refuse; a drink will be poured regardless."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 247
+      }
+    }
+  }
+}

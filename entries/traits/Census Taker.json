@@ -1,0 +1,43 @@
+{
+  "Census Taker": {
+    "id": "Census Taker",
+    "components": {
+      "Trait": {
+        "name": "Census Taker",
+        "description": "🏘️ You walk village to village counting heads, houses and goats for the Crown, and you know every family in the region by name. You gain +10 cartography and +5 gossip, learn Village Sketch Map, and start with a Census Satchel. You map farms, hamlets and roads nobody else records, and locals assume you are a spy, which is unfair and occasionally accurate.",
+        "traitNarrativeEffects": "The census taker walks about 30 km a day with a satchel of blank rolls and a Crown badge, and in every hamlet somebody hides a cousin, somebody adds a goat that does not exist, and the census taker writes it all down with a straight face. Treat that as a map of people: the census taker can find anyone in the region, knows roads no map shows and guesses what a village hides by what it will not count. The Verdanian Crown values them, tax collectors follow their numbers so villagers resent them, and the Thieves' Guild would pay well for their rolls. Children follow them. In a fight they are a walker who knows where the nearest ditch is. Limits: the long roads, the suspicion and knowing their numbers decide who pays and who is conscripted. It grows from counting a region to understanding it. Portrait: a waxed satchel of census rolls with a Crown badge on the strap, a pencil box at the belt, dusty walking boots and a wide-brimmed hat.",
+        "skills": [
+          {
+            "skill": "cartography",
+            "modifier": 10
+          },
+          {
+            "skill": "gossip",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Village Sketch Map"
+        ],
+        "startingItems": [
+          {
+            "item": "Census Satchel",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 469
+      }
+    }
+  }
+}

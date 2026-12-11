@@ -1,0 +1,43 @@
+{
+  "Town Herald": {
+    "id": "Town Herald",
+    "components": {
+      "Trait": {
+        "name": "Town Herald",
+        "description": "🔔 You ring the bell and shout the news in the square: new laws, Guild quests, royal births and missing cats. You gain +10 persuasion and +5 performance, learn Receptionist Rule-Bend, and start with a Herald's Handbell and a scroll case for proclamations. Nobody can talk over you. The cost is that you read what you are given: when the proclamation is unjust, the crowd sees your face, not the lord's.",
+        "traitNarrativeEffects": "Townsfolk read the subject as the voice of public life: the bridge toll has gone up, the Guild needs goblin hunters, the baker's cat is still missing. A town pays its herald about 1 Gold a day. Officials, Guild clerks and the Verdanian Crown's tax collectors all hand them notices, so they see news first and know which offices are quietly at war. Their voice carries over a brawl, and a crowd stops at the bell: real power in a riot, a fire or a monster alarm. They are good at talking to clerks, hence their first trick, bending a receptionist's rules. Scenes play in a crowd that dislikes the news, or when someone pays the herald to read a false announcement. The Broadsheet is their rival for telling the town first. In a fight they have a heavy brass bell and a voice that can stun a goblin at close range, little else; a sore throat, a censoring lord and a crowd that turns on the messenger are the honest counters. Growth: a herald everyone believes can stop a panic with a sentence. Portrait: a bright tabard or sash in the town's colours over a long coat, a feathered hat, a large brass handbell on a wooden grip and a scroll case at the hip.",
+        "skills": [
+          {
+            "skill": "persuasion",
+            "modifier": 10
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Receptionist Rule-Bend"
+        ],
+        "startingItems": [
+          {
+            "item": "Herald's Handbell",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 500
+      }
+    }
+  }
+}

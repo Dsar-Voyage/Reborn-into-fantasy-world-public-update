@@ -1,0 +1,24 @@
+{
+  "Invisible Doorway": {
+    "id": "Invisible Doorway",
+    "components": {
+      "Ability": {
+        "name": "Invisible Doorway",
+        "description": "Hide a door, a chest or a whole cart behind an illusion of empty wall or plain road: anyone looking sees nothing there and walks on. Lasts a day and costs mana when cast. Touch breaks it for whoever touches. Dogs, horses and most beasts are not fooled at all and will sniff, bark or sit pointedly at the hidden thing. Smugglers in Smugglers' Grotto pay well for it, which is exactly why the Thieves' Guild would like to know your name.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 661
+      }
+    }
+  }
+}

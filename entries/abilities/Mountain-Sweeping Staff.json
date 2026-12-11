@@ -1,0 +1,24 @@
+{
+  "Mountain-Sweeping Staff": {
+    "id": "Mountain-Sweeping Staff",
+    "components": {
+      "Ability": {
+        "name": "Mountain-Sweeping Staff",
+        "description": "Drop low and sweep the staff in a full circle with the whole body, and the air goes with it: a dozen foes around you are knocked off their feet, taking bludgeoning and wind damage in a wide arc. Goblin warbands talk about this one around their fires. Costs most of your stamina, once a day. Anything as large as an ogre stays standing, allies inside the arc fall too, and you are left kneeling and open until your next turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 329
+      }
+    }
+  }
+}

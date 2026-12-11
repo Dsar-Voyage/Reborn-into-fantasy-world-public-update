@@ -1,0 +1,24 @@
+{
+  "Ventriloquist's Voice": {
+    "id": "Ventriloquist's Voice",
+    "components": {
+      "Ability": {
+        "name": "Ventriloquist's Voice",
+        "description": "Throw your voice to any spot you can see: a statue, a barrel, a suspicious bush, the dog. One sentence per cast, in any voice you can manage, and it seems to come from that spot alone. Costs a little mana. Goblins and kobolds fall for it every single time; a sharp guard may notice the voice came from a cabbage. It cannot copy a specific person's voice well enough to fool their own mother, and silence fields drown it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 650
+      }
+    }
+  }
+}

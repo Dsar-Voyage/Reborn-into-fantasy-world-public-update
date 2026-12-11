@@ -1,0 +1,24 @@
+{
+  "Strap and Buckle Fix": {
+    "id": "Strap and Buckle Fix",
+    "components": {
+      "Ability": {
+        "name": "Strap and Buckle Fix",
+        "description": "Replace broken straps, buckles and rivets on any armour in half an hour: punch out the old rivet, cut a new strap from your roll, set a fresh buckle and check every other strap while you are there. A knight's pauldron stays on in the next duel and the armour gives its full protection again. Costs half an hour and a Gold of leather and brass. It fixes fastenings only; dented, holed or split plates need more. Knights who skip this step lose pieces of armour mid-fight, and the crowd always notices.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "armorsmithing",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1004
+      }
+    }
+  }
+}

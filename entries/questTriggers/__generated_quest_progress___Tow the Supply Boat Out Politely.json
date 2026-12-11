@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tow the Supply Boat Out Politely": {
+    "id": "__generated_quest_progress__/Tow the Supply Boat Out Politely",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tow the Supply Boat Out Politely",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Guild supply boat has left the Slow Whirl and reached Lit Buoy Nineteen with its oil, and the shape below has gone back down without wrecking it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tow the Supply Boat Out Politely"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 244
+      }
+    }
+  }
+}

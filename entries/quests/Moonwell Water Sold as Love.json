@@ -1,0 +1,33 @@
+{
+  "Moonwell Water Sold as Love": {
+    "id": "Moonwell Water Sold as Love",
+    "components": {
+      "Quest": {
+        "name": "Moonwell Water Sold as Love",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the well-keeper of Moonwell Shrine",
+        "mainObjective": "Find the seller of false Moonwell love potions before the full moon and untangle the two heirs who drank it",
+        "questLocation": "Moonwell Shrine",
+        "questStatement": "E-rank request through the Ranger Lodge: someone in Lindmere sells stoppered bottles of Moonwell water as a love potion at 40 Gold, and two noble heirs who drank it now believe they are engaged to each other. The well-keeper wants the seller found before the next full moon.",
+        "questDesignBrief": "An investigation with a romance that is not one. The water is only water, as the well-keeper warns everyone who buys it at 3 Gold; the heirs, both grown, believe what they paid 40 Gold to believe. Approaches: buy a bottle in Lindmere and follow the seller back; ask the acolytes who has been filling bottles at the basin; let the heirs look into the Moonwell together on the full moon, where it may show them a cat; or have them swear an oath with a hand in the water, which no false engagement survives. Fighting at the shrine is unthinkable and the rangers will say so.\nComplication: the heirs' houses have started negotiating a dowry in earnest, and the seller is about to sell a second pair of bottles to a much more dangerous buyer.\nPays: the well-keeper pays in a favour from the Court of the Deep Wood, and the heirs' two houses, once untangled, pay 30 Gold between them, mostly out of relief.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The seller of false Moonwell potions has been found and stopped, and the two heirs know the water was only water and have settled the engagement by their own choice. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "seller",
+        "status": "hidden",
+        "objectives": {
+          "seller": true,
+          "heirs": true,
+          "moon": true,
+          "xWdmVRFF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 173
+      }
+    }
+  }
+}

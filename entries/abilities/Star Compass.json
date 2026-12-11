@@ -1,0 +1,24 @@
+{
+  "Star Compass": {
+    "id": "Star Compass",
+    "components": {
+      "Ability": {
+        "name": "Star Compass",
+        "description": "On any clear night, on land or at sea, read the stars, find the Lantern Star and its six sisters, and steer by them alone with no map, road or compass. Grants the bonus to night navigation for the party or ship. Costs a clear sky and a few minutes of sky-gazing. Cloudy nights leave you guessing, and the Demon Continent's ash clouds hide the sky for days. A Visitor trying Earth's stars here will discover they are not the same ones.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1142
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Storm Strait Crossing": {
+    "id": "Storm Strait Crossing",
+    "components": {
+      "Ability": {
+        "name": "Storm Strait Crossing",
+        "description": "Wade into a wind-whipped strait between islands and swim it without a boat, through cold, current and waves taller than a house. Grants the bonus to the crossing. Costs nearly all your stamina and a week of recovery afterwards, coughing and sleeping by a fire. Once a voyage. Sailors who see it tell the tale for years. A sea monster in the strait turns it from heroic into foolish, and lightning hitting the water hurts everyone in it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1120
+      }
+    }
+  }
+}

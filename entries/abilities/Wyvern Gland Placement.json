@@ -1,0 +1,24 @@
+{
+  "Wyvern Gland Placement": {
+    "id": "Wyvern Gland Placement",
+    "components": {
+      "Ability": {
+        "name": "Wyvern Gland Placement",
+        "description": "Know where a wyvern's venom gland sits, just behind the jaw hinge on the left side, and how to take it out intact, worth about a hundred Gold to the Alchemists' Circle. A clumsy cut bursts it and the gland is worthless and the cutter is poisoned. Costs half an hour, thick gloves and a steady hand on a wyvern that must already be dead. It does not tell you how to make the wyvern dead. Wyvern Crag hunters will pay to watch you work, and then try to copy you badly.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 817
+      }
+    }
+  }
+}

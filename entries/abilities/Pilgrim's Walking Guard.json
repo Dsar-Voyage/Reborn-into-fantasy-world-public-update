@@ -1,0 +1,24 @@
+{
+  "Pilgrim's Walking Guard": {
+    "id": "Pilgrim's Walking Guard",
+    "components": {
+      "Ability": {
+        "name": "Pilgrim's Walking Guard",
+        "description": "Walk with the staff carried the way pilgrims on the Yuhana road carry it, loose, low and ready, so an ambush never catches you flat-footed: you always act in the first turn of a surprise attack, and the first parry snaps back as a counter-rap for bludgeoning damage. Lasts a full day of travel and costs only attention, so you sleep heavily that night. To bandits it looks like an innocent stick. It covers only you, and a trap or a pit is not an ambush it can parry.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 324
+      }
+    }
+  }
+}

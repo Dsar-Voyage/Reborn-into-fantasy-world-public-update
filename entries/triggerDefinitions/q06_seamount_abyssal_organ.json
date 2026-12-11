@@ -1,0 +1,49 @@
+{
+  "q06_seamount_abyssal_organ": {
+    "id": "q06_seamount_abyssal_organ",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_seamount_abyssal_organ",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Seamount Bell"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Divers' Pocket"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hymns for the Abyssal Organ",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Divers' Pocket, reading the message slate or asking about the floors below?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hymns for the Abyssal Organ"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the message slate in the Divers' Pocket carries a new note in the Guild clerk's hand, swum down by the porter: a B-rank request for the kraken at the Abyssal Organ, 800 Gold for a confirmed kill or a mapped run to the Reliquary. Under it someone has written out the last party's song, and under that, in the dive-master's hand, the correct note. Mention it in passing; the party may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 236
+      }
+    }
+  }
+}

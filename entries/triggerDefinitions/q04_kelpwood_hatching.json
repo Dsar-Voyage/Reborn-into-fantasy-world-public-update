@@ -1,0 +1,49 @@
+{
+  "q04_kelpwood_hatching": {
+    "id": "q04_kelpwood_hatching",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_kelpwood_hatching",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Kelpwood"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Kelp-Cutters' Raft"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hatching Night on the Cutters' Raft",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the kelp-cutters' raft camp, trading, resting or asking the cutters about the spawn, rather than just sailing past the Kelpwood?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hatching Night on the Cutters' Raft"
+          },
+          {
+            "type": "story",
+            "instruction": "THE KELPWOOD (once): the kelp-cutters' headwoman, red dye to the elbows, meets the party at the edge of the raft and points at the outer pools, where egg bunches hang like grapes in places they have never hung before. The next calm night they hatch. The Guild in Marisol will pay 120 Gold, and the cutters will pay in dye, for someone to hold the raft. A child in the lookout tower rings once, testing. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 184
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Boomerang Return Toss": {
+    "id": "Boomerang Return Toss",
+    "components": {
+      "Ability": {
+        "name": "Boomerang Return Toss",
+        "description": "Throw a curved blade, hatchet or chakram so it carves a loop through the air and comes back to your hand: slashing or piercing damage on the way out, and again to a second foe on the way back. Costs stamina. It fails under low ceilings and in narrow dungeon corridors, a foe who catches it keeps it, and anything heavier than a hand axe does not loop, it simply leaves. Wind magic in the area sends it somewhere unfortunate.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 243
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bind and Bend": {
+    "id": "Bind and Bend",
+    "components": {
+      "Ability": {
+        "name": "Bind and Bend",
+        "description": "Wrap a foe in coils from the ankles to the shoulders and hold them tight for two turns while the party gets to work. Costs stamina every turn the foe struggles, and they will struggle. The strongest, trolls, ogres and anything of a higher rank than you, snap the chain or the rope outright. Slimes ooze out of it, spirits pass through it, and a foe with a free blade can cut the binding unless you have chain rather than rope.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 303
+      }
+    }
+  }
+}

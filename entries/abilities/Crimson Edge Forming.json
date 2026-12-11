@@ -1,0 +1,24 @@
+{
+  "Crimson Edge Forming": {
+    "id": "Crimson Edge Forming",
+    "components": {
+      "Ability": {
+        "name": "Crimson Edge Forming",
+        "description": "Open a cut along your forearm and pull the blood out into a blade, a spear or a hooked chain that hardens to the strength of steel: it strikes for slashing and blood damage and reforms if broken. Costs a little health every turn you keep it solid, and it melts back into you when you let go. Fire makes it brittle, a holy blessing dissolves it, and if you are knocked out it splashes across the floor and you lose the health it held.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 637
+      }
+    }
+  }
+}

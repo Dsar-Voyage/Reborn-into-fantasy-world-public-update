@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_teal_wing": {
+    "id": "gparty_tryout_offer_teal_wing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_teal_wing",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]eal [Ww]ing"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: The Teal Wing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "The Teal Wing"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: The Teal Wing"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining the Teal Wing (address of record: Yuhana Hot Spring Town). Corvan Teal rises from the best cushion: meet him in a contest before witnesses, take the result gracefully, then hunt one winged thing beside the Teal Wing. Rosamund Halley adds, smiling, that nobody may be shouting at the end. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 567
+      }
+    }
+  }
+}

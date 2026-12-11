@@ -1,0 +1,49 @@
+{
+  "q03_briarknot_mandrakes": {
+    "id": "q03_briarknot_mandrakes",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_briarknot_mandrakes",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Briarknot Labyrinth"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rose Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Earmuffs for the Mandrake Choir",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Rose Gate of the Briarknot Labyrinth preparing to go in, talking with herb gatherers or other parties, or asking for gathering work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Earmuffs for the Mandrake Choir"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on a toadstool by the Rose Gate a herb gatherer from Lindmere is unwinding a bandage from her ears and shouting, because she cannot hear herself. The Mandrake Choir has a new harmony, she explains at volume, and it goes straight through wool. She needs six whole roots for the Lindmere apothecary and pays 45 Gold. She offers the party her spare earmuffs and warns that they do not work. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 136
+      }
+    }
+  }
+}

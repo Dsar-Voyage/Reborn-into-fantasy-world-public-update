@@ -1,0 +1,24 @@
+{
+  "Curse Symptom Diagnosis": {
+    "id": "Curse Symptom Diagnosis",
+    "components": {
+      "Ability": {
+        "name": "Curse Symptom Diagnosis",
+        "description": "Look at a cursed patient's symptoms, black veins, a smell of iron, a voice that only rhymes, and name the curse, who could have laid it and who could lift it, along with their likely fee. Turns a desperate search into a single errand. Costs an hour with the patient. Demon Continent curses keep their secrets better and may only give you a rough family name. Knowing the cure does not perform it, and the person who laid the curse is often the only one who can.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "arcane_lore",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 805
+      }
+    }
+  }
+}

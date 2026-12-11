@@ -1,0 +1,24 @@
+{
+  "Just a Villager Act": {
+    "id": "Just a Villager Act",
+    "components": {
+      "Ability": {
+        "name": "Just a Villager Act",
+        "description": "The protagonist's favourite lie: convince everyone that you are an ordinary villager with no power at all, just a little lucky, while the slime you flicked away was clearly an accident. Grants the bonus to deception about your power across a town. Costs patience, and you must pretend to struggle with the mop. It lasts until you save someone in public, and then the whole town remembers every accident and starts calling you Master; an Appraisal Eye ends it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "deception",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1226
+      }
+    }
+  }
+}

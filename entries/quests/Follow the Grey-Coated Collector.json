@@ -1,0 +1,33 @@
+{
+  "Follow the Grey-Coated Collector": {
+    "id": "Follow the Grey-Coated Collector",
+    "components": {
+      "Quest": {
+        "name": "Follow the Grey-Coated Collector",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Gudrun Tollmark of the Gatehold Toll Hall, through the bridge-dwarf of Tollbridge Fourteen",
+        "mainObjective": "Follow the false tolls to whoever is buying the western slope, and expose the deputy who sealed the page",
+        "questLocation": "Gatehold",
+        "questStatement": "D-rank follow-up: with the fourth page void, the pleasant collector in the grey coat still holds a week of westbound tolls for 'Western Slope Holdings and Allied Concerns'. Someone in the Toll Hall at Gatehold sealed the page, and the toll-master wants the deputy's name with proof.",
+        "questDesignBrief": "A tail and an audit in a town where everything is receipted. The collector can be followed from the bridge to Gatehold, the Toll Hall's own seal registers can be read with Gudrun Tollmark's leave, a bait toll can be laid, and the smugglers who carry the front company's ore can be made to talk. Brawling in Gatehold is a toll category, and six crossbows answer the bell under the counter.\nComplication: the front company is the Confederacy's, buying mining rights a gallery at a time; exposing it in Gatehold forces the Ironhold Clans to choose a side, and the deputy took the money to clear a gambling debt.\nPays: Gudrun Tollmark pays 100 Gold from the Toll Hall fines account, receipted in two copies, for the name with proof, and the week's false tolls go back to the carters.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The collector has been followed to whoever employs him, the deputy who sealed the false page has been exposed to Gudrun Tollmark with proof, and she has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tail",
+        "status": "hidden",
+        "objectives": {
+          "tail": true,
+          "company": true,
+          "deputy": true,
+          "s2t8rYG7": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
+  }
+}

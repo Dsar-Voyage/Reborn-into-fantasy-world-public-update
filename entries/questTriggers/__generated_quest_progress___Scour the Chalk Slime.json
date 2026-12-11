@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Scour the Chalk Slime": {
+    "id": "__generated_quest_progress__/Scour the Chalk Slime",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Scour the Chalk Slime",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The chalk slime figure on Chalk Giant Hill has been scoured clean with both eyes open, the barrow dead have returned to their mounds, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Scour the Chalk Slime"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 132
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "Ricecask Isle": {
+    "id": "Ricecask Isle",
+    "components": {
+      "Location": {
+        "name": "Ricecask Isle",
+        "basicInfo": "Ricecask Isle is a rocky islet of black stone and salt grass in the east of the Northern Strait, about three hundred paces long, where the oni sake barges stop to rest on the crossing between the Oni Mountains and the beastkin shore. Its whole extent is a rough stone dock, a warming hut and a flat rock for tasting. It lies most of a day's sail west-north-west of the oni fortress-village of Thunderdrum Terraces, a short morning's sail south-east of the Serpent Narrows and about half a day from where the Frozen Galleon drifts in the north; beastkin skin boats come out from Drakeford, a day west-north-west, at 8 Gold a seat, to buy barrels at the dock.\n\nThe Red Iron Houses own the isle, as they own the sake trade, and the barge crews run it by a contract signed, like every oni contract, by wrestling, and carved on a slab by the warming hut door. Its key clause is the tasting: every barrel landed on the isle must be tested by the crew, at the rate of one cup per barrel per crew member, before it continues to the beastkin shore, so that no bad sake reaches a customer and the Houses' name. An oni barge crew is twelve, a barge carries forty barrels, and an oni cup is the size of a bowl. Every barge arrives at Drakeford a little lighter than it left the terraces, and its crew a great deal happier.\n\nThe isle is famous on both shores for the tasting and for the sake itself: clear, dry, brewed on the terraces and carried cold across the strait, at 1 Gold a cup at Drakeford and 40 a barrel. On the isle a visitor is offered a cup free and then a wrestling bout, which it is rude to refuse and expensive to win, since the winner pays for the next round. Shelter in the warming hut is free, though on its oni-sized benches a sleeping human looks like a child in a giant's chair, and fish caught off the dock are grilled on the hut's fire for whoever is hungry.\n\nYou meet oni barge crews in thick quilted coats, coopers checking hoops, beastkin traders from the skin boats with sacks of fur and salt to trade, the occasional Guild party hired as guards against kraken spawn, and the gulls. Young sea serpents of E rank and kraken spawn of D work the water around the isle in spring, following the whales through the narrows, and the crews keep harpoons on every barge. In winter the dock ices over and the barges stop for a week at a time, waiting for the floes to clear, and the tasting continues.\n\nThis season the Houses' factors at the terraces and Drakeford compared ledgers and found the barges arriving lighter than even the tasting explains, about two barrels in forty, and each House's crew blames another's.",
+        "hiddenInfo": "Happening now: two barge crews from rival Houses, waiting out a fog on the isle, accuse each other of stealing barrels and have agreed to settle it by a bout on the Tasting Rock at dusk, winner's word to stand. Both are wrong, and the loser's House will demand a rematch at the terraces that could run for a generation.\n\nStructural: under the isle lies a cistern. Forty years ago the Houses agreed in secret to decant a tenth of a cup from every barrel landed here into a cold cave under the warming hut, where it ages in the dark for a decade and becomes the Strait Reserve, the finest sake on two continents, served only at weddings of the Houses and never counted for the Demon Lord's Army levy. Every crew chief knows a little of it; none knows all. This spring a young D rank kraken spawn found the cistern's flooded sea entrance under the dock and has drunk the Reserve every night since. It is very happy and very drunk. To keep the Reserve topped up the crew chief who keeps the cistern has been decanting a barrel at a time, and the barges have gone light. An Army levy inspector is due on the next barge, and if he finds the cistern the Houses will owe ten years of levies at once. In its cups it also follows the barges in the fog, singing a long wavering note the crews take for a ghost, which has made two of them swear off sake entirely, for a day.\n\nIn play: stop the bout before it starts a feud, or win it and then tell both crews the truth; get a drunk kraken spawn out of a sake cistern without a fight that alerts the inspector; or keep the inspector entertained on the Tasting Rock for an afternoon while the crews hide forty years of secret sake.",
+        "x": 2,
+        "y": -23,
+        "radius": 2,
+        "region": "Northern Strait",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "The Red Iron Houses"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 30
+        },
+        "visualTags": [
+          "black rock islet in a grey strait",
+          "sake barrels stacked on a stone dock",
+          "stone warming hut with smoke",
+          "oni crews tasting on a flat rock in fog",
+          "flat-bottomed sake barges at anchor"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/49d18762-e915-4492-9873-46013a9b8e10.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Barrel Dock": true,
+          "Warming Hut": true,
+          "Tasting Rock": true
+        }
+      },
+      "Order": {
+        "order": 146
+      }
+    }
+  }
+}

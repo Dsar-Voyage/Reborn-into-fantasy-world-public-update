@@ -1,0 +1,24 @@
+{
+  "Corrupt Captain Cowing": {
+    "id": "Corrupt Captain Cowing",
+    "components": {
+      "Ability": {
+        "name": "Corrupt Captain Cowing",
+        "description": "Corner a corrupt guard captain or official and make it clear what happens if they do not behave, and for one day they are scrupulously honest: the bribe returned, the prisoner released, the tariff waived. Grants the bonus to intimidation with them. Costs a day's worth of their goodwill forever. They will start plotting revenge by evening, through paperwork, informers and the city watch, and it does nothing if their own patron frightens them more than you do.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1213
+      }
+    }
+  }
+}

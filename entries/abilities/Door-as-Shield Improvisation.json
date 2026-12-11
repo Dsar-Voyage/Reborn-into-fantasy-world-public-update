@@ -1,0 +1,24 @@
+{
+  "Door-as-Shield Improvisation": {
+    "id": "Door-as-Shield Improvisation",
+    "components": {
+      "Ability": {
+        "name": "Door-as-Shield Improvisation",
+        "description": "Grab the nearest large flat thing, a tavern door, a table, a cart wheel or a market stall's sign, and use it as a full tower shield for the scene. Guild halls keep a list of adventurers who did this to their furniture. Costs a turn to wrench it free, and the owner's goodwill, plus a repair bill: a door is about 8 Gold, a good table 12. It breaks after a few heavy hits, and anything on fire makes a wooden shield a bad decision.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
+      }
+    }
+  }
+}

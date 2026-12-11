@@ -1,0 +1,24 @@
+{
+  "Gravel Hide Coat": {
+    "id": "Gravel Hide Coat",
+    "components": {
+      "Ability": {
+        "name": "Gravel Hide Coat",
+        "description": "Call grit and stone up over your skin in a rough grey crust: slashing and piercing damage you take is cut for a scene, and arrows clatter off you like hail on a roof. Costs mana to raise and a heavy, slow stride while it lasts; you move like a tired dwarf after a long shift. Bludgeoning damage cracks it in patches, water softens it to mud, and you cannot swim, climb or sneak in it. Removing it takes a stiff brush and a bath, 2 Gold at any inn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 528
+      }
+    }
+  }
+}

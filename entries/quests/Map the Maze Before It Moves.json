@@ -1,0 +1,33 @@
+{
+  "Map the Maze Before It Moves": {
+    "id": "Map the Maze Before It Moves",
+    "components": {
+      "Quest": {
+        "name": "Map the Maze Before It Moves",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild clerk on the Coral Maze guard boat",
+        "mainObjective": "Map the Coral Maze's new tunnels and find where it is growing",
+        "questLocation": "The Coral Maze",
+        "questStatement": "E-rank request on the guard boat's board: the Coral Maze has pushed two hundred paces south-east in a year and opens new tunnels between dives, so the Guild's 1 Gold map is wrong within a week. A party that went missing in a new passage four days ago came out on the far side unharmed, with no memory of the dive and a perfect pearl each.",
+        "questDesignBrief": "An exploration dive. Charms, sign-talk and a rope tied to the guard boat; the outer halls' slimes and needle urchins are easy, the Eel Tunnels' morays are not. Mapping takes cartography, a counting rope, chalk the dungeon erases overnight, or the Court warden's knotted measuring rope. The new passages lead south-east, and the Brain Coral Halls' pulse grows stronger that way, as if answering something; the missing party's pearls were the dungeon apologising for borrowing them. A party that maps it right learns the Maze is growing toward Coralline and will reach the ridge in years, not centuries.\nComplication: the passages shift mid-dive, so a careless map kills the next E-rank party, and the warden is talking about poisoning the coral, which would kill the reef the oyster divers live on.\nPays: the Guild pays 40 Gold for a map that holds for a week; the Court warden adds 20 for an honest measure of where the coral is heading.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has mapped the Coral Maze's new tunnels in a map that holds, and has reported where the Maze is growing to the Guild clerk or the Court warden. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "zKPXPIY1",
+        "status": "hidden",
+        "objectives": {
+          "heading": true,
+          "zKPXPIY1": true,
+          "tZARudVY": true,
+          "7lC7XXqa": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 307
+      }
+    }
+  }
+}

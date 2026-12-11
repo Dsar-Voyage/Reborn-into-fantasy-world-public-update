@@ -1,0 +1,49 @@
+{
+  "q03_bazaar_blessing": {
+    "id": "q03_bazaar_blessing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_bazaar_blessing",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Toadstool Bazaar"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Honey Wine Cap"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Blessing Nobody Wanted",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Honey Wine Cap in the Toadstool Bazaar, drinking, eating fairy cakes, talking with the traders, or asking for work or gossip?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Blessing Nobody Wanted"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Honey Wine Cap's human-sized table a well-dressed bead merchant sits behind a full purse and an empty cup, telling the party that he named a price of a thousand Gold for one bead this morning and the buyer agreed. Then he tells them what his fiancee agreed to yesterday. A fairy blessing, given at midnight by someone dancing on a table. He will pay 45 Gold and beads to have it undone. The player may refuse, and he will agree."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 134
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bridge Duel Footing": {
+    "id": "Bridge Duel Footing",
+    "components": {
+      "Ability": {
+        "name": "Bridge Duel Footing",
+        "description": "Fight on a log bridge, a ship's rail, a wall top or the Lakeshore Convent's wet jetty as surely as on flat ground, using the staff as a third leg to brace and sweep. The bonus applies to keeping your footing and to knocking someone else off theirs; the other fellow may not be so lucky, and the water is cold. Costs a little stamina each turn. It does nothing against a footing that gives way entirely, a rope bridge being cut, or a foe who can fly.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
+      }
+    }
+  }
+}

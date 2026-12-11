@@ -1,0 +1,30 @@
+{
+  "Trusty Trench Shovel": {
+    "id": "Trusty Trench Shovel",
+    "components": {
+      "ItemDefinition": {
+        "name": "Trusty Trench Shovel",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A sturdy steel shovel with a sharpened edge and a short ash handle. It deals slashing and bludgeoning blows, digs a foxhole, chops firewood and blocks a sword. Old soldiers swear by it and will tell stories about theirs for an hour. Not elegant. About 18 Gold. [ Fort Greywatch quartermaster | Common | One or two hands ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "mining",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 309
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Card for the Catalogue Itself": {
+    "id": "The Card for the Catalogue Itself",
+    "components": {
+      "Quest": {
+        "name": "The Card for the Catalogue Itself",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Guild notice filed in the Study Carrel of the Endless Stacks",
+        "mainObjective": "Reach the Head Librarian's Index and decide what to do about the one card her catalogue still lacks",
+        "questLocation": "The Endless Stacks",
+        "questStatement": "A-rank request: the Guild pays 2,500 Gold for the Head Librarian's fall and the vault behind her. Every party that has tried comes back with the same story: before she fights, she asks politely for any overdue books, and one drawer beside her desk stands open and empty, labelled for a card that does not exist.",
+        "questDesignBrief": "A boss quest with a quiet second door. The Head Librarian, a lich high in A, fights with the catalogue itself, and the bounty is honest work. A party that returns an overdue book is allowed one question, and the right question tells them what she wants: the catalogue can never be finished because the core keeps writing books, and the last card it lacks is the card for the catalogue itself. Writing that card at the Study Carrel and filing it in the open drawer lets her rest and stops the dungeon growing. Library rules hold throughout: fights in whispers, apologies to the books.\nComplication: if the card is filed, Duskhollow's houses and the Guild lose an A-rank dungeon and its 500 Gold inks, and both will want to know who did it.\nPays: the Guild pays 2,500 Gold for the Head Librarian's fall, and the Restricted Vault's contents are the party's by Guild law; filing the card pays nothing from anyone, and the vault opens either way.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has stood before the Head Librarian in her Index and either defeated her or filed the missing card, and the Guild clerk at the door knows which. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "FHjmcuCF",
+        "status": "hidden",
+        "objectives": {
+          "card": true,
+          "FHjmcuCF": true,
+          "rRG9Nr3z": true,
+          "px75jUfo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 252
+      }
+    }
+  }
+}

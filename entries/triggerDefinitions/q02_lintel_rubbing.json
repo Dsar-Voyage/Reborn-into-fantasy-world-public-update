@@ -1,0 +1,49 @@
+{
+  "q02_lintel_rubbing": {
+    "id": "q02_lintel_rubbing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_lintel_rubbing",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Old Vessaro"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bell Tower Square"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Steal Back the Lintel Rubbing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Bell Tower Square in Old Vessaro, drinking, talking with locals, asking for work or noticing the curator drinking alone, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Steal Back the Lintel Rubbing"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the museum's curator, a scholar in ink-stained grey drinking alone on the landward side of the leaning tower, asks the party to sit, pours them wine they did not order and asks whether they can steal from thieves. The Thieves' Guild has a rubbing she needs back before Portamarra's ambassador pays 3,000 Gold for it; she will not say what it shows. She offers 80 Gold, her savings, and free museum entry for life. The party may refuse; she will thank them and order another jug."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 71
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_haze_rope_stove": {
+    "id": "q06_haze_rope_stove",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_haze_rope_stove",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haze Market"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Storm Shelter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Stove on the Rope Line",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sheltering from a mana storm in the Storm Shelter, playing cards or talking with the townsfolk?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Stove on the Rope Line"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): while copper hail rattles on the turf overhead, an old porter at the party's card table explains the two halves of the long building with diagrams drawn in spilled ale, then passes round a hat that already holds 300 Gold. The town wants the halves talking before something serious happens. The party may refuse; the porter will deal them in anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 256
+      }
+    }
+  }
+}

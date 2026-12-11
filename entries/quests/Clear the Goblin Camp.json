@@ -1,0 +1,33 @@
+{
+  "Clear the Goblin Camp": {
+    "id": "Clear the Goblin Camp",
+    "components": {
+      "Quest": {
+        "name": "Clear the Goblin Camp",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild notice board in Aurelis",
+        "mainObjective": "Deal with the goblin camp in the Beginner's Forest",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "E-rank request: the goblin camp in the Beginner's Forest has started raiding Hajimari's livestock pens, and the Guild has posted a subjugation request with a bounty per ear. The raids grow bolder each night and the village cannot guard its pens through the harvest.",
+        "questDesignBrief": "The first real fight for many parties, or the first real negotiation. A frontal assault, a night raid, smoke, a trap, or a bargain with a goblin chief who can talk are all valid. Taken livestock or a captured traveller can be inside, and getting them out is part of the job. Keep the violence adventure-level, never cruel, and let goblins flee or surrender.\nComplication: the camp's king is an awakened goblin raised in a village who came back to protect his cousins from the ear bounty, and he will bargain if offered the chance, which turns the job into a question of what the village will accept.\nPays: the Guild pays 40 Gold for a cleared camp plus 2 Gold a Goblin Ear, or the full 40 for a binding agreement the village accepts.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The goblin camp no longer threatens Hajimari, by defeat, flight or an agreement, whatever it took has been recovered or accounted for, and the party has been paid at the Guild. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "fYCM8lAH",
+        "status": "hidden",
+        "objectives": {
+          "camp": true,
+          "captives": true,
+          "report": true,
+          "fYCM8lAH": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

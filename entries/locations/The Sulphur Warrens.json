@@ -1,0 +1,61 @@
+{
+  "The Sulphur Warrens": {
+    "id": "The Sulphur Warrens",
+    "components": {
+      "Location": {
+        "name": "The Sulphur Warrens",
+        "basicInfo": "The Sulphur Warrens are a D-rank dungeon, Intermediate grade on the Guild's register, in the volcanic tunnels under the southern flank of Old Grandmother, the dormant volcano of the Yuhana Foothills. The mouth opens in a yellow-crusted cliff above a pine valley a day and a half's walk east of Maple Gorge, a day's walk south-east of Yuhana Hot Spring Town by the forest track, a day north-east of Slowbrook Valley and two days north-west of Moonfall Ryokan. A cartwheel-sized core somewhere in the heat at the bottom has shaped the old lava tubes into ten floors of rock, steam and red light, each hotter than the last, with steam vents in the corridors and monsters the heat breeds: vent beetles, fire salamanders and, deeper, fire spirits.\n\nThe Yuhana Innkeepers' Association co-owns the dungeon with the Adventurer's Guild, an arrangement older than anyone's memory, because the first floor is the best egg-boiler in the Kingdom. Every few days a cart from Yuhana, under a day each way, brings the inns' egg baskets, which porters lower on ropes into the Egg-Boiling Gallery's boiling pools and raise an hour later black-shelled; they sell in Yuhana at 1 Gold for five, said to add seven years to a life, and the Association takes the money. Entry is by Guild Card at the post in the Sulphur Mouth: D rank or above, or E rank with a D-rank escort, parties capped at six, an Association fee of 2 Gold a head, waived for anyone who carries an egg basket down. The Guild closes the mouth when a vent shifts or a party is overdue.\n\nFloors one and two are the Egg-Boiling Gallery, where vent beetles (E) steal the eggs. Floors three to five are the Lava-Light Halls, lit red by lava seams, with fire salamanders (D) and a fifth-floor guardian, usually a vent beetle matriarch (D). Floors six to nine are the Sauna Floor, so steamy that parties move by touch, where fire spirits (D) drift in the haze; the Cool Room, the dungeon's safe room, opens off the ninth. The tenth floor is the Salamander Mother's Den, where the boss, a salamander the size of a riverboat graded high D and close to C when guarding, rules from a lava pool; the Geode Treasury lies behind her. Loot is Fire Salt at 5 Gold a pouch, D-rank cores at 25, beetle Chitin Plate at 10 to 20, red fire stones and geode crystals for enchanters at 30 to 80, and the gear of parties who did not come back. Monsters re-form in days, salt crusts regrow in a week, and the treasury restocks monthly. People met here are the Guild post clerk, Association porters with egg baskets, D-rank parties in soaked clothes, Fire Salt buyers and inn runners. The running gag is the eggs: whatever the emergency, the baskets go down at dawn and come up at the second bell, and a porter will step over a fallen adventurer to get them out on time.",
+        "hiddenInfo": "Happening now: the Salamander Mother has laid a clutch of nine eggs in the lava pool of her den, the first in a hundred years, and she is drawing heat from every vent within a day's walk to warm them. The upper floors are cooling, the Egg-Boiling Gallery now takes two hours instead of one, and the springs of Yuhana's side valleys are going cold. The Association has had the Guild post a 600 Gold contract to destroy the clutch before it hatches, its scholars saying a hatching will turn the vents feeding the town's springs and may fail the main baths for a season. Posted yesterday, it was taken by a strong D-rank party from Aurelis that goes down in three days.\n\nStructurally, the Association's scholars have it backwards. The hatching will make the vents turn for a season, then settle hotter than before, as they did a century ago in the year Yuhana's great baths were dug. Destroying the clutch is what will ruin the springs: the salamanders are the children of the fire spirit asleep in Old Grandmother, and killing the first clutch in a century will wake her. The old Association records of the last hatching are in the Guild post's own cellar, in a crate marked 'eggs, accounts, misc.', which nobody has opened in ninety years.\n\nIn play: reach the den before the Aurelis party and talk them out of the contract, or outfight them; find the century-old records and carry them to the Association; protect the clutch through the hatching, when nine newborn salamanders will need somewhere to go.",
+        "x": 8,
+        "y": 4,
+        "radius": 5,
+        "region": "Yuhana Foothills",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild",
+          "Yuhana Innkeepers' Association"
+        ],
+        "npcLevelRange": {
+          "min": 18,
+          "max": 28
+        },
+        "visualTags": [
+          "yellow sulphur-crusted cave mouth",
+          "egg baskets boiling on ropes",
+          "tunnels lit by lava seams",
+          "steam-filled dungeon floor",
+          "giant salamander in a lava lake"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/316160cd-7e5f-4bcf-80f2-74ca147bf97c.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Sulphur Mouth": true,
+          "Egg-Boiling Gallery": true,
+          "Lava-Light Halls": true,
+          "Sauna Floor": true,
+          "Cool Room": true,
+          "Salamander Mother's Den": true,
+          "Geode Treasury": true
+        }
+      },
+      "Order": {
+        "order": 106
+      }
+    }
+  }
+}

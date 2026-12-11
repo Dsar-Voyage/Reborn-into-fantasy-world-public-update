@@ -1,0 +1,57 @@
+{
+  "Villa Marcelline": {
+    "id": "Villa Marcelline",
+    "components": {
+      "Location": {
+        "name": "Villa Marcelline",
+        "basicInfo": "Villa Marcelline is a vineyard estate in the south-east of the Imperial Heartland, a red-roofed villa of white stucco and cypress trees on a gentle south-facing slope, with forty hectares of vines laid out below it in terraces so straight they look surveyed, because they were. It lies under a day's walk south of Craterfield Commons, two and a half days' walk east of the Tower of One More Floor, a day by carriage south-east of Valcastra, and a day by cart south-west of the first toll bridges of Gatehold Pass. Wine carts leave weekly for the capital, and a painted sign at the gate, a bunch of grapes over a legion eagle, invites travellers in.\n\nIts owner is a retired legion general, broad, white-haired and sunburnt, who won three campaigns, retired with honours and now commands grapes. He runs the estate exactly as he ran his legion: the vines are ranked and numbered, the pickers are drilled, the harvest has a battle plan pinned in the hall, and he recruits every passer-by for the treading vat with the line, 'You there. You look like you have feet.' His household is a steward, a cook, twenty vineyard hands and an old dog who was a legion mascot and still salutes.\n\nThe wine is excellent, a dark red called Marcelline's Victory and a crisp white called Orderly Retreat, and a bottle costs 3 Gold at the gate, 6 in Valcastra. A bed for the night and a bottle with supper is 4 Gold, and the general's stories are free and long. In the cool map room after dinner he replays his great victories on a vast map table with grapes as legions, moving them with a silver rake and eating the casualties, and guests are expected to command the enemy and lose. Anyone who wins is invited to stay a week.\n\nMonsters are rare: giant wasps in the vines at harvest (E), crows, a tusk boar or two (E), and once in a season an ogre (C) down from the pass after the wine, which the general fought personally last year in his dressing gown. Travellers meet pickers and treaders, wine factors from the capital, veterans visiting their old commander, Collegium cadets sent to learn logistics and the occasional nervous young officer carrying a letter. Play here is harvest help at a Gold a day and all you can eat, guarding the wine carts, wasp culls, map-table campaigns and the general's personal business. The running gag is the treading: the general calls the march with a drum, every guest treads in step, and he grades their footwork.",
+        "hiddenInfo": "Happening now: the general's old adjutant arrived two days ago, grey and correct, with a sealed order from the general staff recalling him to command the western army. The order is signed by the cohort of generals in Valcastra who are planning the forty-day march on the Western Marches, and they want his name at the head of it, because soldiers will follow him. The general has not opened it, and has asked the adjutant, loyal to him rather than them, to stay for the harvest, which he agreed to with suspicious speed.\n\nStructurally, the grape campaigns are not replays. For two years the general has been fighting the generals' Marches campaign forward on the map table, every evening, from their own plans, which a friend on the staff sends him. It loses every time, at the fords, in the second week, and he has written the full analysis, with maps and casualty tables, and locked it in his sealed campaign chests in the cellar. It is the kind of document that could stop a war if it reached the Emperor and end a general's life if it reached the cohort. He is waiting for someone he trusts to carry it, and he decides whom he trusts at the treading vat.\n\nIn play: tread grapes to the general's satisfaction and be trusted with the cellar key; carry the analysis to the palace secretary on Valcastra's Palace Steps without the cohort's agents learning it has left the villa; help the general refuse the recall in a way the general staff cannot punish, or escort him to command and watch what he does with it.",
+        "x": 27,
+        "y": -29,
+        "radius": 2,
+        "region": "Imperial Heartland",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Imperial Confederacy"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 25
+        },
+        "visualTags": [
+          "white stucco villa among cypress trees",
+          "vines in ranked terraces on white stakes",
+          "guests treading grapes in a stone vat",
+          "map table with grapes as armies",
+          "barrel cellar beside old campaign chests"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fc7f5cc-d786-4d42-8642-286e512b0bae.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Vine Terraces": true,
+          "Treading Vat": true,
+          "Map Room": true,
+          "Cellar Stair": true
+        }
+      },
+      "Order": {
+        "order": 68
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cue_herbal_tea_seller": {
+    "id": "cue_herbal_tea_seller",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_herbal_tea_seller",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Herbal Tea Seller"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Tt]ea\\b|[Bb]rew|[Hh]erb|[Kk]ettle|[Cc]up|[Ss]teep|[Cc]hamomile|[Gg]inger|[Cc]alm)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_herbal_tea_seller',T='Herbal Tea Seller',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Herbal Tea Seller: when tea, herbs or a nervous person enters the scene, the character names the leaf by smell, knows which brew settles a shaking adventurer and which keeps a night watchman awake. Extra result: a cup they make removes one small worry (nerves before a fight, a cough, a sleepless night) and costs a copper or two at most; strangers who drink it relax enough to say one true thing. Old customers wave; rival vendors suspect them of cutting the chamomile with hay.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 376
+      }
+    }
+  }
+}

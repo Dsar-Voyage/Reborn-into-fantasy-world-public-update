@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Rider in the Moot Mail Sack": {
+    "id": "__generated_quest_progress__/The Rider in the Moot Mail Sack",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Rider in the Moot Mail Sack",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The night rider has been found and stopped riding in the mail, and the party has turned her in, helped her petition reach the Moot properly, or used her to expose the clerk copying the mail. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Rider in the Moot Mail Sack"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
+      }
+    }
+  }
+}

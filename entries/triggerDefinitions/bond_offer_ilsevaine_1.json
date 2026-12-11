@@ -1,0 +1,40 @@
+{
+  "bond_offer_ilsevaine_1": {
+    "id": "bond_offer_ilsevaine_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_ilsevaine_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Ilsevaine Orroluen",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ilsevaine: The Stipend and the Stolen Hats",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ilsevaine: The Stipend and the Stolen Hats"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Ilsevaine Orroluen trusts the party enough to ask for help with her unpaid stipend and the hats her wind keeps stealing. Next time Ilse shares a scene with them, Ilse raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 506
+      }
+    }
+  }
+}

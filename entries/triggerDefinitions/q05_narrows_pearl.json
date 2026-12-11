@@ -1,0 +1,45 @@
+{
+  "q05_narrows_pearl": {
+    "id": "q05_narrows_pearl",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_narrows_pearl",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Race to the Strongbox of Winter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Heart-Pearl Carried Through the Fog",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Serpent Narrows"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Heart-Pearl Carried Through the Fog"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): when the party next reads or hears the Frozen Galleon's log, its last entries in a Visitor's language speak plainly: the captain apologises to the serpent whose mate he killed, every day for a month, and orders the ship south to give back the pearl. The elder serpent waits in the Narrows' fog. The Red Iron Houses will pay 200 Gold to have the Narrows open again. If the party no longer holds the pearl, say where it went. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 219
+      }
+    }
+  }
+}

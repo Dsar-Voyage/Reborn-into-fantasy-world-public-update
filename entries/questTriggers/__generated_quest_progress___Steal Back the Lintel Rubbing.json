@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Steal Back the Lintel Rubbing": {
+    "id": "__generated_quest_progress__/Steal Back the Lintel Rubbing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Steal Back the Lintel Rubbing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The rubbing of the buried gate's lintel is in the curator's hands or destroyed, the sale to Portamarra's ambassador has not taken place, and the curator has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Steal Back the Lintel Rubbing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
+      }
+    }
+  }
+}

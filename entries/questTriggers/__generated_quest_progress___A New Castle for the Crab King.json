@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A New Castle for the Crab King": {
+    "id": "__generated_quest_progress__/A New Castle for the Crab King",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A New Castle for the Crab King",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The 'Silver Parasol' is off the bar with her passengers safe, and the Crab Kingdom's new castle is no longer across the packet lane. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A New Castle for the Crab King"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 305
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Rogue Wyvern over the Mountain Shrine": {
+    "id": "Rogue Wyvern over the Mountain Shrine",
+    "components": {
+      "Quest": {
+        "name": "Rogue Wyvern over the Mountain Shrine",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Yuhana Innkeepers' Association, posted through the Guild",
+        "mainObjective": "Deal with the rogue wyvern over the Mountain Shrine",
+        "questLocation": "Yuhana Hot Spring Town",
+        "questStatement": "C-rank request: a wyvern has been circling the Mountain Shrine Overlook above Yuhana, has taken a goat and has frightened off half the inns' guests. The Innkeepers' Association wants it gone before the autumn leaf season fills the town.",
+        "questDesignBrief": "An aerial threat over a tourist town, and the fight must keep the town and its robed guests out of it. The wyvern may be young and lost, injured, or nesting near the shrine; animal taming, archery, wind and lightning magic and a good lure are the tools, and the Beast Tamer's Lodge would rather see it relocated than killed. Do not let it become a village burning.\nComplication: a fight on the three hundred steps or in the shrine courtyard puts the steaming town below at risk, and the shrine priestess says the mountain has been restless since it came.\nPays: the Association pays 500 Gold, and its thanks, which is free baths for a year.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wyvern no longer threatens Yuhana or the shrine, by defeat, taming or relocation, and the Association has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "4ZNW1do-",
+        "status": "hidden",
+        "objectives": {
+          "wyvern": true,
+          "town": true,
+          "4ZNW1do-": true,
+          "jFOd84bo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

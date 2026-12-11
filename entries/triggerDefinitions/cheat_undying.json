@@ -1,0 +1,26 @@
+{
+  "cheat_undying": {
+    "id": "cheat_undying",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_undying",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Undying"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Undying\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],x=R('health',c),o=S.undy=S.undy||{},u=o[c]=o[c]||{n:0};if(x[0]>0){if(u.down!=null)u.down=null;skip=true}else if(u.down==null&&U(S.undyday=S.undyday||{},c)){skip=true;}else if(u.down==null){u.down=T;u.dd=D;S.undyday[c]={d:D,t:T};effects.push({type:'story',instruction:'UNDYING: '+c+' has died, and death will not take. Do not resolve it as capture, a Church resurrection or the Goddess\\'s Office: the body lies where it fell, and in a little while it gets up. Whatever killed them is probably still there.'});}else if(T>u.down&&S.undyHoly&&S.undyHoly[c]>=u.down-1&&D<=u.dd){skip=true;}else if(T>u.down){if(S.undyHoly)delete S.undyHoly[c];u.down=null;u.n=(u.n||0)+1;effects.push({type:'player-resource',resource:'health',operator:'set',value:Math.max(1,Math.round(x[1]*0.3)),target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:'stamina',operator:'set',value:0,target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:'mana',operator:'set',value:0,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'UNDYING: '+c+' gets up where they fell, weaker, starving and disoriented (health, mana and stamina already set; do not change them again). '+(storage.oneLife===true?'This is a one-life run, so the return is ruinous: it takes something permanent that the story names now (a Title, the trust of a companion, a cherished memory, or the gear left where they fell), and it costs more each time.':'This return costs something: one small memory is gone (a name, a song, a taste; the narrator picks something minor and lets them notice later).')+' Dying still hurt. Return '+u.n+'.'});}else skip=true;};(function(){for(var i=0;i<effects.length;i++){var e=effects[i];if(!e||e.type!=='player-resource'||e.operator!=='set')continue;var cur=check({type:'player-resource',resource:e.resource})||{},ks=Object.keys(cur);if(ks.length!==1)continue;var d=e.value-cur[ks[0]];if(!d){effects.splice(i,1);i--;continue;}e.operator=d>0?'add':'subtract';e.value=Math.abs(d);}})();",
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 485
+      }
+    }
+  }
+}

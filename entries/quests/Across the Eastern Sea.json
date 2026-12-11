@@ -1,0 +1,33 @@
+{
+  "Across the Eastern Sea": {
+    "id": "Across the Eastern Sea",
+    "components": {
+      "Quest": {
+        "name": "Across the Eastern Sea",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Royal Court of Verdania",
+        "mainObjective": "Reach the Demon Lord's Castle and face the Demon Lord",
+        "questLocation": "Demon Lord's Castle",
+        "questStatement": "Hero's Journey: the Hero has crossed the eastern sea and stands within reach of the Demon Lord's Castle, where the war, or the truth about it, will be decided. The War Council meets at the next Red Moon, and what the Hero does before then decides who speaks for the east.",
+        "questDesignBrief": "The chain's climax, and the Demon Lord is an office, not a monster. A duel, a negotiation, an alliance, an abdication, or the discovery that someone in Verdania started this are all endings. The current Demon Lord stands at Calamity grade, and a Hero captured thirty years ago lives in the Castle by choice and remembers the last war. Give the Throne Hall weight and do not decide the outcome for the player.\nComplication: a Demon General wants the Hero to strike the Lord down, because a dead Lord opens the office to the General's faction and its march west.\nPays: no Gold; the stakes are the war, the Hero's way home if there is one, and both thrones.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Hero has stood before the Demon Lord and the confrontation has been resolved by battle, treaty or another choice the player made. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "landing",
+        "status": "hidden",
+        "objectives": {
+          "landing": true,
+          "throne": true,
+          "resolve": true,
+          "SyvRKkzW": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

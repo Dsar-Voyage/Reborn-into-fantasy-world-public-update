@@ -1,0 +1,49 @@
+{
+  "q04_wreckers_lamp": {
+    "id": "q04_wreckers_lamp",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_wreckers_lamp",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wreckers' Rise"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lookout Steps"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Lamp with No Hand",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Wreckers' Rise, lodging, keeping watch at the lookout or asking about wrecks, work or the village's trouble, rather than just passing on the coast road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Lamp with No Hand"
+          },
+          {
+            "type": "story",
+            "instruction": "WRECKERS' RISE (once): in the lookout hut, over tea from the brazier, the villager on watch tells the party nothing very loudly, and then the salvage-reeve himself climbs the steps, grey with no sleep, and asks them to walk outside with him. There is a light on the cliff on stormy nights. He will pay 50 Gold, quietly, to have it caught before the harbour watch comes. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 185
+      }
+    }
+  }
+}

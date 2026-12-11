@@ -1,0 +1,24 @@
+{
+  "Wagon Driving Basics": {
+    "id": "Wagon Driving Basics",
+    "components": {
+      "Ability": {
+        "name": "Wagon Driving Basics",
+        "description": "Drive a cart or a merchant's wagon at full road speed, about forty kilometres a day, without tipping it, even on a rutted road after rain. Teamsters at Three Bells Crossroads hire drivers who know it at two Gold a day. Costs attention for the whole day. Mountain roads still frighten everyone, and a wagon overloaded by a greedy merchant handles like a drunk ox. It covers driving, not repairing; a cracked axle is a wheelwright's problem, and a spooked team still needs calming.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "riding",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 885
+      }
+    }
+  }
+}

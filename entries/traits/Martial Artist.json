@@ -1,0 +1,62 @@
+{
+  "Martial Artist": {
+    "id": "Martial Artist",
+    "components": {
+      "Trait": {
+        "name": "Martial Artist",
+        "description": "👊 Fists, feet and breath control: a fighter who needs no weapon and cannot be disarmed. You gain +10 unarmed_combat, +5 acrobatics, +5 athletics, +2 agility and +30 stamina, and start with Iron Knuckles and Cloth Trousers. Armoured foes and anything bigger than a horse are a problem, and guards never believe you are unarmed.",
+        "traitNarrativeEffects": "In a Kingdom where fighting means steel, martial artists are rare, and their eastern-islands look invites curiosity and challenges. They cross a crowd without touching it and a brawl without a weapon. Their ki tricks read as miracles to villagers and as unlicensed magic to Church clerks. Plate armour, long reach and ranged attackers are their weaknesses; bouncers hate that they cannot be disarmed. Portrait: light wraps or cloth clothing allowing movement, bandaged hands or iron knuckles, bare feet or soft shoes, a sash or belt; no metal armour, no weapon.",
+        "skills": [
+          {
+            "skill": "unarmed_combat",
+            "modifier": 10
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Palm Strike",
+          "Ki Burst"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Knuckles",
+            "quantity": 1
+          },
+          {
+            "item": "Cloth Trousers",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  }
+}

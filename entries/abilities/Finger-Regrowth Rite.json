@@ -1,0 +1,24 @@
+{
+  "Finger-Regrowth Rite": {
+    "id": "Finger-Regrowth Rite",
+    "components": {
+      "Ability": {
+        "name": "Finger-Regrowth Rite",
+        "description": "Over an hour of patient chanting, regrow a lost finger, eye or ear from the stump as if it had never been taken. The patient must hold still and stop complaining, which is harder than the magic. Costs most of your mana and leaves the new part pale and ticklish for a week. It cannot regrow a whole hand, limb or head, and it fails outright on wounds older than a year, which the Church's price list calls 'settled flesh'. The Holy Church charges five hundred Gold for this rite; you can charge what you like and make enemies.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 759
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Sisters Who Became a Sea": {
+    "id": "__generated_quest_progress__/The Sisters Who Became a Sea",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Sisters Who Became a Sea",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has answered the Tide-Sovereign's question, the decision has been carried to the Court in Coralline and the cape before taking effect, and the Tide-Sovereign has acted on it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Sisters Who Became a Sea"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 316
+      }
+    }
+  }
+}

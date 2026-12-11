@@ -1,0 +1,24 @@
+{
+  "Cavalry Wedge": {
+    "id": "Cavalry Wedge",
+    "components": {
+      "Ability": {
+        "name": "Cavalry Wedge",
+        "description": "Lead a charge with at least two riders close at your flanks so the whole wedge hits the enemy line at the same instant: piercing damage across the line, and foot soldiers in it must hold their nerve or break. The Knight Order of Verdania drills this every morning outside Aurelis. Costs heavy stamina for every rider. It needs at least three riders and open ground; pikes braced in a hedgehog break the wedge, and a hidden ditch breaks it even faster.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 373
+      }
+    }
+  }
+}

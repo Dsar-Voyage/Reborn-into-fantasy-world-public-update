@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Small Box, No Questions": {
+    "id": "__generated_quest_progress__/Small Box, No Questions",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Small Box, No Questions",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The castle casket has been taken from the Crown Drain Hoard and placed in the hands of the steward or the Chancellor's clerk, and the party is out of the Undersewers. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Small Box, No Questions"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 178
+      }
+    }
+  }
+}

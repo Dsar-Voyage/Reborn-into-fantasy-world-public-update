@@ -1,0 +1,60 @@
+{
+  "Valcastra": {
+    "id": "Valcastra",
+    "components": {
+      "Location": {
+        "name": "Valcastra",
+        "basicInfo": "Valcastra is the Imperial City and capital of the Confederacy, a city of some sixty thousand built of pale marble and red tile on a grid laid out by legion surveyors, at the centre of the plain where the aqueducts converge. The Emperor, elected for life by the seven cities and almost always a general, rules from the palace; a city prefect, the aediles and the legion keep everything else exactly on time. Water clocks on every corner are synchronised each dawn, and lateness to an appointment is fined at 1 Gold a quarter-hour; citizens have been seen apologising to the clocks. The Marble Forum is the city's market and meeting place; the Legion Parade Ground drills and parades on the north side; the Exam Halls hold the civil exam by which any citizen may rise; the Palace Steps climb to the Emperor's residence and the petitions office; and the Aqueduct Baths, fed by the great aqueduct, are the city's public bathhouse and its gossip.\n\nValcastra is three days by carriage west of Gatehold, two on a good horse, and about eight days by cart or carriage from Aurelis. Arcanum Foundry lies two and a half days north up the legion road, and Treaty Bridge about two and a half days south-east. Prices run a little above the Kingdom's: a meal 1 Gold, a bed with dinner 3 to 4, the baths 2, a legion-surplus chainmail coat 160, and 5 Gold to sit the civil exam. The Adventurer's Guild keeps a Hall here, smaller than its Verdanian ones, which posts canal-crocodile culls and escort work and is regarded by the legions as a charming hobby.\n\nPlay here is court intrigue and spy work, sitting the exam, enlisting, trade negotiations, tracking a Verdanian agent or being one, and being offered a commission by a polite official within an hour of saying the word 'Visitor'. The comedy hook is the exam's practical section on queuing, which more candidates fail than the essay. At the Aqueduct Baths, the separated pools and the mixed swimming hall, bathing gowns required, are where senators, legionaries and foreigners meet as equals, if not quite comfortably.",
+        "hiddenInfo": "Right now a cohort of generals keeps a locked staff room off the Parade Ground with a sand table of the Western Marches, every ford marked and the march timed to forty days. Their staff officers are paying the Black Market Syndicate for Unique Skill holders smuggled across the border, and the Emperor knows nothing of it. A palace secretary who does know is looking for a foreigner trustworthy enough to carry the proof up the Palace Steps without being killed on the way. Structurally, every aqueduct that waters the city rises in the Ironhold mountains, and dwarves built the intake valves. The Moot could shut off Valcastra's water in a day and has never mentioned it, which is the real reason the Confederacy has never marched on Ironhold.",
+        "x": 8,
+        "y": 16,
+        "radius": 5,
+        "region": "Imperial Heartland",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Imperial Confederacy",
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 55
+        },
+        "visualTags": [
+          "marble city of red tile roofs",
+          "arched aqueduct over the plain",
+          "colonnaded forum with red awnings",
+          "legion parade in red cloaks",
+          "domed bathhouse with mosaics"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9204b132-39d4-403b-ba99-064c753f78fd.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Marble Forum": true,
+          "Legion Parade Ground": true,
+          "Exam Halls": true,
+          "Palace Steps": true,
+          "Aqueduct Baths": true
+        }
+      },
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

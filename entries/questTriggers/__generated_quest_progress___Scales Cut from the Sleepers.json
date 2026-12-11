@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Scales Cut from the Sleepers": {
+    "id": "__generated_quest_progress__/Scales Cut from the Sleepers",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Scales Cut from the Sleepers",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "No one is cutting scales from the rising serpents near the Serpent Watchers' Raft, the raft is still moored on its chains, and the Guild has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Scales Cut from the Sleepers"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 493
+      }
+    }
+  }
+}

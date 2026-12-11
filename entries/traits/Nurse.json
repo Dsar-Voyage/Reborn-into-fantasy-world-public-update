@@ -1,0 +1,42 @@
+{
+  "Nurse": {
+    "id": "Nurse",
+    "components": {
+      "Trait": {
+        "name": "Nurse",
+        "description": "🩺 Night shifts, triage, the quiet work of keeping people alive while doctors took the credit. You carry it here: +3 medicine, +3 herbalism, +3 earth_knowledge. You know a fever from a plague and how to hold a dying stranger's hand, and you are unimpressed by anyone who faints at blood.",
+        "traitNarrativeEffects": "The subject moves toward the wounded while everyone else moves away, and knows what to do when they get there: pressure, clean water, a splint from a tent pole. They see through quacks and bad potions and are gentle in a way the Church's healers are often not. Combat is not theirs. Villages recognise the type within a day and start bringing children. The subject misses gloves, antibiotics and sleep.",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": 3
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 3
+          },
+          {
+            "skill": "earth_knowledge",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Native of This World"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 113
+      }
+    }
+  }
+}

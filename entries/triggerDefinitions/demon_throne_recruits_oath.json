@@ -1,0 +1,40 @@
+{
+  "demon_throne_recruits_oath": {
+    "id": "demon_throne_recruits_oath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "demon_throne_recruits_oath",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Throne Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Recruit's Oath",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Recruit's Oath"
+          },
+          {
+            "type": "story",
+            "instruction": "MUSTER NOTICE (once): in the Throne Hall a demon clerk with a stack of forms tells the player that recruits swear the oath at the next muster, and that the quartermaster issues no rations, kit or bunk until it is done. Deliver it in two or three dry sentences."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Updraft Jump": {
+    "id": "Updraft Jump",
+    "components": {
+      "Ability": {
+        "name": "Updraft Jump",
+        "description": "Crouch and ride a sudden gust upward to the top of a tower, a wall or a cliff ledge in one leap, cloak snapping. Thieves love it, and the Knight Order of Verdania has added rooftop patrols because of it. Costs mana and needs open air above you. It lifts you, not a companion, and landing is your own problem; a missed ledge means a fall unless you also know Feather Fall. Indoor ceilings end it early and painfully, and it does no wind damage to anyone.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 518
+      }
+    }
+  }
+}

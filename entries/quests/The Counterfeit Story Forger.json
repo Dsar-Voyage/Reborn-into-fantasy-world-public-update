@@ -1,0 +1,33 @@
+{
+  "The Counterfeit Story Forger": {
+    "id": "The Counterfeit Story Forger",
+    "components": {
+      "Quest": {
+        "name": "The Counterfeit Story Forger",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the fairy market-warden of the Toadstool Bazaar, by notice on the Warden's Toadstool",
+        "mainObjective": "Catch whoever pays the Story Exchange in counterfeit stories, and the hand behind them",
+        "questLocation": "The Toadstool Bazaar",
+        "questStatement": "Posted by the market-warden on the stem of her toadstool, with no Guild rank: someone has been paying the Story Exchange in tales that weigh well and turn out, days later, to be old fairy stories with the names changed. The market has turned sour and two human merchants have been locked in mushrooms. The reward is a hundred glowing beads and a favour of the Court.",
+        "questDesignBrief": "A sting in a market where the currency is stories. The forger works through two human merchants; the source is a Black Market Syndicate buyer who pays Aurelis tavern storytellers a copper a tale for old fairy stories that drift out of the Hollows. A test story nobody has ever told, planted and watched, catches them; so do a stakeout at the Exchange or a trip to Aurelis to follow the coppers back. The fairies want punishment that fits. Violence in the Bazaar breaks its peace, and an angry market curses its change.\nComplication: the fury is not about beads: every story banked is entered against an hour borrowed in a fairy ring, the ledger settles within this decade, and each counterfeit is a hole that will be paid in somebody's time.\nPays: the warden pays a hundred glowing beads, about 300 Gold if sold slowly in Aurelis and 150 in one lot, and a favour of the Court.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The two merchants passing counterfeit stories have been caught, the Syndicate buyer behind them has been named to the warden, the counterfeits have stopped, and the warden has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "egCpH1th",
+        "status": "hidden",
+        "objectives": {
+          "merchants": true,
+          "warden": true,
+          "egCpH1th": true,
+          "VtOLBA8n": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
+  }
+}

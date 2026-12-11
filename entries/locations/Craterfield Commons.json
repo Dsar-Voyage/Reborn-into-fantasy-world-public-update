@@ -1,0 +1,58 @@
+{
+  "Craterfield Commons": {
+    "id": "Craterfield Commons",
+    "components": {
+      "Location": {
+        "name": "Craterfield Commons",
+        "basicInfo": "Craterfield Commons is a stretch of common land east of Valcastra, a kilometre and a half of rough grass between two poplar-lined roads, where Imperial law permits licensed battle-mages to settle quarrels by duel at dawn, and has for two hundred years. The ground is a field of overlapping craters of every size, from a washbasin to a village pond, full of rainwater, reeds and frogs, with grassy ridges between them where spectators stand. It lies a day's walk east of Valcastra by the eastern road, under two days' walk north-north-east of the Imperial Collegium of War, under a day's walk north of Villa Marcelline, and a day by cart west of the first toll bridges of Gatehold Pass.\n\nNobody owns the Commons; the Confederacy keeps it under the Duelling Code, a slim red book whose rules are posted on the Seconds' Pavilion. A duel must be registered the evening before at 5 Gold, both parties must hold a battle-mage licence or name a licensed champion, each must bring a second, and the duel ends when one party yields, falls or leaves the field. Killing is murder under the Code and is tried in Valcastra; maiming is a fine of 500 Gold. Honour is satisfied at sunrise and breakfast follows. The Collegium sends cadets to fill in the craters as punishment, so there are always a few with spades, looking at the sky.\n\nEvery morning of the duelling season, spring to autumn, seconds, healers and bookmakers pitch tents at first light, and spectators come out from the capital with blankets and baskets to breakfast on the embankment. Church healers patch up both duellists at 10 Gold a wound; bookmakers take bets from a copper to a fortune; a pie seller does very well. The famous duels of two centuries are carved on the Scoring Obelisk, and arguments about them go on for generations. Monsters are few: giant insects in the reeds (E), frogs, and in wet years a crocodile up from the canals (D). The real danger is the duellists, battle-mages from C to A rank, and the spells they leave behind.\n\nTravellers meet duellists and their seconds, Collegium instructors, legion officers settling points of honour, senators' sons and daughters settling points of fashion, bookmakers in striped waistcoats, healers, frog collectors, and the duel clerk at the Pavilion, who has seen everything. Play here is seconding or fighting a duel, healing, bookmaking, clearing unexploded spells from old craters for the Commons wardens at 20 Gold a crater, and investigating duels that went wrong. The running gag is the frogs: two centuries of stray spells have made the Commons' frogs very unusual, and a frog collector pays 5 Gold for one that glows.",
+        "hiddenInfo": "Happening now: last week's duel between a Collegium instructor and a quiet young officer from Arcanum Foundry ended in under a second with a spell nobody could identify, a soundless flicker that left the instructor flat on his back and a crater where he had stood, perfectly round and still warm to the touch a week later. The crater deepens a hand's width a day, cadets sent to fill it have watched their spades vanish into the bottom, and this morning the Foundry sent four men in grey to fence it off as 'agricultural research'. The Collegium wants to know what was cast; the Foundry wants nobody to ask.\n\nStructurally, the young officer is one of the Foundry's own Heroes, summoned without a Unique Skill or any memory of the Goddess, who has nonetheless grown one in training, and the spell was a skill of space that the System announced in brackets to everyone on the field in a name nobody understood. At the bottom of the crater is a pinhole into the void, slowly widening. Second, two centuries of stray spells have soaked the Commons in loose mana that its frogs absorb: some spit fire, some freeze puddles, and one has sat all week on the warm crater's edge, glowing faintly, absorbing whatever comes out.\n\nIn play: find the Foundry's Hero and learn what the skill was before the pinhole widens; fill the crater, with earth, holy water or something cleverer, under the eyes of four Foundry guards; catch the glowing frog before a collector does, or before it learns to cast the spell itself.",
+        "x": 30,
+        "y": 5,
+        "radius": 5,
+        "region": "Imperial Heartland",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [
+          "Imperial Confederacy"
+        ],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 55
+        },
+        "visualTags": [
+          "field of overlapping craters full of rainwater",
+          "duelling mages at dawn in a misty field",
+          "striped pavilion with seconds signing papers",
+          "spectators breakfasting on a grassy bank",
+          "scorched stone obelisk of victors' names"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5bdad06-a26a-443e-8295-c00d5dd50a1e.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Seconds' Pavilion": true,
+          "Crater Rows": true,
+          "Healers' Tent": true,
+          "Scoring Obelisk": true,
+          "Breakfast Embankment": true
+        }
+      },
+      "Order": {
+        "order": 71
+      }
+    }
+  }
+}

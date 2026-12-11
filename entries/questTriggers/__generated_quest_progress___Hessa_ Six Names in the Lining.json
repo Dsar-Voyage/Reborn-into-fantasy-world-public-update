@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hessa: Six Names in the Lining": {
+    "id": "__generated_quest_progress__/Hessa: Six Names in the Lining",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hessa: Six Names in the Lining",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Hessa has trusted the party with the six contracts and taken the first real step to free those six on her own terms, with the party's help. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hessa: Six Names in the Lining"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 443
+      }
+    }
+  }
+}

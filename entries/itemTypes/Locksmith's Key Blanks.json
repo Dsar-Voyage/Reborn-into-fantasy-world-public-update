@@ -1,0 +1,30 @@
+{
+  "Locksmith's Key Blanks": {
+    "id": "Locksmith's Key Blanks",
+    "components": {
+      "ItemDefinition": {
+        "name": "Locksmith's Key Blanks",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A ring of blank keys, small files and a pair of tension tools, carried with a stamped licence from the Merchant's Guild. With it a locksmith cuts keys and opens ordinary locks legally, for a fee, in front of the owner. The licence matters: the same tools without it are burglary tools, and the City Watch knows the difference. About 15 Gold with the licence. [ Merchant's Guild locksmiths | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 278
+      }
+    }
+  }
+}

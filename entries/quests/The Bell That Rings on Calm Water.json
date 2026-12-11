@@ -1,0 +1,33 @@
+{
+  "The Bell That Rings on Calm Water": {
+    "id": "The Bell That Rings on Calm Water",
+    "components": {
+      "Quest": {
+        "name": "The Bell That Rings on Calm Water",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the merfolk bell-keeper of Bell Rock",
+        "mainObjective": "Find out what rings Bell Rock's bell on calm nights, and recover the fallen wedge before the bell's second note rings in full",
+        "questLocation": "Bell Rock",
+        "questStatement": "D-rank job, offered over fish soup in the Keeper's Niche: for twelve nights the bell has rung slow single strokes on flat calm water in the small hours, the coasting ships turn back thinking the race is running, and two traders have each lost a week. The keeper has written to the Court twice and been filed under 'seasonal'.",
+        "questDesignBrief": "A night watch and a dive. Sitting up on the Seal Ledge shows the float rising on a swell from below: something as big as a hill, with trees on its back, passing westward under the reef's edge after midnight and back before dawn, as the seals have been barking all along. The keeper's secret is the second note, a war-call cast into the bell three centuries ago to summon the merfolk of the Southern Deep and damped by iron wedges; one wedge has fallen into the sea, the bell rang that note last calm night for the first time in two hundred years, and something far south answered. The dive means kraken spawn, D rank, coiled round the float arm.\nComplication: the keeper wants the Court kept out of it until she knows who answered, and the warden who brings her pay arrives in nine days.\nPays: two traders pay 60 Gold pooled at Port Tallyhook for the false ringing stopped; the Court pays 20 for the kraken spawn cleared; the keeper pays in soup and the seals' approval.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fallen wedge has been recovered or replaced so the bell's second note is damped, and the party has learned what passes under Bell Rock on calm nights. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hIMy6lG-",
+        "status": "hidden",
+        "objectives": {
+          "shadow": true,
+          "wedge": true,
+          "damp": true,
+          "hIMy6lG-": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 317
+      }
+    }
+  }
+}

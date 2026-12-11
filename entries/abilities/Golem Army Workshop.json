@@ -1,0 +1,24 @@
+{
+  "Golem Army Workshop": {
+    "id": "Golem Army Workshop",
+    "components": {
+      "Ability": {
+        "name": "Golem Army Workshop",
+        "description": "Command ten golems at once on a battlefield or a building site: link their cores with a single crystal you hold, and they move like one machine. On a battlefield they form a wall or a charge, on a building site they raise a wall in a day. Once a battle, and your mana drains every turn they stay linked; when it runs out they stop. Any one destroyed core breaks the link for the rest. Mages target the commander, and a single lightning strike to your crystal leaves ten golems standing still in a field.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1037
+      }
+    }
+  }
+}

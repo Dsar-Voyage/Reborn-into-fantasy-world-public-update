@@ -1,0 +1,49 @@
+{
+  "q03_wobbleworth_wages": {
+    "id": "q03_wobbleworth_wages",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_wobbleworth_wages",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wobbleworth Slime Ranch"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ranch House"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Fair Wage for Forty-Seven",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Wobbleworth Ranch House or in the paddocks, talking with the rancher's family, or asking for work or what is wrong on the ranch?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Fair Wage for Forty-Seven"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the Ranch House porch the rancher, red-eyed over her tea, is sitting opposite a pale blue slime with a painted tag reading 47, and neither of them is drinking. The slime forms a small round face and says 'Good afternoon' in a careful wobbling voice. The rancher asks the party, almost pleading, to help them agree on wages before the Beast Tamer's Lodge inspector comes, for 10 Gold and a crate of jelly. Forty-seven adds that she would like it in writing. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 117
+      }
+    }
+  }
+}

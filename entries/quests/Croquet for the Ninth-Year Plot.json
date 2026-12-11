@@ -1,0 +1,33 @@
+{
+  "Croquet for the Ninth-Year Plot": {
+    "id": "Croquet for the Ninth-Year Plot",
+    "components": {
+      "Quest": {
+        "name": "Croquet for the Ninth-Year Plot",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "two retired adventurers in a boundary dispute, through the chairwoman's notice on the lawn hedge",
+        "mainObjective": "Settle the nine-year allotment boundary dispute by a formal croquet match, as partner or referee",
+        "questLocation": "Greyblade Hamlet",
+        "questStatement": "F-rank request, pinned to the croquet lawn's hedge: the boundary dispute over the plot beside the S-rank allotment is in its ninth year, and the committee has ordered it settled by formal croquet within the week, minor spells permitted. One claimant needs a partner, and the match needs a referee nobody has bribed.",
+        "questDesignBrief": "Sport as warfare between retirees. Croquet takes aim, agility and nerve; minor spells are allowed by long tradition, so the lawn carries scorch marks, frozen patches and a crater that is now a flower bed, and a party can win by skill, by clever magic within the rules or by finding the standing order that ends the match. As referee, insight and the rulebook matter more than any swing. Under the plot is the real story: the claimants are a retired archer and a retired mage who fought side by side for twenty years and stopped speaking over something neither will name. A ball an ex-warrior drives can go through a garden wall.\nComplication: the disputed strip holds the mage's late wife's rose bush, which he has not mentioned in nine years of hearings, and winning it from him would be a cruelty the hamlet would not forgive.\nPays: the winning side pays 15 Gold and a prize marrow; a referee gets 10 Gold from the committee and a week of free stew at the tavern.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The croquet match over the disputed allotment plot has been played to a result both claimants accept, the boundary is settled, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lawn",
+        "status": "hidden",
+        "objectives": {
+          "lawn": true,
+          "side": true,
+          "match": true,
+          "p-KPObDw": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
+  }
+}

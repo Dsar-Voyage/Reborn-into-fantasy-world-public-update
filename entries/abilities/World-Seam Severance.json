@@ -1,0 +1,24 @@
+{
+  "World-Seam Severance": {
+    "id": "World-Seam Severance",
+    "components": {
+      "Ability": {
+        "name": "World-Seam Severance",
+        "description": "Find the seam in space that runs through a large foe and cut along it: heavy space damage that splits armour, hide and scales as if they were paper. Land dragons and siege golems have been felled with one cut. Once a day. Reality takes an hour to stop rippling round the spot, and everyone nearby feels faintly seasick. Costs most of your mana. The cut needs a turn of study, a foe who moves the whole time keeps the seam hidden, and divine creatures have no seams to find.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 592
+      }
+    }
+  }
+}

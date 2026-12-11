@@ -1,0 +1,33 @@
+{
+  "The Shell Sold in Tallyhook": {
+    "id": "The Shell Sold in Tallyhook",
+    "components": {
+      "Quest": {
+        "name": "The Shell Sold in Tallyhook",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Court of the Pearl Throne, by a reward carved on the temple's buoy",
+        "mainObjective": "Recover the eastern current's stolen offering from Port Tallyhook and return it to the Flooded Altar at slack water",
+        "questLocation": "Temple of the Two Currents",
+        "questStatement": "C-rank reward, carved fresh on the Court's buoy above the temple: 400 Gold for the return of the eastern current's oldest offering, a pearl-inlaid shell taken from the Flooded Altar four weeks ago. The western current has been winning ever since, the eastern spirits have retreated to their inner shrine, and a new whirlpool has opened in the race above.",
+        "questDesignBrief": "Half detective work ashore, half a dive. The salvage diver who took it sold it in Port Tallyhook's market, three-quarters of a day west by sea, for 120 Gold; the trail runs through the diver, the stall and the buyer, perhaps a Syndicate fence or an honest captain who thinks it lucky, and it comes back by purchase, proof of theft or theft. Then the descent: a Court permit sung at Deepwatch Pearl Station or Coralline, a breathing charm, slack water's hour-long window, and the Hall of the East Tide, where the weakened east-current spirits help anyone carrying their shell. The Court's rule is balance: anything taken from the west on the way in must be matched.\nComplication: the western spirits, winning for the first time in centuries, try to stop the shell reaching the altar, and the Hall of the West Tide pours twice as strong as usual.\nPays: the Court pays 400 Gold for the shell returned to the altar, not merely recovered; the Tallyhook buyer wants at least the 120 he paid.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The eastern current's stolen offering has been recovered and placed back on the Flooded Altar of the Temple of the Two Currents. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-W-K7RoK",
+        "status": "hidden",
+        "objectives": {
+          "recover": true,
+          "-W-K7RoK": true,
+          "2osm46S3": true,
+          "DJierIj0": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
+      }
+    }
+  }
+}

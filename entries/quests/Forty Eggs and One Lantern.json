@@ -1,0 +1,33 @@
+{
+  "Forty Eggs and One Lantern": {
+    "id": "Forty Eggs and One Lantern",
+    "components": {
+      "Quest": {
+        "name": "Forty Eggs and One Lantern",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Beast Tamer's Lodge observer in a rowing boat at the trench",
+        "mainObjective": "Guard the brood mother's unguarded clutch until she returns",
+        "questLocation": "The Brood Mother's Trench",
+        "questStatement": "B-rank request, made in person and in writing in the same breath: the brood mother has not been seen in her trench all season, forty eggs lie unguarded in the deep cut, and a Beast Tamer's Lodge observer has rowed out alone with a notebook and a lantern to stop anyone taking them. A Syndicate egg boat waits off the shell fields for the swell to drop, and the elder serpents on the rim have begun to fight.",
+        "questDesignBrief": "A siege at sea with no fixed end. The threats: the Syndicate egg boat with divers and a net, Stiltwreck gleaners with one eye on the eggs, and an elder serpent (B) making itself king of the trench. The boat can be scared off, out-argued under Lodge rules, out-dived or boarded; the gleaners can be hired as lookouts; the would-be king can be fought, though the Lodge forbids killing it, or distracted with fish until another elder challenges it. Guarding means days in a small boat and someone awake at night. The brood mother returns when the stolen egg reaches her clutch or when she has finished counting Stiltwreck, and the party can hurry the first.\nComplication: the clutch is warm and early, and if it hatches with no mother present every hatchling imprints on whoever stands nearest.\nPays: the Lodge pays 500 Gold for the clutch kept whole until the brood mother returns, 100 more if no serpent dies; the egg boat offers 400 for one quiet night of looking away.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The clutch in the Brood Mother's Trench has been kept whole until the brood mother returned to it, and the Lodge observer has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "observer",
+        "status": "hidden",
+        "objectives": {
+          "observer": true,
+          "0h9bnzzt": true,
+          "dIPQl6fw": true,
+          "jT5fgP4h": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 327
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Arrow Hedgehog Stance": {
+    "id": "Arrow Hedgehog Stance",
+    "components": {
+      "Ability": {
+        "name": "Arrow Hedgehog Stance",
+        "description": "Plant the shield's foot in the ground, crouch and let a whole volley arrive: arrows and bolts stick in the face and stop, piercing damage from them is soaked, and your shield looks like a hedgehog for the rest of the day. Costs stamina and a turn of standing still. It covers you and one ally crouched close behind. A spell, a thrown boulder or a foe walking round the side ignores it, and pulling the arrows out afterwards takes an hour.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 252
+      }
+    }
+  }
+}

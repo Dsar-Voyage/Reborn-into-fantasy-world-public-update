@@ -1,0 +1,24 @@
+{
+  "Inspiring Song": {
+    "id": "Inspiring Song",
+    "components": {
+      "Ability": {
+        "name": "Inspiring Song",
+        "description": "Play and sing a song that lifts the party: allies within earshot gain the bonus to their next check and shake off fear. Notes shimmer visibly in the air in the anime way. Costs stamina and both hands for the turn. Deafened allies get nothing, loud battles drown it, and singing tells every monster in the dungeon where you are.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Bard",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
+  }
+}

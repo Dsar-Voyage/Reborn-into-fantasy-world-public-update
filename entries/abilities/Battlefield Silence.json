@@ -1,0 +1,24 @@
+{
+  "Battlefield Silence": {
+    "id": "Battlefield Silence",
+    "components": {
+      "Ability": {
+        "name": "Battlefield Silence",
+        "description": "Erase every sound from a battlefield for two turns: no chants, no orders, no war cries, no drums, no screaming. Spellcasters who rely on words fall silent, officers cannot command and the enemy line breaks in confusion. Once a day, and you are as silent as everyone else, so plan your signals in advance. Silent casters and creatures that never needed sound are unaffected. Soldiers of the Demon Lord's Army say the silence is the scariest part, and they are right.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 654
+      }
+    }
+  }
+}

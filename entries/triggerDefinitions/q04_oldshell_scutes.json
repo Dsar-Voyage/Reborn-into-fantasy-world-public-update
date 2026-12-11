@@ -1,0 +1,49 @@
+{
+  "q04_oldshell_scutes": {
+    "id": "q04_oldshell_scutes",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_oldshell_scutes",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Old Shell Island"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lung Caverns"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Scute Run Between Breaths",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party exploring Old Shell Island's caverns or resting before going deeper, rather than just leaving the island?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Scute Run Between Breaths"
+          },
+          {
+            "type": "story",
+            "instruction": "OLD SHELL ISLAND (once): an armourer's buyer in a salt-stained coat is sitting on an upturned boat in the Lung Caverns' warm draught, a tally board on his knee, and he hails the party as they come down: two scutes from the hoard, 80 Gold a plate on the beach. He pats a coil of rope and a sledge runner. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

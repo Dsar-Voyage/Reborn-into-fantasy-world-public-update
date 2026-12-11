@@ -1,0 +1,43 @@
+{
+  "Guild Bouncer": {
+    "id": "Guild Bouncer",
+    "components": {
+      "Trait": {
+        "name": "Guild Bouncer",
+        "description": "🚪 You keep the peace in the Guild hall and its bar: separating parties, carrying drunks out and stopping duels before the furniture breaks. You gain +10 intimidation and +5 grappling, learn Drunk-Dispersal Stare, and start with a Bouncer's Ledger of Banned Names. You know every hothead's weak spot and throw people out gently enough that they come back to thank you; an adventurer who outranks you is still a problem you have to solve with words first.",
+        "traitNarrativeEffects": "The bouncer is the reason the Adventurer's Guild bar still has chairs. They step between a duel and its first blow with a stare that makes a C-rank swordsman put the sword away. Play a peacekeeper, not a thug: the gentle carry to the door, the cup of water and advice next morning. The ledger of banned names lists each troublemaker with a sketch and a reason, a comedy anthology: \"tried to tame the bar stool\", \"proposed to the receptionist with a goblin ear\". The grappling is for holding, not harming, and works on anything human-sized. Monsters, mages who do not need to move, and a high-rank adventurer who truly wants a fight are the honest counters. It grows into the one the town calls to end a real fight before it starts. Portrait: a battered notebook of banned names tucked in a leather vest, rolled shirtsleeves, broad arms folded, a calm, unimpressed stare.",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 10
+          },
+          {
+            "skill": "grappling",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Drunk-Dispersal Stare"
+        ],
+        "startingItems": [
+          {
+            "item": "Bouncer's Ledger of Banned Names",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 468
+      }
+    }
+  }
+}

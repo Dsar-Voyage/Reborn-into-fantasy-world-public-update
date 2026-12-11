@@ -1,0 +1,24 @@
+{
+  "Frost Mail Coat": {
+    "id": "Frost Mail Coat",
+    "components": {
+      "Ability": {
+        "name": "Frost Mail Coat",
+        "description": "Breathe frost over your own body until it sets into a coat of white armour: slashing damage you take is reduced for a scene, and blades that strike it stick for a moment, giving you the next move. You crunch when you walk. Costs mana and a little stamina from the cold. Fire melts it in a single turn, bludgeoning damage shatters it in pieces, and you shiver for an hour after, spoiling fine work. It does not stop ice damage, which slides right through.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 554
+      }
+    }
+  }
+}

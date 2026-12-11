@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Shore Leave for the Newest Hand": {
+    "id": "__generated_quest_progress__/Shore Leave for the Newest Hand",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Shore Leave for the Newest Hand",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The ghost captain of the Persistent Gull has signed the player's discharge after a full watch, and the player and the Hajimari villagers who came aboard are off the wreck and on the sand before the tide covers it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Shore Leave for the Newest Hand"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 385
+      }
+    }
+  }
+}

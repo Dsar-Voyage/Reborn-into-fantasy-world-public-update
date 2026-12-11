@@ -1,0 +1,24 @@
+{
+  "Feather Fall": {
+    "id": "Feather Fall",
+    "components": {
+      "Ability": {
+        "name": "Feather Fall",
+        "description": "Fall from any height and land as softly as a leaf on a puddle: off a castle wall, off Harpy Cliffs, out of a wyvern's claws. Your cloak billows dramatically on the way down. Costs mana and must be cast before you hit the ground, which concentrates the mind. It slows only your fall, not anything you carry heavier than a pack, and a strong crosswind blows you sideways into whatever is there. Wind damage from a storm still lands on you, gently.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 515
+      }
+    }
+  }
+}

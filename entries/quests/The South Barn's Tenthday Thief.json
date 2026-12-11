@@ -1,0 +1,33 @@
+{
+  "The South Barn's Tenthday Thief": {
+    "id": "The South Barn's Tenthday Thief",
+    "components": {
+      "Quest": {
+        "name": "The South Barn's Tenthday Thief",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the wolfkin watchmen of the Feed Barns",
+        "mainObjective": "Find who has been taking dried meat from the south barn every tenth day since spring",
+        "questLocation": "Drakeford",
+        "questStatement": "E-rank job from the Feed Barns: the dried meat in the south barn has been short every tenth day since spring, the tally board does not lie, and the watchmen with their lanterns and dogs have caught nobody. The caravan master has said that when the thief is found she will sit on them personally.",
+        "questDesignBrief": "A small mystery with a big heart. The gap in the south barn's back wall is the obvious clue; the thief is a young wolfkin watchman, the one who walks the south barn himself, feeding a lame running drake he saved from being put down by the Lodge and has hidden in the dunes by the shore. The party can stake out the barn, follow tracks to the dunes, question the watchmen or listen at the Story Fire. Catching him is easy; deciding what happens next is the quest: the caravan master's justice, the Lodge's ruling on lame drakes, and whether a three-legged drake can still earn its keep.\nComplication: dire wolves have smelled the drake in the dunes too, and the watchman will not leave it to face them alone.\nPays: the barn's tally-keeper pays 25 Gold for the thief found, and the caravan master adds up to 15 if she likes the outcome.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The south barn's thief has been found, the matter of the hidden drake has been settled with the caravan master, the meat count is right again, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "96fQwEMn",
+        "status": "hidden",
+        "objectives": {
+          "drake": true,
+          "justice": true,
+          "96fQwEMn": true,
+          "d0T_4GVL": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 224
+      }
+    }
+  }
+}

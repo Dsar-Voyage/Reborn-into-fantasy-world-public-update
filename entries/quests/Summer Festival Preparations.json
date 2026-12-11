@@ -1,0 +1,33 @@
+{
+  "Summer Festival Preparations": {
+    "id": "Summer Festival Preparations",
+    "components": {
+      "Quest": {
+        "name": "Summer Festival Preparations",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hajimari festival committee",
+        "mainObjective": "Keep the Hajimari Summer Festival running until the third night's closing lanterns",
+        "questLocation": "Hajimari Village",
+        "questStatement": "Episode: Hajimari's Summer Festival runs three nights, and the committee is already short-handed: half the lantern frames are broken, the goldfish supplier never came, and something in the goldfish tank has started to glow. Every pair of hands in the village is wanted until the closing lanterns of the third night.",
+        "questDesignBrief": "A slice-of-life episode across three festival nights: lanterns, stalls, yukata fittings, a goldfish-scooping booth, a festival dance to learn, and a small glowing problem in the tank. Teen rated: romance is a borrowed yukata, a held hand in the crowd and a confession under the lanterns, chaste for any Teenager.\nComplication: the glowing goldfish is drinking mana from the warm patch in the south field, and the slimes have started following it into the village on the first night.\nPays: the committee pays 20 Gold for the three nights, and the village's affection is the rest.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The third night of the Hajimari Summer Festival has ended with the closing lanterns, and the festival went ahead with its stalls and lanterns running. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lanterns",
+        "status": "hidden",
+        "objectives": {
+          "lanterns": true,
+          "stalls": true,
+          "glow": true,
+          "dbroXZnd": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

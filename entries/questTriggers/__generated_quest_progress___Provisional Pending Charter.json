@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Provisional Pending Charter": {
+    "id": "__generated_quest_progress__/Provisional Pending Charter",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Provisional Pending Charter",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Charter of Passage in the Galley of the Lost Writ has been found intact, and the party has brought it to the captain of Customs Hulk Nine or shown her where it lies and secured it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Provisional Pending Charter"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 298
+      }
+    }
+  }
+}

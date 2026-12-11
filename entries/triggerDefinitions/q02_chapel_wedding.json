@@ -1,0 +1,49 @@
+{
+  "q02_chapel_wedding": {
+    "id": "q02_chapel_wedding",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_chapel_wedding",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Marchford"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Border Chapel"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Wedding Through Both Chapel Doors",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Border Chapel in Marchford, reading the notices, talking to the priest or asking for work, rather than just passing along the river bank?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Wedding Through Both Chapel Doors"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the priest, pinning banns on the ford door while the road door sticks, asks whether the party has any experience of families. A goatherd and a charcoal burner from opposite banks marry in four days, and their parents have argued about doors, menus, flags and cheese for a month. He offers 25 Gold the families have promised between them, and a wheel of each bank's cheese. Somewhere a billy goat with a bell butts a stranger. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 93
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Compound Remedy": {
+    "id": "Compound Remedy",
+    "components": {
+      "Ability": {
+        "name": "Compound Remedy",
+        "description": "Mix a precise dose from your case to treat poison, fever, pain or infection, restoring some health and clearing a mild status effect. Powders, a measured spoon, a glass of water. Grants the bonus to medicine. Costs materials and a turn. It is not magic: curses, severed limbs and death are beyond it, and a wrong dose on a strange race can backfire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Pharmacist",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
+  }
+}

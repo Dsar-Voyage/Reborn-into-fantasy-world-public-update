@@ -1,0 +1,24 @@
+{
+  "Boulder Put": {
+    "id": "Boulder Put",
+    "components": {
+      "Ability": {
+        "name": "Boulder Put",
+        "description": "Squat, lift a rock the size of a barrel and hurl it: bludgeoning damage that stops a charging ogre, crushes a goblin barricade or caves in a cart. Dwarves of Hammerdeep Hall hold contests with it at midwinter. Costs heavy stamina. You need the rock, and you need a turn to lift it, during which you are an easy target holding a boulder. It flies only a short way, and if you drop it, it is your feet that suffer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 244
+      }
+    }
+  }
+}

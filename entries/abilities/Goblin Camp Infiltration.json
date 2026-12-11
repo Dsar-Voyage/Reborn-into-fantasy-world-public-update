@@ -1,0 +1,24 @@
+{
+  "Goblin Camp Infiltration": {
+    "id": "Goblin Camp Infiltration",
+    "components": {
+      "Ability": {
+        "name": "Goblin Camp Infiltration",
+        "description": "Walk through a sleeping monster camp, goblins, kobolds or an orc warband, all the way to the chief's tent and out again with whatever you came for: a map, a captured Villager or the chief's very ugly crown. The bonus applies to each check. Costs the better part of an hour and your nerves. One loud mistake, a kicked pot or a stepped-on goblin, wakes everyone, and guard wolves smell you whatever your feet are doing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 409
+      }
+    }
+  }
+}

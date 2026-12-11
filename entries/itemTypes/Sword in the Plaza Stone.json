@@ -1,0 +1,40 @@
+{
+  "Sword in the Plaza Stone": {
+    "id": "Sword in the Plaza Stone",
+    "components": {
+      "ItemDefinition": {
+        "name": "Sword in the Plaza Stone",
+        "category": "Weapon",
+        "description": "A broad steel-white sword of the first Hero, three centuries old, sunk to the hilt in a granite block in a Royal Road market square, where the village charges 1 Gold a try and lives on the fees. It comes free only for someone who does not want it, after which it hums, glows gold and cuts the cursed like cloth. It is not the Holy Sword and is touchy about it. Never sold. [ The first Hero's smith | Legendary | Chooses the reluctant ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 15
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 10
+          },
+          {
+            "type": "attribute",
+            "variable": "charisma",
+            "value": 1
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 20
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Weapon"
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
+      }
+    }
+  }
+}

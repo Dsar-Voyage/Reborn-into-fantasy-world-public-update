@@ -1,0 +1,49 @@
+{
+  "q08_smoker_leviathan_survey": {
+    "id": "q08_smoker_leviathan_survey",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_smoker_leviathan_survey",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Black Smoker Spires"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Chimney Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "What the Leviathan Is Building",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party diving the Black Smoker Spires at the Chimney Mouth, or preparing at the buoy to go down, or asking about the new chimney or the quiet lower halls?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "What the Leviathan Is Building"
+          },
+          {
+            "type": "story",
+            "instruction": "BLACK SMOKER OFFER (once): on the Guild's iron ring at the Chimney Mouth, among the party tags, a waxed contract tag flutters in the current: an A-rank survey for the eastern Hall, 2,000 Gold for a report from the Vent Leviathan's Hollow on why the vents are building north, 1,000 more for proof of what it guards. Show it in a sentence or two; the player may leave it tied there."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 343
+      }
+    }
+  }
+}

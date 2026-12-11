@@ -1,0 +1,34 @@
+{
+  "The Party's First Request": {
+    "id": "The Party's First Request",
+    "components": {
+      "Quest": {
+        "name": "The Party's First Request",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild Hall desk that registered the party",
+        "mainObjective": "Finish the new party's first request and bring every member who went home",
+        "questLocation": "Aurelis",
+        "questStatement": "First request: the desk hands every newly registered party one request chosen for its members and priced at its rank, and writes the result into the party's file, where the next exam board will read it. It is a small job. No party forgets its first.",
+        "questDesignBrief": "The new party's first outing under its own name. The desk offers one of these, or a board request that fits what the members are good at: guarding the pension clerk's strongbox to Greyblade Hamlet on the first of the month; clearing the Outflow Grate of the Aurelis Undersewers for the city; or carrying the travelling clerk's strongbox and forms down to Hajimari Village. The members decide who goes, and whoever stays minds the address of record. Use the party's name, emblem, address and members exactly as the story has set them down, and invent no new signatories.\nComplication: another party was offered the same request, or a member is needed at home on the same day.\nPays: 20 Gold to an F-rank party and up to 200 at C rank, split as Form P-1 says, plus the first entry in the party's file.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's party has finished its first request, every member who went has come home, and the desk has paid it and entered the result in the party's file. Accepting the job or a partial result does not count."
+        },
+        "activeObjectiveId": "TnUyLGqY",
+        "status": "hidden",
+        "objectives": {
+          "job": true,
+          "TnUyLGqY": true,
+          "XxDL20jR": true,
+          "kfOJSXtJ": true,
+          "kHphU9vH": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 470
+      }
+    }
+  }
+}

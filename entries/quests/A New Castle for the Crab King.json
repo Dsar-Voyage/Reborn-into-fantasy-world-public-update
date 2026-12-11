@@ -1,0 +1,33 @@
+{
+  "A New Castle for the Crab King": {
+    "id": "A New Castle for the Crab King",
+    "components": {
+      "Quest": {
+        "name": "A New Castle for the Crab King",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Halfway Isle harbour office, by way of a merfolk lifeguard",
+        "mainObjective": "Move the Crab Kingdom's new castle off the packet lane, and get the 'Silver Parasol' off the bar it built",
+        "questLocation": "The Wandering Sandbars",
+        "questStatement": "E-rank request from Halfway Isle's harbour office, read out by the merfolk lifeguard on the Sunbathing Spit from a memo that says 'It is the crabs': the spring tide moved a bar across the packet lane, and the pleasure boat 'Silver Parasol' is stuck on it with a party of Verdanian nobles and a sprung plank. The packet is due in a day and must steer through the same gap.",
+        "questDesignBrief": "A beach-episode rescue that becomes a diplomatic visit. The bars wander because the crabs move them: a storm tore the Crab Kingdom's own bar apart and the whole kingdom is moving house, sand and all, across the lane. Pumping, patching the plank and towing gets the nobles off. Bowing at the outer sand wall and waiting for a sentry crab gets an audience with a king at the top of E and the edge of evolution, who will move his castle for a better site and a reason; marching straight in brings the garrison. Sun hats chased across the bars and flustered apologies are the texture; the stake is the packet, two hundred aboard, hitting a bar that was not there last week.\nComplication: a young lord aboard with a Beast Tamer's licence has decided the crab king is the mount of his dreams and is going over the side with a net.\nPays: the harbour office pays 40 Gold for the lane clear before the packet; the nobles promise 500 and hand over what they hold, 140 among them, when asked firmly.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The 'Silver Parasol' is off the bar with her passengers safe, and the Crab Kingdom's new castle is no longer across the packet lane. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "parasol",
+        "status": "hidden",
+        "objectives": {
+          "parasol": true,
+          "rescue": true,
+          "bow": true,
+          "lane": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 305
+      }
+    }
+  }
+}

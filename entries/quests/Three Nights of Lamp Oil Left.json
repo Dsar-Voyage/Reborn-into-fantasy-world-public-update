@@ -1,0 +1,33 @@
+{
+  "Three Nights of Lamp Oil Left": {
+    "id": "Three Nights of Lamp Oil Left",
+    "components": {
+      "Quest": {
+        "name": "Three Nights of Lamp Oil Left",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the sea-warden of Lit Buoy Nineteen",
+        "mainObjective": "Keep the lamp of Lit Buoy Nineteen burning until oil arrives, and bring in the drifting fishing smack",
+        "questLocation": "Lit Buoy Nineteen",
+        "questStatement": "E-rank request, sent by message bottle and filed in Port Noctara under 'Serpents': the warden of Lit Buoy Nineteen has three nights of lamp oil left and the supply boat is eleven days late. A storm-blown fishing smack is drifting north of the route, and if the lamp fails it will miss the buoy entirely.",
+        "questDesignBrief": "Slow-life rescue work beside a lonely person who talks. The lamp can be fed with oil fetched from Port Noctara a day and a half away, with fish oil rendered on the Rescue Raft, with a light spell held all night, or with a fire-mage's patience; each costs something real, sleep, mana or the hut's last shelf. Bringing the smack in means the skiff, a rope and a strong arm in black water while the notched-fin serpent pair circles to be talked at. Nobody here needs killing: a serpent hurt near the buoy stops coming, and the warden will grieve it in the logbook.\nComplication: one of the voices that answers the warden at dusk is a merfolk scout too embarrassed to stop, and the cleaned fish in the biscuit basket are theirs; the party may notice and must decide whether to tell her.\nPays: the Guild office in Port Noctara pays 40 Gold on the warden's log entry, and 10 Gold a head for the smack's four crew delivered to port.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lamp of Lit Buoy Nineteen has stayed lit every night until oil arrived, and the crew of the drifting fishing smack are safe on the buoy or ashore. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lamp",
+        "status": "hidden",
+        "objectives": {
+          "lamp": true,
+          "smack": true,
+          "oil": true,
+          "0C7OgA5U": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 245
+      }
+    }
+  }
+}

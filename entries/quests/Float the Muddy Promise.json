@@ -1,0 +1,33 @@
+{
+  "Float the Muddy Promise": {
+    "id": "Float the Muddy Promise",
+    "components": {
+      "Quest": {
+        "name": "Float the Muddy Promise",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild factor stranded aboard the delta trader 'Muddy Promise'",
+        "mainObjective": "Float the delta trader 'Muddy Promise' off the Silt Plume Bar on the spring tide while kraken spawn grab at her hull",
+        "questLocation": "Silt Plume Bar",
+        "questStatement": "D-rank request, delivered by letter, because the factor aboard has done nothing but write them: the delta trader 'Muddy Promise' is aground on the bar's southern tip with forty passengers and a cargo of smoked eel, and the next spring tide, in three days, is the one chance to float her. Every tide the kraken spawn come closer to her hull.",
+        "questDesignBrief": "A salvage puzzle with tentacles. Floating her takes lightening the load (the eel goes into boats, or the passengers do, and both complain), kedging off with anchors run out by boat, digging silt from her keel, or magic that moves water or earth; a delta pilot who knows the bar this month is worth 2 Gold. Kraken spawn, D rank and as big as a cart, rise from the Spawn Beds to grab oars, poles and legs, and keeping them off the hull is the fighting half. The why is a second thread: the bar grew into the trader's lane because some Saltpiling families have planted silt-trapping stakes for twenty years to push their fishing rights out to sea.\nComplication: the passengers want lunch, and feeding forty people from the cargo makes the factor write another letter.\nPays: the factor pays 100 Gold from the Merchant's Guild purse aboard when the trader floats; the passengers add 20 and a parcel of smoked eel wrapped in last month's chart.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The 'Muddy Promise' has been floated off the Silt Plume Bar and is under way with her passengers safe. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "omW4-DCs",
+        "status": "hidden",
+        "objectives": {
+          "spawn": true,
+          "float": true,
+          "omW4-DCs": true,
+          "ZjupHMYr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 300
+      }
+    }
+  }
+}

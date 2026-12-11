@@ -1,0 +1,24 @@
+{
+  "Haunted House Exorcism": {
+    "id": "Haunted House Exorcism",
+    "components": {
+      "Ability": {
+        "name": "Haunted House Exorcism",
+        "description": "Clean a haunted house from attic to cellar so thoroughly, mending the clock, airing the bedrooms, polishing the portrait, that its ghosts feel their home is cared for and move on, satisfied. The house is safe, and a grateful ghost may leave a gift or a secret. Costs a full day of work and holy water for the stubborn corners. Ghosts bound by a curse or a murder need justice rather than dusting, and some ghosts just like the house.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1095
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Crew Boss Who Took a Purse": {
+    "id": "The Crew Boss Who Took a Purse",
+    "components": {
+      "Quest": {
+        "name": "The Crew Boss Who Took a Purse",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Steward of the Tuskhand Union, at the Contract Board",
+        "mainObjective": "Find which crew boss took the grain factors' purse, and bring the truth to the Steward before the harvest strike",
+        "questLocation": "Tuskhand Union Hall",
+        "questStatement": "The Union has voted to strike at harvest, nine days from now, and one crew's tally of names no longer matches its signatures. The Steward wants the boss who took a grain factor's purse found and brought before the Grievance Hall, quietly, before the bell; the Guild would grade it E rank.",
+        "questDesignBrief": "An investigation among people who keep their word, where a liar stands out. The tallies, the goblin secretary's double ledgers, Break Room gossip and the agent's night visits all point somewhere. Investigation compares names to thumbprints; insight spots the boss who cannot sit through a break; stealth tails the agent down the carters' road. Accusing the wrong boss is a grievance against the party. Beating up the agent lets the factors claim the Union struck first. The Steward wants the truth more than a culprit.\nComplication: the boss took the purse to pay a healer for a sick daughter and has spent nothing else; and the factors' talk of a hungry year is true, because the Crown granary under the Haverly exchange is half empty, and the Steward swore never to strike in a hungry year.\nPays: the Steward pays 45 Gold from the Union box and a year's bone membership token; the factor's agent offers 60 to name someone else, and the Union will know.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The crew boss who took the factors' purse has been identified and brought before the Steward or the Grievance Hall, the Steward has the truth before the harvest begins, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "9U2tRtEp",
+        "status": "hidden",
+        "objectives": {
+          "agent": true,
+          "9U2tRtEp": true,
+          "7OaHJoGU": true,
+          "6_GohpGI": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 121
+      }
+    }
+  }
+}

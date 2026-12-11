@@ -1,0 +1,62 @@
+{
+  "Detective": {
+    "id": "Detective",
+    "components": {
+      "Trait": {
+        "name": "Detective",
+        "description": "🔎 A solver of thefts, poisonings and locked-room disappearances in a world where the culprit might be invisible. You gain +10 investigation, +5 perception, +5 gossip, +2 intelligence and +10 stamina, learn Clue Gathering and Gentle Witness Questions, and start with a Magnifying Lens and a Quill and Ledger. You question witnesses, read the mud on a boot and gather everyone in the drawing room at the end. In combat you are an ordinary person with excellent timing.",
+        "traitNarrativeEffects": "A detective treats the Other World as rules a culprit has bent: status screens that lie by omission, cheat skills that leave traces, illusions that fail when touched. Every case is fair: the clues are present, the witness given tea remembers the cloak, and the solution uses the world's own magic. Town guards resent a detective until the first case closes, then send every hard one; nobles hire them discreetly and threaten them openly; the Adventurer's Guild has no rank for them and pays anyway. The gossip is half true, and the art is knowing which half. Play the gathering of suspects with every reaction. A detective survives a fight by noticing the ambush first. Honest counters: a culprit with Time Stop, a charmed witness, or a crime so magical the rules are the alibi. The trait grows through cases, a rival and the one case never quite closed. Portrait: a brass-rimmed magnifying lens on a chain, a leather-bound ledger and quill case at the belt, a long coat with deep pockets, an attentive, head-tilted posture.",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 10
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "gossip",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Clue Gathering",
+          "Gentle Witness Questions"
+        ],
+        "startingItems": [
+          {
+            "item": "Magnifying Lens",
+            "quantity": 1
+          },
+          {
+            "item": "Quill and Ledger",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

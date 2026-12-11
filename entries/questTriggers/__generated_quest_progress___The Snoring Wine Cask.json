@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Snoring Wine Cask": {
+    "id": "__generated_quest_progress__/The Snoring Wine Cask",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Snoring Wine Cask",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Watanabe Kou is out of the cask and free of the Black Market Syndicate's sale, the carter has not taken him west, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Snoring Wine Cask"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      }
+    }
+  }
+}

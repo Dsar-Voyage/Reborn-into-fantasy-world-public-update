@@ -1,0 +1,24 @@
+{
+  "Living Map Enchant": {
+    "id": "Living Map Enchant",
+    "components": {
+      "Ability": {
+        "name": "Living Map Enchant",
+        "description": "Draw a map in enchanted ink so precise that it updates itself: roads redraw when washed out, rivers move when they flood, new villages blink into being. Grants the bonus to travel and planning with it. Costs a season of work and mana ink at a hundred Gold a bottle. Guild captains pay any price for a copy. The map shows only what is permanent, so it ignores armies, monsters and caravans, and anyone who steals it knows what you know.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1083
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Honest Tears at the Gauge Tower": {
+    "id": "Honest Tears at the Gauge Tower",
+    "components": {
+      "Quest": {
+        "name": "Honest Tears at the Gauge Tower",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the demon scholar at the top of the Tear Gauge Tower",
+        "mainObjective": "Prove by honest tears that Redpod's chilli grades are fixed, and put it before someone who will act",
+        "questLocation": "Redpod",
+        "questStatement": "D-rank work, offered to anyone who climbs five storeys: the Tear Gauge scholar needs volunteers to eat slivers of chilli through her brass spectacles at 1 Gold a session and a loaf, because a century of her ledgers says the Exchange's morning price and the inspectorate's grades stopped matching the tears eleven years ago. She wants honest readings, and she wants to know whom to give them to.",
+        "questDesignBrief": "A price-fixing case solved by crying. The ledgers show three families' chilli graded a tear above what it brings, and the inspectorate that grades them owns shares in all three. The party must volunteer, which takes vitality, willpower and a readiness to weep in front of a demon with a notebook; gather samples from the Exchange floor unnoticed; read the share books in the Inspectorate Office; and find the one honest inspector, or carry it past the town to the Army in Ember Springs. Threatening the council in public gets the party banned from every eating contest in the valleys.\nComplication: the scholar's landlord is the Syndicate bookmaker, and anything she signs can cost her the tower.\nPays: the scholar pays 1 Gold and a loaf a session and 100 Gold from her savings for honest grades restored; the honest growers add a sack of Five-Tear.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Honest tear readings have proven the fixed grades, the inspectors who own shares have been exposed to someone with the power to act, and the scholar has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "weep",
+        "status": "hidden",
+        "objectives": {
+          "weep": true,
+          "samples": true,
+          "shares": true,
+          "act": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 346
+      }
+    }
+  }
+}

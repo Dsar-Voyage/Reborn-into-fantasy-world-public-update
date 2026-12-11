@@ -1,0 +1,24 @@
+{
+  "Heartbeat Siphon": {
+    "id": "Heartbeat Siphon",
+    "components": {
+      "Ability": {
+        "name": "Heartbeat Siphon",
+        "description": "Point at a foe's open wound and pull: a thread of blood arcs across the air into your own veins, dealing blood damage to them and healing you by part of it. Takes a full turn and some mana, and the foe must already be bleeding. Range is about ten paces. Undead, golems and slimes are empty and give nothing, and Vampires consider it terribly rude, a breach of etiquette they will mention every time they meet you. Holy water in the wound burns the thread and you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 638
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Protagonist's Luck": {
+    "id": "Protagonist's Luck",
+    "components": {
+      "Ability": {
+        "name": "Protagonist's Luck",
+        "description": "Once per day, when the story turns on a single roll, the world leans your way: one check gains the bonus and a complication that would have ended things becomes a close call. The music swells and a loose stone, an ally or a coincidence arrives. Costs the day's use. It saves the moment, not the fight; a dragon still has to be fought afterwards.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Protagonist Energy",
+            "amount": 1
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
+      }
+    }
+  }
+}

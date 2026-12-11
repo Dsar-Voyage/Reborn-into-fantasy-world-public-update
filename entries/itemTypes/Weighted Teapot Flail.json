@@ -1,0 +1,30 @@
+{
+  "Weighted Teapot Flail": {
+    "id": "Weighted Teapot Flail",
+    "components": {
+      "ItemDefinition": {
+        "name": "Weighted Teapot Flail",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "An iron teapot on a chain, weighted with lead and still able to brew. It swings in wide arcs, deals bludgeoning blows that ring like a gong and pours a cup afterwards. Needs room to swing and gets tangled in corridors. Hot tea inside makes it more dangerous to everyone. About 28 Gold. [ Switchback Pass Teahouse | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 308
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q01_tower_knight_move": {
+    "id": "q01_tower_knight_move",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_tower_knight_move",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Signal Tower Eleven"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Mirror Gallery"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Knight to the Edge of the Board",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the tower's mirror gallery, signing the visitors' book, talking with the signallers, or asking about the chess game, messages or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Knight to the Edge of the Board"
+          },
+          {
+            "type": "story",
+            "instruction": "A WORRIED READER (once): the reader on his stool at the mirror gallery taps the chalked chess position and lowers his voice. The commander's prepared move is a knight to the edge, the worst move in eleven years, and the day before a Foundry courier brought him a sealed packet he signed for without reading. The reader asks the party to find out why before the next clear dawn: the crew's pool pays 30 Gold, and nobody is to tell the commander who asked. The party may decline and simply enjoy the view."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

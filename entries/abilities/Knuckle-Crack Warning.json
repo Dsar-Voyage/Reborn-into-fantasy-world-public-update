@@ -1,0 +1,24 @@
+{
+  "Knuckle-Crack Warning": {
+    "id": "Knuckle-Crack Warning",
+    "components": {
+      "Ability": {
+        "name": "Knuckle-Crack Warning",
+        "description": "Slowly crack your knuckles, one at a time, and a tavern goes quiet; everyone reconsiders their next move, including the man who was about to throw a chair. Grants the bonus to intimidation against a room for one scene. Costs stamina and a faint ache. It falls flat on anyone braver or stronger than you, who may laugh, and doing it in a guild hall full of B-ranks is how you end up in an arm-wrestling match you did not want.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1211
+      }
+    }
+  }
+}

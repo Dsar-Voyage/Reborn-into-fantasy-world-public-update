@@ -1,0 +1,35 @@
+{
+  "School Uniform": {
+    "id": "School Uniform",
+    "components": {
+      "ItemDefinition": {
+        "name": "School Uniform",
+        "category": "Armor",
+        "slot": "body",
+        "description": "An Earth high-school uniform: blazer, white shirt, pleated skirt or trousers, a ribbon or tie. It arrives with its wearer and is oddly hard to ruin, which the Academy has a chapter about, and it marks a Visitor at fifty paces. It stops no blade. Not for sale here; the Visitors' Lodge keeps spares. [ Earth make | Common | Wearer's own size ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 1
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "earth_knowledge",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

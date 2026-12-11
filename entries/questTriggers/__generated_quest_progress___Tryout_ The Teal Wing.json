@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: The Teal Wing": {
+    "id": "__generated_quest_progress__/Tryout: The Teal Wing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: The Teal Wing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate met Corvan in a contest before witnesses and took the result gracefully, hunted a winged monster beside the Teal Wing, finished with nobody shouting, and every member signed Form P-2 and gave them the emblem. A challenge never played, or a hunt abandoned, does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: The Teal Wing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
+      }
+    }
+  }
+}

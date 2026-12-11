@@ -1,0 +1,24 @@
+{
+  "Hayloft Hiding Spot": {
+    "id": "Hayloft Hiding Spot",
+    "components": {
+      "Ability": {
+        "name": "Hayloft Hiding Spot",
+        "description": "Glance round any room and know at once the one good hiding place in it: the wardrobe, the space under the stairs, the rafters, the laundry basket, the big vase. You are in it before the door opens, with the bonus to staying hidden. Costs a breath and quick feet. There must be somewhere at all in the room; an empty cell has nothing. Someone else may already be in it, and the cramped spot is miserable after an hour.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 406
+      }
+    }
+  }
+}

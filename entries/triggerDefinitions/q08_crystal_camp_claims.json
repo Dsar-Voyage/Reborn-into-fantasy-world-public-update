@@ -1,0 +1,49 @@
+{
+  "q08_crystal_camp_claims": {
+    "id": "q08_crystal_camp_claims",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_crystal_camp_claims",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Crystal Rush Camp"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Claim Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Four Claims on One Crystal",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Crystal Rush Camp, by the Claim Office or the water barrels, or asking about the crystal, the claims or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Four Claims on One Crystal"
+          },
+          {
+            "type": "story",
+            "instruction": "CRYSTAL RUSH OFFER (once): outside the laced Claim Office three crew representatives sit on rocks, not looking at each other, and the assayer in smoked spectacles opens the flap just enough to pin up a C-rank notice: claim guards wanted at the tube mouth, and 300 Gold for whoever helps her reach a ruling without a death. She mentions the fast clock. The water-seller, ladling at 2 Gold a cup, watches. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 337
+      }
+    }
+  }
+}

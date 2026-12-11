@@ -1,0 +1,34 @@
+{
+  "Addressed to Someone on the Downs": {
+    "id": "Addressed to Someone on the Downs",
+    "components": {
+      "Quest": {
+        "name": "Addressed to Someone on the Downs",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the brown paper tag on the player's button, countersigned by the Goddess",
+        "mainObjective": "Find the person on the Hajimari Downs who petitioned for the player, and decide whether to be delivered",
+        "questLocation": "Shrine of the Way Back",
+        "questStatement": "No posting: the tag on the player's button says they are a delivery addressed to someone on the Hajimari Downs. The address is a tea stain, the Goddess ran out of light before she could say more, and the keeper and the clerk each claim the player as their paperwork.",
+        "questDesignBrief": "A gentle walking mystery across the downs. Approaches: the shrine's two-handed ledger; the locked petition chest, which keeper and clerk must open together; the bench Visitors' memories of last autumn's petitioners; the returned carpenter, who knows how the sorting room reads names; and the flint lanes, asking shepherds and villages. The petitioner asked the gate for help, not a hero: someone on the downs who wrote, years ago, to a person on Earth and got a soul back instead. The heart is what they actually needed, and whether the player wants to be it.\nComplication: the Black Market Syndicate buyer who has offered 2,000 Gold for the carpenter's satchel decides that a delivered soul with a tag is worth more, and starts following the player across the downs.\nPays: the petitioner's thanks and what they can offer (a bed, a place by a fire, 20 Gold from a tin), a signed receipt that stops the red stamps for good, and an apologetic addendum from the Goddess, delivered late.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has found the petitioner named on their tag and has either accepted the delivery or sent it back, with the receipt signed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tag",
+        "status": "hidden",
+        "objectives": {
+          "tag": true,
+          "chest": true,
+          "downs": true,
+          "petitioner": true,
+          "SrEXXZJt": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 394
+      }
+    }
+  }
+}

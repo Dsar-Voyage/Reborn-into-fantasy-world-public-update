@@ -1,0 +1,30 @@
+{
+  "Lantern": {
+    "id": "Lantern",
+    "components": {
+      "ItemDefinition": {
+        "name": "Lantern",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A brass lantern with a small Monster Core set behind glass instead of oil, giving a steady white light for about a hundred hours before the core dulls; a spare core costs 2 Gold. The glass cracks if dropped, and the light shows its carrier to everything in the dark. About 18 Gold. [ Guild outfitter | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "perception",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

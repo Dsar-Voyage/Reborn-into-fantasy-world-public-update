@@ -1,0 +1,33 @@
+{
+  "Champion of the Spring Shearing": {
+    "id": "Champion of the Spring Shearing",
+    "components": {
+      "Quest": {
+        "name": "Champion of the Spring Shearing",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the oldest shepherd, reading the fair's rules aloud in the Shearing Pens",
+        "mainObjective": "Shear for the young widow's farm at the spring fair, and win the heather crown or see it won fairly",
+        "questLocation": "Shepherd's Rest",
+        "questStatement": "Asked at the Shearing Pens: the spring shearing fair needs one more shearer for a young widow's farm on the high moor, whose own shearer broke a wrist, and this year's fleece price decides whether she keeps her flock or sells it into the shepherds' cull pool. The champion's purse is 15 Gold and a crown of heather on an upturned bucket.",
+        "questDesignBrief": "An F-rank slow-life contest with a farm on the line. Shearing is a skill: learn it from the oldest shepherd in a day, from a sheepdog's patience, from animal handling, or by a cheat skill, which sheep can smell. The rounds are catching a ewe out of the pens, shearing it clean and fast, and rolling a fleece the judge will not unroll. Lambs escape constantly. A rival farm has rubbed the widow's pen with Wyvernbane cheese so no sheep will go in, and the tin-armoured ewes must be unbuckled before they can be sheared. Cheating is easy, and every farm on the moor is watching.\nComplication: Kevin Oduya has entered a ewe in full tin armour as a demonstration, and his Unique Skill makes him very hard to refuse when he asks to borrow the party's shearer.\nPays: the purse is 15 Gold, the widow pays 5 Gold and a wool cloak worth 12, and Tavish Peatmoor stands the champion's supper at The Last Bed Before Wyverns.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The spring shearing contest at Shepherd's Rest is over, the party has sheared for the widow's farm, and her fleece has sold at a price that lets her keep her flock. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "learn",
+        "status": "hidden",
+        "objectives": {
+          "learn": true,
+          "pens": true,
+          "shear": true,
+          "crown": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 235
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_shepherd_shearing": {
+    "id": "q05_shepherd_shearing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_shepherd_shearing",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Shepherd's Rest"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shearing Pens"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Champion of the Spring Shearing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Shearing Pens during the fair, watching the shearers, or asking the shepherds for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Champion of the Spring Shearing"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): from the top of a pen wall, between two fiddlers, the oldest shepherd reads the fair's rules aloud, then looks down at the party and asks if any of them can hold a sheep. A young widow from the high moor needs a shearer, her own having broken a wrist, and her flock depends on her fleece price. The purse is 15 Gold and a heather crown; she adds 5 and a wool cloak. The player may refuse; a lamb escapes past them regardless."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 224
+      }
+    }
+  }
+}

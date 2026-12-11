@@ -1,0 +1,24 @@
+{
+  "Little Sun Orb": {
+    "id": "Little Sun Orb",
+    "components": {
+      "Ability": {
+        "name": "Little Sun Orb",
+        "description": "Cup your hands and blow, and a floating orb of warm golden light rises and follows you at shoulder height for an hour, through dungeons, cellars and the back stairs of the Guild. Undead flinch from it and give it room, though it does them no holy damage; so does anyone with a hangover. Costs a little mana. It lights you as clearly as it lights the dark, so every archer in the room knows where you are, and a strong wind or a shadow spell can snuff it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 560
+      }
+    }
+  }
+}

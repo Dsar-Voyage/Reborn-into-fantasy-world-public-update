@@ -1,0 +1,30 @@
+{
+  "cue_private_tutor": {
+    "id": "cue_private_tutor",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_private_tutor",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Private Tutor"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]each|[Ee]xplain|[Ll]esson|[Tt]utor|[Rr]eading|[Ll]etters\\b|[Ss]tudent|[Hh]istory|[Ll]earn"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Tt]each|[Ee]xplain|[Ll]esson|[Tt]utor|[Rr]eading|[Ll]etters\\b|[Ss]tudent|[Hh]istory|[Ll]earn)/.test(_A)){skip=true;}else{var K='cue_private_tutor',T='Private Tutor',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Private Tutor: when someone needs to learn or understand something, the character explains it patiently, at the right level and with an example from the listener's own life. Extra result: a companion or stranger they teach grasps a letter, a sum, a rule of etiquette or a piece of history at once, and households they teach in tend to let slip one secret over the lesson. Children respect them grudgingly; parents trust them; an adult adventurer who cannot read asks them quietly for help.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 420
+      }
+    }
+  }
+}

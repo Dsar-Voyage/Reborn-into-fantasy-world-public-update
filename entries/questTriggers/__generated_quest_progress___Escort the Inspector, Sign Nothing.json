@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Escort the Inspector, Sign Nothing": {
+    "id": "__generated_quest_progress__/Escort the Inspector, Sign Nothing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Escort the Inspector, Sign Nothing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Castle's inspector has come out of The Furnace Below alive, with the delivery note unsigned and a finding on how the weapons are leaving. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Escort the Inspector, Sign Nothing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 279
+      }
+    }
+  }
+}

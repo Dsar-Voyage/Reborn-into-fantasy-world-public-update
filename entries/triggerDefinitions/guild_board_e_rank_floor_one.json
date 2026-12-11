@@ -1,0 +1,45 @@
+{
+  "guild_board_e_rank_floor_one": {
+    "id": "guild_board_e_rank_floor_one",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_e_rank_floor_one",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "quest-status",
+            "questId": "The First Dungeon, Floor One",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The First Dungeon, Floor One"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): an E-rank request goes up where the party will see it: mapping the First Dungeon's first floor. Name it and its pay in a sentence. No ceremony."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 680
+      }
+    }
+  }
+}

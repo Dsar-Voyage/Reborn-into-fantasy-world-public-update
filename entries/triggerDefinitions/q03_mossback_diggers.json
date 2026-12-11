@@ -1,0 +1,49 @@
+{
+  "q03_mossback_diggers": {
+    "id": "q03_mossback_diggers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_mossback_diggers",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mossback Grove"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Walking Cottage"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Diggers in Mandrake Hollow",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party visiting the Walking Cottage in Mossback Grove, buying herbs or tea from the hermit, or asking about work or the trouble in the grove?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Diggers in Mandrake Hollow"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the bench on the Walking Cottage's back, Winifred Mossop inspects the party's boots, then their faces, and pours nettle tea while the whole house creaks and shifts under them. She tells them about the crew in Mandrake Hollow, the trampled saplings and how the house has walked twice this month, and asks them to make it stop before sunset, when she pulls up the ladder. She offers 20 Gold and a seed cake. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
+  }
+}

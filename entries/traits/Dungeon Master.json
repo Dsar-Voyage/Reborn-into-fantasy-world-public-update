@@ -1,0 +1,66 @@
+{
+  "Dungeon Master": {
+    "id": "Dungeon Master",
+    "components": {
+      "Trait": {
+        "name": "Dungeon Master",
+        "description": "🗝️ You are bound to a dungeon core, or you were and it followed you out. Dungeon Masters shape rooms, lay traps and sense every delver on their floors. You gain +10 dungeoneering, +5 crafting, +5 monster_lore, +2 intelligence and +30 mana, and start with a Lantern, Rope and a Monster Core Pendant. The Guild considers a dungeon a resource and its master a monster, and your power fades in open daylight.",
+        "traitNarrativeEffects": "A dungeon master thinks in floors, rooms and spawn points and reads any ruin like a ledger. Underground they are formidable: traps appear, corridors shift, monsters obey. Above ground they are a clever person with a lantern and a pendant that worries priests. The Guild clears dungeons without asking the master; one who runs a fair dungeon that pays out loot becomes an economy. Portrait: dark practical clothing with a long coat or robe, a lantern in hand or at the belt, a glowing core pendant at the chest, rope and tools, keys; eyes that catch light in the dark.",
+        "skills": [
+          {
+            "skill": "dungeoneering",
+            "modifier": 10
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Dungeon Sense",
+          "Trap Craft"
+        ],
+        "startingItems": [
+          {
+            "item": "Lantern",
+            "quantity": 1
+          },
+          {
+            "item": "Rope",
+            "quantity": 1
+          },
+          {
+            "item": "Monster Core Pendant",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
+  }
+}

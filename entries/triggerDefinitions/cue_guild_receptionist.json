@@ -1,0 +1,30 @@
+{
+  "cue_guild_receptionist": {
+    "id": "cue_guild_receptionist",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_guild_receptionist",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Guild Receptionist"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Gg]uild|[Cc]ounter|[Ff]il|[Ss]tamp|[Rr]eport|[Pp]aperwork|[Ff]orm|[Rr]egist)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_guild_receptionist',T='Guild Receptionist',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Guild Receptionist: at a Guild counter or over any paperwork the character's smile goes professional and their eyes go to the details: the wrong rank on a request, a forged signature, a report that leaves out the second wolf. Extra result: filing, registering or reporting goes through in half the time with no lost forms, and they know which clerk to ask for a rush. Fellow receptionists treat them as a colleague; adventurers start proposing to them, and they have a stamp for that.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 381
+      }
+    }
+  }
+}

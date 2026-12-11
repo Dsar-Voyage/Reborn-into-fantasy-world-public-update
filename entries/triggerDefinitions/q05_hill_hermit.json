@@ -1,0 +1,49 @@
+{
+  "q05_hill_hermit": {
+    "id": "q05_hill_hermit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_hill_hermit",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Hill Nobody Builds On"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Offering Cairn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Speak to the Hermit on the Hill",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Offering Cairn or on the hill, leaving an offering, or asking about the hut and the glowing summit?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Speak to the Hermit on the Hill"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a clan elder tying a ribbon at the cairn, its edge scorched brown, speaks to the party without looking at them, which is how things are done here. The hut on the summit glows at night, the potatoes come up charred, and someone must tell the Visitor to leave, which no elder can do without admitting twelve years of ignoring him on purpose. She offers 30 Gold from a felt purse. The player may refuse; she leaves the purse on the cairn anyway, untouched."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 211
+      }
+    }
+  }
+}

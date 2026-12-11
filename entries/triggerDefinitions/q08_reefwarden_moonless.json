@@ -1,0 +1,49 @@
+{
+  "q08_reefwarden_moonless": {
+    "id": "q08_reefwarden_moonless",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_reefwarden_moonless",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Reefwarden Light"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Wreck-Count Board"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Moonless Night at Reefwarden Light",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Reefwarden Light with the dragonkin keeper, or asking about the lamp, the auditor or the coming storm, rather than sailing past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Moonless Night at Reefwarden Light"
+          },
+          {
+            "type": "story",
+            "instruction": "REEFWARDEN OFFER (once): the keeper, in his buttoned Guild-blue coat, finishes chalking the day's number on the Wreck-Count Board, offers the party tea at a copper a cup and admits, very courteously, that someone has put out his lamp twice on moonless nights. He asks for watchers on the gallery at the Merchant's Guild's 30 Gold a night and adds 150 of his own for the culprits. He mentions the auditor and the storm. The player may refuse; he will thank them anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 317
+      }
+    }
+  }
+}

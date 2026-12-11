@@ -1,0 +1,40 @@
+{
+  "academy_gate_entrance_exam": {
+    "id": "academy_gate_entrance_exam",
+    "components": {
+      "TriggerDefinition": {
+        "name": "academy_gate_entrance_exam",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Entrance Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Entrance Exam Week",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Entrance Exam Week"
+          },
+          {
+            "type": "story",
+            "instruction": "EXAM WEEK (once): at the Academy's Entrance Gate a notice announces entrance exam week, with four rounds listed (written paper, mana measurement, practical, interview) and the examinations office's hours. Candidates crowd around it. Mention it in a sentence or two."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  }
+}

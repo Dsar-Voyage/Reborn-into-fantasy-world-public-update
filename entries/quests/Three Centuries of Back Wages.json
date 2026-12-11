@@ -1,0 +1,33 @@
+{
+  "Three Centuries of Back Wages": {
+    "id": "Three Centuries of Back Wages",
+    "components": {
+      "Quest": {
+        "name": "Three Centuries of Back Wages",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild clerk at the Gate Office, with an Ironhold Clans deed-holder",
+        "mainObjective": "Settle the golems' unpaid wages and decide the fate of the Unfinished Thing",
+        "questLocation": "Rustgear Deepworks",
+        "questStatement": "C-rank follow-up for the party that handled the requisition: the Clans want the Deepworks quiet for good, and the Guild clerk has noticed the brass ledger in the Back-Wages Vault, which records three hundred years of wages the golems have refused. Under Ironhold labour law, whoever pays them becomes their employer of record.",
+        "questDesignBrief": "A labour negotiation with a boss fight available. The Back-Wages Vault behind the Foreman Golem's Platform holds the coin, but the golems refuse money that did not come from management. The party must find a lawful management: the Clans' deed, a Moot commission, or themselves, employers of a dungeon full of golems. Labour law and a patient talk with the Foreman, an iron golem at the top of C, can settle terms; beating it works for a week. Then the machine: the Unfinished Thing is a Grudge Engine commissioned by the Moot, needing only Hammerdeep's governor wheel. Finished, it would try every grudge in Ironhold in a week, including the three hundred the Merchant's Guild has bought at Kettleforge.\nComplication: the moment the golems are paid, they ask their new employer for a work order, and refuse to stand idle.\nPays: the Clans pay 400 Gold for the Deepworks settled, and the golems' first wage packet is offered back to the party as a tip, and refusing it is a grave breach of etiquette.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Rustgear golems have been paid their back wages by a lawful employer, and the party has decided what is done with the Unfinished Thing: finished, dismantled or left. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "qNI4dnvF",
+        "status": "hidden",
+        "objectives": {
+          "management": true,
+          "foreman": true,
+          "engine": true,
+          "qNI4dnvF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  }
+}

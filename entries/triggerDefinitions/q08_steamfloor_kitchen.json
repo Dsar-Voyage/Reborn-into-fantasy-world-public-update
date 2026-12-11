@@ -1,0 +1,49 @@
+{
+  "q08_steamfloor_kitchen": {
+    "id": "q08_steamfloor_kitchen",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_steamfloor_kitchen",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Steamfloor Farm"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Steam Kitchen"
+          },
+          {
+            "type": "quest-status",
+            "questId": "What Sings Under the Kitchen",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Steamfloor Farm, eating in its kitchen or helping the family, or asking about work or the hot floor?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "What Sings Under the Kitchen"
+          },
+          {
+            "type": "story",
+            "instruction": "STEAMFLOOR OFFER (once): after the second bowl, while the grandmother sings at the stove corner, her son walks the party out to the terraces and admits in a low voice that the floor is getting hotter, the crack glows at night, and the Army wants them gone. He asks them to find what is under the kitchen without upsetting his mother, and offers 70 Gold of harvest money, which she must not see. The player may refuse; the third bowl is not optional."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 329
+      }
+    }
+  }
+}

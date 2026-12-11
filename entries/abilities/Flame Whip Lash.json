@@ -1,0 +1,24 @@
+{
+  "Flame Whip Lash": {
+    "id": "Flame Whip Lash",
+    "components": {
+      "Ability": {
+        "name": "Flame Whip Lash",
+        "description": "Draw a rope of fire from the palm and swing it at mid-range: fire damage on each lash, and a coil that can wrap a limb or snap the air in front of a beast. Wolves, horses and most monsters fear it and back off. Costs mana every turn it burns, so a long fight is expensive. It reaches about as far as a real whip and no further. A water mage douses it, a strong foe grabs the hot end and yanks, and indoors it has a habit of catching the curtains.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

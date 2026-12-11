@@ -1,0 +1,56 @@
+{
+  "Treaty Bridge": {
+    "id": "Treaty Bridge",
+    "components": {
+      "Location": {
+        "name": "Treaty Bridge",
+        "basicInfo": "Treaty Bridge is the only legal crossing of the Marchwater between the Kingdom of Verdania and the Imperial Confederacy: a three-arched stone bridge built under the treaty forty years ago and painted down the exact middle, the east half Verdanian blue and the west half Imperial red. A customs post stands at each end, a Verdanian guardhouse under the silver stag and an Imperial tollbooth under a bronze eagle, each with a customs officer and a few soldiers. Both sides check papers with exaggerated courtesy: bows, compliments, inspection of the other side's stamp under a glass, and a formal handshake on the centre line that can last a full minute while each officer waits for the other to let go first. Each side charges 1 Gold to cross and issues a printed receipt.\n\nThe bridge is under three days' walk west of Fort Greywatch, about three days by cart south of Gatehold, three days by cart west of Hajimari Village and two and a half days by carriage south-east of Valcastra. Play here is smuggling and catching smugglers, carrying papers that need two stamps, spotting spies, and settling the annual repainting dispute, when both sides repaint the centre line and argue for a week about one inch. Caravans, pilgrims, deserters and Visitors fleeing in either direction all cross here.",
+        "hiddenInfo": "The bridge was lengthened by one arch on the Confederate side thirty years ago, so by the treaty's own words the true middle now lies well inside the red half; both customs officers know, and neither will be the first to say it. Right now a crate marked 'commemorative plates' waits at the Imperial booth for the noon shift change, when both posts hold the handshake and nobody watches the carts, and inside it is a drugged Visitor with a teleportation cheat, bound west for Arcanum Foundry. At night the two customs officers play cards on the centre line by lantern light and are the best of friends.",
+        "x": -33,
+        "y": 27,
+        "radius": 2,
+        "region": "Western Marches",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Knight Order of Verdania",
+          "Imperial Confederacy"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 30
+        },
+        "visualTags": [
+          "stone bridge painted half blue half red",
+          "customs booths at each end",
+          "fast green border river",
+          "officers bowing on the centre line"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e80744d3-be11-46a4-85ad-9f2f1d8b398b.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Verdanian Guardhouse": true,
+          "Imperial Tollbooth": true,
+          "The Centre Line": true
+        }
+      },
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

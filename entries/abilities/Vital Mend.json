@@ -1,0 +1,24 @@
+{
+  "Vital Mend": {
+    "id": "Vital Mend",
+    "components": {
+      "Ability": {
+        "name": "Vital Mend",
+        "description": "Knit a wound closed with life mana, restoring health and stopping bleeding. Green light and small leaves of light that fade. Costs mana scaled to the wound. It cures nothing but damage, is painful to the undead and useless on golems, and it cannot restore what a curse keeps open.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Life Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
+  }
+}

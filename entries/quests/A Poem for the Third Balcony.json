@@ -1,0 +1,33 @@
+{
+  "A Poem for the Third Balcony": {
+    "id": "A Poem for the Third Balcony",
+    "components": {
+      "Quest": {
+        "name": "A Poem for the Third Balcony",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Nessaline Rowe, elven poetry scholar on the Lantern Walks",
+        "mainObjective": "Deliver Nessaline Rowe's sealed letter to a house elder's balcony at the appointed minute, unseen, and bring back the answer",
+        "questLocation": "Duskhollow",
+        "questStatement": "Request, made over glow-fern tea: the elven scholar who translates the Lantern Walks' blunt shop signs into flowery elvish would like a letter carried to the third balcony of a house elder at the exact minute it is expected, without anyone seeing who carried it. She says it is a poem. It is very carefully sealed.",
+        "questDesignBrief": "Deliver a love letter you did not write, except that it is not a love letter. It carries the Elder Queen's offer to receive the dark elves as family again, and Nessaline Rowe is the Court of the Deep Wood's envoy under a false name; a party can work that out by watching her watch the balconies, or by opening the letter, which is the rude way. Getting there means rope walks, lantern light, silent archers and a city where lateness is an insult. Romantic misunderstandings are welcome and teen rated: the elder's household may assume a courtship and blush accordingly.\nComplication: three house elders have already met her in secret, the others suspect a spy, and the third balcony's rival house has a watcher on the walk tonight.\nPays: Nessaline Rowe pays 150 Gold and a translation of the party's names into flowery elvish, which the baker will paint under his sign.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The letter has reached the house elder at the third balcony at the appointed minute without the carrier being identified, and the elder's answer has been brought back to Nessaline Rowe. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "letter",
+        "status": "hidden",
+        "objectives": {
+          "letter": true,
+          "route": true,
+          "nRIf5dpx": true,
+          "1x28mdZ5": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 282
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_crag_lantern": {
+    "id": "q05_crag_lantern",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_crag_lantern",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wyvern Crag"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shepherds' Approach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Lantern on the Crag at Night",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party camped at Shepherds' Approach, checking the Guild's lead box, or asking about the raids, the lantern or the cull?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Lantern on the Crag at Night"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the lead box in the cairn holds a C-rank request in the Beast Tamer's Lodge's careful hand: the wyverns' raids have doubled, the shepherds are pooling for a cull, and the Lodge pays 200 Gold for whoever is taking eggs. Under it a scrap in a shepherd boy's pencil adds 'lantern on the Crag at night' and is unsigned. Scratched in the cairn's stones is this year's tally of lost sheep. The player may refuse; the notice stays in the box."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 230
+      }
+    }
+  }
+}

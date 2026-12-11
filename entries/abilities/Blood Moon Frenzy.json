@@ -1,0 +1,24 @@
+{
+  "Blood Moon Frenzy": {
+    "id": "Blood Moon Frenzy",
+    "components": {
+      "Ability": {
+        "name": "Blood Moon Frenzy",
+        "description": "Let your blood boil: your pulse roars, your eyes go red, and for a scene your strength and speed rise sharply while you drain a little health every turn. Once a day. You are not very good at stopping, so the frenzy ends only when the fight does or a friend douses you with cold water. You cannot cast careful spells or talk anyone down while it lasts, and allies who stand too close may catch a stray swing. Afterwards you eat like three dwarves.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 639
+      }
+    }
+  }
+}

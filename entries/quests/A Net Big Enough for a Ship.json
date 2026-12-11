@@ -1,0 +1,33 @@
+{
+  "A Net Big Enough for a Ship": {
+    "id": "A Net Big Enough for a Ship",
+    "components": {
+      "Quest": {
+        "name": "A Net Big Enough for a Ship",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the castaway council under the figurehead of the Driftwood Fort",
+        "mainObjective": "Talk the net spirit out of catching a ship, or find her a ship willing to carry her",
+        "questLocation": "Isle of Lost Nets",
+        "questStatement": "Asked at the Driftwood Fort: the net spirit of the Weaver's Cave has finished a net a quarter of a league long on the north beach, its draw-cords gathered into her cave, and she watches the horizon every day. The Drakeford skin boat fleet sails past in four days and a Merchant's Guild cargo ship a day after. The castaway council would like nobody caught.",
+        "questDesignBrief": "A lonely spirit wants to travel, cannot leave her nets, and has decided to catch a ship to carry them, and her, wherever it was going. She does not understand that catching a ship is rude or dangerous. The party can talk with her in the Weaver's Cave, cut or hide the draw-cords, warn the fleet and the ship, or find a captain willing to tow a quarter of a league of net at a league a day, the strangest cargo on the eastern sea. If a ship is caught, freeing it without tearing three centuries of nets, or the spirit with them, is its own task. Careless cutting hurts her; sailors with axes will.\nComplication: the council's salvage ledger lists thirty years of lockboxes, some reported stolen rather than lost, and the spirit has read where every one came from.\nPays: the castaway council pays 35 Gold from finders' fees and the skin boat fleet 20 if it sails past uncaught, and the spirit reweaves anything the party lends her into something better.",
+        "completionCondition": {
+          "type": "story",
+          "query": "No ship has been caught against its will in the net spirit's ship-net, the spirit has a peaceful answer to her wish to travel, and the castaway council has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "cave",
+        "status": "hidden",
+        "objectives": {
+          "cave": true,
+          "why": true,
+          "ships": true,
+          "voyage": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 233
+      }
+    }
+  }
+}

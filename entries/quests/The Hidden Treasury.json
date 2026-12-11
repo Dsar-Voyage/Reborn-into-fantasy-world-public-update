@@ -1,0 +1,33 @@
+{
+  "The Hidden Treasury": {
+    "id": "The Hidden Treasury",
+    "components": {
+      "Quest": {
+        "name": "The Hidden Treasury",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild's dungeon registry office",
+        "mainObjective": "Open the Hidden Treasury in the First Dungeon and report what it holds",
+        "questLocation": "The First Dungeon",
+        "questStatement": "D-rank request: beyond the fifth-floor guardian's dais an unmapped door has begun to glow, and the registry wants whatever lies behind it opened, catalogued and reported. Someone has already been inside by another way, and the registry wants the hoard counted before it is gone.",
+        "questDesignBrief": "A puzzle vault more than a fight: runes, a key hidden on another floor, a guardian that tests rather than kills. Arcane lore, appraisal and dungeoneering lead. By Guild law the finder takes a fixed share; keeping more is theft the Guild will notice. Something inside should matter to a later story.\nComplication: a counterweighted wall on the fourth floor is the other way in, fresh boot prints lead from it, and the man who left them sells on Warehouse Row in Marisol and does not want to be catalogued.\nPays: the registry pays the finder's share of 150 Gold, or one named item from the hoard.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Hidden Treasury has been opened, its contents reported to the Guild registry, and the finder's share has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "kg2Ocjdc",
+        "status": "hidden",
+        "objectives": {
+          "key": true,
+          "kg2Ocjdc": true,
+          "ZmD-jz2s": true,
+          "jH-NY1jW": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  }
+}

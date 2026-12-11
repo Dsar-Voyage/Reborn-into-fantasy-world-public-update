@@ -1,0 +1,37 @@
+{
+  "Aggro Magnet": {
+    "id": "Aggro Magnet",
+    "components": {
+      "Trait": {
+        "name": "Aggro Magnet",
+        "description": "🧲 Every hostile creature in a fight wants to hit you first, and your body has adapted by healing fast: in combat your wounds close steadily, turn after turn. You gain +5 shield_defense and +30 health. Hard limits: the pull cannot be turned off, covers every hostile creature in the fight, and the healing works only during a fight. Side effect: allies are safe while you stand and you never are; sneaking past anything is impossible, because it turns to glare at you.",
+        "traitNarrativeEffects": "The subject is the party's wall whether they like it or not. Archers, mages and healers love travelling with them. Knights recognise a natural tank and healers keep tea ready after every fight. Thieves and scouts despair, because every stealth plan ends with a monster staring at the subject across a cave. Enemies ignore easier targets, letting allies flank, cast and retreat safely. Make the pull visible: heads turning, wolves changing course, a lich interrupting its own spell. The healing holds the subject up through long fights, but overwhelming damage still drops them. Shield defence grows with practice. Honest counters: too many enemies at once, burst damage, poison and curses that outpace the healing, stealth missions and any foe clever enough to ignore its instincts. Portrait: a battered shield on one arm and a dented, much-repaired set of travelling armour.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 581
+      }
+    }
+  }
+}

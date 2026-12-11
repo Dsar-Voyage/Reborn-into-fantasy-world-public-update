@@ -1,0 +1,33 @@
+{
+  "All in Order for the Inspector": {
+    "id": "All in Order for the Inspector",
+    "components": {
+      "Quest": {
+        "name": "All in Order for the Inspector",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ranulf vel Hargreave, commander of Fort Greywatch, on the stroke of the hour",
+        "mainObjective": "Decide how the Order's inspection of Fort Greywatch ends, and who pays you for it",
+        "questLocation": "Fort Greywatch",
+        "questStatement": "D-rank commission, offered with tea in the Commander's Tower: the fort commander would like the inspection in three days to go perfectly, and he has noticed that the scribe writing the new patrol log cannot spell 'Confederacy'. He offers to pay competent visitors to help the fort be exactly as it already is.",
+        "questDesignBrief": "A comedy dilemma with a traitor's neck in it. Helping him means rehearsing the garrison, fixing the false log and hiding the cellar door under the stair; it also gives the party the run of the fort and the tunnel to the reed bank. They can play along to gather proof, persuade the commander to confess, since he is no monster and has begun to wonder why the crossings increase, expose him at the inspection, or take his coin and lie. He surrenders gracefully and offers terms; the garrison all hold shares and will not fight a guest.\nComplication: the weekly crossings are Imperial scouts timing a march, the commander half suspects it, and the whole garrison has taken a share, so exposure ruins a hundred people and not one.\nPays: Ranulf vel Hargreave pays 120 Gold for a spotless inspection; the Order's inspector pays 100 for the truth; nobody pays for both.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Order's inspection of Fort Greywatch has taken place and ended in the outcome the party chose, a spotless deception, a confession or an exposure, and the party has been paid by whoever they served. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tea",
+        "status": "hidden",
+        "objectives": {
+          "tea": true,
+          "fort": true,
+          "choose": true,
+          "inspection": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 116
+      }
+    }
+  }
+}

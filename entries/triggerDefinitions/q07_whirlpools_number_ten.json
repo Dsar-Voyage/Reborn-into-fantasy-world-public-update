@@ -1,0 +1,44 @@
+{
+  "q07_whirlpools_number_ten": {
+    "id": "q07_whirlpools_number_ten",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_whirlpools_number_ten",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Numbered Whirlpools"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Number Ten Turns the Wrong Way",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Numbered Whirlpools, riding the teacup, fishing the race's edge, or asking the cape fishermen about the new whirlpool?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Number Ten Turns the Wrong Way"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a tarred cape fishing boat comes alongside, and a fisherwoman holds up the lighthouse chart with a pencilled Number Ten between Seven and Nine. Her brother's boat went to look at it last spring tide and has not come back, it opens again in nine days, and the villages have pooled 80 Gold for whoever brings the crew home. Half the village is arguing about a memorial plaque. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 302
+      }
+    }
+  }
+}

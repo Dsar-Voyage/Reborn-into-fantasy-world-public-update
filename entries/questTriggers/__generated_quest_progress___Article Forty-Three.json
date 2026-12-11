@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Article Forty-Three": {
+    "id": "__generated_quest_progress__/Article Forty-Three",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Article Forty-Three",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has finished the trial week on Moonfall Ryokan's night desk and the landlady has accepted their article forty-three, or dismissed them for good. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Article Forty-Three"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 397
+      }
+    }
+  }
+}

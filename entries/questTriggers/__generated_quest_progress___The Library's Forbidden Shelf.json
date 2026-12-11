@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Library's Forbidden Shelf": {
+    "id": "__generated_quest_progress__/The Library's Forbidden Shelf",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Library's Forbidden Shelf",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The whispering book on the forbidden shelf has been explained and contained or set free, and the sleeping students are awake and safe. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Library's Forbidden Shelf"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  }
+}

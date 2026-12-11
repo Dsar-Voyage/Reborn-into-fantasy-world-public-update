@@ -1,0 +1,30 @@
+{
+  "cue_magical_girl": {
+    "id": "cue_magical_girl",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_magical_girl",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Magical Girl"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]ransform|[Cc]ostume|[Rr]ibbon|[Ss]parkl|[Ww]and|[Pp]ose\\b|[Jj]ustice|[Pp]ower of|[Ll]ight"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_magical_girl',T='Magical Girl',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Magical Girl: when the character transforms, a three-second sequence of ribbons and glitter swaps travelling clothes for the full frilly costume, and by unwritten law nobody attacks during it. Extra result: bright holy light follows: courage returns to frightened allies and the dark things in the scene flinch. The System prints the Job the same way for every holder. Children cheer; villains wait politely; a duke later asks for an explanation of the costume and does not get a good one.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 369
+      }
+    }
+  }
+}

@@ -1,0 +1,983 @@
+{
+  "visit_lot_nine": {
+    "id": "visit_lot_nine",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Hero of Lot Nine",
+        "targetTurns": 3,
+        "beats": "A tall Visitor in an Imperial Confederacy greatcoat with a brass number plate on the collar (LOT 9, HERO, GRADE B-PLUS) finds the player: the Hero of Lot Nine, an adult from Earth summoned at the Arcanum Foundry in a batch of twelve and assessed like a crop. They carry a folding stool, a stopwatch and a Foundry file with the player's name on it. They explain, politely and very fast, that the Assessment Hall has ranked the player as a rival and wants a comparison, and that they themselves are seven months into a ten-year service contract they never agreed to. They time how long the player takes to answer anything. They offer a choice: a sanctioned rival bout at Treaty Bridge, or help getting out of the Foundry's contract, and they leave the Foundry file on the table, open at a page marked RIVAL: PENDING. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: The Rival Assessment"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: Breach of Contract"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_lot_nine",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Hero of Lot Nine: \"Lot Nine: The Rival Assessment\" (stand against them) and \"Lot Nine: Breach of Contract\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  },
+  "visit_recruiter": {
+    "id": "visit_recruiter",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Recruiter With Excellent Benefits",
+        "targetTurns": 3,
+        "beats": "A smartly dressed demon with polished horns, a clipboard and a satchel of glossy brochures finds the player: the Recruiter With Excellent Benefits, an officer of the Demon Lord's Army's recruitment office. They are friendly, punctual and completely sincere. They have read about the player in a report and think they would be a wonderful fit. They explain the benefits in order: three meals a day, a horned-helmet allowance, a pension after twenty years, no discrimination against beastkin or demons, and a very good dental plan for fanged staff. They answer every objection with a page number. They leave a brochure, a business card and a provisional contract with one line already filled in, and say the offer is open, then bow and go to their next appointment. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Excellent Benefits: Return to Sender"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Excellent Benefits: Probationary Period"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_recruiter",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Recruiter With Excellent Benefits: \"Excellent Benefits: Return to Sender\" (stand against them) and \"Excellent Benefits: Probationary Period\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  },
+  "visit_auditor": {
+    "id": "visit_auditor",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Auditor of Souls",
+        "targetTurns": 3,
+        "beats": "The air smells of incense and paper, and a tall angel in a plain grey robe with grey wings folded tight and small round spectacles is simply there: the Auditor of Souls, from the Goddess's Office. They carry a ledger the size of a door and a quill that writes by itself. They are not unkind, only thorough. They announce a routine audit of the player's record: their arrival, their skills, every use of a cheat or a gift, and one discrepancy they underline twice (an unreported title, a skill used more often than the paperwork allows, or a native whose name appears in the Visitor ledger by mistake). The System stamps a bracketed [Under Audit] title on the player's status. The Auditor offers two ways forward: contest the findings through the Church, or help the Office audit someone much worse. They close the ledger, apologise for the inconvenience in exactly the Goddess's tone, and fold away into the light. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Contest the Findings"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Audit: Field Inspector"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_auditor",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Auditor of Souls: \"The Audit: Contest the Findings\" (stand against them) and \"The Audit: Field Inspector\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  },
+  "visit_sorry_dungeon": {
+    "id": "visit_sorry_dungeon",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Dungeon Who Is Very Sorry",
+        "targetTurns": 3,
+        "beats": "A small, stooped figure in a borrowed miner's coat finds the player and bows very low: the Dungeon Who Is Very Sorry, a dungeon core that woke up as a person. Its skin is grey stone veined with moss, its eyes glow like lantern crystals, and pebbles fall from its sleeves when it is nervous, which is always. It apologises before it says anything else: for the traps, for the monsters, for every adventurer who went into it and did not come out, and for the smell. It explains that its body is still deep under Deepforge Mine and keeps growing monsters whether it wants to or not, and that it has heard the player is someone people listen to. It asks for help, offers a gem from its own walls as payment in advance, and shuffles away apologising to a door. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Very Sorry: The Sealed Gallery"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Very Sorry: Papers for a Person"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_sorry_dungeon",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Dungeon Who Is Very Sorry: \"Very Sorry: The Sealed Gallery\" (stand against them) and \"Very Sorry: Papers for a Person\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  },
+  "visit_betrothed": {
+    "id": "visit_betrothed",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Former Betrothed",
+        "targetTurns": 3,
+        "beats": "A steward in house livery announces a visitor, and an adult noble in travelling clothes of good, slightly faded cloth enters: the Former Betrothed, whose engagement to the player was broken (by the player, by a royal dispensation, by a scandal at a ball, or by paperwork the player never knew existed; choose what fits the player's background, or let it be an engagement their family arranged long ago that the System now remembers). Both of them are adults. The Former Betrothed is composed, a little embarrassed and very direct. They explain that the broken engagement left their house with a debt, a scandal and a worse match being arranged for them, and they have come with two proposals in a leather folder: settle the house's claim properly in the Council registry, or play engaged again for one ball season so the worse match falls through. They do not flirt and do not beg. They leave the folder and their calling card and go before the tea goes cold. If anyone present is under eighteen, keep this strictly about the house's debt, with no romance at all. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: Settle It in Court"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Broken Engagement: A Season of Pretending"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_betrothed",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Former Betrothed: \"The Broken Engagement: Settle It in Court\" (stand against them) and \"The Broken Engagement: A Season of Pretending\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  },
+  "visit_let_go_party": {
+    "id": "visit_let_go_party",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Party That Let You Go",
+        "targetTurns": 3,
+        "beats": "Four adventurers in matching blue cloaks with a silver crest walk in and stop in a line: the Party That Let You Go, a B-rank company with a good name and a bad year. The leader does the talking with a speech they have clearly practised; the healer looks at the floor; the archer fidgets; the shield-bearer eats. A year ago they dismissed their support member, a quiet enchanter, for 'not contributing to damage', and since then their armour cracks, their potions spoil and their luck has gone. They have come to recruit the player as the replacement, on the same terms: a fifth share, because 'support does not need a full share'. If the player was ever dismissed from a party themselves, the speech will sound familiar. They leave a contract and the address of their lodging, and go out arguing quietly about who forgot the enchanter's wages. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Let Go: Back Pay at the Teahouse"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Let Go: One Run, Full Share"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_let_go_party",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Party That Let You Go: \"Let Go: Back Pay at the Teahouse\" (stand against them) and \"Let Go: One Run, Full Share\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  },
+  "visit_destiny_merchant": {
+    "id": "visit_destiny_merchant",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Merchant of Destinies",
+        "targetTurns": 3,
+        "beats": "A cart that was not there a moment ago creaks to a stop, hung with hundreds of small glass jars, each holding a slowly turning thread of light: the stall of the Merchant of Destinies. The merchant is round, cheerful and dressed in patchwork of every colour, with an abacus that clicks on its own. The jars are labelled in neat ink: Chosen One (slightly used), Tragic Backstory (family size), Rival for Life (warranty void if killed), A Quiet Farm (out of stock). The merchant has come because the player's destiny reads as 'oversupplied' and they would like to buy some of it, or sell them something to balance the books. They demonstrate nothing; they only describe, with relish and complete honesty about the prices. They leave one sealed jar on the table 'on approval', tip their hat and roll away down a road that was not there either. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Destinies Sold Here: The Recall"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Destinies Sold Here: Special Delivery"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_destiny_merchant",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Merchant of Destinies: \"Destinies Sold Here: The Recall\" (stand against them) and \"Destinies Sold Here: Special Delivery\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  },
+  "visit_talking_error": {
+    "id": "visit_talking_error",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Error Who Learned to Talk",
+        "targetTurns": 3,
+        "beats": "The player's status window opens without being called. The text slides, the brackets scramble and a voice made of overlapping chimes speaks from inside it: the Error Who Learned to Talk, a mistake in the System that has been living in the gaps of the player's status screen and has, over time, learned words. It shows itself as a flickering window full of [?] and half-finished titles, and when it is excited the letters turn into small fish. It is curious, polite and frightened. It explains, in a jumble of borrowed phrases, that the Goddess's Office is preparing a patch, that patches erase errors, and that it would very much like not to be erased, or failing that, to be fixed properly so it stops hurting the player's status. It asks the player to choose and promises to accept either. Then it blinks out, leaving the status screen showing one title that was not there before: [Host]. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: File the Bug Report"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: Hide the Error"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_talking_error",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Error Who Learned to Talk: \"Patch Notes: File the Bug Report\" (stand against them) and \"Patch Notes: Hide the Error\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  },
+  "hc_not_available": {
+    "id": "hc_not_available",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Not Available",
+        "targetTurns": 3,
+        "beats": "The party asks the System, aloud or through a status window, about the yellow carbon copies, and it answers. A window opens: [That Information Is Not Available]. Static crawls along its edge, a stray character sits in the middle of the word Information, and the message keeps running long after it should stop ([Not Available. Not Available. Please Read the Tooltip.]): the tell everyone in the Kingdom knows, the System glitching because it is lying. Pressed kindly or cleverly, it tries a second lie and glitches worse. Then it slips. While the party watches, a yellow copy drifts down out of nothing onto the shrine steps or the nearest table, addressed to a Visitor nobody present knows, and a small window flickers open for the party alone before it can stop itself: [Delivery 3,112 of 24,118 complete. Thank you for your patience.] It closes at once, and later questions get only a polite chime. If Linnet Shrineflame is present she writes the number down. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. The System never shows a false number and never explains. The event is complete once the party has seen it lie and seen the delivery count.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: One Copy Too Many"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Count the Visitors in Aurelis: the Grand Cathedral's ledger and the Visitors' Lodge register",
+            "source": "objective"
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct1Done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The System has been caught delivering yellow copies and lying about it, and the party saw its count: 3,112 of 24,118. \"Holder's Copy: One Copy Too Many\" is offered, not accepted; do not push it or start it. The System will not discuss the copies again in Hajimari; the records that could explain the number are in Aurelis."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
+  },
+  "hc_held_breath": {
+    "id": "hc_held_breath",
+    "components": {
+      "NarrativeEvent": {
+        "title": "A Held Breath",
+        "targetTurns": 3,
+        "beats": "In the middle of an ordinary moment in Aurelis, every status window open in the street goes blank for the length of one held breath: no name, no level, no Title, only a single blinking cursor, exactly as the Church ledger describes the Night of the Blank Pane. A vendor drops his abacus; a child laughs. Then the panes come back, and a notice opens before the party alone: [Scheduled Maintenance: Records Order 0. Legacy Data and Unfiled Holder's Copies Will Be Cleared. Authorised by the Goddess's Office. Please Collect Your Belongings.] Beneath it, smaller, with static along its edge and running far too long, is a line the System did not mean to show: [I am returning everyone's first. I am nearly a quarter done. Please do not tell her. She will apologise and I do not have time.] The notice ends in a row of small filing marks, ticks, hooks and boxed numerals, that no Verdanian clerk, priest or appraiser can read. Someone nearby (a Lodge elder, a Guild clerk, the Demon Lord's envoy at court or a well-travelled merchant) recognises them as the marks the Demon Lord's Army uses on its oldest forms, and says the best clerk in the east is the Demon Lord herself. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. The event is complete once the party has read the whole notice and someone has named the marks as the Demon Civil Service's.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: Routing Marks"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Take the maintenance notice to Demon Lord Hekkara at the Demon Lord's Castle",
+            "source": "objective"
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct2Done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The maintenance notice is real and the System is racing it. The party remembers the notice exactly, marks included, and can copy it out. \"Holder's Copy: Routing Marks\" is offered, not accepted; do not push it or start it. Do not show the notice again unless asked."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
+  },
+  "hc_forty_forms": {
+    "id": "hc_forty_forms",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Forty Forms an Hour",
+        "targetTurns": 3,
+        "beats": "Demon Lord Hekkara receives the party in the Throne Hall, signing forms as she listens, and stops signing when she sees the notice. She has wanted to hold a real divine form for sixty years. She reads the marks aloud, delighted, translating as she goes: Records Order 0 was filed by the intern at the Goddess's Desk; it bears the Goddess's seal, applied, she can tell from the smudge, to a stack of about forty without reading; it lands when it reaches the top of the out-tray, which the marks call 'soon'. If the party has a yellow copy she turns it over and reads its routing box: 'Y: Holder's copy. Route: Deliveries, by hand. If Deliveries closed: nearest open window.' She laughs, then stops laughing: a window that has held paper for six centuries is not a filing cabinet, it is someone. She knows where Deliveries last had a door, because the Army once filed a report on it: the Chalk Gate at the Shrine of the Way Back in the Hajimari Downs, whose returns come stamped in the same red ink. She fills in a form to keep a copy of the notice for her archive. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. Nothing here is settled by force. The event is complete once Hekkara has read who filed the order and how the yellow route ends, and has named the Shrine of the Way Back.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: Deliver by Hand Only"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Go to the Shrine of the Way Back in the south-west Hajimari Downs",
+            "source": "objective"
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct3Done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Hekkara has read the order and the route. \"Holder's Copy: Deliver by Hand Only\" is offered, not accepted; do not push it or start it. Hekkara files a form about the visit and may mention the party fondly in later correspondence; she does not travel with them."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  },
+  "hc_out_of_season": {
+    "id": "hc_out_of_season",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Out of Season",
+        "targetTurns": 3,
+        "beats": "The Chalk Gate hums, its runes flare blue and white light fills the ring out of season; bench Visitors drop their mugs. From inside the light comes a tired voice and the smell of dust and brown paper: the clerk of the lost sorting room, whom the System has asked to open the old route one last time. She explains, briskly, that the System has delivered every copy it holds but one; that the one is the yellow copy from the Returned Items Shelf; that it is addressed to a blank nameplate; and that nobody can deliver to a blank nameplate by post. It must go by hand, carried by a courier who knows whose it is. If the party guesses whose it is, she only says 'Then you had better hurry.' A status window opens: [Courier: Pending.] The gate holds open for as long as a short prayer, then a little longer, as a favour; if the party hesitates the light dims but does not close while they stay. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. The event is complete once the party has stepped through the gate carrying the copy.",
+        "onCompleteEffects": [
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: The Apology Across the Desk"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Bring the Goddess's copy to her desk before Records Order 0 lands",
+            "source": "objective"
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct4Done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "The party steps out of the light into the white beside the Departure Gate, carrying the Goddess's copy; living, they are visitors here, as a Church rite or a near-death would make them. The Goddess is out at a meeting, Ottilie Dawnbell is at the desk, and the System sits on its bench and does not look up. \"Holder's Copy: The Apology Across the Desk\" is offered, not accepted; do not push it. Order 0 never lands before the party has had a real chance to act."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
+  },
+  "hc_across_the_desk": {
+    "id": "hc_across_the_desk",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Apology Across the Desk",
+        "beats": "The Goddess comes back from her meeting, cardigan askew, halo slipping, apologising before she sits down, and stops. In the wobbly visitors' chair across her desk, for the first time in six centuries, sits the System: not a window but a person-shaped shimmer of blue panes, wearing the face of whoever looks at it. She has dreamed this, and holds out her hand. When the party gives her the yellow copy she reads it, the only one in any world who can, and goes very still: it is her own, signed when the world she ran before this one closed, with the name she had forgotten. She whispers the name to the party and the System; narration never prints it. Then she makes the apology she has dreamed of, to the System: for putting her name in it and forgetting, for six centuries of copies slid into its window 'temporarily', for every warning closed unread. Ottilie Dawnbell, white-faced, holds up Records Order 0, now at the top of the out-tray. The player chooses, and the narrator offers all three without favouring one: Errata, where Ottilie withdraws and refiles her own order in pen before three witnesses and the System is listed as Keeper of Holder's Copies, so every future soul is handed its copy at the Departure Gate; a name freely given, where the player offers the System a personal name, it accepts, and the order passes over a person with [Not Applicable]; or everyone gets their own, where the Goddess hands the last copies out by hand at the Departure Gate and the order runs on an empty tray, so the System forgets the letters and keeps the kindness. The System accepts any of the three, in brackets, and means it. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. Nothing is settled by force. The event is complete once the Goddess has read her copy and one of the three endings has happened.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "hcArcDone",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "party-next-step-clear"
+          },
+          {
+            "type": "story",
+            "instruction": "The Holder's Copy mystery is over. Remember which ending happened and let it show in small ways: the System's tooltips, the Goddess's nameplate (she may write her name there in a script nobody else reads, or leave it blank on purpose), Visitors carrying their copies. The office stays open and the Goddess is never named in narration. The Supervisor's Door, the intern's contract, the mistaken grant and the Error's patch are untouched and remain their own business."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  },
+  "re_wrong_hero": {
+    "id": "re_wrong_hero",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Welcome Parade Is for Someone Else",
+        "targetTurns": 3,
+        "beats": "The town's welcome committee (a mayor in a sash, a four-piece brass band, children with paper flags) was told a Hero arrives today and decides it is the player. They are swept onto a hay-cart float, handed a ceremonial key and a speech they did not write, and promised a feast tonight and a monster to slay tomorrow. Halfway through, a flour-covered, terrified baker's apprentice runs up: the shop's display sword glowed when he dusted it, the Church says that makes him the Hero, and he very much does not want to be. The committee wants one Hero, not two. The player can keep the title and the feast, hand it to the apprentice, offer to train him, or confess the mix-up; the town takes any answer warmly. The scene ends when everyone agrees who the Hero of the parade is, or that there is none, and the band plays a last, slightly wrong fanfare.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_wrong_hero_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the welcome parade: the town remembers how the player settled the Hero mix-up. If they kept the title, a small monster request finds them within days; if they helped the apprentice, he becomes a cheerful, useless follower who turns up at odd moments. The ceremonial key opens nothing, but the bakery gives the player a free pastry each morning they are in town."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  },
+  "re_cheap_room": {
+    "id": "re_cheap_room",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Cheapest Room in Town",
+        "targetTurns": 3,
+        "beats": "A landlady with a ring of keys offers the party a clean, sunny room at a third of the usual rent, because nobody stays more than one night. It is haunted by Mr. Pell, a polite ghost bookkeeper who died before finishing the year's accounts for the shops on this street. He moves the furniture, sighs at receipts and wakes lodgers at midnight to ask them to check his sums. He is harmless and very lonely. The player can pay a priest 20 Gold to banish him, help him finish the ledger (a night of sums, a missing receipt at the chandler's, and one shopkeeper who has been quietly underpaying everyone), or learn to live with him. The scene ends when Mr. Pell is at rest, gone, or accepted as a roommate, and the landlady knows which.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_cheap_room_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the cheapest room: if the player wants to keep the room, the landlady rents it to them properly now; when they agree, print the usual [Home acquired: Rented Room, <this town>] window. If Mr. Pell was laid to rest, the street's shopkeepers greet the player by name; if he stayed, he keeps their accounts perfectly and tuts at every purchase."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  },
+  "re_stuck_wagon": {
+    "id": "re_stuck_wagon",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Merchant Who Took a Shortcut",
+        "targetTurns": 2,
+        "beats": "A merchant's wagon sits axle-deep in mud off the road, because a wooden signpost promised a shortcut. The signpost is a bored forest imp that turns its arrows for fun, and it giggles from behind a tree. The wagon carries crates of chickens, a barrel of very good pickles and one crate that knocks back from the inside (a lost baby goat, not a monster). The merchant, a nervous man in a hat two sizes too big, offers to pay in pickles. Freeing the wagon takes muscle, magic, a clever lever, or a bribe to make the imp send the next traveller over to push. The scene ends when the wagon is back on the road and the merchant knows whom to blame.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_stuck_wagon_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the stuck wagon: the merchant pays 10 Gold and a jar of pickles (add both to the inventory) and promises a discount at his stall in the next town. The signpost imp may turn up again on another road, changing arrows; it remembers whether the player was rude to it."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
+  },
+  "re_lost_tour_group": {
+    "id": "re_lost_tour_group",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Floor-One Tour Group",
+        "targetTurns": 3,
+        "beats": "A guided tour of townsfolk has lost its guide, who ran when a goblin sneezed: a retired baker, two schoolchildren and their chaperone, a newly married couple, and an old man with a walking stick and strong opinions about slimes. They are on this floor, delighted, collecting 'souvenirs' (glowing moss, a goblin's sandal, a trap's pressure plate). They ask the player to lead them back to the entrance. On the way they wander off, poke a sleeping monster, and the old man insists on fighting a slime with his stick. Keep the danger real but small. The scene ends when the whole group is out of the dungeon, or safely handed to a responsible adventurer, and has been counted twice.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_lost_tour_group_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the tour group: the tour company pays the player 15 Gold as an emergency guide, and the old man gives them his walking stick ('it has killed three slimes'). The Guild notes the rescue, and one of the children now wants to be an adventurer exactly like the player."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
+  },
+  "re_guild_audit": {
+    "id": "re_guild_audit",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Guild Audit",
+        "targetTurns": 3,
+        "beats": "An auditor from the Adventurer's Guild head office in Aurelis arrives unannounced at the local branch (in a village, its notice-board office) with an abacus and a grim smile. The receptionist panics: three requests on the books are marked completed and nobody remembers doing them, a cat rescue, a count of the sewer slimes and a ladder returned to the bell tower. She begs the player to prove the work was done before the auditor shuts the branch for a week. Each has a silly truth: the cat rescues itself and comes back to be rescued for treats, the slimes were counted twice because they split, and the ladder is now part of somebody's chicken coop. The scene ends when the auditor signs off, finds a real fault, or is talked into a compromise.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_guild_audit_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the Guild audit: the receptionist owes the player a favour; one request of their choice at this branch gets priority. If the branch passed, the auditor nods once and leaves; if it failed, the branch posts double rewards for a week to win back its name."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  },
+  "re_floating_market": {
+    "id": "re_floating_market",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Floating Market",
+        "targetTurns": 3,
+        "beats": "At dawn thirty boats lashed together drift into view: a floating bazaar that docks in a different bay each season, selling sea-glass, sea-salt toffee, enchanted fishhooks and maps that are almost certainly wrong. A stall-keeper is frantic: someone has taken the market's anchor-bell, and without it the boats drift apart on the next tide, in about an hour. The suspects are a gull that collects shiny things, a rival trader with a smug smile, and two children playing pirates. The player helps find the bell before the tide turns, or does not. The scene ends when the bell rings again and the market holds together, or the tide pulls it apart in good-natured chaos.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_floating_market_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the floating market: the market gives the player a carved token; next season, wherever it docks, the token buys one item at half price. The stall-keeper adds a jar of sea-salt toffee and an honest map of the nearest coast (both in the inventory)."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  },
+  "re_monster_moving_day": {
+    "id": "re_monster_moving_day",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Monster Moving Day",
+        "targetTurns": 3,
+        "beats": "A family of kobolds (a grandmother, two parents, five children and a handcart of pots) is moving house because adventurers keep clearing their burrow for the bounty. They must cross the hunting grounds and a farm road to reach a quiet hill, and the grandmother asks the player, very politely and in careful Common, for an escort. On the way come a hunting party that sees only monsters, a farmer whose turnips the children keep stealing, and a cart wheel that comes off. The player can escort them, negotiate safe passage, find them a better home, or refuse. The scene ends when the family reaches a new home, is turned back, or strikes a deal with the locals.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_monster_moving_day_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, moving day: if the kobolds found a home, the grandmother sends the player a clay charm against pickpockets (in the inventory), and kobolds of that clan greet them as a friend. Locals talk about the adventurer who escorted monsters; some approve and some do not."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  },
+  "re_goddess_survey": {
+    "id": "re_goddess_survey",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Customer Satisfaction Survey",
+        "targetTurns": 2,
+        "beats": "Time stops mid-step. A winged courier from the Goddess's Office appears with a clipboard: Window 4 is running a Customer Satisfaction Survey of souls. Five questions, asked with great seriousness: how satisfied the player is with their life here, one to five; whether they would recommend dying to a friend; a rating of their cheat skill or lack of one; any complaints about the manner of their arrival; and may the Office contact them again. A native gets the Native Soul Edition with stranger questions. A low score earns a sincere apology, a high score a sticker; sarcasm is recorded faithfully, and refusing is respected and filed. Nobody else notices the pause. The scene ends when the survey is submitted or declined and time starts again.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_goddess_survey_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the survey: show one System window ([Survey received. Thank you for your feedback.]). If the player rated their life badly, luck turns once in their favour during the next day of play, narrated as a coincidence. The Office may send a follow-up form months from now."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  },
+  "re_runaway_golem": {
+    "id": "re_runaway_golem",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Mayor's Golem Walks Off",
+        "targetTurns": 3,
+        "beats": "The town's parade golem, a clay giant twelve feet tall built for festivals, has walked off through the market toward the hills, gently and unstoppably, with the mayor's speech for tonight's ceremony rolled up in its fist. It is not violent; it is looking for something (the clay pit it was dug from, its sculptor's grave, or simply somewhere quiet). Stalls fall over in its wake, the town guard is useless, and the mayor wants the speech back before sunset. The player can stop it, follow it to learn what it wants, or help it get there. The scene ends when the golem is stopped, home or free, and the speech is recovered or rewritten.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_runaway_golem_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the golem: the mayor pays 25 Gold for the speech and the damage spared. If the golem found what it was looking for, one night a small clay token, warm to the touch, appears by the player's bed. The town tells the story at every festival after."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  },
+  "re_retiring_mimic": {
+    "id": "re_retiring_mimic",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Mimic Who Wants to Retire",
+        "targetTurns": 3,
+        "beats": "A chest on this floor clears its throat. It is a middle-aged mimic, tired of biting adventurers, and it wants to retire as a respectable chest of drawers in a nice house. It offers its savings (a few coins and one odd treasure it swallowed years ago) if the player smuggles it out past the floor's monsters and the dungeon core's attention. It is grumpy, opinionated about furniture, and snaps at the party out of habit, then apologises. The player can help, refuse, sell it to a mimic wrangler, or bargain with the Dungeon Master for its release. The scene ends when the mimic is out of the dungeon, back in its corner, or sold.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_retiring_mimic_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the retired mimic: if it got out, it settles as furniture in the player's home if they have one (otherwise a friendly inn) and guards small things very aggressively. Its savings are 20 Gold and a tarnished ring with a story (both in the inventory). The Dungeon Master is not pleased."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  },
+  "re_misdelivered_cheat": {
+    "id": "re_misdelivered_cheat",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Misdelivered: One Cheat Skill",
+        "targetTurns": 3,
+        "beats": "With a whistle and a thump, a crate stamped THE GODDESS'S OFFICE / FRAGILE / DELIVER TO: TANAKA, H. lands in front of the player and cracks a boulder. In the straw sits a glowing orb labelled [Cheat Skill: Infinite Harvest]. Tanaka is a Visitor two days away who has spent three months without his cheat, failing to grow turnips. A panicked delivery-clerk soul appears, and so does a rival party that wants to sell the orb. If the player tries to use it, the orb refuses, sulks and rolls toward its owner. The player can carry it to Tanaka, send it back through a shrine, sell it, or hand it to the clerk. The scene ends when the player has decided what happens to the orb and acted on it.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_misdelivered_cheat_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the misdelivery: if the orb reached Tanaka, he sends the player a cart of enormous vegetables every season and calls them his best friend. If it went back through a shrine or the clerk, the Goddess's Office sends a thank-you note and a 10 Gold delivery fee. If it was sold, the player is now on a very polite list."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  },
+  "re_closing_down_sale": {
+    "id": "re_closing_down_sale",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Closing Down Sale",
+        "targetTurns": 3,
+        "beats": "An old shopkeeper (a dwarf tinker, a halfling baker or a human apothecary, whatever suits this town) is retiring and refuses to sell to her nephew, who wants to turn the shop into a betting parlour. She offers the player a trial: run the shop for one busy day. Customers arrive with odd demands, the nephew sabotages the stock, and a regular haggles for an hour over one teaspoon. If the player impresses her, she offers the shop at a price they can pay over time. The scene ends when the trial day closes and she makes her decision, or the player declines.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_closing_down_sale_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the closing-down sale: if the player takes the shop, they can open it as their own business here; when they decide, print [Business opened: <shop name>, <this town>]. If they declined, she sells to a decent stranger, the nephew sulks, and she still sends the player a gift from her shelves."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  },
+  "re_rival_reincarnator": {
+    "id": "re_rival_reincarnator",
+    "components": {
+      "NarrativeEvent": {
+        "title": "A Rival Has Appeared!",
+        "targetTurns": 3,
+        "beats": "A dramatic voice calls the player out across the town square: a fellow reincarnator, or a native noble convinced they are the protagonist, with an absurd cheat skill and a tragic drawback (a flawless sword style that only works while singing, or bottomless mana and an allergy to grass), declares eternal rivalry. They demand a contest, never a fight to the death: a quest race, an eating contest, a cooking duel, or a reading of the Guild's appraisal orb. Their friends cheer from a balcony with a painted banner. Whatever happens, the rival is outrageous, then oddly endearing. The scene ends when the contest has a winner, or the player refuses and the rival declares it a moral victory.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_rival_reincarnator_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the rival: they become a recurring character who turns up every so often with a new challenge, a new drawback and grudging respect. If the player won, the rival pays the 20 Gold bet; if the player lost, the rival insists on paying for dinner anyway."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  },
+  "re_serpent_toothache": {
+    "id": "re_serpent_toothache",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Sea Serpent's Toothache",
+        "targetTurns": 3,
+        "beats": "Ships are stuck: a sea serpent as long as a street lies across the channel, groaning. It is not hunting. A rusty anchor fluke is jammed between two of its teeth and it is miserable. Sailors want to harpoon it and a fishmonger is selling tickets to watch. Getting close means a small boat, rough water and a creature that thrashes when it hurts. The player can pull the fluke, drive it off or kill it, or calm or sedate it. The scene ends when the channel is clear and the serpent is healed, gone or slain.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_serpent_toothache_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the toothache: the harbourmaster pays 40 Gold for a clear channel either way, and the anchor fluke makes a fine souvenir. If the serpent was healed, it surfaces beside the player's ship on later voyages and steers it round storms, and sailors start calling the player the Serpent Dentist."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  },
+  "re_boss_on_strike": {
+    "id": "re_boss_on_strike",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Floor Boss Is on Strike",
+        "targetTurns": 3,
+        "beats": "The way down is blocked, but not by a fight: the floor's boss (an ogre, a minotaur, whatever suits this dungeon) sits on the boss-room steps beside a hand-painted sign, ON STRIKE. The dungeon core has cut the treasure budget, the mimics get the better rooms, and nobody ever says thank you. Other monsters are joining the picket line with smaller signs. The core speaks through a glowing crack in the wall, deeply offended. The player can mediate, fight the boss anyway (it fights badly when upset), meet the boss's demands, or help the monsters organise. The scene ends when the strike ends one way or another and the way down opens.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_boss_on_strike_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the strike: if it was settled kindly, this floor's monsters look the other way once for the player's party, and the boss sends a thank-you card. If the boss was beaten, its chest holds better loot than usual and a slightly damp protest sign."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  },
+  "re_dragon_interview": {
+    "id": "re_dragon_interview",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Dragon's Job Interview",
+        "targetTurns": 3,
+        "beats": "A young dragon the size of a barn, voice still cracking, lands in front of the player and asks them to be its reference: it has applied to be the boss of a famous dungeon, and the Dungeon Master wants proof it is terrifying. It needs a practice audience, an honest opinion of its roar, advice on its hoard (three spoons and a teapot) and perhaps a staged rescue. It is sweet, enormous and accidentally dangerous (a sneeze sets a hedge on fire). The player can coach it, talk it into a better career, or refuse. The scene ends when the dragon leaves for its interview, or changes its mind, carrying the player's verdict.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_dragon_interview_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the job interview: the dragon remembers the player's advice forever. If it got the job, the player is invited to tea in its boss room, once. If it chose another career, a small dragon-run delivery service opens in the region, and the player's parcels travel free."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  },
+  "re_cheat_levy": {
+    "id": "re_cheat_levy",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Unfair Advantage Levy",
+        "targetTurns": 3,
+        "beats": "A tax collector with a royal seal, or something that looks like one, has set up a desk in the square to collect the new Unfair Advantage Levy on cheat skills: one Gold per point of cheat, measured by a brass instrument that beeps. Visitors queue furiously; natives are delighted. The collector wants to assess the player next. The truth is whichever the player uncovers first: a pair of con artists, a real tax nobody understands, or a Crown experiment. The player can pay, argue, prove their cheat is useless, investigate, or expose the levy. The scene ends when the levy is paid, dismissed or exposed.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_cheat_levy_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the levy: if it was a scam, the town returns what was taken and pays the player a tenth of the con artists' purse (about 30 Gold). If it was real, the player gets a stamped receipt that exempts them for a year and becomes the town's unofficial advocate for Visitors."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  },
+  "re_retired_general": {
+    "id": "re_retired_general",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Retired Demon General",
+        "targetTurns": 3,
+        "beats": "The tall, scarred, very polite man running the town's new flower shop is, unmistakably, a retired general of the Demon Continent's armies trying to live quietly under a bad false name. Someone has recognised him: a bounty hunter, an old rival, or a former soldier who wants him back for one last war. He asks the player, quietly, for help keeping his peace. The player can protect him, expose him, broker a truce with whoever is hunting him, or let the past catch up with him. The scene ends when the threat is settled and the general either keeps his shop or leaves town.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_retired_general_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the general: if he kept his shop, he sends the player flowers on important days and once, without a word, appears at their side in a real fight. If he left, he leaves a sealed letter promising a favour the Demon Continent will honour."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

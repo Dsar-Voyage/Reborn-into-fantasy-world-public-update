@@ -1,0 +1,24 @@
+{
+  "Holy Day Calendar": {
+    "id": "Holy Day Calendar",
+    "components": {
+      "Ability": {
+        "name": "Holy Day Calendar",
+        "description": "Know every Holy Church of the Goddess holy day and what one must not do on it: no swords sold on the Feast of Lanterns, no weddings on the Day of Quiet, no shouting attack names during Penitence Week. Saves you fines of five to twenty Gold, sermons and one very awkward wedding. Costs nothing. Local village holy days are a patchwork of their own, and knowing the rule does not stop a zealous priest from inventing a new one on the spot.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "history_lore",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 826
+      }
+    }
+  }
+}

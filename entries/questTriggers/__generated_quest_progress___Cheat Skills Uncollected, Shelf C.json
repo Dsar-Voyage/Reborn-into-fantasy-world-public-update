@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Cheat Skills Uncollected, Shelf C": {
+    "id": "__generated_quest_progress__/Cheat Skills Uncollected, Shelf C",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Cheat Skills Uncollected, Shelf C",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has signed a claim for themselves, holds the Unique Skill jar they chose, has settled the other claimant's case one way or another, and has gone down the Returns Chute. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Cheat Skills Uncollected, Shelf C"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 420
+      }
+    }
+  }
+}

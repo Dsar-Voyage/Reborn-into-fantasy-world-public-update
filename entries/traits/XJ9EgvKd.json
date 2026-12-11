@@ -1,0 +1,69 @@
+{
+  "XJ9EgvKd": {
+    "id": "XJ9EgvKd",
+    "components": {
+      "Trait": {
+        "name": "Undead",
+        "description": "💀 You died, and your body kept going: a revenant, a lich-in-waiting or a very polite zombie with a status screen. You gain +2 vitality, +2 willpower, +1 strength, +60 health and +5 to dark_arts, intimidation and athletics; you are immune to poison, resist ice, dark and piercing, and are vulnerable to holy and fire. You do not eat, sleep or heal naturally, and the Church classifies you as a monster to be put down.",
+        "traitNarrativeEffects": "The undead do not tire, bleed or breathe, which is useful on a long march and awful at a dinner. Wounds stay until magic or a necromancer closes them; natural healing does not happen. Priests sense them, Turn Undead works on them, and consecrated ground is a wall. Most of the Kingdom will try to burn them on sight, so hoods, gloves and a good lie are standard kit; the Demon Continent and some necromancer enclaves are safe. Smell is a recurring problem. Portrait: a humanoid body showing death honestly: grey, waxy or bone-pale skin, sunken or glowing eyes, visible wounds or exposed bone where appearance traits allow; no horns, tail or wings unless added.",
+        "skills": [
+          {
+            "skill": "dark_arts",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          },
+          {
+            "attribute": "strength",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 60
+          }
+        ],
+        "abilities": [
+          "Deathless Body"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy",
+          "fire"
+        ],
+        "resistances": [
+          "ice",
+          "dark",
+          "piercing"
+        ],
+        "immunities": [
+          "poison"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1487
+      }
+    }
+  }
+}

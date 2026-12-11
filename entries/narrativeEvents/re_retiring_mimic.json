@@ -1,0 +1,28 @@
+{
+  "re_retiring_mimic": {
+    "id": "re_retiring_mimic",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Mimic Who Wants to Retire",
+        "targetTurns": 3,
+        "beats": "A chest on this floor clears its throat. It is a middle-aged mimic, tired of biting adventurers, and it wants to retire as a respectable chest of drawers in a nice house. It offers its savings (a few coins and one odd treasure it swallowed years ago) if the player smuggles it out past the floor's monsters and the dungeon core's attention. It is grumpy, opinionated about furniture, and snaps at the party out of habit, then apologises. The player can help, refuse, sell it to a mimic wrangler, or bargain with the Dungeon Master for its release. The scene ends when the mimic is out of the dungeon, back in its corner, or sold.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_retiring_mimic_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the retired mimic: if it got out, it settles as furniture in the player's home if they have one (otherwise a friendly inn) and guards small things very aggressively. Its savings are 20 Gold and a tarnished ring with a story (both in the inventory). The Dungeon Master is not pleased."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

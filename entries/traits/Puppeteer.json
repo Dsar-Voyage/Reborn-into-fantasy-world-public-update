@@ -1,0 +1,62 @@
+{
+  "Puppeteer": {
+    "id": "Puppeteer",
+    "components": {
+      "Trait": {
+        "name": "Puppeteer",
+        "description": "🎎 A street-theatre puppeteer whose marionettes dance, bow, steal hats and, in a pinch, trip a pickpocket. You gain +10 performance, +5 crafting, +5 woodworking, +2 agility and +20 mana, learn Marionette Understudy and Campfire Ghost Story, and start with Toymaker's Carving Knives and Rope. Your puppet has a name, a voice and stronger opinions than you, and audiences like it better.",
+        "traitNarrativeEffects": "A puppeteer works through a small wooden marionette moved by strings and a thread of mana, and the narration should treat the puppet as a character: it heckles, sulks, bows to children and gets the blame. Villages pay for a show, nobles hire one for a party, and guards are unsure whether a puppet can be arrested. The puppet scouts, distracts and fetches; it is not a fighter, and a cut string or a fire ends it until repaired. In a fight the puppeteer is an ordinary person behind a very rude doll. The trait grows from one marionette to a whole cast. Portrait: a patched performer's coat with many pockets, carving knives in a belt roll, a wooden control bar in one hand and a small painted marionette dangling from fine strings.",
+        "skills": [
+          {
+            "skill": "performance",
+            "modifier": 10
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          },
+          {
+            "skill": "woodworking",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Marionette Understudy",
+          "Campfire Ghost Story"
+        ],
+        "startingItems": [
+          {
+            "item": "Toymaker's Carving Knives",
+            "quantity": 1
+          },
+          {
+            "item": "Rope",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1413
+      }
+    }
+  }
+}

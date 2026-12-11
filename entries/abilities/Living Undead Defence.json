@@ -1,0 +1,24 @@
+{
+  "Living Undead Defence": {
+    "id": "Living Undead Defence",
+    "components": {
+      "Ability": {
+        "name": "Living Undead Defence",
+        "description": "Convince the Holy Church that your resurrected undead friend is perfectly, healthily alive: rosy powder, a sunhat, a story about a rare skin condition and a cough at the right time. Grants the bonus to deception against priests, inquisitors and paladins. Once a season; costs about 50 Gold in powders and a donation. The Church will keep checking, holy water ends the lie instantly, and the story becomes a favourite joke in every chapel in the Kingdom.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "deception",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1229
+      }
+    }
+  }
+}

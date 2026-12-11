@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Early Harvest at Steamfloor": {
+    "id": "__generated_quest_progress__/The Early Harvest at Steamfloor",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Early Harvest at Steamfloor",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The early chilli has been harvested and the four-strength paste made and sold to the Redpod buyer, with the player having learned it at the grandmother's side. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Early Harvest at Steamfloor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 425
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "downtime_bathhouse": {
+    "id": "downtime_bathhouse",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_bathhouse",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]athhouse|[Bb]ath\\b|[Bb]athe|[Hh]ot springs?|[Oo]nsen|[Ss]oak in|[Ww]ash up"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_bathhouse',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, bathhouse or hot spring: a classic relaxation scene, teen rated. Entry costs about 2 Gold at a public bath; there are separate men's and women's sides and a mixed garden pool only in bathing garments. Describe steam, cedar, tiles, warm water, sore muscles letting go, lantern light, and the famous cold milk afterwards. People are more honest in warm water: a companion drops their guard and says one true thing, or a stranger in the next pool turns out to be important. Comedy beats are allowed (a wrong door, a towel crisis, a rival in the next tub, a monkey stealing a hairpin) and resolve in flustered blushing and quick exits. Garments and towels only, no fan service involving anyone under eighteen, fade to black.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 438
+      }
+    }
+  }
+}

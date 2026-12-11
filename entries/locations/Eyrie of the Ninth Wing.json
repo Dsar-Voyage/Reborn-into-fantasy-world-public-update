@@ -1,0 +1,60 @@
+{
+  "Eyrie of the Ninth Wing": {
+    "id": "Eyrie of the Ninth Wing",
+    "components": {
+      "Location": {
+        "name": "Eyrie of the Ninth Wing",
+        "basicInfo": "The Eyrie of the Ninth Wing is the Ironhold Clans' griffin-rider fortress, cut into a sheer cliff of grey granite and blue ice in the south-west of the Ironhold High Peaks, high above the head of the miners' ice-stairs. Seen from below it is a row of round dark doorways in a wall of rock, a broad ledge painted with white landing circles and, at all hours, griffins coming and going in a gale of feathers. It is the only way into the high range that does not involve climbing, and the Clans' air post runs through it.\n\nA Wing-Captain commands forty riders, sixty griffins, a crew of grooms and apprentices, a cook, a post clerk and the inspector at the Smell Booth. The griffin post flies down to Hammerdeep Hall, about a hundred and ten kilometres south-east, in half a day for 60 Gold, and up to the Offering Stair of Skyfang Peak, forty kilometres east, in half a day for another 60, with no landing on the summit and no talking on the way. On foot, Kettleforge Hall is two and a half days' descent south by the ice-stairs, Glacierheart Vault two hard days south-east along the ridges, and Mossbrae Bog in the Stormcrown Highlands two days west down the foothills.\n\nGriffins choose their passengers by smell, and a griffin that dislikes a passenger will not fly, or will fly and then make a point of it. The Eyrie therefore posts a list of forbidden breakfasts at every door, garlic, onion, kippers, strong cheese and fear, and runs every passenger through the Smell Inspection Booth before boarding. It also keeps the satisfaction ledger, a great book in which the griffins, by a system of claw marks the grooms have spent a century learning to read, rate the riders, the passengers, the porridge and the weather. Riders read their own scores with dread.\n\nPrices are mountain prices: porridge 1 Gold, a bunk and supper 4, a fur-lined flying cloak 30, a griffin feather 25 to any fletcher below. Wyverns (C to B) roost on every crag between here and Skyfang and stoop on riders who fly alone; frost trolls (C) wander up the ice-stairs in hard winters; royal and storm griffins (A) hold the highest pastures and do not recognise the Eyrie's claims. Play here is carrying the post through bad weather, wyvern culls on the approaches, escorting offering parties, apprenticing as a groom, and passing the booth. The running gag is the ledger: a passenger who scores well is offered a flight discount, and a passenger who scores badly is offered a mule.",
+        "hiddenInfo": "Happening now: three griffin eggs have vanished from the Egg Gallery in a month, and the griffins have begun refusing riders whose scent was near the nests. Half the Wing is grounded, the air post is three days behind, and the Wing-Captain is preparing to search every rider's kit, an insult the riders consider worth a formal grudge. The eggs are worth about 3,000 Gold each to a Black Market Syndicate buyer in Valcastra, who wants a griffin for a general.\n\nThe thief is a Syndicate courier who smells of nothing, washed in a scentless soap a Visitor brews in Gatehold, and passes the Smell Booth on purpose. Its stern inspector has had no sense of smell since a forge accident twenty years ago and has bluffed every inspection on instinct and a superb poker face; the Syndicate found out and blackmails her into waving its courier through. Structurally, the Eyrie is not the Clans'. Under the compact carved behind the stables, the cliff belongs to the griffins, and the riders are lodgers on a lease the satisfaction ledger renews each midwinter: if the Wing's score falls below half, the lease lapses and the griffins may evict them. With the eggs missing, the score is falling fast.\n\nIn play: find the scentless courier before the next egg goes, and decide what to do about the honestly brave, dishonestly employed inspector; recover the eggs from the Syndicate's cold cache on the Valcastra road before they hatch on someone who is not a griffin's choosing; raise the Wing's ledger score before midwinter by flying the backlog of post in weather nobody else will touch.",
+        "x": -10,
+        "y": 8,
+        "radius": 5,
+        "region": "Ironhold High Peaks",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Ironhold Clans"
+        ],
+        "npcLevelRange": {
+          "min": 30,
+          "max": 60
+        },
+        "visualTags": [
+          "fortress doorways cut in a sheer ice cliff",
+          "griffins landing on a painted ledge",
+          "riders in fur-lined flying cloaks",
+          "warm cavern of stone nests and eggs",
+          "brass horn on a needle of rock"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87e5cfba-d736-4729-8f8b-89a0f25cddad.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Landing Ledge": true,
+          "Griffin Stables": true,
+          "Riders' Mess": true,
+          "Smell Inspection Booth": true,
+          "Egg Gallery": true,
+          "Watch Spire": true,
+          "Air Post Office": true
+        }
+      },
+      "Order": {
+        "order": 55
+      }
+    }
+  }
+}

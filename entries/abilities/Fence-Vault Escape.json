@@ -1,0 +1,24 @@
+{
+  "Fence-Vault Escape": {
+    "id": "Fence-Vault Escape",
+    "components": {
+      "Ability": {
+        "name": "Fence-Vault Escape",
+        "description": "Vault fences, market stalls, barrels and dining tables at a full run, losing any pursuer who lacks the knack: the bonus applies to every chase check through a town or a crowded market. Costs light stamina for each obstacle. Fruit sellers in Aurelis have learned to recognise you and raise their prices for repairs, about 2 Gold a stall. Mounted pursuers on open streets still catch up, and walls taller than your head are a climbing problem.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 394
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_mistwillow_punt": {
+    "id": "q05_mistwillow_punt",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_mistwillow_punt",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mistwillow Islands"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hermit's Punt"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Follow the Hermit's Directions Backwards",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the hermit's punt, buying eel or asking for directions, the missing Guild punt or what the mist takes?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Follow the Hermit's Directions Backwards"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): two Merchant's Guild agents pole up to the hermit's islet while the party is there and ask the party, not the hermit, whether they want 50 Gold, E rank, for finding a punt with forty crates the mist took a month ago. The hermit puffs his pipe and says the mist takes things and it would be rude to go looking. The chalked-out directions on his bow board are still faintly readable. The player may refuse; the agents pole on into the mist."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 204
+      }
+    }
+  }
+}

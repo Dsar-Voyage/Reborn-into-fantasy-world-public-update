@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Mandatory Beach Training": {
+    "id": "__generated_quest_progress__/Mandatory Beach Training",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Mandatory Beach Training",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has completed the three days of Beach Training, received the certification stamp, and dealt with whatever was in the water. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Mandatory Beach Training"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  }
+}

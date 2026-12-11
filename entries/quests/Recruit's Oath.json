@@ -1,0 +1,33 @@
+{
+  "Recruit's Oath": {
+    "id": "Recruit's Oath",
+    "components": {
+      "Quest": {
+        "name": "Recruit's Oath",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Demon Lord's Army quartermaster's office",
+        "mainObjective": "Swear the recruit's oath and pass the barracks trial",
+        "questLocation": "Demon Lord's Castle",
+        "questStatement": "Villain Route: new conscripts swear their oath in the Throne Hall at the next muster, and the quartermaster will not issue rations, kit or a bunk until the paperwork and the oath are done. The muster is at dawn, and a recruit without a bunk sleeps in the drill yard.",
+        "questDesignBrief": "The Army as a workplace: forms in triplicate, a drill sergeant, rivals in the bunks, and a trial of strength or wit in the yard. The oath's wording can be bent, and the Army notices who bends it. Demons and monsters here are people with jobs, and the mess serves every race the same stew.\nComplication: a rival recruit has been told the player is a western spy and means to prove it during the barracks trial, in front of the sergeant.\nPays: a soldier's rank, rations, a bunk and a Demon Lord's Writ, with 20 Gold of first pay from the quartermaster.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has sworn the oath or found an accepted alternative, passed the barracks trial, and received a first assignment from the quartermaster. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "FY4MO_Fv",
+        "status": "hidden",
+        "objectives": {
+          "oath": true,
+          "orders": true,
+          "FY4MO_Fv": true,
+          "Ius98SSZ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

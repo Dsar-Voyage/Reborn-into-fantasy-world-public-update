@@ -1,0 +1,24 @@
+{
+  "Command Word Inscription": {
+    "id": "Command Word Inscription",
+    "components": {
+      "Ability": {
+        "name": "Command Word Inscription",
+        "description": "Inscribe a command word on a golem's brow or core with a silver stylus: one order it will follow exactly, such as guard this door, carry this to the inn or let nobody touch the ledger. The golem obeys that order perfectly until it is fulfilled, overriding any confusion. Takes ten minutes and a drop of your mana. It will follow it exactly, which is the problem: guard this door means the door, not the room, and it will happily let a thief through the window. A clever enemy who reads the word can find the loophole.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1029
+      }
+    }
+  }
+}

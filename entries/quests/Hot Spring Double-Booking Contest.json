@@ -1,0 +1,33 @@
+{
+  "Hot Spring Double-Booking Contest": {
+    "id": "Hot Spring Double-Booking Contest",
+    "components": {
+      "Quest": {
+        "name": "Hot Spring Double-Booking Contest",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hot Spring Inn's front desk",
+        "mainObjective": "Win the room in the inn's contests, or make peace with the rival party",
+        "questLocation": "Yuhana Hot Spring Town",
+        "questStatement": "Episode: the Moon Pavilion has booked the same room to two parties for three nights, the landlady will not choose, and the inn's tradition says the room goes to whoever wins its contests. The loser sleeps in the storeroom with the pickled radishes.",
+        "questDesignBrief": "Rom-com and rivalry at an inn: a table-ball match in the lounge, a footbath endurance contest on the Promenade, a Souvenir Street challenge, a cooking or milk-drinking race, and a ledger mystery about who double-booked. Teen rated: separated baths, robes, towels and steam, scenes at the bath's edge and never in the water, flustered comedy only.\nComplication: the double-booking was deliberate, a landlady keeping score against a rival inn, and the rival party may be the more deserving guests.\nPays: no Gold; the stake is the room for three nights and the trip's dignity.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The contest is over, the room has been won, shared or traded, and the double-booking has been explained. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "contest1",
+        "status": "hidden",
+        "objectives": {
+          "contest1": true,
+          "contest2": true,
+          "njv31M_e": true,
+          "qRwHBqHx": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Lamp-Headed Staff": {
+    "id": "Lamp-Headed Staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Lamp-Headed Staff",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A tall staff with a glass lantern at its head that glows with its holder's light magic. It deals bludgeoning blows and lights dark corridors without oil. It attracts moths, beetles, curious mothkin and everything in a dungeon that likes light, which is most of them. A cracked pane leaks light everywhere. About 40 Gold. [ Guild outfitter | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 325
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Crown of Fused Crystal": {
+    "id": "__generated_quest_progress__/Crown of Fused Crystal",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Crown of Fused Crystal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The salamander king has been defeated or has yielded his crown, and the party has brought the crown or the Treasury's flawless stone out of the Court and been paid by the Guild. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Crown of Fused Crystal"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 351
+      }
+    }
+  }
+}

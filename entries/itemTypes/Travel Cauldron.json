@@ -1,0 +1,30 @@
+{
+  "Travel Cauldron": {
+    "id": "Travel Cauldron",
+    "components": {
+      "ItemDefinition": {
+        "name": "Travel Cauldron",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A cast-iron cauldron the size of a soup pot, with folding legs and a lid that hisses politely when a brew is nearly ready. It holds potions, small hexes and, in emergencies, soup, and the iron soaks up a faint taste of whatever was brewed last. Heavy to carry, slow to heat on a cold night and impossible to clean of a bad hex in under a week. About 30 Gold. [ Thornwitch Cottage pattern | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 233
+      }
+    }
+  }
+}

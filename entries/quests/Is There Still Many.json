@@ -1,0 +1,33 @@
+{
+  "Is There Still Many": {
+    "id": "Is There Still Many",
+    "components": {
+      "Quest": {
+        "name": "Is There Still Many",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the one-horned keeper of the Cave Mouth Shrine",
+        "mainObjective": "Send the hungry trolls of Troll King's Larder back inside before they reach a village, and learn who emptied the larder",
+        "questLocation": "Troll King's Larder",
+        "questStatement": "B-rank request of the Red Iron Houses: the Troll King's larder is empty, a band of six trolls raided Hellhound Ravine last month, and the king himself sniffs the wind toward the villages at dusk. The shrine's keeper has closed the dungeon to young warriors; Red Iron Hold's chiefs blame the Thunderdrum houses, and the Thunderdrum houses blame the chiefs.",
+        "questDesignBrief": "A siege of hunger seen from the other side. Meat enough to fill a tally stick marked 'many' can be hunted, bought or carried in; the king can be met at his one question, 'is there still many', and answered honestly; or the troll band can be fought at the cave mouth, which works until the next hungry night. The truth is that young warriors of Thunderdrum's ninth house have carried the frozen back caves away by the sack for three years to keep the Guest Longhouse's tables full. The king hoards because his tribe once starved, though he no longer remembers the winter.\nComplication: a party that fills the larder by force or fraud teaches the king that oni steal, which is true, and he does not forget fear.\nPays: the keeper pays 600 Gold from the houses' offerings, and the ninth house will feed the party for a year if its young warriors are spared public shame.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The trolls have gone back inside Troll King's Larder with enough to eat, and the shrine's keeper knows who emptied it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "keeper",
+        "status": "hidden",
+        "objectives": {
+          "keeper": true,
+          "fill": true,
+          "xcGLr2gu": true,
+          "GVsR-NB_": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 259
+      }
+    }
+  }
+}

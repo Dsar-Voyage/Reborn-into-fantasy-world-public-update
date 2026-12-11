@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Map the Maze Before It Moves": {
+    "id": "__generated_quest_progress__/Map the Maze Before It Moves",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Map the Maze Before It Moves",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has mapped the Coral Maze's new tunnels in a map that holds, and has reported where the Maze is growing to the Guild clerk or the Court warden. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Map the Maze Before It Moves"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 307
+      }
+    }
+  }
+}

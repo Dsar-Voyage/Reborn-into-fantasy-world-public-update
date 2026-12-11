@@ -1,0 +1,49 @@
+{
+  "q01_cellars_withheld_tithe": {
+    "id": "q01_cellars_withheld_tithe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_cellars_withheld_tithe",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Counted Cellars"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Granary Hatch"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Withheld Tithe of Colony Nine",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the granary hatch, reading the bounty board, talking with the potion seller or parties coming out, or asking about the treasure below?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Withheld Tithe of Colony Nine"
+          },
+          {
+            "type": "story",
+            "instruction": "BOOTLESS PARTY (once): a party climbs out of the hatch in socks, and the potion seller sighs and points the party at the Guild notice: the grain golem's core, 60 Gold, and the Tithe Strongroom behind it, which nobody has yet left with their boots. The Guild clerk adds that she pays for the core whatever happens to the footwear. The party may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
+  }
+}

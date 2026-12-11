@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Sing the Homesick Pearl Home": {
+    "id": "__generated_quest_progress__/Sing the Homesick Pearl Home",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sing the Homesick Pearl Home",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The homesick pearl has been taken from the Giant Clam and settled, carried home, sung to sleep or given away, and the Coral Maze has stopped growing toward Coralline. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sing the Homesick Pearl Home"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 304
+      }
+    }
+  }
+}

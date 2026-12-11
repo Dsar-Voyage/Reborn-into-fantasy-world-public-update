@@ -1,0 +1,24 @@
+{
+  "Grim Pirouette": {
+    "id": "Grim Pirouette",
+    "components": {
+      "Ability": {
+        "name": "Grim Pirouette",
+        "description": "Spin the scythe in a full circle around your body: slashing damage to everything adjacent, front, sides and behind, and foes trying to surround you learn why they should not. Costs stamina. You must have room to spin, so a doorway, a dungeon corridor or a crowded market stall ruins it, allies standing beside you are cut too, and at the end of the spin the blade faces the wrong way for a moment while you remember which way the enemy was.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 311
+      }
+    }
+  }
+}

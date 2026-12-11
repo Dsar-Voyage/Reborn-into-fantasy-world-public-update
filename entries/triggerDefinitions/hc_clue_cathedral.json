@@ -1,0 +1,61 @@
+{
+  "hc_clue_cathedral": {
+    "id": "hc_clue_cathedral",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_cathedral",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grand Cathedral"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]edger|[Rr]egist|[Rr]ecord|[Aa]rchiv|[Vv]isitor|[Cc]op(y|ies)|[Cc]ount|[Ff]irst|[Hh]istor"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): when the party asks, the Church archivist finds the first Visitor in the Grand Cathedral's oldest ledger, 'the one who taught the Guild to count ranks with letters', entered the morning after the Night of the Blank Pane. In the margin, in a long-dead priest's hand: 'Every status in the nave went blank for a breath, as if someone were reading over our shoulders. Something was put in.' The archivist has never noticed it before. Do not explain it."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct2Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "KyneniDI"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "cathedral"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 605
+      }
+    }
+  }
+}

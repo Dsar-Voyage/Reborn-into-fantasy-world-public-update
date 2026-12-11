@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Salt Has Changed": {
+    "id": "__generated_quest_progress__/The Salt Has Changed",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Salt Has Changed",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The grandmother has declared that the salt has changed, the Guild factor has accepted a renegotiated price, and deliveries have resumed without a riot. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Salt Has Changed"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 186
+      }
+    }
+  }
+}

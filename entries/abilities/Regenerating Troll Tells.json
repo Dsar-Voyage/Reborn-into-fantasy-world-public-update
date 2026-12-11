@@ -1,0 +1,24 @@
+{
+  "Regenerating Troll Tells": {
+    "id": "Regenerating Troll Tells",
+    "components": {
+      "Ability": {
+        "name": "Regenerating Troll Tells",
+        "description": "Know at a glance which troll regenerates, which merely looks like it does, and that fire or acid damage stops the healing cold. Tell the party and their next blows stay where they land instead of closing like a pond. Saves your life, and trolls do not appreciate it. It needs a fire or acid source to matter, which the party may not have. Troll Blood is worth twenty Gold a vial, so the Guild prefers trolls killed slowly, which is not a preference you share in the moment.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 816
+      }
+    }
+  }
+}

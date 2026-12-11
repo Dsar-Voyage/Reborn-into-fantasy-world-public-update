@@ -1,0 +1,66 @@
+{
+  "Sky Knight": {
+    "id": "Sky Knight",
+    "components": {
+      "Trait": {
+        "name": "Sky Knight",
+        "description": "🪽 A lancer of the Crown's sky patrol who has passed every test except owning a pegasus, so the Beast Tamer's Lodge lends you one. You gain +10 riding, +5 mounted_combat, +5 spear_fighting, +2 agility and +20 stamina, learn Loaned Pegasus and Saddle Swing, and start with an Iron Spear, Leather Armor and Rope. The pegasus has opinions, the loan has terms, and heights are part of the job.",
+        "traitNarrativeEffects": "Sky knights carry royal letters, chase harpies off the coast roads and are cheered at every festival flypast. The loaned pegasus is a companion with a personality, never a vehicle: it sulks in the rain, refuses to carry anyone it dislikes and must be fed, groomed and returned to a Lodge stable when the loan says so. A Lodge clerk turns up with a form if it comes back hurt. Mounted, the knight strikes from above and dives on fleeing foes; grounded, they are a decent spearman. Storms, archers, lightning and enemies indoors are the honest counters. Griffins hate the pegasus and say so. The trait grows from loan to bond, and one day to a mount of their own. Portrait: a light leather riding harness over a blue tabard, an iron spear, a coil of rope at the hip, wind-tousled hair and a few white feathers caught on the shoulders.",
+        "skills": [
+          {
+            "skill": "riding",
+            "modifier": 10
+          },
+          {
+            "skill": "mounted_combat",
+            "modifier": 5
+          },
+          {
+            "skill": "spear_fighting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Loaned Pegasus",
+          "Saddle Swing"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Spear",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          },
+          {
+            "item": "Rope",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1402
+      }
+    }
+  }
+}

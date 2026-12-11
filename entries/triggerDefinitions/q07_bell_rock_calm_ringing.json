@@ -1,0 +1,49 @@
+{
+  "q07_bell_rock_calm_ringing": {
+    "id": "q07_bell_rock_calm_ringing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_bell_rock_calm_ringing",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Bell Rock"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Keeper's Niche"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Bell That Rings on Calm Water",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party visiting Bell Rock, sheltering in its lee or sharing soup in the Keeper's Niche, or asking the keeper about the bell?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Bell That Rings on Calm Water"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the old silver-scaled bell-keeper ladles fish soup for the party in her niche and, between opinions of passing ships, says the bell has rung on flat calm water for twelve nights, ships are turning back, and the Court has filed her letters under 'seasonal'. The seals on the ledge bark at exactly the right moment. Two traders in Port Tallyhook have pooled 60 Gold for whoever stops it. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 306
+      }
+    }
+  }
+}

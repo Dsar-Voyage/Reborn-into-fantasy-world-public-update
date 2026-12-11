@@ -1,0 +1,24 @@
+{
+  "Colony Call": {
+    "id": "Colony Call",
+    "components": {
+      "Ability": {
+        "name": "Colony Call",
+        "description": "Cry out from a height and a flock of wild harpies answers within a few turns: they harry foes, snatch what you point at or carry one ally a short way, with the bonus to their efforts. Costs most of your stamina. Only near cliffs or coast, they leave when the scene ends, and they always take a little something shiny as payment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Harpy Chick",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1401
+      }
+    }
+  }
+}

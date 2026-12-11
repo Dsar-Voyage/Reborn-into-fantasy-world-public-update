@@ -1,0 +1,45 @@
+{
+  "q04_courtesy_first_page": {
+    "id": "q04_courtesy_first_page",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_courtesy_first_page",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Shared Mowing Day on the Courtesy"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Courtesy Strip"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The First Page Under the Bell Post",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The First Page Under the Bell Post"
+          },
+          {
+            "type": "story",
+            "instruction": "COURTESY FOLLOW-UP (once): the two mowers find the party together for the first time in public, holding hands and looking terrified about it, and explain that a hedger grandmother says the treaty had a first page, kept under the brass-ringed floorboard in the Bell Post, and that the noble's steward is asking Lindmere for a writ to search it. The Court will pay 50 Gold for the page brought out whole. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
+  }
+}

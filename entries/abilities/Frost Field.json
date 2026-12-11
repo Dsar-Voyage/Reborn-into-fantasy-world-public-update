@@ -1,0 +1,29 @@
+{
+  "Frost Field": {
+    "id": "Frost Field",
+    "components": {
+      "Ability": {
+        "name": "Frost Field",
+        "description": "Freeze the ground across an area for a few turns, slowing everyone who crosses it and dealing ice damage to those who stand in it. Frost spreads in a hexagonal pattern with a crackle. Costs mana to lay and hold. Fire thaws it, flyers ignore it, and your own party slips on it too unless they stay off.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ice Affinity",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 10
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
+  }
+}

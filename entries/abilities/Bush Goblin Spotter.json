@@ -1,0 +1,24 @@
+{
+  "Bush Goblin Spotter": {
+    "id": "Bush Goblin Spotter",
+    "components": {
+      "Ability": {
+        "name": "Bush Goblin Spotter",
+        "description": "Notice a monster hiding in long grass, a bush or a pile of leaves before it jumps out: the twitching ear of a horned rabbit, the green glint of a goblin's knife, a slime trying very hard to look like a puddle. The party is not surprised, and the bonus applies to the first action against it. Costs nothing but attention. Hiding magic, illusions and skills like Vanish still fool you, and a monster that is under the ground gives you nothing to see.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "perception",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 428
+      }
+    }
+  }
+}

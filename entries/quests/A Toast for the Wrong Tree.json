@@ -1,0 +1,33 @@
+{
+  "A Toast for the Wrong Tree": {
+    "id": "A Toast for the Wrong Tree",
+    "components": {
+      "Quest": {
+        "name": "A Toast for the Wrong Tree",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the press-master of Cidermere, by a request posted in Lindmere and repeated in person",
+        "mainObjective": "Learn why the oldest tree in Cidermere is frowning and put it right before the Wassail",
+        "questLocation": "Cidermere",
+        "questStatement": "E-rank request: 'someone who can talk to a tree'. The oldest tree in the orchards has grown a frowning face in its bark, the south rows have soured on the branch and the cider has come out ordinary, and the Wassail is nine days away.",
+        "questDesignBrief": "A slow-life mystery with a deadline. The tree is a dryad, an apple tree, and the village has toasted her as 'the Wassail Oak' for four centuries because a royal surveyor wrote her down wrong. Approaches: stay awake through the Wassail until dawn, which nobody has managed in living memory, and hear the toast she gives back; talk to her through nature magic, a plant skill or a spirit-speaker; search the press house for the first charter; or work it out from the acorn charms on an apple tree. The answer has to be made official: the press-master must amend a four-hundred-year-old charter, and he would rather not.\nComplication: a Merchant's Guild buyer has started pricing the orchard as if the old tree came down, and is asking the carters where to hire an axe crew; the reserve cider at the Wassail is strong enough to put the whole party in a hedge.\nPays: the press-master pays 60 Gold and a stone bottle of the old reserve, warning label included; the Guild buyer offers 30 Gold to anyone who calls the tree diseased.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The dryad of Cidermere has been called by her true name as an apple tree, the face in her bark no longer frowns, and the cider of the south rows has its strength back. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tree",
+        "status": "hidden",
+        "objectives": {
+          "tree": true,
+          "wassail": true,
+          "amLS4Qdr": true,
+          "KSD9zYqX": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 163
+      }
+    }
+  }
+}

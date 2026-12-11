@@ -1,0 +1,33 @@
+{
+  "Dig Out the Cache Cave": {
+    "id": "Dig Out the Cache Cave",
+    "components": {
+      "Quest": {
+        "name": "Dig Out the Cache Cave",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "three smugglers in the Avalanche Shelter on Snowcap Saddle, who are not smugglers",
+        "mainObjective": "Free the five crew buried in the cache cave without bringing down the second slab",
+        "questLocation": "Snowcap Saddle",
+        "questStatement": "D-rank rescue, asked by the stove in the Avalanche Shelter: a slab avalanche sealed the cache cave four days ago with five of the crew inside, alive, with four days of food and a goat. Digging may bring down the second slab hanging above, and the gate clan cannot send help without admitting the trail exists.",
+        "questDesignBrief": "Rescue engineering at altitude. Earth magic, a side tunnel through the scree, shoring from the shelter's timber, a controlled release of the hanging slab in the cold before dawn, or a lever under the cottage-sized boulder all work, slowly and quietly. Wolves, harpies and the occasional wyvern make the work harder. The goblins who dug a toll-gate foundation into the slope caused it, and are proud enough of their work to help dig if asked nicely. Loud fighting on the saddle brings the slab down on everyone.\nComplication: two of the crew are gate-clan dwarves, one the gate-warden's cousin, and under the pepper sits a crate of the clan's own toll-free goods, which the rescuers will see.\nPays: the three survivors pool 60 Gold, and a gate-clan dwarf on 'a walk' pays 60 more for the cousin, with a receipt that reads 'for nothing'.",
+        "completionCondition": {
+          "type": "story",
+          "query": "All five of the buried crew are out of the cache cave alive, nobody has been lost to the second slab, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "5z2jhQNl",
+        "status": "hidden",
+        "objectives": {
+          "dig": true,
+          "5z2jhQNl": true,
+          "3yQwDVVN": true,
+          "lxD7u-5P": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
+      }
+    }
+  }
+}

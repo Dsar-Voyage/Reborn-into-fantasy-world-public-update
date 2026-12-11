@@ -1,0 +1,33 @@
+{
+  "Four Claims on One Crystal": {
+    "id": "Four Claims on One Crystal",
+    "components": {
+      "Quest": {
+        "name": "Four Claims on One Crystal",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild assayer, through the laced flap of the Claim Office",
+        "mainObjective": "Settle who owns the cart-sized crystal before three crews start a war at the tube mouth",
+        "questLocation": "Crystal Rush Camp",
+        "questStatement": "C-rank contract, pinned to the Claim Office flap beside Closed Pending Ruling: three crews filed on the same cart-sized fire crystal within the hour, by a claim clock that has since proved fast, and all three are camped armed at the tube mouth a day east. The assayer wants claim guards at the tube and someone to find out who wound the clock.",
+        "questDesignBrief": "A gold-rush standoff run on paperwork. The dwarves found it and filed at dawn, a demon crew filed at the same minute by an older survey, and a Syndicate-backed crew filed an hour earlier by the fast clock. Guarding means keeping three armed crews off each other for days; investigating means the clock, the water-seller's doubled price, the assay scales and who had the key. Then a salamander herald crawls out of the rock and lodges a fourth claim, for the salamander king's treasury, in a voice of fire. Violence at the tube starts a war with two crews and, possibly, a court of salamanders.\nComplication: the assayer has weighed light for years, a twentieth on every crystal, anyone who reads her scales closely will find it, and the water-seller knows.\nPays: the assayer pays 300 Gold for a ruling reached without a death; the winning crew pays guards 150; the Syndicate crew offers 400 to lose the clock evidence.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Ownership of the cart-sized crystal has been ruled on at the Claim Office or agreed among the crews without a war at the tube mouth, and the assayer has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tube",
+        "status": "hidden",
+        "objectives": {
+          "tube": true,
+          "clock": true,
+          "herald": true,
+          "ruling": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "Dragon Hatchling": {
+    "id": "Dragon Hatchling",
+    "components": {
+      "Trait": {
+        "name": "Dragon Hatchling",
+        "description": "🐣 You are a dragon, which sounds wonderful, and you are also roughly the size of a large dog with wings that do not quite lift you yet. You gain +2 strength, +2 vitality, +1 charisma, +1 luck, +60 health, +30 mana, +10 stamina and +5 to intimidation, athletics and monster_lore; you resist fire and slashing and are vulnerable to ice. Every knight, scholar and dragon-cult in the Kingdom will want you, few of them kindly.",
+        "traitNarrativeEffects": "A hatchling dragon is a dragon in every way except size, reach and judgment: scales that turn a sword, a small hot breath, a roar that scatters wolves, and a body that fits through a tavern door with effort. Flight is short hops and glides until the wings catch up. Adults treat it as a prize, a threat or a pet, and all three are dangerous; the Guild registers it as a monster unless someone vouches. Cold saps it fast. Growth is the long game and everyone knows it. Portrait: a small quadrupedal dragon with a long neck and tail, two bat-like wings not yet full-sized, horns and scale ridges, large eyes with slit pupils, claws; scales in any single rich colour.",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          },
+          {
+            "attribute": "luck",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 60
+          },
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          },
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Hatchling Roar"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "ice"
+        ],
+        "resistances": [
+          "fire",
+          "slashing"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

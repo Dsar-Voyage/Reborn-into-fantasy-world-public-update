@@ -1,0 +1,33 @@
+{
+  "Fourth Set of Papers at Fellmark": {
+    "id": "Fourth Set of Papers at Fellmark",
+    "components": {
+      "Quest": {
+        "name": "Fourth Set of Papers at Fellmark",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the foreman of Fellmark Logging Camp, by a request sheet nailed to the cookhouse door",
+        "mainObjective": "Give the Fellmark foreman a lawful way to refuse the noble agent's order to fell the Courtesy oaks",
+        "questLocation": "Fellmark Logging Camp",
+        "questStatement": "E-rank request, cookhouse door: the foreman needs 'a fourth set of papers' before the snow, and someone who can read law in two languages to help him draft them. A noble agent with a letter wants the oak stand north of The Last Stump felled, and the stand sits inside the Courtesy.",
+        "questDesignBrief": "A paperwork quest under an axe. The foreman's tin box holds the Guild licence, two forged Court passes from Lindmere's Exchange House and his own polite letter; none lets him say no. Approaches: read the licence and the treaty and find the clause that makes cutting in the Courtesy void the licence itself; get a Court ranger to sign a statement at the stone; follow the boundary stone at night and learn that a walking sapling carries it back to its parent's stump, which Court law protects; or stall the agent until the snow. Violence settles nothing: a fight at the tree line is a treaty breach and the camp loses its licence either way.\nComplication: the agent is quietly hiring an axe crew from the bunkhouse at 5 Gold a man, and if the sapling is found by them first it is firewood; the forged passes, if shown, hang the foreman instead of the agent.\nPays: the foreman pays 40 Gold from the camp's wage chest and a season's free bunk; the Court rangers add a forest pass, free, if the sapling is kept safe.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The noble agent has withdrawn his order or been lawfully refused, the Courtesy oaks are still standing, and the foreman holds papers that let him keep his licence. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hgjiT0jx",
+        "status": "hidden",
+        "objectives": {
+          "law": true,
+          "stone": true,
+          "refuse": true,
+          "hgjiT0jx": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
+      }
+    }
+  }
+}

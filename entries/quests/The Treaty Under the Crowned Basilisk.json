@@ -1,0 +1,33 @@
+{
+  "The Treaty Under the Crowned Basilisk": {
+    "id": "The Treaty Under the Crowned Basilisk",
+    "components": {
+      "Quest": {
+        "name": "The Treaty Under the Crowned Basilisk",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild and the Army at the Abyss rim, separately",
+        "mainObjective": "Recover the Abyss treaty renewal from under the crowned basilisk and see it presented at the rim within twelve days",
+        "questLocation": "Basilisk Ravines",
+        "questStatement": "A-rank request, posted twice, once by each side: a Guild officer and the Army officer escorting him were turned to stone at the edge of the Crowned Nest two weeks ago, and the Army officer's satchel holds the only signed renewal of the Abyss treaty. It expires in twelve days and must be presented at the rim. The crowned basilisk is lying on it, because it smells of lunch.",
+        "questDesignBrief": "A heist where nobody may look. The crowned basilisk (A) turns things to stone from a distance and keeps a collection; it is vain, immune to its own gaze, and can be held still for minutes by its own reflection in a good mirror. Blindfolds, mirrors borrowed from the Mirror Ledge, illusions, bait and Basilisk Blood salve for the officers all have a place. Killing it is possible and pays nothing extra from either side, who want the satchel more. Hauling the officers' statues out and arguing whether a statue can present a document is also on the table.\nComplication: hardliners on both sides are quietly hoping the treaty lapses, and a gaze turned once off a mirror can be turned twice.\nPays: the Guild and the Army each pay 1,500 Gold when the renewal is presented at the rim in time, and the Army waives the Statue Recovery Form for the two officers.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The signed treaty renewal has been presented at the Abyss rim before it expired. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "AQCteKlj",
+        "status": "hidden",
+        "objectives": {
+          "satchel": true,
+          "officers": true,
+          "rim": true,
+          "AQCteKlj": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 271
+      }
+    }
+  }
+}

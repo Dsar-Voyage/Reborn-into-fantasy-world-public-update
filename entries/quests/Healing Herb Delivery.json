@@ -1,0 +1,32 @@
+{
+  "Healing Herb Delivery": {
+    "id": "Healing Herb Delivery",
+    "components": {
+      "Quest": {
+        "name": "Healing Herb Delivery",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hajimari village apothecary",
+        "mainObjective": "Gather fresh Healing Herbs in the Beginner's Forest and deliver them to the Hajimari apothecary",
+        "questLocation": "Beginner's Forest",
+        "questStatement": "Village request, no Guild card needed: the Hajimari apothecary has run out of Healing Herbs ahead of the harvest, and the good patches grow deep in the Beginner's Forest by the Hidden Spring. Harvest injuries start within the week, and the shelf is empty.",
+        "questDesignBrief": "A gathering request that teaches the forest. Herbalism tells good leaves from the bitter lookalike; perception and survival find the patches and the safe way across the rope bridge. Careful picking leaves the roots for next season, and the apothecary checks. Wolves, a slime, giant bees by the pool or a lost traveller can complicate it; nothing here should be lethal.\nComplication: the best patches ring the Hidden Spring, whose water stands lower than its moss-line, and whatever keeps the spring notices who takes without asking.\nPays: the apothecary pays 8 Gold and a Low Healing Potion for a full bundle, 2 Gold more for careful picking.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A full bundle of usable Healing Herbs has been delivered to the Hajimari apothecary and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "8lgyLFkp",
+        "status": "hidden",
+        "objectives": {
+          "gather": true,
+          "8lgyLFkp": true,
+          "EC74bCEY": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  }
+}

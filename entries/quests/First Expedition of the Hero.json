@@ -1,0 +1,33 @@
+{
+  "First Expedition of the Hero": {
+    "id": "First Expedition of the Hero",
+    "components": {
+      "Quest": {
+        "name": "First Expedition of the Hero",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Knight Order of Verdania",
+        "mainObjective": "Lead the Hero's first expedition into the First Dungeon and return with proof",
+        "questLocation": "The First Dungeon",
+        "questStatement": "Hero's Journey: the Crown wants its new Hero proven in public, and the Knight Order has arranged an expedition into the First Dungeon with an escort and a herald to report the result. The herald's report reaches the court within the week, whatever actually happens below.",
+        "questDesignBrief": "A test staged for an audience. The escort knights may be loyal, resentful or spying for a noble house, and the herald writes whatever the court wants unless the Hero gives them a better story. The dungeon does not care about titles, and its guardian has re-formed stronger than the registry expected. Failing gracefully is possible and costs face, not life.\nComplication: one knight has orders to make the Hero look weak, and the objective the Order chose lies deeper than the escort was told.\nPays: the Hero's public reputation, and the royal stipend of 100 Gold that rides on the herald's report.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Hero's expedition has returned from the First Dungeon with proof of a cleared objective, and the herald's report has reached the court. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "muster",
+        "status": "hidden",
+        "objectives": {
+          "muster": true,
+          "trial": true,
+          "Ni9jVdzp": true,
+          "uNiNkXj2": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

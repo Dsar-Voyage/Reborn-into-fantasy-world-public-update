@@ -1,0 +1,24 @@
+{
+  "Fallen Tree Jump": {
+    "id": "Fallen Tree Jump",
+    "components": {
+      "Ability": {
+        "name": "Fallen Tree Jump",
+        "description": "Gather your mount and jump a fallen tree, a ditch or a goblin barricade at speed, clearing obstacles that would stop a cart. Escapes a pursuit or crosses rough ground in good time. Costs stamina for both of you. A panicked horse refuses and you sail over alone; a calm one flies. It cannot clear anything taller than a man on foot, wider than a farm ditch, or a barricade that is on fire, and landing on ice is entirely the ground's decision.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "riding",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 888
+      }
+    }
+  }
+}

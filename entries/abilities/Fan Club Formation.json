@@ -1,0 +1,24 @@
+{
+  "Fan Club Formation": {
+    "id": "Fan Club Formation",
+    "components": {
+      "Ability": {
+        "name": "Fan Club Formation",
+        "description": "Your kindness, repeated, earns a small fan club in one town: a dozen people who run errands, spread good word about you and save you a seat at the inn. Grants the bonus to charm and gossip in that town, and small errands are done for you without pay. Lasts a season and must be renewed with real kindness. They argue about you, take sides on your romances and occasionally embarrass you in public with banners; they do not fight monsters for you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1285
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q01_corvenna_forty_first": {
+    "id": "q01_corvenna_forty_first",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_corvenna_forty_first",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Corvenna"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Retakers' Hostel"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Forty-First Attempt",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Retakers' Hostel, taking a room, dining with the residents, or asking about the exam, tutoring or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Forty-First Attempt"
+          },
+          {
+            "type": "story",
+            "instruction": "A QUIET REQUEST (once): an old man in grey robes with four stripes for his decades invites the party through the garden door for tea. He is the hostel's eldest member, about to sit his forty-first attempt, and he says mildly that some notes have gone from his room, about the time papers began selling in the lanes. He offers 200 Gold to recover them without fuss. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  }
+}

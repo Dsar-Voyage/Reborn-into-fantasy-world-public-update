@@ -1,0 +1,24 @@
+{
+  "Village Square Busking": {
+    "id": "Village Square Busking",
+    "components": {
+      "Ability": {
+        "name": "Village Square Busking",
+        "description": "Sing in a village square, such as Hajimari Village's by the well, for an hour and earn a hot meal, a bed and a little goodwill, worth about 3 Gold all told. Grants the bonus to performance for the hour. Costs your voice and your pride. Requests for the one song you hate are guaranteed, and a local bard who considers the square theirs may object loudly. It does not work in the rain, in a town in mourning or anywhere the guards have banned busking.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1256
+      }
+    }
+  }
+}

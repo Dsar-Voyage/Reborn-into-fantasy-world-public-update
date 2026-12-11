@@ -1,0 +1,33 @@
+{
+  "The Broken Engagement: Settle It in Court": {
+    "id": "The Broken Engagement: Settle It in Court",
+    "components": {
+      "Quest": {
+        "name": "The Broken Engagement: Settle It in Court",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Former Betrothed, who left a leather folder of claims",
+        "mainObjective": "Settle the Former Betrothed's house claim at the Council registry in Aurelis",
+        "questLocation": "Aurelis",
+        "questStatement": "The Former Betrothed's house has filed a claim in the Council registry: breach of an engagement contract, damages of 300 Gold and a public apology at court. The hearing is in the Noble Quarter, the gossip has already started and the claim is not wholly unfair.",
+        "questDesignBrief": "A courtroom rom-com without the romance: stewards, ledgers, a judge who is somebody's aunt and a gallery of nobles with opera glasses. Both parties are adults. The party can contest the contract, prove it was never valid, negotiate a settlement, or show that the house's real debt comes from the worse match being forced on the Former Betrothed. Honesty helps; a party that humiliates the Former Betrothed wins the case and loses the room.\nComplication: the house arranging the worse match pays the claim's lawyer, and wants the hearing to go badly for both of them.\nPays: if the claim is overturned the house pays the party's costs of 150 Gold; a fair settlement leaves the player's name clear at court, and the Former Betrothed shakes hands.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Council registry hearing over the Former Betrothed's claim has been decided or settled with the party taking part, and the claim is withdrawn, paid, reduced or overturned. A filing or a delay does not count."
+        },
+        "activeObjectiveId": "jlFHFnS9",
+        "status": "hidden",
+        "objectives": {
+          "jlFHFnS9": true,
+          "zK3ACcT0": true,
+          "92uajPce": true,
+          "2-maZOo3": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 372
+      }
+    }
+  }
+}

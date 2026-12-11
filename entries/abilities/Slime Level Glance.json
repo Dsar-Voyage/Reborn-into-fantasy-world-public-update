@@ -1,0 +1,24 @@
+{
+  "Slime Level Glance": {
+    "id": "Slime Level Glance",
+    "components": {
+      "Ability": {
+        "name": "Slime Level Glance",
+        "description": "Glance at any monster and read its rank and name from its status window, Slime, Horned Rabbit, Goblin Raider, before deciding to fight or flee. Grants the bonus to judging whether a fight is winnable. Costs nothing but a focused look. Anything far above your own power blurs into static and a polite warning, and some monsters disguise their windows, so a rabbit with a nameplate reading Rabbit may still be the kind that clears whole parties.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1172
+      }
+    }
+  }
+}

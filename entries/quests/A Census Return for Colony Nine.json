@@ -1,0 +1,33 @@
+{
+  "A Census Return for Colony Nine": {
+    "id": "A Census Return for Colony Nine",
+    "components": {
+      "Quest": {
+        "name": "A Census Return for Colony Nine",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the legion tally clerk at the Granary Hatch of the Counted Cellars",
+        "mainObjective": "Carry the dungeon's census to the census office in Valcastra and get it accepted",
+        "questLocation": "The Counted Cellars",
+        "questStatement": "D-rank delivery for the party that balanced the count: the tally clerk has worked it out. Colony Nine was struck off the census a century ago for hiding its tithe, and the dungeon grew from its census stone. It counts because it wants to be counted, and it might stop holding adventurers if its return were accepted.",
+        "questDesignBrief": "A paperwork quest with a dungeon as the client. The party copies the figures from every census board on five floors, including the grain golem's silo, without breaking a board; reconciles them with the Guild and legion counts, which have never agreed; and carries the return two and a half days by carriage to the census office by Valcastra's Marble Forum. There the problem is law: a struck-off colony has no number, so its return has nowhere to be filed. Persuasion, a sharp clerk, an appeal up the Palace Steps or a petition citing the tithe ledger all work. Fighting the golem for the silo's figures is possible; destroying the census stone ends the dungeon and the question.\nComplication: the tithe strongroom's century of coin is legion property in law, and an accepted return makes Valcastra want it back.\nPays: the tally clerk pays 50 Gold, and the Guild 100 if the dungeon stops counting adventurers after the return is accepted.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Counted Cellars' census return has been delivered to the census office in Valcastra and accepted or formally refused, and the party has brought word back to the dungeon's boards. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "copy",
+        "status": "hidden",
+        "objectives": {
+          "copy": true,
+          "reconcile": true,
+          "carry": true,
+          "accept": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

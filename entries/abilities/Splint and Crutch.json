@@ -1,0 +1,24 @@
+{
+  "Splint and Crutch": {
+    "id": "Splint and Crutch",
+    "components": {
+      "Ability": {
+        "name": "Splint and Crutch",
+        "description": "Make splints, crutches and stretchers on the spot from branches, belts and cloaks: straight sticks, padding and lashings in exactly the right places. An injured companion's broken limb is held still, they can be moved without making the wound worse, and a stretcher lets two people carry them out of a dungeon. Takes ten minutes. Medicine or healing magic still has to set the bone; this only keeps it from getting worse. A splint made from a cursed tree is a terrible idea, and the dungeon will not wait.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "woodworking",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 994
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Wyvern Full-Body Haul": {
+    "id": "Wyvern Full-Body Haul",
+    "components": {
+      "Ability": {
+        "name": "Wyvern Full-Body Haul",
+        "description": "With two helpers, a cart and a full day, take a dead wyvern apart from snout to tail: scales, wing leather, claws, eyes, venom, core and meat, each labelled and packed. The whole haul is worth about a thousand Gold to the right buyers. Grants the bonus to the harvest and the sale. Costs a day of hard work, salt and two wages. Other wyverns smell the blood from the crag, and the Guild takes a cut for the cart.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1072
+      }
+    }
+  }
+}

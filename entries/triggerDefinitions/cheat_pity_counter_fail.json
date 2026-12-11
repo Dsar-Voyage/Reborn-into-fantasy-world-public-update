@@ -1,0 +1,30 @@
+{
+  "cheat_pity_counter_fail": {
+    "id": "cheat_pity_counter_fail",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_pity_counter_fail",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "6Vnw7uJF"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "lessThanOrEqual",
+            "value": "E Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Pity Counter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const o=S.pity=S.pity||{};for(const c of W){const p=o[c]=o[c]||{n:0};if(p.r||p.pt===T)continue;p.n=(p.n||0)+1;if(p.n>=10){p.r=true;p.rt=T;storage.cheatPityReady=true;}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 465
+      }
+    }
+  }
+}

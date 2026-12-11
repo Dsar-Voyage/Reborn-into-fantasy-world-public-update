@@ -1,0 +1,24 @@
+{
+  "Stretching Staff Strike": {
+    "id": "Stretching Staff Strike",
+    "components": {
+      "Ability": {
+        "name": "Stretching Staff Strike",
+        "description": "For one turn your staff strikes as though it were twice its length, the end reaching out in a blur that the eye insists cannot be right: bludgeoning damage at reach, hitting an archer on the wall or a foe behind a shield line. Costs heavy stamina and focus, once a fight, and the staff creaks ominously afterwards. It does not truly lengthen, so it cannot bridge a gap or be climbed, and a foe beyond twice its length is still out of reach.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 328
+      }
+    }
+  }
+}

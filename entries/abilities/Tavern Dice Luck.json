@@ -1,0 +1,24 @@
+{
+  "Tavern Dice Luck": {
+    "id": "Tavern Dice Luck",
+    "components": {
+      "Ability": {
+        "name": "Tavern Dice Luck",
+        "description": "Sit down to a round of tavern dice, honest bones in a leather cup, and finish a few Gold up by evening without cheating. Grants the bonus to gambling for the game, and you win about 3 to 5 Gold on a small stake. Costs the stake and the evening. Losers at the table may decide you are cheating anyway and say so loudly, and a table that really is cheating, loaded dice or a mirror behind you, takes your money regardless of luck.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gambling",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1268
+      }
+    }
+  }
+}

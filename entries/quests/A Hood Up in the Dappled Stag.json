@@ -1,0 +1,33 @@
+{
+  "A Hood Up in the Dappled Stag": {
+    "id": "A Hood Up in the Dappled Stag",
+    "components": {
+      "Quest": {
+        "name": "A Hood Up in the Dappled Stag",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the silk buyer in the corner of the Dappled Stag Inn, in exact change",
+        "mainObjective": "Keep the hooded guest of the Dappled Stag hidden from the Church inquisitor until the Court answers her",
+        "questLocation": "Lindmere",
+        "questStatement": "The hooded silk buyer who has lodged at the Dappled Stag for eight months asks for 'a few days of other people's attention' while she waits for an answer that is overdue. A Church inquisitor has arrived asking the innkeeper about hooded guests.",
+        "questDesignBrief": "An intrigue played across the high street. Seraine Woolcott is the dark elf envoy carrying the east's offer of reunion, waiting for the Court of the Deep Wood to answer; the rangers know and pretend not to. Approaches: draw the inquisitor off with false hooded guests; get the rangers to hurry the Court; carry her message to the Ranger Lodge yourself; stand witness for her as a silk buyer at the Exchange House; or let the inquisitor meet her in the half of the inn where elven law runs. A fight with a Church inquisitor in a border town is an incident in two kingdoms.\nComplication: the inquisitor has a ranger's name in his notebook, and the Court's answer, when it comes, may not be the one she hoped for.\nPays: Seraine pays 80 Gold in exact change, counted onto the table; the innkeeper adds free bed and dinner, because a raid would ruin both halves of his building.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Church inquisitor has left Lindmere without arresting or exposing the hooded guest, and the Court of the Deep Wood has given her its answer. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "talk",
+        "status": "hidden",
+        "objectives": {
+          "talk": true,
+          "inquisitor": true,
+          "court": true,
+          "o0n_Cl8H": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 171
+      }
+    }
+  }
+}

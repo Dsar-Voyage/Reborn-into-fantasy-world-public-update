@@ -1,0 +1,49 @@
+{
+  "q08_stiltwreck_hull_room": {
+    "id": "q08_stiltwreck_hull_room",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_stiltwreck_hull_room",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Stiltwreck"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Salvage Rights Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The House That Stopped Claiming Itself",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Stiltwreck's Salvage Rights Office, filing or asking about claims, work or a missing diver?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The House That Stopped Claiming Itself"
+          },
+          {
+            "type": "story",
+            "instruction": "STILTWRECK OFFER (once): in the Salvage Rights Office, the Union clerk pins a fresh notice to the pigeonholes and looks hopefully at the party. Hull-room forty-one went unclaimed this morning for the first time in thirty years and goes into the drum tomorrow; its dwarf owner dived the Graveyard of Hulls four days ago and never came up. He offers 80 Gold for finding out whether she is still an owner. The Syndicate clerk opposite says nothing loudly. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 315
+      }
+    }
+  }
+}

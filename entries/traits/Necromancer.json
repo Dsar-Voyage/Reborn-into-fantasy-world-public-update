@@ -1,0 +1,66 @@
+{
+  "Necromancer": {
+    "id": "Necromancer",
+    "components": {
+      "Trait": {
+        "name": "Necromancer",
+        "description": "☠️ Death is a resource and you know the exchange rate. Necromancers raise skeletons, drain life and are illegal in most of the Kingdom. You gain +10 dark_arts, +5 summoning, +5 medicine, +2 intelligence and +30 mana, and start with a Wooden Staff, Mage Robe and an F-Rank Monster Core. The Church hunts you, graveyards are your supply chain and no party trusts you with the bodies.",
+        "traitNarrativeEffects": "A necromancer's Job is a confession: the Church's inquisitors hunt it, the Guild looks away for a fee and the Demon Continent licenses it. Undead are tireless labour and expendable soldiers, the drain keeps the necromancer standing, and holy magic unmakes both. Villages notice missing graves. Healing with the same anatomy knowledge is a scandal; raising a child's parent is a story. Portrait: dark robes with bone or ash details, a staff topped with a skull or crystal, pale hands, a satchel of grave goods, perhaps a small skeletal familiar; no holy symbols.",
+        "skills": [
+          {
+            "skill": "dark_arts",
+            "modifier": 10
+          },
+          {
+            "skill": "summoning",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Raise Skeleton",
+          "Life Drain"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          },
+          {
+            "item": "F-Rank Monster Core",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

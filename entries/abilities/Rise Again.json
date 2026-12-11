@@ -1,0 +1,24 @@
+{
+  "Rise Again": {
+    "id": "Rise Again",
+    "components": {
+      "Ability": {
+        "name": "Rise Again",
+        "description": "When you would die, do not: you fall, go still, and rise a turn later at low health with your wounds half closed. A dark pulse runs through you and your eyes reopen. Costs all your mana and stamina and a day's use. Holy damage that kills you keeps you down until the next dawn, and anyone watching now knows exactly what you are and tells the Church.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Undying",
+            "amount": 1
+          }
+        ],
+        "bonus": 15,
+        "cooldown": 10
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
+  }
+}

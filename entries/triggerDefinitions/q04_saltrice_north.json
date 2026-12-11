@@ -1,0 +1,49 @@
+{
+  "q04_saltrice_north": {
+    "id": "q04_saltrice_north",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_saltrice_north",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Saltrice Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Weeping Bench"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Rice That Will Not Grow North",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Saltrice Village, sitting at the Weeping Bench, eating, staying the night or asking the villagers about work or news, rather than just passing on the coast road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Rice That Will Not Grow North"
+          },
+          {
+            "type": "story",
+            "instruction": "SALTRICE VILLAGE (once): in the afternoon Agathe Reedbank, the headwoman, brings the party the Pilgrim's Set on a tray at the Weeping Bench, sits down beside them without asking, and says she has a problem a stranger might see better than she can. Two of her paddy masters are going north in secret to plant rice for a Council house. She can pay 15 Gold and rice. A Visitor on the next bench is quietly crying at the paddies. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

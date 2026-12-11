@@ -1,0 +1,53 @@
+{
+  "hc_start_held_breath": {
+    "id": "hc_start_held_breath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_start_held_breath",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct2Clue",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct2Lodge",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "hc_held_breath"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "notice"
+          }
+        ],
+        "recurring": false,
+        "scope": "party",
+        "script": "const L=[\"visit_lot_nine\", \"visit_recruiter\", \"visit_auditor\", \"visit_sorry_dungeon\", \"visit_betrothed\", \"visit_let_go_party\", \"visit_destiny_merchant\", \"visit_talking_error\"].concat(storage.reIds||[]);for(const a of L){if(check({type:'narrative-event-status',eventId:a})==='active'){skip=true;break;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 614
+      }
+    }
+  }
+}

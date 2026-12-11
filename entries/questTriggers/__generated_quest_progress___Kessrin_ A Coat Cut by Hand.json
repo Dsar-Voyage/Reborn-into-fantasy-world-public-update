@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Kessrin: A Coat Cut by Hand": {
+    "id": "__generated_quest_progress__/Kessrin: A Coat Cut by Hand",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Kessrin: A Coat Cut by Hand",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Kessrin and the party have fought the sparring match before witnesses, she has given the coat, and they have settled what it means, as sworn friends or as a couple by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Kessrin: A Coat Cut by Hand"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 456
+      }
+    }
+  }
+}

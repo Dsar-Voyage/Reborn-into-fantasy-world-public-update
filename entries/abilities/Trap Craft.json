@@ -1,0 +1,29 @@
+{
+  "Trap Craft": {
+    "id": "Trap Craft",
+    "components": {
+      "Ability": {
+        "name": "Trap Craft",
+        "description": "Rig a trap from what the dungeon offers: a pit, a falling block, a rune on a pressure plate, a tripwire into a monster's den. It deals damage of the appropriate type when triggered. Costs materials, stamina and a full turn; it stays where you built it. Trap Sense and Arcane Insight find it, and a flying foe steps over most of it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dungeon Master",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 10
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "visit_lot_nine_offer_fallback": {
+    "id": "visit_lot_nine_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_lot_nine_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_lot_nine",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lot Nine: The Rival Assessment",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lot Nine: Breach of Contract",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: The Rival Assessment"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: Breach of Contract"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_lot_nine",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Hero of Lot Nine: \"Lot Nine: The Rival Assessment\" (stand against them) and \"Lot Nine: Breach of Contract\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 498
+      }
+    }
+  }
+}

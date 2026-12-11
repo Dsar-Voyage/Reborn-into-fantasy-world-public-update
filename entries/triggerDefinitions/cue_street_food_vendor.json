@@ -1,0 +1,30 @@
+{
+  "cue_street_food_vendor": {
+    "id": "cue_street_food_vendor",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_street_food_vendor",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Street Food Vendor"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Gg]rill|[Ss]kewer|[Ff]ry|[Ss]tall|[Mm]arket|[Ss]oup|[Ss]nack|[Ff]ood|[Ss]ell\\b|[Qq]ueue)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_street_food_vendor',T='Street Food Vendor',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Street Food Vendor: around markets, festivals and hungry crowds the character sees the trade the way a vendor does: which corner sells in the rain, which stall uses yesterday's oil, where the queue forms at the bell. Extra result: they can feed the party for a copper a head, borrow a grill for an hour on a nod, or sell skewers for 5 to 15 Gold on a good evening. Other vendors trade gossip with them over the smoke, and the market warden counts their pitch twice.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 377
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q04_pans_contract": {
+    "id": "q04_pans_contract",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_pans_contract",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Saltmaker's Pans"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Salt Barn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Salt Has Changed",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Saltmaker's Pans, eating with the family, buying salt, staying in the barn or asking about the strike, rather than just passing on the dike road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Salt Has Changed"
+          },
+          {
+            "type": "story",
+            "instruction": "SALTMAKER'S PANS (once): in the salt barn the youngest grandson, a grown man in a smoked-glass visor, is telling the dog for the tenth time that the Guild sells their salt for 9 Gold. The grandmother at her tasting table ignores him, offers the party a finger of salt and asks how it tastes. The family cannot pay much, 15 Gold and cheerful salt, but the factor comes in three days. The party may decline and simply buy a bag."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
+      }
+    }
+  }
+}

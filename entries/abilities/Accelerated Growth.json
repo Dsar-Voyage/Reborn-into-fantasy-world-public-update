@@ -1,0 +1,24 @@
+{
+  "Accelerated Growth": {
+    "id": "Accelerated Growth",
+    "components": {
+      "Ability": {
+        "name": "Accelerated Growth",
+        "description": "Once per day, make the next thing you overcome count for far more: experience from the fight, quest or feat is multiplied. A golden chime only you hear and the status screen's numbers tick up visibly. Costs nothing but the day's use. It does not raise the roll itself, only the reward, and it does not fire on tasks beneath your level.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Experience Multiplier",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  }
+}

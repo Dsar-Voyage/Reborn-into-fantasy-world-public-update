@@ -1,0 +1,33 @@
+{
+  "Herring for Twenty Wyverns": {
+    "id": "Herring for Twenty Wyverns",
+    "components": {
+      "Quest": {
+        "name": "Herring for Twenty Wyverns",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the keeper of Wyvern Perch Light, on the Herring Platform at dawn",
+        "mainObjective": "Keep the lighthouse's wyverns fed through the herring shortage without buying the smiling trader's cheap herring",
+        "questLocation": "Wyvern Perch Light",
+        "questStatement": "Asked on the Herring Platform: the herring has run short along the cliffs, Gullcliff's barrels come half full, and on mornings the keeper cannot feed them all the wyverns leave the tower early and circle the fishing boats. A smiling trader offers herring at half price, and the Merchant's Guild has written that it will not pay for more barrels.",
+        "questDesignBrief": "A supply problem with a poison in it. The trader's herring is soaked in a sleeping draught for the egg thieves of Wyvern Crag, so the whole tower would doze on its nests while the Crag is robbed. The party can test the herring, follow the trader's boat back to the coast, fish the Codbank themselves, talk Gullcliff's smokehouses out of their stored stock, find why the shoals are gone (something very large sulking under Gullcliff's cliffs is eating them), or feed the wyverns something else and see how they take it. Fighting twenty C-rank wyverns on a lighthouse is a short story.\nComplication: two boats were stooped on last week and a crewman broke his arm; the next stoop could kill someone, and the keeper is tempted.\nPays: the keeper pays 30 Gold from her own wage and two moulted Wyvern Scales worth 15 each.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wyverns of Wyvern Perch Light have been fed honest food for a week with no boat stooped on, none of them ate the drugged herring, and the keeper has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "herring",
+        "status": "hidden",
+        "objectives": {
+          "herring": true,
+          "supply": true,
+          "feed": true,
+          "trader": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 231
+      }
+    }
+  }
+}

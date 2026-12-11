@@ -1,0 +1,25 @@
+{
+  "milestone_level_40": {
+    "id": "milestone_level_40",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_40",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 40
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=40,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): courts and capitals open files. A herald or a polite official from a foreign court (the Empire, the Confederacy or the Demon Continent) delivers an invitation that is part honour, part assessment. Somebody powerful now thinks the character is a problem, and a rival party or a minor noble quietly works against them; nothing dramatic yet, just doors that close. The Goddess appears in a dream for the first time, apologises for something they do not remember, leaves a useful hint and forgets her slippers. Mention it once, in scene.\"});effects.push({type:'write-boolean',key:\"ms_level_40_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 427
+      }
+    }
+  }
+}

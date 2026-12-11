@@ -1,0 +1,24 @@
+{
+  "Draft Treasure Finder": {
+    "id": "Draft Treasure Finder",
+    "components": {
+      "Ability": {
+        "name": "Draft Treasure Finder",
+        "description": "Wet a finger, watch the dust in your lamplight and feel the faint draught from a wall that should be solid: there is a hidden treasure room behind it. Grants the bonus to finding secret rooms and loot on a floor. Costs a careful search. One room per floor. The room may be locked, trapped or occupied by a mimic who is delighted to see you, and a dungeon that knows you found it may hide the next one better.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1151
+      }
+    }
+  }
+}

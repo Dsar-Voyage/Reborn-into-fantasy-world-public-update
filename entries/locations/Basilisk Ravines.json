@@ -1,0 +1,54 @@
+{
+  "Basilisk Ravines": {
+    "id": "Basilisk Ravines",
+    "components": {
+      "Location": {
+        "name": "Basilisk Ravines",
+        "basicInfo": "The Basilisk Ravines are a maze of ravines a hundred metres deep cut into the grey and violet plateau in the east of the Abyssal Highlands, branching and rejoining over some twenty kilometres, where basilisks and crowned basilisks den in the shadows and the ravine floors are a garden of petrified adventurers frozen in poses of surprise. Nobody governs them; the Demon Lord's Army patrols the rims and runs a statue retrieval service. The Abyss is about 46 km north-north-west, a day and a half on foot; The Horned Maze lies 84 km north-west, Haze Market 68 km west, two days by the rim track, and the Obsidian Fields about 76 km south across the border onto the Ash Plains. The walls are banded grey and violet stone, streaked white with bird droppings, and the light at the bottom is a dim purple even at noon.\n\nBasilisks (B), long eight-legged lizards with grey-green scales and amber eyes, hunt the ravine floors and turn what they look at to stone; crowned basilisks (A), larger and crested with a bony crown, turn it to stone from further away and keep collections. Griffin pairs (B) hunt goats on the rims, and chimeras (A) that wandered up from the Abyss den in the side ravines. Mirrors are the standard defence: parties carry them on poles and have fixed hundreds to the rocks to turn gazes, which helps, and does not always help, because a gaze turned once can be turned twice.\n\nBasilisk Blood fetches 60 Gold a vial at Haze Market, and a salve made with several vials undoes petrification; Basilisk Eyes fetch 400 a pair in a lead box, and hide is sold by the strip to armourers. The Army retrieves statues for 50 Gold each, hauled on a sledge to Haze Market for curing, and requires a Statue Recovery Form completed in triplicate and signed by the statue or its next of kin. Most statues are therefore still here. Play here is basilisk hunting, statue retrieval and curing, recovering the gear of the petrified, griffin bounties and rescue work.\n\nThe running gag is the statue garden. Parties passing through dress the statues, give them hats and scarves, leave them news and the season's leaderboard, and label them by their poses; the Guild's own route notes now give directions by them ('left at the Surprised Knight, right at the Woman Who Saw It Coming'), and anyone who cures a landmark is asked by the next party to put it back.",
+        "hiddenInfo": "Happening now: a Guild officer and the Army officer travelling with him were turned to stone two weeks ago at the edge of the Crowned Nest, and the officer's satchel holds the only signed copy of the renewal of the Abyss treaty between the Guild and the Army. The treaty expires at the end of this month, twelve days away, and must be presented at the rim. The crowned basilisk is sitting on the satchel, because it smells of the officer's lunch. The Guild blames the Army's escort, the Army the Guild's map, and hardliners on both sides quietly hope the treaty lapses.\n\nThe structural secrets: the petrified are alive inside the stone and can hear. Statues that have stood in the ravines for years have heard every secret told in front of them by parties who thought nobody was listening, which is why a Black Market Syndicate broker in Haze Market has begun buying statues through the Army's retrieval service at 50 Gold each and curing them for what they know. And the nest's crowned basilisk is vain: it keeps its statues because it likes being looked at, and its own reflection in a good mirror holds it still for minutes, unaffected by its own gaze and very fond of itself.\n\nIn play: get the treaty satchel out from under the crowned basilisk without looking at it; carry the officers' statues to the rim by the month's end, and argue whether a statue counts as presenting a document; or find out which statue the Syndicate broker bought last week, and what it heard.",
+        "x": 44,
+        "y": -34,
+        "radius": 5,
+        "region": "Abyssal Highlands",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 50,
+          "max": 85
+        },
+        "visualTags": [
+          "deep grey and violet ravines",
+          "garden of stone adventurers in hats",
+          "mirrors fixed to rock walls",
+          "crested basilisk with a bony crown"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23a46c33-8cd5-4e03-945a-9ad39b3659b1.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Statue Garden": true,
+          "Mirror Ledge": true,
+          "Ravine Floor": true,
+          "Crowned Nest": true
+        }
+      },
+      "Order": {
+        "order": 166
+      }
+    }
+  }
+}

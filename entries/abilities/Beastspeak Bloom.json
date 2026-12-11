@@ -1,0 +1,24 @@
+{
+  "Beastspeak Bloom": {
+    "id": "Beastspeak Bloom",
+    "components": {
+      "Ability": {
+        "name": "Beastspeak Bloom",
+        "description": "Open your ears to the green for an hour: you understand the rustle of plants and the chatter of birds, mice and squirrels, and they tell you who came by, which way they went and whether they were carrying cheese. Costs mana to open and nothing to keep. Plants have a terrible sense of time and say a goblin passed recently when they mean last spring. Small animals want something in exchange, usually food, and none of them will lie for you or fight for you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 624
+      }
+    }
+  }
+}

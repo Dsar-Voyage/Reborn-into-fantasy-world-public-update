@@ -1,0 +1,24 @@
+{
+  "Thunderbolt": {
+    "id": "Thunderbolt",
+    "components": {
+      "Ability": {
+        "name": "Thunderbolt",
+        "description": "Call a bolt of lightning onto a target for lightning damage that stuns them for a turn. A white-blue flash and a crack that leaves ears ringing. Costs mana. Metal armour conducts it into the wearer wonderfully but also into anyone in a puddle with them, earth grounds it, and a Null field drinks it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Lightning Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
+      }
+    }
+  }
+}

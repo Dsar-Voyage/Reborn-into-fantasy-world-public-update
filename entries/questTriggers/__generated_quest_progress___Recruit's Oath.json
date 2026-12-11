@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Recruit's Oath": {
+    "id": "__generated_quest_progress__/Recruit's Oath",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Recruit's Oath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has sworn the oath or found an accepted alternative, passed the barracks trial, and received a first assignment from the quartermaster. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Recruit's Oath"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

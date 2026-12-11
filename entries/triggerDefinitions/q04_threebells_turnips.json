@@ -1,0 +1,49 @@
+{
+  "q04_threebells_turnips": {
+    "id": "q04_threebells_turnips",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_threebells_turnips",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Three Bells Crossroads"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Stable Yard"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Turnips That Weigh Like Stone",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying the night at Three Bells Crossroads or spending time in its yard or common room, talking to the staff or asking for work or rumours?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Turnips That Weigh Like Stone"
+          },
+          {
+            "type": "story",
+            "instruction": "THREE BELLS CROSSROADS (once): after midnight, in the Stable Yard, Jem Tarrant the night ostler is watering horses by lantern when he sees the party and stops pretending. A coach from Marisol is due with 'turnips' that weigh like stone, and a closed carriage will take them without the bells. He is paid 10 Gold to forget, he has a notebook, and he would give the 10 Gold to someone who remembers with him. The party may decline; he will go back to the horses."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
+  }
+}

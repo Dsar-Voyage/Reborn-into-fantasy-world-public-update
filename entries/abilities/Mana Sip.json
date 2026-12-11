@@ -1,0 +1,24 @@
+{
+  "Mana Sip": {
+    "id": "Mana Sip",
+    "components": {
+      "Ability": {
+        "name": "Mana Sip",
+        "description": "Brush close to a foe and sip a little of their mana: they lose some and you regain the same, with the bonus to the attempt. Costs a touch, and a turn within reach. It takes nothing from a creature without mana, never more than a sip, and a foe who grabs a lantern or splashes water drives you off.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "X-VH2oDy",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1398
+      }
+    }
+  }
+}

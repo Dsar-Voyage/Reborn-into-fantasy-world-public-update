@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hold the Dig Under the Museum": {
+    "id": "__generated_quest_progress__/Hold the Dig Under the Museum",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hold the Dig Under the Museum",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stone guardians no longer threaten Old Vessaro from the Older Dig, by being broken, contained or quieted with the gate shut, the dig is secure, and the archons' clerk has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hold the Dig Under the Museum"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
+      }
+    }
+  }
+}

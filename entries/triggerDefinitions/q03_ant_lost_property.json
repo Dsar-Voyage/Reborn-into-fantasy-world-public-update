@@ -1,0 +1,49 @@
+{
+  "q03_ant_lost_property": {
+    "id": "q03_ant_lost_property",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_ant_lost_property",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ant Queen's Granary"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Collapsed Furrow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lost Property on the Queen's Floor",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Collapsed Furrow, registering, hiring lanterns, talking with the Guild clerk, the farmer or the haulers, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lost Property on the Queen's Floor"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Guild post under the canvas awning the clerk pins up a fresh notice while a harvest hand in borrowed clogs stands beside him looking at his feet. The chapel at Haverly wants its brass collection plate back from the vault, and the hand would like his boots, which his grandmother made. The clerk names the pay, 12 Gold for the plate and 3 Gold and a jar of pickles for the boots, and reminds the party to tie everything to their belts. The farmer holds out his straw hat for the field fee. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      }
+    }
+  }
+}

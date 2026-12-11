@@ -1,0 +1,44 @@
+{
+  "q02_sardine_hooks": {
+    "id": "q02_sardine_hooks",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_sardine_hooks",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Grotto of the Sardine King"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hooks from the Sardine King's Crown",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Grotto of the Sardine King, asking the boatman or the fishermen for work or about the King, rather than just sailing past the islet?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hooks from the Sardine King's Crown"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: an old Buoy Line fisherman in a blue cap and a younger one in a red cap, who are not speaking to each other, point the party to the notice on the boatman's mast together: 25 Gold for the Sardine King, 35 for the hooks of its crown, whole. The old one says quietly that the hooks are what they bury. Two men in new smocks are mending the same net on the rocks and listening. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
+  }
+}

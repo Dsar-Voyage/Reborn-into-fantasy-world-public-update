@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Arkady: A Mirror Blank, Polished": {
+    "id": "__generated_quest_progress__/Arkady: A Mirror Blank, Polished",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Arkady: A Mirror Blank, Polished",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Arkady has given the party the polished mirror blank on the Glass Flats at sunset, and they have settled what it means, as friends or as a couple by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Arkady: A Mirror Blank, Polished"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 450
+      }
+    }
+  }
+}

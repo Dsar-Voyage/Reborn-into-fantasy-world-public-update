@@ -1,0 +1,45 @@
+{
+  "q08_smoker_nursery_chimney": {
+    "id": "q08_smoker_nursery_chimney",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_smoker_nursery_chimney",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "What the Leviathan Is Building"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Reopen the Old Nursery Chimney",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Black Smoker Spires"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Reopen the Old Nursery Chimney"
+          },
+          {
+            "type": "story",
+            "instruction": "BLACK SMOKER CHAIN (once): a Guild runner from the eastern Hall catches up with the party carrying a box of eighty-year-old papers and a new contract. The officer who read the party's report found the old one: the nursery chimney below the Pressure Gate is sealed, and reopening it, or leading the brood back, would stop the building. A-rank, 2,500 Gold. Deliver it in a few sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 344
+      }
+    }
+  }
+}

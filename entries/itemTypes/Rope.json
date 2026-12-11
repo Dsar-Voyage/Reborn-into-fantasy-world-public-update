@@ -1,0 +1,30 @@
+{
+  "Rope": {
+    "id": "Rope",
+    "components": {
+      "ItemDefinition": {
+        "name": "Rope",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "Fifty feet of oiled hemp rope with a grapnel, coiled over the shoulder, which every dungeon diver learns to bring on their second dive. It frays on sharp stone, burns and holds two adults at most. About 4 Gold. [ Marisol ropewalk | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

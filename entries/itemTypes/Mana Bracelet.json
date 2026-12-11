@@ -1,0 +1,30 @@
+{
+  "Mana Bracelet": {
+    "id": "Mana Bracelet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Mana Bracelet",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A braided bracelet of mithril wire and three small Magic Crystals that smooths the flow of mana through the arm, steadying chants and making overcasting rarer. Enchanters give one to a graduating student. It adds control, not power. About 200 Gold. [ Academy enchanters | Fine | Any wrist ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "value": 3
+          },
+          {
+            "type": "resource",
+            "variable": "dj67YMBP",
+            "value": 5
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
+  }
+}

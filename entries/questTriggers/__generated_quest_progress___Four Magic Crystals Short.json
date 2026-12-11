@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Four Magic Crystals Short": {
+    "id": "__generated_quest_progress__/Four Magic Crystals Short",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Four Magic Crystals Short",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Four Magic Crystals have been delivered to Arcanum Foundry before the summoning and paid for, or the party has knowingly delivered false ones or withheld them, and has seen what the crystals feed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Four Magic Crystals Short"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  }
+}

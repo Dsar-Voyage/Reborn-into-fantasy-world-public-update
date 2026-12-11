@@ -1,0 +1,24 @@
+{
+  "Ash Waste Crossing": {
+    "id": "Ash Waste Crossing",
+    "components": {
+      "Ability": {
+        "name": "Ash Waste Crossing",
+        "description": "Cross the Demon Continent's Ash Plains, a desert or any other land that kills travellers, on foot without dying: careful pacing, travelling at dusk and dawn, sheltering at noon, and reading the land for water. The bonus applies to every survival check on the crossing. Costs a lot of water, about 2 Gold a day of supplies, and the journey takes a third longer. Ash storms still blind you, monsters still hunt, and anyone who goes alone goes thirsty.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 448
+      }
+    }
+  }
+}

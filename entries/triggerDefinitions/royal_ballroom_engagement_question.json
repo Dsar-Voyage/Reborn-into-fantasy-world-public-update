@@ -1,0 +1,40 @@
+{
+  "royal_ballroom_engagement_question": {
+    "id": "royal_ballroom_engagement_question",
+    "components": {
+      "TriggerDefinition": {
+        "name": "royal_ballroom_engagement_question",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Royal Ballroom"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Engagement Question",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Engagement Question"
+          },
+          {
+            "type": "story",
+            "instruction": "COURT GOSSIP (once): in the Royal Ballroom the whispers turn to an engagement that hangs on the player: who arranged it, who will be blamed if it breaks. Let one overheard line or a pointed glance make it clear. No cutscene; the scene continues."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
+  }
+}

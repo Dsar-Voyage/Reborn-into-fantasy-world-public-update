@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Old Lady Is Waking": {
+    "id": "__generated_quest_progress__/The Old Lady Is Waking",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Old Lady Is Waking",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Old Shell Island has not swum away with anyone aboard against their will: either the parties and post are safely ashore, or the turtle has agreed by song to wait. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Old Lady Is Waking"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 187
+      }
+    }
+  }
+}

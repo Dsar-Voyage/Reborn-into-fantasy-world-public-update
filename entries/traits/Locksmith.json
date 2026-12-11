@@ -1,0 +1,43 @@
+{
+  "Locksmith": {
+    "id": "Locksmith",
+    "components": {
+      "Trait": {
+        "name": "Locksmith",
+        "description": "🔐 You fit, fix and open locks for honest customers, with a Merchant's Guild licence that says so. You gain +10 thievery and +5 engineering, learn Tavern Lockbox Pick, and start with a ring of Locksmith's Key Blanks, small files and tension tools. You can open most doors in town and choose not to. The cost is suspicion: every burglary in the district brings the Guard to your door first, and the licence is revoked the moment you open the wrong one.",
+        "traitNarrativeEffects": "The Guard reads the subject as a necessary nuisance: called when a strongroom jams or a noble locks himself out of his vault, questioned whenever a lock is picked nearby. A new door lock costs 4 Gold, a house call 1, a sealed noble strongbox opened with witnesses 20. The Thieves' Guild tries to recruit them every year; a locksmith who turns thief is its best member and the Guard's worst nightmare. They read a lock's maker and weakness at a glance. Dungeon chests are locks with worse manners, so parties hire them happily. Scenes play at a crime scene where the lock opened without a mark, or in a moral bind when someone begs for a door opened. Opening a door without the owner's permission is a crime, and the subject knows it. In a fight they have files, a short hammer and no armour; magical seals, barred doors and anti-theft runes are the honest counters. Growth: dwarven mechanisms and enchanted seals. Portrait: a plain work coat with many small pockets, a ring of blank keys at the belt, a leather roll of picks and files and a folded licence pinned inside the lapel.",
+        "skills": [
+          {
+            "skill": "thievery",
+            "modifier": 10
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Tavern Lockbox Pick"
+        ],
+        "startingItems": [
+          {
+            "item": "Locksmith's Key Blanks",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 492
+      }
+    }
+  }
+}

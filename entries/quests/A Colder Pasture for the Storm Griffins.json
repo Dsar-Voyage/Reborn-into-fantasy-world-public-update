@@ -1,0 +1,33 @@
+{
+  "A Colder Pasture for the Storm Griffins": {
+    "id": "A Colder Pasture for the Storm Griffins",
+    "components": {
+      "Quest": {
+        "name": "A Colder Pasture for the Storm Griffins",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the pin-wardens of the Sawtooth Traverse, through a Moot clerk",
+        "mainObjective": "Reopen the eastern end of the traverse without a fight that brings the range's wyverns in",
+        "questLocation": "Sawtooth Traverse",
+        "questStatement": "A-rank commission from the Clan Moot: the Sawtooth Traverse has been closed for a season because two storm griffins hold the Storm Griffin Pasture and strike anything on the ridge with lightning. The Moot wants the route open before the elven couriers stop coming, and has heard the party already crossed it once.",
+        "questDesignBrief": "A creature problem where the creatures are right. The storm griffins are refugees from Skyfang Peak, whose summit snow melted this season as the sleeping dragon's breath ran hotter, and their lightning is a nesting pair's warning over a single egg. Watching from cover or a tamer's patience reveals it. Then the party can wait for the chick to fly, about two months, and guard the ridge meanwhile; find a colder pasture, such as the high cirque above Glacierheart; or move the egg, the bravest and worst idea. Iron draws the bolts, so armour and pins are a hazard. A fight with two A-rank griffins on a knife ridge is possible, and the noise brings every wyvern on the range.\nComplication: the wyvern matriarch on the tallest fang wants the griffins gone too, and would happily help a party that fights them, then claim the ridge for herself.\nPays: the Moot pays 1,500 Gold for the traverse reopened with the pair alive, 1,000 if they are dead.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The eastern end of the Sawtooth Traverse is open to travellers again, because the storm griffins have been moved to a colder pasture, their chick has flown, or they have been driven off or killed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "watch",
+        "status": "hidden",
+        "objectives": {
+          "watch": true,
+          "ground": true,
+          "open": true,
+          "GvRN8N0E": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

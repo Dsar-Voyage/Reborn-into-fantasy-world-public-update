@@ -1,0 +1,49 @@
+{
+  "q06_abyss_margin_notes": {
+    "id": "q06_abyss_margin_notes",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_abyss_margin_notes",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Abyss"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rim Camp"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Writes in the Guild's Margins",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Guild's rim office on the Rim Camp, buying or selling maps or asking about mapping commissions?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Writes in the Guild's Margins"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Guild's rim office clerk spreads an Abyss map across the counter, points to a note in the margin in fine copperplate reading 'Ambitious. Wrong.', and asks the party, in the tone of someone personally wounded, to find out who keeps writing on the Guild's maps. 2,500 Gold, A-rank. The note is correct. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 259
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Barrier Spike Prison": {
+    "id": "Barrier Spike Prison",
+    "components": {
+      "Ability": {
+        "name": "Barrier Spike Prison",
+        "description": "Snap your fingers and panes of light slam around a foe in a cube that closes in a little every time they struggle, piercing damage from its pressing edges. A captured bandit usually stops wriggling quickly. Lasts two turns and costs a large draw of mana. A strong foe, an ogre or anything of a higher rank than you, shatters it outright, and a teleporter simply leaves. The prisoner can still talk, and most of them spend the two turns describing your family in unflattering detail.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 796
+      }
+    }
+  }
+}

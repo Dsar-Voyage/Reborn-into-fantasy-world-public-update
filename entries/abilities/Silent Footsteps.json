@@ -1,0 +1,24 @@
+{
+  "Silent Footsteps": {
+    "id": "Silent Footsteps",
+    "components": {
+      "Ability": {
+        "name": "Silent Footsteps",
+        "description": "Move through a house, hall or camp without being noticed, as a servant is trained to be invisible, granting the bonus to stealth indoors. You simply are not looked at. Costs stamina and works only where servants belong: a noble house, an inn, a camp. In a dungeon or the wild you are just a quiet person, and guards who count heads still count you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Household Servant",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
+  }
+}

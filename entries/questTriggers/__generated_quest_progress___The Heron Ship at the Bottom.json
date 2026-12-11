@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Heron Ship at the Bottom": {
+    "id": "__generated_quest_progress__/The Heron Ship at the Bottom",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Heron Ship at the Bottom",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has reached the heron ship at the bottom of the Graveyard of Hulls with the ghost captain, she has seen her ship, and its strongbox has been brought up or deliberately left. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Heron Ship at the Bottom"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 330
+      }
+    }
+  }
+}

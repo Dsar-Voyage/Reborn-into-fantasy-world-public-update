@@ -1,0 +1,24 @@
+{
+  "Dragonbreath Bulwark": {
+    "id": "Dragonbreath Bulwark",
+    "components": {
+      "Ability": {
+        "name": "Dragonbreath Bulwark",
+        "description": "Raise your shield into a dragon's full breath, fire, frost or lightning, and hold it: you and up to four allies directly behind you survive, singed but alive, while the ground around you melts. Once a day; the shield must be reforged afterwards, at least 120 Gold. The world reacts: bards write it down wrong, dwarves of Hammerdeep Hall want to know whose shield it was, and dragons remember your face. It stops breath only, not the claws that follow.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 257
+      }
+    }
+  }
+}

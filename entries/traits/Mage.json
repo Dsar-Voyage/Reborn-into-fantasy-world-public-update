@@ -1,0 +1,62 @@
+{
+  "Mage": {
+    "id": "Mage",
+    "components": {
+      "Trait": {
+        "name": "Mage",
+        "description": "🔮 Staff, robe, spellbook, fireball: the Academy's shape of a caster and the Guild's favourite back-row hire. You gain +10 spellcasting, +5 arcane_lore, +5 mana_control, +2 intelligence and +30 mana, and start with a Wooden Staff and Mage Robe. Your body is soft, your spells cost mana, and a goblin with a dagger in your face is a crisis.",
+        "traitNarrativeEffects": "Mages are respected, consulted and kept at the back: the Academy certifies them, nobles fund them, villages fear them a little. Their spells reshape a fight until the mana runs out, and then they are a scholar in a dress. Anti-magic, silence, surprise and anyone fast enough to close are the counters, and plate armour is not an option. Reading a spell before casting it is the mage's whole edge. Portrait: a long robe in deep colours, a wooden staff carried upright, often a wide-brimmed hat or hood, a satchel or spellbook at the hip; no armour, no sword.",
+        "skills": [
+          {
+            "skill": "spellcasting",
+            "modifier": 10
+          },
+          {
+            "skill": "arcane_lore",
+            "modifier": 5
+          },
+          {
+            "skill": "mana_control",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Magic Missile",
+          "Mana Shield"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Racked by the Tenth Evening": {
+    "id": "__generated_quest_progress__/Racked by the Tenth Evening",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Racked by the Tenth Evening",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's own blade has been laid across Hild Steelword's knee before the racks of the Hundred Forges in Hammerdeep Hall on the tenth evening, and it bent and sprang back, or the player has accepted the result of a blade that did not. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Racked by the Tenth Evening"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 384
+      }
+    }
+  }
+}

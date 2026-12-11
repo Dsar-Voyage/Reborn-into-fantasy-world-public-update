@@ -1,0 +1,30 @@
+{
+  "cue_chain_warden": {
+    "id": "cue_chain_warden",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_chain_warden",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Debtors' Jailer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]hain|[Ss]nare|[Tt]rip\\b|[Dd]isarm|[Bb]ind|[Cc]apture|[Aa]live|[Dd]ebtor|[Aa]rrest|[Ww]rap"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Cc]hain|[Ss]nare|[Tt]rip\\b|[Dd]isarm|[Bb]ind|[Cc]apture|[Aa]live|[Dd]ebtor|[Aa]rrest|[Ww]rap)/.test(_A)){skip=true;}else{var K='cue_chain_warden',T=\"Debtors' Jailer\",n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Debtors' Jailer: when someone runs, resists or must be taken alive, the weighted chain comes out: it snares an ankle, wraps a wrist, strips a weapon away. Extra result: a fleeing target is brought down unharmed and bound, and the character remembers from the debtors' list whether this person owes anyone money. Killing anything quickly is not their trade. Thieves recognise the chain and run, which rarely helps; magistrates pay a bounty for live delivery.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 360
+      }
+    }
+  }
+}

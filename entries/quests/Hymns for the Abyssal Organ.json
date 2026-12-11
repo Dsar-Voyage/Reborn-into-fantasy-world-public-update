@@ -1,0 +1,33 @@
+{
+  "Hymns for the Abyssal Organ": {
+    "id": "Hymns for the Abyssal Organ",
+    "components": {
+      "Quest": {
+        "name": "Hymns for the Abyssal Organ",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild clerk on Seamount Bell's Dive Hulk",
+        "mainObjective": "Get past the kraken at the Abyssal Organ, by blade or by music, and reach the Sunken Reliquary",
+        "questLocation": "Seamount Bell",
+        "questStatement": "B-rank request: the kraken that plays the Abyssal Organ on the fifteenth floor has learned every party's tune and plays it back wrong, and parties who stop to correct it are not coming back with the Reliquary. The Guild wants a confirmed kill or a mapped run to the treasury, and proof of which.",
+        "questDesignBrief": "A boss floor that can be fought or performed. The kraken, at the top of B, strikes with sonic chords and ink, and parties who keep their own music going find it slower to strike: a bard, a party humming in parts, or someone who learned the hymns from the boards in the upper halls can keep the organ playing while the others cross to the shell-shaped door. Killing it is allowed and pays. It is also the last thing that remembers the shrine's hymns, and the hall is unbearable without it.\nComplication: the empty pedestal in the Reliquary waits for the core, the deep merfolk city's great pearl, and a merfolk diver hired by the salvage cutter is already on the fourteenth floor with a sack.\nPays: the Guild pays 800 Gold for a confirmed kill or a mapped run to the Reliquary; the party keeps what fits in their sacks, and kraken ink fetches 100 Gold a jar on the hulk.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has reached the Sunken Reliquary on the fifteenth floor, by killing the kraken or by keeping the organ playing, and has shown proof to the Guild clerk and been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hymns",
+        "status": "hidden",
+        "objectives": {
+          "hymns": true,
+          "organ": true,
+          "Q7T8CeeJ": true,
+          "V93hEQN7": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 247
+      }
+    }
+  }
+}

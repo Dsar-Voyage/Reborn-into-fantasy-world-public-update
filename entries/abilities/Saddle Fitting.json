@@ -1,0 +1,24 @@
+{
+  "Saddle Fitting": {
+    "id": "Saddle Fitting",
+    "components": {
+      "Ability": {
+        "name": "Saddle Fitting",
+        "description": "Make a saddle fitted to one mount: horse, war-wolf or griffin. Measure the back three times, shape the tree, pad it with wool and stitch the seat to the rider's own size. The mount runs farther without sores and the rider gains a lift to riding checks for as long as they use it. Takes three days and a lot of measuring, during which the griffin will try to eat the tape. A saddle fits one animal; on another it rubs. Steppe saddlers at Thousand Tents will inspect your stitching and tell you exactly what they think.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leatherworking",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 972
+      }
+    }
+  }
+}

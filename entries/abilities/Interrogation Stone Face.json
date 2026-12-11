@@ -1,0 +1,24 @@
+{
+  "Interrogation Stone Face": {
+    "id": "Interrogation Stone Face",
+    "components": {
+      "Ability": {
+        "name": "Interrogation Stone Face",
+        "description": "Sit through a long interrogation, by the watch, the Church or the Knight Order, and keep a secret identity without cracking: the same story every hour, tears where tears belong, irritation where it helps. Grants the bonus to deception and willpower checks under questioning. Costs a day and most of your stamina. A Mind Reading cheat still sees through it, and so does any evidence they are holding back, which a good interrogator always is.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "deception",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1225
+      }
+    }
+  }
+}

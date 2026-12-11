@@ -1,0 +1,24 @@
+{
+  "Dungeon Floor Atlas": {
+    "id": "Dungeon Floor Atlas",
+    "components": {
+      "Ability": {
+        "name": "Dungeon Floor Atlas",
+        "description": "Map a dungeon floor by floor into a bound atlas: corridors, rooms, stairs, trap tiles, safe rooms and the boss door, so later parties never get lost. Grants the bonus to the party navigating any floor in your atlas. Costs a week of careful work and a lot of ink. The Guild pays well and puts your name on the cover. The dungeon may rearrange itself out of spite, and a dungeon core that notices the atlas takes it as a challenge.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1082
+      }
+    }
+  }
+}

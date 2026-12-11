@@ -1,0 +1,33 @@
+{
+  "The Toast of the First Barrel": {
+    "id": "The Toast of the First Barrel",
+    "components": {
+      "Quest": {
+        "name": "The Toast of the First Barrel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the brewery factors from Kettleforge and Hammerdeep at the Miners' Mouth",
+        "mainObjective": "Find the old toast and pour it at the Frost Troll King's throne to settle a cutting quota",
+        "questLocation": "Glacierheart Vault",
+        "questStatement": "B-rank commission, offered jointly by two factors who rarely agree: the walls of Glacierheart Vault regrew slower last week, and every brewery in Ironhold depends on the ice. The factors want a cutting quota both halls can live with, and the Ice Warden says only the Frost Troll King can grant one.",
+        "questDesignBrief": "A diplomacy quest at the bottom of a B-rank dungeon. The dungeon's core is the first barrel of Ironhold Black, frozen under the king's throne; it keeps itself cold, and too much cutting warms it and flattens every Black in Ironhold. The king is the barrel's drinking companion, and yields to anyone who pours it a proper toast in the old style, which no living dwarf remembers. The words are on a plate in the Grudge Archive at Kettleforge, three days away; research, a clerk's goodwill and a reading of old runes find it. Then the party must fight or sneak down eight floors, past frost trolls on the Ice-Fall Stair and the Troll Warren, and pour from the gold-rimmed tankard. Attacking the king, graded at the low end of A, is possible and nearly pointless.\nComplication: each factor has privately asked the party to carry the barrel out for their own hall, which would end the dungeon, the ice and possibly the beer.\nPays: the factors pay 450 Gold each, 900 in all, for a quota the Frost Troll King has agreed to; the Ice Warden adds 1 Gold, ceremonially.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has poured the old toast at the Frost Troll King's throne and come away with a cutting quota the king has agreed to, and the factors have been told its terms. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-4zWHj-l",
+        "status": "hidden",
+        "objectives": {
+          "toast": true,
+          "pour": true,
+          "-4zWHj-l": true,
+          "DjY410OC": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Serve the Writ on the Guardian": {
+    "id": "__generated_quest_progress__/Serve the Writ on the Guardian",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Serve the Writ on the Guardian",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The palace writ has been formally served on the guardian at the top of the Tower of One More Floor and the senior clerk has received proof of service. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Serve the Writ on the Guardian"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
+  }
+}

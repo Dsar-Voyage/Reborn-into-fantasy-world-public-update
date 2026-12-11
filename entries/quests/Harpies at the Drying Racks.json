@@ -1,0 +1,33 @@
+{
+  "Harpies at the Drying Racks": {
+    "id": "Harpies at the Drying Racks",
+    "components": {
+      "Quest": {
+        "name": "Harpies at the Drying Racks",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a lizardfolk fishing family at Glitterinlet's drying racks",
+        "mainObjective": "Drive the harpies off the drying racks and keep the racks' young guard safe",
+        "questLocation": "Glitterinlet",
+        "questStatement": "D-rank request, told at the racks: harpies from the cliffs are taking a third of the fish the village dries for winter, and they have learned to call the boy who guards the racks in his mother's voice. His mother is at sea with the boats until the month's end, and twice now he has nearly followed the voice up the cliff.",
+        "questDesignBrief": "A defence job with a heart. The harpies (D) come at dawn and dusk; slings, nets, scarecrows, smoke from the smudge fires, a decoy rack or a loud dog all work, and so does following the flock home to its ledges to learn what it wants. Killing harpies wholesale works for a week and then brings the colony down in force. The boy needs guarding as much as the fish: a voice-mimicking harpy is a lure, and he will not stop answering his mother. Teaching him a word only she knows, or bringing her home early on a fast boat from the Blind Eye Dock, are both answers.\nComplication: the harpy that mimics her best has heard her across the inlet for years, and it is the cliff matriarch's youngest, which the matriarch will come for.\nPays: the rack families pay 70 Gold and a sack of black salt, and the boy gives the party his sling.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The harpies no longer raid Glitterinlet's drying racks, the boy who guards them is safe, and the rack families have paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "raid",
+        "status": "hidden",
+        "objectives": {
+          "raid": true,
+          "boy": true,
+          "33nv6TY1": true,
+          "XTEFuT79": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 333
+      }
+    }
+  }
+}

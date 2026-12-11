@@ -1,0 +1,66 @@
+{
+  "Pharmacist": {
+    "id": "Pharmacist",
+    "components": {
+      "Trait": {
+        "name": "Pharmacist",
+        "description": "💊 Medicine without magic: diagnosis, dosage and remedies compounded from herbs this world never thought to combine. Pharmacists save villages the Church cannot reach. You gain +10 medicine, +5 herbalism, +5 alchemy, +2 intelligence and +10 mana, and start with a Pharmacist's Case, Herb Pouch and an Antidote. Your cures are slow, your stock is finite and healers will call you a quack.",
+        "traitNarrativeEffects": "A village with a pharmacist gets healthier; a party with one stops treating poison as a death sentence. Mundane next to healing magic, their work is cheap, portable and suspicious to the Church. They know a disease on sight and a fake remedy by smell. Plague, debt and commoners' trust are their stories; in a fight they are the person you protect. Portrait: a clean apron or coat over plain clothes, a hard case of vials and tools, a herb pouch, careful hands, spectacles possibly; no weapon or armour.",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": 10
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          },
+          {
+            "skill": "alchemy",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Compound Remedy",
+          "Diagnose"
+        ],
+        "startingItems": [
+          {
+            "item": "Pharmacist's Case",
+            "quantity": 1
+          },
+          {
+            "item": "Herb Pouch",
+            "quantity": 1
+          },
+          {
+            "item": "Antidote",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

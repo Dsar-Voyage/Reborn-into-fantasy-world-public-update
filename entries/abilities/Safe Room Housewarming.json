@@ -1,0 +1,24 @@
+{
+  "Safe Room Housewarming": {
+    "id": "Safe Room Housewarming",
+    "components": {
+      "Ability": {
+        "name": "Safe Room Housewarming",
+        "description": "Spend an hour cleaning and arranging any room, an inn attic, a ruined chapel, even a dungeon cell: swept, aired, warm, with a candle and a folded blanket. Monsters avoid it for the night and sleep there restores health, mana and stamina fully. Grants the bonus to the party's rest. Costs an hour and whatever supplies you carry. It lasts one night, works on one room, and anything already inside the room is not asked to leave.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1092
+      }
+    }
+  }
+}

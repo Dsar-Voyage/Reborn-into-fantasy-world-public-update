@@ -1,0 +1,32 @@
+{
+  "cheat_pity_counter_payout": {
+    "id": "cheat_pity_counter_payout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_pity_counter_payout",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "6Vnw7uJF"
+          },
+          {
+            "type": "read-boolean",
+            "key": "cheatPityReady",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "phase": "planning",
+        "script": "const N=\"Pity Counter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const o=S.pity=S.pity||{};let w=[],any=0;for(const c of W){const p=o[c];if(p&&p.r){if(T>p.rt){w.push(c);o[c]={n:0,pt:T};}else any=1;}}if(!any)storage.cheatPityReady=false;if(!w.length){skip=true}else{effects.push({type:'story',instruction:'PITY COUNTER: the universe has counted ten failures and apologises now. Whatever '+w.join(' and ')+' attempts next lands brilliantly in its story consequence; the dice still decide the roll. Make it feel like fate saying sorry.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 466
+      }
+    }
+  }
+}

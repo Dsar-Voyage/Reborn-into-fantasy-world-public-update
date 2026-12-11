@@ -1,0 +1,49 @@
+{
+  "q07_halfway_two_envoys": {
+    "id": "q07_halfway_two_envoys",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_halfway_two_envoys",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Halfway Isle"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Halfway House"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Envoys in the Boiler Shed",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying or drinking at The Halfway House, or asking about the island's news, ships or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Envoys in the Boiler Shed"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at her table set exactly across the brass midline, Ismay Ledgerholt, the harbourmaster, turns her ledger so the party can read two entries: two ships, two sets of papers that match far too well. She says, without looking up, that their passengers meet nightly behind Kettle Springs, that nobody's war is fought on this island, and that she pays 100 Gold for an account she can write down. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 298
+      }
+    }
+  }
+}

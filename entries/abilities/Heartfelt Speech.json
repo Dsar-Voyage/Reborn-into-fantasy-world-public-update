@@ -1,0 +1,24 @@
+{
+  "Heartfelt Speech": {
+    "id": "Heartfelt Speech",
+    "components": {
+      "Ability": {
+        "name": "Heartfelt Speech",
+        "description": "Give a sincere speech that changes one person's mind on a matter they are not fixed on: the shy apprentice applies to the Academy, the farmer lets his daughter join the Guild, the knight reports his captain. Grants the bonus to persuasion with that person. Costs a quiet moment and an honest argument, and sounds like you mean it because you must. Fanatics, the charmed and anyone paid to disagree are immune, and a speech caught out in a lie never works on them again.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1199
+      }
+    }
+  }
+}

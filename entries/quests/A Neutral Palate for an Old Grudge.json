@@ -1,0 +1,33 @@
+{
+  "A Neutral Palate for an Old Grudge": {
+    "id": "A Neutral Palate for an Old Grudge",
+    "components": {
+      "Quest": {
+        "name": "A Neutral Palate for an Old Grudge",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Brewmaster-Thane at the Clan Hearth of Kettleforge Hall",
+        "mainObjective": "Judge the brewing contest that settles Kettleforge's six-hundred-year grudge against Hammerdeep",
+        "questLocation": "Kettleforge Hall",
+        "questStatement": "C-rank commission from the Brewmaster-Thane: a grudge filed six hundred years ago, over Hammerdeep's brewmaster calling Kettleforge's feast beer 'adequate', matures at the new moon in nine days. Clan law lets a matured grudge be settled by contest, and a contest needs a judge who has tasted neither hall's beer, which in Ironhold means an outsider.",
+        "questDesignBrief": "A tasting contest played as a siege. From the moment they accept, the party must not drink either hall's beer, in a town where the door wardens offer a thimble of Amber to every guest and refusing is rude. Both halls try to sway the judge with gifts, flattery and sudden feasts; willpower, a cook's palate and a firm 'no thank you' carry it. Hammerdeep would rather settle by combat and its C-rank champion is already on the road, to be talked round, beaten or let fight. Behind an iron grille in the Barrel Vaults hums the original feast cask, sealed for six centuries.\nComplication: if the feast beer in the humming barrel is in fact adequate, the grudge collapses and Kettleforge's six-hundred-year complaint becomes a six-hundred-year mistake.\nPays: the judge's fee is set by clan law at 200 Gold, half from each hall, Hammerdeep's half arriving with its champion; the Thane adds a wedding barrel.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The grudge between Kettleforge Hall and Hammerdeep Hall has been settled by a contest the party judged honestly, or by a combat or gift the party brought about, and the Grudge Archive has recorded the settlement. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "RXAAn2ZA",
+        "status": "hidden",
+        "objectives": {
+          "champion": true,
+          "barrel": true,
+          "verdict": true,
+          "RXAAn2ZA": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
+  }
+}

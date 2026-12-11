@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Withheld Tithe of Colony Nine": {
+    "id": "__generated_quest_progress__/The Withheld Tithe of Colony Nine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Withheld Tithe of Colony Nine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The grain golem has been defeated or bargained with, and the party has come out of the Counted Cellars with treasure from the Tithe Strongroom and all their belongings, boots included. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Withheld Tithe of Colony Nine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
+  }
+}

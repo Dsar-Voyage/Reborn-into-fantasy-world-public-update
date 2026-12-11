@@ -1,0 +1,49 @@
+{
+  "q06_seamount_twelfth_floor": {
+    "id": "q06_seamount_twelfth_floor",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_seamount_twelfth_floor",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Seamount Bell"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bell Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Twelfth Floor Before the Storm",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Bell Mouth of Seamount Bell, signing the slate, resting or asking the crew what is wrong, rather than diving straight through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Twelfth Floor Before the Storm"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the dive-master surfaces in the Bell Mouth with a hammer in one hand and a bright filed link of the anchor chain in the other, and asks, in perfect pitch, whether the party can bring five divers up from the twelfth floor before the storm due in two days. B-rank, 600 Gold from the Guild, dive fee waived. Show the bright metal in the chain. The party may refuse; she will sing the safety briefing at them anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 235
+      }
+    }
+  }
+}

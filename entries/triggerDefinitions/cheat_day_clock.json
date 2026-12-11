@@ -1,0 +1,30 @@
+{
+  "cheat_day_clock": {
+    "id": "cheat_day_clock",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_day_clock",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Ss]leep\\b|asleep|[Gg]o to bed|[Tt]urn in for|[Bb]ed down|until (morning|dawn)|for the night"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const T=check({type:'game-tick'});if(T>=(storage.cheatDayT==null?-99:storage.cheatDayT)+4){storage.cheatDayT=T;storage.cheatDay=(storage.cheatDay||0)+1;}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 444
+      }
+    }
+  }
+}

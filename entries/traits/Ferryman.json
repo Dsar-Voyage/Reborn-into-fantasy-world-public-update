@@ -1,0 +1,43 @@
+{
+  "Ferryman": {
+    "id": "Ferryman",
+    "components": {
+      "Trait": {
+        "name": "Ferryman",
+        "description": "⛴️ You carry travellers across rivers and lakes for a Gold a crossing, on a flat ferry with a long pole. You gain +10 sailing and +5 swimming, learn Rowboat Rhythm, and start with a Ferry Pole. You know the currents, the river spirits and everyone who crossed this month. You refuse to carry anyone who will not pay, and the river backs you up; flood season closes your crossing and your income with it.",
+        "traitNarrativeEffects": "Every road that meets a river meets the ferryman: nobles who think they go first and fugitives who hope nobody will ask. The ferryman asks. The ferry is a small stage: a conversation mid-river with nowhere to go, a river spirit who expects a coin in the water each crossing and roughens the current for anyone who forgets. Guards ask them who crossed; the Thieves' Guild pays them to forget; travellers who refuse to pay find the river agrees with the ferryman. They swim for a falling passenger and can row all day. In a fight they have a long pole, steady footing on wet planks and the option of tipping an enemy into the water. Limits: one crossing, the floods and the river's moods. It grows from one ferry to a river people trust. Portrait: a long ash punt pole with an iron shoe, a weathered oilskin coat, a wide hat against the rain, a steady, rooted stance on wet planks.",
+        "skills": [
+          {
+            "skill": "sailing",
+            "modifier": 10
+          },
+          {
+            "skill": "swimming",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Rowboat Rhythm"
+        ],
+        "startingItems": [
+          {
+            "item": "Ferry Pole",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 482
+      }
+    }
+  }
+}

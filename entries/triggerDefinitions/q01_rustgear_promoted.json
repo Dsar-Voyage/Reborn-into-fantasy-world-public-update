@@ -1,0 +1,49 @@
+{
+  "q01_rustgear_promoted": {
+    "id": "q01_rustgear_promoted",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_rustgear_promoted",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rustgear Deepworks"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Gate Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Promoted on the Assembly Line",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Deepworks' Gate Office, reading the card slate or bounty board, talking with the clerks, or asking about work or missing adventurers?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Promoted on the Assembly Line"
+          },
+          {
+            "type": "story",
+            "instruction": "MISSING PARTY (once): on the great slate of clocked-in cards, the Guild clerk points out four names that have been punched in for three weeks. They are alive, she says; two have been promoted. The Guild will pay 250 Gold to anyone who brings them out clocked out properly. The golem clerk adds, helpfully, that there are vacancies. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

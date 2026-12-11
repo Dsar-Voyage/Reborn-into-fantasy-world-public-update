@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Item Three Before the Midge Clock": {
+    "id": "__generated_quest_progress__/Item Three Before the Midge Clock",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Item Three Before the Midge Clock",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Saltpiling's harbour council has heard about the serpent's nest and voted to wait for the hatching instead of dredging or hunting, the private hunt is called off, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Item Three Before the Midge Clock"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 210
+      }
+    }
+  }
+}

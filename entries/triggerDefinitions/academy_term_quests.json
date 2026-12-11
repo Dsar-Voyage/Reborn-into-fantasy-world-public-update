@@ -1,0 +1,45 @@
+{
+  "academy_term_quests": {
+    "id": "academy_term_quests",
+    "components": {
+      "TriggerDefinition": {
+        "name": "academy_term_quests",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Entrance Exam Week"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Library's Forbidden Shelf",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Library's Forbidden Shelf"
+          },
+          {
+            "type": "story",
+            "instruction": "TERM BEGINS (once): a whisper goes round that a book on the Great Library's forbidden shelf has been talking at night. Mention it in passing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  }
+}

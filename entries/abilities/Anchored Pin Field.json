@@ -1,0 +1,24 @@
+{
+  "Anchored Pin Field": {
+    "id": "Anchored Pin Field",
+    "components": {
+      "Ability": {
+        "name": "Anchored Pin Field",
+        "description": "Pin a foe in space with a lattice of faint blue lines: for two turns they cannot teleport, blink, dodge or be moved by any force, including the knockback of your allies' hammers. Thieves with teleport tricks hate it most. Costs a large share of mana. They can still swing at you and anyone in reach, so pin them from a distance. It does no space damage, cannot hold anything larger than a carriage, and a great mana surge from inside can break the pins.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 589
+      }
+    }
+  }
+}

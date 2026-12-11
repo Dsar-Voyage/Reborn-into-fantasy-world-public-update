@@ -1,0 +1,30 @@
+{
+  "cue_tax_collectors_assistant": {
+    "id": "cue_tax_collectors_assistant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_tax_collectors_assistant",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Tax Collector's Assistant"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Tt]ax|[Cc]ount|[Ll]edger|[Dd]ebt|[Cc]ollect|[Tt]oll|[Ff]ee|[Aa]udit|[Aa]ccount)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_tax_collectors_assistant',T='Tax Collector\\'s Assistant',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Tax Collector's Assistant: around money, tolls, ledgers and debts the character counts by instinct, and the numbers in the scene stop lining up for whoever is fiddling them. Extra result: they catch one inflated toll, a hidden fee or a skimmed ledger, and can recover or avoid a few Gold of it. Villagers recognise the look and hide their chickens; officials grow suddenly helpful; a merchant with something to hide invites them to dinner.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 384
+      }
+    }
+  }
+}

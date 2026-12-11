@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Break the Rum Strike": {
+    "id": "__generated_quest_progress__/Break the Rum Strike",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Break the Rum Strike",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Four full casks of rum have been delivered to the Free Buoy's bar by the party, ending the strike, or the party has ended it some other way the striking crews accept. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Break the Rum Strike"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 427
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "Old Grandmother": {
+    "id": "Old Grandmother",
+    "components": {
+      "Location": {
+        "name": "Old Grandmother",
+        "basicInfo": "Old Grandmother is the dormant volcano that looms over the Yuhana Foothills, a broad grey dome rising out of pine and maple ridges in the north of the region, with slopes of grey ash and stunted pine, steam vents crusted yellow on her upper flanks and a round crater lake on top that the shrine keepers say is warm because she is dreaming. She is visible from everywhere in the foothills and the northern edge of the Goldenfield Plains, and the region tells the weather by her steam plume on a still morning. The Sulphur Warrens open under her southern slope a day's walk from the summit trailhead, the Shrine of the Cold Veil sits two days' walk west at the foot of her waterfalls, Slowbrook Valley lies two and a half days south, and Yuhana Hot Spring Town is under a day's walk west-south-west, which is close enough that every inn in Yuhana depends on her staying asleep.\n\nNobody rules the mountain. Two shrine keepers of the old mountain faith, which honours her as the fire spirit Yuhana's shrine prays to beside the Goddess, live in the lowest rest hut and tend the trail and the crater shrine; the Yuhana Innkeepers' Association pays for the rest huts and, quietly, for foresters not to map the higher paths. The Ash Slope Trail climbs from the southern trailhead in switchbacks through ash and pine to the crater rim, a long day's climb with a rest hut every hour, where tea is a copper and a bowl of noodles 1 Gold. At New Year, the morning after the Goddess's Rest, several hundred pilgrims climb by lantern light to ring the shrine bell at dawn and eat rice cakes on the rim, and the inns of Yuhana empty for a night.\n\nMonsters reach D. Fire salamanders (D) live in the steam vents, slim red-gold lizards the length of a man that bask on hot rock and spit fire at anything that comes close; the Guild buys their D cores at 25 Gold and Fire Salt at 5. Dire wolves and the odd ironfur bear roam the pine belt in winter, and harpies nest on the outer crags. The mountain monkeys of Monkey Ridge are not monsters and are worse: they rob pilgrims of their lunches with organised precision. People met here are the shrine keepers, pilgrims in straw hats with staffs and bells, Guild parties hunting salamanders for Fire Salt, Academy students measuring the steam, charcoal burners in the pine belt and inn porters hauling supplies to the huts. The running gag is the lunch: every pilgrim is warned at the trailhead to keep rice cakes in a closed box, and the monkeys have learned to open boxes. Play here is the climb, salamander hunts, escorting pilgrims, shrine errands, and the mountain's mood, which has lately changed.",
+        "hiddenInfo": "Happening now: this month the crater lake has begun to bubble, a slow simmer at the centre sending up white steam even at noon, and three times the bronze bell of the crater shrine has rung by itself at midnight, once while both keepers were standing beside it. The keepers have asked the Association for a geomancer; the Association, terrified of what a report would do to bookings, has sent a box of candles and a request for discretion. Two Academy students camped on the rim are taking measurements nobody asked for. Meanwhile the springs of Yuhana's side valleys are cooling, and the town's main baths are a few degrees warmer than usual.\n\nStructurally, Old Grandmother is exactly what the shrine says: a centuries-old fire spirit asleep in the mountain, whose dreams heat every foothill spring. The fire salamanders are her children, and the Salamander Mother at the bottom of the Sulphur Warrens has laid the first clutch in a hundred years, drawing heat from the outer vents to warm it; Grandmother stirs in her sleep to see her grandchildren hatch. If the clutch hatches safely, she will ring the bell once more, watch and sleep another century. If it is destroyed, she wakes, and she wakes angry.\n\nIn play: find out why the bell rings before the Association hires someone to stop it; keep a Guild party on a Fire Salt contract from breaking the clutch in the Warrens; carry a New Year offering to the rim and stay to listen to the mountain answer.\n\nRegion secret: the cooling springs, the bubbling lake, the ringing bell, the salamander eggs and the freezing falls are all the volcano stirring; the Innkeepers' Association knows and will not say so in front of guests.",
+        "x": 15,
+        "y": 40,
+        "radius": 5,
+        "region": "Yuhana Foothills",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 28
+        },
+        "visualTags": [
+          "grey volcano dome with steam plume",
+          "milky blue crater lake",
+          "yellow sulphur vents",
+          "wooden shrine with bronze bell",
+          "monkeys on a pine ridge"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8076f77c-d387-4983-b1e5-0caa0ffaa8ad.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Crater Lake": true,
+          "Steam Vents": true,
+          "Grandmother's Shrine": true,
+          "Monkey Ridge": true,
+          "Ash Slope Trail": true
+        }
+      },
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

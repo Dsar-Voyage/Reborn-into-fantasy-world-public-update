@@ -1,0 +1,39 @@
+{
+  "Shield Wall": {
+    "id": "Shield Wall",
+    "components": {
+      "Trait": {
+        "name": "Shield Wall",
+        "description": "🧱 You are the thing between the party and the thing. You gain +10 shield_defense, +20 health and the skill Bulwark. You hold a doorway, a bridge or a line and the people behind you live. You are slow, you are the first target and anything that goes over or around you is someone else's problem.",
+        "traitNarrativeEffects": "The subject plants their feet and the fight reorganises around them. Knights, dwarves and Living Armor take to it by nature. Archers behind them relax; mages behind them cast. Flyers, casters and anything that targets the back line are the honest counters, and a wall that is flanked is a wall facing the wrong way. The Knight Order calls it the oldest honour.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Bulwark"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 182
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Laundry Line Network": {
+    "id": "Laundry Line Network",
+    "components": {
+      "Ability": {
+        "name": "Laundry Line Network",
+        "description": "Make friends with the washerwomen, maids and stable hands of a town, so news reaches you a day before it reaches the nobles: who is arriving, who left in a hurry, which carriage was muddy. Grants the bonus to gossip in that town, and you learn of arrivals and departures a day early. Costs a few cakes a week, about 2 Gold, and real friendship. Forget their names or snub them in public and the line goes silent.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1294
+      }
+    }
+  }
+}

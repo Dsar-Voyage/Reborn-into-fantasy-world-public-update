@@ -1,0 +1,34 @@
+{
+  "A Jar on the Co-op Shelf": {
+    "id": "A Jar on the Co-op Shelf",
+    "components": {
+      "Quest": {
+        "name": "A Jar on the Co-op Shelf",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Slowbrook farm co-op",
+        "mainObjective": "Earn the new farm its vote in the Slowbrook co-op with a jar of its own pickles at the next meeting",
+        "questLocation": "Slowbrook Valley",
+        "questStatement": "No posting: a line in the co-op minutes, in the turnip farmer's hand. A new farm is admitted at the monthly meeting in the Co-op Barn if it brings a jar of pickles from its own produce and the jar is judged fit for the shelf. The meeting is eight days off, the player's fields are weeds, and every jar on the shelf belongs to a retired legend.",
+        "questDesignBrief": "A slow-life week. Clear the farm, grow, trade or forage something that will pickle (a neighbour's seed, a cutting from the orchard that fruits all year, mushrooms from the ridges), learn brine from the farmers and present the jar. The valley's one rule is that nobody shows what they can do, and a cheat used in public could cost everyone. Approaches: honest work, favours at the market, the reclusive miller's salt, or letting a neighbour's 'good soil' do too much.\nComplication: the noble's steward has noticed the new farm and offers the player 50 Gold a week to report on the valley's Titles, which is exactly what his masters want to know.\nPays: a vote in the co-op, a share of the market stalls, a seat at every tasting, and the neighbours' trust, which in this valley is worth more than a dragon scale.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's farm has put a jar of its own pickles on the Co-op Barn shelf and the meeting has voted on its admission. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "clear",
+        "status": "hidden",
+        "objectives": {
+          "clear": true,
+          "crop": true,
+          "brine": true,
+          "steward": true,
+          "jar": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 398
+      }
+    }
+  }
+}

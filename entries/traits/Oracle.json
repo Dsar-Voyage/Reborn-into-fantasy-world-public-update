@@ -1,0 +1,62 @@
+{
+  "Oracle": {
+    "id": "Oracle",
+    "components": {
+      "Trait": {
+        "name": "Oracle",
+        "description": "🔮 A seer who reads water, smoke and dreams and is right just often enough to be dangerous. You gain +10 divination, +5 history_lore, +5 persuasion, +2 willpower and +20 mana, learn Tea-Leaf Fortune and Pendulum Dowsing, and start with a Scrying Bowl and a Traveler's Cloak. You warn and advise and are believed only after it is too late. Prophecy never gives a date, and every prophecy you speak bends the story toward meeting it.",
+        "traitNarrativeEffects": "An oracle sees in fragments: ripples in a moonlit bowl, the dregs of a cup, a pendulum that finds the lost goat. Small readings are useful and usually right; large ones are vague, true and undated, and the story keeps them in a way nobody expects. Villages queue for fortunes and ignore the warnings; nobles pay for good news and throw the oracle out for bad; the Holy Church of the Goddess asks oracles not to speak in temples. Kings who lock one in a tower regret it. Their persuasion is the real weapon: getting someone to listen in time. In a fight they are a frail caster who knows where danger will come from and little else. Honest counters: anyone who refuses to be told, and the oracle's fear of what they have seen. The trait grows toward visions that shape kingdoms, and the day the oracle sees their own ending. Portrait: a shallow black ceramic bowl carried in a cloth sling, a hooded grey travelling cloak, beads or charms at the wrist, a distant, listening gaze.",
+        "skills": [
+          {
+            "skill": "divination",
+            "modifier": 10
+          },
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Tea-Leaf Fortune",
+          "Pendulum Dowsing"
+        ],
+        "startingItems": [
+          {
+            "item": "Scrying Bowl",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 448
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_furnace_cancel_order": {
+    "id": "q06_furnace_cancel_order",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_furnace_cancel_order",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Furnace Below"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cooling Room"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Cancel an Order of the First Demon Lord",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Cooling Room, reading the observers' slate or talking with their Army observer?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Cancel an Order of the First Demon Lord"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the Cooling Room, feet in the water, the party's Army observer wipes the slate clean, writes '31' beside 'Do not sign anything', underlines both, and explains: thirty-one swords until the first Demon Lord's order is complete and the Hall wakes. The Army will pay 8,000 Gold, S-rank, to whoever cancels it properly. The party may refuse; the observer will add a fourth underline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 269
+      }
+    }
+  }
+}

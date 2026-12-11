@@ -1,0 +1,30 @@
+{
+  "loot_table_defeated_enemy": {
+    "id": "loot_table_defeated_enemy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "loot_table_defeated_enemy",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Dd]efeated|[Ss]lain|[Kk]illed|[Ff]alls still|[Cc]ollapses|[Dd]issolves"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]oot|[Ss]earch|[Hh]arvest|[Cc]ollect|[Gg]ather|[Ss]alvage|[Cc]ore|[Dd]rops|[Ss]poils|[Pp]ick up"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='loot_table_defeated_enemy',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<2){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"LOOT PRESENTATION: the party collects what the defeated enemy left. After a sentence of action, list the haul under a bold **Loot** heading (one per character in multiplayer, split as the party agreed): Gold first, in whole Gold, only from enemies that carry money (bandits, goblins, kobolds, demons; never beasts or slimes); then materials and consumables with quantities (Wolf Pelt x2); then gear as name, slot and rarity, colour and grade: Common (white; Crude or Common), Uncommon (green; Fine), Rare (blue; Masterwork), Epic (purple; Enchanted), Legendary (gold). Only bosses and named monsters drop gear, by rank: F-D Common, D-C Uncommon, C-B Rare, B-A Epic, S at most one Legendary, never Mythic. A cursed piece shows its rarity and hides the curse until appraised. Haul value: F a few Gold (an F core about 2), D 25-60, C 80-200; a clumsy harvest less. One flavour clause for anything Uncommon or better. Never list loot from an enemy not defeated, or a haul twice.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 433
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_thumper_causeway": {
+    "id": "q03_thumper_causeway",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_thumper_causeway",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thumper Warren Hills"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Burrow Fields"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Mend the Marches Causeway",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Burrow Fields of Thumper Warren Hills, hunting horned rabbits, walking the causeway, or asking about work or the sunken road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mend the Marches Causeway"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the sagging causeway in the Burrow Fields a Knight Order carter is up to his knees in a hole, levering at a wheel, while a mule stands beside a pedlar's half-sunk wagon looking offended. Seeing the party he waves a sealed requisition: the Order pays 18 Gold to make the road safe before the next Fort Greywatch cart, and the pedlar adds 4 for his wagon. Otherwise, he says gloomily, they will plough the hills. A horned buck thumps on the ridge. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 122
+      }
+    }
+  }
+}

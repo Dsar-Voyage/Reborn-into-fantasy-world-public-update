@@ -1,0 +1,24 @@
+{
+  "Mirage": {
+    "id": "Mirage",
+    "components": {
+      "Ability": {
+        "name": "Mirage",
+        "description": "Create a convincing illusion of sight and sound: a wall, a doorway, a dozen more soldiers, a dragon on the ridge. It shimmers faintly at the edges if you look hard. Costs mana by size and lasts a few turns. It cannot be touched, so a thrown stone reveals it, and Soul Sight, Elven Mana Sense or Appraise sees straight through.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Illusion Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 161
+      }
+    }
+  }
+}

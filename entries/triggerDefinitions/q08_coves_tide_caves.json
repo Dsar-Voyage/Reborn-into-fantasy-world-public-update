@@ -1,0 +1,49 @@
+{
+  "q08_coves_tide_caves": {
+    "id": "q08_coves_tide_caves",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_coves_tide_caves",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Black Sand Coves"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Smugglers' Landing"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Behind the Locked Door in the Tide Caves",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Smugglers' Landing in the Black Sand Coves, eating at the fish shack or talking with the boatmen, rather than passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Behind the Locked Door in the Tide Caves"
+          },
+          {
+            "type": "story",
+            "instruction": "BLACK SAND COVES OFFER (once): at the plank shack on Smugglers' Landing, a lizardfolk boatman sits down beside the party with his grilled fish and, without looking at them, whispers that there are two Visitors from Marisol behind a new locked door in the Tide Caves, waiting for a Confederacy ship at the new moon. He says the Visitors' Lodge would pay well and that this is not cargo, then leaves. The player may do nothing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 350
+      }
+    }
+  }
+}

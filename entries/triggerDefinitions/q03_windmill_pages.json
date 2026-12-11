@@ -1,0 +1,49 @@
+{
+  "q03_windmill_pages": {
+    "id": "q03_windmill_pages",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_windmill_pages",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Windmill Hill"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Seven Mills"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Missing Pages from the Eighth Mill",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Windmill Hill's Seven Mills ridge, buying flour, helping with the sails, talking with the miller's family, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Missing Pages from the Eighth Mill"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the central mill on the Seven Mills ridge the eldest miller rings her ship's bell to set the sails, then opens her wind book to a page that is not about wind: missing notebook pages, a grandchild with too many sweets, and the Visitor too happy to notice. She asks the party to find out who, quietly, and pays 12 Gold and a sack of flour a month for a season. The player may refuse; she will log it as calm weather."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 144
+      }
+    }
+  }
+}

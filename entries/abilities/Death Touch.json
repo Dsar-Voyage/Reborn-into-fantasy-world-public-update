@@ -1,0 +1,24 @@
+{
+  "Death Touch": {
+    "id": "Death Touch",
+    "components": {
+      "Ability": {
+        "name": "Death Touch",
+        "description": "Touch a target and end them: curse and void damage that stops the heart in one beat. Black cracks spread from your fingertips across them. Costs most of your mana, a hand on bare skin or scale, and a day's use. It fails outright against anything of higher level than you, anything without a soul (golems, undead, Living Armor), and anything with a holy ward; the Goddess frowns on it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Instant Death",
+            "amount": 1
+          }
+        ],
+        "bonus": 18,
+        "cooldown": 10
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
+      }
+    }
+  }
+}

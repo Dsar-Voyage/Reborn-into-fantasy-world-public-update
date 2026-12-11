@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_soup_line": {
+    "id": "gparty_tryout_offer_soup_line",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_soup_line",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]oup [Ll]ine|[Jj]oin\\w*.{0,30}(Sskel|[Ss]oup)|Sskel.{0,30}([Jj]oin|[Tt]ry ?out)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: The Soup Line",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "The Soup Line"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: The Soup Line"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining the Soup Line (address of record: The First Dungeon). Sskel Broadshield ladles a bowl first and answers second: bring wood for the Safe Room hearth, make one dive with the Soup Line, and come back with everybody. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 566
+      }
+    }
+  }
+}

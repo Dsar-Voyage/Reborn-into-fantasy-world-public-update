@@ -1,0 +1,35 @@
+{
+  "visit_recruiter_start": {
+    "id": "visit_recruiter_start",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_recruiter_start",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 18
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "visit_recruiter"
+          }
+        ],
+        "recurring": false,
+        "scope": "party",
+        "script": "const E=\"visit_recruiter\",ALL=[\"visit_lot_nine\",\"visit_recruiter\",\"visit_auditor\",\"visit_sorry_dungeon\",\"visit_betrothed\",\"visit_let_go_party\",\"visit_destiny_merchant\",\"visit_talking_error\"].concat(storage.reIds||[]),T=check({type:'game-tick'}),me=check({type:'narrative-event-status',eventId:E}),Q=storage.visit=storage.visit||{};const busy=ALL.some(a=>a!==E&&check({type:'narrative-event-status',eventId:a})==='active');const ready=T>=30&&me!=='completed'&&me!=='active'&&!busy&&check({type:'player-level',operator:'greaterThanOrEqual',value:18});let go=false;if(ready){if(me==='stopped'){go=T>=(Q[E]||0)+50;}else{go=Q.last==null||T>=Q.last+150;if(go)Q.last=T;}if(go)Q[E]=T;}skip=!go;"
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

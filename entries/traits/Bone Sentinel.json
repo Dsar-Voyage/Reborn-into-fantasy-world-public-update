@@ -1,0 +1,49 @@
+{
+  "Bone Sentinel": {
+    "id": "Bone Sentinel",
+    "components": {
+      "Trait": {
+        "name": "Bone Sentinel",
+        "description": "🛡️ Bone Sentinel (Skeleton, watch path): your ribs thicken into a shield-cage: you never sleep and never leave a post. +2 vitality, +1 willpower, +30 health, +10 shield_defense; learn Unbroken Watch. At level 30 it becomes Bone Marshal.",
+        "traitNarrativeEffects": "Guards who feared the subject now ask it to cover their shifts. Portrait: an ivory skeleton with thick cage-like ribs, a straight soldier's stance and steady blue eye lights.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Slime Sidestep",
+          "Unbroken Watch"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1433
+      }
+    }
+  }
+}

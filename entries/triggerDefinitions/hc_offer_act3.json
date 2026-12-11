@@ -1,0 +1,45 @@
+{
+  "hc_offer_act3": {
+    "id": "hc_offer_act3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_offer_act3",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Holder's Copy: One Copy Too Many"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Routing Marks",
+            "operator": "regex",
+            "value": "^(hidden|expired)$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: Routing Marks"
+          },
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY (once): the maintenance notice ends in filing marks no western clerk reads, and the Demon Lord, once chief clerk of the War Council, is said to read every form ever made. \"Holder's Copy: Routing Marks\" is offered, not accepted; mention it in a sentence and do not push it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 600
+      }
+    }
+  }
+}

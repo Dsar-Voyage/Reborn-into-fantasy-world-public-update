@@ -1,0 +1,61 @@
+{
+  "hc_clue_shelf": {
+    "id": "hc_clue_shelf",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_shelf",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Shrine of the Way Back"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Returned Items Shelf"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]helf|[Oo]ldest|[Cc]op(y|ies)|[Yy]ellow|[Cc]arbon|[Rr]eturned|[Ii]tem|[Ll]ost|[Uu]ndeliver"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): on the Returned Items Shelf, behind the tagged letters and the sword, sits the oldest item: a yellow carbon copy in a script nobody at the shrine can read, signed twice in the Goddess's own hand, once as issuer and once as holder, addressed to an empty nameplate, and stamped 'not known at this address' once for every midwinter since the gate was found. Its brown tag, in the sorting clerk's hand, reads: 'Held by the Pane since before the office opened. Undeliverable by post. Deliver by hand only.' The returned carpenter, if near, knows the tag: the clerk called it the one thing she could never deliver. Do not say whose it is."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct4Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "objectiveId": "LLFXuNN2"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "objectiveId": "oSUP7i4S"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 609
+      }
+    }
+  }
+}

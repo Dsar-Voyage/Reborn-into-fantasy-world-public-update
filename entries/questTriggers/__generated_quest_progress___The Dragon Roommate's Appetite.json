@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Dragon Roommate's Appetite": {
+    "id": "__generated_quest_progress__/The Dragon Roommate's Appetite",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Dragon Roommate's Appetite",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The rent is paid, the dragon hunters have left Hajimari without discovering the roommate, and the household is stable. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Dragon Roommate's Appetite"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

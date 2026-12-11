@@ -1,0 +1,49 @@
+{
+  "q08_ember_springs_degree": {
+    "id": "q08_ember_springs_degree",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_ember_springs_degree",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ember Springs"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Great Public Baths"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Degree a Week",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at Ember Springs' Great Public Baths around dawn, or asking the inspectorate about the water heat, the salamanders or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Degree a Week"
+          },
+          {
+            "type": "story",
+            "instruction": "EMBER SPRINGS OFFER (once): before the doors open, Drask Thermwell finishes his round of the Great Public Baths, checks his brass thermometer twice and quietly shows the party his clipboard: a degree a week since spring. The council has ordered him silent and he will not lie, so he asks them to go into the deep cellar and find the cause, for 200 Gold from the inspectorate's fund. The player may refuse; he will thank them for their discretion."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 347
+      }
+    }
+  }
+}

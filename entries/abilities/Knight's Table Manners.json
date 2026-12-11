@@ -1,0 +1,24 @@
+{
+  "Knight's Table Manners": {
+    "id": "Knight's Table Manners",
+    "components": {
+      "Ability": {
+        "name": "Knight's Table Manners",
+        "description": "Sit at any noble or knightly table and use the right fork, the right glass and the right moment to toast, so no host takes offence and nobody whispers about the commoner. Grants the bonus to etiquette for the meal. Costs the evening and your appetite, since watching your elbows leaves little time to eat. Ironhold feasts, where the correct response to a toast is to bellow and break the cup, follow different rules, and so does anything served by a demon.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "etiquette",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1185
+      }
+    }
+  }
+}

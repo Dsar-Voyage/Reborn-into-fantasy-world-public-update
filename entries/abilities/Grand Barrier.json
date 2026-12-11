@@ -1,0 +1,29 @@
+{
+  "Grand Barrier": {
+    "id": "Grand Barrier",
+    "components": {
+      "Ability": {
+        "name": "Grand Barrier",
+        "description": "Raise a dome of barrier magic over a wide area for a few turns, stopping attacks, breath and spells from outside while allies inside act freely. A great hexagonal shell of light with a low hum. Costs most of your mana to raise and more each turn to hold; you must stay still and chanting. A Mana Null Strike or a sustained grand spell can break it, and it stops nothing already inside.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Barrier Magic",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 122
+      }
+    }
+  }
+}

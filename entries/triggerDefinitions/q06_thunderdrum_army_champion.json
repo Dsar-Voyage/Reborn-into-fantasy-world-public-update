@@ -1,0 +1,49 @@
+{
+  "q06_thunderdrum_army_champion": {
+    "id": "q06_thunderdrum_army_champion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_thunderdrum_army_champion",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thunderdrum Terraces"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grand Wrestling Ring"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Throw the Army's Champion",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party watching or taking part in bouts at the Grand Wrestling Ring, or asking the oni about the levy?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Throw the Army's Champion"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): between bouts three oni elders sit down on the bench around the party, which tilts, and the smallest, a grey lawyer who has never lost, explains with grave courtesy that a double levy can be refused only by throwing the Army's champion, who arrives in five days, and that any adopted member of a house may stand. Adoption requires winning a bout first. 800 Gold from the betting board. The party may refuse, and will be fed regardless."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 244
+      }
+    }
+  }
+}

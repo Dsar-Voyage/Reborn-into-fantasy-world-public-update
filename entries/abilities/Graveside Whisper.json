@@ -1,0 +1,24 @@
+{
+  "Graveside Whisper": {
+    "id": "Graveside Whisper",
+    "components": {
+      "Ability": {
+        "name": "Graveside Whisper",
+        "description": "Kneel by a grave, a ruin or a haunted cellar and open your ears: you hear whatever nearby ghosts and spirits are muttering, in full sentences, for a scene. Costs a little mana. Most ghosts are complaining about their descendants, the weather or the state of the roof, but a few mention where the treasure is, who murdered them or which floorboard is loose. They do not have to talk to you, and spirits of the Holy Church's saints refuse to gossip at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 680
+      }
+    }
+  }
+}

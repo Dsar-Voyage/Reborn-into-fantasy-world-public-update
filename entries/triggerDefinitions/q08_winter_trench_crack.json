@@ -1,0 +1,49 @@
+{
+  "q08_winter_trench_crack": {
+    "id": "q08_winter_trench_crack",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_winter_trench_crack",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Winter Serpent Trench"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Trench Lip"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Map the Crack Under the Coils",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering at the Trench Lip of Winter Serpent Trench, among the merfolk's Quiet Please buoys, or asking why the serpents are waking early?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Map the Crack Under the Coils"
+          },
+          {
+            "type": "story",
+            "instruction": "WINTER TRENCH OFFER (once): beside a Quiet Please buoy a merfolk swimmer surfaces, puts a finger to her lips and whispers the raft's contract: divers wanted to map the floor under the Sleeping Coils, A-rank rates, 1,500 Gold through the Serpent Watchers' Raft and 500 more for a flask of the warm water. She glances at the black water below and adds, very quietly, that the merfolk will guide a party that keeps a secret. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 318
+      }
+    }
+  }
+}

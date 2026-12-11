@@ -1,0 +1,24 @@
+{
+  "Rope Swing Escape": {
+    "id": "Rope Swing Escape",
+    "components": {
+      "Ability": {
+        "name": "Rope Swing Escape",
+        "description": "Snap the whip up around a beam, a branch or a dangling chandelier and swing across a gap, a ditch, a pit trap or a crowded hall, landing on the far side. Costs a little stamina. It needs something sturdy overhead within the whip's reach, the whip must hold your weight, and you must let go at the right moment, which everyone gets wrong once. Chandeliers belong to someone; a broken one costs about 30 Gold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 299
+      }
+    }
+  }
+}

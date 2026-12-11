@@ -1,0 +1,30 @@
+{
+  "cue_golemancer": {
+    "id": "cue_golemancer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_golemancer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Golemancer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Gg]olem|[Cc]lay|[Cc]onstruct|[Bb]uild|[Rr]epair|[Ss]tone|[Cc]ommand|[Ww]orkshop|[Mm]ining)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_golemancer',T='Golemancer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Golemancer: around constructs, clay and workshops the character thinks in joints and command words, and their first golem follows them like a loyal, very heavy dog. Extra result: they repair or command a small construct, read whose hand made a golem, or turn an afternoon and a cart of clay into a helper that carries, digs or holds a door. Alone and in a hurry they are weak; with time and a workshop they are not. Dwarves critique; children ride the golem; it is not a horse.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 368
+      }
+    }
+  }
+}

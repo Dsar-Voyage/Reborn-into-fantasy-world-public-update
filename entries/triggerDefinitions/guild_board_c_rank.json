@@ -1,0 +1,45 @@
+{
+  "guild_board_c_rank": {
+    "id": "guild_board_c_rank",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_c_rank",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sea Serpent off Festival Pier",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sea Serpent off Festival Pier"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): a C-rank request with the Marisol harbour office's seal is pinned up as the party arrives: a sea serpent off Festival Pier, boats wrecked, harbour closed to small craft. The receptionist names the bounty and suggests the party is now the right rank. A sentence or two, then the scene continues."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
+  }
+}

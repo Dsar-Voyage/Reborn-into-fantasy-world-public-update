@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Record Filed Under the Wrong World": {
+    "id": "__generated_quest_progress__/A Record Filed Under the Wrong World",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Record Filed Under the Wrong World",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The misfiled soul record has been read by or for its owner, the scratched line has been seen or deliberately left unread, and the archivist has refiled the record or its fate has been decided. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Record Filed Under the Wrong World"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 338
+      }
+    }
+  }
+}

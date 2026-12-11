@@ -1,0 +1,33 @@
+{
+  "The Salt Has Changed": {
+    "id": "The Salt Has Changed",
+    "components": {
+      "Quest": {
+        "name": "The Salt Has Changed",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the salt family of Saltmaker's Pans, at the long table in the barn",
+        "mainObjective": "Find the clause in the sixty-year salt contract before the Guild factor arrives, and get the price renegotiated",
+        "questLocation": "Saltmaker's Pans",
+        "questStatement": "The salt family has stopped delivering since the youngest grandson saw their salt on a Marisol chalkboard at 9 Gold a sack, against the 2 they are paid. The Merchant's Guild factor arrives in three days with two guards and the contract, and the carters' union has offered to stop the coast road in sympathy.",
+        "questDesignBrief": "A slow-life contract quest with an old love story in the fine print. The factor who wrote the contract sixty years ago loved the grandmother, then twenty-five, and wrote in a clause: the price may be renegotiated 'should the salt-maker's eldest declare that the salt has changed'. The family's copy is under the tasting table in oilcloth, unread. Approaches: read the family's copy; send to Marisol for the Guild vault copy; ask the grandmother what the salt has been feeling; or broker a deal with the factor before the union does. A riot on the coast road hurts the carters first, and the guards are poor men.\nComplication: the grandmother has graded every batch for sixty years and never once called the salt changed; she will not say it unless it is true.\nPays: the family pays 15 Gold and a sack of cheerful salt; the factor, if the deal is honest, pays 20 Gold from his expenses to have the carts moving again.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The grandmother has declared that the salt has changed, the Guild factor has accepted a renegotiated price, and deliveries have resumed without a riot. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "strike",
+        "status": "hidden",
+        "objectives": {
+          "strike": true,
+          "grandmother": true,
+          "aaEduWGe": true,
+          "FTesgbSp": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 186
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Volcanic Pickle Crates": {
+    "id": "__generated_quest_progress__/The Volcanic Pickle Crates",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Volcanic Pickle Crates",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The people behind the volcanic pickle crates have been exposed to the harbourmaster or stopped, and Pikk Stampwell is safe. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Volcanic Pickle Crates"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
+      }
+    }
+  }
+}

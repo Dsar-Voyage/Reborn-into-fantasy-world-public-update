@@ -1,0 +1,33 @@
+{
+  "Papers for a Drowned Marine": {
+    "id": "Papers for a Drowned Marine",
+    "components": {
+      "Quest": {
+        "name": "Papers for a Drowned Marine",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the System's personnel record aboard the Galley of the Lost Writ",
+        "mainObjective": "Obtain papers the drowned crew will accept, recover your name and back wages, and leave the galley over the ram as a mindful person",
+        "questLocation": "Galley of the Lost Writ",
+        "questStatement": "Not a Guild posting, a missing service record: the player has woken as a mindful drowned marine aboard the Galley of the Lost Writ, where every soul must show papers and they have none. Their name is somewhere in the ship's records, their back wages in a tagged purse in the Unclaimed Cargo.",
+        "questDesignBrief": "A survival story run on paperwork. Papers can be earned or forged: the paymaster wraith accepts any correct sum and may write a pay slip; the Dry Map Room's bulkheads carry a century of names and tallies; the brig's mindful prisoners remember the crew; the Syndicate crew in the Paymaster's Office forges marine-proof papers for 30 Gold a set. Tides allow the ram only twice a day, and the Dry Map Room is the safe room.\nComplication: the purse tagged with the player's name is lighter by exactly what their past self owed, and someone aboard remembers the debt.\nPays: the player's name, papers and a purse of old Army silver worth about 30 Gold, and free passage off the galley.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player holds papers the drowned marines accept, knows the name their past self served under, and has left the galley over the ram as a mindful person. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "papers",
+        "status": "hidden",
+        "objectives": {
+          "papers": true,
+          "wages": true,
+          "ram": true,
+          "hTeys8f9": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 431
+      }
+    }
+  }
+}

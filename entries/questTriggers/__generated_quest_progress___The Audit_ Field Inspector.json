@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Audit: Field Inspector": {
+    "id": "__generated_quest_progress__/The Audit: Field Inspector",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Audit: Field Inspector",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The counterfeit cheat broker on Halfway Isle has been caught, exposed or stopped and the forged scrolls taken out of trade, with evidence handed to the Auditor of Souls. An attempt or a lead does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Audit: Field Inspector"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 369
+      }
+    }
+  }
+}

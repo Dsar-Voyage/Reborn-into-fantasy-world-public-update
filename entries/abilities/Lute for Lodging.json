@@ -1,0 +1,24 @@
+{
+  "Lute for Lodging": {
+    "id": "Lute for Lodging",
+    "components": {
+      "Ability": {
+        "name": "Lute for Lodging",
+        "description": "Play an inn's common room for an evening, lute, fiddle or drum, until the innkeeper waives the night's 3 Gold room and the crowd buys you a drink. Grants the bonus to performance and turns the common room friendly to the party for the night. Costs the whole evening and some stamina. You must play the drinking song twice, and inns of the Yuhana Innkeepers' Association already have resident musicians who will not share their stage.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1258
+      }
+    }
+  }
+}

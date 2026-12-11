@@ -1,0 +1,59 @@
+{
+  "Drowned Shrine": {
+    "id": "Drowned Shrine",
+    "components": {
+      "Location": {
+        "name": "Drowned Shrine",
+        "basicInfo": "The Drowned Shrine was a pilgrimage shrine of the Goddess in the old delta town that sank three centuries ago when the river changed course. Its upper half now stands out of the mud in the reeds 61 km east-north-east of Reedwater, leaning, its bell tower green with weed, and its lower half is a flooded dungeon grown around a core nobody has seen. The Adventurer's Guild registers it as Intermediate and keeps its clerk at Reedwater's Ferry Steps, who stamps cards and sells the tide table for 1 Gold. The Church has never deconsecrated it and so still officially holds services there, attended only by the frog-men.\n\nThe way in is a day by punt from Reedwater through the reed channels or a day and a half on foot along the dikes, about three and a half days from Aurelis in all. Parties tie up at the Tide Gate, the half-sunk portico. Inside lie the Flooded Nave, waist-deep at low water and over the head at high; the Eel Cloister, a ring of drowned arcades where giant eels hunt; the Croaking Gallery, the frog-men's spawning pools in the old choir loft; the Bell Tower, the one dry room, which the dungeon keeps as a Safe Room; and the Relic Chamber under the altar, whose stone door opens only at the lowest spring tides, twice a month, for about two hours.\n\nThe frog-men are the dungeon's own monsters, man-sized, bandy-legged and armed with fish spears: E rank in the outer rooms and D in the Gallery. Giant eels are E, the Cloister's shock eels D, and the Relic Chamber's guardian is a toad the size of an ox, graded at the top of D, that wears the shrine's gold mitre. The frog-men croak in time to the old service hours and ring the drowned bell every Tenthday at noon, and Reedwater sets its clocks by them. A frog-man core fetches 25 Gold and a shock eel organ 40 from enchanters; the chamber's chests have given up blessed silver, holy-water flasks and once a ring that sold for 900 Gold.\n\nPlay is tide-timed diving, escorting Church scholars, recovering pilgrims' offerings and racing rival parties to the low-tide window. In summer the flats around the shrine at low water become a warm, shallow lagoon where waiting parties swim and argue about who misread the tide table.",
+        "hiddenInfo": "Happening now: one frog-man in the Croaking Gallery has awakened, a Visitor the Goddess placed in the wrong body, and for a month has tried to state its name and intent to every party by croaking the shrine's hymns in their proper order. Under Verdanian law that makes it a person, and two parties have already killed its siblings in front of it. A Church priest has been sent quietly to recover the reliquaries before the next spring tide, and a crew from Smugglers' Grotto has bought the same tide table and plans to be inside first. Structural: the Dungeon Core is the shrine's own holy-water font, crystallised over three centuries of standing water and prayer. Every monster here is technically blessed, so holy magic heals rather than harms them, which the Guild's registry notes in very small writing at the bottom of the page.",
+        "x": 15,
+        "y": 1,
+        "radius": 5,
+        "region": "Silverreed Delta",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 30
+        },
+        "visualTags": [
+          "leaning shrine half-sunk in delta mud",
+          "weed-green bell tower over reeds",
+          "frog-men with fish spears",
+          "flooded nave in green window light",
+          "round stone door marked with tide lines"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dfd4a668-e1ff-4a6d-8d6c-2e247a390d6b.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Tide Gate": true,
+          "Flooded Nave": true,
+          "Eel Cloister": true,
+          "Croaking Gallery": true,
+          "Bell Tower": true,
+          "Relic Chamber": true
+        }
+      },
+      "Order": {
+        "order": 16
+      }
+    }
+  }
+}

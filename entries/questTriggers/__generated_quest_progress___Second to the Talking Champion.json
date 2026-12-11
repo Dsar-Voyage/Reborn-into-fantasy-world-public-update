@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Second to the Talking Champion": {
+    "id": "__generated_quest_progress__/Second to the Talking Champion",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Second to the Talking Champion",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The rematch in the Champion's Arena has ended with the new champion still lord of the maze and his treaty terms still standing. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Second to the Talking Champion"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 275
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "visit_talking_error": {
+    "id": "visit_talking_error",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Error Who Learned to Talk",
+        "targetTurns": 3,
+        "beats": "The player's status window opens without being called. The text slides, the brackets scramble and a voice made of overlapping chimes speaks from inside it: the Error Who Learned to Talk, a mistake in the System that has been living in the gaps of the player's status screen and has, over time, learned words. It shows itself as a flickering window full of [?] and half-finished titles, and when it is excited the letters turn into small fish. It is curious, polite and frightened. It explains, in a jumble of borrowed phrases, that the Goddess's Office is preparing a patch, that patches erase errors, and that it would very much like not to be erased, or failing that, to be fixed properly so it stops hurting the player's status. It asks the player to choose and promises to accept either. Then it blinks out, leaving the status screen showing one title that was not there before: [Host]. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: File the Bug Report"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Patch Notes: Hide the Error"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_talking_error",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Error Who Learned to Talk: \"Patch Notes: File the Bug Report\" (stand against them) and \"Patch Notes: Hide the Error\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

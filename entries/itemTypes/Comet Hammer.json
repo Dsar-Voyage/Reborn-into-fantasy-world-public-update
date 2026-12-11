@@ -1,0 +1,30 @@
+{
+  "Comet Hammer": {
+    "id": "Comet Hammer",
+    "components": {
+      "ItemDefinition": {
+        "name": "Comet Hammer",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A heavy iron ball on a long chain, swung overhead like a comet. It deals bludgeoning blows at range and hits hard; it needs space to swing and is a danger to friends in a corridor. Stopping it once moving is a skill of its own. About 65 Gold. [ Red Iron Hold forge | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 339
+      }
+    }
+  }
+}

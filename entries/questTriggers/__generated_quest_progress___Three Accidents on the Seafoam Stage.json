@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Accidents on the Seafoam Stage": {
+    "id": "__generated_quest_progress__/Three Accidents on the Seafoam Stage",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Accidents on the Seafoam Stage",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The sabotage on the Seafoam Stage has stopped, the party knows who did it and why, and nobody else was hurt. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Accidents on the Seafoam Stage"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 183
+      }
+    }
+  }
+}

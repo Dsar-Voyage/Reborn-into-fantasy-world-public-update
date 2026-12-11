@@ -1,0 +1,24 @@
+{
+  "Crescent Moon Reaping": {
+    "id": "Crescent Moon Reaping",
+    "components": {
+      "Ability": {
+        "name": "Crescent Moon Reaping",
+        "description": "A long reaping arc that seems to cut the foe's shadow as well as their body: slashing and dark damage to one target, and their shadow lags behind them for a turn. Once a fight. Costs mana as well as stamina. Holy wards and Light Affinity blunt the dark half, it needs light enough to cast a shadow, so pitch-black dungeons give it nothing to reap, and the Holy Church of the Goddess dislikes being shown it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 313
+      }
+    }
+  }
+}

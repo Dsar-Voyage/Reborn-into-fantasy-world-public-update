@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Guild Exam: B-Rank": {
+    "id": "__generated_quest_progress__/Guild Exam: B-Rank",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guild Exam: B-Rank",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The character has finished the three-day field test at Wyvern Crag, every examiner and candidate has come down off the Crag alive, the report has been delivered, and the Guildmaster has promoted the character to B rank. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guild Exam: B-Rank"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 485
+      }
+    }
+  }
+}

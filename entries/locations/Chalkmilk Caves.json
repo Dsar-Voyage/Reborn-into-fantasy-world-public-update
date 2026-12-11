@@ -1,0 +1,54 @@
+{
+  "Chalkmilk Caves": {
+    "id": "Chalkmilk Caves",
+    "components": {
+      "Location": {
+        "name": "Chalkmilk Caves",
+        "basicInfo": "The Chalkmilk Caves are a system of sea caves under the white cliffs in the west of the Chalk Cliff Waters, on a great chalk island off the downs where the cliffs drop sheer for sixty metres into milky green water. Chalk Giant Hill is under three days' walk north-north-east by boat and over the downs, Wobbleworth Slime Ranch three days north, the Wreck of the Persistent Gull a long day's row east, and Dolphin Light a day's sail east along the coastal lane. The caves are reached by boat at any tide but the lowest, from the fishing cove on the headland's west side, for 1 Gold.\n\nNobody owns them. The headland's sheep farmers graze the cliff tops above and the coast boatmen fish the water below, and both regard the caves with the same mixture of pride and refusal to go in. The milky water is the cliffs' own chalk, washed down in every rain, so that the lower chambers are filled with a pale, opaque green that hides everything an arm's length down. The caves are famous for their echoes. Sound carries for a kilometre through the chalk, and the Echo Gallery returns every shout a dozen times, each a little fainter, and sometimes, on the twelfth, changed.\n\nSmugglers once used the caves and cut steps in the chalk up to a door on the cliff top; the trade moved east a generation ago and the steps are crumbling. Kraken spawn (D) nurse in the inner pool in spring and summer, and a parent kraken (C) comes in each autumn to collect them, when the boatmen keep out. Giant crabs and needle urchins (E) crowd the mouth, sea slimes (F) cling everywhere, and cave bats roost in the gallery roof. Kraken Ink fetches 15 Gold to scribes and alchemists, a spawn's beak 10, and chalk-white cave pearls from the mouth pools 5 apiece. The Guild posts the odd job through the Hajimari clerk: spawn culls in a bad year at 30 Gold a head, and the recovery of anything children drop.\n\nYou meet boatmen, crab-catchers, Guild parties after ink, and children from the headland farms, who dare each other to row in and shout into the Echo Gallery and then row out very fast. The running gag is the twelfth echo: everybody on the headland has a story about what it said back to them, the stories get better every year, and the boatmen charge an extra copper to wait outside while visitors find out for themselves.",
+        "hiddenInfo": "Happening now: for a month, something in the caves has been shouting back in a voice the headland recognises: a fisherman from the cove who was lost in a winter squall two years ago and declared drowned. His mother has heard it from the cliff top and wants him brought home or the voice stopped. The farmers say it is a monster mimicking the dead; the boatmen will not go past the mouth.\n\nStructural: he is alive. His boat broke on the headland and the tide carried him into the caves, where he climbed into the dry upper chambers above the Kraken Nursery and has lived on fish and rainwater ever since. The spawn adopted him as one of their own, and he has raised two clutches with a patience he never showed for fishing; the spawn guard the inner pool and will not let him swim out past them, and he will not hurt them. The way out is the smugglers' door at the top of the Chalk Steps, but a farmer built a stone sheepfold over it last year without knowing it was there, and it is blocked from outside by a wall and forty sheep. The echoes garble everything he shouts: his 'help' comes back as 'hello', and his name comes back as someone else's. The parent kraken is due in a fortnight, and it will not see him as one of its own.\n\nIn play: find the sheepfold and dig out the door before the parent comes; bring his mother into the Echo Gallery to talk to him through twelve echoes; or persuade the spawn to let their adopted parent go, which may need a Beast Tamer or a great many fish.",
+        "x": -16,
+        "y": 35,
+        "radius": 5,
+        "region": "Chalk Cliff Waters",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 28
+        },
+        "visualTags": [
+          "sea caves under sheer white cliffs",
+          "milky green water swirling with chalk",
+          "tall white echo gallery",
+          "kraken spawn coiled in a pale pool"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a782ad1-142a-48dd-af5e-ae5c44495383.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Milk Pool Mouth": true,
+          "Echo Gallery": true,
+          "Chalkmilk Kraken Nursery": true,
+          "Chalk Steps": true
+        }
+      },
+      "Order": {
+        "order": 91
+      }
+    }
+  }
+}

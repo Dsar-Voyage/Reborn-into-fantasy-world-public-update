@@ -1,0 +1,24 @@
+{
+  "Voice Throw": {
+    "id": "Voice Throw",
+    "components": {
+      "Ability": {
+        "name": "Voice Throw",
+        "description": "Throw any voice or sound you have heard so it seems to come from somewhere else in sight: a captain's order from the gate, footsteps behind a guard, a wolf in the trees. The bonus applies to deceiving listeners. Costs a little stamina. Anyone watching your throat may notice, and sounds you never heard come out wrong.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Harpy Chick",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1400
+      }
+    }
+  }
+}

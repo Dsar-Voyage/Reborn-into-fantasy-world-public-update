@@ -1,0 +1,28 @@
+{
+  "re_cheap_room": {
+    "id": "re_cheap_room",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Cheapest Room in Town",
+        "targetTurns": 3,
+        "beats": "A landlady with a ring of keys offers the party a clean, sunny room at a third of the usual rent, because nobody stays more than one night. It is haunted by Mr. Pell, a polite ghost bookkeeper who died before finishing the year's accounts for the shops on this street. He moves the furniture, sighs at receipts and wakes lodgers at midnight to ask them to check his sums. He is harmless and very lonely. The player can pay a priest 20 Gold to banish him, help him finish the ledger (a night of sums, a missing receipt at the chandler's, and one shopkeeper who has been quietly underpaying everyone), or learn to live with him. The scene ends when Mr. Pell is at rest, gone, or accepted as a roommate, and the landlady knows which.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_cheap_room_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the cheapest room: if the player wants to keep the room, the landlady rents it to them properly now; when they agree, print the usual [Home acquired: Rented Room, <this town>] window. If Mr. Pell was laid to rest, the street's shopkeepers greet the player by name; if he stayed, he keeps their accounts perfectly and tuts at every purchase."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Harpies at the Drying Racks": {
+    "id": "__generated_quest_progress__/Harpies at the Drying Racks",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Harpies at the Drying Racks",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The harpies no longer raid Glitterinlet's drying racks, the boy who guards them is safe, and the rack families have paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Harpies at the Drying Racks"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 333
+      }
+    }
+  }
+}

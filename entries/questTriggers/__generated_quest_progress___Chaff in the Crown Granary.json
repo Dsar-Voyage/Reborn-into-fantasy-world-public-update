@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Chaff in the Crown Granary": {
+    "id": "__generated_quest_progress__/Chaff in the Crown Granary",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Chaff in the Crown Granary",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Wynne Barley's evidence of the chaff in the Crown granary has reached someone with the power and honesty to act on it, Wynne is safe from the council, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Chaff in the Crown Granary"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 151
+      }
+    }
+  }
+}

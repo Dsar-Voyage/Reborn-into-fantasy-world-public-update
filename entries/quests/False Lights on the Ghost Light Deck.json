@@ -1,0 +1,33 @@
+{
+  "False Lights on the Ghost Light Deck": {
+    "id": "False Lights on the Ghost Light Deck",
+    "components": {
+      "Quest": {
+        "name": "False Lights on the Ghost Light Deck",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Salvage Rights Office in Stiltwreck, posted through the Adventurer's Guild",
+        "mainObjective": "Prove who lights the false lamps in the Graveyard of Hulls and bring up the trapped coaster crew",
+        "questLocation": "Graveyard of Hulls",
+        "questStatement": "B-rank request: on clear nights lights have begun to show among the masts of the Graveyard of Hulls, steady and white like a harbour lamp, and two coasters have steered for them and gone onto the bank. The salvage crews say it is the drowned. The Salvage Rights Office would like to know why the drowned are suddenly so good for business.",
+        "questDesignBrief": "A wrecking case with a clock. A crew of six holding legal salvage tokens rigs lamps on the tallest masts and dives each new wreck within hours, and they have lawyers. The real dead of the Ghost Light Deck hate a false light and have started dragging the wreckers' boats under, so the bank is full of B-rank drowned sailors who do not ask which crew a diver belongs to. Watching from the Mast Forest, catching the crew with a lamp in hand, diving the Hull Halls, or persuading the drowned to testify in their own way all work. The wreckers also pulled the first coaster's survivors out of the water, to get at the cargo, but they did pull them out.\nComplication: four of the second coaster's crew are alive in an air pocket in the Hull Halls, and the pocket is shrinking, so the rescue and the case compete for the same night.\nPays: the Office pays 1,200 Gold for proof that stands at its hearing, and the coaster's owners add 100 Gold for every crew member brought up alive.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The false lights over the Graveyard of Hulls have stopped, the trapped coaster crew have been brought up alive, and the Salvage Rights Office has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lights",
+        "status": "hidden",
+        "objectives": {
+          "lights": true,
+          "trapped": true,
+          "wreckers": true,
+          "ZD71zvEb": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

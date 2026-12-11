@@ -1,0 +1,35 @@
+{
+  "Gauntlets": {
+    "id": "Gauntlets",
+    "components": {
+      "ItemDefinition": {
+        "name": "Gauntlets",
+        "category": "Armor",
+        "slot": "hands",
+        "description": "Articulated iron gauntlets over leather, with knuckle plates and a flared cuff. They block a blade, turn a slap into a felony and make fine work such as lockpicking or writing nearly impossible. About 55 Gold. [ Kingdom smiths | Common | Human-fitted ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 12
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 10
+          },
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

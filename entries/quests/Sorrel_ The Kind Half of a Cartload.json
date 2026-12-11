@@ -1,0 +1,33 @@
+{
+  "Sorrel: The Kind Half of a Cartload": {
+    "id": "Sorrel: The Kind Half of a Cartload",
+    "components": {
+      "Quest": {
+        "name": "Sorrel: The Kind Half of a Cartload",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Sorrel Moonhearth, the Crown's court appraiser, surrounded by suspicious gifts",
+        "mainObjective": "Help Sorrel appraise the princess's cartload of suspicious gifts before the Chancellor's sand-glass runs out",
+        "questLocation": "Aurelis",
+        "questStatement": "The Crown's appraiser reads every gift sent to the princess, and this week the gifts have come by the cartload: a cursed-looking teapot, a music box that hums the wrong tune and a letter. Sorrel's Appraisal Eye is fast, but nobody believes a foxkin the first time, and the Chancellor has given them one turn of the sand-glass.",
+        "questDesignBrief": "The first bond quest: the player learns who Sorrel is, the race-caller voice, the 'Ahem', the habit of saying the kind half of every reading first. Each gift needs a second opinion someone will believe: a priest, a knight, a smith or the player's own testing. Most are harmless and funny; one is truly enchanted and belongs with the Church, and one is a commoner's letter the princess would like to answer, which Sorrel reads aloud before realising what it is.\nComplication: Ambroise vel Quillon's sand-glass is real, and he turns it the moment it empties.\nPays: trust. Sorrel appraises the player and reads out only the kind half, at full gallop (a story moment), and slips them 4 Gold of the appraisal fee.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Every gift in the cartload has been appraised and sent to the right place before the Chancellor's deadline, and Sorrel has thanked the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pile",
+        "status": "hidden",
+        "objectives": {
+          "pile": true,
+          "enchanted": true,
+          "Zyw-j0k6": true,
+          "_1kg6Okd": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 436
+      }
+    }
+  }
+}

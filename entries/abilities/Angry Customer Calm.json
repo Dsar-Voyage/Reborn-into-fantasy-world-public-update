@@ -1,0 +1,24 @@
+{
+  "Angry Customer Calm": {
+    "id": "Angry Customer Calm",
+    "components": {
+      "Ability": {
+        "name": "Angry Customer Calm",
+        "description": "Lower your voice, ask the right question and let an angry customer, a shouting guard or a drunk talk themselves down until the scene ends without a fight. Grants the bonus to persuasion to end one confrontation. Costs time and your patience; you will hear the whole story of the spoiled cabbages. It works on people who can be reasoned with, not on goblins, frenzied beasts or anyone under a charm or a fear spell, and if someone has already thrown a punch it is too late.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1198
+      }
+    }
+  }
+}

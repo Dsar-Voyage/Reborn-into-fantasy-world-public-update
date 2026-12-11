@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Forty Stones Short of Citizenship": {
+    "id": "__generated_quest_progress__/Forty Stones Short of Citizenship",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Forty Stones Short of Citizenship",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The boundary between the two clans' grazing at Mossbrae Bog has been settled in a way both clans accept, and the troll has neither been killed nor driven off. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Forty Stones Short of Citizenship"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

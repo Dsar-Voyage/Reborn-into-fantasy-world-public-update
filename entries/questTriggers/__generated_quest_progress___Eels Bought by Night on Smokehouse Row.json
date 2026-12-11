@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Eels Bought by Night on Smokehouse Row": {
+    "id": "__generated_quest_progress__/Eels Bought by Night on Smokehouse Row",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Eels Bought by Night on Smokehouse Row",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The night nets have been found and removed, the Lantern Cape boats no longer sell eels to Smokehouse Row, the eel run reaches Reedwater's traps again, and the factor has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Eels Bought by Night on Smokehouse Row"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 242
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Destinies Sold Here: The Recall": {
+    "id": "__generated_quest_progress__/Destinies Sold Here: The Recall",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Destinies Sold Here: The Recall",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Doomed Village destinies sold at Reedwater have been recalled, broken or neutralised and the coming flood has been prevented or survived with the village intact. A plan or a partial recall does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Destinies Sold Here: The Recall"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 376
+      }
+    }
+  }
+}

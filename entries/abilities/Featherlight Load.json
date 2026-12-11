@@ -1,0 +1,24 @@
+{
+  "Featherlight Load": {
+    "id": "Featherlight Load",
+    "components": {
+      "Ability": {
+        "name": "Featherlight Load",
+        "description": "You lay a palm on a cart, a crate or a sleeping friend and tell gravity to take the afternoon off: the load weighs half as much for an hour, so one porter does the work of two. Costs a little mana per load, and you can keep only one thing light at a time. Animals become buoyant and a lightened pig will drift gently over a fence while looking betrayed. Anything that is dropped from a height still lands hard, and a sudden gust can carry a lightened load further than you would like.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 608
+      }
+    }
+  }
+}

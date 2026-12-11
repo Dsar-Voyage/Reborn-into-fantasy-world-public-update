@@ -1,0 +1,24 @@
+{
+  "Ward Stone Etching": {
+    "id": "Ward Stone Etching",
+    "components": {
+      "Ability": {
+        "name": "Ward Stone Etching",
+        "description": "Etch a ward rune into a door, gatepost or chest lid: anyone who crosses or opens it without your leave takes light lightning damage and a jolt that makes their hair stand up. Lasts a season, and weather slowly wears the lines away. Costs mana and half an hour. Villages pay ten to twenty Gold to ward a gate. Thieves who know runes can scratch it out in a minute, cork-soled boots help a little, and the ward cannot tell an honest courier from a burglar.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 705
+      }
+    }
+  }
+}

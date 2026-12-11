@@ -1,0 +1,24 @@
+{
+  "Create Object": {
+    "id": "Create Object",
+    "components": {
+      "Ability": {
+        "name": "Create Object",
+        "description": "Shape raw mana into a simple object you can picture clearly: a rope, a bridge plank, a sword, a bowl of water. It forms from light in your hands and is real. Costs mana by size and complexity; a sword's worth is a big spend, a house is beyond a day's mana. Objects fade at dawn unless anchored by enchanting, and living things and food that nourishes are impossible.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Creation Magic",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
+      }
+    }
+  }
+}

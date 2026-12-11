@@ -1,0 +1,49 @@
+{
+  "q02_two_patrols": {
+    "id": "q02_two_patrols",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_two_patrols",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Turncoat Tower"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Flag Cupboard"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Patrols, One Flagpole",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Has the party come into the Flag Cupboard at Turncoat Tower and stayed, eating the cook's goat stew, talking to the crew or asking about the flags, rather than just paying the toll on the track?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Patrols, One Flagpole"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the crew's leader sits down opposite the party with her own bowl of stew and tells them, cheerfully, that both pennants were seen on the same morning: a Knight Order patrol and a legion patrol will come up the track the day after tomorrow, one from each end, to pay for information, and if they meet, everyone here hangs. She offers 50 Gold and stew for life. The lookout's whistle blows two different notes above. The party may refuse; she will still finish her stew."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
+  }
+}

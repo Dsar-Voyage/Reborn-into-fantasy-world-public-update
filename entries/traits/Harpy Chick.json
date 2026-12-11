@@ -1,0 +1,64 @@
+{
+  "Harpy Chick": {
+    "id": "Harpy Chick",
+    "components": {
+      "Trait": {
+        "name": "Harpy Chick",
+        "description": "🐣 A goose-sized ball of grey down with big taloned feet, stubby wings, a pale bare face and a voice that can copy anything it hears. Harpies are the cliff thieves of the coast roads, and you hatched into one far from the nest. You gain +2 agility, +1 charisma, +20 health, +20 stamina, +10 deception and +5 to perception and thievery, you resist wind, and you learn Echo Call. You are vulnerable to ice, and you cannot fly yet: you flap, glide downhill and land on whoever is closest.",
+        "traitNarrativeEffects": "A harpy chick sees far and sharp, notices anything that glitters across a valley and finds a dropped coin impossible to ignore; play the pull of shiny things as comedy, never as theft the narration forces. It copies voices by instinct, from a guard's bark to a creaking door. Shepherds and road guards hate harpies on sight and see only the face of a cliff thief; children see a fluffy bird and try to feed it bread. Cold soaks into the fluff and leaves the chick shivering, and wind it treats as an old friend. Scenes should give them sound and height: the voice that sends bandits running at a sergeant who is not there, the chick on a cliff ledge spotting the stolen ring in a nest. Portrait: a round goose-sized chick covered in fluffy grey down, a pale bare featherless face with large dark eyes, short downy wings with a few new flight feathers, oversized yellow taloned feet; a bird body only, never human arms or a human body.",
+        "skills": [
+          {
+            "skill": "deception",
+            "modifier": 10
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "thievery",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Echo Call"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "ice"
+        ],
+        "resistances": [
+          "wind"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1395
+      }
+    }
+  }
+}

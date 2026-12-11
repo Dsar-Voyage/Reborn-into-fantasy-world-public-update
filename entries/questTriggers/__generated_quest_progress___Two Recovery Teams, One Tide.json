@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Two Recovery Teams, One Tide": {
+    "id": "__generated_quest_progress__/Two Recovery Teams, One Tide",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Two Recovery Teams, One Tide",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party's recovery team has come out of the Galley of the Lost Writ alive after the tide, and the standoff in the Dry Map Room ended without the safe room being broken. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Two Recovery Teams, One Tide"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 296
+      }
+    }
+  }
+}

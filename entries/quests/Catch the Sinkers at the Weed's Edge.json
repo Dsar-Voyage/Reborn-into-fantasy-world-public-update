@@ -1,0 +1,33 @@
+{
+  "Catch the Sinkers at the Weed's Edge": {
+    "id": "Catch the Sinkers at the Weed's Edge",
+    "components": {
+      "Quest": {
+        "name": "Catch the Sinkers at the Weed's Edge",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Elected Admiral of the Saltwind Captains' Union, once the sinkers were named",
+        "mainObjective": "Catch the sinkers' ship at the edge of the Kelpwood with its next prize, and bring proof back to the Admiral",
+        "questLocation": "The Kelpwood",
+        "questStatement": "C-rank job: the sinkers are named, but naming is not handing over. Their ship takes its prizes to the edge of the Kelpwood, sets the crews adrift and scuttles the hulls in the weed, and the Admiral wants it caught in the act, with a prize in tow, before the month runs out.",
+        "questDesignBrief": "A sea battle and a dive at the end of a mystery. The wrecks lie in the Anchor Graveyard with their names chiselled off, and the cutters' headwoman has hidden a nameboard from her cousin's ship under her bunk. Approaches: ambush at the weed's edge with a Union crew; dive the graveyard for proof; take the supply schooner from Marisol and wait; or warn the next prize ship off. A fight in the canopy is a fight among spawn; a hull sunk here feeds them.\nComplication: the crew's captain carries the Pepper Coast doge's letter of payment and will burn it the moment he is cornered, and the spawn rise to any wreck.\nPays: the Admiral pays 300 Gold, receipt in triplicate, for the ship taken or sunk with proof; the Marisol merchant houses pay a further 100 Gold bounty for each sailor rescued from the boats.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sinkers' ship has been taken or stopped at the edge of the Kelpwood, its crew captured or driven off, and proof of who paid them is in the Admiral's hands. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "wait",
+        "status": "hidden",
+        "objectives": {
+          "wait": true,
+          "catch": true,
+          "65CQeo1V": true,
+          "uox96Uxh": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 193
+      }
+    }
+  }
+}

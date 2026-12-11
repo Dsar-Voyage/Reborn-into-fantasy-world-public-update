@@ -1,0 +1,49 @@
+{
+  "q05_sylvaran_letter": {
+    "id": "q05_sylvaran_letter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_sylvaran_letter",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Sylvaran"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moonlamp Market"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Love Letter in the Wrong Elven",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Moonlamp Market, browsing the stalls, eating or asking the guests and traders for news or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Love Letter in the Wrong Elven"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a human ranger from Lindmere, red to the ears, sits down uninvited at the party's low table in the Moonlamp Market and pushes a sealed letter across it. He paid a Visitor scribe to write it in high elven; it turns out to declare war on a silk-seller's house at dawn, and his guest bracelet flowers tomorrow. He pays 25 Gold and a pie to get it delivered, explained or replaced. The player may refuse; he looks at the letter as though it might bite."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 226
+      }
+    }
+  }
+}

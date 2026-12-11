@@ -1,0 +1,33 @@
+{
+  "Harvest Show Without a Crater": {
+    "id": "Harvest Show Without a Crater",
+    "components": {
+      "Quest": {
+        "name": "Harvest Show Without a Crater",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the co-op's show committee, at the judging tent in the Market Meadow",
+        "mainObjective": "Steward Slowbrook's autumn harvest show to its prize-giving without a new crater in the meadow",
+        "questLocation": "Slowbrook Valley",
+        "questStatement": "F-rank request, chalked on the judging tent: the autumn harvest show needs stewards. Last year thirty retired legends competing over vegetables left the meadow pocked with craters, now grassed over and marked with little flags, and this year merchants from two towns are coming to watch.",
+        "questDesignBrief": "Crowd control among people who could level a castle. Classes run from giant turnips to honey, cheese and year-round fruit, tempers run hot, and a raised voice at the tables can crack a pumpkin across the meadow. Stewards judge, referee, rearrange the schedule to keep old rivals apart, or enter something themselves to draw the heat. Insight spots the moment before a farmer forgets to hold back; cooking or farming earns respect at the tables. The retired Hero at the mill and the former demon general with the bees are entered in the same class, and both would rather not be seen trying. Nobody can be fought here who would not win.\nComplication: the noble house's steward and his guards are attending to take notes, so any crater becomes a report to the Crown.\nPays: the committee pays 20 Gold, a pumpkin and a wheel of cheese; a steward who enters and wins keeps the ribbon and the valley's lasting suspicion.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Slowbrook's autumn harvest show has run to its prize-giving with no new crater in the Market Meadow, the prizes have been awarded without a fight, and the committee has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tent",
+        "status": "hidden",
+        "objectives": {
+          "tent": true,
+          "judging": true,
+          "prizes": true,
+          "z92E_uuu": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

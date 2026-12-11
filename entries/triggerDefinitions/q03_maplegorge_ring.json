@@ -1,0 +1,49 @@
+{
+  "q03_maplegorge_ring": {
+    "id": "q03_maplegorge_ring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_maplegorge_ring",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Maple Gorge"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Leaf-Viewing Terrace"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Bounties for One Ring",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Maple Gorge's Leaf-Viewing Terrace, admiring the view, reading the trailhead board, or asking about work or the harpies?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Bounties for One Ring"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the Leaf-Viewing Terrace the catkin guide, Rowan Leafcatch, finishes seating an excursion and telling it when to say 'how beautiful', then catches the party reading the trailhead board, where two bounties for the same ring hang side by side: 80 Gold to recover it, 100 Gold unsigned to make sure it is never found. He pats his pockets, says he can point out the nest, and does not say which bounty he would take. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 145
+      }
+    }
+  }
+}

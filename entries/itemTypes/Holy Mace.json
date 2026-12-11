@@ -1,0 +1,35 @@
+{
+  "Holy Mace": {
+    "id": "Holy Mace",
+    "components": {
+      "ItemDefinition": {
+        "name": "Holy Mace",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A flanged steel mace with its haft wrapped in blessed white cord and the Goddess's circle stamped on the head. Church issue for priests and paladins: undead and demons feel the blessing, ordinary bandits only the steel, and dark-aligned hands find it uncomfortable to hold. About 140 Gold through the Church. [ Church of the Goddess | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 14
+      }
+    }
+  }
+}

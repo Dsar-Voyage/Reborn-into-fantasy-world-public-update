@@ -1,0 +1,30 @@
+{
+  "Shepherd's Long Sling": {
+    "id": "Shepherd's Long Sling",
+    "components": {
+      "ItemDefinition": {
+        "name": "Shepherd's Long Sling",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A woven wool sling with a leather pouch, the kind hill shepherds use to drive off wolves. It hurls stones for bludgeoning damage. Cheap, quiet and deadly in practised hands; the ammunition is free and everywhere. Useless at close quarters. About 5 Gold. [ Shepherd's Rest weaver | Crude | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 312
+      }
+    }
+  }
+}

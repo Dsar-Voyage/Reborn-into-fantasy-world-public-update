@@ -1,0 +1,33 @@
+{
+  "Lot Nine: Breach of Contract": {
+    "id": "Lot Nine: Breach of Contract",
+    "components": {
+      "Quest": {
+        "name": "Lot Nine: Breach of Contract",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hero of Lot Nine, who came to find the party with a Foundry file",
+        "mainObjective": "Help the Hero of Lot Nine get out of their ten-year Foundry service contract",
+        "questLocation": "Arcanum Foundry",
+        "questStatement": "The Hero of Lot Nine was summoned in a batch, assessed and signed to ten years of Confederacy service without being asked. They believe a clause in the Foundry's own charter lets a Visitor summoned without consent petition for release, and they need someone from outside the Foundry to find the clause, get a copy and stand beside them at the hearing.",
+        "questDesignBrief": "An escape played as paperwork. The Arcanum Foundry runs on forms, and the clause is real, buried in a charter nobody has read in forty years and kept in the Assessment Hall's archive behind three locks and a clerk. The party can bluff, research, bribe, charm or simply file the right form in the right order. The Hero of Lot Nine is brave about monsters and terrified of clerks. A clean release is better than an escape: a Hero who runs becomes a deserter with a bounty, one who wins the petition becomes a free citizen who owes the party.\nComplication: the Foundry's assessors will release the Hero only if someone of equal grade replaces them, and they look at the player while saying so.\nPays: the Hero pays 40 Gold saved from their stipend, gives the party their brass number plate as a keepsake and owes them one large favour.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Hero of Lot Nine has been legally released from their Foundry service contract through the petition, or has left the Foundry by another route the party chose and has been brought safely out of Confederacy hands. An attempt, a promise or a plan does not count."
+        },
+        "activeObjectiveId": "DK_BgNtO",
+        "status": "hidden",
+        "objectives": {
+          "DK_BgNtO": true,
+          "24LpN-fz": true,
+          "CL_6ULOy": true,
+          "ofbWa-Aa": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 365
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Life Sip": {
+    "id": "Life Sip",
+    "components": {
+      "Ability": {
+        "name": "Life Sip",
+        "description": "Lay a hand on a foe and draw a little of their life into yourself: they take dark damage and you mend a little health. Costs mana and needs a touch, skin or a gap in armour. It is slow, a sip rather than a gulp, so it is a top-up, not a rescue. Undead and golems have nothing to give, and drinking from a holy creature such as an Angelkin burns you instead. Priests who see it will not let you near their wounded.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 742
+      }
+    }
+  }
+}

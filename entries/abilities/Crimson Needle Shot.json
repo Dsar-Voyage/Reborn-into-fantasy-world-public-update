@@ -1,0 +1,24 @@
+{
+  "Crimson Needle Shot": {
+    "id": "Crimson Needle Shot",
+    "components": {
+      "Ability": {
+        "name": "Crimson Needle Shot",
+        "description": "Nick your thumb and flick: the drop hardens in flight into a crimson needle that strikes a foe for blood damage at short range. Each needle costs a little health and a little mana, so a long fight bleeds you as much as them. Healers scold you for it, and rightly. It needs a fresh cut to draw from, a shield or plate armour stops it outright, and anything without vital points to hit, such as slimes or golems, barely notices the sting.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 633
+      }
+    }
+  }
+}

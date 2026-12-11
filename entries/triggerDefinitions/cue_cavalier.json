@@ -1,0 +1,30 @@
+{
+  "cue_cavalier": {
+    "id": "cue_cavalier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_cavalier",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Cavalier"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Hh]orse|[Cc]harge|[Ll]ance|[Ss]pear|[Mm]ount|[Rr]ide\\b|[Ss]addle|[Ss]teed|[Ff]ormation)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_cavalier',T='Cavalier',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Cavalier: when there is a horse, a charge or open ground, the character thinks in lances and formations. Mounted, their charge hits like a cart and breaks a line; on foot, they are a decent spearman who describes what they would do on horseback. Extra result: they judge a horse's worth and temper at a glance (a good one costs 400 Gold) and lead a mounted group without collisions. Stable hands respect them; knights ask about their riding exam; foot soldiers find the commentary tiring.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
+      }
+    }
+  }
+}

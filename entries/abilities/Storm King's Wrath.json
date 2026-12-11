@@ -1,0 +1,24 @@
+{
+  "Storm King's Wrath": {
+    "id": "Storm King's Wrath",
+    "components": {
+      "Ability": {
+        "name": "Storm King's Wrath",
+        "description": "Raise your arms and call a storm of wind blades across a whole field: wind and slashing damage to everyone in it, tents shredded, banners torn. Once a day. Roofs fly in the nearest village and the Guild receives letters about it for a week; a famous caster is asked not to visit during harvest. Costs most of your mana. It hits allies who stay in the field, it cannot reach inside stone halls, and an earth mage's rampart breaks the blades.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 522
+      }
+    }
+  }
+}

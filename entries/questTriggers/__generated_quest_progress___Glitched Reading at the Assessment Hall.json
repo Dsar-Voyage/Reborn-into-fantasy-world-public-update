@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Glitched Reading at the Assessment Hall": {
+    "id": "__generated_quest_progress__/Glitched Reading at the Assessment Hall",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Glitched Reading at the Assessment Hall",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has faced the dusk assessment in Arcanum Foundry's Assessment Hall, decided what the crystal showed of their Unique Skill, and spoken with at least one of the Foundry's other Heroes about what they lost. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Glitched Reading at the Assessment Hall"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 381
+      }
+    }
+  }
+}

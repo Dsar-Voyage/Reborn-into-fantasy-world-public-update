@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Eggs, Accounts, Miscellaneous": {
+    "id": "__generated_quest_progress__/Eggs, Accounts, Miscellaneous",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Eggs, Accounts, Miscellaneous",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The century-old hatching records have been found and carried to the Yuhana Innkeepers' Association, the Association has withdrawn the contract to destroy the clutch, the Aurelis party has stood down, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Eggs, Accounts, Miscellaneous"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 140
+      }
+    }
+  }
+}

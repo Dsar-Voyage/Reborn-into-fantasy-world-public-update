@@ -1,0 +1,30 @@
+{
+  "cue_broadsheet_writer": {
+    "id": "cue_broadsheet_writer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_broadsheet_writer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Broadsheet Writer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ii]nterview|[Ss]tory\\b|[Rr]umou?r|[Ss]candal|[Nn]ote|[Ww]rite\\b|[Ss]ource|[Hh]eadline|[Gg]ossip"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ii]nterview|[Ss]tory\\b|[Rr]umou?r|[Ss]candal|[Nn]ote|[Ww]rite\\b|[Ss]ource|[Hh]eadline|[Gg]ossip)/.test(_A)){skip=true;}else{var K='cue_broadsheet_writer',T='Broadsheet Writer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Broadsheet Writer: whenever there is gossip, scandal or a witness, the character hears a headline forming and asks the second question nobody else thinks of. Extra result: they get one fact a reluctant source did not mean to give, and know that a story placed in the Capital Broadsheet can lift or ruin a reputation within a week (a good piece pays 2 to 10 Gold). Nobles grow careful in their presence; adventurers start telling them flattering versions of events; the Guild asks who their source was.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 418
+      }
+    }
+  }
+}

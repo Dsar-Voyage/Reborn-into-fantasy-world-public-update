@@ -1,0 +1,24 @@
+{
+  "Sanctified Ground": {
+    "id": "Sanctified Ground",
+    "components": {
+      "Ability": {
+        "name": "Sanctified Ground",
+        "description": "Draw a circle on the ground with light from your fingertip: for a scene, demons, undead and curses inside it weaken, and those who stand in it take holy damage every turn. Restless dead in a haunted graveyard stop rising inside it. Costs a large share of mana. Demonic and undead allies hate it and must stand outside, and a Half-Demon party member may need a word. The circle is fixed, it cannot be moved once drawn, and a strong curse mage can stain it until it fades.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 567
+      }
+    }
+  }
+}

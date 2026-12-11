@@ -1,0 +1,33 @@
+{
+  "A Day Off for the Town Crier": {
+    "id": "A Day Off for the Town Crier",
+    "components": {
+      "Quest": {
+        "name": "A Day Off for the Town Crier",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Starterbrook town crier, in person at the Town Crier's Stand",
+        "mainObjective": "Find a way for the town crier to take one full day off his own Unique Skill",
+        "questLocation": "Starterbrook",
+        "questStatement": "Not a Guild posting, though the Beginner Office would grade it F: the town crier asks in person, between narrations. For forty years his [Tutorial Voice] has made him narrate every newcomer's first steps from dawn to dusk, and he would like one day to sit by the brook without telling anyone that the hero looks at the bakery.",
+        "questDesignBrief": "A gentle puzzle about a power that cannot be switched off. The skill fires whenever a newcomer moves through the square, so the party can keep newcomers out of the square for a day, give the voice a substitute (another narrator, an echo spell, a very obliging Visitor), stretch the skill's own rules with magic or Status theory, or find the edge of its range in the Signpost Garden. The townsfolk want to help far too much, which is the running joke and the real obstacle. Nobody fights; the hazard is the platform, where anyone who stands while he speaks is narrated until they leave the square.\nComplication: the day that suits the plan is the day the mayor means to stage a crowd of 'newcomers' for the Guild's annual count, and the crier is too kind to refuse a mayor.\nPays: the crier takes no coin and pays in tea; the mayor pays 10 Gold for anything that does not embarrass the town, and the Newcomer Inn gives a free night.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The town crier of Starterbrook has had one full day off his [Tutorial Voice], from dawn to dusk, by a means that worked, and the mayor has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "crier",
+        "status": "hidden",
+        "objectives": {
+          "crier": true,
+          "skill": true,
+          "plan": true,
+          "day": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
+  }
+}

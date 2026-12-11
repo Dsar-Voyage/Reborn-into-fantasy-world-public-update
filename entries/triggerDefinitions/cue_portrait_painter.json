@@ -1,0 +1,30 @@
+{
+  "cue_portrait_painter": {
+    "id": "cue_portrait_painter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_portrait_painter",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Portrait Painter"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Pp]aint|[Pp]ortrait|[Ss]ketch|[Dd]raw\\b|[Ff]aces|[Ll]ook at|[Ss]tudy (his|her|their)|[Ss]it for"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Pp]aint|[Pp]ortrait|[Ss]ketch|[Dd]raw\\b|[Ff]aces|[Ll]ook at|[Ss]tudy (his|her|their)|[Ss]it for)/.test(_A)){skip=true;}else{var K='cue_portrait_painter',T='Portrait Painter',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Portrait Painter: when the character studies a face or makes a picture, they read it for a living: the tired eyes behind a smile, the jaw that clenches at one name, the pose someone wants to be seen in. Extra result: they read one emotion or lie off a face the way others read a sign, and a flattering sketch (5 to 30 Gold for a commission) wins over a vain noble or a nervous client. Sitters tell them everything while they hold still; anyone who wants to look braver than they are asks for a portrait.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 422
+      }
+    }
+  }
+}

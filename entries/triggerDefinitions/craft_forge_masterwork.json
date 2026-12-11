@@ -1,0 +1,30 @@
+{
+  "craft_forge_masterwork": {
+    "id": "craft_forge_masterwork",
+    "components": {
+      "TriggerDefinition": {
+        "name": "craft_forge_masterwork",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ff]org|[Ss]mith|[Ww]hittl|[Cc]arv|[Aa]ssembl|[Tt]inker|[Rr]epair|[Mm]end|[Cc]raft|[Bb]uil|[Mm]ak"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "S Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const H='smithing:Blacksmith,Dwarf,Master Craftsman;woodwork:Toymaker,Road Sign Painter;gem and glass work:Core Polisher,Glassblower;device work:Engineer,Golemancer,Gnome,Locksmith,Trap Inspector;workshop craft:Candlemaker'.split(';').map(g=>g.split(':')),V=/\\b(forg|reforg|smith|whittl|carv|assembl|tinker)/i,O=/\\b(sword|blade|dagger|axe|spear|armou?r|helm|shield|hinge|bow|staff|toy|sign|wheel|ring|lens|glass|lock|trap|gear|golem|candle|lantern)/i,hit=t=>H.findIndex(g=>g[1].split(',').indexOf(t)>=0),W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>hit(t)>=0)),c=W[0],i=c?hit(TR[c].find(t=>hit(t)>=0)):-1,L=i>=0?H[i][0]:'',ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)/i.test(A)&&(V.test(A)||(/\\b(mak|made|prepar|craft|buil|fix|repair|mend)/i.test(A)&&O.test(A)))&&S.line!==T;const TL=('Anvil Whisperer|an Iron Sword, a Steel Longsword or Chainmail#Reader of the Grain|a Longbow or a Wooden Staff#Cutter of Clear Light|a polished core, a lens or a ring#Tinkerer Who Was Right|a lock, a trap or a golem part#Hands That Mend|a Lantern or a household fitting'.split('#')[i]||'|').split('|');if(!ok){skip=true}else{const M=S.mw=S.mw||{},Q=S.tt=S.tt||{},k=c+'|f';if(T<(M[k]==null?-99:M[k])+12){skip=true}else{M[k]=T;S.line=T;const n=!Q[k+i];Q[k+i]=1;effects.push({type:'story',instruction:'MASTERWORK ('+L+'): '+c+' hits the perfect moment: the piece comes out one quality band above what its materials and tools allow (Crude, Common, Fine, Masterwork, Enchanted, no higher) and one rarity up, materials spent as usual. It keeps its authored name where one fits ('+TL[1]+') and earns a short proper name in prose, never a person\\'s: an epithet, not a new item. '+(n?'The System chimes for '+c+' alone: Title gained: ['+TL[0]+'], a story-only status Title, once per craft.':'No new Title; '+c+' already holds ['+TL[0]+'].')+' One beat of craft, one witness reacting. It never costs them their own tools. Ignore this if nothing is really being made or mended.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 618
+      }
+    }
+  }
+}

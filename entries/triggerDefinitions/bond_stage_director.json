@@ -1,0 +1,25 @@
+{
+  "bond_stage_director": {
+    "id": "bond_stage_director",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_stage_director",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const C={\"Ilsevaine Orroluen\":[\"Ilse\",\"remembers how the party takes their tea and apologises for the wind to them first\",\"stays awake past her bedtime to explain circle theory to the party, from too close\",\"lets the wind tug the party's sleeve and dozes off against their shoulder, unafraid\"],\"Sorrel Moonhearth\":[\"Sorrel\",\"reads the party's status unprompted and says only the kind half\",\"drops the race-caller voice with the party and says the second half honestly\",\"sends a small foxfire light after the party on every dark path\"],\"Tazza Hookhaven\":[\"Tazza\",\"invites the party to her meetings and calls them 'friend' as if she means it\",\"hears the party's grievances first and buys the first round without a vote\",\"keeps a seat beside the Admiral's chair for the party, by charter amendment\"],\"Hessa Longstride\":[\"Hessa\",\"nods to the party across the ring and saves them the warm side of the fire\",\"brings the party food she cooked and asks short honest questions about them\",\"sits beside the party without needing a word, her tail curled their way\"],\"Squall Highcote\":[\"Squall\",\"catches the party's hats in mid-air with a wink and waives their fare\",\"drops the jokes with the party and tells them the real forecast\",\"turns up on the party's landing at dawn just to check they are there\"],\"Arkady Sorokin\":[\"Arkady\",\"calls the party 'colleague' and keeps one lecture short, for them\",\"asks the party's opinion of his best slab before any buyer's\",\"stops mid-lecture to ask how the party is, and waits for the answer\"],\"Sskel Broadshield\":[\"Sskel\",\"ladles the party a bowl before anyone else and counts them aloud with his own\",\"keeps the party the best warm seat and asks plainly what their face means\",\"plants his shield in front of the party in every doorway, unasked\"],\"Kessrin Hemm\":[\"Kessrin\",\"adjusts the party's collar a beat too long and files their forms first\",\"drops the posh clauses and tells the party what she really thinks\",\"keeps a coat cut to the party's measure in stores, and denies it\"],\"Mungo Underbridge\":[\"Mungo\",\"reads the party a short poem and explains it in full\",\"saves the party his slice of the owners' cake and stands near them in danger\",\"fills the doorway behind the party wherever they sit and lets nothing past\"],\"Ghorza Plainspoke\":[\"Ghorza\",\"calls the party by full name and pours them tea at the break bell\",\"repeats the party's promises back word for word, as she does for those she trusts\",\"writes the party's word in her ledger beside her own and would stake her name on it\"],\"Hokkra Saltfist\":[\"Hokkra\",\"lifts the party's luggage before they can and laughs them into a seat\",\"drops the proverbs with the party and admits when something weighs on him\",\"saves the party the first bowl of every feast and the seat beside his own\"],\"Old Wick\":[\"Old Wick\",\"brightens when the party climbs the stairs and asks how their story ends\",\"reads the party's favourite chapter back to them and never dims for them\",\"keeps a light for the party every night they are away, and says so\"]},N=['below Warm','Warm','Valued','Cherished'],S=storage.bond=storage.bond||{};let b=null;for(const n in C){const r=v=>check({type:'npc-relationship',npc:n,operator:'greaterThanOrEqual',value:v})===true,x=r(11),y=r(41),z=r(81),d=z?3:y?2:x?1:0;if(!(n in S)){S[n]=d;continue}const o=S[n];if(d!==o&&(!b||Math.abs(d-o)>Math.abs(b[2]-b[1])))b=[n,o,d]}if(!b){skip=true}else{const n=b[0],o=b[1],d=b[2],c=C[n],s=c[0];S[n]=d;log('[BOND] '+n+' '+o+'->'+d);effects.push({type:'story',instruction:'BOND STAGE: '+n+' has '+(d>o?'warmed':'cooled')+' to '+N[d]+' toward the party (was '+N[o]+'). From now on '+s+' '+(d?c[d]:'is polite and a little guarded again; the old ease waits to be earned back')+'. Show it the next time '+s+' shares a scene with the party, in '+s+\"'s own voice; never summon \"+s+' for it and never mid-fight. This note changes no score and implies no romance: Cherished can be wholly platonic.'})}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 542
+      }
+    }
+  }
+}

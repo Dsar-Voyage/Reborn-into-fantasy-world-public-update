@@ -1,0 +1,24 @@
+{
+  "Rowboat Rhythm": {
+    "id": "Rowboat Rhythm",
+    "components": {
+      "Ability": {
+        "name": "Rowboat Rhythm",
+        "description": "Settle onto the thwart, find the long pull and short return, and row a boat steadily for a full day across a lake or bay without collapsing. Grants the bonus to rowing and small-boat handling. Costs a day of stamina and, at first, both palms. Blisters still come; gloves at two Gold help. A headwind halves your progress, current against you halves it again, and a rowboat on the open sea is a brave and soggy idea.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1100
+      }
+    }
+  }
+}

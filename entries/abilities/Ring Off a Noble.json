@@ -1,0 +1,24 @@
+{
+  "Ring Off a Noble": {
+    "id": "Ring Off a Noble",
+    "components": {
+      "Ability": {
+        "name": "Ring Off a Noble",
+        "description": "Remove a ring, a brooch, a pin or a signet from a noble at a ball, during a dance, a bow or a polite kiss on the hand, and leave them none the wiser for the evening. The bonus applies to the lift. Costs a scene and good manners, so etiquette helps. The noble will notice it is gone by morning, and nobles with good security send for the Knight Order. A signet stolen this way can open doors, but anyone who sees it on you knows exactly whose it is.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 421
+      }
+    }
+  }
+}

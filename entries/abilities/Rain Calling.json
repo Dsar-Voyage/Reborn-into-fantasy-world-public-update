@@ -1,0 +1,24 @@
+{
+  "Rain Calling": {
+    "id": "Rain Calling",
+    "components": {
+      "Ability": {
+        "name": "Rain Calling",
+        "description": "Raise your hands to a clear sky and call a soft rain over a few fields for an afternoon, ending a drought for a village. Crops recover, wells fill, the headman cries and the village pays what it has, often a dinner and a goat. The rain does no water damage. Once a week; call it more often and the sky sulks, giving you drizzle for days. It cannot stop a storm or move one, and the next village over will ask, loudly, why they were not first.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 508
+      }
+    }
+  }
+}

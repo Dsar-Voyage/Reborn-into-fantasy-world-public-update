@@ -1,0 +1,30 @@
+{
+  "Short Bow": {
+    "id": "Short Bow",
+    "components": {
+      "ItemDefinition": {
+        "name": "Short Bow",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A recurved hunting bow of yew and horn, chest-high, sold with a quiver of twenty broadhead arrows. Light enough to shoot from a saddle or a branch; the Beginner's Forest's horned rabbits are its proper prey. It lacks the draw to punch through mail, and arrows run out. About 30 Gold with arrows. [ Village bowyer | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "archery",
+            "value": 4
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Shrine Caretaker": {
+    "id": "Shrine Caretaker",
+    "components": {
+      "Trait": {
+        "name": "Shrine Caretaker",
+        "description": "⛩️ You look after a village shrine: sweeping steps, lighting lamps, leaving offerings and politely asking small spirits to stop moving the furniture. You gain +10 spirit_channeling and +5 housekeeping, learn Graveside Whisper, and start with a Shrine Broom of sacred bamboo with a paper charm on the handle. The lesser gods know your name; you are no priest, just the one who keeps the place running. The cost is the duty: a shrine left untended sulks, and its spirits tend to take it out on the village.",
+        "traitNarrativeEffects": "Villagers ask the subject first when the well tastes of iron. Priests of the Holy Church of the Goddess treat them as a well-meaning helper at a lesser site; small spirits as friend and referee. The subject hears spirits, ghosts and minor gods, and knows each one's offering: rice cakes for a field spirit, clean water for a river kami, a song for a sulking tree. Scenes play at a festival where the spirit will not come out, or with a ghost who stays until a family apology is delivered. Monsters avoid well-kept shrines. The Church can be territorial; foxkin and spirit folk are sympathetic. Dark rituals, a defiled shrine and a god forgotten too long are the honest counters, and the subject's power depends on the shrine being kept. In a fight they have a broom and a spirit that might help; they are not a warrior. Growth: lesser gods who owe them a favour. Portrait: a plain white shrine robe or apron over simple clothes, sleeves tied back with a cord, a bamboo broom with a paper charm on the handle and wooden sandals.",
+        "skills": [
+          {
+            "skill": "spirit_channeling",
+            "modifier": 10
+          },
+          {
+            "skill": "housekeeping",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Graveside Whisper"
+        ],
+        "startingItems": [
+          {
+            "item": "Shrine Broom",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 498
+      }
+    }
+  }
+}

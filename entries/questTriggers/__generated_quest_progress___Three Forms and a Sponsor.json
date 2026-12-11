@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Forms and a Sponsor": {
+    "id": "__generated_quest_progress__/Three Forms and a Sponsor",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Forms and a Sponsor",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player holds a Demon Lord's Writ issued at the Writ Office with a sponsor's signature, and the escort is released. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Forms and a Sponsor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 428
+      }
+    }
+  }
+}

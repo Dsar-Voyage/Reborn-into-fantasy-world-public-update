@@ -1,0 +1,49 @@
+{
+  "q04_courtesy_mowing": {
+    "id": "q04_courtesy_mowing",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_courtesy_mowing",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Courtesy Strip"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bell Post"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Shared Mowing Day on the Courtesy",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering on the Courtesy Strip near the Bell Post, talking to rangers, hedgers or mowers, or asking what the trouble is, rather than just crossing?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Shared Mowing Day on the Courtesy"
+          },
+          {
+            "type": "story",
+            "instruction": "COURTESY REQUEST (once): at the Bell Post an elven ranger in grey-green and a red-faced hedger arrive at the same moment, both carrying the same request in different languages, and both ask the party, very politely, to keep the next shared mowing day from becoming an act of war. 15 Gold from each side. Behind them the two mowers are not looking at each other with great care. The party may decline; the ranger and the hedger will thank them in two languages and go on not agreeing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 149
+      }
+    }
+  }
+}

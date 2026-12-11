@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Beginner Course, Completed Once": {
+    "id": "__generated_quest_progress__/The Beginner Course, Completed Once",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Beginner Course, Completed Once",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has completed every step of Starterbrook's Beginner Course, including an F-rank quest, and the Guild Beginner Office has recorded the result honestly. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Beginner Course, Completed Once"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 393
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "Moonwell Shrine": {
+    "id": "Moonwell Shrine",
+    "components": {
+      "Location": {
+        "name": "Moonwell Shrine",
+        "basicInfo": "Moonwell Shrine is a spring in a ring of seven grey standing stones, in a clearing a day and a half's walk west of Lindmere on the ranger path, just inside the trees of the Deep Wood Border; Fairy Ring Glade lies four days further west. The water rises into a round stone basin three paces across, so still that on clear nights moonlight seems to pool in it and stay after the moon has moved on. An elven well-keeper and two acolytes in white tend it. Elves bring their oaths here, swearing with one hand in the water, and an oath sworn at the Moonwell binds in elven law for as long as the oath-taker lives, which for an elf is a long time. Lovers come on full-moon nights to look into the basin together, because the well is said to show the one who will stand beside you; it has also shown a surprising number of people a cat. On those nights the clearing fills with couples in their best clothes, paper lanterns, and the numbered ticket system the well-keeper introduced after an incident three centuries ago. The keeper accepts offerings of bread, honey or a song, and sells little stoppered bottles of well-water for 3 Gold that she warns are only water. Play here is oath-witnessing, escorting nervous couples through wolf country, and very quiet guard duty on the full moon.",
+        "hiddenInfo": "Someone in Lindmere has been selling bottled Moonwell water as a love potion at 40 Gold, and two noble heirs who drank it now believe they are engaged to each other, which their houses are not; the well-keeper wants the seller found before the next full moon and will pay in a favour from the Court. Structurally, the spring is fed by the roots of the Elder Tree a hundred kilometres east, and every oath sworn here is felt in Sylvaran: the Court keeps a gallery of carved slats beneath its Hall, one for every oath ever sworn at the Moonwell, and a slat cracks when its oath is broken. Three slats cracked this year.",
+        "x": -27,
+        "y": -1,
+        "radius": 2,
+        "region": "Deep Wood Border",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Court of the Deep Wood"
+        ],
+        "npcLevelRange": {
+          "min": 3,
+          "max": 25
+        },
+        "visualTags": [
+          "ring of seven grey standing stones",
+          "moonlight pooled in a stone basin",
+          "paper lanterns in a forest clearing",
+          "elven acolytes in white"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11318bf3-c8d2-4fb5-9e7d-a416125912e7.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Moonwell Basin": true,
+          "Oath Stones": true,
+          "Lantern Ticket Clearing": true
+        }
+      },
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

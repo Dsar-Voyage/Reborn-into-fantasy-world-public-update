@@ -1,0 +1,44 @@
+{
+  "Wind Affinity": {
+    "id": "Wind Affinity",
+    "components": {
+      "Trait": {
+        "name": "Wind Affinity",
+        "description": "🌬️ Air moves at your word: gusts, blades of pressure, a step that carries you farther than it should. You gain +10 wind_magic, +10 mana, resistance to wind and the spells Wind Cutter and Gale Step; you are vulnerable to earth. Wind is fast and light and so are its casters; stone, weight and anything that pins you down takes the advantage away.",
+        "traitNarrativeEffects": "Wind casters are quick, restless and hard to pin: they fight at a distance, leap gaps and knock arrows aside. Caves and enclosed rooms dampen them; earth magic and heavy blows land hard. Their spells are precise rather than devastating and useless against something that will not move. Sailors and couriers prize them, and elves consider the affinity a sign of good breeding. They dislike still rooms.",
+        "skills": [
+          {
+            "skill": "wind_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Wind Cutter",
+          "Gale Step"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "earth"
+        ],
+        "resistances": [
+          "wind"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  }
+}

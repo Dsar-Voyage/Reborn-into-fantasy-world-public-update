@@ -1,0 +1,62 @@
+{
+  "church_village_shrine_revive_companion": {
+    "id": "church_village_shrine_revive_companion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "church_village_shrine_revive_companion",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Shrine"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Hh]eal|[Rr]evive|[Rr]esurrect|[Rr]ais(e|ing)|[Cc]ure|[Pp]ray|[Ss]ave)"
+          },
+          {
+            "type": "npc-health",
+            "npc": "anyPartyNPC",
+            "operator": "lessThanOrEqual",
+            "value": 0
+          },
+          {
+            "type": "player-item",
+            "item": "Gold",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Gold",
+            "quantity": 30,
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "npc-health",
+            "npc": "satisfyingNPCs",
+            "operator": "add",
+            "value": 50
+          },
+          {
+            "type": "story",
+            "instruction": "CHURCH HEALING: the rite is already paid and done: 30 Gold to the offering box, and every companion who lay at 0 HP is back on their feet with 50 HP. Narrate the priest's prayer and the companion waking sore and weak, remembering the fall; rest or potions mend the rest."
+          }
+        ],
+        "recurring": true
+      },
+      "Template": {},
+      "Order": {
+        "order": 691
+      }
+    }
+  }
+}

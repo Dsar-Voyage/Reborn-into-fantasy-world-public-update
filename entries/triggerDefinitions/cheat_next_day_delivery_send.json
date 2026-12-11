@@ -1,0 +1,30 @@
+{
+  "cheat_next_day_delivery_send": {
+    "id": "cheat_next_day_delivery_send",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_next_day_delivery_send",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Next-Day Delivery"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Pp]arcel|[Pp]ackage|[Nn]ext-[Dd]ay [Dd]elivery|[Ww]rap (it|up|the)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Next-Day Delivery\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||!/\\b(send|post|deliver|address|write)\\w*/i.test(AT)){skip=true}else{const c=W[0],o=S.ndd=S.ndd||{},v=o[c]=o[c]||[];v.push({t:T,d:D,x:AT.slice(0,110)});while(v.length>5)v.shift();storage.cheatNddPending=true;effects.push({type:'story',instruction:'NEXT-DAY DELIVERY: if the parcel fits in two hands, holds nothing alive and is addressed to someone '+c+' has actually met, it vanishes from their hands now: remove that item from their inventory. Otherwise it stays in their hands and nothing is sent. It will arrive on the recipient\\'s doorstep next morning, never sooner.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 453
+      }
+    }
+  }
+}

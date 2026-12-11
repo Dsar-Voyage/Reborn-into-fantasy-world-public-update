@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_silver_whistle": {
+    "id": "gparty_tryout_offer_silver_whistle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_silver_whistle",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]ilver [Ww]histle|[Jj]oin\\w*.{0,30}[Ll]ifeguard|[Ll]ifeguard.{0,30}([Jj]oin|[Tt]ry ?out)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: The Silver Whistle",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "The Silver Whistle"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: The Silver Whistle"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining the Silver Whistle (address of record: Port Town Marisol). Calanthe Seawarden does not look away from the water: pass the swim test honestly, stand a shift on the line, answer one crab call and bring one swimmer in. Laps first. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 568
+      }
+    }
+  }
+}

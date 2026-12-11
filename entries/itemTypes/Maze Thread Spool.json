@@ -1,0 +1,30 @@
+{
+  "Maze Thread Spool": {
+    "id": "Maze Thread Spool",
+    "components": {
+      "ItemDefinition": {
+        "name": "Maze Thread Spool",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A wooden spool of dyed thread in one of eight colours, sold at the Horned Gate of the Horned Maze for 5 Gold, to unwind behind a party and follow home. The maze is already laced with thousands of threads, so choosing a colour nobody else has is the real skill. [ Horned Gate thread-sellers | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 413
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Scout the Goblin Camp": {
+    "id": "__generated_quest_progress__/Scout the Goblin Camp",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Scout the Goblin Camp",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has brought the Guild a report on the goblin camp's numbers and layout and has been paid for it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Scout the Goblin Camp"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

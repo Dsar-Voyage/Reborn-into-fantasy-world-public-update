@@ -1,0 +1,33 @@
+{
+  "Argue the Crystal Before the King": {
+    "id": "Argue the Crystal Before the King",
+    "components": {
+      "Quest": {
+        "name": "Argue the Crystal Before the King",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the crews of Crystal Rush Camp, after the salamander herald's announcement",
+        "mainObjective": "Persuade the salamander king that a lawful settlement over the crystal is worth more than a war",
+        "questLocation": "Salamander Kings' Court",
+        "questStatement": "A-rank errand, with no Guild stamp: whatever the assayer ruled, the salamander herald has announced that the king does not accept rulings made in tents, and the Court's western tube runs right under the camp. The crews want someone to go into the Court, survive the herald reading their titles, and put the case to the king himself.",
+        "questDesignBrief": "Diplomacy at the top of A rank. The party enters at the Lava Gate with an invitation or is announced as uninvited, waits out the herald's reading of every System Title, and is entered into the War Council of Lava's three-century debate the moment it speaks. The king copied his court and his law from a dragonkin Demon Lord who once sheltered in these tubes, so he respects precedent, paperwork and lawful title: the old Army code, a share paid as tribute, or a boundary burned into the council's map will move him. Killing him wins nothing, since he re-forms within a month with a speech about treachery and the tube is still there.\nComplication: the king knows a lawful claim is recognition, and wants it as a step toward the Demon Lord's office; any treaty that names him a sovereign is a weapon.\nPays: the crews pay 1,200 Gold between them from the crystal's first sale, and the king, if pleased, pays in fire crystal from his Treasury.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The salamander king has accepted a settlement over the cart-sized crystal at Crystal Rush Camp, given in his own court, and the crews have paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "4ih-uNCZ",
+        "status": "hidden",
+        "objectives": {
+          "council": true,
+          "king": true,
+          "4ih-uNCZ": true,
+          "H8utHiU0": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 349
+      }
+    }
+  }
+}

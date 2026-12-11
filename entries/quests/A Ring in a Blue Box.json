@@ -1,0 +1,33 @@
+{
+  "A Ring in a Blue Box": {
+    "id": "A Ring in a Blue Box",
+    "components": {
+      "Quest": {
+        "name": "A Ring in a Blue Box",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "an anonymous notice on the Trailhead board, paid through the Guild clerk",
+        "mainObjective": "Recover the small blue velvet box from the harpy hoard and return it to whoever posted the reward",
+        "questLocation": "Harpy Cliffs",
+        "questStatement": "D-rank request, anonymous, 400 Gold: 'a ring in a blue box', lost to the harpies on the coast road two weeks ago. The reward is far above the board's usual, and the retired adventurer minding it says somebody else has been asking about the same box.",
+        "questDesignBrief": "A climb into a thieves' nest with a royal secret in it. The box holds the Crown Prince's betrothal ring, robbed from a jeweller's courier, and two noble houses would pay more to have it stay lost. Approaches: climb the goat ledge to the Hoard Ledges at evening, when most of the flock is out; trade the harpies something shinier; talk to Echo, the matriarch, who mimics everything said to her and likes to be listened to; or follow the noble house's agent, who is trying the same thing badly. Harpies are D rank and rarely kill, but a fight on the ledges is a fight on a cliff.\nComplication: the voices from the edge are mimicry, the agent has bribed the clerk to tell him who climbs, and the matriarch sings a long-dead Visitor's password at dusk that someone in Smugglers' Grotto would kill to hear.\nPays: the jeweller pays 400 Gold, through the clerk, once the ring is in hand; the noble house's agent offers 600 to drop it in the sea.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The blue velvet box with the ring inside has been recovered from the Harpy Cliffs and returned to the jeweller who posted the reward. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "board",
+        "status": "hidden",
+        "objectives": {
+          "board": true,
+          "climb": true,
+          "return": true,
+          "lSkIB9T0": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 189
+      }
+    }
+  }
+}

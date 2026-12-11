@@ -1,0 +1,44 @@
+{
+  "Ice Affinity": {
+    "id": "Ice Affinity",
+    "components": {
+      "Trait": {
+        "name": "Ice Affinity",
+        "description": "❄️ Cold gathers where you point: frost on a blade, a lance of ice, a floor that stops a charge. You gain +10 ice_magic, +10 mana, resistance to ice and the spells Ice Lance and Frost Field; you are vulnerable to fire. Ice is control rather than power, it struggles in deserts and summer heat, and a fire caster is the one enemy you should not stand near.",
+        "traitNarrativeEffects": "Ice casters are cool-headed by reputation and often by temperament. Their magic slows, pins and freezes, making them superb at ending fights before they begin and poor at ending a fight that already has. Heat weakens their spells and burns them; fire casters are the rival and the counter. Winter towns hire them for ice houses, and nobles for chilled wine. Dragonkin dislike them on principle. Frostbite is a risk to allies who stand too close.",
+        "skills": [
+          {
+            "skill": "ice_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Ice Lance",
+          "Frost Field"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "fire"
+        ],
+        "resistances": [
+          "ice"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
+      }
+    }
+  }
+}

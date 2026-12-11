@@ -1,0 +1,49 @@
+{
+  "q04_switchback_map": {
+    "id": "q04_switchback_map",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_switchback_map",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Switchback Pass Teahouse"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Map Wall Room"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Closed for Renovation, Apparently",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting at the Switchback Pass Teahouse, eating, staying the night or talking to the keeper or travellers, rather than just changing horses?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Closed for Renovation, Apparently"
+          },
+          {
+            "type": "story",
+            "instruction": "SWITCHBACK PASS TEAHOUSE (once): two landladies in Innkeepers' Association robes, both short of breath from the climb down, stand in front of the inn map arguing with the keeper about the words 'closed for renovation' painted over their inns. Neither inn is closed. Seeing the party, one of them offers 15 Gold, then the other offers 15 Gold, to have it put right before autumn. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 171
+      }
+    }
+  }
+}

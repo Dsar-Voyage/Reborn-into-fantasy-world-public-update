@@ -1,0 +1,56 @@
+{
+  "Switchback Pass Teahouse": {
+    "id": "Switchback Pass Teahouse",
+    "components": {
+      "Location": {
+        "name": "Switchback Pass Teahouse",
+        "basicInfo": "Switchback Pass Teahouse stands on the first great hairpin of the Yuhana road in the north-west corner of the Crown Heartland, where the farmland ends and the foothill switchbacks begin to climb. It is two days by carriage from Aurelis and three days' climb below Yuhana Hot Spring Town, so every carriage stops here to rest the horses, and overnight if it left the capital late. A long teahouse of dark timber with deep eaves, a verandah of benches and a stable shed hug the bend. From the verandah the view runs down the Yuhana river's ravine, white water under maples, and on clear days back across the plain to the capital, where the Academy's floating tower shows as a white speck. The Yuhana Innkeepers' Association owns it, and its keeper wears the Association's dark robe. Pork dumplings are 1 Gold a basket, tea a few coppers, a mat for the night 2 Gold. On the wall hangs the famous hand-painted map of Yuhana's forty inns, repainted every spring, on which every inn has bribed the painter to be drawn a little larger than the rest, so that the town on the map is three times the size of the mountain. Play here is the road: escorts up to Yuhana, mountain monkeys raiding luggage on the hairpins, broken axles, travellers who are not who they say, and arguments in front of the map.",
+        "hiddenInfo": "Happening now: a Black Market Syndicate broker who holds the debts of six small Yuhana inns has paid this spring's map painter to letter two of them 'closed for renovation', and the keeper, who believes it, has been steering carriages away from them all season. Both inns will miss a payment by autumn and fall to the broker, and with them a share of the Association's vote. Structurally, the teahouse is why Yuhana's landladies know every guest's name on arrival: the keeper notes each carriage's passengers, their manners and their luggage in a book, and a pigeon carries the page up the mountain before the carriage has finished the first switchback. The Association has done this for three centuries and calls it hospitality.",
+        "x": -44,
+        "y": 36,
+        "radius": 2,
+        "region": "Crown Heartland",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Yuhana Innkeepers' Association"
+        ],
+        "npcLevelRange": {
+          "min": 2,
+          "max": 15
+        },
+        "visualTags": [
+          "dark timber teahouse on a hairpin",
+          "steaming dumpling baskets",
+          "hand-painted inn map",
+          "carriages resting horses",
+          "maple ravine view"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17842d7f-d379-46d4-8a1b-4c9ba74969b5.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Teahouse Verandah": true,
+          "Map Wall Room": true,
+          "Hairpin Stable Shed": true
+        }
+      },
+      "Order": {
+        "order": 13
+      }
+    }
+  }
+}

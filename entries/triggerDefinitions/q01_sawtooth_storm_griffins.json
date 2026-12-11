@@ -1,0 +1,45 @@
+{
+  "q01_sawtooth_storm_griffins": {
+    "id": "q01_sawtooth_storm_griffins",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_sawtooth_storm_griffins",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Sawtooth Traverse"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Three Stranded at the Halfway Hut"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Colder Pasture for the Storm Griffins",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Colder Pasture for the Storm Griffins"
+          },
+          {
+            "type": "story",
+            "instruction": "THE EASTERN END (once): a pin-warden with a Moot seal on a letter finds the party at the ridge. The Moot has heard who brought the three off the Halfway Hut and asks them to open the eastern end, where two storm griffins strike anything that moves: 1,500 Gold if the griffins live, 1,000 if not. The warden adds that griffins do not usually come this low. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

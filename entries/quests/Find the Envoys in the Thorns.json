@@ -1,0 +1,33 @@
+{
+  "Find the Envoys in the Thorns": {
+    "id": "Find the Envoys in the Thorns",
+    "components": {
+      "Quest": {
+        "name": "Find the Envoys in the Thorns",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "an elven ranger of the Court of the Deep Wood, at the Rose Gate",
+        "mainObjective": "Reach the Heart of Thorns through the shifting maze and bring the two missing elven envoys out",
+        "questLocation": "Briarknot Labyrinth",
+        "questStatement": "E-rank rescue, posted at the Rose Gate by the Court's ranger: two elven envoys went into the Briarknot Labyrinth four days ago to talk to the briar treant about the maze's advance on the Yuhana trail, and have not come out. The maze moves every night, the fairies' maps are wrong, and the Guild in Yuhana is already pricing a firebreak.",
+        "questDesignBrief": "A maze crawl under the Court's three rules: no fire, no blades on the living hedge, nothing from the heart but honey. The Thorn Corridors shift each night, so the party navigates by day with string, tracking, nature magic, a bribed map-seller or by following the bees. Snap-vines and thorn saplings (E) hunt the walls, the Mandrake Choir stuns with a harmony old earmuffs no longer stop, and the Giant Bee Hall must be crossed under wet moss smoke. The envoys are bound unhurt in the Heart of Thorns. The briar treant (high E) listens before it fights if anyone talks first; fighting it in its chamber is hard and breaks the Court's peace.\nComplication: the fairy map-sellers are wrong on purpose, paid in honey by the treant to keep everyone from its core, and they will lead the party astray for as long as they can.\nPays: the ranger pays 50 Gold from the Court's purse for both envoys alive; Royal Honey from the vault sells at 20 Gold a jar.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The two elven envoys have been brought out of the Briarknot Labyrinth alive, the Court's three rules were kept, and the ranger has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "h_BbJMEA",
+        "status": "hidden",
+        "objectives": {
+          "maze": true,
+          "envoys": true,
+          "h_BbJMEA": true,
+          "ES_mh5ez": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 146
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "bond_offer_hokkra_3": {
+    "id": "bond_offer_hokkra_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_hokkra_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Hokkra Saltfist",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hokkra: A Proposal from the Drum Tower",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hokkra: An Honest Judge's Answer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hokkra: A Proposal from the Drum Tower"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Hokkra Saltfist trusts the party enough to ask them to be his second when he proposes from the Drum Tower. Next time Hokkra shares a scene with them, Hokkra raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 538
+      }
+    }
+  }
+}

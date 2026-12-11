@@ -1,0 +1,49 @@
+{
+  "q03_slowbrook_two_thousand": {
+    "id": "q03_slowbrook_two_thousand",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_slowbrook_two_thousand",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Slowbrook Valley"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Co-op Barn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Thousand Gold, Quietly",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Slowbrook's Co-op Barn or at a farm, helping with work, talking with the farmers, or asking about work or the valley's troubles?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Thousand Gold, Quietly"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Co-op Barn thirty farmers sit at trestle tables looking at a row of pickle jars, and the chalkboard reads MOTION: THE RENT. TIED (3). A farmer in a straw hat, who denies everything about her turnips, asks the party whether they would raise 2,000 Gold for the valley by the new moon, honestly and without any farmer doing anything impressive. The co-op pays 50 Gold and a season's lodging. Several farmers mention the weather. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
+  }
+}

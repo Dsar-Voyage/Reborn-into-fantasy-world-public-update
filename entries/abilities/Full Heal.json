@@ -1,0 +1,29 @@
+{
+  "Full Heal": {
+    "id": "Full Heal",
+    "components": {
+      "Ability": {
+        "name": "Full Heal",
+        "description": "Bathe one target in holy light that restores all health, closes every wound, regrows what was lost and clears poison, disease and lesser curses. A column of warm gold light and the sound of bells. Costs most of your mana, which the light takes itself (nothing more is charged), and once per day. It cannot raise the dead or lift a Demon Lord's curse, it hurts the undead, and every priest who sees it wants to know who taught you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Healing Light",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 123
+      }
+    }
+  }
+}

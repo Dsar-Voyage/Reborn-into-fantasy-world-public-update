@@ -1,0 +1,30 @@
+{
+  "Wooden Staff": {
+    "id": "Wooden Staff",
+    "components": {
+      "ItemDefinition": {
+        "name": "Wooden Staff",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A shoulder-high oak staff with iron-shod ends: a walking stick that happens to be a weapon and a steady focus for a beginner's spells. Village mages and travelling priests carry one for forty years. It holds no crystal and cracks under a heavy blow. About 8 Gold. [ Village carpenter | Crude | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

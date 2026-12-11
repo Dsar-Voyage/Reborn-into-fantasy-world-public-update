@@ -1,0 +1,33 @@
+{
+  "The Seventy-Fourth Castaway's Vote": {
+    "id": "The Seventy-Fourth Castaway's Vote",
+    "components": {
+      "Quest": {
+        "name": "The Seventy-Fourth Castaway's Vote",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Speaker of the Castaway Parliament, after the soup",
+        "mainObjective": "Make sure the seventy-fourth castaway casts her deciding vote freely before the Guild cutter sails",
+        "questLocation": "The Isle of Probably",
+        "questStatement": "Told by the Speaker after the soup, with the tiller mace across his knees: a new castaway washed ashore three days ago, which makes the count thirty-seven to thirty-seven if she votes to leave, and both sides are courting her with coconut and pamphlets. A Guild salvage cutter in the cove offers passage to anyone who wants it, its captain wants to sail before the fog closes, and the division is tomorrow night.",
+        "questDesignBrief": "Island democracy played completely straight. The parliament has a Speaker, minutes, a standing order that no visitor speaks before the soup, and fines for unparliamentary language in coconuts. The new castaway is frightened and overwhelmed; the party can shield her from canvassing, learn what she actually wants, make the case for staying or leaving honestly, or persuade the cutter's captain to wait for the next division. Rigging the vote, bribing members with Gold, which is useless here, or hiding the cutter's departure all break the island's trust. The landing tax is one piece of news per visitor.\nComplication: the peak grows warmer every night and the island's shadow on the sea floor has moved, and someone will raise it in the debate.\nPays: the cutter's captain pays 80 Gold if she can sail before the fog with the division settled; the parliament pays in coconuts and a rare shell worth 10 Gold in Marisol.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Castaway Parliament's division has been held with the seventy-fourth castaway voting freely, and the Guild cutter has sailed or stayed by its captain's own choice. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "soup",
+        "status": "hidden",
+        "objectives": {
+          "soup": true,
+          "castaway": true,
+          "division": true,
+          "3v2RY0AY": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
+      }
+    }
+  }
+}

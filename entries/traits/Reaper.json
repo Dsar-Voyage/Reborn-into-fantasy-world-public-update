@@ -1,0 +1,62 @@
+{
+  "Reaper": {
+    "id": "Reaper",
+    "components": {
+      "Trait": {
+        "name": "Reaper",
+        "description": "🌾 A scythe-fighter in a dark hooded cloak who is constantly mistaken for Death and has stopped arguing. You gain +10 scythe_fighting, +5 farming, +5 intimidation, +2 strength and +20 stamina, learn Wheat Field Sweep and Hooking Pull, and start with a Harvest Scythe and a Traveler's Cloak. Your wide arcs clear crowds of small monsters and are useless in a narrow corridor, and priests distrust you on sight.",
+        "traitNarrativeEffects": "Between quests a reaper mows wheat, paid in bread, cider and gossip. Everyone else reacts to the silhouette. Children scream, the Holy Church of the Goddess sends a cleric with pointed questions, and once a season someone dying on a battlefield looks up and says \"not yet\", and the reaper explains they are here for the goblins. The intimidation is the costume at work. The sweeps devastate swarms of goblins, slimes and wolves in open ground and are nearly useless indoors or with an ally too close; a reaper who forgets to warn the party has a party that ducks fast. Armoured foes and anyone inside the arc are the honest counters. The trait grows toward deciding what the silhouette means, and the Church's opinion may change with it. Portrait: a long-handled harvest scythe with a re-forged edge carried over the shoulder, a dark hooded travelling cloak, sturdy farm boots, straw caught on the hem.",
+        "skills": [
+          {
+            "skill": "scythe_fighting",
+            "modifier": 10
+          },
+          {
+            "skill": "farming",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Wheat Field Sweep",
+          "Hooking Pull"
+        ],
+        "startingItems": [
+          {
+            "item": "Harvest Scythe",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 436
+      }
+    }
+  }
+}

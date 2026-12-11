@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Glass Wyrm Walking South": {
+    "id": "__generated_quest_progress__/The Glass Wyrm Walking South",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Glass Wyrm Walking South",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The glass wyrm is no longer walking south from the Glassneedle Spires, killed, settled on a spire or stopped, and the poster whose terms were met has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Glass Wyrm Walking South"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 498
+      }
+    }
+  }
+}

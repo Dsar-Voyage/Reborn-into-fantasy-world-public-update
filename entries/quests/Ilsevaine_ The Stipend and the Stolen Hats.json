@@ -1,0 +1,33 @@
+{
+  "Ilsevaine: The Stipend and the Stolen Hats": {
+    "id": "Ilsevaine: The Stipend and the Stolen Hats",
+    "components": {
+      "Quest": {
+        "name": "Ilsevaine: The Stipend and the Stolen Hats",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ilsevaine Orroluen, the Crown's court summoner, between yawns on the dais steps",
+        "mainObjective": "Get Ilse's unpaid stipend out of the castle treasury and the wind's stolen hats back to their owners",
+        "questLocation": "Aurelis",
+        "questStatement": "Small favour: the Crown has not paid its court summoner this quarter, the treasury clerk wants a form she is too tired to fill in, and the wind that follows her has stolen four courtiers' hats this week, which the courtiers have put in writing. Ilse would like both problems gone and then a nap, in that order,.",
+        "questDesignBrief": "The first bond quest: the player learns who she is, the only mage in Aurelis who can hold a forty-crystal circle steady and the most tired woman in the castle. The clerk can be charmed, out-argued or handed a form filled inside the box; the hats are on a cathedral gutter, a ballroom chandelier and one guard's head. Keep it light: no villain, no fight.\nComplication: the clerk will pay only on a form countersigned by the royal witness, Corentin Valdemaire, who has never once thanked her, and she would rather not ask him.\nPays: trust, mostly. She stays awake long enough to thank the player properly, gives them a mint from the witness chair (a story token, not an inventory item) and presses 5 Gold of the stipend on them.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Ilse's stipend has been paid out of the castle treasury, the stolen hats are back with their owners, and Ilse has thanked the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "clerk",
+        "status": "hidden",
+        "objectives": {
+          "clerk": true,
+          "hats": true,
+          "thanks": true,
+          "56E2IccD": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 433
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "One of Three Doors": {
+    "id": "One of Three Doors",
+    "components": {
+      "Ability": {
+        "name": "One of Three Doors",
+        "description": "When nothing else tells you which way to go, pick the right door of three, the right cup of five or the safe path of two, and be right. Grants the bonus to gambling for one pure guess. Once a scene; costs nothing but nerve. It only works when there is genuinely no information to use; if a trap can be found, a clue read or a lock picked, those skills decide instead, and luck is fickle enough that a second guess in the same scene is ordinary.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gambling",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1269
+      }
+    }
+  }
+}

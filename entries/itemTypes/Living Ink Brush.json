@@ -1,0 +1,30 @@
+{
+  "Living Ink Brush": {
+    "id": "Living Ink Brush",
+    "components": {
+      "ItemDefinition": {
+        "name": "Living Ink Brush",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A calligraphy brush whose strokes hang in the air and briefly come alive: a painted bird flaps, a painted wall stands for a breath, a painted rune glows. It is a spell focus for illusions and runes. The ink runs out at bad moments and must be ground fresh from an ink stick, which takes a minute nobody in a fight has. About 50 Gold. [ Imperial Confederacy calligrapher | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "value": 3
+          },
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 326
+      }
+    }
+  }
+}

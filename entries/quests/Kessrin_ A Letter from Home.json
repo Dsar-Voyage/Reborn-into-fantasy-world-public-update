@@ -1,0 +1,33 @@
+{
+  "Kessrin: A Letter from Home": {
+    "id": "Kessrin: A Letter from Home",
+    "components": {
+      "Quest": {
+        "name": "Kessrin: A Letter from Home",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Kessrin, holding a letter on heavy merchant paper she has not opened",
+        "mainObjective": "Open and answer Kessrin's family letter with her, and go home with her if she decides to",
+        "questLocation": "Demon Lord's Castle",
+        "questStatement": "A letter sealed with a Basalt Coast merchant house's crest has sat unopened on Kessrin's desk for a week. She has filed it under 'Pending' and then under 'Prefer not to say'. She asks the player, briskly, to open it and read it aloud, because she would like to hear it in someone else's voice first.",
+        "questDesignBrief": "The thing she does not talk about: she is the third daughter of a Basalt Coast merchant house that wanted her married to a tea fortune, and she joined the Army because it was the only institution on the continent that took inventory seriously. The player helps her decide whether to answer, how, and whether to go, perhaps to the coast and a dinner where she is a daughter and not an officer. She chooses; the house does not. Do not use this quest for the crated western kit.\nComplication: the house expects her in a dress, and she has cut herself a dress uniform for the occasion instead.\nPays: trust; she lets the player see her laugh properly, once, and tailors a cuff or collar of theirs (a story moment), and 4 Gold for the road.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Kessrin has opened and answered her family's letter and done what she chose about going home, with the party's help. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "KrnwLCnA",
+        "status": "hidden",
+        "objectives": {
+          "after": true,
+          "KrnwLCnA": true,
+          "Xc3nEYl0": true,
+          "TO-bMV0a": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 455
+      }
+    }
+  }
+}

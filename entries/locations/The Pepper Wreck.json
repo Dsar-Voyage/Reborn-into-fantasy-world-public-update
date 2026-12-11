@@ -1,0 +1,54 @@
+{
+  "The Pepper Wreck": {
+    "id": "The Pepper Wreck",
+    "components": {
+      "Location": {
+        "name": "The Pepper Wreck",
+        "basicInfo": "The Pepper Wreck is a pepper ship lying in eight fathoms of clear water in the south of the Confederacy's coastal waters, about 135 km south of Portamarra and Old Vessaro: a day and a half's sail from either. The Lashed Fleet is half a day east and Drumrock Naval Station half a day north-east, and the fleet's cook-boats come out most mornings to fish over it. The ship was a three-masted League trader of the old Twelfth House, outbound with a full hold of black pepper forty years ago, and went down in a summer squall in sight of the coast with everyone saved and nothing else.\n\nIts cargo still seasons the sea. Split sacks in the hold leak pepper into the water so steadily that the surface over the wreck carries a brown sheen, divers come up with streaming eyes, and fish caught above it come up seasoned: Wreck Sardines sell at the Lashed Fleet for twice the price of ordinary ones. A red buoy marks the sunken masthead, and a raft of barrels and planks moored beside it serves the divers who work the wreck for pepper, coin, fittings and brass.\n\nThree parties claim it and none controls it. The Pepper Coast League claims the cargo, and a League agent on the raft takes a third of every sack raised. The legion claims the hull, and a patrol galley calls every Fifthday to fine each diver 5 Gold for trespass on Imperial timber. The kraken claim the divers. A kraken pair nested in the stern cabins two years ago, and their spawn, D rank, now hunt the hold, while the parent, a C-rank kraken with a reach of ten metres, guards the stern and rises to the surface when it is angry, which is often. Giant crabs (E) work the deck, and a sea serpent passes in late summer.\n\nA sodden sack of pepper, dried, fetches 20 Gold at the raft, a brass fitting 5, and a spawn's ink sac 15 to cooks who want spicy ink. Divers hold their breath, buy breathing charms from merfolk traders at 10 Gold for an hour's use, or hire a Water Affinity mage for a share. You meet free divers from the coast cities with wax in their ears, merfolk traders, a League agent with a waterproof ledger, legion marines with fine books, cooks from the fleet, and Guild parties hired to thin the spawn at 30 Gold a head. The running gag is the seasoning: everything that comes up from the wreck is peppered, the divers' tea, their hair, their sandwiches, and a diver who has worked it ten years cannot taste anything that is not.",
+        "hiddenInfo": "Happening now: a storm last week shifted the hull, and the stern cabins have rolled over enough to show the captain's strongbox wedged under the kraken's nest. Three crews are racing for it: a Merchant's Guild factor's divers, a boat from the Lashed Fleet council, and a pepper house's hired men who have orders to sink it deeper rather than let it be raised. The parent kraken has just laid a new clutch and is as angry as anyone has ever seen it.\n\nStructural: the strongbox holds the charter of the Twelfth House, which died out when its ship went down. The charter is still valid under League law, and whoever raises it becomes a pepper house with a vote in Portamarra. The vote matters now: the eleven houses are split six to five over the pepper hoard, and a twelfth vote ends the hoard or makes it permanent. The Merchant's Guild wants a seat inside the League it has been fighting; the Lashed Fleet wants to be a League house and so beyond the legion's reach; the hoarding houses want the charter gone. The Twelfth House's last heir is alive, an old diver on the raft who lost his name with the ship and has worked the wreck forty years without saying who he is. The squall that sank the ship was unnatural: a rival house paid a weather-witch, whose receipt is in the strongbox too.\n\nIn play: raise the strongbox past the kraken and choose who gets the charter; find out which old diver on the raft is the heir; or talk the kraken into moving its clutch, which merfolk say can be done with enough fish and a very good apology.",
+        "x": -4,
+        "y": -14,
+        "radius": 5,
+        "region": "Confederacy Coastal Waters",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 35
+        },
+        "visualTags": [
+          "red buoy over clear green water",
+          "sunken ship hold full of drifting pepper",
+          "kraken coiled in stern cabins",
+          "divers' raft of barrels and planks"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/116f6d64-4a62-4fab-bd39-08949c25f4e4.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Masthead Buoy": true,
+          "Spice Hold": true,
+          "Kraken Nursery": true,
+          "Divers' Raft": true
+        }
+      },
+      "Order": {
+        "order": 77
+      }
+    }
+  }
+}

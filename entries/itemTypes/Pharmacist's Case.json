@@ -1,0 +1,30 @@
+{
+  "Pharmacist's Case": {
+    "id": "Pharmacist's Case",
+    "components": {
+      "ItemDefinition": {
+        "name": "Pharmacist's Case",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A hinged wooden case of powders, tinctures, bandages, a scalpel and a Visitor's handwritten notes on hygiene, for what potions cannot fix: fevers, infections and the long illnesses. Its stock runs down with use and must be restocked. About 60 Gold. [ Apothecary's workshop | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "herbalism",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  }
+}

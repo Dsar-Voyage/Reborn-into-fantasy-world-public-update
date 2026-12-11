@@ -1,0 +1,60 @@
+{
+  "Imperial Collegium of War": {
+    "id": "Imperial Collegium of War",
+    "components": {
+      "Location": {
+        "name": "Imperial Collegium of War",
+        "basicInfo": "The Imperial Collegium of War is the Confederacy's academy for legion officers and battle-mages, a square fortress-campus of pale limestone in the south of the Imperial Heartland, with a bastion at each corner, a bronze gate under a water clock and a parade lawn mown to a regulation height. Some six hundred cadets study here for three years under about eighty instructors, every one a veteran. The Collegium coach runs to Valcastra, a day and a half north, departing to the minute at 4 Gold; Craterfield Commons, where cadets are sent to fill in duelling craters as punishment, is under two days' walk north-north-east; Villa Marcelline is under a day east-north-east by road, Corvenna two days north by carriage, and the toll bridges of Gatehold Pass begin about a day and a half east.\n\nA Commandant who has never been late rules it, grading to the minute: cadets earn points for punctuality, posture, filing and results, lose them for everything else, and the points table is posted daily at the gate. Lectures run on the half hour, meals on the hour, lights out at the bell. Legion officers' sons and daughters study beside farmers' children who passed the entrance exam, beastkin and demons among them, because the Collegium admits on merit and boasts of it. Outsiders may audit a public lecture for 2 Gold, eat at the visitors' table for 1, and hire a licensed post on the battle-mage range at 3 Gold an hour.\n\nThe Collegium runs an exchange with the Royal Academy of Magic in Verdania: a dozen Verdanian students live in the Exchange Wing each year, and a dozen Imperial cadets study in Aurelis. The Verdanians get spotless courtesy, the best rooms, invitations to every function and constant watching, and the Royal Academy is generally assumed to return the favour. Both governments use the exchange as leverage, and an incident on either side reaches the other capital within a week.\n\nThere are no monsters inside the walls and the danger is people: instructors of B and A rank, cadets of C and D who outrank most adventurers, and battle-mages who cast before breakfast. Travellers meet cadets in grey tunics with red sashes, instructors with pointers, clerks with water-clock timetables, Verdanian students in blue, Imperial visitors inspecting, and the odd adventurer hired to play the enemy in field exercises at 20 Gold a day. Play here is enrolling or teaching, field exercises, espionage in both directions, protecting the exchange and losing gracefully to the instructors in the sandpit. The running gag is the gate clerk, who records every arrival to the minute, including the Emperor's, and has once fined him.",
+        "hiddenInfo": "Happening now: a Verdanian exchange student missed dawn roll-call and has not been seen since. If she is not found by dusk roll-call the Commandant must notify the Verdanian envoy, and Valcastra will close the exchange; three factions inside the Collegium would like that to happen. She is under the Siege Sandpit, in the Collegium's real countermine tunnels from the old border wars, which run beneath the whole campus. Two nights ago she found a listening tube behind her room's panelling, followed it, and has spent a day and a night mapping a network running from every room in the Exchange Wing to a single office.\n\nStructurally, the office is the Commandant's. The Commandant is a Visitor, summoned thirty years ago with a Unique Skill that tells her where every person under her command is at every minute, which is why she has never been late and why the Collegium runs to the minute: she cannot switch it off. The skill does not reach underground, which is why the missing student is the first cadet she has ever lost, and why she is frightened. The listening tubes predate her, installed by her predecessor; she has never used or removed them, because she cannot prove the Royal Academy has none of its own.\n\nIn play: find the missing student before dusk roll-call without her map reaching the wrong desk; decide what to do with proof that the Exchange Wing is wired, for the Commandant, for Verdania or for both; play the enemy in the next sandpit exercise and discover where the countermine tunnels really go.",
+        "x": 7,
+        "y": -40,
+        "radius": 5,
+        "region": "Imperial Heartland",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Imperial Confederacy"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 50
+        },
+        "visualTags": [
+          "square limestone fortress-campus with corner bastions",
+          "cadets drilling under a bronze water clock",
+          "battle-mages casting on a scorched range",
+          "model walls in a vast sandpit",
+          "office full of ticking clocks"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/81c18456-4719-41de-8217-37e344d07524.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Parade Gate": true,
+          "Lecture Amphitheatre": true,
+          "Battle-Mage Range": true,
+          "Cadet Barracks": true,
+          "Siege Sandpit": true,
+          "Exchange Wing": true,
+          "Commandant's Clock Office": true
+        }
+      },
+      "Order": {
+        "order": 66
+      }
+    }
+  }
+}

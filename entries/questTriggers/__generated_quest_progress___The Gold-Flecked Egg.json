@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Gold-Flecked Egg": {
+    "id": "__generated_quest_progress__/The Gold-Flecked Egg",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Gold-Flecked Egg",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The gold-flecked serpent egg has been taken out of the Stiltwreck auction and returned to the clutch in the Brood Mother's Trench, and the salvage family that asked has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Gold-Flecked Egg"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 324
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Umbral Blade Coating": {
+    "id": "Umbral Blade Coating",
+    "components": {
+      "Ability": {
+        "name": "Umbral Blade Coating",
+        "description": "Run your hand along a blade, arrowhead or staff and coat it in shadow: its strikes deal dark damage for a scene and leave no glint, no gleam, nothing to see coming in the dark. Assassins of Aurelis use it on rooftops; adventurers use it on ghosts that ignore steel. Costs mana to lay. The coating peels off in strong light, holy damage burns it away, and a weapon coated this way frightens horses, priests and anyone who notices that your sword has stopped reflecting things.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 577
+      }
+    }
+  }
+}

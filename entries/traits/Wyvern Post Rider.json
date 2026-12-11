@@ -1,0 +1,43 @@
+{
+  "Wyvern Post Rider": {
+    "id": "Wyvern Post Rider",
+    "components": {
+      "Trait": {
+        "name": "Wyvern Post Rider",
+        "description": "🐉 You fly mail for the Wyvern Post on a wyvern that belongs to the Post and has opinions about you. You gain +10 riding and +5 navigation, learn Rented Horse Diplomacy, and start with a Wyvern Post Saddlebag. A letter that takes a week by road takes a day by air. You know every roof where a wyvern can land without a panic, and the wyvern is the Post's, not yours, so it goes home without you if you quit.",
+        "traitNarrativeEffects": "The Wyvern Post is the fastest service in the land and its riders are minor celebrities. The real job is managing the wyvern, proud, sulky and intelligent. Give the partnership texture: it refuses storms, demands a particular landing roof, sulks after a bad landing, and saves the rider at the worst moment because it has grudgingly decided the rider is theirs. Weather is the honest danger: wind, lightning and fog ground the Post, and a rider forced down in the wilds is far from help. The riding carries over to any mount. Stealing the Post's wyvern or saddlebag is a serious crime with a pursuit; the Adventurer's Guild contracts the Post for urgent reports; the Imperial Confederacy keeps rival pegasus couriers. In a fight the rider is a light fighter with an angry wyvern that might help. It grows toward the long night flights only the best riders are trusted with. Portrait: reinforced saddlebags with a winged-letter crest over one shoulder, a fleece-lined flying jacket, goggles and gloves, wind-tangled hair.",
+        "skills": [
+          {
+            "skill": "riding",
+            "modifier": 10
+          },
+          {
+            "skill": "navigation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Rented Horse Diplomacy"
+        ],
+        "startingItems": [
+          {
+            "item": "Wyvern Post Saddlebag",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Slime Core Knowledge": {
+    "id": "Slime Core Knowledge",
+    "components": {
+      "Ability": {
+        "name": "Slime Core Knowledge",
+        "description": "Know where a slime's core floats inside its jelly and the exact angle to hit it, so a single jab pops it like a soap bubble instead of ten flailing swings. The same goes for every jelly monster's cousin: oozes, puddings and the King Slime's guards. Your next attack against a slime gains a clean shot at its weak point. The Adventurer's Guild teaches this badly with a diagram that is upside down. Metal slimes hide their cores behind armour, and a slime that has eaten a sword wears the sword as a shield.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 812
+      }
+    }
+  }
+}

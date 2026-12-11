@@ -1,0 +1,56 @@
+{
+  "The Nine Locks": {
+    "id": "The Nine Locks",
+    "components": {
+      "Location": {
+        "name": "The Nine Locks",
+        "basicInfo": "The Nine Locks are a flight of canal locks stepping down the south-west of the Imperial Heartland toward the coast, where the great canal from Valcastra drops some forty metres in five kilometres on its way to the city-states of the south. By day the flight is one of the busiest waterways in the Confederacy, a queue of grain barges, wine barges and passenger boats working down and up through nine pairs of oak gates; by night it is crocodile country, and the lock-keepers lock themselves in. The top lock lies a day by barge south-west of Valcastra, a day's walk south of the Punctual Ox, a day and a half's walk east-north-east of the Tower of One More Floor, whose shadow reaches the towpath at sunrise, and two days' walk north of the Dusk Bell Vineyard on the southern coast road; Corvenna is two days north by barge.\n\nNobody governs the flight but the Canal Board in Valcastra, through a family of hereditary lock-keepers who live in the hut on the top bridge and work the gates on a printed timetable posted at every lock. Tolls are 2 Gold a barge per lock, half a Gold for a passenger boat, and nothing for anyone on foot. The crocodiles have learned the timetable. They gather at each lock at the hours printed for it, wait while the gates open, and take whatever falls from barges in the turbulence: grain, cabbages, the occasional boatman. The keepers call this 'traffic'.\n\nAlong the towpath the reeds grow head-high, full of humming giant insects and crocodile nests, and a grain barge that sank last spring lies at an angle in lock six with its hold open and its rudder in the air. The stretch is a favourite for E-rank bounty work: crocodile culls at 15 Gold a tail on the Valcastra board, insect clearing at 5 Gold a basket of stingers, nest removal for the Canal Board and barge escort at 10 Gold a run. Crocodiles here run E to D, giant insects E, and a reed serpent or two at D.\n\nTravellers meet bargemen and their families, lock hands in leather waders, Guild parties camped on the towpath, Canal Board inspectors with tide-marked boots, wine factors from the villas, fishermen who know exactly how far to stand from the water, and crocodile watchers with spyglasses. Play here is culls and escort, barge salvage, nest clearing, keeping the flight open and the slow conflict between the timetable and the wildlife. The running gag is punctuality: in the Confederacy everything runs on time, and the crocodiles of the Nine Locks are the most punctual creatures in the Heartland, a fact the Canal Board cites in its annual report as a success.",
+        "hiddenInfo": "Happening now: a crocodile far past anything else on the canal has moved into the bottom basin, a scarred matriarch longer than a barge whom the Guild has provisionally graded at C, and the barges have stopped. Valcastra has posted a bounty of 300 Gold for her, a C-rank purse, and parties are arriving from the capital to try. Three barges wait above lock eight with wine that will turn in another week, and the lock-keeper family refuses to open the bottom gates for anyone carrying a harpoon.\n\nStructurally, the timetable is a feeding schedule. For four generations the lock-keepers have fed the canal's crocodiles at the hours printed for each lock, dropping fish from the bridge, so that the crocodiles wait for the fish and leave the barges alone; the 'traffic' is their cover story. This spring the Canal Board printed a new timetable without asking them. Fed at the wrong hours, the crocodiles began taking from the barges, the grain barge in lock six went down, and the matriarch, who rules every crocodile of the lower canal, has come up from the coast to sit in the bottom basin until the feeding is put right. If she is killed, every crocodile on the canal will come up the flight, at once, unfed.\n\nIn play: hunt the matriarch for the 300 Gold bounty and learn too late why the keepers did not want it done; carry the keepers' petition to the Canal Board in Valcastra and get the old timetable restored in a city that never admits a timetable was wrong; salvage the drowned barge's cargo while the matriarch is distracted by a correctly timed fish.",
+        "x": -5,
+        "y": -25,
+        "radius": 5,
+        "region": "Imperial Heartland",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 28
+        },
+        "visualTags": [
+          "flight of stone canal locks down a plain",
+          "crocodiles basking on lock walls",
+          "humped stone bridge with a keeper's hut",
+          "sunken barge at an angle in a lock",
+          "painted timetable post on a towpath"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/abb2726d-3c88-4373-a8c0-23074677af53.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Lock-Keeper's Bridge": true,
+          "Crocodile Basin": true,
+          "Reed Banks": true,
+          "The Drowned Barge": true,
+          "Timetable Post": true
+        }
+      },
+      "Order": {
+        "order": 67
+      }
+    }
+  }
+}

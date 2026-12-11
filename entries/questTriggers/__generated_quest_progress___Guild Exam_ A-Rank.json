@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Guild Exam: A-Rank": {
+    "id": "__generated_quest_progress__/Guild Exam: A-Rank",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guild Exam: A-Rank",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The character held the Open Desk in Aurelis's Central Market from dawn bell to dusk bell, met the Knight Order's, the Academy's and the Guild's sealed challenges, and Guildmaster Ormund Ashgrey has certified them A rank in public. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guild Exam: A-Rank"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 486
+      }
+    }
+  }
+}

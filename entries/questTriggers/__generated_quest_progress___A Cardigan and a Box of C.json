@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Cardigan and a Box of C": {
+    "id": "__generated_quest_progress__/A Cardigan and a Box of C",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Cardigan and a Box of C",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The box of C has been sorted and shelved and the lost volunteer has been brought back to the Lost Property Counter. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Cardigan and a Box of C"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 339
+      }
+    }
+  }
+}

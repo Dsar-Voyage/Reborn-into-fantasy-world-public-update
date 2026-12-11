@@ -1,0 +1,49 @@
+{
+  "q08_graveyard_heron_ship": {
+    "id": "q08_graveyard_heron_ship",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_graveyard_heron_ship",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Graveyard of Hulls"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ghost Light Deck"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Heron Ship at the Bottom",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party diving or spending time at the Graveyard of Hulls, on the Ghost Light Deck or among the salvage boats, or has the ghost captain spoken to them?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Heron Ship at the Bottom"
+          },
+          {
+            "type": "story",
+            "instruction": "GRAVEYARD OFFER (once): on the Ghost Light Deck, under a pale blue light, the ghost captain in her coat and tricorn asks the party politely whether they have seen her ship, and a young half-demon salvager behind her, hollow-eyed, holds up a heron's broken beak. The salvager asks for help digging down to the ship before a tokenless Syndicate crew gets there, for half its salvage, and mentions the strongbox. The player may refuse; the captain will say 'Not today, then' and thank them."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 319
+      }
+    }
+  }
+}

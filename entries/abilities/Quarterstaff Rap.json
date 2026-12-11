@@ -1,0 +1,24 @@
+{
+  "Quarterstaff Rap": {
+    "id": "Quarterstaff Rap",
+    "components": {
+      "Ability": {
+        "name": "Quarterstaff Rap",
+        "description": "Snap the end of your staff across a wrist, a knuckle or the top of a skull, the classic schoolmaster's rap: light bludgeoning damage, and on a good roll the foe drops whatever they were holding with an undignified yelp. Costs almost no stamina and needs no room to wind up. It will not stagger anything bigger than a man, armoured gauntlets turn it into a polite knock, and a slime simply wobbles and keeps its weapon, which is to say its entire body.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
+      }
+    }
+  }
+}

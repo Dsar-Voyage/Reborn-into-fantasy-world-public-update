@@ -1,0 +1,45 @@
+{
+  "bond_offer_sskel_2": {
+    "id": "bond_offer_sskel_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_sskel_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sskel Broadshield",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sskel: Names for the Fifth Floor",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Sskel: Dry Wood for the Safe Room"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sskel: Names for the Fifth Floor"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Sskel Broadshield trusts the party enough to ask them to go down to the fifth floor with him, once. Next time Sskel shares a scene with them, Sskel raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 525
+      }
+    }
+  }
+}

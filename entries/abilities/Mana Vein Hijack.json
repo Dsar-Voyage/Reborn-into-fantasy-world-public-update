@@ -1,0 +1,24 @@
+{
+  "Mana Vein Hijack": {
+    "id": "Mana Vein Hijack",
+    "components": {
+      "Ability": {
+        "name": "Mana Vein Hijack",
+        "description": "Put your palm on a ward, a golem's chest or the chalk of a ritual circle and take hold of the mana flowing through it: switch it off, slow it, or turn it round so a trap fires on its owner. Dungeon designers in the Abyss now carve warning signs about you. Needs contact and a turn of grip. Failure backlashes the whole flow into you as void damage, and a great ward can kill. The Arcanum Foundry has filed formal complaints. Divine wards and the Goddess's own seals will not move at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 485
+      }
+    }
+  }
+}

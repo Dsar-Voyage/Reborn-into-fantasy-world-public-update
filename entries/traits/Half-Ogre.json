@@ -1,0 +1,65 @@
+{
+  "Half-Ogre": {
+    "id": "Half-Ogre",
+    "components": {
+      "Trait": {
+        "name": "Half-Ogre",
+        "description": "🍖 Half a head taller than any doorway, twice as wide as anyone at the table and blessed with an ogre's stomach and a human's sense of manners. Half-ogres are the children of the hill giants' rare peace treaties, and villages still lock the livestock when they visit. You gain +2 strength, +2 vitality, +30 health, +20 stamina, +10 athletics and +5 to heavy_weapons and cooking, you resist bludgeoning and ice, and you learn Cart Heave. You are vulnerable to mind, and you get very sleepy after a big meal.",
+        "traitNarrativeEffects": "Half-ogres are assumed to be slow, and are not; they are patient, which looks the same to impatient people. They eat what others cannot, spoiled rations, a monster's tougher cuts, a whole pie, and they cook well because they care deeply about food. Cold bothers them little and a club blow less. Children climb them; merchants charge them double for a bed and then find the bed broken. Their honest counters are charm, illusions and being lured to sleep by a feast. Scenes should give them gentleness and strength together: the giant who lifts the cart off the trapped farmer, then apologises for the mud. Portrait: a very tall, massively broad humanoid about eight feet high with a heavy jaw, small blunt tusks or large square teeth, a broad nose, small ears, thick limbs and big hands, skin in ruddy tan, grey-brown or pale olive, sparse coarse hair; human proportions on a giant frame, no horns, tail or wings.",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 10
+          },
+          {
+            "skill": "heavy_weapons",
+            "modifier": 5
+          },
+          {
+            "skill": "cooking",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Cart Heave"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "mind"
+        ],
+        "resistances": [
+          "bludgeoning",
+          "ice"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1398
+      }
+    }
+  }
+}

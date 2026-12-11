@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Watch That Ticks Backwards": {
+    "id": "__generated_quest_progress__/The Watch That Ticks Backwards",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Watch That Ticks Backwards",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The backwards watch's small print has been read and its promise kept, or the watch has been properly returned on appeal or to its first owner. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Watch That Ticks Backwards"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 337
+      }
+    }
+  }
+}

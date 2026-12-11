@@ -1,0 +1,33 @@
+{
+  "Eggs, Accounts, Miscellaneous": {
+    "id": "Eggs, Accounts, Miscellaneous",
+    "components": {
+      "Quest": {
+        "name": "Eggs, Accounts, Miscellaneous",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild post clerk at the Sulphur Mouth, unofficially",
+        "mainObjective": "Find the century-old records of the last hatching and get the 600 Gold clutch contract withdrawn in time",
+        "questLocation": "The Sulphur Warrens",
+        "questStatement": "D-rank request, unofficial: the Guild has posted the Innkeepers' Association's 600 Gold contract to destroy the Salamander Mother's clutch, a strong Aurelis party has taken it and goes down in three days, and the post clerk has a bad feeling. Somewhere in the post's own cellar is a crate marked 'eggs, accounts, misc.' that nobody has opened in ninety years.",
+        "questDesignBrief": "Archive work against a clock, with a dungeon at the end of the paper. The crate holds the Association's records of the last hatching, a century ago, in porters' shorthand: the vents turned for a season and then settled hotter, the year Yuhana's great baths were dug. Finding it takes a search, reading it takes scholarship or a very old porter, and convincing the Association takes charisma and the proof carried to Yuhana, two days away. The Aurelis party may need talking out of the contract at the Sulphur Mouth or overtaking in the Lava-Light Halls; fighting them means fighting a strong party for a fee they were promised.\nComplication: the Association's scholars are sure of themselves, and its chairman does not like being taught history by adventurers.\nPays: the clerk pays 25 Gold from post funds; the Association pays 90 Gold for the records once it has read them.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The century-old hatching records have been found and carried to the Yuhana Innkeepers' Association, the Association has withdrawn the contract to destroy the clutch, the Aurelis party has stood down, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "m0DHGong",
+        "status": "hidden",
+        "objectives": {
+          "association": true,
+          "contract": true,
+          "m0DHGong": true,
+          "p2WZJP8r": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 140
+      }
+    }
+  }
+}

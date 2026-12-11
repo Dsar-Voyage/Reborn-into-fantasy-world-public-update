@@ -1,0 +1,49 @@
+{
+  "q05_gullcliff_bell": {
+    "id": "q05_gullcliff_bell",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_gullcliff_bell",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gullcliff"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Kraken Bench"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Bell on the Anchor Rope",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending the evening at the Kraken Bench or The Bitten Net, asking about the empty nets, the old bell or the shape in the swell?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Bell on the Anchor Rope"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the Kraken Bench a net-mender in oiled wool nudges the rope-holder, who tells the party what nobody will tell a stranger: the bell on the anchor rope, the oldest fisherman out of his chair, nets empty along the whole cliff and something huge in the swell at dusk. The village will pool 45 Gold to get the boats fishing. The oldest fisherman says nothing at all. The player may refuse; the bench goes back to its stories."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 196
+      }
+    }
+  }
+}

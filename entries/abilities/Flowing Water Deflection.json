@@ -1,0 +1,24 @@
+{
+  "Flowing Water Deflection": {
+    "id": "Flowing Water Deflection",
+    "components": {
+      "Ability": {
+        "name": "Flowing Water Deflection",
+        "description": "Meet a punch or a blade with an open palm, turn it aside and let the attacker's own weight carry them stumbling past you, off balance for a turn. Monks of the Lakeshore Convent call it listening with the hands. Costs a little stamina. It works on people and human-sized monsters only: a troll's entire arm, an ogre's club or a charging boar is not a thing you redirect, it is a thing that happens to you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
+  }
+}

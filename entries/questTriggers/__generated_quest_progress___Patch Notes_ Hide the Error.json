@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Patch Notes: Hide the Error": {
+    "id": "__generated_quest_progress__/Patch Notes: Hide the Error",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Patch Notes: Hide the Error",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has brought the Error Who Learned to Talk to the Glass Flats of Obsidian Fields and it has survived the Goddess's patch by hiding in the reflections, or the party has chosen its fate there on purpose. A plan or a journey abandoned on the road does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Patch Notes: Hide the Error"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 379
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Lift and Drop": {
+    "id": "Lift and Drop",
+    "components": {
+      "Ability": {
+        "name": "Lift and Drop",
+        "description": "Wrench a foe up into the air by their centre of weight, hold them there a heartbeat while they flail, then let go. They take bludgeoning and gravity damage when they land and lose their footing. Costs a solid bite of mana and works only on something you could imagine carrying on a cart. In a low dungeon room they hit the ceiling first, which is less impressive, and anything that can fly or is anchored to the floor simply does not come down hard.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 612
+      }
+    }
+  }
+}

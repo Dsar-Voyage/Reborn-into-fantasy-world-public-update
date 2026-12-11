@@ -1,0 +1,24 @@
+{
+  "Guild Proof Parts": {
+    "id": "Guild Proof Parts",
+    "components": {
+      "Ability": {
+        "name": "Guild Proof Parts",
+        "description": "Know exactly which part of a monster the Adventurer's Guild pays for and where to cut it: the left goblin ear, the whole horned rabbit horn, the slime core in one piece. Badly harvested parts sell for half, so this doubles your F-rank income overnight. Costs a few minutes and a sharp knife per kill. It tells you where to cut, not how to stomach it. Merchants' Guild buyers prize different parts than the Guild does, and a monster that dissolved into mana leaves nothing at all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 814
+      }
+    }
+  }
+}

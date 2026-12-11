@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Not Guilty Under the Red Moon": {
+    "id": "__generated_quest_progress__/Not Guilty Under the Red Moon",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Not Guilty Under the Red Moon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At the succession ball the accusation against the player has failed, been withdrawn or never been made because the player proved who planted the glove, and the player is still received at Crimsonroot Manor. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Not Guilty Under the Red Moon"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 409
+      }
+    }
+  }
+}

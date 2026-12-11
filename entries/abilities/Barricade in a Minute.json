@@ -1,0 +1,24 @@
+{
+  "Barricade in a Minute": {
+    "id": "Barricade in a Minute",
+    "components": {
+      "Ability": {
+        "name": "Barricade in a Minute",
+        "description": "Knock together a barricade from crates, doors, benches and tables in a single minute: brace it diagonally, wedge it into the frame and pile the heavy things at the bottom. It stops a goblin charge, slows bandits and gives the party a few turns to prepare. One minute and whatever furniture is nearby, which the innkeeper will put on your bill afterwards. It stops goblins and kobolds, not trolls, fire or anyone with an axe and time, and it blocks your own exit just as well as theirs.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "woodworking",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 997
+      }
+    }
+  }
+}

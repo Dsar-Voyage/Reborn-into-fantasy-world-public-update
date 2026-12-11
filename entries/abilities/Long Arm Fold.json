@@ -1,0 +1,24 @@
+{
+  "Long Arm Fold": {
+    "id": "Long Arm Fold",
+    "components": {
+      "Ability": {
+        "name": "Long Arm Fold",
+        "description": "Fold the distance between your hand and an object up to thirty paces away and simply take it: a key from a guard's belt, a potion off a high shelf, a dropped sword across a hall. Thieves' Guild examiners consider it cheating. Costs mana per grab and deals no space damage. You can lift only what you could normally carry, the object must be loose, not held or nailed down, and a warded room or an anti-magic box stops the fold at its edge.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 587
+      }
+    }
+  }
+}

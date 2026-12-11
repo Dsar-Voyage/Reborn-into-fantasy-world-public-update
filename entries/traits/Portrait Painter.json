@@ -1,0 +1,43 @@
+{
+  "Portrait Painter": {
+    "id": "Portrait Painter",
+    "components": {
+      "Trait": {
+        "name": "Portrait Painter",
+        "description": "🎨 You paint portraits of nobles, merchants, newlyweds and adventurers who want to look braver than they are. You gain +10 perception and +5 charm, learn Sunny First Impression, and start with a Painter's Easel Kit whose easel folds into a walking staff. You read faces, flatter them for money, and sitters tell you everything while they hold still. The cost is the commission: patrons who want the truth hidden, rivals who want it painted, and a single honest portrait can end a career.",
+        "traitNarrativeEffects": "An artist's licence: nobles who never speak to commoners sit for hours and talk. A small portrait costs 20 Gold, a noble's full-length 200 or more, an adventurer's heroic pose for the Guild hall 30. The subject notices a smile's tension, a new scar under powder, a family resemblance that should not be there, and the same eye catches ambushes, hence their first trick of spotting a monster in the bushes. Scenes play at a noble house whose family portrait hides a scandal, or in a gallery where a painting is a clue. Portraits are teen rated: sitters in their best clothes, blushing at a flattering likeness, never beyond garments and posture. The Verdanian Crown commissions royal portraits; the Thieves' Guild commissions forgeries. In a fight they have a folding easel staff and sharp eyes; a ruined canvas, a patron's displeasure and a portrait that tells too much are the honest counters. Growth: famous sitters. Portrait: a loose paint-stained smock over plain clothes, a beret or kerchief, a brush tucked behind the ear and a folding easel strapped to the back like a staff.",
+        "skills": [
+          {
+            "skill": "perception",
+            "modifier": 10
+          },
+          {
+            "skill": "charm",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Sunny First Impression"
+        ],
+        "startingItems": [
+          {
+            "item": "Painter's Easel Kit",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 503
+      }
+    }
+  }
+}

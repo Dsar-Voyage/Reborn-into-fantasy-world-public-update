@@ -1,0 +1,24 @@
+{
+  "Throw the Moon Back": {
+    "id": "Throw the Moon Back",
+    "components": {
+      "Ability": {
+        "name": "Throw the Moon Back",
+        "description": "Capstone: catch any projectile, spell bolt, thrown boulder or dragon tooth sent at you and return it harder, dealing its own damage type back to whoever sent it. Once a season. It must be a thing that travels; breath weapons, curses and touches cannot be caught. The world reacts: archers refuse to shoot at you, wizards cast at your friends instead, and the tale is told in every Guild hall as the time someone threw the moon back. Miss the catch and you take it all.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "throwing",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 247
+      }
+    }
+  }
+}

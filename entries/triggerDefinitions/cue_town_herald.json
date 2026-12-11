@@ -1,0 +1,30 @@
+{
+  "cue_town_herald": {
+    "id": "cue_town_herald",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_town_herald",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Town Herald"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Aa]nnounc|[Ss]hout|[Cc]rowd|[Ss]quare|[Bb]ell|[Pp]roclaim|[Ss]peech|[Aa]ddress|[Nn]ews\\b)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_town_herald',T='Town Herald',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Town Herald: in a crowd or a square the character's voice carries without effort and they know how to pitch news so it is heard and believed. Extra result: they can silence a noisy room, spread a message through a town by evening, or recall an announcement made months ago word for word (new laws, quests, a royal birth, a missing cat). Townsfolk turn when they speak; rival criers resent them; nobody has ever successfully talked over them.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 419
+      }
+    }
+  }
+}

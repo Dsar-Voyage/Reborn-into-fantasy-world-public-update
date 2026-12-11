@@ -1,0 +1,24 @@
+{
+  "Skeleton Squad Drill": {
+    "id": "Skeleton Squad Drill",
+    "components": {
+      "Ability": {
+        "name": "Skeleton Squad Drill",
+        "description": "Pick through a bone pile and raise three skeletons armed with whatever rusted blades lie about: they march in formation, follow simple orders and strike for slashing damage. Costs mana, and you can keep only one squad at a time. They fall apart at dawn and need fresh bones the next night. Holy water, a priest's turning or a solid blunt weapon breaks them quickly, and skeletons are terrible at stairs.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "necromancy",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 695
+      }
+    }
+  }
+}

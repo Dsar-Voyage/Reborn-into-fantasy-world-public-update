@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Who Stacks the Baskets": {
+    "id": "__generated_quest_progress__/Who Stacks the Baskets",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Who Stacks the Baskets",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has found what takes the egg baskets at the Boiling Sea Egg Station, the thefts have stopped or become an arrangement, and the cook has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Who Stacks the Baskets"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 352
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Colder Pasture for the Storm Griffins": {
+    "id": "__generated_quest_progress__/A Colder Pasture for the Storm Griffins",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Colder Pasture for the Storm Griffins",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The eastern end of the Sawtooth Traverse is open to travellers again, because the storm griffins have been moved to a colder pasture, their chick has flown, or they have been driven off or killed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Colder Pasture for the Storm Griffins"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_blackpool_door": {
+    "id": "q05_blackpool_door",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_blackpool_door",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Blackpool Peat Cuttings"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Black Pools"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Bronze Door Under the Black Pools",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Black Pools or the cutters' camp, asking about the turfed-over cutting, the sleeper or the ogres' early fire?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Bronze Door Under the Black Pools"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): beside the pegged turf on the deepest pool the sleeper, a peat cutter who complains the peat was better in his day, asks the party in careful moor tongue to help him open what is under it before the Academy's scholars come. He needs someone to walk him up Ogre Tor and back, because he thinks the ogres will remember the words. The cutters will pool 60 Gold and the foreman 40. The player may refuse; the sleeper goes on sitting by the pool."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 198
+      }
+    }
+  }
+}

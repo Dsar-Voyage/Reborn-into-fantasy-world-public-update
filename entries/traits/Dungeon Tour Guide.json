@@ -1,0 +1,43 @@
+{
+  "Dungeon Tour Guide": {
+    "id": "Dungeon Tour Guide",
+    "components": {
+      "Trait": {
+        "name": "Dungeon Tour Guide",
+        "description": "🚩 You lead paying sightseers through the safe upper floors of a dungeon with a flag on a pole and a patter you have repeated four hundred times. You gain +10 history_lore and +5 performance, learn Royal Line Recitation, and start with a Tour Guide's Flag. You know every collapsed corridor's history and exactly when to say \"please keep your hands inside the group\". Once a season something from a lower floor joins the tour.",
+        "traitNarrativeEffects": "Dungeon tourism is real business in the Other World: a cleared or tame dungeon's upper floors pay better as a museum than a hunting ground. The guide walks ahead with a yellow pennant and a bell, with a story at every landmark. Give the patter rhythm and the history weight, and keep the comedy straight: the tourist who pokes the wall, the child who wanders, the sign that says DO NOT FEED THE SLIMES. When something from a lower floor joins the tour, the guide is the only one who knows what it is, and the scene turns from comic to tense to heroic. The Adventurer's Guild sends rescue teams with amusement; Dungeon Masters negotiate with guides. The history knowledge reaches royal lines and noble crests. In a fight the guide's duty is to get everyone out first. Limits: a safe zone that is not always safe and tourists who never listen. Portrait: a bright yellow pennant on a telescoping pole with a bell at the tip, a neat guide's jacket with a name badge, a lantern at the belt, an animated, pointing gesture.",
+        "skills": [
+          {
+            "skill": "history_lore",
+            "modifier": 10
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Royal Line Recitation"
+        ],
+        "startingItems": [
+          {
+            "item": "Tour Guide's Flag",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 478
+      }
+    }
+  }
+}

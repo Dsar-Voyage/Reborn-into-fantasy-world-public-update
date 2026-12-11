@@ -1,0 +1,24 @@
+{
+  "Ember Scroll Penning": {
+    "id": "Ember Scroll Penning",
+    "components": {
+      "Ability": {
+        "name": "Ember Scroll Penning",
+        "description": "Ink a short line of fire script onto treated paper in mana ink, so that when anyone tears the scroll, mage or not, it releases one small fire spell: a burst of flame for fire damage or a campfire lit in the rain. Grants the bonus to the scroll's effect. Costs an hour of work, a little mana and ink at five Gold a pot. One use each. Damp scrolls fizzle, and water and ice users shrug the flame aside.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scribing",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1126
+      }
+    }
+  }
+}

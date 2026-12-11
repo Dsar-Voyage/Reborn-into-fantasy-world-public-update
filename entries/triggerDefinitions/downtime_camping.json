@@ -1,0 +1,25 @@
+{
+  "downtime_camping": {
+    "id": "downtime_camping",
+    "components": {
+      "TriggerDefinition": {
+        "name": "downtime_camping",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Mm]ake|[Ss]et up|[Bb]reak) camp|[Pp]itch|[Cc]ampfire|([Bb]uild|[Ss]tart) a fire|[Kk]eep watch"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='downtime_camping',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<10){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"DOWNTIME, camping: give the camp a short scene with texture: who pitches the tent badly, who gathers wood, what the night sounds like in this region, the order of watches. Around the fire, one companion tells a story, admits something or asks a real question; let it breathe. Food comes from what they carry or catch. A watch may spot something (a curious fox spirit, a distant light, a goblin who wants to trade) but the night is mostly peaceful unless the region says otherwise. Morning brings stiff backs and one small comic disaster (a boot full of dew, a slime in the porridge pot). Rest restores health and stamina as the engine allows.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 437
+      }
+    }
+  }
+}

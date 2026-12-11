@@ -1,0 +1,49 @@
+{
+  "q08_appeals_backwards_watch": {
+    "id": "q08_appeals_backwards_watch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_appeals_backwards_watch",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Department of Reincarnation Appeals"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rejected Cheats Bin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Watch That Ticks Backwards",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party exploring the Stamping Hall or the Rejected Cheats Bin, reaching into the bin or asking about the cheats in it?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Watch That Ticks Backwards"
+          },
+          {
+            "type": "story",
+            "instruction": "APPEALS OFFER (once): as the party passes the Rejected Cheats Bin, something in it hums and a small pocket watch ticking backwards climbs out of the pile and into a pocket. It will not be put down; set on a ledge, it is back in the pocket a moment later. Its tag of small print mentions a few seconds of undoing and a promise. Show it in a few sentences; the player may ignore it, but it stays."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 326
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Demon Lord's Envoy": {
+    "id": "__generated_quest_progress__/The Demon Lord's Envoy",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Demon Lord's Envoy",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The envoy's message has been delivered to the Hero and the envoy has left Marisol alive, or has fallen and the Hero knows who is responsible. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Demon Lord's Envoy"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
+  }
+}

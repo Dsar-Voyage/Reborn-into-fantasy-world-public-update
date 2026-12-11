@@ -1,0 +1,24 @@
+{
+  "Gale Step": {
+    "id": "Gale Step",
+    "components": {
+      "Ability": {
+        "name": "Gale Step",
+        "description": "Ride a gust to cross a gap, dodge an attack or close distance in a blink, granting the bonus to acrobatics and evasion this turn. Leaves swirl where you were. Costs mana and stamina. It is not flight, only a long step; indoors low ceilings hurt, and a gravity press pins you mid-leap.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Wind Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Toast for the Wrong Tree": {
+    "id": "__generated_quest_progress__/A Toast for the Wrong Tree",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Toast for the Wrong Tree",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The dryad of Cidermere has been called by her true name as an apple tree, the face in her bark no longer frowns, and the cider of the south rows has its strength back. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Toast for the Wrong Tree"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 163
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "First Aid Glow": {
+    "id": "First Aid Glow",
+    "components": {
+      "Ability": {
+        "name": "First Aid Glow",
+        "description": "Lay two fingers on a small wound and let a warm glow, the colour of a candle through honey, knit it shut over a slow count of thirty. Closes cuts, scrapes and slime-acid nicks, and every one leaves a faint pink line that Hajimari Village mothers call a healer's signature. Costs a little mana and your full attention; you cannot move or talk while it works. Does nothing for anything deeper than a cut: a broken bone, a stab wound or poison simply soaks up the light and stays exactly as it was.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 752
+      }
+    }
+  }
+}

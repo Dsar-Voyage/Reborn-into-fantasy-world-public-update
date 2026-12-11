@@ -1,0 +1,33 @@
+{
+  "Appeal Against a Cat": {
+    "id": "Appeal Against a Cat",
+    "components": {
+      "Quest": {
+        "name": "Appeal Against a Cat",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the clerk spirit at window four of the Department of Reincarnation Appeals",
+        "mainObjective": "Get the mistaken grant undone before the old noodle seller in Port Noctara is reborn as a cat",
+        "questLocation": "Department of Reincarnation Appeals",
+        "questStatement": "Not a Guild posting, whispered across window four: a three-hundred-year-old appeal to be reborn as a cat has just been stamped Granted by mistake, and the Visitor who filed it has since lived a whole life and keeps a noodle stall in Port Noctara with her grandchildren. When the Departure Gate next turns she will become a cat at once, alive and mid-ladle, and the clerk spirit cannot file the counter-appeal itself.",
+        "questDesignBrief": "Bureaucracy as a race. A grant is undone only by an appeal against it, filed by someone with standing, heard in the Hearing Room and signed behind the Supervisor's Door. Standing can be argued: a fellow Visitor, a customer, or anyone who has eaten her noodles. The file must be found among the Filing Cabinet Icebergs, filled on the right forms, carried past the Stamping Hall without being stamped Granted again, and heard before the bell. Lawyers in the queue offer help for favours. Nothing here can hurt a soul; everything can be filed wrong.\nComplication: the hearing can rule for the appeal, but the order needs a supervisor's signature, and the supervisor's chair has always been empty.\nPays: no Gold exists in the Void; the clerk spirit files a [Title] for the party, and the noodle seller, told later in Port Noctara, pays 30 Gold from her jar and free noodles for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "An appeal against the mistaken cat grant has been filed with standing and heard in the Hearing Room, and the grant is stayed or undone before the Departure Gate turns. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "uqFnCvSt",
+        "status": "hidden",
+        "objectives": {
+          "standing": true,
+          "forms": true,
+          "hearing": true,
+          "uqFnCvSt": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 335
+      }
+    }
+  }
+}

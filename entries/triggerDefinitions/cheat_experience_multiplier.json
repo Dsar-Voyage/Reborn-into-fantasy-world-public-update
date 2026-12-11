@@ -1,0 +1,30 @@
+{
+  "cheat_experience_multiplier": {
+    "id": "cheat_experience_multiplier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_experience_multiplier",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Experience Multiplier"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "greaterThanOrEqual",
+            "value": "F Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Experience Multiplier\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.xpm=S.xpm||{};if(o[c]===T){skip=true}else{o[c]=T;const L=(check({type:'player-level'})||{})[c]||1;effects.push({type:'player-experience',operator:'add',value:6+2*L,target:'satisfyingPlayers'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 481
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Illusion Seam Sight": {
+    "id": "Illusion Seam Sight",
+    "components": {
+      "Ability": {
+        "name": "Illusion Seam Sight",
+        "description": "See the seam in an illusion, a hidden doorway, a Foxkin's fox fire, a mimic's lid, an enchanted mirror: a faint wrongness where the light does not quite fit, and you know it is not real. The bonus applies to resisting it. Costs focus and a long look. Strong illusions still affect the body even once you see through them, so an illusory wall still stops you if the caster is strong, and illusions on yourself are hardest to see.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "perception",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 433
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "first_dungeon_hidden_treasury": {
+    "id": "first_dungeon_hidden_treasury",
+    "components": {
+      "TriggerDefinition": {
+        "name": "first_dungeon_hidden_treasury",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The First Dungeon"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Fifth Floor Boss"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Hidden Treasury",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Hidden Treasury"
+          },
+          {
+            "type": "story",
+            "instruction": "DUNGEON DISCOVERY (once): now that the fifth floor guardian has fallen, the party notices an unmapped door beyond its chamber that has begun to glow faintly. The Guild registry will want it opened and catalogued, with a finder's share by Guild law. Show the door in a sentence or two."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
+  }
+}

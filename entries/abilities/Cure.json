@@ -1,0 +1,29 @@
+{
+  "Cure": {
+    "id": "Cure",
+    "components": {
+      "Ability": {
+        "name": "Cure",
+        "description": "Purge poison, disease, paralysis or a minor curse from one target with a cool blue light that gathers the sickness into a dark bead and crushes it. Costs mana and takes a full turn of contact. Strong curses laid by a Demon General or an ancient dungeon resist it, and it restores no health; Heal is needed after.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Healer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "harvest_monster_by_trade": {
+    "id": "harvest_monster_by_trade",
+    "components": {
+      "TriggerDefinition": {
+        "name": "harvest_monster_by_trade",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Dd]efeated|[Ss]lain|[Kk]illed|[Ff]alls still|[Cc]ollapses|[Dd]issolves"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Hh]arvest|[Bb]utcher|[Ss]kin|[Cc]arve|[Ll]oot|[Ss]alvage|[Pp]luck|[Cc]ore|[Gg]ather"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const Z=((check({type:'story-text'})||'')+' '+A).toLowerCase(),MON=[\"metal slime=Metal Slime Fragment/l=\",\"king slime=Slime Jelly/l=King Slime's Crown\",\"slime=Slime Jelly/l=Slime Core\",\"horned rabbit=Horned Rabbit Horn/b=\",\"dire wol=Dire Wolf Pelt/h=\",\"\\\\bwol(f|ves)\\\\b=Wolf Pelt/h=\",\"\\\\bbees?\\\\b=Giant Bee Stinger/b=Queen's Jelly\",\"spider=Spider Silk/s=\",\"skeleton=Bone Dust/b=\",\"wraith=Wraith Veil/s=\",\"ogre=Ogre Hide/h+Ogre Tusk/b=\",\"troll=Troll Hide/h+Troll Blood/l=\",\"iron golem=Rune-Iron/m=Golem Command Plate\",\"harpy=Harpy Feathers/f+Harpy Talon/b=\",\"wyvern=Wyvern Scale/b+Wyvern Fang/b+Wyvern Wing Membrane/h=Wyvern Venom Sac\",\"basilisk=Basilisk Hide/h+Basilisk Blood/l=Basilisk Eyes\",\"cockatrice=Cockatrice Feather/f=Cockatrice Crown Comb\",\"griffin=Griffin Feather/f=\",\"minotaur=Minotaur Horns/b=\",\"mimic=Mimic Tongue/l+Mimicwood/w=\",\"chimera=Lion Pelt/h+Goat Horn/b+Serpent Venom/l=Chimera Fire Gland\",\"hydra=Hydra Scale/b=Hydra Venom\",\"manticore=Manticore Spine/b=Manticore Venom Sac\",\"kraken=Kraken Ink/l+Kraken Beak/b=\",\"serpent=Serpent Scales/b=\",\"treant=Treant Heartwood/w+Amber Sap/w=\",\"mandrake=Mandrake Root/w=\",\"hellhound=Hellhound Fangs/b=\",\"fiend=Fiend Hide/h=\",\"mantis|giant ant=Chitin Plate/b+Mantis Blade/b=\",\"salamander=Salamander Skin/h+Fire Salt/l=\",\"\\\\beels?\\\\b=Eel Skin/h+Shock Eel Organ/l=\",\"frog=Giant Frog Skin/h=\",\"crocodile=Crocodile Hide/h=\",\"\\\\bcrabs?\\\\b=Great Crab Claw/b=\",\"\\\\bimps?\\\\b=Imp Horn/b=\",\"fire elemental=Elemental Ember/l=\"],HV={\"Monster Butcher\":\"*\",\"Monster Hide Tanner\":\"hs\",\"Ranger\":\"hfb\",\"Slime Herder\":\"l=slime\",\"Mimic Wrangler\":\"*=mimic\",\"Fishmonger\":\"*=kraken|serpent|eel|crab|frog|crocodile\",\"Necromancer\":\"bs=skeleton|wraith\",\"Core Polisher\":\"-\"};const W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>HV[t])),G=S.hv=S.hv||{},RR=S.hr=S.hr||{},c=W[0];if(!c||S.line===T||T<(G[c]==null?-99:G[c])+2){skip=true}else{const tn=TR[c].find(t=>HV[t]),h=HV[tn].split('='),m=MON.map(x=>x.split('=')).find(x=>new RegExp(x[0]).test(Z));let out='',ins='';if(m&&(!h[1]||new RegExp(h[1]).test(m[0]))){const ps=m[1].split('+').map(p=>p.split('/')).filter(p=>h[0]==='*'||h[0].indexOf(p[1])>=0);if(ps.length){out=ps.map((p,j)=>p[0]+' x'+(j?1:2)).join(', ');if(m[2]&&T>=(RR[c]==null?-999:RR[c])+48&&Math.random()<1/6){RR[c]=T;out+=', and a rare find: '+m[2]+' x1';}}}if(out)ins='HARVEST BY TRADE: '+c+' ('+tn+') takes the defeated monster apart cleanly. In the same Loot list, as the lines for these parts (replacing their ordinary count, never a second list or roll): '+out+'.';else if(tn==='Core Polisher')ins='HARVEST BY TRADE: '+c+' (Core Polisher) lifts the core out without a scratch: the graded Monster Core already in the loot, flawless, fetches about a quarter more. No extra parts.';else if(!m&&h[0]==='*'&&!h[1])ins='HARVEST BY TRADE: '+c+' ('+tn+') takes the defeated monster apart cleanly: in the same Loot list, double the count of its main authored part from the Monster loot by rank list, nothing new.';if(!ins){skip=true}else{G[c]=T;S.line=T;effects.push({type:'story',instruction:ins+' Only if a monster really was defeated here and is being harvested now. Nobody who can state a name is ever loot.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 627
+      }
+    }
+  }
+}

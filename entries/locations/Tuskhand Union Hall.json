@@ -1,0 +1,56 @@
+{
+  "Tuskhand Union Hall": {
+    "id": "Tuskhand Union Hall",
+    "components": {
+      "Location": {
+        "name": "Tuskhand Union Hall",
+        "basicInfo": "Tuskhand Union Hall is the headquarters of the Tuskhand Union, a long timber hall in its own yard on the carters' road that runs east to Three Bells Crossroads, in the east of the Goldenfield Plains. Haverly's walls are a day's walk north, or most of a day by cart; Three Bells Crossroads is two days by cart east; the Ant Queen's Granary, where many Union members earn winter money hauling grain sacks out for the Guild, is a day's walk south across the wheat. The hall is built like a barn laid on its side: one storey of tarred oak a hundred paces long under a turf roof, with tusk-shaped finials at the gable ends, a yard of trodden earth, a well, a smithy for cart tyres and the great bronze Strike Bell on a timber frame by the gate. Every harvest crew, carter's gang and mine team of orcs and goblins in western Verdania signs its contracts here.\n\nThe Union's Steward runs it, an orc who has never broken her word and never lets anyone forget it, assisted by an elected goblin secretary who writes everything down twice, and a committee of crew bosses who meet on rest days. Union contracts are the most reliable paper in the Kingdom, because an orc's word given to a named person is kept to the day and the Union refuses any contract without a name on both sides. Rates are posted and fair: a harvest hand 1 Gold a day with meals, a reaping crew of ten 60 Gold for a ten-day week, a carter with cart and mules 4 Gold a day, a mine team by the shift. Dues are 1 Gold a month and buy a membership token of bone, a seat at grievances and the right to the break. Farmers who hire through the hall get the best crews in the Kingdom. Farmers who do not get nobody, and a polite note.\n\nPeople here are orc reapers with sickles over their shoulders, goblin carters and sack-runners, crew bosses arguing over maps of the harvest, half-orc clerks, the odd human farmer with a hat in his hands, and Visitors who came to join out of nostalgia for a union back home and stayed for the stew. The running gag is the break bell. When it rings, every member within earshot stops, mid-harvest, mid-cart, mid-battle, sits down and drinks tea for a quarter of an hour, and the local tusk boars and horned rabbits have learned to wait politely at the hedge until it rings again. Play here is hiring a crew, carrying a grievance to a farmer who does not want to hear it, escorting wage carts, and choosing a side in the coming strike.",
+        "hiddenInfo": "Happening now: the grain factors of Haverly have offered this year's harvest crews a third less than last year, citing a 'difficult market', and the Union has voted to strike at harvest, which begins in nine days. The factors are answering in two ways. Publicly, notices in Haverly offer triple pay to any Visitor with a harvest or growth skill willing to reap alone, and four have signed; privately, a factor's agent visits crew bosses at night with purses, and one has taken one. The Steward does not yet know which boss, only that a crew's tally of names no longer matches its signatures.\n\nStructurally, the factors' claim of a difficult market is true in a way they cannot say: the Crown granary under the Haverly exchange is half empty, sold to pay the Knight Order, and the council needs this harvest cheap and fast to refill it before the royal inspector comes. If the strike holds, the capital goes short this winter. And twenty years ago the Steward gave her word to the old head of the exchange, by name, that the Union would never strike in a year of hunger; he is dead, but his son now sits on the council and has the paper. The bell is older than the Union, a border-war truce bell cast with a spell that makes any creature hearing it pause, which is why the boars wait.\n\nIn play: find the bought crew boss before harvest; prove to the Steward that this is a hungry year, or that it is not; guard the four Visitor reapers from angry members, or from their own overconfidence.",
+        "x": 28,
+        "y": 2,
+        "radius": 2,
+        "region": "Goldenfield Plains",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Tuskhand Union"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 30
+        },
+        "visualTags": [
+          "long tarred timber hall",
+          "great green bronze bell",
+          "orc reapers at tea",
+          "wall of thumbprinted contracts"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/78d1ef31-3182-4053-86f1-3c181aeae111.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Tuskhand Grievance Hall": true,
+          "Contract Board": true,
+          "Break Room": true,
+          "Strike Bell": true
+        }
+      },
+      "Order": {
+        "order": 93
+      }
+    }
+  }
+}

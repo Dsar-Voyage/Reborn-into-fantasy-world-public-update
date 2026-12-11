@@ -1,0 +1,33 @@
+{
+  "Pie-Eating Contest, Graded E": {
+    "id": "Pie-Eating Contest, Graded E",
+    "components": {
+      "Quest": {
+        "name": "Pie-Eating Contest, Graded E",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Harvest Fair committee and the Haverly Guild Hall, jointly",
+        "mainObjective": "Enter or referee the Harvest Fair pie-eating contest and save the baker's licence",
+        "questLocation": "Haverly",
+        "questStatement": "E-rank request, posted jointly by the Harvest Fair committee and the Haverly Guild Hall after last year's casualties: the pie-eating contest on the Harvest Fairground needs entrants of proven stamina and a referee who can spot a Storage skill. The baker who makes the pies loses her fair licence if anyone is carried off the stage again.",
+        "questDesignBrief": "A comedy contest with a livelihood on the plate. Stamina, vitality, a cast-iron stomach, healing magic and pacing win the eating; perception and Status knowledge catch cheats who hide pies in a Storage skill, a familiar or a sleeve; a cook's eye notices one batch is twice the weight of the rest. Somebody has been bribing the oven boys to bake heavy, because a rival baker wants the fair contract. The party can enter, referee or guard the ovens. A brawl at the fair brings the watch and the ploughing-match crowd. Last year's champion, whose name is scratched off the inn's board, is back in disguise.\nComplication: the heavy batch is meant for the round the party enters, and finishing it is a real risk the healer at the stage will have to judge.\nPays: the winner takes 30 Gold, a ribbon and a name on the Sheaf and Sickle's board; the committee pays a referee 15 Gold; the baker pays 10 Gold and a pie a week to whoever saves her licence.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Harvest Fair pie-eating contest has been held with the party as entrant or referee, nobody was carried off the stage, the heavy pies or the cheat have been exposed, and the party has won or been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "RLKZKNT8",
+        "status": "hidden",
+        "objectives": {
+          "ovens": true,
+          "contest": true,
+          "licence": true,
+          "RLKZKNT8": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
+  }
+}

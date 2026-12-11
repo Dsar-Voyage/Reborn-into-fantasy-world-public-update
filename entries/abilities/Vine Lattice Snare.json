@@ -1,0 +1,24 @@
+{
+  "Vine Lattice Snare": {
+    "id": "Vine Lattice Snare",
+    "components": {
+      "Ability": {
+        "name": "Vine Lattice Snare",
+        "description": "Slap the ground and call vines up out of the soil to wrap a foe's legs: they take nature damage from the thorns and are held in place for a turn while they tear free. Costs mana, and the more you hold, the more you pay. It needs earth, grass or wood underfoot, so it fails on stone floors, ship decks and the polished halls of Aurelis. A blade cuts free in a turn, fire burns the vines away at once, and anything as heavy as an ogre simply walks through.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 621
+      }
+    }
+  }
+}

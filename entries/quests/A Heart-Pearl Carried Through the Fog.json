@@ -1,0 +1,33 @@
+{
+  "A Heart-Pearl Carried Through the Fog": {
+    "id": "A Heart-Pearl Carried Through the Fog",
+    "components": {
+      "Quest": {
+        "name": "A Heart-Pearl Carried Through the Fog",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Frozen Galleon's log, its last month of entries apologising to the serpent",
+        "mainObjective": "Carry the elder serpent's mate's heart-pearl through the Fog Bank and return it to the serpent waiting in the calm eye",
+        "questLocation": "Serpent Narrows",
+        "questStatement": "Read in the Galleon's log: the Visitor captain's last month of entries apologise to the serpent whose mate he killed and order the ship south to return its heart-pearl, an order his frozen crew is still carrying out at a league a year. The elder serpent waits in the calm eye of the Narrows' Fog Bank, nearly blind, and Drakeford's bounty hunters mean to reach it first.",
+        "questDesignBrief": "Deliver a century-old apology to a B-rank elder serpent. The party needs a boat that will go into the fog, a way to be heard by a serpent that now hunts by the whales' song, and the nerve to hold a fist-sized pearl up to a head raised like a mast. They can paddle in singing, follow a whale pod, have a skin boat crew greet the serpent by a clan name as they greet whales, read the captain's apology aloud, or simply drop the pearl into the calm eye. If the pearl was sold, the job is getting it back first. Attacking a half-blind serpent with no quarrel with anyone alive is a quick way to drown.\nComplication: the pearl is worth a fortune to the Syndicate and to every enchanter on two continents, and the bounty party will fight for it or for the serpent's core.\nPays: the Red Iron Houses pay 200 Gold for the Narrows open to barges again, and the skin boat crews write the party's names in the whale register at Drakeford.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The heart-pearl has been given back to the elder serpent in the Serpent Narrows, the serpent is unharmed and has left the fog, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "boat",
+        "status": "hidden",
+        "objectives": {
+          "boat": true,
+          "hunters": true,
+          "eye": true,
+          "pearl": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 230
+      }
+    }
+  }
+}

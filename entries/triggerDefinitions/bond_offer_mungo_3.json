@@ -1,0 +1,45 @@
+{
+  "bond_offer_mungo_3": {
+    "id": "bond_offer_mungo_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_mungo_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Mungo Underbridge",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Mungo: A Poem About Friendship",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Mungo: The Book That Is Very Overdue"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mungo: A Poem About Friendship"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Mungo Underbridge trusts the party enough to ask them to stay after closing for his whole ballad. Next time Mungo shares a scene with them, Mungo raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 532
+      }
+    }
+  }
+}

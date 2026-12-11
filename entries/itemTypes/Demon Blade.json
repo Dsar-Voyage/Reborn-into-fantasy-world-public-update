@@ -1,0 +1,35 @@
+{
+  "Demon Blade": {
+    "id": "Demon Blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Demon Blade",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A black curved blade with a red vein of light down its length and a guard of fused horn, forged in the Demon Lord's Castle by an oath between smith and sword. It drinks its bearer's mana to cut barriers and plate alike, takes a little of their health every turn it is drawn and whispers in a voice the holder comes to answer. Church inquisitors sense it across a city. Only one exists; it has no price, and the Army counts it a commission, not a gift. [ Demon Lord's Castle forge | Mythic | Chooses its bearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 20
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 15
+          },
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "value": 4
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_maze_champion_terms": {
+    "id": "q06_maze_champion_terms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_maze_champion_terms",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Horned Maze"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Horned Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Champion's Terms in Triplicate",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Horned Gate buying thread, signing the register or asking the clerk about the maze?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Champion's Terms in Triplicate"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Army clerk at the Horned Gate stamps the party's Maze Passes, sighs, and shows them a carbon copy: a treaty proposal from the new Minotaur Champion, written in careful letters copied from the gate register itself, sent to the Castle in triplicate and unanswered. Whoever carries it through, the clerk says, will be paid by the champion in axes and horns, about 1,500 Gold, A-rank. On the wall the herald clears his throat for the challenge. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 262
+      }
+    }
+  }
+}

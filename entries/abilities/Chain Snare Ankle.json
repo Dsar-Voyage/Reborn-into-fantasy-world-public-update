@@ -1,0 +1,24 @@
+{
+  "Chain Snare Ankle": {
+    "id": "Chain Snare Ankle",
+    "components": {
+      "Ability": {
+        "name": "Chain Snare Ankle",
+        "description": "Throw the weighted end of a chain or rope dart low so it wraps a foe's legs: bludgeoning damage from the weight, and they go down in a heap. Port Town Marisol's dock gangs settle disputes this way on market days. Costs stamina and a turn to recover the line. Things with four legs are harder to trip and things with six or more are almost impossible, slimes have no legs to wrap, and flyers simply lift away.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 298
+      }
+    }
+  }
+}

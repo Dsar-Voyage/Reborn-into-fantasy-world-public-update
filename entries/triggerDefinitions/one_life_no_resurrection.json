@@ -1,0 +1,35 @@
+{
+  "one_life_no_resurrection": {
+    "id": "one_life_no_resurrection",
+    "components": {
+      "TriggerDefinition": {
+        "name": "one_life_no_resurrection",
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "oneLife",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Dd]ie|[Dd]ead|[Dd]eath|[Rr]esurrect|[Rr]eviv|[Bb]ack to life|[Cc]hurch|[Ff]eather|[Ff]uneral"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "ONE-LIFE RUN: resurrection is closed in this run. If death or revival comes up this turn, nobody offers a way back: the Church, a Phoenix Feather or Elixir, a Grand mage and the Goddess cannot return the dead, and whoever is asked says so plainly, with no price quoted. Healing the living works as usual."
+          }
+        ],
+        "recurring": true,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 672
+      }
+    }
+  }
+}

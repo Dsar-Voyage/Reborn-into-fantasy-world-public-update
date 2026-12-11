@@ -1,0 +1,30 @@
+{
+  "Homesick Revolver": {
+    "id": "Homesick Revolver",
+    "components": {
+      "ItemDefinition": {
+        "name": "Homesick Revolver",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A six-chambered revolver built from memory by a homesick Visitor gunsmith, with a brass frame and a hand-carved grip. It fires six shots before a slow reload, and ammunition costs 1 Gold for five rounds from the only dwarf who makes it. Loud, rare and alarming to everyone nearby. About 110 Gold. [ Visitor gunsmith, Ironhold | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 311
+      }
+    }
+  }
+}

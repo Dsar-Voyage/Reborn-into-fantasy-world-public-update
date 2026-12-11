@@ -1,0 +1,24 @@
+{
+  "Bath-Warming Palm": {
+    "id": "Bath-Warming Palm",
+    "components": {
+      "Ability": {
+        "name": "Bath-Warming Palm",
+        "description": "Lay a palm on the side of a tub, a pot or a frozen tent and heat it gently to the perfect temperature in a minute. Yuhana's innkeepers hire for this at 5 Gold a night, and a party that can do it never sleeps cold. It warms off a chill or a mild frost status. Costs a little mana and a steady hand. Overdo it and the tub cracks, the stew scorches and the fire damage goes into the floorboards. It cannot warm anything bigger than a room, and it is no use as an attack: a palm-warm goblin is a happy goblin.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 490
+      }
+    }
+  }
+}

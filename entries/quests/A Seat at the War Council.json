@@ -1,0 +1,33 @@
+{
+  "A Seat at the War Council": {
+    "id": "A Seat at the War Council",
+    "components": {
+      "Quest": {
+        "name": "A Seat at the War Council",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Demon Lord's Army quartermaster's office",
+        "mainObjective": "Win a seat at the Demon Lord's War Council",
+        "questLocation": "Demon Lord's Castle",
+        "questStatement": "Villain Route: a seat on the War Council has fallen vacant, three officers want it, and the quartermaster has quietly put the player's name on the list. The Council fills the seat at the next Red Moon, and the rivals are already buying friends in the Barracks.",
+        "questDesignBrief": "Court intrigue in the enemy camp: alliances with rival officers, a demonstration of competence, a sabotage to expose or commit. The Demon Lord watches and rarely speaks; the staff slime hears everything. The seat carries a vote on whether the Army invades or negotiates, which is what the General's faction really wants it for.\nComplication: one rival is the General's candidate, so beating them makes the player a faction's enemy before they have a seat to defend.\nPays: no Gold changes hands openly; the stake is an officer's seat, a command and a vote, or the debt of whoever the player seats instead.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has been confirmed to a seat on the War Council, or has chosen who sits there instead and gained their debt. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "rivals",
+        "status": "hidden",
+        "objectives": {
+          "rivals": true,
+          "allies": true,
+          "proof": true,
+          "seat": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  }
+}

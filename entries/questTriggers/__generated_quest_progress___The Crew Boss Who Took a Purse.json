@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Crew Boss Who Took a Purse": {
+    "id": "__generated_quest_progress__/The Crew Boss Who Took a Purse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Crew Boss Who Took a Purse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The crew boss who took the factors' purse has been identified and brought before the Steward or the Grievance Hall, the Steward has the truth before the harvest begins, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Crew Boss Who Took a Purse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 121
+      }
+    }
+  }
+}

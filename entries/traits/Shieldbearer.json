@@ -1,0 +1,62 @@
+{
+  "Shieldbearer": {
+    "id": "Shieldbearer",
+    "components": {
+      "Trait": {
+        "name": "Shieldbearer",
+        "description": "🛡️ The person who carries the door-sized shield so everyone else can live behind it. Shieldbearers have no sword and do not want one. You gain +10 shield_defense, +5 throwing, +5 athletics, +2 vitality and +20 health, learn Turtle Shell Crouch and Healer's Umbrella, and start with a Tower Shield and Leather Armor. You are slow, heavy and unkillable, and your party will absolutely leave you to carry the luggage.",
+        "traitNarrativeEffects": "A shieldbearer plants the shield and becomes the wall: healers work behind it, archers shoot over it and charges break on it. When they need to hit something, they throw the shield or shove with it, and the narration should let the shield do every job, from a ramp to a raft to a sled. Knights see them as squires and are wrong; dungeon parties fight to recruit them. They cannot run, cannot hide and cannot finish a foe quickly, and anything that flies over, digs under or burns past the shield is their honest counter. Guards ask whether it is a shield or a door, and the answer is yes. The trait grows from carrying the shield to choosing who stands behind it. Portrait: a huge iron-bound tower shield planted beside them, a leather jerkin, thick forearms, a dented helmet strapped to the shield.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          },
+          {
+            "skill": "throwing",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Turtle Shell Crouch",
+          "Healer's Umbrella"
+        ],
+        "startingItems": [
+          {
+            "item": "Tower Shield",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1404
+      }
+    }
+  }
+}

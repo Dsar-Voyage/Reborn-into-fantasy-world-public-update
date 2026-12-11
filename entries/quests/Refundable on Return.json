@@ -1,0 +1,33 @@
+{
+  "Refundable on Return": {
+    "id": "Refundable on Return",
+    "components": {
+      "Quest": {
+        "name": "Refundable on Return",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the party's own package contract and the gravedigger's slate",
+        "mainObjective": "Recover the tour deposits, get the pre-paid plots refunded without going down the Abyss, and earn the party's way out of Haze Market",
+        "questLocation": "Haze Market",
+        "questStatement": "Party: an agent in Port Noctara sold the whole party a guided descent of the Abyss, took 80 Gold a head and vanished; the guide has run, the permit clerk has refused you, and the gravedigger holds 15 Gold plots in your names, refundable on return. A mana storm is due tomorrow evening.",
+        "questDesignBrief": "A comedy of paperwork in the most dangerous town in the east. The guide is a frightened Visitor hiding in the Storm Shelter, promised wages and paid nothing, who still has the agent's name and receipt book. The gravedigger refunds a plot only on return, and 'return' is a word the party can argue about: back from the queue, from the shelter, or from the rim stair's first hundred paces. Honest work exists: porters at the Drop Exchange earn 5 Gold a day, the bard pays 10 for a story worth singing, and every storm needs hands in the shelter.\nComplication: the 'porter' trailing the party is a Black Market Syndicate broker who wants the guide quiet before he can name the agent, who works for the broker's house.\nPays: the deposits back from the agent's float, 80 Gold a head, or a share of the guide's own savings if the party is kind; 15 Gold a plot refunded; porter wages; and a line on the bard's board.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has recovered its deposits or settled with the guide, had the plots refunded or cancelled, and either left Haze Market by its own means or found honest work there. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "guide",
+        "status": "hidden",
+        "objectives": {
+          "guide": true,
+          "deposits": true,
+          "plots": true,
+          "NjQ0MM7F": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 411
+      }
+    }
+  }
+}

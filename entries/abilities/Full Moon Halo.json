@@ -1,0 +1,24 @@
+{
+  "Full Moon Halo": {
+    "id": "Full Moon Halo",
+    "components": {
+      "Ability": {
+        "name": "Full Moon Halo",
+        "description": "Raise a halo of moonlight around you for a few turns: every ally inside regains a little health each turn with the bonus, and dark creatures inside take light holy damage. Costs most of your mana. It works only at night or underground, you must stay still to hold it, and leaving the circle ends the healing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "lec-kilE",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1413
+      }
+    }
+  }
+}

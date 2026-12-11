@@ -1,0 +1,30 @@
+{
+  "cue_trap_inspector": {
+    "id": "cue_trap_inspector",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_trap_inspector",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Trap Inspector"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]rap|[Pp]late|[Tt]ripwire|[Ss]uspicious|[Pp]ole|[Pp]rod|[Cc]hest|[Dd]isarm|[Cc]heck (the|for)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Tt]rap|[Pp]late|[Tt]ripwire|[Ss]uspicious|[Pp]ole|[Pp]rod|[Cc]hest|[Dd]isarm|[Cc]heck (the|for))/.test(_A)){skip=true;}else{var K='cue_trap_inspector',T='Trap Inspector',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Trap Inspector: whenever a floor, chest or doorway looks too convenient, the character reads it with a long pole and a short temper: the loose flagstone, the glint of wire, the hinge that is too clean. Extra result: they find one trap before it fires and can disarm it, mark it or turn it on whoever is chasing the party. Guild parties defer to them on dungeon floors; dungeon owners resent their thoroughness and pay for it anyway.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 391
+      }
+    }
+  }
+}

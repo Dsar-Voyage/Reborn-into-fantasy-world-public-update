@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Hellhound Who Ate a Thesis": {
+    "id": "__generated_quest_progress__/The Hellhound Who Ate a Thesis",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Hellhound Who Ate a Thesis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The hellhound pup is back at the Familiar Stables, or safely settled in a bond the student accepts, and her thesis has been recovered or rebuilt in time for the defence. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Hellhound Who Ate a Thesis"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
+      }
+    }
+  }
+}

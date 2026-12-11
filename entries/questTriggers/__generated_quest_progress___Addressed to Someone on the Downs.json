@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Addressed to Someone on the Downs": {
+    "id": "__generated_quest_progress__/Addressed to Someone on the Downs",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Addressed to Someone on the Downs",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has found the petitioner named on their tag and has either accepted the delivery or sent it back, with the receipt signed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Addressed to Someone on the Downs"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 394
+      }
+    }
+  }
+}

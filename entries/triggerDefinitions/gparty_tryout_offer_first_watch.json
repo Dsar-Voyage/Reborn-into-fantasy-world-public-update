@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_first_watch": {
+    "id": "gparty_tryout_offer_first_watch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_first_watch",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Jj]oin\\w*.{0,30}[Ff]irst [Ww]atch|[Ff]irst [Ww]atch.{0,30}([Jj]oin|[Mm]ember|[Tt]ry ?out)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: First Watch",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "First Watch"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: First Watch"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining First Watch (address of record: Hajimari Village). Garrick Emberly answers before the question is finished: stand one whole night's watch with the party, wake him for his turn, and still be friends at breakfast; the fourth line on the form is open. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 564
+      }
+    }
+  }
+}

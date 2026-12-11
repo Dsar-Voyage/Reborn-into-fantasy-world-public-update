@@ -1,0 +1,49 @@
+{
+  "q01_villa_treading_test": {
+    "id": "q01_villa_treading_test",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_villa_treading_test",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Villa Marcelline"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Treading Vat"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The General's Treading Test",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the villa's treading vat or vineyard, helping with the harvest, drinking the wine, or asking about work or the general?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The General's Treading Test"
+          },
+          {
+            "type": "story",
+            "instruction": "YOU THERE (once): a broad, white-haired man in a sunhat on a dais by the vat lowers his drumsticks and points at the party. 'You there. You look like you have feet.' Harvest work is a Gold a day and all they can eat, and he grades footwork. A grey, correct officer by the pergola watches without smiling. The party may decline, though he will be disappointed in their feet."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
+      }
+    }
+  }
+}

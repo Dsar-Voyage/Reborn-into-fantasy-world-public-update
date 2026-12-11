@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Earplugs for the Frog War": {
+    "id": "__generated_quest_progress__/Earplugs for the Frog War",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Earplugs for the Frog War",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The frog-men's march on Reedwater has stopped, the party has found the survey boom across the Frog King's spawning channel and knows what it is for, and the Guild has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Earplugs for the Frog War"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 212
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hatching Day in the Den": {
+    "id": "__generated_quest_progress__/Hatching Day in the Den",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hatching Day in the Den",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Salamander Mother's clutch has hatched safely, the newborn salamanders have been led to a home the party chose, no egg or hatchling was taken by poachers, and the Association has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hatching Day in the Den"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
+  }
+}

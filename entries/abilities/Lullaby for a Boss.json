@@ -1,0 +1,24 @@
+{
+  "Lullaby for a Boss": {
+    "id": "Lullaby for a Boss",
+    "components": {
+      "Ability": {
+        "name": "Lullaby for a Boss",
+        "description": "Hum a tune so soothing that a dungeon boss sways, its eyes half close, and it holds still for one turn while the party lines up its best attack. Grants the bonus to performance against a single great foe. Once a fight; costs a large share of mana and stamina. It does not work on anything without ears, golems, slimes and most undead, and a boss that has been lulled once grows angry and wakes faster the second time.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1263
+      }
+    }
+  }
+}

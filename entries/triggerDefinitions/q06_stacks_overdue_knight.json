@@ -1,0 +1,49 @@
+{
+  "q06_stacks_overdue_knight": {
+    "id": "q06_stacks_overdue_knight",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_stacks_overdue_knight",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Endless Stacks"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Circulation Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Nine Days Overdue in a Saucepan",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Circulation Desk of the Endless Stacks, being issued cards, reading the overdue board or asking the clerk about work, rather than hurrying past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Nine Days Overdue in a Saucepan"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the spectral clerk stamps the party's cards with a thump like a door, then taps the overdue board with the stamp. Volume one of a knightly serial is nine days late, its reader is walking south in a saucepan believing himself a hero, and a flock of overdue books is after him. His family will pay 1,200 Gold through the Guild clerk outside, A-rank, and the desk will waive a fine. All of it is said in a whisper. The party may decline; the clerk will look at them over the spectacles."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 240
+      }
+    }
+  }
+}

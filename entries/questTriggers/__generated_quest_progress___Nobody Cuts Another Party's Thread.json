@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Nobody Cuts Another Party's Thread": {
+    "id": "__generated_quest_progress__/Nobody Cuts Another Party's Thread",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Nobody Cuts Another Party's Thread",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The new champion's red thread is uncut after the mana storm, and the provost knows who hired the cutters. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Nobody Cuts Another Party's Thread"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 274
+      }
+    }
+  }
+}

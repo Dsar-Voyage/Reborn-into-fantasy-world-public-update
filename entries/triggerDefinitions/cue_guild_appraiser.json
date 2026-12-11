@@ -1,0 +1,30 @@
+{
+  "cue_guild_appraiser": {
+    "id": "cue_guild_appraiser",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_guild_appraiser",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Guild Appraiser"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Aa]pprais|[Vv]alue|[Ee]xamin|[Ii]nspect|[Pp]rice|[Ss]ell\\b|[Cc]ore|[Ll]oot|[Ff]ake)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_guild_appraiser',T='Guild Appraiser',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Guild Appraiser: when the character examines, prices or sells something, they turn it in the light the way the counter does and see what it is worth: an F-rank core at about 2 Gold, a dulled core as glass, a fake fang by its weight. Extra result: they name a fair price, spot one fake or flaw, and stop the party being cheated by more than a Gold or two. Merchants who tried a trick go quiet; Guild clerks lean over to see what the fuss is.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 383
+      }
+    }
+  }
+}

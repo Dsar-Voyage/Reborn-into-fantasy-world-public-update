@@ -1,0 +1,24 @@
+{
+  "Ice Hole Fishing": {
+    "id": "Ice Hole Fishing",
+    "components": {
+      "Ability": {
+        "name": "Ice Hole Fishing",
+        "description": "Cut a hole through lake or river ice with an auger, set a little windbreak and bring home a winter catch when the larder is empty and the market sells only turnips. Grants the bonus to fishing checks in snow and ice. Costs an hour of cold fingers and a hot soup afterwards. Thin ice is your problem: test it, because falling through is ice damage and a very short swim. Frost giants consider northern lakes theirs.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1046
+      }
+    }
+  }
+}

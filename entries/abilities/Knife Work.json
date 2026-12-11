@@ -1,0 +1,24 @@
+{
+  "Knife Work": {
+    "id": "Knife Work",
+    "components": {
+      "Ability": {
+        "name": "Knife Work",
+        "description": "Butcher a monster carcass cleanly for ingredients, cores and sellable parts, or turn the kitchen knife on an enemy with a cook's precision for slashing damage with the bonus. A blur of blade and a neat pile. Costs stamina. Armour defeats a kitchen knife, and some monsters are poisonous to handle without monster_lore.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Chef",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
+  }
+}

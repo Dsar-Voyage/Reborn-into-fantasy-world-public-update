@@ -1,0 +1,29 @@
+{
+  "guild_rank_e_notice": {
+    "id": "guild_rank_e_notice",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_rank_e_notice",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "GUILD RANK: the character has reached level 10, the level band the Adventurer's Guild certifies as E-rank. If they hold a Guild Card, a receptionist or notice marks the promotion the next time they visit a Guild branch, with the small privileges it brings (E-rank requests, a discount at Guild lodgings). If they are not a member, people begin to notice they are stronger than a novice. Mention it once, in scene, without a ceremony."
+          }
+        ],
+        "recurring": false,
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

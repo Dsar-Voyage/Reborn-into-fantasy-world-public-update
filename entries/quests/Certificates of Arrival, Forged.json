@@ -1,0 +1,33 @@
+{
+  "Certificates of Arrival, Forged": {
+    "id": "Certificates of Arrival, Forged",
+    "components": {
+      "Quest": {
+        "name": "Certificates of Arrival, Forged",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a nervous clerk of the Guild Beginner Office in Starterbrook",
+        "mainObjective": "Find the forged Certificates of Arrival before the Goddess's messenger counts them, and settle what to tell",
+        "questLocation": "Starterbrook",
+        "questStatement": "E-rank request, slipped across the counter rather than pinned to the rack: the mayor has paid forty-one travellers 10 Gold each to swear they woke up in Starterbrook, and a calm voice in the Newcomer Inn's lamp flames has begun asking about the discrepancy. The clerk wants the false certificates found before the Goddess's office counts them, and would like to keep her job.",
+        "questDesignBrief": "Paper investigation and civic comedy. The arrivals ledger holds entries in the mayor's hand, the certificates went to the Church's ledger like every arrival, and forty-one signers, two of them dwarves, are scattered over the downs. Investigation finds them; persuasion gets their certificates withdrawn; the messenger in the lamp flames can be stalled, lied to or told the truth. The town owes 9,000 Gold to a Haverly bank, and the mayor has decided the messenger is good news. Lying to the Goddess's office is possible and remembered.\nComplication: if helped honestly, the messenger will trace an old smudge that sends every Visitor to Hajimari instead of Starterbrook, and correcting it would empty Hajimari of arrivals overnight.\nPays: the clerk pays 30 Gold of the office's petty cash, signed for; the mayor offers 50 to leave the certificates alone, which the town has not got.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The forged Certificates of Arrival have been found and withdrawn or exposed, the Goddess's messenger has been answered, the Beginner Office's books are clear of them, and the clerk has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "ng5O7SNk",
+        "status": "hidden",
+        "objectives": {
+          "certs": true,
+          "messenger": true,
+          "ng5O7SNk": true,
+          "1QGjTW5R": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
+      }
+    }
+  }
+}

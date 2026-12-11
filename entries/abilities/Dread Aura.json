@@ -1,0 +1,24 @@
+{
+  "Dread Aura": {
+    "id": "Dread Aura",
+    "components": {
+      "Ability": {
+        "name": "Dread Aura",
+        "description": "Let darkness seep out of you like smoke for a turn: the air chills, the lamps dim, and weaker foes take mind damage and want badly to run. Bandits, goblins and kobolds often do. Costs mana. Stronger, braver or mindless foes ignore it, and the undead find it comforting. The Holy Church notices dread auras the way dogs notice thunder, and a chapel within a mile will remember you for weeks and mention it in sermons.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 743
+      }
+    }
+  }
+}

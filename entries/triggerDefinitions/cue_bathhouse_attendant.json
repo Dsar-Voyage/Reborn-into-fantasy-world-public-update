@@ -1,0 +1,30 @@
+{
+  "cue_bathhouse_attendant": {
+    "id": "cue_bathhouse_attendant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_bathhouse_attendant",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Bathhouse Attendant"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Bb]ath|[Ss]crub|[Tt]owel|[Ss]team|[Ss]oak|[Hh]ot water|[Ww]ash|[Tt]ile)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_bathhouse_attendant',T='Bathhouse Attendant',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Bathhouse Attendant: in a scene of washing, steam or bathing, the character works like staff without meaning to: tests the water with an elbow, folds towels into the house triangle and spots the cracked tile before anyone slips on it. Extra result: people in warm water talk, so they pick up one useful rumour (who is in debt, who arrived in disguise, which guard drinks on duty). Proprietors give them the professional nod and may offer a free soak or a shift at 4 Gold. Teen rated: towels and bathing garments only.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 373
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "F3zuZ3Eo": {
+    "id": "F3zuZ3Eo",
+    "components": {
+      "Trait": {
+        "name": "Living Armor",
+        "description": "🛡️ A suit of armour with a soul inside and nothing else: no body, no face, a voice that echoes from the helm. Living Armor neither eats nor sleeps nor bleeds. You gain +2 strength, +3 vitality, +1 willpower, +80 health, +10 shield_defense and +5 to heavy_weapons and intimidation; you are immune to poison, resist slashing and piercing, and are vulnerable to lightning and acid. Healing potions do nothing for you; a smith does.",
+        "traitNarrativeEffects": "Living Armor is a walking suit of plate bound by a soul: the joints move on their own, the visor glows faintly, and there is nothing inside. Wounds are dents, cracks and rust, repaired with smithing and enchantment rather than medicine; lightning courses through the metal and acid eats it. The body cannot taste, feel warmth or pass as anything but what it is, and dungeon delvers treat animated armour as a trap or a boss. Children knock on it. Portrait: a full suit of articulated plate armour standing on its own with a dark, empty gap at the visor and joints, a faint glow in the helm, no flesh visible anywhere; the armour style and finish are its only appearance.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          },
+          {
+            "skill": "heavy_weapons",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 3
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 80
+          }
+        ],
+        "abilities": [
+          "Hollow Resilience"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "lightning",
+          "acid"
+        ],
+        "resistances": [
+          "slashing",
+          "piercing"
+        ],
+        "immunities": [
+          "poison"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1490
+      }
+    }
+  }
+}

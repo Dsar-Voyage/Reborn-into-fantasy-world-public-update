@@ -1,0 +1,33 @@
+{
+  "Lost Where the Stairs Moved": {
+    "id": "Lost Where the Stairs Moved",
+    "components": {
+      "Quest": {
+        "name": "Lost Where the Stairs Moved",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Guild instructor running tours on the Hundred Floors of the Tower of One More Floor",
+        "mainObjective": "Find a first-timer party lost on the Hundred Floors and bring them to a landing before their tickets expire",
+        "questLocation": "The Tower of One More Floor",
+        "questStatement": "E-rank rescue: a first-timer party of four camped overnight on the eighties, and at dawn the stairs moved by a room as they do every day. They have not reached a landing, their tickets expire at dusk, and an expired ticket carries a party back to the gate without its loot, or, if they are nowhere near a circle, not at all.",
+        "questDesignBrief": "A rescue in a maze that rearranges itself. Yesterday's chalk arrows are wrong today, so the party must navigate by perception, mapping, dungeon sense or sheer stubbornness through floors themed as a hall of mirrors, a cellar of barrels and a floor that is entirely staircase. Slimes, horned rabbits and goblins, F to E, are a nuisance; the first-timers are frightened and have tried several stupid things, including following a goblin who seemed confident. Leading them to the Rest Landing on floor one hundred, or carrying the weakest, gets them home with their pay. Splitting up in a moving maze is how one rescue becomes two.\nComplication: the first-timers' leader refuses to leave without the chest they found on the eightieth floor, which is a mimic.\nPays: the instructor pays 25 Gold from the tour fund, and the first-timers pool 5 Gold and their eternal gratitude.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lost first-timer party has reached a Rest Landing or the gate with their tickets valid and all four members alive. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "snhOiyR6",
+        "status": "hidden",
+        "objectives": {
+          "lead": true,
+          "snhOiyR6": true,
+          "2rpCE0Ui": true,
+          "OvWEbIjy": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
+  }
+}

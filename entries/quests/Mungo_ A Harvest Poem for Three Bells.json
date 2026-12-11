@@ -1,0 +1,33 @@
+{
+  "Mungo: A Harvest Poem for Three Bells": {
+    "id": "Mungo: A Harvest Poem for Three Bells",
+    "components": {
+      "Quest": {
+        "name": "Mungo: A Harvest Poem for Three Bells",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Mungo Underbridge, bouncer of the Soft Paw and Feather, closing his book on one finger",
+        "mainObjective": "Carry Mungo's harvest poem to Jem Tarrant at Three Bells Crossroads and bring back his answer",
+        "questLocation": "The Soft Paw and Feather",
+        "questStatement": "Every harvest Mungo sends a short poem to the stable lad who once watched him from a bridge, and this year the carter who usually takes it has broken an axle. Mungo will not leave the four owners while two bounty hunters sit by the window. He asks the player to carry it, after explaining each line first, slowly.",
+        "questDesignBrief": "The first bond quest, gentle and funny. The player learns who Mungo is: the cooperative's furniture, never angry, only reading, who lifts troublemakers out chair and all and reads them the rule. Jem Tarrant at the stable yard reads it twice and sends something back, a poem in pencil or an apple for the next carter. Back at the blue door Mungo explains the answer in full while everyone waits. Leave the slime's name and the false bounty to their own quest.\nComplication: the bounty hunters ask the player to carry a message too, and it is not a poem.\nPays: trust; the slice of the owners' cake that Mungo gives up for the player, and a line of verse copied out in his large careful hand (a story token).",
+        "completionCondition": {
+          "type": "story",
+          "query": "Mungo's harvest poem has reached Jem Tarrant at Three Bells Crossroads and Jem's answer has been brought back to Mungo at the Soft Paw and Feather. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "poem",
+        "status": "hidden",
+        "objectives": {
+          "poem": true,
+          "jem": true,
+          "impbSjMk": true,
+          "AlHeSZvB": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 457
+      }
+    }
+  }
+}

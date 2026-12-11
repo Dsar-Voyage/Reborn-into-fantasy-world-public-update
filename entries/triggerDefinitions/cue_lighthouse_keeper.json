@@ -1,0 +1,30 @@
+{
+  "cue_lighthouse_keeper": {
+    "id": "cue_lighthouse_keeper",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_lighthouse_keeper",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lighthouse Keeper"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]ea\\b|[Cc]oast|[Ss]hip|[Ss]torm|[Ll]amp|[Ll]ight\\b|[Ww]atch\\b|[Ss]urf|[Hh]arbou?r|[Ss]hore"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ss]ea\\b|[Cc]oast|[Ss]hip|[Ss]torm|[Ll]amp|[Ll]ight\\b|[Ww]atch\\b|[Ss]urf|[Hh]arbou?r|[Ss]hore)/.test(_A)){skip=true;}else{var K='cue_lighthouse_keeper',T='Lighthouse Keeper',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Lighthouse Keeper: on coasts, harbours and night watches the character watches the water the way a keeper does: the sail that shows no light, the weather coming in from the east, the shape under the surface. Extra result: they spot one vessel, smuggler, sea serpent or storm before anyone else and judge how long until it arrives, and they can keep a lamp burning in weather that drowns ordinary flames. Sailors respect them; gulls follow them; smugglers dislike them.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 403
+      }
+    }
+  }
+}

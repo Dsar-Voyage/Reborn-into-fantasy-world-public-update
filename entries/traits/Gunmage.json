@@ -1,0 +1,62 @@
+{
+  "Gunmage": {
+    "id": "Gunmage",
+    "components": {
+      "Trait": {
+        "name": "Gunmage",
+        "description": "🔫 A mage who loads spells into pistol shot, which the Royal Academy of Magic calls cheating and the Ironhold gunsmiths call a waste of powder. You gain +10 firearms, +5 spellcasting, +5 fire_magic, +2 intelligence and +20 mana, learn Powder-Dry Loading and Spell-Loaded Round, and start with a Flintlock Pistol and a Mage Robe. One shot, one spell, then a long reload.",
+        "traitNarrativeEffects": "A gunmage fights in single, enormous moments, and the narration should make the reload a real beat: powder, ball, a chant over the barrel and a turn of vulnerability. Academy professors disapprove loudly and take notes quietly; gunsmiths complain about scorched barrels; guards hear the bang and run toward it. The shot carries the gunmage's spell to range, which makes them deadly at a distance and helpless in a grapple. Rain, a jammed pan and anyone who rushes them during the reload are honest counters, and Gold spent on powder is real. The trait grows from one loaded round to a belt of spells. Portrait: a scorched mage robe with a powder horn on a cord, a flintlock pistol in a hip holster, faint runes glowing on the barrel, soot on the fingertips.",
+        "skills": [
+          {
+            "skill": "firearms",
+            "modifier": 10
+          },
+          {
+            "skill": "spellcasting",
+            "modifier": 5
+          },
+          {
+            "skill": "fire_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Powder-Dry Loading",
+          "Spell-Loaded Round"
+        ],
+        "startingItems": [
+          {
+            "item": "Flintlock Pistol",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1417
+      }
+    }
+  }
+}

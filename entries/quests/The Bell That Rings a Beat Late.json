@@ -1,0 +1,33 @@
+{
+  "The Bell That Rings a Beat Late": {
+    "id": "The Bell That Rings a Beat Late",
+    "components": {
+      "Quest": {
+        "name": "The Bell That Rings a Beat Late",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Demon Lord's Army, by a rescue contract posted at the Egg Station and in Port Noctara",
+        "mainObjective": "Find the lost Army survey sloop in the Steam Walls and bring its crew home",
+        "questLocation": "The Steam Walls",
+        "questStatement": "B-rank rescue, 600 Gold: an Army survey sloop has been lost in the Steam Walls for a week and its bell still rings every hour, Army code for crew alive and aground. Every ship that went in to look heard it from three directions at once and came out again, and the crew's water will not last much longer.",
+        "questDesignBrief": "A navigation puzzle in white, roaring steam. The steam elementals repeat sounds and ring the bell back from every bank; the true bell rings a beat late, because the sloop's cook rings it by hand and counts slowly. A listener at the bow, a sharp ear, wind magic that parts a bank or a patient count finds it. The Rust Reef pulls compasses off by a quarter, the Simmer Flats boil a grounded ship slowly, and a deck without a ward blisters. The three contradictory bell codes mean every ship met in the steam is a friend, a surrender or an Army challenge. The crew has three days of water.\nComplication: the sloop's charts show a line of new pillars rising north from the Black Smoker Spires toward the coast; the Army will want them sealed and the Guild will want them copied.\nPays: the Army pays 600 Gold for the crew home alive and the Egg Station's cook gives a year of free eggs; the Guild pays 100 for a copy of the charts.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lost Army survey sloop's crew has been brought out of the Steam Walls alive and the Army's rescue contract has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "listener",
+        "status": "hidden",
+        "objectives": {
+          "listener": true,
+          "reef": true,
+          "hpUWelkw": true,
+          "EfW1lXMF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 353
+      }
+    }
+  }
+}

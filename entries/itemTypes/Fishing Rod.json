@@ -1,0 +1,30 @@
+{
+  "Fishing Rod": {
+    "id": "Fishing Rod",
+    "components": {
+      "ItemDefinition": {
+        "name": "Fishing Rod",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A jointed ash rod with a horsehair line, bone hooks and a cork float, bought by Visitors who have read about slow lives. Marisol's quay and Hajimari's stream both yield dinner to patience; a sea serpent snaps it. About 6 Gold. [ Marisol tackle stall | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

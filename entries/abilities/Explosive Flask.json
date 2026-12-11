@@ -1,0 +1,29 @@
+{
+  "Explosive Flask": {
+    "id": "Explosive Flask",
+    "components": {
+      "Ability": {
+        "name": "Explosive Flask",
+        "description": "Hurl a flask that bursts on impact in fire, acid or freezing mist, dealing damage of that type to everything within a few paces. A satisfying shatter and a coloured cloud. Costs one prepared flask from your kit and a throwing check. Allies in the cloud are not spared, a strong wind spoils the spread, and carrying too many flasks is a known way to die.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Alchemist",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "amount": 10
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  }
+}

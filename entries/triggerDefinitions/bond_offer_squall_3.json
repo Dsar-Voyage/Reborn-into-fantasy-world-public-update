@@ -1,0 +1,45 @@
+{
+  "bond_offer_squall_3": {
+    "id": "bond_offer_squall_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_squall_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Squall Highcote",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Squall: Seven Dawns Running",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Squall: Thunder Over Stormcrown"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Squall: Seven Dawns Running"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Squall Highcote trusts the party enough to ask, not meeting their eye, whether they will still be on the island tomorrow. Next time Squall shares a scene with them, Squall raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 520
+      }
+    }
+  }
+}

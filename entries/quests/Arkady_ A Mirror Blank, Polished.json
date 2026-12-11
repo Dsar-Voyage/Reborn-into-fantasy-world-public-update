@@ -1,0 +1,33 @@
+{
+  "Arkady: A Mirror Blank, Polished": {
+    "id": "Arkady: A Mirror Blank, Polished",
+    "components": {
+      "Quest": {
+        "name": "Arkady: A Mirror Blank, Polished",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Arkady, who has been polishing something in the evenings and hiding it",
+        "mainObjective": "Walk the Glass Flats with Arkady at sunset and answer what he gives you",
+        "questLocation": "Obsidian Fields",
+        "questStatement": "For a week Arkady has polished a mirror blank in the evenings and hidden it under his coat whenever anyone comes near. He asks the player to walk out onto the Glass Flats with him at sunset because there is something about the strata he wants to show them. He is nervous, which in Arkady means even more articles dropped than usual.",
+        "questDesignBrief": "The Heart Event. Arkady courts the Visitor way, shyly and late, with a mirror blank polished for one person and a long explanation of its geology; he is interested in women, amicably divorced on Earth and still a little sad about it. At sunset he gives it and explains, with diagrams, why it is his best cut. As friendship, it is a gift to a colleague who listened. Either ending completes it: deep friendship, or romance only if both want it, by his Romance Style and the player's choice, never the score. A Child, Teenager or Not Interested player gets the friendship, and so does anyone he is not drawn to, warmly and with a story about strata; romance stops at a kiss, then fade to black.\nComplication: the ash wraiths walk west at dusk, and one stops to look at the two of them.\nPays: trust; the polished mirror blank (a story token, not an inventory item) and a standing seat in the front row of his lectures.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Arkady has given the party the polished mirror blank on the Glass Flats at sunset, and they have settled what it means, as friends or as a couple by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+        },
+        "activeObjectiveId": "walk",
+        "status": "hidden",
+        "objectives": {
+          "walk": true,
+          "strata": true,
+          "gift": true,
+          "f53yULdk": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 450
+      }
+    }
+  }
+}

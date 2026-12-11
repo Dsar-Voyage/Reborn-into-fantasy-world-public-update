@@ -1,0 +1,24 @@
+{
+  "Great Flood of Judgement": {
+    "id": "Great Flood of Judgement",
+    "components": {
+      "Ability": {
+        "name": "Great Flood of Judgement",
+        "description": "Capstone. Call a wall of water down a valley that sweeps the battlefield clean: water damage to every foe in it, siege engines tumbled, fires out, and then the water recedes gently and leaves the grass standing. Kingdoms retell it as the day the river took a side. Once a year; the farmers downstream must be warned, because they will be wet. Costs all your mana and a day of fever. Flyers rise above it, a great earth mage can wall it, and anything that lives in water thinks it was a lovely day.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 511
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "The Collared Bear of Ironfur Hollow": {
+    "id": "The Collared Bear of Ironfur Hollow",
+    "components": {
+      "Quest": {
+        "name": "The Collared Bear of Ironfur Hollow",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Court rangers on the Ironfur Hollow hide rota",
+        "mainObjective": "Find the ranger who collared the she-bear and see the collar upheld before the Court declares it void",
+        "questLocation": "Ironfur Hollow",
+        "questStatement": "D-rank request through the Ranger Lodge at Lindmere: an old she-bear has come to the salmon run wearing a collar of elven silver with a ranger's oath-knot, and no living ranger swore it. The Court wants to know whose it is before it rules the collar void, and a noble hunting party from Aurelis wants her pelt.",
+        "questDesignBrief": "A tracking quest with a dead man's lawsuit at the end. The ranger who swore the collar resigned thirty years ago and the Court declared him lost this summer; he lives beside the bears and keeps a journal at the Lost Ranger Camp. Approaches: read the new journal and follow its entries to the Root Cave; follow the she-bear's tracks; ask the bears, who sit down when they want to talk; or wait at the Honey Oak at dusk. Then the ranger needs someone living to file his claim before the Court in Lindmere. Fighting an ironfur bear is a D-rank problem per bear, and harming the collared one is a crime against the Court.\nComplication: the noble's hunting party arrives with a paid Lindmere guide in the middle of it, and a pelt shot in the hollow would end the case and start a bear war.\nPays: the Court pays 120 Gold through the Ranger Lodge for the ranger found and his claim filed; the noble offers 150 Gold for the pelt, which is evidence of a crime and buys a trial.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lost ranger has been found alive, his collar claim has been put before the Court and upheld, and the collared she-bear is unharmed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "yTIcsTTH",
+        "status": "hidden",
+        "objectives": {
+          "ranger": true,
+          "claim": true,
+          "yTIcsTTH": true,
+          "II-HPo6P": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 162
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Audience with the Crown": {
+    "id": "Audience with the Crown",
+    "components": {
+      "Quest": {
+        "name": "Audience with the Crown",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Royal Court of Verdania",
+        "mainObjective": "Attend the royal audience and settle the terms of the Hero's service",
+        "questLocation": "Aurelis",
+        "questStatement": "Hero's Journey: the summoned Hero has been granted a formal audience with the king and the Council of noble houses, who will state what the Kingdom expects and what it offers in return. The court has already written the answer it wants, and the Hero has one day to find out what it is.",
+        "questDesignBrief": "The opening of the Hero's chain. The court is courteous and has agendas: a Council faction wants a weapon, the Church wants a symbol, someone wants the Hero gone, and the Visitors' Lodge has already established in court that a summoned Hero is a guest and not property. The player may accept, bargain, refuse, or demand answers about going home. The court is authored: Gondebaud Valdemaire on the throne, Ambroise vel Quillon with the terms, Corentin Valdemaire watching.\nComplication: the terms were drafted by the same house that is quietly paying for a second, unsanctioned summoning, and accepting them as written binds the Hero to that house's war.\nPays: no Gold up front; the stake is the Hero title, a royal stipend and the Crown's trust, or the Hero's freedom.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The audience has ended with the Hero's terms of service accepted, renegotiated or refused in front of the court. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "audience",
+        "status": "hidden",
+        "objectives": {
+          "audience": true,
+          "commission": true,
+          "GHzeCW0r": true,
+          "j8B0IQQ-": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  }
+}

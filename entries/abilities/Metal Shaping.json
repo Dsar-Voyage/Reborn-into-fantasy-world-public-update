@@ -1,0 +1,24 @@
+{
+  "Metal Shaping": {
+    "id": "Metal Shaping",
+    "components": {
+      "Ability": {
+        "name": "Metal Shaping",
+        "description": "Bend, soften, sharpen or reshape metal by touch: open a lock, blunt a blade, mend a chain, pull the nails from a door. The metal flows like warm wax under your hands. Grants the bonus to blacksmithing and thievery on metal. Costs mana by mass. Enchanted or mithril items resist, and a sword you are holding cannot be shaped mid-swing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Metal Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 166
+      }
+    }
+  }
+}

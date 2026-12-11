@@ -1,0 +1,49 @@
+{
+  "q03_monkeybath_egg": {
+    "id": "q03_monkeybath_egg",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_monkeybath_egg",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Monkeybath Shrine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Offering Box"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Egg Under the Shrine Floor",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Has the party paid the toll and is spending time at Monkeybath Shrine's offering box or hall, talking with the keeper, or asking for work or why the floor is warm?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Egg Under the Shrine Floor"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): by the offering box the thin old keeper finishes entering the party's fruit toll in his ledger, then turns the page and taps a new entry: 'Expenses, unusual: one egg, salamander'. He explains in a low voice, with an eye on the monkeys, that the young males hid it under the floor, that the boards are warm and smell of smoke, and that its mother is coming up the ridge. He offers 30 Gold of his own savings to have it returned. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
+  }
+}

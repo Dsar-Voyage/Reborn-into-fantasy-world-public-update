@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Promoted on the Assembly Line": {
+    "id": "__generated_quest_progress__/Promoted on the Assembly Line",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Promoted on the Assembly Line",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All four members of the missing Guild party have left Rustgear Deepworks through the gate, clocked out, and returned to the Guild. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Promoted on the Assembly Line"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Festival Fireworks Finale": {
+    "id": "__generated_quest_progress__/Festival Fireworks Finale",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Festival Fireworks Finale",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fireworks have gone up over Marisol harbour on festival night. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Festival Fireworks Finale"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

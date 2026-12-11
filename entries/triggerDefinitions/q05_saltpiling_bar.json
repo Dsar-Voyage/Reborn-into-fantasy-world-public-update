@@ -1,0 +1,49 @@
+{
+  "q05_saltpiling_bar": {
+    "id": "q05_saltpiling_bar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_saltpiling_bar",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Saltpiling"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shipping Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Over the Bar at Spring Tide",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Shipping Office, reading the depth slate, buying passage or asking about the ship outside the bar?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Over the Bar at Spring Tide"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a weathered captain dripping from his morning boat leans on the Shipping Office counter beside the depth slate and asks the party if they take escort work at sea. His ship has waited outside the bar for weeks; the next spring tide crests after dark in three nights and he means to cross on it, council or no council. He pays 140 Gold, D rank, on tying up in harbour. The player may refuse; he asks the next captain's guards."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 200
+      }
+    }
+  }
+}

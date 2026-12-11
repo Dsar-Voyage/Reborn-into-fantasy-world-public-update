@@ -1,0 +1,24 @@
+{
+  "Whirlpool Escape": {
+    "id": "Whirlpool Escape",
+    "components": {
+      "Ability": {
+        "name": "Whirlpool Escape",
+        "description": "Caught in a whirlpool or a sea monster's suction, stop fighting and swim with the spin, wider and wider, until it throws you clear. Grants the bonus to the escape for you and anyone holding onto you. Costs stamina and your sense of direction, which comes back in about an hour. Once a day. Sailors at Port Town Marisol have a song about you within a season. Magic whirlpools may have no outside edge, and the monster is still hungry.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1121
+      }
+    }
+  }
+}

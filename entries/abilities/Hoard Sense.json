@@ -1,0 +1,24 @@
+{
+  "Hoard Sense": {
+    "id": "Hoard Sense",
+    "components": {
+      "Ability": {
+        "name": "Hoard Sense",
+        "description": "Close your eyes and breathe in: you smell gold, gems, enchanted items and anything else valuable within a large building, a dungeon floor or a village street, and know roughly what it is worth and where it is hidden. The bonus applies to searching for it, appraising it or haggling over it. Costs nothing but a turn of sniffing. It finds wealth, not traps or people, and leaving the best piece behind physically hurts.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dragon Hatchling",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 1360
+      }
+    }
+  }
+}

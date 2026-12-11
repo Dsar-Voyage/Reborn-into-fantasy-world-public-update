@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Ring in a Blue Box": {
+    "id": "__generated_quest_progress__/A Ring in a Blue Box",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Ring in a Blue Box",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The blue velvet box with the ring inside has been recovered from the Harpy Cliffs and returned to the jeweller who posted the reward. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Ring in a Blue Box"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 189
+      }
+    }
+  }
+}

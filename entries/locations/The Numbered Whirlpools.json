@@ -1,0 +1,55 @@
+{
+  "The Numbered Whirlpools": {
+    "id": "The Numbered Whirlpools",
+    "components": {
+      "Location": {
+        "name": "The Numbered Whirlpools",
+        "basicInfo": "The Numbered Whirlpools are the whirlpools that open in the tide race of the Cape Waters at every spring tide, in a band of broken dark-green water about twenty kilometres long south-west of the Lantern Cape where the southern sea's westward current runs into the eastern sea's southward one. Cape Lantern Lighthouse stands two days' sail north-north-east, its light visible all night; Bell Rock is a day east-north-east, the Temple of the Two Currents under a day east-south-east on the floor of the race, and Smugglers' Grotto a day and a half north under the cape cliffs. Every ship rounding the cape either times the race or pays for not timing it.\n\nAt spring tides, twice a month, the race forms whirlpools along the line where the currents meet, always in the same places and always in the same order, and the lighthouse keepers have named and numbered them on the lighthouse chart for three centuries, from Number One, a gentle swirl the cape villages take children to see, to Number Nine, which the chart marks with a single word: do not. Between them run lines of foam, standing waves and slicks of calm water. The chart sells for 1 Gold at the lighthouse and at every cape village, and a pilot who knows the race charges 5 Gold to take a boat through at the wrong hour.\n\nKraken spawn, D rank, feed in the race on the fish the currents throw up, sea serpents pass through in season, and harpies from the cape cliffs hunt the foam lines. Boats that mistime the tide get caught in the slower pools and turn in circles for hours, which is unpleasant and rarely fatal below Number Five. Above it, it is fatal. Cape fishermen work the edges for the fish the race stuns, and the Guild posts kraken-spawn culls at 25 Gold a spawn, paid at Smugglers' Grotto's dock by a clerk who does not ask about the dock.\n\nYou meet cape fishermen in tarred boats, pilots, Saltwind Union crews who know the race better than anyone and charge the most, Guild culling parties, lighthouse keepers out checking the chart, and Visitors in hired boats on the whirlpool ride. The running gag is the ride. A Visitor from the cape villages started taking paying passengers round Whirlpool Three in a broad tub-shaped boat with a padded rail, a copper a turn, calling it a teacup, and it has become the most popular attraction on the cape; the Union has formally objected that whirlpools are a navigational hazard and not entertainment, and then queued for a turn.",
+        "hiddenInfo": "Happening now: at the last spring tide a whirlpool opened between Number Seven and Number Nine where no whirlpool has ever been, wider and deeper than Seven and turning the other way. The lighthouse keepers have drawn it on the chart in pencil as Number Ten with a question mark, a fishing boat that went to look at it has not come back, and the cape villages are arguing about whether to sell a new edition of the chart or a memorial plaque. It will open again at the next spring tide, in nine days.\n\nThe whirlpools are not weather. They are the visible edge of an old quarrel: the race exists because the shrines of the western and eastern currents in the sunken Temple of the Two Currents were built back to back, and their quarrel became a dungeon core. Each whirlpool marks a place where the two currents' strength is exactly equal. Number Ten appeared because the balance has shifted: someone has taken the eastern current's oldest offering from the temple's Flooded Altar, a pearl-inlaid shell, and the western current is winning. If it wins outright, the whirlpools close, the race goes slack, and the serpents that the race keeps off the cape come inshore.\n\nIn play: find the missing fishing boat, which is turning slowly in Number Ten's outer ring with its crew alive and very dizzy; trace the stolen offering to the buyer who took it; pilot a nervous merchant ship through the race at the wrong hour for 30 Gold, past three numbers and a serpent.",
+        "x": -40,
+        "y": 6,
+        "radius": 5,
+        "region": "Cape Waters",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 40
+        },
+        "visualTags": [
+          "whirlpools in dark green water",
+          "lines of white foam crossing the sea",
+          "lighthouse on the horizon",
+          "tub boat spinning on a whirlpool",
+          "kraken spawn in churning current"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5d31dd8-65eb-4337-aeb6-bb542e2bd198.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Whirlpool Three": true,
+          "Whirlpool Seven": true,
+          "The Calm Between": true,
+          "Kraken Feeding Race": true
+        }
+      },
+      "Order": {
+        "order": 186
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Tidal Shove": {
+    "id": "Tidal Shove",
+    "components": {
+      "Ability": {
+        "name": "Tidal Shove",
+        "description": "Draw back both arms and push: a wave rolls out from your hands along a line and sweeps foes off their feet, water damage to everyone in it and a soaking that slows fire mages. Goblin war parties end up in a pile. Costs a good deal of mana. The floor stays wet and slippery for a few turns afterwards, slowing everyone including your own party, and it fills cellars. Very heavy monsters stand firm, flyers ignore it, and on a ship deck it may sweep away the cargo.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 505
+      }
+    }
+  }
+}

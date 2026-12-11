@@ -1,0 +1,24 @@
+{
+  "Living Lightning Body": {
+    "id": "Living Lightning Body",
+    "components": {
+      "Ability": {
+        "name": "Living Lightning Body",
+        "description": "Become a bolt of lightning for one turn: cross a battlefield in a flash, appear on the far side singed and smoking, and leave lightning damage on everything along your path. Armies retell it as the knight who arrived before the thunder. Once a day. Costs most of your mana and some health from burns, and you land on your feet only if you are lucky. The path is a straight line; you cannot turn, stop or avoid an ally in the way, and a grounded rod or a stone wall stops you hard.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 546
+      }
+    }
+  }
+}

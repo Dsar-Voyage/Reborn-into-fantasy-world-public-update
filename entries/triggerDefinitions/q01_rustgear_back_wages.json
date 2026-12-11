@@ -1,0 +1,45 @@
+{
+  "q01_rustgear_back_wages": {
+    "id": "q01_rustgear_back_wages",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_rustgear_back_wages",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rustgear Deepworks"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Requisition for the Governor Wheel"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Centuries of Back Wages",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Centuries of Back Wages"
+          },
+          {
+            "type": "story",
+            "instruction": "BACK WAGES (once): the Guild clerk at the Gate Office waves the party over with a Clans deed-holder in tow. She has read the brass ledger in the Back-Wages Vault: three centuries of refused wages, and a labour law that makes whoever pays them the golems' employer. The Clans offer 400 Gold to settle the Deepworks for good. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

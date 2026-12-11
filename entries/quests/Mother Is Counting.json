@@ -1,0 +1,33 @@
+{
+  "Mother Is Counting": {
+    "id": "Mother Is Counting",
+    "components": {
+      "Quest": {
+        "name": "Mother Is Counting",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the System's hatchling tutorial at the Brood Mother's Trench",
+        "mainObjective": "Survive the trench as a newborn sea serpent, learn where the brood mother went, and bring her the news of her clutch",
+        "questLocation": "The Brood Mother's Trench",
+        "questStatement": "Not a Guild posting, a hatchling's first instinct: the player is the first of the brood mother's clutch to hatch, early, and the brood mother is gone. Gleaners on the Moulting Rocks say she went north days ago, toward Stiltwreck, and an egg boat is waiting off the shell fields for the swell to drop.",
+        "questDesignBrief": "A small monster's odyssey. The hatchling must eat, hide and grow in the Hatchling Shallows among last year's young, keep clear of the rim king and the egg boat's net, and get itself noticed as a person by the Lodge observer (a name, a nod, a wave of the crest). The gleaners know the brood mother went north, and that she can count. Reaching her means a day's swim across the reef to Stiltwreck, where she circles the town at dusk.\nComplication: the egg boat moves in the moment the swell drops, and the observer cannot hold it off alone.\nPays: the brood mother's protection for the season, levels and an evolution, and the Lodge's registration as a talking monster.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The brood mother has been found and has learned of her clutch from the player, or has returned to the trench because of what the player did. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "survive",
+        "status": "hidden",
+        "objectives": {
+          "survive": true,
+          "noticed": true,
+          "where": true,
+          "mother": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 424
+      }
+    }
+  }
+}

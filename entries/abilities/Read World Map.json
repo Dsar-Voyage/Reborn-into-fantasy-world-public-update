@@ -1,0 +1,24 @@
+{
+  "Read World Map": {
+    "id": "Read World Map",
+    "components": {
+      "Ability": {
+        "name": "Read World Map",
+        "description": "Unfold a map of the world in the air before you, showing terrain, roads, towns and the location of anyone you know within a day's travel as glowing pins. Grants the bonus to navigation. Costs a little mana. Dungeons show only their entrance, concealed people do not appear, and the Demon Continent's interior is a blur until you have stood in it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "World Map",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 113
+      }
+    }
+  }
+}

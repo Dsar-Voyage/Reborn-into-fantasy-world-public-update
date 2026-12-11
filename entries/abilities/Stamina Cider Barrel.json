@@ -1,0 +1,24 @@
+{
+  "Stamina Cider Barrel": {
+    "id": "Stamina Cider Barrel",
+    "components": {
+      "Ability": {
+        "name": "Stamina Cider Barrel",
+        "description": "Press a season's apples into a barrel of cider brewed with a little stamina herb: crush, press, ferment and age it in a cool cellar. After a march or a battle, a mug restores a solid share of stamina to everyone in the party and the camp's mood lifts. One barrel per season of apples. Too much makes the party sleepy and slow. It restores stamina, not mana or health, and spoils in heat if it is not kept cool. Farms with apple trees hire you every autumn, and apple thieves steal your trees first.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1023
+      }
+    }
+  }
+}

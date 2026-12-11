@@ -1,0 +1,49 @@
+{
+  "q07_galley_flooded_brig": {
+    "id": "q07_galley_flooded_brig",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_galley_flooded_brig",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Galley of the Lost Writ"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Flooded Brig"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Hearing for the Flooded Brig",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party exploring the Flooded Brig, or talking to the drowned prisoners in the galley's cells?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Hearing for the Flooded Brig"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in the cells of the Flooded Brig three drowned officers rise from the black water and stand to attention behind the bars. The eldest gives his name, rank and ship, and asks, with perfect formality, whether the party will carry their account to the Castle and see them heard, and unlock the door if convenient. The paymaster, he adds, owes witnesses a fee. Two or three sentences; the player may refuse, and the officers will thank them anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 286
+      }
+    }
+  }
+}

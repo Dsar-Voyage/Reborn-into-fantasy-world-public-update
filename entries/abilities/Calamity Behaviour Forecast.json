@@ -1,0 +1,24 @@
+{
+  "Calamity Behaviour Forecast": {
+    "id": "Calamity Behaviour Forecast",
+    "components": {
+      "Ability": {
+        "name": "Calamity Behaviour Forecast",
+        "description": "Predict, once a season, when and where a Calamity-grade monster will wake or move next, from earth tremors, bird flights and old prophecies. Evacuations can begin a week early and the Verdanian Crown asks for your forecast first. Nobody will want to believe you: lords call you a doom-sayer and merchants accuse you of hurting trade. Costs a week of study. The forecast gives a region and a span of days, never an exact hour, and a monster that knows it is being watched may wait out of spite.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 822
+      }
+    }
+  }
+}

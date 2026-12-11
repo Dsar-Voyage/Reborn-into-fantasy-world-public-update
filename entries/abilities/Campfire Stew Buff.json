@@ -1,0 +1,24 @@
+{
+  "Campfire Stew Buff": {
+    "id": "Campfire Stew Buff",
+    "components": {
+      "Ability": {
+        "name": "Campfire Stew Buff",
+        "description": "Simmer a camp stew in a single pot over an hour: whatever the forest offered, dried meat, a turnip, a pinch of the salt you guard like treasure. Everyone in the party who eats a bowl recovers a solid share of stamina after a long walk or a hard fight, and the watch rota stops being an argument. Costs an hour, a pot, a fire and something to put in it; an empty pot makes hot water and disappointment. It cannot be eaten in combat, does nothing for mana or wounds, and a second bowl the same night only makes people sleepy.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 897
+      }
+    }
+  }
+}

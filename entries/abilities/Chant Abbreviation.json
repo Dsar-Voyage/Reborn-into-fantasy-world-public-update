@@ -1,0 +1,24 @@
+{
+  "Chant Abbreviation": {
+    "id": "Chant Abbreviation",
+    "components": {
+      "Ability": {
+        "name": "Chant Abbreviation",
+        "description": "Skip to the last line of the chant and cast a turn faster, gesture and all, while the examiner at the Red Tower clutches the bridge of their nose. Fire stays fire and ice stays ice, but the spell loses a little of its bite, and the mana cost stays the same. Works on any spell you already know by heart. It cannot shorten a ritual or a grand spell, and a caster who is interrupted on the one line left has nothing to fall back on: the spell is simply lost and the mana with it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 465
+      }
+    }
+  }
+}

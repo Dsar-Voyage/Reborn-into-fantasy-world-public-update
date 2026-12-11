@@ -1,0 +1,25 @@
+{
+  "milestone_level_70": {
+    "id": "milestone_level_70",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_70",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 70
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=70,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the character is now a strategic fact. Two kingdoms send envoys in the same week and both pretend it is a coincidence; a treaty somewhere has a clause about them; merchants raise prices when they enter a shop because they assume the bill goes to a crown. The Goddess, in person this time and slightly out of breath, visits for a few minutes, says she is proud and asks them not to break anything important. The System awards a title in brackets. Do not repeat the Guild's S-rank promotion; this is how the wider world takes it.\"});effects.push({type:'write-boolean',key:\"ms_level_70_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
+      }
+    }
+  }
+}

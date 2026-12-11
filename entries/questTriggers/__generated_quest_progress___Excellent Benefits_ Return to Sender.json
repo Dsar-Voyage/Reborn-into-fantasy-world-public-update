@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Excellent Benefits: Return to Sender": {
+    "id": "__generated_quest_progress__/Excellent Benefits: Return to Sender",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Excellent Benefits: Return to Sender",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Recruiter With Excellent Benefits' drive at Haverly has been stopped or its twenty-year clause struck or exposed so the farmhands sign with open eyes, and the party has dealt with the farmhands' grievances in some way. A plan does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Excellent Benefits: Return to Sender"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 366
+      }
+    }
+  }
+}

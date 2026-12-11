@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Appeal Against a Cat": {
+    "id": "__generated_quest_progress__/Appeal Against a Cat",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Appeal Against a Cat",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "An appeal against the mistaken cat grant has been filed with standing and heard in the Hearing Room, and the grant is stayed or undone before the Departure Gate turns. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Appeal Against a Cat"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 335
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "Crystal Rush Camp": {
+    "id": "Crystal Rush Camp",
+    "components": {
+      "Location": {
+        "name": "Crystal Rush Camp",
+        "basicInfo": "Crystal Rush Camp is a prospectors' camp at the foot of the Army track in the west of the Cinder Highlands, pitched in a basin of grey pumice where the track from the Hot Spring Valleys climbs onto the lava fields, and the starting point for anyone hunting fire crystals in the tubes of Mount Cinder and the lesser cones around it. Mount Cinder's Salamander Slopes are about 81 km north-north-east, under three days on foot; the Pilgrims' Ember Seat about 73 km north; Troll Gorge Springs about 45 km west down the track; the Salamander Kings' Court about 55 km east over the lava; and the cliffs above the Boiling Sea Egg Station about 25 km south. The Army track caravan runs from Ember Springs in two days for 10 Gold, and the Ashwalker water caravan comes south from Pumicefall Camp in the Ash Plains in five days for 15.\n\nNobody governs it; the Army maps the highlands and leaves the camp alone. The Merchant's Guild keeps a licensed assayer, who weighs, grades and buys crystals and registers claims; an Ashwalker water-seller of the Ashwalker Kin keeps the barrels; and between them they are the only two people in the camp who make money reliably. Who you meet are prospectors of every race and level of luck, crews of three to six with picks and ropes, a cook selling stew, Guild parties hired as claim guards, Army surveyors, buyers from Port Noctara, and the occasional Syndicate broker asking the price of things that are not for sale.\n\nThe camp is famous for fire crystals, red-gold crystals that grow in the lava tubes and hold flame for years. The assayer pays 150 Gold for a small one, 800 for one the size of a fist, and for a flawless one whatever her letter of credit will stand; registering a claim costs 5 Gold, assay 2 Gold a stone, a bunk 2 Gold a night, a bowl of stew 1, and water 1 Gold a cup, which is the price that matters. Claim guards earn C-rank wages, 150 to 400 Gold a contract. Monsters run C to B around the camp: salamanders in every vent, basilisks and cockatrices on the warm rock, fire elementals on the lava at night and a wyvern now and then.\n\nThe running gag is the bell. A brass bell hangs from a tripod in the middle of camp, and the custom is that a crew that strikes it rich rings it, so the whole camp may come and witness the claim. It has been rung falsely so often, at a lump of red glass, a sunset on wet rock or a crew that simply wanted company, that nobody gets up any more. This week it was rung at midnight by a crew of three dwarves who had found a crystal the size of a cart, and the whole camp slept through it.",
+        "hiddenInfo": "Happening now: three crews have filed claims on the same crystal. The dwarves who found it filed at dawn; a demon crew filed at the same minute, claiming the tube by an older survey; and a Syndicate-backed crew filed an hour before both, by a clock the assayer has since found to be fast. The crystal, a single red-gold mass the size of a cart in a tube a day's walk east of camp, is worth more than the whole camp and every claim in the highlands together. Three crews are camped at the tube mouth with weapons, the assayer has sealed the Claim Office until she can rule, and the water-seller has doubled the price of water.\n\nThe structural secrets: the tube belongs to neither the dwarves nor the demons. It is the far western end of the Salamander Kings' Court, whose tubes run fifty kilometres under the lava, and a salamander herald has already crawled out of the rock at the tube mouth and announced in a voice of fire that the crystal belongs to the salamander king's treasury and a fourth claim is lodged. Nobody at the camp has decided whether a monster can file. The assayer has been weighing light for years, a twentieth on every crystal, and sending the difference to her own account in Port Noctara; the Ashwalker water-seller knows, because she weighs water the same way, and the two have an understanding.\n\nIn play: guard the tube for one crew and keep the other two from starting a war; argue a salamander's claim before the assayer, or against it; or find out which clock was fast and who wound it.",
+        "x": -38,
+        "y": -43,
+        "radius": 2,
+        "region": "Cinder Highlands",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Ashwalker Kin",
+          "Merchant's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 35,
+          "max": 60
+        },
+        "visualTags": [
+          "grey heatproof tents in a pumice basin",
+          "red-gold fire crystals on brass scales",
+          "iron water barrels round a strike bell",
+          "map pinned thick with claim numbers"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f87186a5-40c3-4886-978c-13e953da07db.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Claim Office": true,
+          "Assay Tent": true,
+          "Heatproof Bunkhouse": true,
+          "Water Barrels": true
+        }
+      },
+      "Order": {
+        "order": 207
+      }
+    }
+  }
+}

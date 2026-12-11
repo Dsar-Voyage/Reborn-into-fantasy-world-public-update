@@ -1,0 +1,24 @@
+{
+  "Spear Wall": {
+    "id": "Spear Wall",
+    "components": {
+      "Ability": {
+        "name": "Spear Wall",
+        "description": "Set your spear against a charge: any enemy who closes on you this turn takes piercing damage first and is slowed. Visibly a braced, low stance with the butt against the ground. Costs stamina and a turn of movement. Ranged attacks and spells ignore it, and a foe who simply waits leaves you standing there.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spearman",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Is a Fire Pearl a Pearl": {
+    "id": "__generated_quest_progress__/Is a Fire Pearl a Pearl",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Is a Fire Pearl a Pearl",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Court of the Pearl Throne's clerk at the buoy has ruled on the dive captain's fire pearls after hearing the party's case, and the captain has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Is a Fire Pearl a Pearl"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 356
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "shop_potion_buy": {
+    "id": "shop_potion_buy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "shop_potion_buy",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Bb]uy|[Pp]urchase)\\b(?![^.?!]*\\b([Mm]id|[Hh]igh)\\b)[^.?!]*[Hh]ealing [Pp]otion"
+          },
+          {
+            "type": "player-item",
+            "item": "Gold",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Gold",
+            "quantity": 10,
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "item-add",
+            "item": "Low Healing Potion",
+            "quantity": 1,
+            "target": "satisfyingPlayers"
+          },
+          {
+            "type": "story",
+            "instruction": "SHOP COUNTER: the sale is already made in the inventory: 10 Gold paid, one Low Healing Potion received. Narrate the clerk taking the coin and handing over the red vial, one vial per purchase; a buyer who wants more asks again."
+          }
+        ],
+        "recurring": true
+      },
+      "Template": {},
+      "Order": {
+        "order": 687
+      }
+    }
+  }
+}

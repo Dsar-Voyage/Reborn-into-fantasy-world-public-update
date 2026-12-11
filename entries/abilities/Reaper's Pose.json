@@ -1,0 +1,24 @@
+{
+  "Reaper's Pose": {
+    "id": "Reaper's Pose",
+    "components": {
+      "Ability": {
+        "name": "Reaper's Pose",
+        "description": "Stand with the scythe over your shoulder, cloak moving in a wind that may or may not exist, and stare: weaker foes lose their nerve and hesitate for a turn, and some bandits flee. Costs a full turn of posing and nothing else. It looks great. Monsters, undead and anyone who has met a real Necromancer are unimpressed, a foe stronger than you laughs out loud, and you have spent a turn standing still on a hill being dramatic.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 310
+      }
+    }
+  }
+}

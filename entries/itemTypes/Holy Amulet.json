@@ -1,0 +1,30 @@
+{
+  "Holy Amulet": {
+    "id": "Holy Amulet",
+    "components": {
+      "ItemDefinition": {
+        "name": "Holy Amulet",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A small silver disc bearing the Goddess's circle, blessed at a Church altar so that curses slide off it and undead hesitate. Priests give them to the fearful and adventurers buy them before dungeons; vampires and demons find it stings to wear. About 30 Gold. [ Church of the Goddess | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "willpower",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  }
+}

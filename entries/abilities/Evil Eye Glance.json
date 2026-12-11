@@ -1,0 +1,24 @@
+{
+  "Evil Eye Glance": {
+    "id": "Evil Eye Glance",
+    "components": {
+      "Ability": {
+        "name": "Evil Eye Glance",
+        "description": "Meet a foe's eyes and let the curse look out through yours: for two turns their aim wobbles and their luck sours, so their attacks are likelier to miss or fumble, and they take a little curse damage each turn. Costs mana and needs eye contact; a blindfold, a mirrored shield or a holy symbol raised between you breaks it. Animals shrug it off by instinct, and the very drunk never notice it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1419
+      }
+    }
+  }
+}

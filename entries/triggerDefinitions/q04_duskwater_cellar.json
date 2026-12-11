@@ -1,0 +1,45 @@
+{
+  "q04_duskwater_cellar": {
+    "id": "q04_duskwater_cellar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_duskwater_cellar",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "An Invitation on Black Card"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Villa Duskwater"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Nobody Opens the Cellar Door",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Nobody Opens the Cellar Door"
+          },
+          {
+            "type": "story",
+            "instruction": "VILLA DUSKWATER FOLLOW-UP (once): the head butler finds the party alone, which he has plainly arranged, and says that the Church inquisitor has a writ for the cellar. He would like, as a personal favour and against two hundred years of house rule, to know what is behind the oak door before the Church does, because the butlers do not cross the chalk line. 160 Gold. The party may decline; he will thank them and go back to the silver."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 156
+      }
+    }
+  }
+}

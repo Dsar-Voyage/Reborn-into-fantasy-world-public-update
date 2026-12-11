@@ -1,0 +1,24 @@
+{
+  "Spirit Call": {
+    "id": "Spirit Call",
+    "components": {
+      "Ability": {
+        "name": "Spirit Call",
+        "description": "Ask the nearby spirits of wind, water, stone or flame for a small favour: a gust, a ripple, a lifted rock, a flame that leans. Motes of light gather at your call and the element moves on its own. Costs mana and only works where the element is present; no fire spirit comes to a flooded cave. Spirits ignore the rude and the heavily cursed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spirit Mage",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

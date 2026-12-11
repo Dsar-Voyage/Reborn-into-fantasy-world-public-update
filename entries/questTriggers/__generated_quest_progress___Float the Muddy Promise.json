@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Float the Muddy Promise": {
+    "id": "__generated_quest_progress__/Float the Muddy Promise",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Float the Muddy Promise",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The 'Muddy Promise' has been floated off the Silt Plume Bar and is under way with her passengers safe. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Float the Muddy Promise"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 300
+      }
+    }
+  }
+}

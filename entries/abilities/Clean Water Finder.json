@@ -1,0 +1,24 @@
+{
+  "Clean Water Finder": {
+    "id": "Clean Water Finder",
+    "components": {
+      "Ability": {
+        "name": "Clean Water Finder",
+        "description": "Find drinkable water anywhere near rivers, woods or hills within an hour: a spring under the ferns, a clean seep in the rock, a stream above the deer's crossing. The party avoids the stomach sickness that dirty water brings and the bonus applies to resisting it. Costs an hour of walking and looking. Deserts take a day and the Ash Plains longer, swamp water still needs boiling, and a spring that tastes of iron may be a monster's pool.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "survival",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 441
+      }
+    }
+  }
+}

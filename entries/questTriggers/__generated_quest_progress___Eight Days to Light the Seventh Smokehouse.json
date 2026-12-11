@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Eight Days to Light the Seventh Smokehouse": {
+    "id": "__generated_quest_progress__/Eight Days to Light the Seventh Smokehouse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Eight Days to Light the Seventh Smokehouse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The seventh smokehouse has smoked and sold its first batch of herring and is still held by the player after the Herring Fair, or the player has knowingly sold the lease. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Eight Days to Light the Seventh Smokehouse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 406
+      }
+    }
+  }
+}

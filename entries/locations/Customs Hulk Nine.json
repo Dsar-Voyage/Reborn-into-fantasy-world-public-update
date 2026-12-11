@@ -1,0 +1,55 @@
+{
+  "Customs Hulk Nine": {
+    "id": "Customs Hulk Nine",
+    "components": {
+      "Location": {
+        "name": "Customs Hulk Nine",
+        "basicInfo": "Customs Hulk Nine is the dismasted hull of an old Army warship moored on four anchors in the east of the Eastern Sea Approaches, where Army patrol galleys herd every hull bound for Port Noctara alongside it for inspection. It lies 45 km north-west of Port Noctara, half a day's sail; Basalt Organ Shore's columns can be heard on still nights a few hours north-east; the Galley of the Lost Writ's reef ledge is a little under half a day south-west; and Halfway Isle is a day and a half west-south-west on the packet's line. The hull is black, broad and barnacled to the waterline, its gunports glazed with green glass and its main deck roofed with crimson canvas, and the number nine is painted on both bows in letters taller than a person. By night red lanterns burn at the deck's four corners and a blue mana-lamp at the masthead stump, so ships from the west see her long before the cliffs, and the patrol galleys circle her slowly like sheepdogs.\n\nA demon customs captain runs it, a tall and immaculate officer with a single gold earring and a ledger chained to her wrist, who in thirty years has never lost a form. Under her serve a dozen officers of every people of the continent: dark elf clerks, an undead tally-keeper, two oni who hold the boarding ropes, and an imp who carries the stamps. Every passenger fills in an arrival form in triplicate; every ship pays an inspection fee of 2 Gold and every cargo is appraised. Any monster aboard needs its own declaration, 1 Gold a head, and to the Army a monster is anything whose status says so, including tamed beasts, awakened slimes, a mimic travelling as luggage and, at least once, a party member who had not realised. An undeclared monster is fined 20 Gold, and the fine has its own form.\n\nShips cleared at Hulk Nine get a crimson pennant that spares them a second inspection at the Customs Quay, which is why captains come willingly. The hulk sells water at a copper a barrel, a meal of fish soup at 1 Gold, and a hammock for the night at 2 to crews waiting on a tide or a decision. The Army pays escort bounties from here for ships harried by sea serpents, which run C rank and fight a rank harder on this side of the sea.\n\nYou meet nervous passengers clutching their forms, merchant captains in their best coats, smugglers who have done this many times and look bored, Saltwind Union crews with receipts for everything, and Visitors trying to work out whether their familiar counts. The running gag is the declaration booth, where travellers honestly try to classify what they are travelling with, and the captain's register of past declarations is the most read book on the hulk: it includes 'one mother-in-law (disputed)'.",
+        "hiddenInfo": "Happening now: the Verdanian trader 'Gull's Patience' came alongside two days ago with a perfectly filled monster declaration, 'one, mimic, awake, wishing to immigrate', signed in a tidy hand, and no mimic can be found aboard. The captain will not clear a ship with an open declaration, the trader's crew sleep complaining in the hulk's hammocks at 2 Gold a night, and the cook has noticed a galley sea chest keeps moving closer to the stove.\n\nThe mimic is real and terrified. It filled in the form itself, honestly, because a Visitor in Marisol said the Demon Continent treats awakened monsters as citizens, then panicked at the sight of the oni and hid in plain sight as a chest. The captain's own secret is older. Hulk Nine was the sister ship of the Army galley that sank on the reef ledge to the south-west a century ago, carrying the original Charter of Passage, the document that makes every ship's papers valid. The captain has never lost a form because she never received that one, and for thirty years has stamped every clearance 'provisional pending Charter' in very small letters that nobody has ever read. If the Charter is never found, every clearance she has given is technically void, and the Syndicate's lawyers in Port Noctara have quietly begun asking to see old forms.\n\nIn play: find the mimic and talk it through its declaration before the oni find it first; help the captain recover the Charter from the Galley of the Lost Writ without the Army learning why she needs it; carry a fine notice to a Syndicate captain who has refused to declare whatever is knocking inside his hold.\n\nThe galleys' ledger of every Verdanian name crossing passes through the Hulk, and a Demon General's officers now copy it before the Army's clerks see it; nobody aboard admits it, making the General a fourth party in the hunt for the Charter.",
+        "x": 6,
+        "y": 1,
+        "radius": 2,
+        "region": "Eastern Sea Approaches",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 50
+        },
+        "visualTags": [
+          "black dismasted hulk on four anchors",
+          "giant number nine painted on the bow",
+          "crimson canvas over the deck",
+          "customs officers on a rope ladder"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/198b2009-797f-4150-869b-17115f4b6f54.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Boarding Ladder": true,
+          "Form Desk": true,
+          "Monster Declaration Booth": true
+        }
+      },
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

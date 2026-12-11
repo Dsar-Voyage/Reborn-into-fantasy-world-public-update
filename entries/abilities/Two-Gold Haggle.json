@@ -1,0 +1,24 @@
+{
+  "Two-Gold Haggle": {
+    "id": "Two-Gold Haggle",
+    "components": {
+      "Ability": {
+        "name": "Two-Gold Haggle",
+        "description": "Haggle any market price down by a fair margin, about a tenth, without souring the merchant: a potion from 10 Gold to 9, a sword from 60 to 54, all with a smile and a sigh about the weather. Grants the bonus to trade for one purchase. Costs a few minutes of polite argument. Some merchants simply will not move, guild shops have fixed prices, and haggling with the same stall twice in a day makes them dig in. It never lowers a price below what the goods cost the seller.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1232
+      }
+    }
+  }
+}

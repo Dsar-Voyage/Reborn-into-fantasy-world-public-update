@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Cut Down the Humming Cocoon": {
+    "id": "__generated_quest_progress__/Cut Down the Humming Cocoon",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Cut Down the Humming Cocoon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The wrapped Court ranger has been cut out of the Cocoon Gallery and brought alive out of Silkdeep Gully to the Webbed Bridge, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Cut Down the Humming Cocoon"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
+      }
+    }
+  }
+}

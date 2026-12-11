@@ -1,0 +1,30 @@
+{
+  "cue_cartographer": {
+    "id": "cue_cartographer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_cartographer",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Cartographer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Mm]ap|[Ss]ketch|[Cc]hart|[Ss]urvey|[Ee]xplor|[Ll]andmark|[Rr]oute|[Cc]ompass|[Dd]raw)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_cartographer',T='Cartographer',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Cartographer: when the party explores, plans a route or looks at a map, the character fixes landmarks and distances the way a surveyor does (walk 30 km a day, cart 40, horse 60). Extra result: they spot one error, blank or deliberate lie on someone else's map, or sketch a usable map of new ground that the Guild buys for 5 to 40 Gold. Every blank on their paper is a quest; guides grow defensive; nobles want the copy with the dragons drawn bigger.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 400
+      }
+    }
+  }
+}

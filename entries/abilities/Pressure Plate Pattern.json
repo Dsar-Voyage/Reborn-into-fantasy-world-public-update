@@ -1,0 +1,24 @@
+{
+  "Pressure Plate Pattern": {
+    "id": "Pressure Plate Pattern",
+    "components": {
+      "Ability": {
+        "name": "Pressure Plate Pattern",
+        "description": "Look down at a beginner dungeon floor and see the pattern: the tiles that are slightly raised, the grout that is too clean, the one stone the goblins walk around. Grants the bonus to spotting pressure plates and simple traps on F and E rank floors. Costs a slow, careful pace. Expert dungeons hide their plates better, magical runes are not tiles, and knowing where a trap is does not disarm it; that still needs thievery.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1148
+      }
+    }
+  }
+}

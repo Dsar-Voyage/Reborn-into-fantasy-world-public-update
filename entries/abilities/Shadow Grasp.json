@@ -1,0 +1,24 @@
+{
+  "Shadow Grasp": {
+    "id": "Shadow Grasp",
+    "components": {
+      "Ability": {
+        "name": "Shadow Grasp",
+        "description": "Point at a foe's shadow and close your fist: the shadows on the floor rise up and grab their ankles, dealing light dark damage and slowing their step so they cannot charge or flee this turn. Costs mana. It needs a shadow to work with, so it fails in full sunlight, under bright magic light or inside a priest's holy glow. Fliers have no grounded shadow to grab, and a strong foe tears free after a single turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 741
+      }
+    }
+  }
+}

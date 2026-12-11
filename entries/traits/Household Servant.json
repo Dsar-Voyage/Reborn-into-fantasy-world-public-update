@@ -1,0 +1,62 @@
+{
+  "Household Servant": {
+    "id": "Household Servant",
+    "components": {
+      "Trait": {
+        "name": "Household Servant",
+        "description": "🫖 Maid or butler to a great house: invisible, indispensable and quietly the most dangerous person in the manor, who knows every door, every secret and how to carry a tea tray through a knife fight. You gain +10 etiquette, +5 cooking, +5 stealth, +2 agility and +20 stamina, and start with a Maid Uniform and Cooking Kit. You are expected to be unseen, and a servant who acts above their station is a scandal.",
+        "traitNarrativeEffects": "Passing through noble life unnoticed is a superpower in court intrigue and a humiliation at a Guild desk. They read a household's moods, serve a flawless dinner and stand behind the villain when it matters. The uniform is a butler's livery or a maid's dress, and either way marks whose house they belong to. Nobles underestimate them, other servants trust them and the Thieves' Guild recruits them. Portrait: a crisp maid or butler uniform in a house's colours, white gloves or an apron, hair neatly arranged, a tray, cloth or small kit at hand; a straight, attentive posture.",
+        "skills": [
+          {
+            "skill": "etiquette",
+            "modifier": 10
+          },
+          {
+            "skill": "cooking",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Perfect Service",
+          "Silent Footsteps"
+        ],
+        "startingItems": [
+          {
+            "item": "Maid Uniform",
+            "quantity": 1
+          },
+          {
+            "item": "Cooking Kit",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

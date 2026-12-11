@@ -1,0 +1,30 @@
+{
+  "craft_brew_mishap": {
+    "id": "craft_brew_mishap",
+    "components": {
+      "TriggerDefinition": {
+        "name": "craft_brew_mishap",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]rew|[Cc]ook|[Bb]ak[ei]|istil|erment|immer|[Gg]rill|[Rr]oast|[Ff]r[yi]|[Mm]ak|[Pp]repar"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "lessThanOrEqual",
+            "value": "E Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const H='alchemy:Alchemist,Cultivator,Slime Herder;cooking:Chef,Street Food Vendor,Caravan Cook,Monster Butcher,Household Servant;brewing:Hedge Witch,Herbal Tea Seller,Village Brewer;medicine:Pharmacist,Healer'.split(';').map(g=>g.split(':')),V=/\\b(brew|cook|bak(e|es|ed|ing)\\b|distil|ferment|simmer|grill|roast|fry|fried)/i,O=/\\b(potion|elixir|salve|pill|stew|soup|curry|meal|dish|dinner|bread|cake|pie|skewer|feast|tea|ale|tonic|remedy|antidote)/i,hit=t=>H.findIndex(g=>g[1].split(',').indexOf(t)>=0),W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>hit(t)>=0)),c=W[0],i=c?hit(TR[c].find(t=>hit(t)>=0)):-1,L=i>=0?H[i][0]:'',ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)/i.test(A)&&(V.test(A)||(/\\b(mak|made|prepar|craft|buil|fix|repair|mend)/i.test(A)&&O.test(A)))&&S.line!==T;const MS='it comes out cursed but useful: it works, and turns the user\\'s hair bright green for an hour#the pot foams over in a small purple eruption: a terrible smell, this batch ruined, sticky eyebrows, nobody hurt#a taster or waiting customer complains loudly and in detail, and half the room now has opinions on the seasoning#the batch comes out alive-ish and harmless: it burbles and follows the cook around; usable, but nobody wants it'.split('#');if(!ok){skip=true}else{const F=S.mf=S.mf||{},k=c+'|b';if(T<(F[k]==null?-99:F[k])+8){skip=true}else{F[k]=T;S.line=T;effects.push({type:'story',instruction:'CRAFTING MISHAP ('+L+'): '+c+'\\'s work goes comically wrong, never cruelly: '+MS[Math.floor(Math.random()*MS.length)]+'. One or two light beats, laughing with '+c+', not at them. This attempt\\'s materials are spent or the product is flawed.'+' It never costs them their own tools. Ignore this if nothing is really being made or mended.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 623
+      }
+    }
+  }
+}

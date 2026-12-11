@@ -1,0 +1,24 @@
+{
+  "Heal": {
+    "id": "Heal",
+    "components": {
+      "Ability": {
+        "name": "Heal",
+        "description": "Close wounds on one target with a warm green-white light, restoring a solid portion of health. The classic hands-over-the-wound glow. Costs mana scaled to the wound. It does not cure poison, disease or curses, cannot regrow a limb and does nothing for the undead, who find it painful.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Healer",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

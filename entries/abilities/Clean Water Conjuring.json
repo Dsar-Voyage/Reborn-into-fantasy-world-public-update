@@ -1,0 +1,24 @@
+{
+  "Clean Water Conjuring": {
+    "id": "Clean Water Conjuring",
+    "components": {
+      "Ability": {
+        "name": "Clean Water Conjuring",
+        "description": "Cup your hands or tip an empty waterskin and fill it with clean cold water drawn from the air: a skin, a cauldron or a horse trough, a little mana per bucket. In the Obsidian Fields this saves lives, and caravans will feed you free for it. The water is pure and tastes faintly of rain. It deals no water damage worth the name. In very dry air it takes longer and costs more, it will not make salt water fresh or poison safe, and conjured water poured on a fire still steams like any other.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 500
+      }
+    }
+  }
+}

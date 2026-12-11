@@ -1,0 +1,24 @@
+{
+  "Rune Reading Eye": {
+    "id": "Rune Reading Eye",
+    "components": {
+      "Ability": {
+        "name": "Rune Reading Eye",
+        "description": "Run a fingertip over any rune inscription, on a door, a sword, a tomb or a dungeon wall, and know what it does and who carved it, as a name, a guild mark or a style. Modern runes take a moment and a little mana; ancient ones take an hour of tracing. It tells you what a trap rune will do but not how to disarm it safely. Collectors and merchants at the Night Bazaar hire you for appraisals at five Gold a piece, and forgers despise you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 708
+      }
+    }
+  }
+}

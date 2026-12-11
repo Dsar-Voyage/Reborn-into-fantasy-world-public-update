@@ -1,0 +1,49 @@
+{
+  "q01_tower_palace_writ": {
+    "id": "q01_tower_palace_writ",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_tower_palace_writ",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Tower of One More Floor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ticket Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Serve the Writ on the Guardian",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the tower's ticket gate, reading the ranking board, buying tickets, or asking about the climb or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Serve the Writ on the Guardian"
+          },
+          {
+            "type": "story",
+            "instruction": "A WRIT TO SERVE (once): a senior clerk in a palace sash, flanked by two legion guards and holding a leather tube under her arm, studies the ranking board and then the party. She explains crisply that the tower's shadow touched the Emperor's sundial, that she has a writ for whoever is in charge, and that she will pay 2,000 Gold to anyone who serves it on the guardian at the top. She does not climb stairs. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 58
+      }
+    }
+  }
+}

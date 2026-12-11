@@ -1,0 +1,49 @@
+{
+  "q04_temple_pity_card": {
+    "id": "q04_temple_pity_card",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_temple_pity_card",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Temple of the Fortunate Pull"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pity Counter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Expired Pity Card",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Temple of the Fortunate Pull, pulling, queuing or asking pilgrims and clerks what is going on, rather than just passing on the road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Expired Pity Card"
+          },
+          {
+            "type": "story",
+            "instruction": "TEMPLE OF THE FORTUNATE PULL (once): at the Pity Counter a farmer's wife in her best shawl is shouting about an expired card, her grown son is trying to be invisible, and a clerk is smiling hard. A priest hurries over to the party and asks if they are adventurers: the high priest will pay 15 Gold a head for guards today, no questions. The mother overhears, and asks whose side they are on. The party may decline both."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 164
+      }
+    }
+  }
+}

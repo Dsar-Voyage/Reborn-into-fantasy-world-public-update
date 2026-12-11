@@ -1,0 +1,33 @@
+{
+  "Earmuffs for the Mandrake Choir": {
+    "id": "Earmuffs for the Mandrake Choir",
+    "components": {
+      "Quest": {
+        "name": "Earmuffs for the Mandrake Choir",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a herb gatherer from Lindmere, at the Rose Gate",
+        "mainObjective": "Harvest six whole Mandrake Roots from the Mandrake Choir now that its new harmony cuts through earmuffs",
+        "questLocation": "Briarknot Labyrinth",
+        "questStatement": "E-rank request, from a herb gatherer with bandaged ears: the Mandrake Choir has learned a new harmony this year, the earmuffs that worked last spring let the high note through, and three gatherers have been knocked flat in a week. Lindmere's apothecary needs six whole roots before the winter fevers.",
+        "questDesignBrief": "A harvest that is half music. The party must reach the dead end through the shifting corridors, then pull six mandrakes without being stunned. Thicker earmuffs, wax, silence magic, a counter-song, pulling in perfect unison so the chord cancels, or bargaining with a fairy who knows the harmony all work. Brute force pulls roots mid-scream, and a stunned party in a dead end is a meal for snap-vines. Cutting the hedge or burning the hollow breaks the Court's rules. The choir is a growing thing, so the gatherers always leave the young ones for next year, and so should the party.\nComplication: the choir's new harmony is answering something deeper in the maze, and with every root pulled the brambles to the south creak louder.\nPays: the gatherer pays 45 Gold for the six; any extra roots sell for 30 Gold each at Lindmere, with the Court's leave.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Six whole Mandrake Roots from the Mandrake Choir have been delivered to the herb gatherer, nobody was left stunned in the maze, the Court's rules were kept, and the gatherer has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gatherer",
+        "status": "hidden",
+        "objectives": {
+          "gatherer": true,
+          "choir": true,
+          "harmony": true,
+          "roots": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
+  }
+}

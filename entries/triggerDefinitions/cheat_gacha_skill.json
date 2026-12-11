@@ -1,0 +1,30 @@
+{
+  "cheat_gacha_skill": {
+    "id": "cheat_gacha_skill",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_gacha_skill",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Gacha Skill"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Gg]acha|[Rr]oll the wheel|[Ss]pin the wheel|[Pp]ull the wheel"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Gacha Skill\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length){skip=true}else{const c=W[0],o=S.gacha=S.gacha||{};if(U(o,c)){effects.push({type:'story',instruction:'GACHA SKILL: today\\'s pull is spent; the wheel will not turn again until tomorrow. Nothing happens. One line.'});}else{const tk=/ticket/i.test(AT),pr=!tk&&/(premium|golden|big pull|deluxe)/i.test(AT),cost=tk?0:pr?20:8,m=R('mana',c)[0];if(m<cost){effects.push({type:'story',instruction:'GACHA SKILL: the wheel flickers and dims: '+c+' does not have the '+cost+' mana a pull costs. Nothing comes out.'});}else{o[c]={d:D,t:T};if(cost)effects.push({type:'player-resource',resource:'mana',operator:'subtract',value:cost,target:'satisfyingPlayers'});const r=Math.random()*100,t=pr?(r<20?0:r<55?1:r<85?2:r<96?3:4):(r<45?0:r<78?1:r<93?2:r<98?3:4);const C=['Low Healing Potion','Mana Potion','Stamina Potion','Energy Drink','Travel Rations','Gacha Ticket'];const P=['JUNK: a rock, a single sock or a wooden spoon, worthless and presented with fanfare (flavour; keep it only if they want)','COMMON: exactly one '+C[Math.floor(Math.random()*C.length)]+'; add it to their inventory','RARE: one plain, useful piece of gear worth 20 to 80 Gold that fits the moment (a lantern, a coil of rope, a decent dagger, a cooking pot); add it','EPIC: a Skill Capsule: the System grants one beginner ability that fits a skill they already have, announced in brackets with no numbers','JACKPOT: a Golden Gacha Ticket, or one rare item of real power worth 300 to 1,000 Gold that changes their situation; add it'];effects.push({type:'story',instruction:'GACHA SKILL: '+(tk?'the Gacha Ticket tears (remove one Gacha Ticket; if '+c+' holds none, the pull fails and nothing comes out)':'the pull costs '+c+' '+cost+' mana (already deducted; do not deduct again)')+'. The wheel spins and a capsule pops out: '+P[t]+'. The Goddess, somewhere, finds this funny.'});}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 483
+      }
+    }
+  }
+}

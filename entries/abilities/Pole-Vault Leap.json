@@ -1,0 +1,24 @@
+{
+  "Pole-Vault Leap": {
+    "id": "Pole-Vault Leap",
+    "components": {
+      "Ability": {
+        "name": "Pole-Vault Leap",
+        "description": "Plant the butt of the shaft, run and vault over a wall, a ditch, a fallen cart or a very surprised goblin, landing on the far side ready to fight. Light stamina. The spear must find solid ground to plant on, so mud, deep sand, ice and a wooden deck in a swell defeat it, and it carries only you and what you hold. Ceilings in the First Dungeon are low enough that the vault ends in your head and the stone.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
+      }
+    }
+  }
+}

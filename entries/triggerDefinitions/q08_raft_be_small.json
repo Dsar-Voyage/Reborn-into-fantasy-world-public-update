@@ -1,0 +1,49 @@
+{
+  "q08_raft_be_small": {
+    "id": "q08_raft_be_small",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_raft_be_small",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Serpent Watchers' Raft"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lab Cabin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Be Small for a Week",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Serpent Watchers' Raft with the scholar, or asking about the count, the serpents or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Be Small for a Week"
+          },
+          {
+            "type": "story",
+            "instruction": "RAFT OFFER (once): in the cramped Lab Cabin the scholar pours tea, finds her spectacles on her head, and explains that her guards leave on the next supply boat while the count is still rising. She offers their unspent wage, 180 Gold, and a signed Serpent Almanac for anyone who stays until the rising ends, and points, without irony, at the Be Small board on the mast. The player may refuse; she will stay either way."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
+      }
+    }
+  }
+}

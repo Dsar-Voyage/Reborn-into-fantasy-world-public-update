@@ -1,0 +1,24 @@
+{
+  "Wilting Hex": {
+    "id": "Wilting Hex",
+    "components": {
+      "Ability": {
+        "name": "Wilting Hex",
+        "description": "Point at a foe and speak a short hex: their grip loosens and their arm grows heavy, so for two turns they take curse damage and their blows land softer. Costs mana and needs line of sight. The hex fades at once if a priest blesses them or they drink holy water, and it does nothing to a golem, which has no strength to sap, only gears. A foe with a strong will may feel it coming and shake it off before the second turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "curse_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 669
+      }
+    }
+  }
+}

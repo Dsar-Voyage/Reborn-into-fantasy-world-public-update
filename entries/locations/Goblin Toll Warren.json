@@ -1,0 +1,59 @@
+{
+  "Goblin Toll Warren": {
+    "id": "Goblin Toll Warren",
+    "components": {
+      "Location": {
+        "name": "Goblin Toll Warren",
+        "basicInfo": "The Goblin Toll Warren is a D-rank dungeon in a worked-out dwarven copper mine on the south side of Gatehold Pass, about two days by cart south-west of Gatehold along an old ore road, two days' walk east of Snowcap Saddle, and two days north-east of Treaty Bridge by the hill tracks. The gate clan abandoned the mine fifty years ago when the copper ran out; a dungeon core took root in its deepest gallery, and a goblin tribe moved in with it and founded a kingdom. The kingdom copies the gate clan's toll system in every detail, in crayon.\n\nThe Toll-King, a hobgoblin in a paper crown, charges adventurers at the door, issues receipts, and fines anyone who kills a goblin without a permit. The gate clan is deeply offended, the Adventurer's Guild is amused, and the Guild branch at Gatehold registers the Warren at D rank and posts its rules on the mine mouth: D-rank Guild Cards, or an E-rank party with a C-rank escort; no more than six; dives logged with the Guild clerk who rides out from Gatehold every five days, or on the goblins' own ledger, which the Guild accepts. Entry costs a copper a head at the Crayon Toll Gate, payable in buttons, and a Permit to Fight costs 1 Gold per goblin at the Ear-Count Office. Parties who pay find the goblins fight fairly and announce their attacks; those who do not are fined, pursued and billed.\n\nThe Warren runs on three levels of old galleries. The upper level holds the toll gate, the census office and the market, guarded by goblins (E) with spears and paperwork. The middle level is the Mushroom Galleries, glowing farmland patrolled by goblin farmers (E) and goblin shamans (D) who throw spore-bombs. The deep level is the Toll-King's Throne Pit, where the King, graded at the top of D, sits on a throne of toll receipts with his bodyguard of four hobgoblins (D), and the Copper Hoard behind it. Rock-eaters (E) gnaw in the side adits. Goblins re-form within three days, the hobgoblins within a week, and the King at each new moon, his crown slightly taller; the Hoard refills as the goblins collect.\n\nAn E core fetches 8 Gold at Gatehold and a D core 25; Goblin Ears are not sold here, by local law. The Hoard has given up copper by the bucket, buttons, Guild Cards, a dwarf's beard comb and once a pair of mithril spectacles worth 300 Gold. You meet Guild parties, the Gatehold clerk, gate-clan dwarves who come to glower, merchants buying back their own stolen goods at the market, and goblin clerks with abacuses. The running gag is the paperwork: the goblins have a form for everything, and a party that kills the King is handed his successor's first receipt before leaving the room.",
+        "hiddenInfo": "Happening now: a month ago the goblins began stopping real caravans on the ore road and charging them by the crayon tariff, with receipts. Last week they stopped the Knight Order's supply coach to Fort Greywatch, charged it 40 Gold and issued a receipt listing its cargo, which included forty-eight sacks of Imperial pepper. The Order takes the receipt as an insult, and a Fort Greywatch officer who badly wants it to vanish is urging a purge of the Warren. A Knight Order column of thirty is due at the mine mouth in six days.\n\nStructural: the goblins are the most honest toll collectors in the pass. The Toll-King learned to read from a stolen copy of the Gatehold tariff, all four hundred and twelve categories, and has added a four hundred and thirteenth, 'a toll on purges, payable in advance'. The caravans he stops are mostly the ore carts of the front company buying the western slope for the Confederacy, which run through old galleries under the Gatehold toll line and have never paid a copper; the goblins' census of every cart that passes is the only record of the trade, kept in the Ear-Count Office in crayon. The gate clan would pay a great deal for that ledger, the front company more to burn it. The King knows his receipts are evidence, but not of what.\n\nIn play: carry the goblins' ledger to the gate-warden before the column arrives; talk the Toll-King into charging the Order a toll on its purge, legally; or follow an ore cart down the galleries under the toll line and see who meets it.",
+        "x": 8,
+        "y": -43,
+        "radius": 5,
+        "region": "Gatehold Pass",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 18,
+          "max": 29
+        },
+        "visualTags": [
+          "mine mouth barricade with a crayon tariff",
+          "goblin clerks counting at abacuses",
+          "glowing mushroom farms in old galleries",
+          "hobgoblin king on a throne of receipts",
+          "heap of copper coins and buttons"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10070893-813f-495c-a37e-3bd75664c0c5.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Crayon Toll Gate": true,
+          "Ear-Count Office": true,
+          "Mushroom Galleries": true,
+          "Goblin Market": true,
+          "Toll-King's Throne Pit": true,
+          "Copper Hoard": true
+        }
+      },
+      "Order": {
+        "order": 84
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Peace Table Negotiation": {
+    "id": "Peace Table Negotiation",
+    "components": {
+      "Ability": {
+        "name": "Peace Table Negotiation",
+        "description": "Sit two feuding villages, guilds or houses at one table and negotiate a peace: boundaries drawn, debts settled, a festival shared. Grants the bonus to persuasion for the talks and ends a running feud in the region. Takes a full day of talks and costs your neutrality; both sides will blame you for every compromise. A peace is only as good as its terms, and a third party who profits from the feud will try to break it within the season.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1204
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Greenhorn Goblin's First Toll": {
+    "id": "__generated_quest_progress__/Greenhorn Goblin's First Toll",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Greenhorn Goblin's First Toll",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has laid a willingly paid, receipted first toll on the Copper Hoard before the Toll-King in Goblin Toll Warren and been granted a name, or has openly refused the custom and left with the King's leave. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Greenhorn Goblin's First Toll"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 382
+      }
+    }
+  }
+}

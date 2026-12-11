@@ -1,0 +1,24 @@
+{
+  "Braced Against the Charge": {
+    "id": "Braced Against the Charge",
+    "components": {
+      "Ability": {
+        "name": "Braced Against the Charge",
+        "description": "Set the butt of the spear into the earth, brace a foot on it and lower the point at a charging beast: whatever runs onto it takes its own momentum as piercing damage, and boars, wolves and mounted knights stop very suddenly. Costs a turn of setting. It is useless against foes who walk up politely or circle, it needs ground that holds, and a charge from something the size of a minotaur may snap the shaft along with your plans.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spear_fighting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 203
+      }
+    }
+  }
+}

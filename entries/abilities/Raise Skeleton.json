@@ -1,0 +1,24 @@
+{
+  "Raise Skeleton": {
+    "id": "Raise Skeleton",
+    "components": {
+      "Ability": {
+        "name": "Raise Skeleton",
+        "description": "Raise a skeleton from bones nearby to fight for you for the scene, clattering together in a wash of green light. It is slow and weak but obeys and feels no fear. Costs mana and needs a body or bones within a few paces. Holy damage and Turn Undead destroy it at once, and raising the dead in a town gets you reported to the Church.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Necromancer",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
+      }
+    }
+  }
+}

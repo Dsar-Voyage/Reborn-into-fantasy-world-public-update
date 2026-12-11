@@ -1,0 +1,33 @@
+{
+  "The Early Harvest at Steamfloor": {
+    "id": "The Early Harvest at Steamfloor",
+    "components": {
+      "Quest": {
+        "name": "The Early Harvest at Steamfloor",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the family of Steamfloor Farm",
+        "mainObjective": "Bring in the early-ripening chilli and make the four-strength paste before the Redpod buyer's cart arrives in six days",
+        "questLocation": "Steamfloor Farm",
+        "questStatement": "Farm work: Steamfloor Farm's lowest chilli terrace has ripened a week early in the heat, and the harvest and the year's four-strength chilli paste must be ready for the Redpod chilli buyer's cart in six days. Pickers are paid 1 Gold a day and fed three bowls. The grandmother makes the paste and has never written a measure down.",
+        "questDesignBrief": "A slow-life week told in tasks. The terrace must be picked before it overripens; vent salamanders (E) in the dry-stone walls bite and spit sparks; the paste is learned only by watching the grandmother, tasting and failing, and each strength is named after a family member. The warm floor speeds the drying and scorches anything left too long. The Redpod buyer haggles in tears.\nComplication: the Army surveyor arrives mid-week to measure the floor and can be fed into leaving, or listened to.\nPays: 1 Gold a day, a share of the sale (about 40 Gold), and a fifth strength of paste named after the player.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The early chilli has been harvested and the four-strength paste made and sold to the Redpod buyer, with the player having learned it at the grandmother's side. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pick",
+        "status": "hidden",
+        "objectives": {
+          "pick": true,
+          "walls": true,
+          "paste": true,
+          "cart": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 425
+      }
+    }
+  }
+}

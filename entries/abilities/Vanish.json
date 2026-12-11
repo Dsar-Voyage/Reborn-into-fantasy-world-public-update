@@ -1,0 +1,24 @@
+{
+  "Vanish": {
+    "id": "Vanish",
+    "components": {
+      "Ability": {
+        "name": "Vanish",
+        "description": "Drop from sight mid-fight: a puff of smoke, a step behind a pillar, and you are gone until you attack or two turns pass. Grants the bonus to stealth and lets you reposition freely. Costs stamina. A high perception check, a tracking dog, Soul Sight or scattered flour finds you, and open ground with no cover gives the trick nothing to work with.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Assassin",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

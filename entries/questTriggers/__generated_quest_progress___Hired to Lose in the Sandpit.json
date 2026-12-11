@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hired to Lose in the Sandpit": {
+    "id": "__generated_quest_progress__/Hired to Lose in the Sandpit",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hired to Lose in the Sandpit",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has played the enemy through three days of siege exercises at the Collegium and been paid, and has found where the old countermines under the sandpit lead. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hired to Lose in the Sandpit"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
+  }
+}

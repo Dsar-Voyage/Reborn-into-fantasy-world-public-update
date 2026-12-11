@@ -1,0 +1,45 @@
+{
+  "q07_noctara_seal_charter": {
+    "id": "q07_noctara_seal_charter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_noctara_seal_charter",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Provisional Pending Charter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Seal the Charter into Force",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Noctara"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seal the Charter into Force"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): an imp clerk with a clipboard finds the party in Port Noctara and apologises for the summons he carries: the harbourmaster requests their attendance at her own window in the Writ Office. There Ozzra Quaywell informs them, without looking up, that the Charter of Passage will be sealed into force, that the Syndicate has petitioned to void a century of clearances first, and that the finders will assist. The fee is statutory, 200 Gold. A few dry sentences; the player may decline in writing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
+      }
+    }
+  }
+}

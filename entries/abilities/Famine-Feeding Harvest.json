@@ -1,0 +1,24 @@
+{
+  "Famine-Feeding Harvest": {
+    "id": "Famine-Feeding Harvest",
+    "components": {
+      "Ability": {
+        "name": "Famine-Feeding Harvest",
+        "description": "Grow enough on one farm to feed a whole village through a famine: every field rotated, every corner planted, the cellars dug deep and the harvest stored and rationed through the winter. Nobody in the village starves, and the region remembers your name in its harvest songs for generations. Takes a full year and every hand in the family and the village. The neighbours who did not plant will come asking, bandits will come raiding, and the noble whose land it is will claim the credit. You decide who gets fed first.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "farming",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 941
+      }
+    }
+  }
+}

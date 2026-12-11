@@ -1,0 +1,24 @@
+{
+  "Steeple Ward": {
+    "id": "Steeple Ward",
+    "components": {
+      "Ability": {
+        "name": "Steeple Ward",
+        "description": "Keep watch over a town, a camp or a castle from its highest point for one night: you notice every intruder who crosses it, the bonus applies to stopping them, and undead cannot enter without a fight. Costs the night and your stillness. You must stay on the height, and an intruder already inside before dusk is not noticed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gargoyle Pup",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1405
+      }
+    }
+  }
+}

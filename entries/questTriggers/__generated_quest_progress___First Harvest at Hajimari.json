@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/First Harvest at Hajimari": {
+    "id": "__generated_quest_progress__/First Harvest at Hajimari",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/First Harvest at Hajimari",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The farm's first harvest has been brought in and sold or shared at Hajimari, and the village chief has confirmed the farm's future. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "First Harvest at Hajimari"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

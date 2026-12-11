@@ -1,0 +1,33 @@
+{
+  "Who Poisoned the Champion": {
+    "id": "Who Poisoned the Champion",
+    "components": {
+      "Quest": {
+        "name": "Who Poisoned the Champion",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Chilli Exchange council of Redpod",
+        "mainObjective": "Find who poisoned Redpod's eating champion before the final",
+        "questLocation": "Redpod",
+        "questStatement": "C-rank, chalked on the Exchange price board under the Nine-Tear line: the champion who has held the belt for eleven years collapsed at the sixth bowl in front of two thousand people and cannot feel his hands. The final goes ahead in three days, the crowd blames the chilli, the Visitor challenger blames herself, and the council wants a name before the gong.",
+        "questDesignBrief": "A detective story where everyone weeps. The arena is sealed by the Army inspectorate, the sixth-bowl stack still sits under its cloth, and the champion lies furious in the Inspectorate Office's back room. Clues: the Tear Gauge scholar measured the sixth bowl at exactly Seven-Tear, well within his tolerance; he eats yam bread between bowls from the same stall he has used for eleven years; that stall has a new assistant who looks nobody in the eye; alchemy or a healer can name Serpent Venom. The assistant was paid by a Syndicate bookmaker with heavy bets on the Visitor, and the scholar has guessed it and told nobody, because the bookmaker is her landlord. Arresting the assistant alone settles nothing.\nComplication: the Visitor challenger knows nothing, and her heat-resistance cheat makes her everyone's first suspect, including her own.\nPays: the council pays 250 Gold for the poisoner named with proof before the final, and the champion, once he can hold a spoon, adds 50 and a seat in the arena for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has named who poisoned the champion and who paid them, with proof the Exchange council or the inspectorate accepts, and the council has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-oAQHeqL",
+        "status": "hidden",
+        "objectives": {
+          "gauge": true,
+          "bread": true,
+          "-oAQHeqL": true,
+          "SJfu_tpd": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 344
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "War Drummer": {
+    "id": "War Drummer",
+    "components": {
+      "Trait": {
+        "name": "War Drummer",
+        "description": "🥁 A drummer who keeps the march, sets the pace of the charge and makes tired feet keep moving. Armies used to have dozens; adventuring parties have you. You gain +10 performance, +5 leadership, +5 athletics, +2 vitality and +20 stamina, learn Marching Cadence and Dungeon Role Call, and start with a Spirit Drum and Leather Armor. You cannot sneak, you cannot stop tapping, and every inn has asked you to.",
+        "traitNarrativeEffects": "A war drummer turns a party into a unit, and the narration should let the beat show: steps falling into time, a nervous fighter breathing with the rhythm, a goblin band losing its nerve at the sound. Soldiers love them, bards consider them competition and dungeon monsters always know they are coming. The drum is loud enough to carry across a valley and useless for anything quiet. In a fight they drum rather than strike, so they need someone in front of them. A cut drumhead, rain on the skin and a scene that needs silence are honest counters. The trait grows from keeping time to carrying a whole army's courage. Portrait: a round drum on a shoulder strap, two worn drumsticks, a leather jerkin, a bright headband and forearms built from years of drumming.",
+        "skills": [
+          {
+            "skill": "performance",
+            "modifier": 10
+          },
+          {
+            "skill": "leadership",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Marching Cadence",
+          "Dungeon Role Call"
+        ],
+        "startingItems": [
+          {
+            "item": "Spirit Drum",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1415
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Hailstone Barrage": {
+    "id": "Hailstone Barrage",
+    "components": {
+      "Ability": {
+        "name": "Hailstone Barrage",
+        "description": "Thrust a fist at the sky and a cloud gathers overhead to drop a storm of fist-sized hail on an area: ice and bludgeoning damage to everything under it, goblins diving for cover and tents collapsing. Costs a heavy share of mana. It ruins crops and roofs, and the farmers near Saltrice Village still bring it up, with a bill of about 20 Gold a field. Allies under the cloud are hit too, a solid roof stops it entirely, and in high heat the hail comes down as cold rain.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 553
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Cartographer": {
+    "id": "Cartographer",
+    "components": {
+      "Trait": {
+        "name": "Cartographer",
+        "description": "🗺️ You draw maps: roads, rivers, dungeons and borders, for Guilds, nobles and the Crown. You gain +10 cartography and +5 navigation, learn Village Sketch Map, and start with a Surveyor's Chain and Compass. Your \"here be monsters\" sketches are accurate. Every map you make is worth Gold and every blank on the map is a quest, which is how cartographers end up in places nobody should go.",
+        "traitNarrativeEffects": "A cartographer measures the world with a brass compass, a hundred-link chain and patience, and the world is not used to it. Nobles want borders drawn in their favour, the Verdanian Crown wants maps it can tax by, and the Adventurer's Guild pays five Gold for a clean copy of a dungeon floor. Make maps real: a river moved by a flood, a blank in the north where every party that went never reported back. Cartographers know where roads go and how long they take. The Imperial Confederacy and the Crown argue borders using cartographers as weapons, so a good map is a political act. In a fight the measuring chain works as a weapon in a pinch, and they find the way out. Limits: slow work, dangerous places and maps in the wrong hands. It grows from village sketches to the map of the whole Other World, one quest at a time. Portrait: a brass compass on a cord and a coiled measuring chain at the belt, a map tube across the back, ink-stained fingers, a broad-brimmed hat and a surveyor's squint at the horizon.",
+        "skills": [
+          {
+            "skill": "cartography",
+            "modifier": 10
+          },
+          {
+            "skill": "navigation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Village Sketch Map"
+        ],
+        "startingItems": [
+          {
+            "item": "Surveyor's Chain and Compass",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 481
+      }
+    }
+  }
+}

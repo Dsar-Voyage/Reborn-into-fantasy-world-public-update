@@ -1,0 +1,44 @@
+{
+  "q06_lit_buoy_lamp_oil": {
+    "id": "q06_lit_buoy_lamp_oil",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_lit_buoy_lamp_oil",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lit Buoy Nineteen"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Nights of Lamp Oil Left",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Lit Buoy Nineteen for a while, sharing the warden's tea, resting on the Rescue Raft or asking her what is wrong, rather than just passing?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Nights of Lamp Oil Left"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): over a cup of tea nobody asked for, the warden mentions, between the family life of the notched-fin serpents and the Admiral's view of the weather, that there are three nights of oil left and a fishing smack drifting north of the route. She asks, as if it were nothing, whether the party might help keep the lamp lit. The Guild pays 40 Gold for it in Port Noctara, she says, and 10 a head for anyone brought to port. The party may refuse; she will thank them anyway and keep talking."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 234
+      }
+    }
+  }
+}

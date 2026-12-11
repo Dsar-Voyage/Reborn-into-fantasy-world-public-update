@@ -1,0 +1,24 @@
+{
+  "Forged Lineage Spotting": {
+    "id": "Forged Lineage Spotting",
+    "components": {
+      "Ability": {
+        "name": "Forged Lineage Spotting",
+        "description": "Read a noble's family papers and spot a forged lineage claim by the dates: a grandfather born after his son, a wedding on a holy day nobody marries on. Exposes a pretender, saves an heir's inheritance or clears your own name in a court case. Costs an hour with the papers. The noble will not thank you, their friends will remember you, and the Verdanian Crown may ask you to testify, which is a week of your life. It cannot spot a forgery that copied the real dates perfectly.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "history_lore",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 828
+      }
+    }
+  }
+}

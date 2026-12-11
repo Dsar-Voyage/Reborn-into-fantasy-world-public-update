@@ -1,0 +1,45 @@
+{
+  "q07_temple_sisters_peace": {
+    "id": "q07_temple_sisters_peace",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_temple_sisters_peace",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Shell Sold in Tallyhook"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Sisters Who Became a Sea",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Temple of the Two Currents"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Sisters Who Became a Sea"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): with the shell back on the Flooded Altar, the currents in the temple steady, and the Tide-Sovereign lowers the hand it has held out for weeks. Half its face is spirals and half waves, and both halves look very tired. In a voice like two tides meeting it thanks the party, tells them it is two sisters who quarrelled about the sea, and asks whether it should stop. Let the moment be quiet; the player may give no answer yet."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 305
+      }
+    }
+  }
+}

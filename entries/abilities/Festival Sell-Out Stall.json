@@ -1,0 +1,24 @@
+{
+  "Festival Sell-Out Stall": {
+    "id": "Festival Sell-Out Stall",
+    "components": {
+      "Ability": {
+        "name": "Festival Sell-Out Stall",
+        "description": "Run a festival food stall that sells out every single day: skewers, slime-jelly sweets, fried dough, a menu board everyone memorises. Across the festival week it earns enough Gold to buy a cart and a horse, and your stall becomes a landmark the town gives directions by. Costs the whole week, two helpers and the stall fee to the Merchant's Guild. Rival stalls send spies, guild inspectors arrive on the third day, and if you run out of the famous item the crowd turns. The legend of your stall travels to the next town before you do.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 905
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Champion's Terms in Triplicate": {
+    "id": "__generated_quest_progress__/The Champion's Terms in Triplicate",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Champion's Terms in Triplicate",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "An Army authority above the gate clerk has formally answered the new champion's terms in writing, and the party has brought that answer to the champion. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Champion's Terms in Triplicate"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 273
+      }
+    }
+  }
+}

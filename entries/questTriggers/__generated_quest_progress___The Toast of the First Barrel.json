@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Toast of the First Barrel": {
+    "id": "__generated_quest_progress__/The Toast of the First Barrel",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Toast of the First Barrel",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has poured the old toast at the Frost Troll King's throne and come away with a cutting quota the king has agreed to, and the factors have been told its terms. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Toast of the First Barrel"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
+  }
+}

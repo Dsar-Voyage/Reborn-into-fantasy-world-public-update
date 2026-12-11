@@ -1,0 +1,33 @@
+{
+  "Follow the Quickest Way": {
+    "id": "Follow the Quickest Way",
+    "components": {
+      "Quest": {
+        "name": "Follow the Quickest Way",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the half-elf ranger of Signpost Crossing, with a rescue request on her board",
+        "mainObjective": "Follow the carved arm reading 'The quickest way' to the grey ring and bring the missing traveller back",
+        "questLocation": "Signpost Crossing",
+        "questStatement": "E-rank rescue, pinned to the Ranger Hut board under the ranger's own warning: three travellers followed a new signpost arm reading 'The quickest way'. Two came back a week later, a few months older and unable to say where they had been; the third, a Lindmere bead trader, has not come back. His sister has posted 40 Gold at the hut.",
+        "questDesignBrief": "Folklore turned rescue. The arm points true down a mossy hollow to a ring of grey mushrooms in an unmapped dell, the settlement ring of the Court's hundred-year ledger of borrowed time, which takes time from anyone who stands in it. The trader is inside, fading. Getting him out takes fairy bargaining, a debt paid in songs, stories or the party's own hours, a clever reading of the ledger's rules, or a rope and very careful feet. The ranger's eleven years of logs show the fairies' twisted arms have always pointed away from the grey ring. The fairies who carve the true arms are anxious, not cruel; catching them is possible and may not be the point.\nComplication: anyone who steps in to pull the trader out is counted against the balance too, and the ring grows hungrier each night as the settlement nears.\nPays: the trader's sister pays 40 Gold at the hut; the ranger adds a copy of her trail map, accurate until the next full moon.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The missing bead trader has been brought out of the grey ring and back to Signpost Crossing alive, nobody else was lost in the ring, and his sister has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hut",
+        "status": "hidden",
+        "objectives": {
+          "hut": true,
+          "arm": true,
+          "ring": true,
+          "CsUlJIsl": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
+  }
+}

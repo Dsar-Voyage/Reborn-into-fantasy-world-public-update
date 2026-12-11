@@ -1,0 +1,24 @@
+{
+  "Day's Walk Estimate": {
+    "id": "Day's Walk Estimate",
+    "components": {
+      "Ability": {
+        "name": "Day's Walk Estimate",
+        "description": "Look at a route and estimate exactly how long it will take by foot, cart, horse or ship, thirty, forty, sixty or ninety kilometres a day, and plan the rest stops, inns and water so the party arrives fed and on time. Grants the bonus to timing and supplying a journey. Costs an evening with the map. The quest giver is impressed. Monsters, floods, broken axles and a bard who insists on stopping at every tavern are not on the schedule.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1138
+      }
+    }
+  }
+}

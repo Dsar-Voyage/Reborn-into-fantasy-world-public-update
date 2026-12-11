@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Misfiled Note Under Recipes": {
+    "id": "__generated_quest_progress__/The Misfiled Note Under Recipes",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Misfiled Note Under Recipes",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The rival's note ordering the sleeping draught has been found in Brineholt Convent and put in the framed exile's hands, she has decided what to do with it, and she has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Misfiled Note Under Recipes"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
+  }
+}

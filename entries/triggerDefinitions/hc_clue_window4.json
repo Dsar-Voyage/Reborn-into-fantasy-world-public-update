@@ -1,0 +1,56 @@
+{
+  "hc_clue_window4": {
+    "id": "hc_clue_window4",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_window4",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Waiting Room of Souls"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ww]indow|[Cc]andela|[Cc]op(y|ies)|[Yy]ellow|[Cc]arbon|[Cc]lerk|[Dd]eliver|[Ww]here|[Tt]icket"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): Candela at Window 4, between numbers and without looking up, says she has watched the Goddess slide every yellow copy into the System's window since Deliveries was reorganised away, saying 'temporarily' each time, and that she has thought it improper every time and told nobody. Stamping, she adds that the window was already humming with something when she was first lit, before there was any queue at all."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct5Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: The Apology Across the Desk",
+            "objectiveId": "67WbP9Nn"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 610
+      }
+    }
+  }
+}

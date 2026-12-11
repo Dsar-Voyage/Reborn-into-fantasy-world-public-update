@@ -1,0 +1,48 @@
+{
+  "Blood Affinity": {
+    "id": "Blood Affinity",
+    "components": {
+      "Trait": {
+        "name": "Blood Affinity",
+        "description": "🩸 Your blood is your mana and your weapon: spikes drawn from a cut, pacts sealed in red. You gain +5 dark_arts, +5 blood_magic, +10 mana, resistance to blood and the spells Blood Spike and Blood Price Surge; you are vulnerable to holy. Every spell costs you a wound as well as mana, holy light burns you, and the Church considers the whole school a heresy with a bounty.",
+        "traitNarrativeEffects": "Blood casters fight pale and bandaged. Their magic is fast, vicious and paid for in their own veins, so a long fight is a slow bleed; a healer in the party is not optional. It is strong against the living and nothing against constructs or the dead. Holy magic scalds them. The Church hunts the practice, vampires find it familiar and the Black Market Syndicate buys their services. Villagers see a bleeding caster and run.",
+        "skills": [
+          {
+            "skill": "dark_arts",
+            "modifier": 5
+          },
+          {
+            "skill": "blood_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Blood Spike",
+          "Blood Price Surge"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy"
+        ],
+        "resistances": [
+          "blood"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 106
+      }
+    }
+  }
+}

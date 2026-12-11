@@ -1,0 +1,30 @@
+{
+  "cue_rune_knight": {
+    "id": "cue_rune_knight",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_rune_knight",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Rune Knight"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Rr]une|[Cc]arv|[Cc]hisel|[Ss]hield|[Ee]ngrav|[Ii]nscri|[Hh]old the line|[Ee]nchant|[Pp]repar"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Rr]une|[Cc]arv|[Cc]hisel|[Ss]hield|[Ee]ngrav|[Ii]nscri|[Hh]old the line|[Ee]nchant|[Pp]repar)/.test(_A)){skip=true;}else{var K='cue_rune_knight',T='Rune Knight',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Rune Knight: before a battle the character carves runes into blade, shield and armour, and when they hold a line their gear does the magic. Extra result: with time to prepare, one rune holds a line against a charge, turns a spell or keeps a blade keen through a long fight; caught by surprise, they have a chisel in hand instead. Dwarves examine their carving critically and mention royalties; mages find their patience annoying; the line they hold usually holds.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 363
+      }
+    }
+  }
+}

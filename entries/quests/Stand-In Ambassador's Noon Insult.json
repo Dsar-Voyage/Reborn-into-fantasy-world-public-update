@@ -1,0 +1,33 @@
+{
+  "Stand-In Ambassador's Noon Insult": {
+    "id": "Stand-In Ambassador's Noon Insult",
+    "components": {
+      "Quest": {
+        "name": "Stand-In Ambassador's Noon Insult",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the scribe of Old Vessaro's embassy, who believes the player is the stand-in ambassador",
+        "mainObjective": "Deliver Old Vessaro's insult at the Insult Pavilion at noon, or find the real stand-in in time, without starting a feud the fleet cannot ride out",
+        "questLocation": "The Lashed Fleet",
+        "questStatement": "Diplomatic errand by mistake. Old Vessaro's annual insult to Portamarra, thirty pages of claims to be the first city in the world, is due at the Insult Pavilion at noon, where insults cannot be fined. The scribe thinks the player is the stand-in. The real stand-in is hiding somewhere in the fleet.",
+        "questDesignBrief": "Comedy of manners on swaying planks. The scroll is long, pompous and mostly about a rock; a good insult out here is witty and true and ends a quarrel for a year, a bad one starts a feud the coast keeps for a century. Portamarra's ambassador has a famous reply ready. The real stand-in can be found in the Floating Bathhouse, past a matron who allows no one through the wrong door. The player can deliver the insult, coach the stand-in to do it, rewrite it, or arrange for both ambassadors to fall in at once.\nComplication: Portamarra's side has hired a professional insulter from the Union crews on shore leave, and the fleet's council is betting heavily on the outcome.\nPays: Old Vessaro's scribe pays the stand-in's fee of 40 Gold for an insult delivered with style; the council pays 10 Gold for keeping the peace; Portamarra's man pays 20 Gold for a poor delivery.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Old Vessaro's insult has been delivered at the Insult Pavilion of the Lashed Fleet at noon, by the player or by the real stand-in, and the cities have parted without a new feud. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "scroll",
+        "status": "hidden",
+        "objectives": {
+          "scroll": true,
+          "standin": true,
+          "insult": true,
+          "eX_mLRZF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 392
+      }
+    }
+  }
+}

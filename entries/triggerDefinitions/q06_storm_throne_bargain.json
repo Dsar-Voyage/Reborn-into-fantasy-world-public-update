@@ -1,0 +1,45 @@
+{
+  "q06_storm_throne_bargain": {
+    "id": "q06_storm_throne_bargain",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_storm_throne_bargain",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Trace the Stolen Spire Tip"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 70
+          },
+          {
+            "type": "quest-status",
+            "questId": "Renegotiate the Thousand-Year Bargain",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Renegotiate the Thousand-Year Bargain"
+          },
+          {
+            "type": "story",
+            "instruction": "SUMMONS (once): the next thunderclap the party hears does not fade; it keeps rolling, and in it, if they listen, is a voice made of weather, courteous and enormously bored, inviting them to the tallest peak of the range to discuss terms. Word from Calmeye follows: the charge under that peak has steadied but not fallen, and the Guild, the Army and the Academy will pay 15,000 Gold for the storms held north. The party may decline; the thunder will sound disappointed."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 254
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bandit Surrender Talk": {
+    "id": "Bandit Surrender Talk",
+    "components": {
+      "Ability": {
+        "name": "Bandit Surrender Talk",
+        "description": "Talk a group of bandits into surrendering by appealing to their families, their futures and the warm meal at the Western Marches garrison rather than the noose. Grants the bonus to persuasion against a bandit band, and most of them lower their weapons. Costs a turn of talking while exposed, and you must honour any terms you offer. The leader, who has the most to lose, may still fight, and it fails entirely on bandits who have just been cornered and believe surrender means death.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1201
+      }
+    }
+  }
+}

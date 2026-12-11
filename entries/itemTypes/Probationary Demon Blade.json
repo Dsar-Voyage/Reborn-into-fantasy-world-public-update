@@ -1,0 +1,30 @@
+{
+  "Probationary Demon Blade": {
+    "id": "Probationary Demon Blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Probationary Demon Blade",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A dark curved blade with a red eye in the guard and a Church parole seal bound round the hilt. It deals slashing damage with a dark edge. The demon inside is on probation: it must report to a priest every week and is trying very hard to be good, asking 'Was that all right?' after each fight. Missing a check-in voids the parole. About 75 Gold. [ Demon Lord's Army, paroled | Cursed | One-handed, reformed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 299
+      }
+    }
+  }
+}

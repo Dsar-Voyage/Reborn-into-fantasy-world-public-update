@@ -1,0 +1,45 @@
+{
+  "academy_term_tournament": {
+    "id": "academy_term_tournament",
+    "components": {
+      "TriggerDefinition": {
+        "name": "academy_term_tournament",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Entrance Exam Week"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Training Grounds Tournament",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Training Grounds Tournament"
+          },
+          {
+            "type": "story",
+            "instruction": "TERM BEGINS (once): the Training Grounds Tournament bracket is posted with the player's name on it. Mention it in passing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 684
+      }
+    }
+  }
+}

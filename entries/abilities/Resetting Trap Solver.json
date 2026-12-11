@@ -1,0 +1,24 @@
+{
+  "Resetting Trap Solver": {
+    "id": "Resetting Trap Solver",
+    "components": {
+      "Ability": {
+        "name": "Resetting Trap Solver",
+        "description": "Watch a floor whose traps reset every turn, the blades, the gouts of flame, the spikes, and count their rhythm until you can walk the party through in the gaps. Grants the bonus to crossing the floor unhurt. Costs a long, tense few minutes of watching and counting aloud. Once a floor. One wrong count resets you too: slashing, fire or piercing damage as the trap dictates. Randomised traps and invisible ones break the rhythm.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1155
+      }
+    }
+  }
+}

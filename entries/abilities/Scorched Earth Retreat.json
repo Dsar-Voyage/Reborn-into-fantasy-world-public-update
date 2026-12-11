@@ -1,0 +1,24 @@
+{
+  "Scorched Earth Retreat": {
+    "id": "Scorched Earth Retreat",
+    "components": {
+      "Ability": {
+        "name": "Scorched Earth Retreat",
+        "description": "Run, and leave a line of fire across the ground behind you that springs up chest high: anyone who follows through it takes fire damage, and most pursuers stop to think. Bandits and forest wolves give up the chase. Costs mana for every few paces you burn. It is bad for forests and worse for wheat; the farmers of Windmill Hill will charge you for every field, about 20 Gold a strip, and the Guild will pass on the bill. Rain, wet ground or a water spell stops the line, and flyers simply go over.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 492
+      }
+    }
+  }
+}

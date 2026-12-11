@@ -1,0 +1,33 @@
+{
+  "Cancel an Order of the First Demon Lord": {
+    "id": "Cancel an Order of the First Demon Lord",
+    "components": {
+      "Quest": {
+        "name": "Cancel an Order of the First Demon Lord",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "an Army observer's note on the Cooling Room slate",
+        "mainObjective": "Find an authority and a form able to cancel the first Demon Lord's order for one hundred thousand swords before the forge-master completes it",
+        "questLocation": "The Furnace Below",
+        "questStatement": "S-rank, chalked by an Army observer on the Cooling Room slate: the forge-master's tally on the anvil wall is thirty-one swords short of one hundred thousand. When the order is complete it will consider the war ready, and every weapon in the Hall of Unfinished Weapons will wake at once. The observer wants someone to cancel the order properly.",
+        "questDesignBrief": "Bureaucracy as a boss fight. The order is nailed to the anvil on a slip of iron, and the golem respects paperwork: a cancellation needs an authority it recognises and the right form. Waystation Seven's Forms Office keeps a pigeonhole for every form the Army ever printed, many of them unasked for in a century, and its sergeant signs everything himself, slowly; the Castle holds the current office, which may or may not count as the first. Smashing the forge-master (high S) is possible and costs the Army its armoury's keeper; stopping it striking buys hours.\nComplication: a sword is finished every hour, so the clock is about a day and a half, and every Writ-bearer it sees is offered the delivery note again.\nPays: the Army pays 8,000 Gold for the order cancelled or stopped short, and Waystation Seven's sergeant charges the usual 5 Gold for any form he finds, in triplicate.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The first Demon Lord's order for one hundred thousand swords has been cancelled or stopped short of completion, and the weapons in the Hall have not woken. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "tally",
+        "status": "hidden",
+        "objectives": {
+          "tally": true,
+          "authority": true,
+          "form": true,
+          "serve": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 280
+      }
+    }
+  }
+}

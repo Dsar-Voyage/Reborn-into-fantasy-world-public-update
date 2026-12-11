@@ -1,0 +1,45 @@
+{
+  "q05_reedwater_drain": {
+    "id": "q05_reedwater_drain",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_reedwater_drain",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Earplugs for the Frog War"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Reedwater"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Frogs and Lizards Against the Drain",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Frogs and Lizards Against the Drain"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): word finds the party that Hissaka Slowbask would like a word, and at The Sunning Stone she does not open her eyes. She has heard what the frog-men were marching against, and says the frogs, her young flag-pullers and the reed beds all want the same thing, which the council will not believe until it is shown. The elders pay 60 Gold. She adds that she is in no hurry, and that the surveyors are. The player may refuse; she goes on basking."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 203
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Eclipse Drain Field": {
+    "id": "Eclipse Drain Field",
+    "components": {
+      "Ability": {
+        "name": "Eclipse Drain Field",
+        "description": "Spread your will across a field and drain every foe in it at once: they take dark damage and your health and mana refill with what you take. Once a day, and the grass dies, the trees drop their leaves and birds leave the area for a season. Undead and golems give nothing. Farmers within sight of it file complaints with the local lord, the Holy Church sends inquisitors, and in Duskhollow people start asking for your autograph.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 749
+      }
+    }
+  }
+}

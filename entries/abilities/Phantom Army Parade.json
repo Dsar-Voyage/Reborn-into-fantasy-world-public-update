@@ -1,0 +1,24 @@
+{
+  "Phantom Army Parade": {
+    "id": "Phantom Army Parade",
+    "components": {
+      "Ability": {
+        "name": "Phantom Army Parade",
+        "description": "Raise an illusion of a hundred ghostly soldiers marching over a hill, banners up and spears glinting: bandits, raiders and small armies see it and decide to retreat. Once a day, and it costs most of your mana and a full turn of concentration. The soldiers make no noise at all, no drums, no boots, so a veteran commander may notice. Anyone who charges straight into them finds empty air, and once one foe calls the bluff the rest soon follow.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 663
+      }
+    }
+  }
+}

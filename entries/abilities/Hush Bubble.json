@@ -1,0 +1,24 @@
+{
+  "Hush Bubble": {
+    "id": "Hush Bubble",
+    "components": {
+      "Ability": {
+        "name": "Hush Bubble",
+        "description": "Wrap the party in a bubble of silence a few paces across: no footsteps, no armour creak, no whispered argument about who forgot the map, and from inside no alarm bell can be heard. Lasts a scene and costs mana to raise. Spells that need a spoken chant fail inside, including yours, so plan accordingly. The bubble muffles sound, not sight, and a guard who looks the right way still sees six people tiptoeing very seriously.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 646
+      }
+    }
+  }
+}

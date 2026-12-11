@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Song for the Spider Matron": {
+    "id": "__generated_quest_progress__/A Song for the Spider Matron",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Song for the Spider Matron",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The weaver's song has been found and sung to the Spider Matron, the webs of Silkdeep Gully have stopped climbing toward the canopy hamlet, no fire was set, and the Court has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Song for the Spider Matron"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 203
+      }
+    }
+  }
+}

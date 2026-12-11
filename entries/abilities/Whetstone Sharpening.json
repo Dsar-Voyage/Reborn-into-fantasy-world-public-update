@@ -1,0 +1,24 @@
+{
+  "Whetstone Sharpening": {
+    "id": "Whetstone Sharpening",
+    "components": {
+      "Ability": {
+        "name": "Whetstone Sharpening",
+        "description": "Sit on a log with a whetstone and a cup of water and work every blade in the party to a fine edge: long, even strokes, a thumb across the edge, the rasp everyone finds oddly calming. Each sharpened weapon adds a little to its slashing or piercing damage in the next fight. Takes ten minutes per blade and lasts a day. It does nothing for blunt weapons, a chipped edge still needs a forge, and a blade sharpened by an amateur goes dull again after one hard parry. The Swordsman will insist on doing their own and then ask you to fix it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blacksmithing",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 908
+      }
+    }
+  }
+}

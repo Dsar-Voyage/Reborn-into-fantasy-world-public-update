@@ -1,0 +1,45 @@
+{
+  "q06_spires_stolen_tip": {
+    "id": "q06_spires_stolen_tip",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_spires_stolen_tip",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Guard the Thunderbird's Last Egg"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Trace the Stolen Spire Tip",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glassneedle Spires"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Trace the Stolen Spire Tip"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): a post wyvern lands near the party with a letter from Calmeye's head scholar. The thunderbird is settled, thanks to them; the cut spire is not. The storm that should strike it has been gathering further south every night, toward the range's tallest peak, and the charge there is climbing. The Guild at the Abyss rim offers 3,000 Gold for the tip back on its stump, and the Visitor who cut it is drinking in Haze Market. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
+      }
+    }
+  }
+}

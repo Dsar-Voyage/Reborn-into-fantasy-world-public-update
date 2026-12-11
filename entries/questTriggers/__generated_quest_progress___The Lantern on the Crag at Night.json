@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Lantern on the Crag at Night": {
+    "id": "__generated_quest_progress__/The Lantern on the Crag at Night",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Lantern on the Crag at Night",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The egg thieves of Wyvern Crag have been caught or driven off, their Syndicate buyer has lost the trade, the stolen eggs are back or accounted for, the cull is called off, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Lantern on the Crag at Night"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 241
+      }
+    }
+  }
+}

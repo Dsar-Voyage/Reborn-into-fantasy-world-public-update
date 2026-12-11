@@ -1,0 +1,24 @@
+{
+  "Living Chronicle": {
+    "id": "Living Chronicle",
+    "components": {
+      "Ability": {
+        "name": "Living Chronicle",
+        "description": "Recall any historical event in detail, the battle, the treaty, the scandal, and also who lied about it afterwards and why. Scholars from the Royal Academy of Magic travel to consult you, and old nobles go pale when you start talking. Costs concentration; the past is noisy and remembering a battle in battle is unwise. It covers recorded history only, so what nobody wrote down or sang about stays lost, and proving who lied requires evidence beyond your memory.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "history_lore",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 833
+      }
+    }
+  }
+}

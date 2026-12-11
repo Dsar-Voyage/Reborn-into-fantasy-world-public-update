@@ -1,0 +1,24 @@
+{
+  "Crystal Core Breaker": {
+    "id": "Crystal Core Breaker",
+    "components": {
+      "Ability": {
+        "name": "Crystal Core Breaker",
+        "description": "Spot the glowing mana crystal that powers a golem, a turret or an Arcanum Foundry construct and shoot it out of its housing: piercing damage, and the machine shuts down with a disappointed whine. Engineers hate this ability and pay you to demonstrate it. Costs a turn of aiming. The crystal must be visible, so armoured cores need opening first, and living monsters with crystals grown inside them only lose some mana, not their life.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 268
+      }
+    }
+  }
+}

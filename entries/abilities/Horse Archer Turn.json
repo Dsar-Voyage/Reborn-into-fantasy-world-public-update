@@ -1,0 +1,24 @@
+{
+  "Horse Archer Turn": {
+    "id": "Horse Archer Turn",
+    "components": {
+      "Ability": {
+        "name": "Horse Archer Turn",
+        "description": "Turn in the saddle at full gallop and loose an arrow straight behind you at your pursuers: piercing damage, and the bonus applies while you are fleeing. The beastkin clans of the steppe consider anyone who cannot do this a passenger. Costs stamina and an arrow. It requires a bow, a steady mount and good knees, because you are steering with them; at a trot it is just archery, and a stumbling mount ruins the shot and possibly your afternoon.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 371
+      }
+    }
+  }
+}

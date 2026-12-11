@@ -1,0 +1,24 @@
+{
+  "Clay Doll Helper": {
+    "id": "Clay Doll Helper",
+    "components": {
+      "Ability": {
+        "name": "Clay Doll Helper",
+        "description": "Shape a knee-high clay doll from riverbank clay, press a sliver of mana crystal into its chest and draw a simple rune on its forehead with a wet finger. For a day it carries buckets, sweeps floors, fetches tools and holds a lantern, freeing a person for other work. Costs an hour, a lump of clay and a crystal sliver worth a Gold. It crumbles if it gets wet, cannot fight, climb stairs well or understand anything but simple tasks, and it stops when its crystal runs out. At the end of the day it waves goodbye, which everybody finds a little sad.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1028
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Shortcut Discovery": {
+    "id": "Shortcut Discovery",
+    "components": {
+      "Ability": {
+        "name": "Shortcut Discovery",
+        "description": "On any journey longer than three days, find the shortcut that cuts a full day off: a forgotten bridge, a drovers' pass, a ferry nobody advertises. Grants the bonus to the journey and saves a day of food, wages and inn bills. Costs an hour with the map and asking locals the right questions. The shortcut usually has a reason nobody uses it, an ogre, a toll, a swamp or a grumpy hermit, and the table decides which.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1143
+      }
+    }
+  }
+}

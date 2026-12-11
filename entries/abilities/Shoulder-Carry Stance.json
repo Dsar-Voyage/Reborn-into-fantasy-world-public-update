@@ -1,0 +1,24 @@
+{
+  "Shoulder-Carry Stance": {
+    "id": "Shoulder-Carry Stance",
+    "components": {
+      "Ability": {
+        "name": "Shoulder-Carry Stance",
+        "description": "Rest the weapon across one shoulder and walk forward at an unhurried pace, as if on the way to the market: minor blows, goblin knives and thrown stones glance off the guard you are not visibly holding. Intimidating in a way that makes bandits wonder what you know. Costs a little stamina each turn. You cannot dodge, run or jump while you hold the stance, and a heavy blow or a spell goes straight through the illusion of calm.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 190
+      }
+    }
+  }
+}

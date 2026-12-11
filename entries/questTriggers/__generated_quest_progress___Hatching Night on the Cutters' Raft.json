@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hatching Night on the Cutters' Raft": {
+    "id": "__generated_quest_progress__/Hatching Night on the Cutters' Raft",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hatching Night on the Cutters' Raft",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The kelp-cutters' raft camp has come through the hatching night with no family lost, and the cutters have decided to stay for the season. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hatching Night on the Cutters' Raft"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 195
+      }
+    }
+  }
+}

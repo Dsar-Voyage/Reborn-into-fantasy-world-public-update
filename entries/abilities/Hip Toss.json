@@ -1,0 +1,24 @@
+{
+  "Hip Toss": {
+    "id": "Hip Toss",
+    "components": {
+      "Ability": {
+        "name": "Hip Toss",
+        "description": "Step in, turn your hip under a human-sized foe and throw them over it into the ground: bludgeoning damage, and they are prone with the wind knocked out of them. A favourite of tavern bouncers and Thousand Tents wrestlers. Costs stamina and needs a grip first or a foe charging straight at you. Anything heavier than an ox is simply too heavy, a foe who drops their weight low resists, and throwing someone onto your own party's healer is technically a throw.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 333
+      }
+    }
+  }
+}

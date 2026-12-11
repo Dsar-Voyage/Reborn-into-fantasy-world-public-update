@@ -1,0 +1,24 @@
+{
+  "Bear Hug Crush": {
+    "id": "Bear Hug Crush",
+    "components": {
+      "Ability": {
+        "name": "Bear Hug Crush",
+        "description": "Wrap both arms around a foe and squeeze until ribs creak and armour buckles: bludgeoning damage every turn you hold, and the foe cannot use a two-handed weapon while trapped. Costs heavy stamina each turn. A spiky foe, a hedgehog beast or a knight in studded plate, hurts you back with piercing damage for every turn you squeeze, fire salamanders burn you, and a foe with a free dagger hand will use it. Ogres, sadly, also know this hold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 338
+      }
+    }
+  }
+}

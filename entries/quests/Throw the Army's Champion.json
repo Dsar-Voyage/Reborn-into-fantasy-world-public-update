@@ -1,0 +1,33 @@
+{
+  "Throw the Army's Champion": {
+    "id": "Throw the Army's Champion",
+    "components": {
+      "Quest": {
+        "name": "Throw the Army's Champion",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the elders of the Red Iron Houses",
+        "mainObjective": "Win a bout to be adopted into a house, then throw the Army's dragonkin champion and refuse the double levy",
+        "questLocation": "Thunderdrum Terraces",
+        "questStatement": "Wrestling-law request: the Army has demanded a double levy of warriors, and by the oldest custom a levy may be refused if the Army's champion is thrown. The champion, a dragonkin officer said never to have lost, arrives in five days; the Grand Champion is moving carefully, and the elders have begun watching visiting humans with great interest.",
+        "questDesignBrief": "A sports arc in a clay ring. Only an adopted member of a house may answer for the houses, so the first bout is the adoption, which means winning rather than losing gracefully. Training with the house lawyers, reading the champion's style from his past bouts, sake for courage or a technique the dragonkin has never met all help; magic in the ring is a foul, but strength, footwork and nerve are not. The champion is honourable and believes he serves the Lord.\nComplication: the levy clerk has worked out that the double levy was written by a Demon General's staff, not the Lord's office, and is too frightened to say so; if the champion learns it mid-bout, he may stop wrestling and start shouting.\nPays: the nine houses pay 800 Gold from the ring's betting board, and the adoptee gets a house name, a feast and a set of new cousins three metres tall.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A member of the party, adopted into a house, has thrown the Army's champion in the Grand Wrestling Ring and the double levy has been refused. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "adopt",
+        "status": "hidden",
+        "objectives": {
+          "adopt": true,
+          "hypliXep": true,
+          "aCIPpqWO": true,
+          "jsPauLdh": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 255
+      }
+    }
+  }
+}

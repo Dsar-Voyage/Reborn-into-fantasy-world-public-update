@@ -1,0 +1,29 @@
+{
+  "Dual Cast": {
+    "id": "Dual Cast",
+    "components": {
+      "Ability": {
+        "name": "Dual Cast",
+        "description": "Weave two spells into one casting: two fireballs, a fireball and a barrier, a heal and a bind, in one turn. Both hands glow in different colours and the circles overlap. Costs the mana of both plus a weaving tax. Both land a touch weaker than alone, you cannot weave a cheat, and an interrupt ruins both.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Spell Weaving",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 20
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 173
+      }
+    }
+  }
+}

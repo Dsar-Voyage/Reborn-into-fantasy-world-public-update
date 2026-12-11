@@ -1,0 +1,49 @@
+{
+  "q07_fiend_hills_orchard": {
+    "id": "q07_fiend_hills_orchard",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_fiend_hills_orchard",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Horned Fiend Hills"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Army Firebreak"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Orchard the Fiends Remember",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party stopping at the Army Firebreak watch post, travelling the road along the hills, or asking the patrol about bounties, fiends or trouble on the road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Orchard the Fiends Remember"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the basalt watch post the patrol sergeant, an oni with a torch in one hand and a pre-signed form in the other, points at the slate: horned fiends crossing the firebreak at dusk, two carts overturned, seven nights of clear road wanted by any lawful means, 400 Gold. The Castle sent a form instead of a squad. A young corporal by the water butt looks away when the orchard is mentioned. Two or three sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 282
+      }
+    }
+  }
+}

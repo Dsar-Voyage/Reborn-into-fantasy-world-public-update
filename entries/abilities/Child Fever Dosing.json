@@ -1,0 +1,24 @@
+{
+  "Child Fever Dosing": {
+    "id": "Child Fever Dosing",
+    "components": {
+      "Ability": {
+        "name": "Child Fever Dosing",
+        "description": "Dose fever, pain and cough medicine for a child or a small beastkin safely, by weight and age, using a Pharmacist's Case or a pinch of willow bark. A sick child sleeps through the night and recovers in days instead of weeks. The Kingdom's barbers just guessed; now you do not have to. Costs a few minutes and the medicine, usually a Gold or two. It treats ordinary illness only: plague, curses and monster venom need stronger remedies, and the wrong dose is still possible if the parents lie about the weight.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 852
+      }
+    }
+  }
+}

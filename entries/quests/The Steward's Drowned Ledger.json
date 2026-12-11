@@ -1,0 +1,33 @@
+{
+  "The Steward's Drowned Ledger": {
+    "id": "The Steward's Drowned Ledger",
+    "components": {
+      "Quest": {
+        "name": "The Steward's Drowned Ledger",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Visitor scholar copying the charcoal sheep in the Grave Goods Passage",
+        "mainObjective": "Recover the Barrow King's steward's ledger from the Drowned Barrow before the Syndicate's buyer gets it",
+        "questLocation": "The King Barrow",
+        "questStatement": "Asked in the Grave Goods Passage: a Visitor scholar has worked out that a stone chest under the black water of the Drowned Barrow holds the accounts of the Barrow King's steward, and that a sharp buyer from the Black Market Syndicate has hired a party to fetch them. She wants them read before they are sold. The drowned warrior guards the chest more closely than itself.",
+        "questDesignBrief": "A D-rank dive into chest-deep peat water where cold drains stamina twice as fast. The party must get past or reason with the drowned warrior, who was the King's steward and drowned with the accounts, lift the weighted lid, and carry oiled leather out dry. The ledger records the barrow's old claim on a sheep a year from the moor's flocks, which the buyer means to use in an Aurelis court to claim the flocks themselves. Beat the rival party to it, swap the book, persuade the steward the King would want it read, or read it in the dark and leave it. A fight with rivals in black water costs lives fast.\nComplication: the scholar is not innocent either: she wants to publish, and the ledger in print would hurt the shepherds almost as much as the buyer's lawsuit.\nPays: the scholar pays 90 Gold for a reading, the Guild clerk 30 for a report of what is in it, and the Syndicate buyer offers 400 for the book itself.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The steward's ledger has been recovered from the Drowned Barrow and has not reached the Syndicate's buyer, and the party has been paid by whoever it chose to serve. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "3Go1NFDo",
+        "status": "hidden",
+        "objectives": {
+          "3Go1NFDo": true,
+          "QvxAdFP_": true,
+          "ciNBrS9H": true,
+          "uUTePDFn": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 206
+      }
+    }
+  }
+}

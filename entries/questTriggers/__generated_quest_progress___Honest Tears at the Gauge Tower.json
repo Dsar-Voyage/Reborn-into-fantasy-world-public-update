@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Honest Tears at the Gauge Tower": {
+    "id": "__generated_quest_progress__/Honest Tears at the Gauge Tower",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Honest Tears at the Gauge Tower",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Honest tear readings have proven the fixed grades, the inspectors who own shares have been exposed to someone with the power to act, and the scholar has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Honest Tears at the Gauge Tower"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 346
+      }
+    }
+  }
+}

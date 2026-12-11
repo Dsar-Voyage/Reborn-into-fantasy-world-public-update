@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/An Invitation on Black Card": {
+    "id": "__generated_quest_progress__/An Invitation on Black Card",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/An Invitation on Black Card",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The heir has attended the midsummer garden party at Villa Duskwater and gone home, no charge of treason can stand against her family, and the party is over without bloodshed on the lawn. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "An Invitation on Black Card"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
+  }
+}

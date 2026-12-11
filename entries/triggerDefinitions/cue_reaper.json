@@ -1,0 +1,30 @@
+{
+  "cue_reaper": {
+    "id": "cue_reaper",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_reaper",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Reaper"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]cythe|[Rr]eap|[Mm]ow|[Ss]weep|[Hh]arvest|[Ww]heat|[Hh]ood|[Cc]rowd|[Hh]orde)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_reaper',T='Reaper',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Reaper: when the scythe comes out or a crowd of small foes closes in, the character sweeps wide arcs that clear the ground like a field of wheat; in a narrow corridor the blade catches the walls. Extra result: a swarm of small monsters breaks and scatters after the first sweep, and between fights a farmer pays 2 or 3 Gold for a field mown before dusk. Children whisper that Death has come; priests watch them sidelong; farmers wave like old friends.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 355
+      }
+    }
+  }
+}

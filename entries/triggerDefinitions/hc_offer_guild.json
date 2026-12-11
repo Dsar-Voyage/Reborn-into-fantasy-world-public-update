@@ -1,0 +1,55 @@
+{
+  "hc_offer_guild": {
+    "id": "hc_offer_guild",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_offer_guild",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "operator": "regex",
+            "value": "^(hidden|expired)$"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 3
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Gg]uild|[Cc]lerk|[Cc]ounter|[Bb]oard|[Qq]uest|[Rr]eceptionist"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Holder's Copy: The Yellow Carbon"
+          },
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY (once): at the Guild Hall's lost-property counter a receptionist is sorting a sack of yellow carbon copies that fell out of the noticeboard overnight, one addressed to each Visitor member the Guild has ever had, the living and the long dead; if a party member is a Visitor, one is theirs. The Guild cannot explain them, and has a letter from Linnet Shrineflame, the priestess at Hajimari's Village Shrine, asking every Hall to send her any it finds. A sentence or two; the party may take one or the whole sack."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 597
+      }
+    }
+  }
+}

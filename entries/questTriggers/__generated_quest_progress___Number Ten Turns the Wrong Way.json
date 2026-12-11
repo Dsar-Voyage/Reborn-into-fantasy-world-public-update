@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Number Ten Turns the Wrong Way": {
+    "id": "__generated_quest_progress__/Number Ten Turns the Wrong Way",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Number Ten Turns the Wrong Way",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fishing boat's crew from Number Ten are home alive, and the party has come out of the race before the whirlpool closed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Number Ten Turns the Wrong Way"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 313
+      }
+    }
+  }
+}

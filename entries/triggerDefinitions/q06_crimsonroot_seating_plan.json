@@ -1,0 +1,49 @@
+{
+  "q06_crimsonroot_seating_plan": {
+    "id": "q06_crimsonroot_seating_plan",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_crimsonroot_seating_plan",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Crimsonroot Manor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moonlit Ballroom"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Seat Seven Houses Without a Duel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Moonlit Ballroom while it is being prepared, watching the staff, helping or asking about the ball?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seat Seven Houses Without a Duel"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the head butler, halfway through tearing up the eleventh seating plan, notices the party and asks with immense dignity whether they might propose a twelfth, since butlers may not propose seating to the houses and guests may. 300 Gold from the staff fund. Three houses have already chosen seconds. Two or three lines, then the party may accept or decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 238
+      }
+    }
+  }
+}

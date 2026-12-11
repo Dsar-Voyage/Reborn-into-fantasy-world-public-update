@@ -1,0 +1,24 @@
+{
+  "Harvest Hands": {
+    "id": "Harvest Hands",
+    "components": {
+      "Ability": {
+        "name": "Harvest Hands",
+        "description": "Work the land at double pace or coax a sick plant or animal back to health with a touch, granting the bonus to a farming or herbalism check. Soil turns under your hands and sprouts straighten. Costs stamina. Monsters, dungeons and the Capital's cobbled streets offer nothing for the skill to work with.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Farmer",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
+  }
+}

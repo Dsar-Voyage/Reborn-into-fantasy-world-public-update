@@ -1,0 +1,49 @@
+{
+  "q02_blight_cure": {
+    "id": "q02_blight_cure",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_blight_cure",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Portamarra"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Spice Auction Steps"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Carry the Blight Cure Past the Watchers",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering on the Spice Auction Steps in Portamarra, asking for work, asking about the pepper prices or the salt barter, or showing concern for the poor quarter, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Carry the Blight Cure Past the Watchers"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: at the poor end of the Spice Auction Steps, a spice broker with a hoarse voice and a bucket of sweepings sits down beside the party and talks without looking at them. A chemist on the Olive Hill has a cure for the blight, two pepper houses are paying her to finish it slowly, and she is ready to stop being paid. The job is to get ten jars to the inland groves past the houses' watchers; the chemist pays 120 Gold when the first grove is treated. He leaves a sprig of olive as the sign to follow. The party may refuse; he will shrug and sneeze."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
+  }
+}

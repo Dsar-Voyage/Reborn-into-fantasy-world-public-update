@@ -1,0 +1,24 @@
+{
+  "Shadow-Edge Step": {
+    "id": "Shadow-Edge Step",
+    "components": {
+      "Ability": {
+        "name": "Shadow-Edge Step",
+        "description": "Move along the dark edge of a lit room, a ballroom, a guardhouse, a tavern, as if you were not there: anyone not actively searching does not see you, and the bonus applies to crossing the room. Costs light stamina and a slow, deliberate pace. Lanterns carried by guards push you out of the shadows, a room lit evenly by magic has no edge to walk, and you cannot carry anything bulky, such as a stolen painting or a sleeping friend.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 408
+      }
+    }
+  }
+}

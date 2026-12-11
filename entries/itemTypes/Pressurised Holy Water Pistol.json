@@ -1,0 +1,30 @@
+{
+  "Pressurised Holy Water Pistol": {
+    "id": "Pressurised Holy Water Pistol",
+    "components": {
+      "ItemDefinition": {
+        "name": "Pressurised Holy Water Pistol",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A brass pump pistol built by a Visitor that squirts blessed water. It deals holy damage to undead and demons and is harmless to the living, who are merely damp and offended. It refills from any font in a few minutes. Priests find it undignified. About 40 Gold. [ Visitor tinker | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 315
+      }
+    }
+  }
+}

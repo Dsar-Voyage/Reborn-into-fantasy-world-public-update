@@ -1,0 +1,25 @@
+{
+  "milestone_level_90": {
+    "id": "milestone_level_90",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_90",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 90
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=90,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the world now treats the character as a weather event. Towns hold evacuation drills when rumours say they are passing through, and then hold a festival when they arrive. The Demon Lord, whoever holds the office, writes them a personal letter in their own hand: courteous, curious and very carefully worded. Old dragons and divine beings speak to them as an equal. The Goddess files a stack of paperwork about them with someone above her, and admits it in a dream with a nervous laugh. Mention it once, in scene, with the weight it deserves.\"});effects.push({type:'write-boolean',key:\"ms_level_90_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 431
+      }
+    }
+  }
+}

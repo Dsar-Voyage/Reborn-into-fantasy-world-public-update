@@ -1,0 +1,24 @@
+{
+  "Crop Rotation Design": {
+    "id": "Crop Rotation Design",
+    "components": {
+      "Ability": {
+        "name": "Crop Rotation Design",
+        "description": "Design a crop rotation and field plan for a farm or a village, legumes, fallow years and manure, that roughly doubles its yield within a year. Goldenfield Plains farmers who adopt it pay off their debt contracts early. Costs a day walking the fields and a season of waiting. Farmers resist change, especially from someone who has never held a hoe, so persuading them is its own roll. It cannot fix cursed soil, monster-trampled fields or a landlord who takes the extra grain.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_knowledge",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 839
+      }
+    }
+  }
+}

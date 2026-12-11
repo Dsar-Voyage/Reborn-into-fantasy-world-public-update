@@ -1,0 +1,55 @@
+{
+  "Signpost Crossing": {
+    "id": "Signpost Crossing",
+    "components": {
+      "Location": {
+        "name": "Signpost Crossing",
+        "basicInfo": "Signpost Crossing is a ranger post in a clearing in the south-east of the Fairy Hollows, where four ranger trails and a dozen fairy paths meet under old beeches: the trail east to Moonwell Shrine and Lindmere, the trail north to the Toadstool Bazaar, the trail north-west to Fairy Ring Glade and the long trail south through the foothills toward Yuhana. Fairy Ring Glade is three days' walk north-west, the Toadstool Bazaar half a day west-north-west and Moonwell Shrine two days north-east, Honeyhum Meadows a day west-north-west, and Lindmere four days east. On a ranger's map it is the most important junction in the Hollows. In practice it is where people realise they are lost.\n\nThe crossing is a ring of trodden earth round a cluster of old wooden signposts, a log ranger hut with a stove and a map table, and a mossy stump where the fairies sit. The fairies have turned the signposts so often, for fun, that the arms now point at one another, and at least one points straight up. A weary half-elf ranger of the Court of the Deep Wood keeps the hut and every morning repaints the arms and sets them true by compass and sun, and by the next dawn they have been turned again. For eleven years she has logged every arrangement the fairies make, and has begun to suspect they are spelling something. Her one rule for visitors is painted on the hut door: Do not touch the signs. The fairies painted a second rule under it, which says the opposite, in better handwriting.\n\nThe hut offers what a ranger post offers: a bench by the stove, a bowl of nettle soup at 1 Gold, a corner of the floor at 1 Gold a night, directions for free and a hand-copied map of the trails at 5 Gold, accurate until the next full moon. The Guild uses it as a drop for notices and rescue requests in the south-east Hollows. Monsters run E to D: snap-vines along the paths, forest wolves after dark, killer bees straying from Honeyhum in summer, and walking saplings in the deeper wood that like to stand where a signpost should be. People met here are the ranger, lost travellers, elven foresters passing through, honey hunters, human merchants on the way to the Bazaar, Guild parties sent to find someone, and the fairies, who giggle. The running gag is the signs. Travellers arrive lost and leave lost in a new direction, and the ranger no longer asks where they were going, only where they would like to end up instead. Play here is rescue work, guiding, trail patrols, signpost repair, fairy bargaining and, lately, following directions that are suddenly, alarmingly correct.",
+        "hiddenInfo": "Happening now: for the last two weeks someone has been leaving real directions on the signposts at night. Each morning, among the twisted arms, one new arm is found, carved in a small neat hand and pointing true, reading only 'The quickest way', and anyone who follows it walks a straight, easy path, through a gap in the beeches and down a mossy hollow, to a ring of grey mushrooms in a dell nobody has mapped. Three travellers followed it: two came back a week later, a few months older than their years and unable to say where they had been; one has not. The ranger has posted a warning, and the fairies on the lookout stump have, for the first time in eleven years, stopped giggling.\n\nStructurally, the grey ring is the settlement ring, where the Court's hundred-year ledger of borrowed time will be paid out within this decade, and anyone who stands in it before the settlement is counted against the balance, hours and months taken in place of the debt. The true arms are carved by anxious fairies from the Toadstool Bazaar who have learned that counterfeit stories left the ledger short and are making up the shortfall before it comes due, one traveller at a time. The ranger's log of the fairies' sign arrangements is the other half of it: for eleven years the twisted arms have been pointing, every night, away from the grey ring.\n\nIn play: follow the true arm to the grey ring and bring the missing traveller back; catch the fairies who carve the arms; read eleven years of the ranger's log and learn what the turned signposts have been saying.",
+        "x": 24,
+        "y": -40,
+        "radius": 2,
+        "region": "Fairy Hollows",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Court of the Deep Wood"
+        ],
+        "npcLevelRange": {
+          "min": 4,
+          "max": 20
+        },
+        "visualTags": [
+          "twisted signposts pointing at each other",
+          "log ranger hut with a stovepipe",
+          "fairies giggling on a mossy stump",
+          "beech wood crossroads"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c34e29af-3f33-40f6-bc15-2041e229dbcb.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "The Spinning Signposts": true,
+          "Ranger Hut": true,
+          "Fairy Lookout": true
+        }
+      },
+      "Order": {
+        "order": 111
+      }
+    }
+  }
+}

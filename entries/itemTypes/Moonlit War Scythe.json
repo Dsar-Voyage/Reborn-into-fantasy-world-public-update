@@ -1,0 +1,30 @@
+{
+  "Moonlit War Scythe": {
+    "id": "Moonlit War Scythe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Moonlit War Scythe",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A tall war scythe with a pale crescent blade that glows faintly under the moon. It deals slashing damage in wide arcs, cuts deeper at night and is awkward in corridors, doorways and anywhere with low beams. Ghosts take notice of it. On a moonless night it is just a heavy scythe. About 80 Gold. [ Houses of the Long Night forge | Fine | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 330
+      }
+    }
+  }
+}

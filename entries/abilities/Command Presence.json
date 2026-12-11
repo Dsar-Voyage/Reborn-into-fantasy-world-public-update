@@ -1,0 +1,24 @@
+{
+  "Command Presence": {
+    "id": "Command Presence",
+    "components": {
+      "Ability": {
+        "name": "Command Presence",
+        "description": "Speak with a noble's authority and watch commoners, guards and clerks obey before they think, granting the bonus to leadership, intimidation and etiquette. Chin up, voice level, no doubt in it. Costs nothing but your reputation if it fails. Other nobles of equal or higher rank, demons, beasts and anyone who does not know the Kingdom's houses are unmoved.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Noble",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
+      }
+    }
+  }
+}

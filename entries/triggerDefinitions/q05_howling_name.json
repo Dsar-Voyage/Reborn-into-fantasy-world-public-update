@@ -1,0 +1,49 @@
+{
+  "q05_howling_name": {
+    "id": "q05_howling_name",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_howling_name",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Howling Stones"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Stone-Keeper's Tent"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Name the Stones Should Not Know",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sitting by the stove in the Stone-Keeper's Tent, bringing firewood, or asking Ruvo about the stones, a naming or the name in the wind?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Name the Stones Should Not Know"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Ruvo Stonesong pours the party tea and tells them who they are from what the stones have been repeating about them, then stops, because the wind brings a name in through the felt: the last chief of the lost clan, again, louder. He asks the party to find out why, and who watches the hill from the grass at dusk. He wants no money; the Moot will pay 70 Gold. The player may refuse; he asks them for firewood instead."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 223
+      }
+    }
+  }
+}

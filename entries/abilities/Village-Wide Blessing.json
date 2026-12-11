@@ -1,0 +1,24 @@
+{
+  "Village-Wide Blessing": {
+    "id": "Village-Wide Blessing",
+    "components": {
+      "Ability": {
+        "name": "Village-Wide Blessing",
+        "description": "Climb the chapel steps, ring the bell and let a single wave of light roll out across a whole village: every broken bone, cut, cough and sprained ankle within earshot of the bell heals at once, and the cows give extra milk. People talk about it for a generation, the Holy Church sends an inquiry and a bishop wants your schedule. Once a week, and only where a consecrated bell hangs. Afterwards you sleep a full day where you fall, and it does nothing for curses, the dead or an enemy army camped outside.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 761
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Off the Dry Ledge Before the Tide": {
+    "id": "__generated_quest_progress__/Off the Dry Ledge Before the Tide",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Off the Dry Ledge Before the Tide",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All four trapped adventurers have been brought out of the Grotto of the Sardine King alive and the families have paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Off the Dry Ledge Before the Tide"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 93
+      }
+    }
+  }
+}

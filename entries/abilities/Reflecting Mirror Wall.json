@@ -1,0 +1,24 @@
+{
+  "Reflecting Mirror Wall": {
+    "id": "Reflecting Mirror Wall",
+    "components": {
+      "Ability": {
+        "name": "Reflecting Mirror Wall",
+        "description": "Raise a wall of polished silver light that catches the next fire, ice or lightning spell thrown at it and sends it straight back at the caster, damage and all. Goblin shamans tend to stop casting at you after one try. Works once, then shatters like a dropped plate. Costs a heavy draw of mana. It does nothing against arrows, swords or anything physical, it reflects only damage that hits its face, and a curse or mind spell slides through it as if it were not there.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 794
+      }
+    }
+  }
+}

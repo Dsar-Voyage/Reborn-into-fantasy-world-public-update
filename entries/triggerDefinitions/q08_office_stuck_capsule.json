@@ -1,0 +1,49 @@
+{
+  "q08_office_stuck_capsule": {
+    "id": "q08_office_stuck_capsule",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_office_stuck_capsule",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Goddess's Office"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Gacha Shrine"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Capsule Stuck for Three Centuries",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Gacha Shrine, turning the crank or talking to the capsule machine?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Capsule Stuck for Three Centuries"
+          },
+          {
+            "type": "story",
+            "instruction": "GODDESS'S OFFICE OFFER (once): the crank turns with a satisfying clunk, the machine cries 'A very special common!' in a warm voice, and then, much more quietly, asks whether the party would mind awfully helping with something stuck. Deep in the glass globe one gold capsule sits jammed and has for three hundred years. It cannot pay, only be grateful. The player may refuse and take their capsule."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 352
+      }
+    }
+  }
+}

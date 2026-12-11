@@ -1,0 +1,61 @@
+{
+  "Crimsonroot Manor": {
+    "id": "Crimsonroot Manor",
+    "components": {
+      "Location": {
+        "name": "Crimsonroot Manor",
+        "basicInfo": "Crimsonroot Manor is the great house of the vampire nobility, a manor of black stone among red-leaf trees on the southern edge of the Night Forests and the seat of the Houses of the Long Night, the seven old houses whose dowagers have outlived several Demon Lords. A private carriage of the houses runs from Duskhollow, 58 km north-north-east, in a day and a half for 6 Gold, and will not let anyone board without an invitation. The Demon Lord's Castle lies about 33 km south-south-east, a day on foot or half a day by horse; the Basalt Academy of the Dark Arts is about 50 km south-east on the plateau, and the flooded hollows of Hydra Floodwood 59 km north. The manor is all steep slate roofs, tall arched windows with the curtains drawn by day, a glass-roofed ballroom wing, a walled garden of black roses and an avenue of red trees lit by blue lanterns at dusk.\n\nA dowager who has held the house for four centuries presides over everything in it: etiquette, precedence, the invitations, which she writes in her study up to fifty years in advance, and the continent's only blood bank, where donors of any people give a little and receive tea, biscuits, a certificate and 5 Gold. Footmen, maids and a very large staff of butlers run the house in black and wine-red livery. Visiting nobles of the other six houses come and go with their own staff, parasols and opinions.\n\nNo one crosses the threshold uninvited, not the post, not a messenger of the Army, not the rain: letters are taken through the gate bars with silver tongs, rain falls everywhere but on the gate path, and a grey cat has sat outside the gate for thirty years waiting for its invitation, which is now in the post. A donor's certificate counts as an invitation to the Blood Bank Salon and the Hall of Portraits for the day, which is how most outsiders first get in. A proper invitation cannot be bought, only earned, usually by an errand nobody else may know of; invited guests are housed and fed free, each night of hospitality recorded in the dowager's ledger as a debt of honour. Evening dress is required after dusk and can be hired in Duskhollow for 10 Gold a night.\n\nPlay here is etiquette and intrigue: errands for patrons, precedence disputes settled by duel at dawn, a missing heir, a ball under the red moon and secrets whispered in the Rose Maze. Fire, holy water and garlic are forbidden in the house, and a guest who brings any is not thrown out but quietly never invited again, which here is worse. The heir to the house has vanished on the eve of the succession ball, and every house suspects the others.",
+        "hiddenInfo": "Happening now: the succession ball is in three nights, under the Night of the Red Moon, and the heir has been missing for four. Six houses have arrived with entourages and grievances; each suspects another of hiding the heir to force a vacancy. Because a vampire of one house may not enter another house's rooms uninvited, nobody of the Long Night can search, and the dowager has quietly begun asking donors in the Blood Bank Salon, whose certificates admit them everywhere the bank's business goes, to look for her.\n\nThe structural secrets: the heir has not been taken. They are in the Butler's Pantry in livery, polishing the silver, much preferring to be a butler than head of a house, and the butlers, who know everything, have hidden them for a week. And the dowager's own right to live here rests on an invitation her late husband wrote four centuries ago, which by its own wording expires at the next succession. If no heir accepts the house at the ball, then at dawn the dowager will find she can no longer cross her own threshold, by the very rule she has enforced on everyone else for four hundred years. She knows. She has told no one, and has written her own invitations for fifty years ahead in case someone accepts one on her behalf.\n\nIn play: find the heir before the other houses do and decide whether to tell; persuade the heir to accept the house for one night, or find another way to invite the dowager home; or catch the agent of a rival house who has been bribing a footman with real biscuits.",
+        "x": -37,
+        "y": -33,
+        "radius": 5,
+        "region": "Night Forests",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Houses of the Long Night"
+        ],
+        "npcLevelRange": {
+          "min": 30,
+          "max": 70
+        },
+        "visualTags": [
+          "black stone manor among red-leaf trees",
+          "glass-roofed ballroom under a red moon",
+          "maze of black roses",
+          "footman at iron gates in the rain",
+          "pale nobles with parasols"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43ef2db1-55f3-49fa-9037-3b02aa420152.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Invitation Gate": true,
+          "Hall of Portraits": true,
+          "Blood Bank Salon": true,
+          "Moonlit Ballroom": true,
+          "Coffin Gallery": true,
+          "Rose Maze": true,
+          "Butler's Pantry": true,
+          "Dowager's Study": true
+        }
+      },
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

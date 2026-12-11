@@ -1,0 +1,30 @@
+{
+  "Warhammer": {
+    "id": "Warhammer",
+    "components": {
+      "ItemDefinition": {
+        "name": "Warhammer",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A long-hafted hammer with a flat iron face and a spike behind it, built to dent plate, crack carapace and stagger living armor. Slow and exhausting to swing, which is why heavy fighters train their stamina first, and poor against quick, unarmoured foes. About 85 Gold. [ Guild armoury | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 5
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  }
+}

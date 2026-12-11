@@ -1,0 +1,65 @@
+{
+  "Frogfolk": {
+    "id": "Frogfolk",
+    "components": {
+      "Trait": {
+        "name": "Frogfolk",
+        "description": "🐸 Wide-mouthed, bandy-legged amphibians from the reed beds of the Silverreed Delta, with a throat sac and a long tongue. Frogfolk keep the hours by croaking, and Reedwater sets its clocks by them. You gain +2 agility, +1 vitality, +20 health, +20 stamina, +10 swimming and +5 to athletics and fishing, you resist water and poison, and you learn Tongue Snatch. You are vulnerable to ice, your skin dries out in a day of hot road, and you croak when nervous.",
+        "traitNarrativeEffects": "Frogfolk breathe through damp skin as well as lungs, see well underwater and in the dusk, and leap twice their height. Swamp water and most poisons barely bother them; cold makes them sluggish and sleepy. Delta towns welcome them; inland towns mistake them for the dungeon frog-men the Guild posts at E rank, and children ask whether a kiss would turn them into a prince. They eat flies out of the air without meaning to and are mortified every time. Their honest counters are frost, a hot dry week and anything that hunts frogs. Scenes should give them water and timing: the frog who hears the hour, the diver who finds the key at the bottom of the canal. Portrait: a human-height upright frog person with smooth damp skin in green, olive, brown or speckled gold, a wide mouth, large round golden eyes set high on the head, a pale throat sac, long legs bent at rest, webbed hands and feet with round fingertip pads, no hair; simple wrap clothing and a reed hat, never a human with green skin.",
+        "skills": [
+          {
+            "skill": "swimming",
+            "modifier": 10
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "fishing",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Tongue Snatch"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "ice"
+        ],
+        "resistances": [
+          "water",
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1400
+      }
+    }
+  }
+}

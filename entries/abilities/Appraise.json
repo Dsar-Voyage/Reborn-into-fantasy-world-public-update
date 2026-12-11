@@ -1,0 +1,24 @@
+{
+  "Appraise": {
+    "id": "Appraise",
+    "components": {
+      "Ability": {
+        "name": "Appraise",
+        "description": "Read a target's status screen or an item's full stats, hidden lines included: level, skills, curses, true name, resale value. Glowing glyphs scroll beside the target, visible only to you. Costs a little mana per look and a turn. Targets of much higher level show only a few lines, and some cheats and divine items simply read as 'Unknown'. People notice being stared at.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Appraisal Eye",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 92
+      }
+    }
+  }
+}

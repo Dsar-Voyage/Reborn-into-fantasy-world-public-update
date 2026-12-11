@@ -1,0 +1,30 @@
+{
+  "Wooden Round Shield": {
+    "id": "Wooden Round Shield",
+    "components": {
+      "ItemDefinition": {
+        "name": "Wooden Round Shield",
+        "category": "Weapon",
+        "description": "A round shield of glued oak planks with an iron boss and a leather rim, the village militia's standard. It turns a goblin's spear and a wolf's lunge, splits under an axe and burns. About 12 Gold. [ Village carpenter | Common | Off hand ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 18
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "value": 3
+          }
+        ],
+        "mediaContent": "",
+        "slot": "Weapon"
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
+  }
+}

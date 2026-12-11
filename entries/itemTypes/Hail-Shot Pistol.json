@@ -1,0 +1,35 @@
+{
+  "Hail-Shot Pistol": {
+    "id": "Hail-Shot Pistol",
+    "components": {
+      "ItemDefinition": {
+        "name": "Hail-Shot Pistol",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "The ice captain's pistol from the Frozen Galleon, a long brass flintlock furred with frost that fires hail instead of shot when the trigger is pulled. It deals ice damage at range and never needs powder, only a cold night to recharge. About 450 Gold to a collector. [ The Frozen Galleon | Rare | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "ice_magic",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 422
+      }
+    }
+  }
+}

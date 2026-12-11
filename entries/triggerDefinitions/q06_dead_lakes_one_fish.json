@@ -1,0 +1,49 @@
+{
+  "q06_dead_lakes_one_fish": {
+    "id": "q06_dead_lakes_one_fish",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_dead_lakes_one_fish",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Steaming Dead Lakes"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Boneskiff Jetty"
+          },
+          {
+            "type": "quest-status",
+            "questId": "One Fish and Two Contracts",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Boneskiff Jetty paying for a crossing, reading the ferryman's slate or asking about the lakes?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "One Fish and Two Contracts"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the silent ferryman takes the party's 3 Gold and writes on his slate: the fare, the rules, 'There is now one fish.', and then, slowly, 'Army: 500 to kill. Guild: 400 to keep. It is learning to read.' He looks at the party and waits. Both contracts hang on the board in Haze Market. The party may refuse; he will write an opinion about their boots."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 261
+      }
+    }
+  }
+}

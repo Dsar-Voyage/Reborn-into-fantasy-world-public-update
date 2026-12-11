@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Pressed into the Ice Captain's Crew": {
+    "id": "__generated_quest_progress__/Pressed into the Ice Captain's Crew",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Pressed into the Ice Captain's Crew",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All four Drakeford fishers are home alive from the Frozen Galleon, the Ice Captain no longer takes crew from the skin boats, and the families' bounty has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Pressed into the Ice Captain's Crew"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 488
+      }
+    }
+  }
+}

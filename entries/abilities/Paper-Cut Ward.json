@@ -1,0 +1,24 @@
+{
+  "Paper-Cut Ward": {
+    "id": "Paper-Cut Ward",
+    "components": {
+      "Ability": {
+        "name": "Paper-Cut Ward",
+        "description": "Prick a finger and draw a thin line of blood across a doorframe or a tent flap: the ward hums in the back of your head whenever anyone crosses it, even while you sleep. It lasts a night and costs a scratch of health and a little mana. It cannot tell friend from foe, so the party's midnight trips to the privy will wake you too. It does nothing to stop an intruder, only tells you, and a priest's blessing or a bucket of water washes it away.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 632
+      }
+    }
+  }
+}

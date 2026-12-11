@@ -1,0 +1,24 @@
+{
+  "Sunfire Overdrive": {
+    "id": "Sunfire Overdrive",
+    "components": {
+      "Ability": {
+        "name": "Sunfire Overdrive",
+        "description": "Push your flame past orange, past white, to a hissing blue: for one scene every fire spell you cast burns hotter and ignores fire resistance, so fire salamanders, red dragons and the cultists of Mount Cinder finally learn what burning feels like. Smiths come from three towns to ask you to light their forges. Costs health as well as mana every turn it runs, as burns on your own hands. Fire immunity granted by the Goddess still holds, water and ice still counter it, and when it ends you shake for an hour.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 498
+      }
+    }
+  }
+}

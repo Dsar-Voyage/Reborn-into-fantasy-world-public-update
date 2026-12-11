@@ -1,0 +1,49 @@
+{
+  "q01_ninelocks_matriarch": {
+    "id": "q01_ninelocks_matriarch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_ninelocks_matriarch",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Nine Locks"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lock-Keeper's Bridge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Matriarch in the Bottom Basin",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the lock-keeper's bridge, reading the timetable or the bounty notice, paying a toll, or asking about the stopped barges or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Matriarch in the Bottom Basin"
+          },
+          {
+            "type": "story",
+            "instruction": "THE BOUNTY (once): a fresh bounty notice from Valcastra flaps on the parapet of the top bridge: 300 Gold for the crocodile matriarch in the bottom basin. Behind the barred window of the keeper's hut, a grandmother of the keeper family watches the party read it and says through the toll slot that she will not open the bottom gates for anyone carrying a harpoon, and that they should ask why. The party may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

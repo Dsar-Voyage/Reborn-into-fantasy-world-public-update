@@ -1,0 +1,33 @@
+{
+  "A Name for the Slime": {
+    "id": "A Name for the Slime",
+    "components": {
+      "Quest": {
+        "name": "A Name for the Slime",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the four owners of The Soft Paw and Feather, by a vote taken at the counter",
+        "mainObjective": "Help the cafe's slime choose a name it truly likes before the bounty hunters finish their tea",
+        "questLocation": "The Soft Paw and Feather",
+        "questStatement": "A false monster bounty has been posted in the Lower Town for 'one slime, blue, at the cafe on the south road', 20 Gold, and two bounty hunters are drinking tea very slowly by the window. In law the slime is a person only if its status screen shows a chosen name, and in eleven years it has never chosen one.",
+        "questDesignBrief": "A warm, funny race against a teapot. The other owners have helped the slime pick a name for a decade, and the list on the Staff Room door has two hundred crossed out. Approaches: help the slime choose, which means learning what it likes, wants and is; delay the hunters with tea, rules and the ogre's poetry; trace the bounty to a bribed watch sergeant and a noble's son who lost to Rule 33; or prove the road is outside the bounty perimeter. A fight in the cafe breaks forty-one rules at once and the ogre will read every one of them aloud.\nComplication: a name chosen to save it from the bounty will not take; the status screen changes only when the slime truly likes the name.\nPays: the cooperative votes 20 Gold, 5 from each owner, and cake for a season; the bounty pays 20 Gold to anyone who brings in the slime, which is a lie and a crime.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The cafe's slime has chosen a name it truly likes and its status screen shows it, the bounty is void, and the bounty hunters have left without harming anyone. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "rules",
+        "status": "hidden",
+        "objectives": {
+          "rules": true,
+          "likes": true,
+          "0rdezjPd": true,
+          "9nImyYbm": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

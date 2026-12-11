@@ -1,0 +1,24 @@
+{
+  "Overnight Elves' Workshop": {
+    "id": "Overnight Elves' Workshop",
+    "components": {
+      "Ability": {
+        "name": "Overnight Elves' Workshop",
+        "description": "Make or mend a whole party's gear overnight while everyone sleeps, as if helpful elves visited: boots resoled, cloaks patched, arrows fletched, packs reorganised, a bow restrung. In the morning everything works and nothing is missing, and the party starts the day without any equipment penalty. Once a night, and you do not sleep; you look terrible at breakfast and suffer the tiredness of a night awake. It covers ordinary gear, not metal, magic or broken weapons. Somewhere in the Kingdom a story spreads about a cobbler who never sleeps.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "crafting",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 930
+      }
+    }
+  }
+}

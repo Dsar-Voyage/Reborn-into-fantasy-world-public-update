@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Signed For on Calmeye": {
+    "id": "__generated_quest_progress__/Signed For on Calmeye",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Signed For on Calmeye",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Someone with authority on Calmeye has signed for the player's delivery with a valid seal or signature, and the System has marked the player as arrived. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Signed For on Calmeye"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 415
+      }
+    }
+  }
+}

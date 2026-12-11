@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Closed for Renovation, Apparently": {
+    "id": "__generated_quest_progress__/Closed for Renovation, Apparently",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Closed for Renovation, Apparently",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two inns are shown as open on the teahouse map, the keeper is sending carriages to them again, and the broker's plan to take them by default has failed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Closed for Renovation, Apparently"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 182
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Spinning Pinwheel Step": {
+    "id": "Spinning Pinwheel Step",
+    "components": {
+      "Ability": {
+        "name": "Spinning Pinwheel Step",
+        "description": "Spin through a crowd of foes with both blades held out like a pinwheel: slashing damage to everyone you pass, and goblins duck. It looks wonderful and a little bit like a festival toy. Costs heavy stamina. At the end of the spin you are dizzy and wide open for a turn, allies in your path are cut too, and a doorway, a low ceiling or a narrow dungeon corridor turns the pinwheel into a very short spin and an apology.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 288
+      }
+    }
+  }
+}

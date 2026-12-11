@@ -1,0 +1,35 @@
+{
+  "Kitchen Knife": {
+    "id": "Kitchen Knife",
+    "components": {
+      "ItemDefinition": {
+        "name": "Kitchen Knife",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A broad steel kitchen knife with a wooden handle, kept sharp enough to shave with, that has saved more cooks from goblins than any sword. Chefs who become adventurers refuse to trade it. It butchers a monster beautifully and is useless against armour or reach. About 6 Gold. [ Market cutler | Crude | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

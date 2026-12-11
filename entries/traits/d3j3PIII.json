@@ -1,0 +1,68 @@
+{
+  "d3j3PIII": {
+    "id": "d3j3PIII",
+    "components": {
+      "Trait": {
+        "name": "Wolfkin",
+        "description": "🐺 Beastkin with wolf ears, a tail and the loyalty of a pack animal. Wolfkin are the Kingdom's trackers, caravan guards and the first blamed when livestock go missing. You gain +2 strength, +1 vitality, +1 agility, +50 health, +30 stamina, +10 tracking and +5 to survival and unarmed_combat; you resist ice and are vulnerable to sonic. You do not do well alone, and you know it.",
+        "traitNarrativeEffects": "Wolfkin follow a scent across a city and hold a line because the people beside them are theirs. Pack instinct shows as fierce loyalty to a party and real distress when cut off from it. Winter does not bother them. Beastkin prejudice reads them as dangerous rather than decorative, so guards keep a hand near the hilt and farmers count sheep when they pass. Among beastkin they are respected and a little feared. Portrait: human-standard build, often broad, with upright wolf ears, a thick tail, amber or pale eyes, pronounced canines; human hands and feet.",
+        "skills": [
+          {
+            "skill": "tracking",
+            "modifier": 10
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "unarmed_combat",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 1
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 50
+          },
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Pack Howl"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "sonic"
+        ],
+        "resistances": [
+          "ice"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1478
+      }
+    }
+  }
+}

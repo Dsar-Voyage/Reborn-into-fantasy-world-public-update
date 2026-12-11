@@ -1,0 +1,24 @@
+{
+  "Breeze Fan": {
+    "id": "Breeze Fan",
+    "components": {
+      "Ability": {
+        "name": "Breeze Fan",
+        "description": "Wave a hand and call a cool breeze that dries the laundry, airs a stuffy inn room or carries the smell of a goblin camp politely away. In a Yuhana summer people offer you tea for it. Costs almost nothing and does no wind damage at all. It is a breeze, not a gust: it cannot move anything heavier than a hat, it does nothing in a gale or a storm, and inside a sealed dungeon room it only moves the bad air round in a circle.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 512
+      }
+    }
+  }
+}

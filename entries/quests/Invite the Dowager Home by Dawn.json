@@ -1,0 +1,33 @@
+{
+  "Invite the Dowager Home by Dawn": {
+    "id": "Invite the Dowager Home by Dawn",
+    "components": {
+      "Quest": {
+        "name": "Invite the Dowager Home by Dawn",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the butlers of Crimsonroot Manor",
+        "mainObjective": "See that an heir accepts the house or the dowager is properly invited home before dawn after the succession ball",
+        "questLocation": "Crimsonroot Manor",
+        "questStatement": "In confidence, below stairs: the dowager's right to live in her own house rests on an invitation her late husband wrote four centuries ago, and by its own wording it expires at the succession. If no heir accepts the house at the ball, then at dawn she will be unable to cross her own threshold. She knows, and has told no one. The butlers know too.",
+        "questDesignBrief": "The heart under the comedy. The heir can be persuaded to accept the house for one night, or for good with a butler's dignity kept; the tray marked 'my own' in the Dowager's Study holds invitations she wrote for herself and never sent, which someone with standing might accept on her behalf; the husband's portrait above her hearth shows the original card, and a sharp reader may find a loophole in its wording. Forcing anyone over a threshold breaks the house's oldest law, and the dowager would refuse a home won that way.\nComplication: the rival house that bribed the footman has worked out the expiry, and means to put forward its own heir at the stroke of midnight in the Moonlit Ballroom.\nPays: the head butler pays 900 Gold the staff have saved over two centuries, and the dowager, who will pretend not to know, enters the party's name in her ledger as a debt she means to repay.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At dawn after the succession ball the dowager can still cross the threshold of Crimsonroot Manor, because an heir accepted the house or she was properly invited home. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "wording",
+        "status": "hidden",
+        "objectives": {
+          "wording": true,
+          "way": true,
+          "midnight": true,
+          "dawn": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
+  }
+}

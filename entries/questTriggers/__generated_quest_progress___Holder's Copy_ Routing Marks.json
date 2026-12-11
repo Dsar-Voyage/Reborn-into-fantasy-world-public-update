@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Holder's Copy: Routing Marks": {
+    "id": "__generated_quest_progress__/Holder's Copy: Routing Marks",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Holder's Copy: Routing Marks",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Demon Lord Hekkara has read the maintenance notice and a yellow copy aloud for the party, naming who filed Order 0 and that the copies were meant for a Deliveries department whose last door is the Chalk Gate at the Shrine of the Way Back."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Holder's Copy: Routing Marks"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 471
+      }
+    }
+  }
+}

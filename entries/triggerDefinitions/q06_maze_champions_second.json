@@ -1,0 +1,45 @@
+{
+  "q06_maze_champions_second": {
+    "id": "q06_maze_champions_second",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_maze_champions_second",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Champion's Terms in Triplicate"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Horned Maze"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Second to the Talking Champion",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Second to the Talking Champion"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): the young herald on the gate's watchtower bellows, instead of the usual challenge, a message from the centre: the old champion demands a rematch, and the new champion names the party as his second. He will pay from the Axe Hoard. The thread-sellers look up from their stalls with interest. The party may decline; the herald will bellow that too."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 264
+      }
+    }
+  }
+}

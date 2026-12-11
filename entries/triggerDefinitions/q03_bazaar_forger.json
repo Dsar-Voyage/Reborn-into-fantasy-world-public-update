@@ -1,0 +1,49 @@
+{
+  "q03_bazaar_forger": {
+    "id": "q03_bazaar_forger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_bazaar_forger",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Toadstool Bazaar"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Warden's Toadstool"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Counterfeit Story Forger",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Toadstool Bazaar near the Warden's Toadstool, trading, listening to the fairies, or asking for work or why the market has turned sour?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Counterfeit Story Forger"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the foot of the Warden's Toadstool a fairy herald with a foxglove trumpet reads the reward notice aloud to anyone tall enough to be useful: counterfeit stories at the Exchange, a hundred glowing beads and a favour of the Court for the forger. A human merchant beside the party mutters that the change at the bead stalls has been all insults this week. If the party climbs the spiral stair the warden will explain in person, in riddles. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 133
+      }
+    }
+  }
+}

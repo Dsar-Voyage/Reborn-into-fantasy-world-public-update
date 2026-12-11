@@ -1,0 +1,38 @@
+{
+  "Faints at Blood": {
+    "id": "Faints at Blood",
+    "components": {
+      "Trait": {
+        "name": "Faints at Blood",
+        "description": "🩸 One drop of blood and the world tilts, goes grey and introduces you to the floor. You lose 10 medicine, because you cannot dress a wound or set a bone without swooning, and gain +3 healing_magic, because you taught yourself to heal with your eyes shut. You cannot also be a Monster Butcher. Every battlefield is a gamble on whether you stay upright long enough to help, and the party has learned to catch you.",
+        "traitNarrativeEffects": "The subject heals by touch, eyes squeezed shut, humming to keep from looking. Village healers are impressed and puzzled, and Church infirmaries assign them to wards where the wounds are already bandaged. The honest counter is the battlefield: a fresh gash, a carcass at the Guild's harvesting yard or a nosebleed across the table drops them where they stand, and a fainting healer is not a healer. Combat medicine, surgery and bandaging belong to someone else. Play the swoon as real danger and good comedy, and the hard moment when someone they love is bleeding and they must choose to look. They grow by tricks: a blindfold, a friend who narrates the wound so they never see it. A rare, brave moment of staying upright is a story beat, not a cure. Children who scrape a knee are the worst case, and the subject heals them anyway, very carefully not looking. Portrait: a small vial of smelling salts hanging from a cord at the neck and a folded blindfold tucked into the belt.",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": -10
+          },
+          {
+            "skill": "healing_magic",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Monster Butcher"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 759
+      }
+    }
+  }
+}

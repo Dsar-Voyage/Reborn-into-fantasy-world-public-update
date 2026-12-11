@@ -1,0 +1,49 @@
+{
+  "q02_six_burners": {
+    "id": "q02_six_burners",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_six_burners",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Marchford"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Two-Menu Tavern"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Six Charcoal Burners Too Many",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party drinking or eating in the Two-Menu Tavern in Marchford, talking to the mayor or locals, asking for work, or noticing the strangers asking about a patrol, rather than just crossing the ford?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Six Charcoal Burners Too Many"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the mayor, at his corner table with a ledger and a pipe, beckons the party over while the two strangers at the bar buy another round. He speaks of a job that does not exist: six charcoal burners, very good with spears, must reach the Order's inspector three days east on the Hajimari road. The town will pay 90 Gold in both mints. If asked about a missing patrol, he says 'what patrol' and means it kindly. The party may refuse; he will forget the conversation too."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 92
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_drakeford_route": {
+    "id": "q05_drakeford_route",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_drakeford_route",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drakeford"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Caravan Master's Tent"
+          },
+          {
+            "type": "quest-status",
+            "questId": "What the Land Dragons Smell",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Caravan Master's Tent asking for caravan work or routes, or asking why the dragons refuse the western track?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "What the Land Dragons Smell"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the bearkin caravan master, on a stool that creaks, does not look up from the hide map; she taps a ridge a day west and says three caravans have turned back there, every dragon moaning, and she wants to know what they smell. D rank, 120 Gold when a caravan passes the ridge. Her finger rests a moment on a small charcoal circle and moves on. The player may refuse; she assigns the next crew and does not mention the circle again."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 212
+      }
+    }
+  }
+}

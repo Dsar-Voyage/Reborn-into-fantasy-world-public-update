@@ -1,0 +1,24 @@
+{
+  "Spirit-Edge Strike": {
+    "id": "Spirit-Edge Strike",
+    "components": {
+      "Ability": {
+        "name": "Spirit-Edge Strike",
+        "description": "Invite a friendly spirit to ride your weapon for a scene: your blade glows faintly and its strikes deal holy damage to ghosts, undead and demons possessing someone. Costs mana and a promise of thanks, which the spirit will collect. The spirit adds nothing against living foes or golems, and it leaves at once if you strike an innocent. If you forget to thank it afterwards it will haunt your boots for a week, which is less dramatic than it sounds but smells worse.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 684
+      }
+    }
+  }
+}

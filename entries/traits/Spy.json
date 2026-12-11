@@ -1,0 +1,62 @@
+{
+  "Spy": {
+    "id": "Spy",
+    "components": {
+      "Trait": {
+        "name": "Spy",
+        "description": "🕵️ A professional liar in the pay of a Crown, a Guild or yourself, who wears other faces and keeps three names in your boots. You gain +10 disguise, +5 deception, +5 stealth, +2 charisma and +10 stamina, learn Hood and Posture and Soot and Rag Commoner, and start with a Spy's Disguise Kit and a Traveler's Cloak. You open doors by being someone who belongs, and you are ruined by anyone who knew the real person.",
+        "traitNarrativeEffects": "The status screen says Spy, and every spy first learns to keep it unread. They become who a room expects (a courier, a maid, a provincial cousin, a soot-faced commoner), and a good cover opens the door while one slip, the wrong accent or a known laugh, closes it hard. The Verdanian Crown runs spies, the Imperial Confederacy more, the Thieves' Guild sells secrets to both and the Demon Lord's Army is rumoured to have one in every court. A caught spy is neither guest nor prisoner of war, and one with no master is nobody's problem but their own. The gag is the ever-growing cover story and the one friend who sees through it and asks a favour later. In a fight a spy would rather not be there. Honest counters: people who knew the real face, magic that sees through disguise and a cover grown too big to keep. The trait grows toward secrets that move kingdoms. Portrait: a plain hooded grey cloak over clothes chosen to be forgotten, a flat case of disguises at the belt, nothing that marks a name.",
+        "skills": [
+          {
+            "skill": "disguise",
+            "modifier": 10
+          },
+          {
+            "skill": "deception",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Hood and Posture",
+          "Soot and Rag Commoner"
+        ],
+        "startingItems": [
+          {
+            "item": "Spy's Disguise Kit",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 451
+      }
+    }
+  }
+}

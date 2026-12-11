@@ -1,0 +1,36 @@
+{
+  "Banned From Taverns": {
+    "id": "Banned From Taverns",
+    "components": {
+      "Trait": {
+        "name": "Banned From Taverns",
+        "description": "🍺 You are banned from most taverns in the region for reasons involving furniture, a bard and a bet you insist you won. You lose 10 gossip, because taverns are where rumours live and you are standing outside, and gain +3 grappling, because you won every one of those fights. A few bartenders keep a sketch of your face behind the bar with a line through it.",
+        "traitNarrativeEffects": "Every tavern within three days' walk stops the subject at the door by name. The Yuhana Innkeepers' Association has circulated a note; Knight Order patrols enjoy the story; the Ironhold Clans consider them a person of quality. The grappling is real: they clinch, pin and throw, and a bar brawl near them ends quickly. The honest counters are information and hospitality: rumours, quest tips and local news reach them late; gossip about them spreads faster than gossip to them. Let them earn their way back into a single tavern through a good deed or a rematch that ends with a handshake. They grow by building one reputation not about brawls; the stories never quite die. Portrait: bandaged knuckles, a torn sleeve stitched back on unevenly and a carved wooden mug token with a nail through it hanging at the belt.",
+        "skills": [
+          {
+            "skill": "gossip",
+            "modifier": -10
+          },
+          {
+            "skill": "grappling",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 791
+      }
+    }
+  }
+}

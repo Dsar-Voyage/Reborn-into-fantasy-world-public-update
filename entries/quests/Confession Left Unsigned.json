@@ -1,0 +1,33 @@
+{
+  "Confession Left Unsigned": {
+    "id": "Confession Left Unsigned",
+    "components": {
+      "Quest": {
+        "name": "Confession Left Unsigned",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the court letter that came with the player, and the envoy who carries its terms",
+        "mainObjective": "Decide what goes back to court on Brineholt's supply boat in five days, and make the envoy carry it",
+        "questLocation": "Brineholt Convent",
+        "questStatement": "Court terms, delivered with the exile: sign a confession to the scheme for which the player was denounced and send it on the supply boat in five days, and the family keeps its lands; refuse, and the exile is permanent with contempt of court. The envoy waits on the bottom landing; the Mother Superior advises tea first.",
+        "questDesignBrief": "Villainess intrigue in a bakery. Signing is easy and permanent. Refusing needs leverage: the Letter Room can build a counter-dossier on whoever wrote the denunciation, at the price of the player's own correspondence for the Mother Superior's summaries; a box of twelve tarts is the coast's standard apology, and its lining paper is the convent's courier route; every exile has a theory and a grudge. Leaving needs the boat, the skipper and a disguise good enough for Portamarra.\nComplication: the envoy's own dossier says he wrote the denunciation speech himself and has been half in love with the person he denounced for a year.\nPays: exiles who work the bakery earn 2 Gold a day and the broken tarts; a counter-dossier that lands restores the family's lands and a 100 Gold court allowance; the envoy offers 50 Gold for a signature delivered early.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The supply boat has left Brineholt Convent carrying the player's chosen answer to the court, whether a signed confession, a refusal backed by leverage or the player in person, and the envoy has taken it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "dossier",
+        "status": "hidden",
+        "objectives": {
+          "dossier": true,
+          "__YfmqCY": true,
+          "M8jGDmEo": true,
+          "evh7hkCF": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 383
+      }
+    }
+  }
+}

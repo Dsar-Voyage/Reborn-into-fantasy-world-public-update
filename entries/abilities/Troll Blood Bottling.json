@@ -1,0 +1,24 @@
+{
+  "Troll Blood Bottling": {
+    "id": "Troll Blood Bottling",
+    "components": {
+      "Ability": {
+        "name": "Troll Blood Bottling",
+        "description": "A troll's blood crawls back toward the body if you are slow. Hold the jar steady, slice cleanly, cork fast, and bottle a full flask of it while it still squirms, for an alchemist who pays a hundred Gold for the regeneration potion base. Grants the bonus to the race. Costs stamina, a reinforced bottle and timing. A dropped flask regrows a hand that does not like you, and fire spoils the blood forever.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1071
+      }
+    }
+  }
+}

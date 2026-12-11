@@ -1,0 +1,24 @@
+{
+  "Teleport": {
+    "id": "Teleport",
+    "components": {
+      "Ability": {
+        "name": "Teleport",
+        "description": "Vanish and reappear anywhere you can see or have stood before, within the region. A ring of space-affinity light, a crack like a snapped twig, and you are gone. Costs heavy mana scaled to distance and you may bring one person touching you. Warded buildings, dungeon floors and the Demon Lord's Castle block it, and arriving blind into a room is a gamble.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Teleportation",
+            "amount": 1
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
+  }
+}

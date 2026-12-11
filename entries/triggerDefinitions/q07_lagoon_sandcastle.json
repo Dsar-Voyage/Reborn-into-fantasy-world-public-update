@@ -1,0 +1,49 @@
+{
+  "q07_lagoon_sandcastle": {
+    "id": "q07_lagoon_sandcastle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_lagoon_sandcastle",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mermaid Lagoon"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pearl Beach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Sandcastle That Must Pass Inspection",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party relaxing on Pearl Beach, renting a parasol, or chatting with the beach concessions?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Sandcastle That Must Pass Inspection"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): under the oldest parasol on Pearl Beach a small grandmother in a sun hat is chalking a notice on the pole: builders wanted for the Lantern Night sandcastle contest, permits paid. She explains, while handing out spades, that the Council renews leases first for the prize winner, that her pitch is next on the list, and that she pays 5 Gold for honest work, win or lose. Beach-episode light, two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 301
+      }
+    }
+  }
+}

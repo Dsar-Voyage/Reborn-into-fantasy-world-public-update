@@ -1,0 +1,49 @@
+{
+  "q01_ox_western_mail": {
+    "id": "q01_ox_western_mail",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_ox_western_mail",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Punctual Ox"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Fines Ledger Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Four for Dinner, Held Forty Years",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Punctual Ox's front desk, taking a room, paying a fine, reading the ledger, or asking about the closed western road or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Four for Dinner, Held Forty Years"
+          },
+          {
+            "type": "story",
+            "instruction": "FOUR FOR DINNER (once): at the front desk the innkeeper, stout and cheerful, finishes recording the party's arrival to the minute and then glances at an old reservation card pinned behind her. She asks quietly if they would sit with the four guests from yesterday's coach at dinner, because they are frightened and will not say why, and a centurion is coming. 30 Gold and the dinner. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Refit Lot Nine": {
+    "id": "Refit Lot Nine",
+    "components": {
+      "Quest": {
+        "name": "Refit Lot Nine",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Salvage Rights Office of Stiltwreck",
+        "mainObjective": "Raise and refit the wreck you drew as lot nine into a working boat, and settle the Syndicate's handling charge fairly",
+        "questLocation": "Stiltwreck",
+        "questStatement": "Salvage allotment: the drum has given the player lot nine, a small two-masted coaster on her side on a spur below the Diving Pier. She may be stripped or raised and refitted, subject to the Union's fair tenth and the Syndicate's handling charge, which has never been defined in writing.",
+        "questDesignBrief": "A crafting project in stages: dive and survey her; clear the kraken spawn (D) from the hold; raise her with floats, winches and the tide; caulk, rig and fit her from salvage bought or dived; then float her, name her and file her papers. Divers, tenders and the brewer help for a mug or a share. The goat figurehead is well loved in town.\nComplication: the Syndicate clerk finally writes the handling charge down on launch day, and it reads 'one floating vessel'; the Union clerk's ledger and the three salvage families' dinner can overturn it.\nPays: a working boat of the player's own, salvage worth 5 to 40 Gold a day along the way, and a seat at the salvage families' dinner.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The coaster from lot nine has been raised, refitted and launched as the player's working boat, and the Syndicate's handling charge has been settled without losing her. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "survey",
+        "status": "hidden",
+        "objectives": {
+          "survey": true,
+          "raise": true,
+          "Ifn8yHhN": true,
+          "VSi2rYwm": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q07_temple_west_tide_escort": {
+    "id": "q07_temple_west_tide_escort",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_temple_west_tide_escort",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Temple of the Two Currents"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Current Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Against the West Tide",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the temple's Current Gate on the sea floor, waiting for slack water, or asking the Court warden there about the temple?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Against the West Tide"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the Current Gate a Court warden in shell armour, clutching a case of brass instruments, signs to the party in careful hand-talk because she would rather not sing it: she must reach the Flooded Altar to measure the currents, the western hall is pouring twice its strength, and her last escort came up in a whirlpool. The Court pays 200 Gold. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 304
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bubble Dome": {
+    "id": "Bubble Dome",
+    "components": {
+      "Ability": {
+        "name": "Bubble Dome",
+        "description": "Spread your hands and a dome of soap-bubble light rises over the whole party, turning rain into a pleasant drumming and arrows' piercing damage into falling splinters for a scene. Merchants' wagon trains on the Haverly road pay well for a caster who knows it. Costs mana every turn it is under heavy attack, so a hail of goblin arrows drains you steadily. Melee foes can step through its edge, and fire or lightning magic strains it twice as fast as arrows do.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "barrier_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 791
+      }
+    }
+  }
+}

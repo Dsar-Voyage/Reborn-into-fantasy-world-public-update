@@ -1,0 +1,24 @@
+{
+  "Wyvern Lance Dive": {
+    "id": "Wyvern Lance Dive",
+    "components": {
+      "Ability": {
+        "name": "Wyvern Lance Dive",
+        "description": "Fold the wings, point the nose at the ground and dive from a griffin or wyvern lance first: heavy piercing damage to a single target below, strong enough to pin a drake to the hillside. Once a fight. Beast Tamer's Lodge griffin riders swear by it and keep surgeons on retainer. Costs heavy stamina, and landing is the mount's problem. It needs open sky above the target; a forest canopy, a tower roof or a crowded courtyard turns the dive into a crash.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 375
+      }
+    }
+  }
+}

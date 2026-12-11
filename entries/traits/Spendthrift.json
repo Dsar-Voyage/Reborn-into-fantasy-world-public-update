@@ -1,0 +1,36 @@
+{
+  "Spendthrift": {
+    "id": "Spendthrift",
+    "components": {
+      "Trait": {
+        "name": "Spendthrift",
+        "description": "💸 Money burns a hole in your pocket, your purse and occasionally your companions' purses. You lose 10 trade, because you pay full price, tip on top and never haggle, and gain +3 charm, because everyone loves the person who buys the next round. Saving is impossible, and you can only ever spend the Gold you actually hold, which is why you so rarely hold any.",
+        "traitNarrativeEffects": "The subject spends every reward the day it arrives: a round for the tavern, a hat nobody needed. Merchants raise their prices when they see them coming and are thanked for it. Children follow them like a festival; companions hold the party purse. The charm is real and earned: a town where the subject spent freely remembers them warmly. The honest counters are expenses: a sudden fine, a healer's fee or a ransom they cannot pay because last week's money became a lute. Swindlers and peddlers find them an easy mark; the Merchant's Guild will not extend them credit, which is for the best. Play the generosity with warmth and the empty purse with honest consequences, and never let a promise or a tab stand in for Gold they lack. They grow by learning to give something other than money, and by the one time they save for something that matters. Portrait: a fine new feathered hat bought yesterday, a shabby coat and a purse that hangs flat and empty.",
+        "skills": [
+          {
+            "skill": "trade",
+            "modifier": -10
+          },
+          {
+            "skill": "charm",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 778
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Alchemist": {
+    "id": "Alchemist",
+    "components": {
+      "Trait": {
+        "name": "Alchemist",
+        "description": "⚗️ Potions, poisons, explosives and the occasional accident. Alchemists turn herbs and monster parts into bottled miracles and sell them to the people who do the fighting. You gain +10 alchemy, +5 herbalism, +5 appraisal, +2 intelligence and +10 mana, and start with an Alchemy Kit, Herb Pouch and Novice Tunic. Ingredients cost, brewing takes time and your workshop will smell.",
+        "traitNarrativeEffects": "Alchemists are any town's quiet money: the Guild buys their potions, the Church their antidotes, the Black Market the other thing. In a fight they throw flasks and hope; in camp they turn dungeon loot into healing by morning. The Alchemists' Circle guards its recipes and membership. Fire, haste and a shaken bag are the enemies. Portrait: a stained apron or practical robe, a bandolier or belt of small vials, goggles or spectacles, gloves, a satchel of herbs; the look of a working brewer, no armour.",
+        "skills": [
+          {
+            "skill": "alchemy",
+            "modifier": 10
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          },
+          {
+            "skill": "appraisal",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Quick Brew",
+          "Explosive Flask"
+        ],
+        "startingItems": [
+          {
+            "item": "Alchemy Kit",
+            "quantity": 1
+          },
+          {
+            "item": "Herb Pouch",
+            "quantity": 1
+          },
+          {
+            "item": "Novice Tunic",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  }
+}

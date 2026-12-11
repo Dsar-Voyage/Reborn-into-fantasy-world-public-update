@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Five Floors of Sorry": {
+    "id": "__generated_quest_progress__/Five Floors of Sorry",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Five Floors of Sorry",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has ended the bowing standoff, reached the fifth-floor Tea Room by way of all four floors above it, and signed the guest book. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Five Floors of Sorry"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 422
+      }
+    }
+  }
+}

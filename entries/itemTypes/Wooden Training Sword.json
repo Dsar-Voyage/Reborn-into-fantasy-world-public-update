@@ -1,0 +1,30 @@
+{
+  "Wooden Training Sword": {
+    "id": "Wooden Training Sword",
+    "components": {
+      "ItemDefinition": {
+        "name": "Wooden Training Sword",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A hardwood practice blade shaped and weighted like a longsword, its cord grip darkened by many hands. Academy duelling classes and village children use it; it bruises badly, breaks nothing but pride and splinters against real steel. Good for drills, poor against claws. About 4 Gold. [ Village carpenter | Crude | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

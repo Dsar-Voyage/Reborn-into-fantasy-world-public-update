@@ -1,0 +1,33 @@
+{
+  "The Trolls at the Ferry Landing": {
+    "id": "The Trolls at the Ferry Landing",
+    "components": {
+      "Quest": {
+        "name": "The Trolls at the Ferry Landing",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army notice on the ferry shelter and the nervous ferryman",
+        "mainObjective": "Get the Troll Gorge ferry running again without a death",
+        "questLocation": "Troll Gorge Springs",
+        "questStatement": "C-rank, two offers on one post: a river troll pair has sat either side of the ferry's east landing for a week and let nobody land, two caravans for Crystal Rush Camp are stuck on the west bank, and the Army has posted a 500 Gold cull. The ferryman, counting his passengers twice, says quietly that he knows something and would rather not.",
+        "questDesignBrief": "The trolls are guarding their youngling, asleep in the only pool left at the right warmth, a shallow one under the east ferry stage; their bath on the ledge has turned too hot even for trolls. The ferryman knows and fears the Army, the Guild and the trolls in that order. Watching the pair, asking the inspector, testing the pools or getting the ferryman to talk reveals it. Answers: find or build a pool of the right warmth elsewhere in the gorge, cool one of the bath's pools, move the youngling with its parents' consent, or ferry the caravans across downstream. A Guild party wants the cull and does not want to fight two trolls in water where they heal as fast as they are cut.\nComplication: one corner of the Vent Fields has begun to steam acid, which would stop a troll's healing for good, and a fight near it kills a troll by accident.\nPays: the cull pays 500 Gold for two trolls dead; the two caravan masters pay 300 between them for the ferry running with nobody dead, and the inspector adds a clean report.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Troll Gorge rope ferry is running again, the troll pair has left the east landing or been dealt with, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "Rn6rCNOj",
+        "status": "hidden",
+        "objectives": {
+          "ferry": true,
+          "Rn6rCNOj": true,
+          "oRjNbbsv": true,
+          "H_UOGw0q": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 341
+      }
+    }
+  }
+}

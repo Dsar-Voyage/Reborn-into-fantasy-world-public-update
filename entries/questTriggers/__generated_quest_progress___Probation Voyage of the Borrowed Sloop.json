@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Probation Voyage of the Borrowed Sloop": {
+    "id": "__generated_quest_progress__/Probation Voyage of the Borrowed Sloop",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Probation Voyage of the Borrowed Sloop",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has returned to Port Tallyhook from the probation voyage and the Grievance Hall has granted or refused their Union cards. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Probation Voyage of the Borrowed Sloop"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 404
+      }
+    }
+  }
+}

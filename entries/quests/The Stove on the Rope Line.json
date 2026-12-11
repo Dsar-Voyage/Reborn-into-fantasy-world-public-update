@@ -1,0 +1,33 @@
+{
+  "The Stove on the Rope Line": {
+    "id": "The Stove on the Rope Line",
+    "components": {
+      "Quest": {
+        "name": "The Stove on the Rope Line",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the oldest residents of Haze Market",
+        "mainObjective": "Get the Army half and the Guild half of Haze Market's long building to speak to each other for the first time in sixty years",
+        "questLocation": "Haze Market",
+        "questStatement": "C-rank request, collected in a hat: the Army and Guild halves of the long building have not spoken for sixty years and pass every document through a hatch with a bell. The town's oldest residents want them able to argue properly before something serious happens, and will pay whoever gets them talking.",
+        "questDesignBrief": "Diplomacy by stealth, comedy with a warm middle. Sixty years ago the halves stopped speaking over whose turn it was to fill the single stove on the rope line, and ever since, each half has kept it lit every night by turns, in secret, without knowing the other does. Catching both at it, a joint emergency in the Storm Shelter, a deliberately misdelivered note, or the bard and the gravedigger singing the story at once can all crack it. Shouting across the rope is the house style and achieves nothing.\nComplication: the senior permit clerk, who has not slept in weeks, is the last person in town who wants the two halves comparing permits.\nPays: the residents pay 300 Gold from the hat, and the bard adds the party to the leaderboard with a verse, which some people consider a threat.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Staff of the Army half and the Guild half of the long building have spoken directly to each other, by choice, and agreed on something. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "smDcTlYK",
+        "status": "hidden",
+        "objectives": {
+          "stove": true,
+          "moment": true,
+          "smDcTlYK": true,
+          "4OE7w3t8": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 267
+      }
+    }
+  }
+}

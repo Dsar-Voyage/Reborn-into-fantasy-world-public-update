@@ -1,0 +1,24 @@
+{
+  "Explosive Flask Stability": {
+    "id": "Explosive Flask Stability",
+    "components": {
+      "Ability": {
+        "name": "Explosive Flask Stability",
+        "description": "Brew explosive flasks with a stabilising agent, Fire Salt and ground horn, so they will not go off in your bag but burst into fire damage when thrown hard. A goblin barricade or a slime pit is cleared in one throw. Each flask costs about eight Gold of materials. Dropping one from a roof still counts as throwing, being hit by a mace while carrying three counts as a terrible day, and water douses the flame. Innkeepers ban them; guards confiscate them at city gates.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 863
+      }
+    }
+  }
+}

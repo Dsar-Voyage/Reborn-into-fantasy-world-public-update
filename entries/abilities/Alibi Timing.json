@@ -1,0 +1,24 @@
+{
+  "Alibi Timing": {
+    "id": "Alibi Timing",
+    "components": {
+      "Ability": {
+        "name": "Alibi Timing",
+        "description": "Walk a suspect's story with a watch and a map: from the bakery to the bridge in ten minutes, the bridge to the tavern in twenty, and the bell they swear they heard. Grants the bonus to investigation and tells you whether the alibi holds. Costs an afternoon of walking and sore feet. It proves only the timing, not the person's honesty, and a suspect with a teleport cheat, a fast horse or an accomplice breaks every map.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1330
+      }
+    }
+  }
+}

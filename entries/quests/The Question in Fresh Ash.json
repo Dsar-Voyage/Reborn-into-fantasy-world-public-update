@@ -1,0 +1,33 @@
+{
+  "The Question in Fresh Ash": {
+    "id": "The Question in Fresh Ash",
+    "components": {
+      "Quest": {
+        "name": "The Question in Fresh Ash",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the oldest pilgrim at the Pilgrim Tents, without a word",
+        "mainObjective": "Escort the young pilgrim to the caldera, or stop her, without breaking the silence of the Seat",
+        "questLocation": "Pilgrims' Ember Seat",
+        "questStatement": "B-rank, never spoken: at dusk the oldest pilgrim pours the party tea by the cistern, nods at a young copper-scaled dragonkin packing a water skin and a cloak, and then at the summit, where the drake circles. She means to climb at dawn and ask the drake the question she has written very small at the top of the Ash Prayer Wall, and none of the pilgrims will speak to stop her.",
+        "questDesignBrief": "A pilgrimage escort under a vow of silence. Nothing may be said on the ledge, so the party must read the question on the Ash Prayer Wall before the wind smudges it, plan in gestures and ash, and decide. The climb runs past the Salamander Slopes to the caldera rim through basilisks, cockatrices, fire elementals and wyverns. The drake has burned a camp this season because it guards three eggs, so the approach matters more than strength: unarmed, slow and in plain sight is the only way to be answered. Stopping her by force breaks the Seat's peace and her trust. The narrator decides what the drake answers, and whether it answers this year.\nComplication: the drake is not a drake, every dragonkin on the Seat feels it like a parent in the next room, and a party that tells the world what it is will never again be told anything by a pilgrim.\nPays: her family left 400 Gold with the oldest pilgrim for whoever brings her home safe; he adds his own story, which is worth more.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The young pilgrim has climbed to the caldera and come back safely, or has been persuaded not to go, and the oldest pilgrim has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "wall",
+        "status": "hidden",
+        "objectives": {
+          "wall": true,
+          "SMilVU0z": true,
+          "ttkxu0kl": true,
+          "7TZsgdSm": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 347
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q08_sunning_sands_old_serpent": {
+    "id": "q08_sunning_sands_old_serpent",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_sunning_sands_old_serpent",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Serpent Sunning Sands"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Black Glitter Beach"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Old Serpent Will Not Leave",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Serpent Sunning Sands near the Lodge watcher's hide or the hunters' camp, or asking about the serpent blocking the landing?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Old Serpent Will Not Leave"
+          },
+          {
+            "type": "story",
+            "instruction": "SUNNING SANDS OFFER (once): from her canvas hide at the foot of the cliff path, the Lodge watcher beckons the party out of the glare. The Army's 900 Gold cull on the old serpent is pinned to her pole, and the hunters at the top are arguing about it, but she asks for something else: find out why it will not go back to sea and get it there alive, for 500 Gold from the Lodge. The serpent's one open eye watches them talk. The player may refuse, or take the cull instead."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 323
+      }
+    }
+  }
+}

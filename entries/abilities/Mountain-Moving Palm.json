@@ -1,0 +1,24 @@
+{
+  "Mountain-Moving Palm": {
+    "id": "Mountain-Moving Palm",
+    "components": {
+      "Ability": {
+        "name": "Mountain-Moving Palm",
+        "description": "Set the feet, place an open palm flat against the target and push force through armour into whatever is inside: bludgeoning damage that ignores plate, shells and shields. Knights hit by it describe their own armour ringing like a bell. Costs heavy stamina and a little of your own health as the force runs back through your arm. It needs a palm in contact, so a foe at reach or a flyer avoids it, and spirits with no inside take nothing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "unarmed_combat",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 219
+      }
+    }
+  }
+}

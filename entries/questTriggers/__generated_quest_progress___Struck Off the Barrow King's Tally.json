@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Struck Off the Barrow King's Tally": {
+    "id": "__generated_quest_progress__/Struck Off the Barrow King's Tally",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Struck Off the Barrow King's Tally",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Barrow King has released the player, struck them off his tally or been defeated, and the player has walked out of The King Barrow without being carried back. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Struck Off the Barrow King's Tally"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 410
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Stove on the Rope Line": {
+    "id": "__generated_quest_progress__/The Stove on the Rope Line",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Stove on the Rope Line",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Staff of the Army half and the Guild half of the long building have spoken directly to each other, by choice, and agreed on something. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Stove on the Rope Line"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 267
+      }
+    }
+  }
+}

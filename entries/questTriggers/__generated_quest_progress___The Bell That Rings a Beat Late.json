@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Bell That Rings a Beat Late": {
+    "id": "__generated_quest_progress__/The Bell That Rings a Beat Late",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Bell That Rings a Beat Late",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The lost Army survey sloop's crew has been brought out of the Steam Walls alive and the Army's rescue contract has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Bell That Rings a Beat Late"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 353
+      }
+    }
+  }
+}

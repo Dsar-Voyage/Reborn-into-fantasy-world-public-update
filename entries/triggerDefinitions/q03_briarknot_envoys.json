@@ -1,0 +1,49 @@
+{
+  "q03_briarknot_envoys": {
+    "id": "q03_briarknot_envoys",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_briarknot_envoys",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Briarknot Labyrinth"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rose Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Find the Envoys in the Thorns",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Rose Gate of the Briarknot Labyrinth, reading the rules board, haggling with the map-seller, or asking for work or about the missing envoys?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Find the Envoys in the Thorns"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Rose Gate an elven ranger with a waxed ledger box under one arm is arguing with the fairy map-seller, who is selling maps at double price and humming. Seeing the party's Guild cards she turns to them: two envoys of the Court went in four days ago and have not come out, and the Court pays 50 Gold to bring them back alive, under the three rules on the board. The map-seller offers a map, a song each. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
+  }
+}

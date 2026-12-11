@@ -1,0 +1,24 @@
+{
+  "Ghostly Mantle": {
+    "id": "Ghostly Mantle",
+    "components": {
+      "Ability": {
+        "name": "Ghostly Mantle",
+        "description": "Ask a protective spirit to wrap around you like a cloak for a scene: mind and curse damage you take is cut sharply, and fear slides off you. Costs mana to call and a little each turn. The spirit is chatty and gossips about you to any other ghost it meets, so your secrets may get around the spirit world. It does nothing against swords, arrows or fire, and it leaves if you enter a holy sanctum that has not invited it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 686
+      }
+    }
+  }
+}

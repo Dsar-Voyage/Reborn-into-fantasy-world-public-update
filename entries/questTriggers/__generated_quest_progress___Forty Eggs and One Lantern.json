@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Forty Eggs and One Lantern": {
+    "id": "__generated_quest_progress__/Forty Eggs and One Lantern",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Forty Eggs and One Lantern",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The clutch in the Brood Mother's Trench has been kept whole until the brood mother returned to it, and the Lodge observer has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Forty Eggs and One Lantern"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 327
+      }
+    }
+  }
+}

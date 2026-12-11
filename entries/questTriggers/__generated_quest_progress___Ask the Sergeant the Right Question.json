@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ask the Sergeant the Right Question": {
+    "id": "__generated_quest_progress__/Ask the Sergeant the Right Question",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ask the Sergeant the Right Question",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Mab Riverwall's honest watch log has reached the Knight Order's inspector, or another Order officer who has acted on it, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ask the Sergeant the Right Question"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

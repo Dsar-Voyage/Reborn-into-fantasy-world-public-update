@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Invite the Dowager Home by Dawn": {
+    "id": "__generated_quest_progress__/Invite the Dowager Home by Dawn",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Invite the Dowager Home by Dawn",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At dawn after the succession ball the dowager can still cross the threshold of Crimsonroot Manor, because an heir accepted the house or she was properly invited home. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Invite the Dowager Home by Dawn"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
+  }
+}

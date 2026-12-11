@@ -1,0 +1,44 @@
+{
+  "q02_moving_buoys": {
+    "id": "q02_moving_buoys",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_moving_buoys",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Buoy Line"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Moves the Buoys at Night",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party out on the Buoy Line and staying a while, fishing, talking to the fleets or officers, or asking why both fleets are arming, rather than sailing straight through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Moves the Buoys at Night"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a guard boat with a Knight Order officer in a blue cloak hails the party and asks, formally, whether they will find the scoundrel moving his buoys before dawn; an hour later a legion gig rows up and asks the same about the red line, in nearly the same words. Each pays 25 Gold for a culprit. Across the gap the crews shout good morning. The party may refuse either or both."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 79
+      }
+    }
+  }
+}

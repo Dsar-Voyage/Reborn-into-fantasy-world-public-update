@@ -1,0 +1,59 @@
+{
+  "The Storm Throne": {
+    "id": "The Storm Throne",
+    "components": {
+      "Location": {
+        "name": "The Storm Throne",
+        "basicInfo": "The Storm Throne is a Calamity-grade dungeon inside the tallest peak of the Thunderhead Range, a hollow black mountain in the range's south-east where every lightning strike in the range is channelled down through veins of copper-red rock to a throne of black glass at its heart. Nobody has reached the bottom and come back with a card to show for it. The Adventurer's Guild lists it with one line, 'do not', and a map of the first three halls; the Abyss rim clerk who keeps the listing adds 'really' every year, and it now reads 'do not, really, really, really'. Nobody governs it and no office stamps cards for it. The Glassneedle Spires are about 66 km north-north-west, The Horned Maze 55 km south across the border into the Abyssal Highlands, two hard days of scrambling from its northern rim, Calmeye Sky Island 36 km north-north-west, and the Abyss 84 km south.\n\nFrom outside the peak is a black cone in perpetual cloud, its flanks veined red and glinting with fused glass, struck every few seconds by a bolt from somewhere in the range. The only known way in is the Lightning Gate, a cleft on the southern flank. Inside, the Hall of Echoes, the Thunderbird Galleries and the head of the Conductor Stair are the three mapped halls. Below them the Eye Chamber, a still pocket the charge cannot reach, is the only safe room; past it lie The Charged Deep, the Throne of the Storm and, behind the throne, the Hoard of Struck Things.\n\nMonsters start at S. Storm elementals, walking columns of cloud and lightning, haunt the gate and the stair; thunderbirds of the oldest kind (S) roost in the galleries and dive in bolts of light; storm griffins (A to S) hunt the upper halls; and in the deep, floating stone golems (S) drift on currents of power. The boss, master of the storms, is a Calamity-grade storm spirit on the black glass throne, shaped as a crowned giant of cloud and lightning. Lightning, sonic and wind are the damages here, and metal is a liability from the first step. The hoard holds everything lightning has struck in the range for a thousand years, carried down the stair in fragments with every bolt, fused swords, struck armour, branching glass and stranger things, and at its centre a Calamity-Rank core worth more than a city.\n\nThe dungeon resets with every storm: the deep halls re-form each night and the hoard grows with every strike. Parties who go anyway are S-rank or very confident. The running gag is the Hall of Echoes, where every thunderclap in the range echoes for minutes, so that conversation happens only in the gaps between them: parties speak in three-word bursts and plan in hand signals, and the Guild's one map of the hall is annotated in a shorthand only those who have been inside can read.",
+        "hiddenInfo": "Happening now: the storms around the range have begun to move south. The mana storms off the Abyss come closer together every season, bolts now fall on the Abyssal Highlands' northern rim, and on the throne the master of the storms has, for the first time in living memory, leaned forward. Two S-rank parties from the Abyss camps went in this month, one to loot the hoard while the master is distracted, one to find out why; neither has come back, and one sent a single thunder-glass message reading only 'it is standing up'.\n\nThe structural secrets: the master is a storm spirit, and spirits are bound by bargains. A thousand years ago it agreed to sit on this throne for as long as the range's spires took its lightning, and the spires are its chains: every bolt grounded on a glass tip is a link held. A spire whose tip has been cut is a loosened link, and one is now loose. The spirit has never wanted to leave; it is bored, and for a century has amused itself by doing the opposite of whatever Calmeye's scholars forecast. If it stands, it will walk south, and the storms will follow it. A party that reaches the throne may renegotiate the bargain. Spirits keep courtesy, and this one has not had a visitor it liked for a very long time.\n\nIn play: replace the cut spire tip before the master stands; reach the throne and offer it a new bargain, or something more interesting than the forecast; or follow the lost S-rank parties into the Charged Deep and bring back whoever is still floating.",
+        "x": 25,
+        "y": -20,
+        "radius": 5,
+        "region": "Thunderhead Range",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 90,
+          "max": 100
+        },
+        "visualTags": [
+          "hollow black peak wrapped in storm cloud",
+          "cleft gate lined with fused glass",
+          "spiral stair veined with copper-red rock",
+          "throne of black glass under lightning",
+          "crowned giant of cloud and lightning"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/797ec1b6-6061-4cec-bf95-41d8575ec374.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Lightning Gate": true,
+          "Hall of Echoes": true,
+          "Thunderbird Galleries": true,
+          "Conductor Stair": true,
+          "Eye Chamber": true,
+          "The Charged Deep": true,
+          "Throne of the Storm": true,
+          "Hoard of Struck Things": true
+        }
+      },
+      "Order": {
+        "order": 164
+      }
+    }
+  }
+}

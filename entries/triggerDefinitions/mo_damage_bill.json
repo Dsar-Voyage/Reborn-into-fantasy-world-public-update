@@ -1,0 +1,30 @@
+{
+  "mo_damage_bill": {
+    "id": "mo_damage_bill",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_damage_bill",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Ss]mash|[Ww]reck|[Cc]rater|[Cc]ollaps|[Ss]hatter|[Ss]plinter|[Bb]urn\\w* down|[Dd]emolish"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const D=storage.dive||{};if(!D.cur&&storage.diveGuardian!==true&&!(typeof M.db==='number'&&T<M.db+96)){M.db=T;effects.push({type:'story',instruction:'DAMAGES BILL: within the next day, wherever the party is staying or at the next Guild counter, a Damage Assessment form catches up with them, from the owner, the town or the Guild if it was a Guild job. It lists, line by line, only what the story actually shows them breaking, priced fairly at the world\\'s usual rates, with a total, a polite deadline and three boxes to tick: pay, dispute with witnesses, or work it off. Gold leaves the party only if the player chooses to pay; ignoring it brings a second, sterner notice later, never a seizure. If what broke belonged to a monster or a dungeon, the form is from the dungeon\\'s caretaker and twice as aggrieved. Never decide the player\\'s answer.'});log('[MO] bill');skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 643
+      }
+    }
+  }
+}

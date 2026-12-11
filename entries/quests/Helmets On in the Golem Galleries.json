@@ -1,0 +1,33 @@
+{
+  "Helmets On in the Golem Galleries": {
+    "id": "Helmets On in the Golem Galleries",
+    "components": {
+      "Quest": {
+        "name": "Helmets On in the Golem Galleries",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild post at the Pithead Yard of Deepforge Mine",
+        "mainObjective": "Bring three helmetless Visitors out of the Golem Galleries alive",
+        "questLocation": "Deepforge Mine",
+        "questStatement": "E-rank rescue, rung on the Guild post's bell: three Visitors rode an ore cart down the Cart Tunnel this morning without helmets, under the sign that says not to, and the golems have them pinned in the Golem Galleries for safety correction. A fourth got out and is running up the incline, which is also against the rules.",
+        "questDesignBrief": "A rescue that rewards reading. The golems ignore anyone obeying the placards and repeat one slow pattern against anyone breaking one, never chasing past their hall, so the gentlest answer is helmets, walking, shuttered lamps and a report to the iron foreman. The party can also fight through clay and stone golems of D to C rank, steal command crystals, or use a mimic cart as cover. Running, open flame and a cart ride all make it worse.\nComplication: the golems have started enforcing a placard Vigdis nailed up only this week, spelled wrong in the dungeon's copy, and nobody has yet read what it says.\nPays: the Guild post pays 50 Gold, and the rescued Visitors pay their helmet hire, 1 Gold each, under protest.",
+        "completionCondition": {
+          "type": "story",
+          "query": "All three helmetless Visitors are out of Deepforge Mine alive and the Guild post has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "runner",
+        "status": "hidden",
+        "objectives": {
+          "runner": true,
+          "dI0pH-T4": true,
+          "94ClYdh7": true,
+          "fX8asBaL": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 114
+      }
+    }
+  }
+}

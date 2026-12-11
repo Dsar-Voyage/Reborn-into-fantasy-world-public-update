@@ -1,0 +1,24 @@
+{
+  "Statue Bludgeon": {
+    "id": "Statue Bludgeon",
+    "components": {
+      "Ability": {
+        "name": "Statue Bludgeon",
+        "description": "Pick up something that should not be picked up, a garden statue, a stone pillar, a small tree, the lord's bronze horse, and swing it: heavy bludgeoning damage to anything in front of you, and walls nearby are a matter of opinion. Once a fight. Costs most of your stamina and the object, which is ruined; statues of a duke's grandfather cost far more than Gold. You must be strong enough to lift it at all, and once swung it is very hard to stop.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 365
+      }
+    }
+  }
+}

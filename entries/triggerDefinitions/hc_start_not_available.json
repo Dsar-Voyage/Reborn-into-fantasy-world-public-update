@@ -1,0 +1,56 @@
+{
+  "hc_start_not_available": {
+    "id": "hc_start_not_available",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_start_not_available",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hajimari Village"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct1Ledger",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]ystem|[Ss]tatus|[Ww]indows?\\b|[Ss]creen|SYSTEM|STATUS"
+          },
+          {
+            "type": "action",
+            "query": "The player asks the System, aloud or through a status window, about the yellow carbon copies: who sends them, why, or what they are."
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "hc_not_available"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: The Yellow Carbon",
+            "objectiveId": "xWijkLIw"
+          }
+        ],
+        "recurring": false,
+        "scope": "party",
+        "script": "const L=[\"visit_lot_nine\", \"visit_recruiter\", \"visit_auditor\", \"visit_sorry_dungeon\", \"visit_betrothed\", \"visit_let_go_party\", \"visit_destiny_merchant\", \"visit_talking_error\"].concat(storage.reIds||[]);for(const a of L){if(check({type:'narrative-event-status',eventId:a})==='active'){skip=true;break;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 613
+      }
+    }
+  }
+}

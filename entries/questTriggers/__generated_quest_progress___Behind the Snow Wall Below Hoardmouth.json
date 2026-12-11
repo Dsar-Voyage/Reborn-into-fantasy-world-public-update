@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Behind the Snow Wall Below Hoardmouth": {
+    "id": "__generated_quest_progress__/Behind the Snow Wall Below Hoardmouth",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Behind the Snow Wall Below Hoardmouth",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Arcanum Foundry survey team has stopped taking scale from the dragon's tail and left Skyfang Peak, and the dragon has not woken. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Behind the Snow Wall Below Hoardmouth"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
+  }
+}

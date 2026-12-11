@@ -1,0 +1,33 @@
+{
+  "Five Floors of Sorry": {
+    "id": "Five Floors of Sorry",
+    "components": {
+      "Quest": {
+        "name": "Five Floors of Sorry",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Perpetua Eventide, Guild clerk at the Apology Gate",
+        "mainObjective": "End the bowing standoff at the gate, cross four apologising floors and sign the guest book in the fifth-floor Tea Room",
+        "questLocation": "The Dungeon of Sincere Apologies",
+        "questStatement": "Guild ledger entry, D rank, suitable for nervous parties: a first run of the Dungeon of Sincere Apologies, from the Apology Gate to the Tea Room on the fifth floor, signing the guest book there as every party does. The run began with a bowing standoff at the door that the Guild's rule was written to prevent.",
+        "questDesignBrief": "A first dungeon told as an etiquette lesson. The standoff ends by wit, not force (a bow returned sideways, an apology card, a cup of Perpetua's tea). The trap corridor's bells are softer on one stretch, and its scorch marks are old. In the Sorry Note Gallery the golems step out only if a note is torn. The fountain pays 2 to 5 Gold for a fresh wound and living armour punishes anyone who takes coin without one. The Tea Room's guest book begins with 'Please forgive me'.\nComplication: the Army historian enters behind the party with her sealed order and wants to reach the gallery before they do.\nPays: compensation coin, a Guild stamp toward E rank, and 40 Gold from Perpetua's ledger for a clean report of all five floors.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has ended the bowing standoff, reached the fifth-floor Tea Room by way of all four floors above it, and signed the guest book. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "uK2BzuQF",
+        "status": "hidden",
+        "objectives": {
+          "traps": true,
+          "fountain": true,
+          "uK2BzuQF": true,
+          "epVmGNQG": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 422
+      }
+    }
+  }
+}

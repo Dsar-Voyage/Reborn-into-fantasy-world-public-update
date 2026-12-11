@@ -1,0 +1,35 @@
+{
+  "Steel Plate Armor": {
+    "id": "Steel Plate Armor",
+    "components": {
+      "ItemDefinition": {
+        "name": "Steel Plate Armor",
+        "category": "Armor",
+        "description": "A full harness of Verdanian steel plate over mail and padding, lighter and stronger than the Order's iron, polished to a mirror by a squire who resents it. It turns spears and claws and still exhausts a marcher. About 1,500 Gold. [ Aurelis armourer | Masterwork | Fitted to the wearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 75
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 40
+          },
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "value": 2
+          }
+        ],
+        "mediaContent": "",
+        "slot": "body"
+      },
+      "Template": {},
+      "Order": {
+        "order": 177
+      }
+    }
+  }
+}

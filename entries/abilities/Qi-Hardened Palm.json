@@ -1,0 +1,24 @@
+{
+  "Qi-Hardened Palm": {
+    "id": "Qi-Hardened Palm",
+    "components": {
+      "Ability": {
+        "name": "Qi-Hardened Palm",
+        "description": "Gather qi into your open palm and strike: the blow lands for bludgeoning damage that passes through some of the target's armour, so a knight in plate feels it as if wearing linen. Costs a breath of stamina. It needs one turn of focus beforehand, so it is useless if you are already grappled. Golems and living armour have no flesh behind the plate and take it as an ordinary strike, and slimes simply wobble.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "qi_cultivation",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 717
+      }
+    }
+  }
+}

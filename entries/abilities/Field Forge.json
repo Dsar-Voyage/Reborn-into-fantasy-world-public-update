@@ -1,0 +1,24 @@
+{
+  "Field Forge": {
+    "id": "Field Forge",
+    "components": {
+      "Ability": {
+        "name": "Field Forge",
+        "description": "Repair, sharpen or quick-fit a weapon or piece of armour on the spot with hammer and portable anvil, restoring it to working order and granting the bonus to the user's next check with it. Sparks fly and the metal rings. Costs stamina and a full turn; a magic weapon's enchantment is not restored. It cannot forge from raw ore in the field.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blacksmith",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 62
+      }
+    }
+  }
+}

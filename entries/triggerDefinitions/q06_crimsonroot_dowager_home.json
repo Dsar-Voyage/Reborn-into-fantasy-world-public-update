@@ -1,0 +1,45 @@
+{
+  "q06_crimsonroot_dowager_home": {
+    "id": "q06_crimsonroot_dowager_home",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_crimsonroot_dowager_home",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Find the Heir Before the Red Moon"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Crimsonroot Manor"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Invite the Dowager Home by Dawn",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Invite the Dowager Home by Dawn"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): in the Butler's Pantry, after the bells have stopped for the night, the head butler pours the party tea and tells them, very quietly, about the four-hundred-year-old invitation that expires at the succession, and what dawn will mean for the dowager if nobody accepts the house. The staff have saved 900 Gold over two centuries and would like to spend it on this. Every butler at the table stands while he speaks. The party may refuse; the butlers will not mention it again."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 239
+      }
+    }
+  }
+}

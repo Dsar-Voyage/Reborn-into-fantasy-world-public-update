@@ -1,0 +1,24 @@
+{
+  "Moonlit Mochi": {
+    "id": "Moonlit Mochi",
+    "components": {
+      "Ability": {
+        "name": "Moonlit Mochi",
+        "description": "Pound a batch of moon-blessed rice cakes in an hour: each friend who eats one regains health with the bonus and shakes off a minor poison or chill. Costs mana and a bag of rice. Only cooked at night, the cakes go hard by morning, and nobody may eat more than one a day.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "lec-kilE",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1412
+      }
+    }
+  }
+}

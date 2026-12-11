@@ -1,0 +1,25 @@
+{
+  "cheat_mana_overflow": {
+    "id": "cheat_mana_overflow",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_mana_overflow",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Mana Overflow"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Mana Overflow\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}if(!W.length){skip=true}else{const c=W[0],x=R('mana',c),o=S.flood=S.flood||{},p=o[c]=o[c]||{n:0,k:0};if(x[0]<=Math.floor(x[1]*0.25)&&T>=p.n){p.n=T+30;const g=A('mana',Math.round(x[1]*0.2),c);if(!g)skip=true;else effects.push({type:'story',instruction:'MANA OVERFLOW: where others would be running dry, '+c+'\\'s lake of mana surges back up from the depths (already restored; do not add more). Casters nearby feel the pressure; a cup rattles on a table.'});}else if(x[0]>=x[1]&&T>=p.k){p.k=T+40;effects.push({type:'story',instruction:'MANA OVERFLOW: '+c+' is full to the brim and the excess leaks as faint heat, light and one cracked piece of crockery nearby; any mage present feels them across the room. One line.'});}else skip=true;}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

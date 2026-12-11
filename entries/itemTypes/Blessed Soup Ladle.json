@@ -1,0 +1,30 @@
+{
+  "Blessed Soup Ladle": {
+    "id": "Blessed Soup Ladle",
+    "components": {
+      "ItemDefinition": {
+        "name": "Blessed Soup Ladle",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A long iron soup ladle with a deep bowl, accidentally blessed by a village priest who mistook it for a censer. It deals bludgeoning blows with a little holy sting that makes undead flinch, serves soup and rings like a bell when struck. Ghosts dislike the sound. About 18 Gold. [ Village priest, by accident | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 363
+      }
+    }
+  }
+}

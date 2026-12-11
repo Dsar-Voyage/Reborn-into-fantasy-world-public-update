@@ -1,0 +1,49 @@
+{
+  "q04_booming_extra": {
+    "id": "q04_booming_extra",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_booming_extra",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Booming Caves"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Boom-Timed Ledge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Extra Boom in the Caves",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party inside the Booming Caves, on the ledge or in the Boom Hall, exploring or asking the smugglers what has changed, rather than just passing the cliffs?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Extra Boom in the Caves"
+          },
+          {
+            "type": "story",
+            "instruction": "BOOMING CAVES (once): on the Boom-Timed Ledge two smuggling crews are counting under their breath on opposite steps and glaring across the gap. Between two great booms comes a third, softer, off the beat. A Syndicate man and a Thieves' Guild woman each sidle up to the party in the window and offer 60 Gold to clear the other side's blockage. The party may decline both, and the Guild in Marisol pays 100 for the truth."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 186
+      }
+    }
+  }
+}

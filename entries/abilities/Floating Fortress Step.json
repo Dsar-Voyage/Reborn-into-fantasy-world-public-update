@@ -1,0 +1,24 @@
+{
+  "Floating Fortress Step": {
+    "id": "Floating Fortress Step",
+    "components": {
+      "Ability": {
+        "name": "Floating Fortress Step",
+        "description": "Release the whole party from gravity for a scene: they leap from roof to roof across Valcastra, bound over a chasm or walk up a waterfall. Everyone floats a little on every step and nobody can run properly. Costs mana for every person carried. Wind becomes the main problem, since a weightless party in a storm is a party heading to the next region, and anyone who lets go of a rope or a handhold drifts until the spell ends.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 615
+      }
+    }
+  }
+}

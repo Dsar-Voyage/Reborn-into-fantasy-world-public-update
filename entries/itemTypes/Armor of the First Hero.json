@@ -1,0 +1,40 @@
+{
+  "Armor of the First Hero": {
+    "id": "Armor of the First Hero",
+    "components": {
+      "ItemDefinition": {
+        "name": "Armor of the First Hero",
+        "category": "Armor",
+        "description": "The white-and-gold plate of the first Hero summoned three centuries ago, kept in the Aurelis royal treasury and lent only by royal decree. It turns nearly anything, glows faintly near the Holy Sword and was made for someone noticeably shorter, so every new bearer needs a week with an armourer and some humility. Never sold. [ The first Hero's smith | Legendary | Refit for each bearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 100
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 60
+          },
+          {
+            "type": "attribute",
+            "variable": "willpower",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "value": 3
+          }
+        ],
+        "mediaContent": "",
+        "slot": "body"
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

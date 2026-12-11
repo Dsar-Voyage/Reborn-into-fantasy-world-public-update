@@ -1,0 +1,33 @@
+{
+  "Carry the Blight Cure Past the Watchers": {
+    "id": "Carry the Blight Cure Past the Watchers",
+    "components": {
+      "Quest": {
+        "name": "Carry the Blight Cure Past the Watchers",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "an Alchemists' Circle chemist on Portamarra's Olive Hill, through a broker on the Spice Auction Steps",
+        "mainObjective": "Get the finished pepper blight cure from the Olive Hill to the inland groves past two pepper houses' watchers",
+        "questLocation": "Portamarra",
+        "questStatement": "D-rank job, offered in a whisper on the Spice Auction Steps: an Alchemists' Circle chemist on the Olive Hill finished a cure for the pepper blight a month ago and has been paid by two pepper houses to pretend she has not. She wants it carried to the blackened groves inland before the hoard in Warehouse Nine starves the poor quarter onto salt.",
+        "questDesignBrief": "Smuggling in reverse: the goods are good and the powerful want them stopped. The cure is ten clay jars and a recipe, the watchers are hired bravos, and the Dusk Bell Gate shuts to the second. The party can sneak out with the Thieves' Guild night shift, hide the jars among pepper sacks, ride the legion coach openly on a League courier's licence (20 Gold), copy the recipe so that stealing the jars is pointless, or make it public at the doge's noon pardons. Killing hired men brings the houses' lawyers and the legion, and the chemist will not travel with anyone who kills for her.\nComplication: the two houses that paid her also hold her brother's debt contract, and the Merchant's Guild factor offers to buy the recipe outright to break the hoard, then sell the cure at his own price.\nPays: the chemist pays 120 Gold, the last of the houses' bribe, once the first grove has been treated.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The blight cure has reached the inland pepper groves and been applied to at least one grove, or its recipe has been made public so that it cannot be suppressed, and the chemist has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "a6Q6a0WN",
+        "status": "hidden",
+        "objectives": {
+          "groves": true,
+          "treat": true,
+          "a6Q6a0WN": true,
+          "cNGYGEAj": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 79
+      }
+    }
+  }
+}

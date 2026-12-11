@@ -1,0 +1,33 @@
+{
+  "The Caretaker Sits on the Grave": {
+    "id": "The Caretaker Sits on the Grave",
+    "components": {
+      "Quest": {
+        "name": "The Caretaker Sits on the Grave",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Church priest at the Grave of the Third Hero, and the caretaker sitting on it",
+        "mainObjective": "Settle the Church's dig at the Grave of the Third Hero before the sword comes up or the caretaker is moved by force",
+        "questLocation": "Grave of the Third Hero",
+        "questStatement": "A Church priest with a writ, a spade, a cart and two embarrassed knights has three days to dig up the Third Hero's sword for a noble house's next Hero. The elderly caretaker has sat down on the grave with a flask of tea and will not move, and both of them would like help.",
+        "questDesignBrief": "A standoff on a quiet hill, all talk and conscience. The sword compels its bearer to keep fighting until its enemy is gone; the Hero buried it here and stopped the war by walking away, and misspelled their own name on the stone so nobody would find it. Approaches: sit with the caretaker and earn a turn of the guestbook's first page, the Hero's own account; persuade the priest that his writ names the wrong grave, which the misspelling makes true; talk to the knights, who do not want to drag an old person off a grave; or find who funds the summoning. Moving the caretaker by force is legal under the writ and every knight present will remember who did it.\nComplication: the noble house has sent a man of its own to watch the priest, and if the cart is still empty on the third day he means to dig at night.\nPays: the priest offers 40 Gold from the writ purse for help with the dig; the caretaker can pay only this year's 3 Gold upkeep and a tin of boiled sweets, and pays it all.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The dispute at the Grave of the Third Hero is settled: either the sword stays buried with the priest's writ withdrawn, or it has been raised with the caretaker's consent, and nobody was dragged from the grave. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "both",
+        "status": "hidden",
+        "objectives": {
+          "both": true,
+          "page": true,
+          "qjjbrip2": true,
+          "NySP2VYZ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
+  }
+}

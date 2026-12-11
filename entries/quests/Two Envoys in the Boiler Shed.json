@@ -1,0 +1,33 @@
+{
+  "Two Envoys in the Boiler Shed": {
+    "id": "Two Envoys in the Boiler Shed",
+    "components": {
+      "Quest": {
+        "name": "Two Envoys in the Boiler Shed",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ismay Ledgerholt, harbourmaster of Halfway Isle, at The Halfway House",
+        "mainObjective": "Find out what the two envoys meeting behind Kettle Springs are really negotiating, without a fight on the island",
+        "questLocation": "Halfway Isle",
+        "questStatement": "D-rank job, offered by Ismay Ledgerholt across her table on the brass midline: two ships in the Free Harbour carry papers that match far too well, and their two passengers, lodged here under false names, meet every night in the boiler shed behind Kettle Springs. Nobody's war is fought on Halfway Isle, and she means to keep it that way.",
+        "questDesignBrief": "Espionage with yukata evenings. A Verdanian noble house's steward and a Demon General's adjutant each believe the other is negotiating for their master's rival; both are in fact trying to arrange the same quiet thing, a marriage alliance, a trade route or a defection, which the party learns by watching, eavesdropping in the steam, reading the matching papers, or joining them for a bath in borrowed robes. Exposing them pleases neither master and starts a feud on the island; reconciling them might start a peace; letting it run under the harbourmaster's ledger is also a choice. Each envoy has a bodyguard who would rather fight than explain, and a fight breaks the island's one law.\nComplication: a third ship has just arrived whose papers also match, belonging to whichever rival each envoy fears.\nPays: the harbourmaster pays 100 Gold for an account she can write in the ledger and no blood on the island; either envoy will pay 60 for the other's secret.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The two envoys' real business has been uncovered and settled or written into the harbourmaster's ledger, and no fight broke out on Halfway Isle over it. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "q9pmJSwO",
+        "status": "hidden",
+        "objectives": {
+          "q9pmJSwO": true,
+          "SuyCgLPt": true,
+          "PVmCCQII": true,
+          "iom7w44O": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 309
+      }
+    }
+  }
+}

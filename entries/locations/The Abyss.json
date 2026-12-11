@@ -1,0 +1,60 @@
+{
+  "The Abyss": {
+    "id": "The Abyss",
+    "components": {
+      "Location": {
+        "name": "The Abyss",
+        "basicInfo": "The Abyss is the deepest dungeon known, a round pit about two kilometres across at the centre of the Abyssal Highlands, dropping into darkness that breathes warm, mana-thick air. The Guild grades it Legendary, one of the three dungeons known to run past a hundred floors, and nobody has mapped past the fiftieth. The Adventurer's Guild and the Demon Lord's Army run it jointly under a treaty: the Guild's rim office posts contracts and buys drops, the Army issues Descent Permits and counts who comes back, and the two have never agreed on a definition of back.\n\nThe Rim Camp spreads along the pit's southern edge, a town of tents, timber halls and forms booths. From it the Spiral Descent, a ledge-road cut into the pit wall, winds down the first ten floors in open air to the Tenth Floor Safe Room, the last place a westerner can buy a hot meal. Below, the dungeon closes into stone: the Crystal Galleries run from the eleventh floor to about the thirtieth, the Fiftieth Floor Gate holds the deepest mapped boss, and past it lies The Unmapped Dark. Every fifth floor holds a boss and, usually, a safe room. Waystation Seven is about 64 km south, two days on foot or one by horse; Duskhollow is 100 km west by the forest road, and Port Noctara about a week on foot.\n\nA Descent Permit costs 10 Gold, and a Return Notice must be filed in person within ten days, so the Army never declares anyone dead, only overdue; the gear of the long overdue is auctioned on the rim every Tenthday. Monsters start at C on the upper floors and run to S and worse past the fortieth, a rank larger than their kin anywhere else, and drops fetch half again what they would in the west. Play here is deep diving, rescue contracts for overdue parties, boss hunts every fifth floor, escorting scholars and mapping commissions paid by the floor. On the rim a bathhouse built over a warm seep is the camp's social heart, and on clear evenings off-duty parties sit on its terrace in robes arguing about who carried whom.",
+        "hiddenInfo": "Right now an S-rank party is three days overdue below the fiftieth floor, and last night a Return Notice in the party leader's handwriting turned up on the Rim Camp's filing desk, dated tomorrow and filed from Floor 63. The Army has posted a rescue contract at 4,000 Gold and refuses to accept the notice until someone signs it in person. The structural secret: the Abyss has a Dungeon Master. A lich bound to its core four centuries ago lives somewhere below the seventieth floor and, out of professional pride, grows a new floor every time a party maps one, which is why nobody has mapped past the fiftieth; the dungeon is not bottomless, it is competitive. The lich buys the Guild's maps through a Syndicate broker on the rim and reads every one.",
+        "x": 22,
+        "y": 6,
+        "radius": 5,
+        "region": "Abyssal Highlands",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild",
+          "Demon Lord's Army"
+        ],
+        "npcLevelRange": {
+          "min": 40,
+          "max": 100
+        },
+        "visualTags": [
+          "vast round pit breathing haze",
+          "tent camp on a cliff rim",
+          "ledge-road spiralling down",
+          "violet crystal-lit halls",
+          "black iron doors twenty metres tall"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb8d77e6-8ed6-4945-aeab-bc14f069f589.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Rim Camp": true,
+          "Spiral Descent": true,
+          "Tenth Floor Safe Room": true,
+          "Crystal Galleries": true,
+          "Fiftieth Floor Gate": true,
+          "The Unmapped Dark": true
+        }
+      },
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_duskhollow_third_balcony": {
+    "id": "q06_duskhollow_third_balcony",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_duskhollow_third_balcony",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Duskhollow"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lantern Walks"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Poem for the Third Balcony",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Lantern Walks, in a tea shop or a guesthouse, or chatting with the shopkeepers?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Poem for the Third Balcony"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): in a tea shop on the Lantern Walks, a calm elven scholar with a notebook asks to translate the party's names into flowery elvish, and then, quietly, whether they would carry a poem to the third balcony of a house elder at a certain minute tonight, unseen. 150 Gold. She watches the balconies the whole time she asks. The party may refuse; she will translate the refusal beautifully."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 271
+      }
+    }
+  }
+}

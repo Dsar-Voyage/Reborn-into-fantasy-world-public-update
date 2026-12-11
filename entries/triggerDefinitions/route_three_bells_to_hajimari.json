@@ -1,0 +1,25 @@
+{
+  "route_three_bells_to_hajimari": {
+    "id": "route_three_bells_to_hajimari",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_three_bells_to_hajimari",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "let E=null;try{E=JSON.parse(triggers['route_hajimari_to_three_bells'].script.slice(2,-2));}catch(e){}\nif(!E){skip=true;}else{\nconst T=check({type:'game-tick'})||0,LV=Math.max(1,...Object.values(check({type:'player-level'})||{}).map(Number).filter(x=>x>0)),done=[].concat(check({type:'quests-completed'})||[]),AR=String(check({type:'party-area'})||''),P=String(check({type:'story-text'})||''),TR=check({type:'player-traits'})||{};\nconst S=(storage.p3&&typeof storage.p3==='object')?storage.p3:(storage.p3={ex:{},pr:{},bd:{},go:0,off:[],g:null,gr:0,won:[],seen:''});\nconst out=[],qi=[],has=n=>done.indexOf(n)>=0;\nfor(const e of E.ex){if(LV>=e[1]&&!S.ex[e[0]]&&!has(e[2])){S.ex[e[0]]=T;qi.push(e[2]);out.push('GUILD RANK EXAM: reaching level '+e[1]+' makes the character eligible for the '+e[0]+'-rank exam, \"'+e[2]+'\". Promotion to '+e[0]+' rank now comes only by passing it; a receptionist or a notice says so the next time they are near a Guild branch. Mention it once.');log('[EXAM] offered '+e[0]);}\n if(has(e[2])&&!S.pr[e[0]]){S.pr[e[0]]=T;out.push('GUILD RANK: the character passed \"'+e[2]+'\". '+e[3]);log('[EXAM] passed '+e[0]);}}\nif(/Guild/i.test(AR))for(const b of E.bd){const need=b[0]==='A'?'B':b[0]==='S'?'A':null;if(LV>=b[1]&&!S.bd[b[0]]&&(!need||S.pr[need])){S.bd[b[0]]=T;b[2].forEach(n=>{if(!has(n))qi.push(n);});out.push('QUEST BOARD (once): '+b[0]+'-rank requests go up on the board where the party will see them: '+b[2].join('; ')+'. The clerk mentions them without pressure; they are for adventurers of the party\\'s standing.');log('[BOARD] '+b[0]);}}\nconst sig=P.length+':'+P.slice(-80);let m;\nif(P&&S.seen!==sig){S.seen=sig;\n if((m=/\\[Life Goal set: ([^\\]]+)\\]/.exec(P))){const w=m[1].toLowerCase(),words=w.split(/\\W+/).filter(x=>x.length>3);let best=null,bs=0;for(const id of (S.off.length?S.off:E.gl.map(x=>x[0]))){const x=E.gl.find(y=>y[0]===id);if(!x)continue;const sc=words.filter(k=>x[1].toLowerCase().includes(k)).length;if(sc>bs){bs=sc;best=x;}}\n  S.g=best&&bs>=2?{id:best[0],t:best[1],ti:best[2],c:best[4],v:best[5]}:{id:'own',t:m[1].trim(),ti:'One Who Kept Their Word',c:'none',v:null};S.gr=T;log('[GOAL] set '+S.g.id);}\n if(S.g&&/\\[Life Goal achieved:/.test(P)&&S.won.indexOf(S.g.id)<0){S.won.push(S.g.id);S.g=null;S.go=T+20;}}\nif(T>=2&&!S.g&&(!S.go||(S.go>0&&T>=S.go&&S.won.length))){const mine=new Set([].concat(...Object.values(TR)));\n const pool=E.gl.filter(x=>S.won.indexOf(x[0])<0),fit=pool.filter(x=>x[3].some(t=>mine.has(t))),gen=pool.filter(x=>!x[3].length),pick=[];\n const take=a=>{a=a.slice();while(a.length&&pick.length<3){const i=Math.floor(Math.random()*a.length);const x=a.splice(i,1)[0];if(pick.indexOf(x)<0)pick.push(x);}};take(fit);take(gen);take(pool);\n if(pick.length){S.off=pick.map(x=>x[0]);S.go=-1;out.push('LIFE GOALS (once, at a natural pause this turn): the System offers a card: [Life Goals. Pick one, or none: '+pick.map((x,i)=>(i+1)+') '+x[1]).join(' ')+'] The player chooses freely or ignores it. If they choose, close that turn with [Life Goal set: <the goal they chose>].');log('[GOAL] card '+S.off.join(','));}}\nif(S.g){const c=S.g.c,v=S.g.v,L=storage.life||{};let ok=false;\n if(c==='level')ok=LV>=v;else if(c==='quest')ok=has(v);else if(c==='home')ok=!!(L.h&&L.h.t>=v);else if(c==='standing')ok=Object.values(L.t||{}).some(x=>x>=v);else if(c==='business')ok=(L.b||[]).length>=v;\n if(ok){out.push('LIFE GOAL ACHIEVED: the party has done it: \"'+S.g.t+'\". Show [Life Goal achieved: '+S.g.t+'] and [Title acquired: '+S.g.ti+'], let the people who matter react, and give it a proper moment.');log('[GOAL] won '+S.g.id);S.won.push(S.g.id);S.g=null;S.go=T+20;}\n else if(T-S.gr>=45){S.gr=T;out.push('LIFE GOAL: the party chose \"'+S.g.t+'\". One small beat this turn that relates to it (a chance, a step, a setback or a reminder), never forced.'+(c==='none'?' When they truly achieve it, close that turn with [Life Goal achieved: '+S.g.t+'] and [Title acquired: '+S.g.ti+'].':''));}}\nqi.forEach(n=>effects.push({type:'quest-init',operator:'set',value:n}));\nif(out.length){out.slice(0,3).forEach(x=>effects.push({type:'story',instruction:x}));}\nif(!effects.length)skip=true;}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 666
+      }
+    }
+  }
+}

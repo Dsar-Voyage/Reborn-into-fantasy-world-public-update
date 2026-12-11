@@ -1,0 +1,33 @@
+{
+  "Requisition for the Governor Wheel": {
+    "id": "Requisition for the Governor Wheel",
+    "components": {
+      "Quest": {
+        "name": "Requisition for the Governor Wheel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild clerk at the Gate Office of Rustgear Deepworks",
+        "mainObjective": "Stop the golems' procurement party before it dismantles Hammerdeep's great forge wheel, or settle the requisition",
+        "questLocation": "Rustgear Deepworks",
+        "questStatement": "C-rank urgent posting: three iron golems left the Pattern Library a week ago down an old service tunnel toward Hammerdeep Hall, carrying a requisition slip for 'the governor wheel, removed for repair'. Three centuries ago that wheel went to Hammerdeep and now drives the trip-hammers of the Hundred Forges, and Hammerdeep does not know they are coming.",
+        "questDesignBrief": "A chase with a legal problem at the end. The party can read the ticked slip in the Pattern Library without smudging a drawing, then follow the service tunnel, a day of brickwork and rust slimes, or ride the cart road to Hammerdeep and warn the forge-master first. Iron golems are C-rank and are rebuilt in a week if destroyed, so smashing them buys time and not peace. A forged counter-order, a clocked-in worker cancelling the order, or an argument before the Moot that the repair was completed all work. The slip is valid under Ironhold works law, and the wheel is in fact theirs.\nComplication: the golems follow their order to the letter, so an order that does not satisfy them makes them wait politely in the forge cavern, in everyone's way, until one does.\nPays: the Ironhold Clans' bounty pays 250 Gold for the forge wheel kept turning and 50 for each command plate brought back.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The golems' procurement party no longer threatens Hammerdeep's forge wheel: it has been stopped, sent home with a settled order, or the requisition has been resolved before the Moot, and the wheel still turns. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "zq3lPVWV",
+        "status": "hidden",
+        "objectives": {
+          "wheel": true,
+          "zq3lPVWV": true,
+          "QQoej5rh": true,
+          "HV7bunpA": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
+  }
+}

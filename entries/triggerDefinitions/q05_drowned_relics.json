@@ -1,0 +1,49 @@
+{
+  "q05_drowned_relics": {
+    "id": "q05_drowned_relics",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_drowned_relics",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drowned Shrine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bell Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Race the Smugglers to the Relic Chamber",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Bell Tower, talking with the priest camped there, or asking about the Relic Chamber and the spring tide?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Race the Smugglers to the Relic Chamber"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): Teague Ashwell, his socks drying on the bell rope, checks that no Guild clerk is listening and asks the party for help. The Church wants the twelve reliquaries under the altar home before the next lowest spring tide, a Smugglers' Grotto crew has the same tide table, and the door opens for about two hours. He pays 120 Gold on delivery, D rank. He has not been told that holy magic heals everything here. The player may refuse; he goes back to preaching to frog-men."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 207
+      }
+    }
+  }
+}

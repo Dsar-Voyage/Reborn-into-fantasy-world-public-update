@@ -1,0 +1,33 @@
+{
+  "Sskel: Dry Wood for the Safe Room": {
+    "id": "Sskel: Dry Wood for the Safe Room",
+    "components": {
+      "Quest": {
+        "name": "Sskel: Dry Wood for the Safe Room",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Sskel Broadshield, shield-bearer of the First Dungeon, holding out a bowl of soup",
+        "mainObjective": "Bring dry firewood down to the Safe Room hearth so Sskel's soup can keep going",
+        "questLocation": "The First Dungeon",
+        "questStatement": "Sskel has burned the last of the Safe Room's firewood keeping a hurt friend warm, and lizardfolk are cold underground. He will trade nearly anything for dry wood: soup, a fair split, twenty years of knowledge about the dungeon's ten floors. He asks the player to bring an armful down, and offers a bowl before he asks their name.",
+        "questDesignBrief": "The first bond quest. The player learns who Sskel is: deadpan, patient, soup as diplomacy, a tank who has held this chamber more often than anyone alive. The wood can come from the Beginner's Forest, the registry post or a cart at the entrance; carrying it down past the first floors is the small adventure, a slime or a kobold on the way. At the hearth he cooks, asks the player to name the face they are making, and talks about the carved rule on the wall: rest, eat, go home.\nComplication: the wood must be dry, and a well-meaning kobold has 'helped' by soaking it.\nPays: trust; the best seat by the hearth whenever the player is in the Safe Room, a bowl of soup and 3 Gold from his pot.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Dry firewood has been carried down to the Safe Room hearth, the fire is lit and Sskel has cooked. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "wood",
+        "status": "hidden",
+        "objectives": {
+          "wood": true,
+          "zrhqtv0R": true,
+          "IHH50w4_": true,
+          "3ym1lqcE": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 451
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Thieves' Guild Apology": {
+    "id": "Thieves' Guild Apology",
+    "components": {
+      "Ability": {
+        "name": "Thieves' Guild Apology",
+        "description": "Walk into the Thieves' Guild's back room in Aurelis and explain, very quietly, that they will return what they stole from you or a friend. By morning it is on your doorstep with an apology note in neat handwriting. Grants the bonus to intimidation with criminal factions. Once a year; costs your safety, because the Guild never forgets a humiliation and will price it later. Every fence in the capital hears the story within a week and nobody else robs you that season.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 1218
+      }
+    }
+  }
+}

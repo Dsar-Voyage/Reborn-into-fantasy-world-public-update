@@ -1,0 +1,62 @@
+{
+  "Port Noctara": {
+    "id": "Port Noctara",
+    "components": {
+      "Location": {
+        "name": "Port Noctara",
+        "basicInfo": "Port Noctara is the one licensed port of the Demon Continent, a harbour town of about twenty thousand built entirely of black basalt at the foot of the Castle plateau, where every legal ship from Marisol lands after the four-day crossing by way of Halfway Isle. The Demon Lord's Army runs it as customs house, police and paperwork in one, under a harbourmaster who is also the port's commandant; the Merchant's Guild keeps a licensed factor, the Adventurer's Guild its eastern Hall and the Visitors' Lodge a desk. Houses climb the cliff in black terraces, and every wall carries a posted notice, most of them about other notices.\n\nShips berth at the Customs Quay on the harbour's inner curve, where every arrival is appraised, stamped and asked their level before their name. From the quay the Lantern Steps Market climbs the cliff in a broad stair of stalls, the Eastern Guild Hall sits on the first terrace above it, and the Writ Office stands at the top beside the port's teleport circle. The Salt Horn, a tavern cut into the cliff, overlooks the quay. The Demon Lord's Castle is 40 km north-north-east up a single switchback road, a long day on foot; Ember Springs is three days south on foot, Waystation Seven six days east and Duskhollow four or five north.\n\nPassage from Marisol costs 50 Gold, with sailings each way every tenth day, and the teleport circle jumps licensed users for 100 Gold a head. A Writ application costs 5 Gold and three forms; a bunk in the Army hostel costs 2 Gold, a room at The Salt Horn 3 with dinner, a bowl of black-pepper eel noodles 1, and the harbour bathhouse is free, because baths here are ordinary. Westerners without a Writ are given an escort graded by threat: a knight gets a dragonkin sergeant, an A-rank party a squad, and most Visitors one imp clerk with a clipboard who apologises constantly. The port offers customs fraud and smuggling cases, escort work inland, sea-serpent bounties at the harbour mouth and Guild contracts for the deep east. On Fifthday afternoons the little black-sand beach under the harbour mole fills with off-duty sailors and Visitors in swimsuits who have just learned how hot black sand gets.",
+        "hiddenInfo": "Right now a customs clerk on the Customs Quay is stamping Syndicate crates through as volcanic pickles at 3 Gold a crate, and the crates are collected at night by a cart in Army livery that the Army does not own. A Church agent who arrived on the last ship from Marisol, posing as a pickle merchant, is by coincidence asking about the same crates. The structural secret: the Writ Office's vault holds the port's founding document, Form One, introduced by the human Visitor who held the office of Demon Lord for a year before abdicating over paperwork. Clipped to it is a blank Demon Lord's Writ he signed and never used. By the letter of the Army's own law it is still valid, and the clerks who know it exists have spent forty years arguing about which form governs destroying it.",
+        "x": -45,
+        "y": 1,
+        "radius": 5,
+        "region": "Basalt Coast",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Demon Lord's Army",
+          "Merchant's Guild",
+          "Adventurer's Guild",
+          "The Visitors' Lodge",
+          "Black Market Syndicate"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 70
+        },
+        "visualTags": [
+          "black basalt harbour terraces",
+          "crimson awnings and notices",
+          "blue mana-lamps at dusk",
+          "cargo cranes on a curved quay",
+          "lantern-hung market stair"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b54c0cac-1f7b-4657-9092-38d9670829b7.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Customs Quay": true,
+          "Lantern Steps Market": true,
+          "Eastern Guild Hall": true,
+          "Writ Office": true,
+          "The Salt Horn": true
+        }
+      },
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

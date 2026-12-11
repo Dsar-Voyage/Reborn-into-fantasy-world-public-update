@@ -1,0 +1,60 @@
+{
+  "Aurelis Undersewers": {
+    "id": "Aurelis Undersewers",
+    "components": {
+      "Location": {
+        "name": "Aurelis Undersewers",
+        "basicInfo": "The Aurelis Undersewers are an E-rank dungeon in the old brick sewers that carry the capital's waste south under the fields, entered from the outflow grate on a backwater of the great river 31 km east of the walls. The distance is the joke and the history: when the Grand Sewer was built, every noble house on the hill complained of the smell where the outflow came out, so each king ordered it moved a little further, until it ran six leagues under the farmland to empty where nobody of consequence would ever stand. The grate is under a day's walk from Aurelis down the farm lanes, 38 km south-east of Three Bells Crossroads and 54 km east-south-east of The Soft Paw and Feather.\n\nA dungeon core grew in the old Settling Cistern near the outflow a century ago, and everything the city flushes became a monster's problem. The Adventurer's Guild registers it at E rank, a single wing of channels, cisterns and filter beds about a kilometre deep, and pays its sanitation quests at double the E rate, 40 to 120 Gold, because nobody takes them otherwise. A Guild clerk at the grate stamps Guild Cards, records every party of up to six, and hands out cotton nose-pegs at a copper each, which nobody refuses twice. Parties below F rank are turned back, the grate is closed on the city's flushing days, the first and fifteenth of the month, when the channels fill to the vaults, and anyone overdue by a day gets a search party and a bill.\n\nInside, giant rats (F) and their swarms run the upper channels, rat kings, a dozen rats knotted at the tail into one snarling wheel, hunt at E, giant leeches (E) wait in the deep water and sewer slimes (F to E) clean the filter beds and resent being disturbed. Where the Alchemists' Circle's drains come in, the slimes have mutated into glowing acid slimes graded at the top of E. The boss, a giant rat king at the very top of E, some seasons the bottom of D, sits on a throne of junk in the deepest chamber and commands every swarm in the sewer. Monsters re-form from the core in days; the boss in about ten. The treasure is the city's, not the core's: rings, seals, coins, love letters and heirlooms flushed down the capital's drains collect in the cisterns, and the rats hoard the best.\n\nNoble houses constantly lose things down the drains and pay 20 to 300 Gold to have them found, no questions asked about how. A rat king's tail-knot sells at 15 Gold to the Alchemists' Circle, a leech at 3 to the Cathedral's infirmary, an E-rank core at 25, and the Guild buys back recovered property for return at a tenth of its value.\n\nYou meet the Guild clerk with nose-pegs, F- and E-rank parties in old boots, a Cathedral sister collecting leeches, a noble's steward with a description of a ring and no explanation, a sewer-keeper from the city who checks the channels monthly and is the only person who enjoys it, and, below, rats who have organised.",
+        "hiddenInfo": "Happening now: ten days ago, during a search of the castle, a sealed casket of crystals from the Castle Summoning Chamber was flushed down a privy in the Noble Quarter by the agent of the noble house resupplying the Chamber for an unsanctioned summoning. The casket rode the Grand Sewer south and the rats carried it to the Crown Drain Hoard, and the rat king on the Rat Throne has been sitting on it since; the crystals' mana has made it grow, which is why the last two parties retreated. The noble house has sent a steward to hire a party quietly, the Lord Chancellor's office has heard that something went down a drain and sent a clerk to find out what, and both have posted requests for the same 'small box, no questions'.\n\nStructurally, the core in the Settling Cistern is not feeding the dungeon on its own: it drinks from what the city throws away, and the dungeon's growth follows Aurelis's spending. Every lost ring makes a stronger rat, and the sewer-keeper has noticed that the boss grows after every royal ball. The Lost Property Cistern is a reset no other dungeon has: it refills not from the core but from the city's drains, so its treasure is new every month and somebody always wants it back.\n\nIn play: recover the casket before the steward or the clerk does, and choose which of them gets it; return a noble's flushed love letters without reading them, or with; or prove to the Guild that the boss grows with the capital's parties, and get the next ball's privies emptied somewhere else.",
+        "x": 36,
+        "y": -29,
+        "radius": 5,
+        "region": "Crown Heartland",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 10,
+          "max": 20
+        },
+        "visualTags": [
+          "arched brick sewer channels with lanterns",
+          "iron outflow grate on a riverbank",
+          "rat king knotted from many rats",
+          "glowing green alchemical runoff",
+          "rat on a throne of junk and lost treasure"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a102898-7cf5-4174-aace-7024305ddb96.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Outflow Grate": true,
+          "Rat King's Channels": true,
+          "Lost Property Cistern": true,
+          "Alchemists' Runoff": true,
+          "Slime Filter Bed": true,
+          "The Rat Throne": true,
+          "Crown Drain Hoard": true
+        }
+      },
+      "Order": {
+        "order": 121
+      }
+    }
+  }
+}

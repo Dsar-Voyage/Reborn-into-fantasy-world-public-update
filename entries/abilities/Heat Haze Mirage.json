@@ -1,0 +1,24 @@
+{
+  "Heat Haze Mirage": {
+    "id": "Heat Haze Mirage",
+    "components": {
+      "Ability": {
+        "name": "Heat Haze Mirage",
+        "description": "Heat the air around your body until your outline shimmers like a road in summer, so arrows, bolts and thrown knives miss more often than they hit for three turns. You look like a ghost made of heat. Costs mana each turn and makes you thirsty; the fire damage it might do stays in the air. Anyone who has seen it before aims at the middle of the shimmer, a wind spell clears the haze, and cold weather or rain makes the mirage thin and short. It does nothing against spells that seek you by mana.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 494
+      }
+    }
+  }
+}

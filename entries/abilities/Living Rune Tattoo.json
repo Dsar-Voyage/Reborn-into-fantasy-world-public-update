@@ -1,0 +1,24 @@
+{
+  "Living Rune Tattoo": {
+    "id": "Living Rune Tattoo",
+    "components": {
+      "Ability": {
+        "name": "Living Rune Tattoo",
+        "description": "Carve or ink a single rune onto a willing person's skin: for a season it grants one steady effect, warmth in the cold, sharp eyes in the dark or quick healing from small cuts. Painful, an hour of work, and five Gold of rune ink. Only one living rune can sit on a person at a time, and a second one burns out the first. It fades at the season's end. Priests can wash it out with a blessing, and Ironhold warriors wear them proudly on their forearms.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 711
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Host the Royal Ball": {
+    "id": "__generated_quest_progress__/Host the Royal Ball",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Host the Royal Ball",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The royal ball has taken place in the Royal Ballroom and the court's verdict on the player's house has been delivered. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Host the Royal Ball"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "River Current Reading": {
+    "id": "River Current Reading",
+    "components": {
+      "Ability": {
+        "name": "River Current Reading",
+        "description": "Watch the surface for the slick, the boil and the line of foam, and know where a river's current will carry you and where it will not, then cross safely where others would be swept away. Grants the bonus to river crossings for you and anyone following your line. Costs a few minutes of watching. Spring floods, dam bursts and water spirits are another story, and the safest crossing is often an hour's walk upstream.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1114
+      }
+    }
+  }
+}

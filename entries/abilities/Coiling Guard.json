@@ -1,0 +1,24 @@
+{
+  "Coiling Guard": {
+    "id": "Coiling Guard",
+    "components": {
+      "Ability": {
+        "name": "Coiling Guard",
+        "description": "Whirl a chain in a tight circle before you so it becomes a spinning shield: arrows, sling stones, thrown knives and small spell bolts are knocked away for one round. Costs stamina each round. You cannot attack, cast or run while the chain spins, it guards only the front, and a large spell, a breath weapon or a boulder simply passes through. Indoors, the first thing the chain finds is the low ceiling beam.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 301
+      }
+    }
+  }
+}

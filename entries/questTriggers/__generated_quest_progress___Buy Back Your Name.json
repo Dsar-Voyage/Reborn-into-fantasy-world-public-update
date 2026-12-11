@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Buy Back Your Name": {
+    "id": "__generated_quest_progress__/Buy Back Your Name",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Buy Back Your Name",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's name is back in their own keeping and the status window shows it, and the nameless fairy's request has been answered. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Buy Back Your Name"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 399
+      }
+    }
+  }
+}

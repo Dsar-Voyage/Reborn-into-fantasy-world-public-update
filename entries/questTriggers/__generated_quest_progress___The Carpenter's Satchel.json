@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Carpenter's Satchel": {
+    "id": "__generated_quest_progress__/The Carpenter's Satchel",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Carpenter's Satchel",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The returned carpenter has delivered his message to the Church keeper and the Lodge clerk together at one table, the satchel is safe from the Syndicate buyer, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Carpenter's Satchel"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
+      }
+    }
+  }
+}

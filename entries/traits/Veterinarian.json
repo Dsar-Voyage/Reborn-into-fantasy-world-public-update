@@ -1,0 +1,42 @@
+{
+  "Veterinarian": {
+    "id": "Veterinarian",
+    "components": {
+      "Trait": {
+        "name": "Veterinarian",
+        "description": "🩺 You treated dogs, cats, rabbits and the occasional snake, and here every monster is a patient you have not met yet. You gain +3 medicine, +3 animal_taming and +3 monster_lore. You diagnose animals, set bones, deliver foals in a storm, calm frightened beasts and know what a wolf's limp means. The cost is that you cannot see a wounded creature, monster or not, without wanting to help, and the Guild does not post quests for treating the horned rabbit, and you have no medicine cabinet, no anaesthetic and no clinic here.",
+        "traitNarrativeEffects": "Farmers, horse breeders and beast tamers read the subject as a godsend; the Beast Tamer's Lodge would like a word, and so would every farmer with a sick cow. The Adventurer's Guild values them for keeping mounts and tamed monsters alive. The Church's healers find their methods odd but effective. In scenes, let the subject treat a lame horse before a long journey, save a griffin with a broken wing, diagnose a dungeon monster's strange behaviour as an illness, and patch up a party member with skills learned on animals, which works well enough. The subject's knowledge of monster anatomy is a real edge in combat and in harvesting materials, and their instinct to help a wounded monster is a moral hook. Honest counters: undead, constructs, demons, spirits and anything that is not alive; and monsters too dangerous to approach. The subject is no fighter. Growth comes from patients: a clinic in a market town, a famous rescue, a monster sanctuary, or a cure for a plague that is killing the Kingdom's horses. Portrait: a satchel of bandages and instruments, and rolled sleeves with a few small, healed animal scratches on the forearms.",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": 3
+          },
+          {
+            "skill": "animal_taming",
+            "modifier": 3
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Native of This World"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 681
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Twin Door Link": {
+    "id": "Twin Door Link",
+    "components": {
+      "Ability": {
+        "name": "Twin Door Link",
+        "description": "Touch two doors in the same building and link them: walk through the kitchen door and come out of the cellar, step into the Guild's broom cupboard and out of the guildmaster's office. Lasts an hour. Costs a share of mana per pair and deals no space damage. The cleaning staff find it upsetting and the guildmaster finds it worse. Both doors must be in one building, both must be closed when you link them, and anyone, including pursuers, can use the link while it lasts.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 586
+      }
+    }
+  }
+}

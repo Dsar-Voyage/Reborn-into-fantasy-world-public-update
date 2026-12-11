@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Moonwell Water Sold as Love": {
+    "id": "__generated_quest_progress__/Moonwell Water Sold as Love",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Moonwell Water Sold as Love",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The seller of false Moonwell potions has been found and stopped, and the two heirs know the water was only water and have settled the engagement by their own choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Moonwell Water Sold as Love"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 173
+      }
+    }
+  }
+}

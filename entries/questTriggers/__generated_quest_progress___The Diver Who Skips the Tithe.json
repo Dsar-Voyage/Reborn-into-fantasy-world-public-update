@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Diver Who Skips the Tithe": {
+    "id": "__generated_quest_progress__/The Diver Who Skips the Tithe",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Diver Who Skips the Tithe",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The night diver taking pearls from the Coral Maze has been caught or stopped, and the stolen pearls have been recovered or accounted for to the Court's warden. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Diver Who Skips the Tithe"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 308
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Bounty Hunter": {
+    "id": "Bounty Hunter",
+    "components": {
+      "Trait": {
+        "name": "Bounty Hunter",
+        "description": "📜 A licensed tracker of runaways and wanted posters who brings people back to the magistrate in one piece, because the reward says alive. You gain +10 tracking, +5 grappling, +5 investigation, +2 agility and +20 stamina, learn Muddy Goblin Trail and Collar Grab, and start with Rope, an Iron Sword and a Traveler's Cloak. Every target has a story, and some of them are true.",
+        "traitNarrativeEffects": "A bounty hunter reads posters the way others read news, and the narration should make every hunt a small mystery: a trail, a lie from a friend, a hiding place, and a target who may not deserve the price. The Guild posts the work, magistrates pay it, and the Thieves' Guild keeps a list of hunters to avoid. They track, corner and hold rather than kill, and the reward is real Gold paid only on delivery. A target with friends, a false poster and a chase into a crowd are honest counters. A hunter who lets a target go for the right reason has a story too. The trait grows from village runaways to names on the Crown's own list. Portrait: a long dusty travelling cloak, coiled rope at the hip, an iron sword, a folded wanted poster tucked in the belt, a hard, measuring stare.",
+        "skills": [
+          {
+            "skill": "tracking",
+            "modifier": 10
+          },
+          {
+            "skill": "grappling",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Muddy Goblin Trail",
+          "Collar Grab"
+        ],
+        "startingItems": [
+          {
+            "item": "Rope",
+            "quantity": 1
+          },
+          {
+            "item": "Iron Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1420
+      }
+    }
+  }
+}

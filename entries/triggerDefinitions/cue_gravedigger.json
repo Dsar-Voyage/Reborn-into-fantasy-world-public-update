@@ -1,0 +1,30 @@
+{
+  "cue_gravedigger": {
+    "id": "cue_gravedigger",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_gravedigger",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Gravedigger"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Gg]rave|[Cc]emetery|[Cc]hurchyard|[Dd]ig\\b|[Bb]ury|[Uu]ndead|[Gg]host|[Ss]keleton|[Zz]ombie"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Gg]rave|[Cc]emetery|[Cc]hurchyard|[Dd]ig\\b|[Bb]ury|[Uu]ndead|[Gg]host|[Ss]keleton|[Zz]ombie)/.test(_A)){skip=true;}else{var K='cue_gravedigger',T='Gravedigger',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Gravedigger: around graves, the dead and the restless the character works with calm hands: they know how deep a grave should be, which family plot is new, which ghost only wants its name said. Extra result: they spot a disturbed grave or a body that will not stay down before it rises, and know the rites that lay a restless one to rest (salt, a name, a shovel of earth). Priests are glad of them; mourners lean on them; local necromancers are very polite to them.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 421
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Friendship Speech Power": {
+    "id": "Friendship Speech Power",
+    "components": {
+      "Ability": {
+        "name": "Friendship Speech Power",
+        "description": "The protagonist's speech: in the middle of a fight, tell a foe who was once decent who they used to be, and they hesitate, remember, and lower the weapon for one turn. Grants the bonus to persuasion and gives allies an opening or a chance to talk. Once a fight; costs your action and a lot of stamina, since you must shout over the battle. It does nothing to monsters, constructs or anyone who was never decent, and a foe who hears the same speech twice attacks harder.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1203
+      }
+    }
+  }
+}

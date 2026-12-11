@@ -1,0 +1,49 @@
+{
+  "Goblin Chieftain": {
+    "id": "Goblin Chieftain",
+    "components": {
+      "Trait": {
+        "name": "Goblin Chieftain",
+        "description": "🦴 Goblin Chieftain, stage III of the Goblin line (the chief path): your body has thickened into a leader's frame, your voice carries across a warren, and goblins for miles around now bring you their disputes, their loot and their terrible names for new babies. You wear a crown, which is technically a saucepan. You gain +2 charisma, +1 strength, +30 stamina and +10 leadership; you keep Lone Scout Scatter and learn Warband Whistle. It replaces Growth-Spurt Goblin, and at level 30 it grows into Goblin High King on its own, no window needed.",
+        "traitNarrativeEffects": "Narrate the Chieftain as a broad, scarred, oddly dignified goblin who is visibly trying to be a good boss: settling squabbles with a raised hand, remembering every cousin's name, handing out the last piece of bread before taking any. Goblins defer to the subject on sight and glance at it before acting; villagers who once set goblin traps now find themselves negotiating border agreements with one. Rival chiefs challenge it, and the Guild sends someone with a clipboard. The crown is a dented saucepan with gemstones glued on, and nobody laughs at it twice. Its first royal duty, it discovers, is learning to say no to its cousins. Portrait: a stocky adult-height goblin with green or olive skin, large pointed ears, a strong jaw and sharp teeth, a battered saucepan crown set with mismatched gems, a cloak of patched furs, a club and a banner of scavenged cloth; never a human.",
+        "skills": [
+          {
+            "skill": "leadership",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          },
+          {
+            "attribute": "strength",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Lone Scout Scatter",
+          "Warband Whistle"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1374
+      }
+    }
+  }
+}

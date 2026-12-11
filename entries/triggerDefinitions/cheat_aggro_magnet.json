@@ -1,0 +1,25 @@
+{
+  "cheat_aggro_magnet": {
+    "id": "cheat_aggro_magnet",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_aggro_magnet",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Aggro Magnet"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Aggro Magnet\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}if(!W.length){skip=true}else{const c=W[0],x=R('health',c),o=S.aggro=S.aggro||{},p=o[c]||{};const s=String(check({type:'story'})||''),k=(s.match(/\\b(attack|strike|struck|blade|sword|claw|fang|fight|battle|swing|arrow|parr|dodg|lunge|bite|slash|stab|spell|blow|charg)\\w*/gi)||[]).length;const hit=p.h!=null&&x[0]<p.h;if(hit)p.t=T;o[c]={h:x[0],t:p.t};const war=hit||k>=3||(p.t!=null&&T<=p.t+2&&k>=1);if(!war||x[0]<=0){skip=true}else{if(!A('health',3,c))skip=true;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 457
+      }
+    }
+  }
+}

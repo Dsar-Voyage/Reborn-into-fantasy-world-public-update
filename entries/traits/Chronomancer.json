@@ -1,0 +1,62 @@
+{
+  "Chronomancer": {
+    "id": "Chronomancer",
+    "components": {
+      "Trait": {
+        "name": "Chronomancer",
+        "description": "⌛ A mage of the rarest school, who speeds allies, slows foes and very occasionally sends a teacup back five seconds. You gain +10 time_magic, +5 arcane_lore, +5 mana_control, +2 intelligence and +30 mana, learn Kettle Hurry Spell and Half-Beat Haste, and start with a Eleven-Past Watch and a Mage Robe. Your magic is precise and expensive in mana, and forbidden from anything that would rewrite a death; the Academy is very clear on that.",
+        "traitNarrativeEffects": "Chronomancers are always slightly late or early and blame the other one. Their spells are small and exact: a kettle boils at once, an ally strikes half a beat early; cheese and wine refuse to cooperate, and the same trick every turn gives everyone a headache. The Royal Academy of Magic keeps a short register of time mages with one absolute rule: no spell undoes a death, and anyone who tries is struck off and hunted. Nobles want a longer hour and are told time is not a service. The Holy Church of the Goddess is nervous about the whole school. In a fight they change who acts first and run dry fast; closing the distance, a silence spell or an empty pool is the honest counter. The stopped watch ticks once, loudly, when danger is near, which is bad for stealth. The trait grows toward slowing a whole battle, and the temptation the rule exists to stop. Portrait: a silver pocket watch on a chain, its hands stopped, a long mana-woven robe with silver thread at the cuffs, a slightly hurried posture as if late.",
+        "skills": [
+          {
+            "skill": "time_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "arcane_lore",
+            "modifier": 5
+          },
+          {
+            "skill": "mana_control",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Kettle Hurry Spell",
+          "Half-Beat Haste"
+        ],
+        "startingItems": [
+          {
+            "item": "Eleven-Past Watch",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 445
+      }
+    }
+  }
+}

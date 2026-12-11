@@ -1,0 +1,33 @@
+{
+  "Write Down the One-Egg Rule": {
+    "id": "Write Down the One-Egg Rule",
+    "components": {
+      "Quest": {
+        "name": "Write Down the One-Egg Rule",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the three senior salvage families of Stiltwreck, at their one shared dinner",
+        "mainObjective": "Get the one-egg rule written into both of the Salvage Rights Office's ledgers, signed and witnessed",
+        "questLocation": "Stiltwreck",
+        "questStatement": "C-rank favour, not posted: with the gold-flecked egg home, the families want the town's oldest unwritten rule, one egg per clutch and never more, written into the Union's ledger and the Syndicate's before next season, so no future auctioneer can sell the town's safety to settle a debt. Both clerks must sign, and the families have decided the brood mother must sign too.",
+        "questDesignBrief": "A comedy of paperwork with a sea monster at the end of it. The Union clerk and the Syndicate clerk argue in public for show and will each refuse to sign first; the families settle everything at one dinner, but only if somebody gets both clerks to the same table. The debt that made the auctioneer sell three eggs is real, 900 Gold owed to a Port Noctara lender, and must be paid, cut or renegotiated, or the rule will break again next year. The brood mother's signature is a shed blue-black scale laid on the ledger, fetched from the Moulting Rocks or, more bravely, asked for. Threatening a clerk works for a day and gets the party filed on.\nComplication: the Syndicate broker who bought the lot list has filed a claim on the auction platform itself, as a wreck, and wants the rule kept unwritten.\nPays: the families pay 250 Gold and a hull-room in town registered as Not A Wreck in the party's name.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The one-egg rule has been written into both of the Salvage Rights Office's ledgers, signed by both clerks and marked with a brood mother's scale, and the families have paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "clerks",
+        "status": "hidden",
+        "objectives": {
+          "clerks": true,
+          "scale": true,
+          "7uBEKdts": true,
+          "uptXJ6u_": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 325
+      }
+    }
+  }
+}

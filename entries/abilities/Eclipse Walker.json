@@ -1,0 +1,24 @@
+{
+  "Eclipse Walker": {
+    "id": "Eclipse Walker",
+    "components": {
+      "Ability": {
+        "name": "Eclipse Walker",
+        "description": "Step into a wall of shadow and walk through stone for a scene: through walls, floors and castle doors, unseen by anyone, coming out wherever there is darkness on the far side. Castles hire light mages to watch their halls because of you; some leave every candle burning. Once a day, and you come out cold, frost on your eyelashes. Costs most of your mana. Sunlit or warded stone is closed to you, you cannot carry anyone, and a dark ward inside a wall does dark damage to you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 582
+      }
+    }
+  }
+}

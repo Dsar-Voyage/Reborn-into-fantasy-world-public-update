@@ -1,0 +1,33 @@
+{
+  "The Demon Lord's Envoy": {
+    "id": "The Demon Lord's Envoy",
+    "components": {
+      "Quest": {
+        "name": "The Demon Lord's Envoy",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Royal Court of Verdania",
+        "mainObjective": "Receive the Demon Lord's envoy at Marisol and keep the truce flag honoured",
+        "questLocation": "Port Town Marisol",
+        "questStatement": "Hero's Journey: a ship under a truce flag has docked at Port Town Marisol carrying an envoy of the Demon Lord, and the Crown has sent its Hero to receive the message and keep the envoy alive. Hardliners on both sides of the sea want the envoy dead before the message is heard.",
+        "questDesignBrief": "A turning point where the war may become a conversation. The killers can be hardliners in the Demon Lord's Army, a noble house, a Church zealot, or all three, and the envoy is a generated role with a real point of view. The Hero chooses what to believe and what to report, while the Thieves' Guild and the harbour watch both have eyes on the docks.\nComplication: the envoy carries two messages, one for the Crown and one for the Hero alone, and the second is the reason someone wants the envoy dead.\nPays: no Gold; the stake is war or talks, and the Hero's standing with both thrones.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The envoy's message has been delivered to the Hero and the envoy has left Marisol alive, or has fallen and the Hero knows who is responsible. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "CVZmG03H",
+        "status": "hidden",
+        "objectives": {
+          "protect": true,
+          "CVZmG03H": true,
+          "7ObS7r4D": true,
+          "HDp_kWiS": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
+  }
+}

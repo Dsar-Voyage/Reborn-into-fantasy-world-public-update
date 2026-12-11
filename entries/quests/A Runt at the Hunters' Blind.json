@@ -1,0 +1,33 @@
+{
+  "A Runt at the Hunters' Blind": {
+    "id": "A Runt at the Hunters' Blind",
+    "components": {
+      "Quest": {
+        "name": "A Runt at the Hunters' Blind",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the pack, and the System's tutorial",
+        "mainObjective": "Climb out of the Kennel Rocks, carry troll sign up to the Hunters' Blind, and turn the great hunt away from the pack",
+        "questLocation": "Hellhound Ravine",
+        "questStatement": "Monster: in three days the whole oni village is coming to hunt the pack. The pack is not raiding the roads; stone trolls down early from the high caves are hunting its dens and goats. The oni might believe one thing: a hound at the blind with troll in its teeth.",
+        "questDesignBrief": "A small creature's journey across a big ravine. The pup cannot talk unless a trait lets it, so it must show: troll toenails and a gnawed spear on the Bone Ford, scrapes up the far wall, a stink that oni noses can follow. The climb to the blind is a stroll for an oni and an expedition for a pup, past the Sulphur Spring's fumes, a rock drake's ledge and four bigger littermates. The hunters will try first to feed it, then to keep it, then, if it is clever, to follow it.\nComplication: the Beast Tamer's Lodge pays well for a hellhound pup, and the loud young hunter with the net means to collect.\nPays: the runt's place in the pack, a name and a collar from the house that keeps the blind if the pup wants them, the hunt turned onto the trolls, and the System's first evolution notice.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The great hunt has been turned onto the trolls or called off because the oni followed the pup's evidence, and the pup is alive and free to choose its pack. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "den",
+        "status": "hidden",
+        "objectives": {
+          "den": true,
+          "ford": true,
+          "blind": true,
+          "hunt": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 408
+      }
+    }
+  }
+}

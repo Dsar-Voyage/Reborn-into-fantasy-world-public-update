@@ -1,0 +1,24 @@
+{
+  "Reality Smudge": {
+    "id": "Reality Smudge",
+    "components": {
+      "Ability": {
+        "name": "Reality Smudge",
+        "description": "Lay a spell on one foe so they cannot tell what is real for a scene: the floor seems to tilt, allies look like enemies and every shadow looks like you. Each time they strike an illusion they take mind damage, and they waste most of their attacks. Once a day, and holding it costs mana every turn. Foes with a strong will or a mana sense fight it off over time. Duellists and Demon Generals begin wearing blindfolds to fight you, which helps them less than they hoped.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "illusion_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 666
+      }
+    }
+  }
+}

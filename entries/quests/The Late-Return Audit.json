@@ -1,0 +1,33 @@
+{
+  "The Late-Return Audit": {
+    "id": "The Late-Return Audit",
+    "components": {
+      "Quest": {
+        "name": "The Late-Return Audit",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Seshrael Vantorn, chief librarian of the Undervault Library",
+        "mainObjective": "Find the soul-binding treatise missing from the Undervault Library's sealed stacks so that Duskhollow's gates can reopen",
+        "questLocation": "Duskhollow",
+        "questStatement": "B-rank request, issued at the exact minute of an appointment: a treatise on binding a soul to a dungeon core is missing from the Undervault Library's sealed stacks, and Duskhollow's gates have been shut for a 'routine late-return audit' ever since. The chief librarian is searching every traveller's luggage while pretending to check their posture, and would like the book found by people who arrive on time.",
+        "questDesignBrief": "A city mystery under punctuality law. The borrower card left in the treatise's slot carries, in violet wax, the seal of the Royal Academy's floating Tower; the sealed stacks, the undead assistants' ledgers, the guests in the towers on the Lantern Walks and the Night Bazaar's scroll copyists are the leads. A reader who followed the treatise could chain any soul to any core, so who took it matters as much as getting it back. Seshrael Vantorn fines lateness in conversation by the copper, and pauses are expensive. Violence in the city is a 'scheduled departure' and needs paperwork.\nComplication: the treatise's author went down into a dungeon and never came back up, and a rumour in the Night Bazaar says the library dungeon to the north-west wants the book on its own shelf.\nPays: the chief librarian pays 700 Gold, less fines, and a reader's pass free for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The soul-binding treatise is back in the Undervault Library's sealed stacks, or in hands the chief librarian accepts, and Duskhollow's gates have reopened. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "appointment",
+        "status": "hidden",
+        "objectives": {
+          "appointment": true,
+          "sK3GfIHz": true,
+          "EHQCRcnG": true,
+          "n0OW4MFJ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 281
+      }
+    }
+  }
+}

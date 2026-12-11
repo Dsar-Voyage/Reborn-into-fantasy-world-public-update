@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Guests With Bad Intent": {
+    "id": "__generated_quest_progress__/Guests With Bad Intent",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guests With Bad Intent",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The hired party has left Vell Manor without the Vell seal ring, the ring remains in the sealed tomb or in the household's keeping, and Bertram has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guests With Bad Intent"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
+  }
+}

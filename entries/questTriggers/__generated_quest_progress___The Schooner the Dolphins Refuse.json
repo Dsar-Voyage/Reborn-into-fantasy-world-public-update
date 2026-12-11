@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Schooner the Dolphins Refuse": {
+    "id": "__generated_quest_progress__/The Schooner the Dolphins Refuse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Schooner the Dolphins Refuse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party knows why the dolphins refuse the schooner and where it really sails, and nobody has been harmed on the rock. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Schooner the Dolphins Refuse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 194
+      }
+    }
+  }
+}

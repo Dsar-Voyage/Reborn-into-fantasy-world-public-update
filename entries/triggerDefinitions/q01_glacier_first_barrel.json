@@ -1,0 +1,49 @@
+{
+  "q01_glacier_first_barrel": {
+    "id": "q01_glacier_first_barrel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_glacier_first_barrel",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glacierheart Vault"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Miners' Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Toast of the First Barrel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the vault's mouth, reading the breweries' order book, talking with factors or the Ice Warden, or asking about the ice harvest?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Toast of the First Barrel"
+          },
+          {
+            "type": "story",
+            "instruction": "TWO FACTORS (once): two brewery factors, one in Kettleforge amber and one in Hammerdeep black, are glaring at the order book until they notice the party. They admit, with pain, that they want the same thing: the walls are regrowing slower, and somebody must ask the Frost Troll King for a quota before the beer goes flat. 900 Gold between them. Each one, separately and in a whisper, will later offer more for something else. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

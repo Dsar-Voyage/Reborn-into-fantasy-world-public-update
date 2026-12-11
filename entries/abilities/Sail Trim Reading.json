@@ -1,0 +1,24 @@
+{
+  "Sail Trim Reading": {
+    "id": "Sail Trim Reading",
+    "components": {
+      "Ability": {
+        "name": "Sail Trim Reading",
+        "description": "Watch the luff of the sail and the ripple on the water, then haul and ease the sheets so every breath of wind is caught: the ship runs a tenth faster all day. Grants the bonus to the ship's speed and handling. Costs constant attention and the crew's goodwill, as you shout a lot. Lasts a day of sailing and turns a three-day passage into a shorter one. In a dead calm there is nothing to trim, and a storm needs less sail, not better sail.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1102
+      }
+    }
+  }
+}

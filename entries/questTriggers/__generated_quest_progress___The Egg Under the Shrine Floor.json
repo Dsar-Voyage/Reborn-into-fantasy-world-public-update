@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Egg Under the Shrine Floor": {
+    "id": "__generated_quest_progress__/The Egg Under the Shrine Floor",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Egg Under the Shrine Floor",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fire salamander egg has been taken from under Monkeybath Shrine and returned to its mother or the vents before she reached the shrine, the troop's bath is warm by other means or its leader has accepted the loss, and the keeper has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Egg Under the Shrine Floor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
+  }
+}

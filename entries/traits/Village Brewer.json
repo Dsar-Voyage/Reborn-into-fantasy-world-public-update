@@ -1,0 +1,43 @@
+{
+  "Village Brewer": {
+    "id": "Village Brewer",
+    "components": {
+      "Trait": {
+        "name": "Village Brewer",
+        "description": "🍺 You brew the village's small ale, cider and festival beer, and every tavern for a day's walk buys from you. You gain +10 brewing and +5 farming, learn Barley Tea Kettle, and start with a Brewer's Mash Paddle with a notched handle that measures barrels. You grow your own barley and argue about hops. The cost is the seasons: everyone is your friend at harvest and your enemy the week the barrels run dry, and a bad crop is a bad year.",
+        "traitNarrativeEffects": "Villagers read the subject as a pillar of the community and a figure of fierce local politics: whoever brews the festival beer decides how good the festival is. A barrel of small ale sells for 6 Gold, a cask of good cider for 12, and a tavern that loses its brewer loses its regulars. The subject tells a watered barrel by the first sip and brews a barley tea that calms a nervous party. Scenes play at a festival where the beer ran out an hour early, or in a feud with the next village's brewer. Dwarves of the Ironhold Clans take brewing as seriously as war and may challenge them; the Holy Church of the Goddess tolerates festival beer and frowns at everything after. Teen-rated play keeps drinking to adults and the comedy on the brewer, the barrels and the arguments. In a fight they have a heavy oak paddle and stirring arms; blight, soured barrels and a dry law are the honest counters. Growth: a festival beer famous across the region. Portrait: a damp leather apron over rolled sleeves, a broad oak mash paddle on the back, a sprig of barley tucked into a hat band and sturdy boots.",
+        "skills": [
+          {
+            "skill": "brewing",
+            "modifier": 10
+          },
+          {
+            "skill": "farming",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Barley Tea Kettle"
+        ],
+        "startingItems": [
+          {
+            "item": "Brewer's Mash Paddle",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 495
+      }
+    }
+  }
+}

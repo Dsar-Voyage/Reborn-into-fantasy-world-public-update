@@ -1,0 +1,45 @@
+{
+  "bond_offer_ghorza_2": {
+    "id": "bond_offer_ghorza_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_ghorza_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Ghorza Plainspoke",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Ghorza: The Paper with Her Tusk Mark",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Ghorza: Small Pegs Before the Bell"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Ghorza: The Paper with Her Tusk Mark"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Ghorza Plainspoke trusts the party enough to ask them to go to Haverly with her and stand beside her. Next time Ghorza shares a scene with them, Ghorza raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 534
+      }
+    }
+  }
+}

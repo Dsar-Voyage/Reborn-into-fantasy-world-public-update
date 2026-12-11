@@ -1,0 +1,30 @@
+{
+  "cue_oracle": {
+    "id": "cue_oracle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_oracle",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Oracle"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Pp]rophe|[Vv]ision|[Dd]ream|[Ss]moke|[Ff]uture|[Ss]cry|[Ff]oresee|[Pp]redict|[Oo]men|[Dd]ivin"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Pp]rophe|[Vv]ision|[Dd]ream|[Ss]moke|[Ff]uture|[Ss]cry|[Ff]oresee|[Pp]redict|[Oo]men|[Dd]ivin)/.test(_A)){skip=true;}else{var K='cue_oracle',T='Oracle',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Oracle: when the character reads water, smoke or a dream, a fragment comes true later in a way nobody expected; it never comes with a date. Extra result: one warning, image or line of verse about what is ahead, which the narrator honours later so that the story bends to meet it. By genre law the warning is believed only after it is too late. Common folk ask about weddings; nobles ask about wars; Carnival Fortune Tellers grow nervous.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 367
+      }
+    }
+  }
+}

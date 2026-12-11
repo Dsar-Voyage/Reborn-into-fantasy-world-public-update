@@ -1,0 +1,24 @@
+{
+  "Bigger Party Bluff": {
+    "id": "Bigger Party Bluff",
+    "components": {
+      "Ability": {
+        "name": "Bigger Party Bluff",
+        "description": "Bluff a monster pack or a bandit gang into thinking the party is twice its size: torches on sticks, three voices from one throat, armour clanking behind a bush. Grants the bonus to deception against one group, which hesitates, negotiates or withdraws. Costs a few torches and a turn of preparation. Clever foes count footprints and smell, goblin shamans see through it, and once anyone walks round the bush the lie is over and they are angry.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "deception",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1221
+      }
+    }
+  }
+}

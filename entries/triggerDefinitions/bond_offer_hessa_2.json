@@ -1,0 +1,45 @@
+{
+  "bond_offer_hessa_2": {
+    "id": "bond_offer_hessa_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_hessa_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Hessa Longstride",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hessa: Six Names in the Lining",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hessa: Hold My Sash, Do Not Pull"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hessa: Six Names in the Lining"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Hessa Longstride trusts the party enough to ask them to sit with her at the Ford Pools at dusk. Next time Hessa shares a scene with them, Hessa raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 516
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Kingdom Ferry Gate": {
+    "id": "Kingdom Ferry Gate",
+    "components": {
+      "Ability": {
+        "name": "Kingdom Ferry Gate",
+        "description": "Hold open a great gate between any two places in the Kingdom long enough for a whole caravan, wagons and oxen, to cross in an hour. Trade routes rearrange themselves around you, the Merchant's Guild wants a contract by the next morning, and the Thieves' Guild wants one by the evening. Once a week. Costs all your mana and leaves you bedridden for a day. You must know both ends, warded cities refuse it, and the edge does space damage to anyone who rushes it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 594
+      }
+    }
+  }
+}

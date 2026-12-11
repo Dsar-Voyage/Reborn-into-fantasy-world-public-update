@@ -1,0 +1,33 @@
+{
+  "Escort the Inspector, Sign Nothing": {
+    "id": "Escort the Inspector, Sign Nothing",
+    "components": {
+      "Quest": {
+        "name": "Escort the Inspector, Sign Nothing",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Demon Lord's Army guard post at the Forge Gate",
+        "mainObjective": "Escort the Castle's inspector through The Furnace Below to learn how the first office's weapons are leaving, without signing the delivery note",
+        "questLocation": "The Furnace Below",
+        "questStatement": "S-rank Army contract: three weapons of the first Demon Lord have turned up in the Kingdom this season, the guard logs are clean, and the Castle's inspector has at last finished the forms that allow an inspection. The Army needs an S-rank party to keep the inspector alive from the Forge Gate to the Forge-Master's Anvil and back.",
+        "questDesignBrief": "A dungeon escort through heat, slag and politeness. The inspector is brave, thorough and has never set foot in a dungeon, and the Slag Rivers' bridges, the Hall of Unfinished Weapons where blades move when unwatched, the Bellows Lungs' gusts and the Quenching Pools all want them. Drag-marks in the Hall lead to a dark side tunnel with a cold draught: nobody is breaking in, the weapons are walking out through an old slag vent. The forge-master takes Writ-bearers for couriers and offers a delivery note; whoever signs it receives ninety-nine thousand swords.\nComplication: the inspector believes regulations require them to sign anything an official presents, and is already reaching for the quill.\nPays: the Army pays 6,000 Gold for the inspector returned alive with a finding, and a tenth of the valuation of any piece of the first office recovered.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Castle's inspector has come out of The Furnace Below alive, with the delivery note unsigned and a finding on how the weapons are leaving. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "3Jrbm9Cs",
+        "status": "hidden",
+        "objectives": {
+          "trail": true,
+          "anvil": true,
+          "3Jrbm9Cs": true,
+          "dCa-4Yyo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 279
+      }
+    }
+  }
+}

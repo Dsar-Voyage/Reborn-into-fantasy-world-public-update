@@ -1,0 +1,24 @@
+{
+  "Slimes Follow You Home": {
+    "id": "Slimes Follow You Home",
+    "components": {
+      "Ability": {
+        "name": "Slimes Follow You Home",
+        "description": "Children, stray beasts and slimes adore you on sight and follow you around: three slimes in a row behind you down the road, a fox asleep on your pack, village children demanding stories. Grants the bonus to charm and animal taming with the young and with simple monsters, which will not attack you unless provoked. Lasts as long as you are kind. It is very difficult to sneak anywhere with a slime parade, and harming any of them ends it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1288
+      }
+    }
+  }
+}

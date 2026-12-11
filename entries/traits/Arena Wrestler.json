@@ -1,0 +1,58 @@
+{
+  "Arena Wrestler": {
+    "id": "Arena Wrestler",
+    "components": {
+      "Trait": {
+        "name": "Arena Wrestler",
+        "description": "🤼 A pit-fighting wrestler from the Imperial cities who fights in holds, throws and slams and plays to the crowd. You gain +10 grappling, +5 performance, +5 athletics, +2 strength and +30 health, learn Collar Grab and Hip Toss, and start with an Unofficial Championship Belt you awarded yourself. Terrifying at arm's length, helpless against an archer on a roof, you defend the belt's honour against anyone who laughs.",
+        "traitNarrativeEffects": "Wrestlers come from the Imperial Confederacy's arenas, where pit fights are sport, theatre and politics, and bring the showmanship: a pose, a catchphrase, a dramatic slam when one would do. Tavern owners hire them as entertainment and fear them as customers, and the belt, misspelt in three languages, starts a brawl per town. Inside arm's reach nothing human-sized is safe; at range, or against something with too many legs to grab, the wrestler is a strong person running across open ground at an archer. Health deep, pride deeper: a lost match brings a dramatic demand for a rematch. Children want to be thrown into a haystack. Let every throw land with an audience gasp and every miss with a laugh. The trait grows through rivalries, rematches and a real title one day. Portrait: a heavy leather belt with a misspelt brass champion's plate, a sleeveless tunic, wrapped wrists and ankles, a broad, ready stance with arms half raised.",
+        "skills": [
+          {
+            "skill": "grappling",
+            "modifier": 10
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Collar Grab",
+          "Hip Toss"
+        ],
+        "startingItems": [
+          {
+            "item": "Unofficial Championship Belt",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 438
+      }
+    }
+  }
+}

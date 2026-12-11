@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Trace the Stolen Spire Tip": {
+    "id": "__generated_quest_progress__/Trace the Stolen Spire Tip",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Trace the Stolen Spire Tip",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The cut tip is back on its stump in the Glassneedle Spires and that spire is taking lightning again. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Trace the Stolen Spire Tip"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 262
+      }
+    }
+  }
+}

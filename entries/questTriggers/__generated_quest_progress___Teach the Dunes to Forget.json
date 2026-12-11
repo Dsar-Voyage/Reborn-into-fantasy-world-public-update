@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Teach the Dunes to Forget": {
+    "id": "__generated_quest_progress__/Teach the Dunes to Forget",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Teach the Dunes to Forget",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The sand spirit of the Singing Dunes has stopped repeating people's words, by its own understanding, and was not harmed or bound to do so. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Teach the Dunes to Forget"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 185
+      }
+    }
+  }
+}

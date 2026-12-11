@@ -1,0 +1,24 @@
+{
+  "Open Return Gate": {
+    "id": "Open Return Gate",
+    "components": {
+      "Ability": {
+        "name": "Open Return Gate",
+        "description": "Open a gate home: to a place you have marked as your base, a shrine, a bed, a farm. A door of light stands in the air for one turn and your party may walk through. Costs heavy mana and a full turn to open, during which you are defenceless. It opens only to a marked place, not anywhere you choose, and wards or a dungeon core block it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Return Gate",
+            "amount": 1
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
+  }
+}

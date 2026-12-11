@@ -1,0 +1,24 @@
+{
+  "Practice Drill Setup": {
+    "id": "Practice Drill Setup",
+    "components": {
+      "Ability": {
+        "name": "Practice Drill Setup",
+        "description": "Set up drills, chalk lines, practice dummies, a bucket of stones to throw, so that a student's practice counts double for a day. Grants the bonus to teaching, and the student's skill practice for the day is worth twice the time spent. Costs a day of supervision and some cheap materials, about 2 Gold. Students hate drills, complain loudly and sometimes cry; drills work. It does nothing for a student who skips them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "teaching",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1305
+      }
+    }
+  }
+}

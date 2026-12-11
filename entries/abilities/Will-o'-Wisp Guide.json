@@ -1,0 +1,24 @@
+{
+  "Will-o'-Wisp Guide": {
+    "id": "Will-o'-Wisp Guide",
+    "components": {
+      "Ability": {
+        "name": "Will-o'-Wisp Guide",
+        "description": "Ask a wandering will-o'-wisp or forest spirit to lead you to what you seek through a forest, marsh or dungeon floor. It bobs ahead like a lantern at walking pace. Once a day, and it costs mana and a small offering, a bread crust or a song. Spirits get lost too and are too proud to admit it, so you may walk in a circle twice before arriving. It will not lead you anywhere it fears, such as a dragon's lair, and goes out if you shout at it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 682
+      }
+    }
+  }
+}

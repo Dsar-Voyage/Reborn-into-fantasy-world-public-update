@@ -1,0 +1,30 @@
+{
+  "cue_dungeon_janitor": {
+    "id": "cue_dungeon_janitor",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_dungeon_janitor",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Dungeon Janitor"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Dd]ungeon|[Ff]loor|[Cc]lean|[Mm]op|[Ss]weep|[Ss]lime|[Cc]orridor|[Ss]hortcut|[Ss]tairs)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_dungeon_janitor',T='Dungeon Janitor',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Dungeon Janitor: inside a dungeon the character sees it as a workplace: which corridor was mopped this week, which trap was reset badly, where the bones get swept and which monster is just tired. Extra result: they find a staff shortcut, avoid one hazard others would walk into, or persuade a weary low-rank monster to let the party pass. The dungeon itself seems to tolerate them as staff; adventurers mistake them for a guide and ask directions.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 390
+      }
+    }
+  }
+}

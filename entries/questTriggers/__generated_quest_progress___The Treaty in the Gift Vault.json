@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Treaty in the Gift Vault": {
+    "id": "__generated_quest_progress__/The Treaty in the Gift Vault",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Treaty in the Gift Vault",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The gargoyle guardian has been defeated or has given its trust, the unsigned treaty from the Apology Gift Vault is in the party's hands, and the party has delivered it to the Castle, to Aurelis or to someone else of their choosing. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Treaty in the Gift Vault"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 290
+      }
+    }
+  }
+}

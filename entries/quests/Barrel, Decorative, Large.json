@@ -1,0 +1,33 @@
+{
+  "Barrel, Decorative, Large": {
+    "id": "Barrel, Decorative, Large",
+    "components": {
+      "Quest": {
+        "name": "Barrel, Decorative, Large",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Ashkai Redmane, Speaker of the Clan Moot, at the fire in the Moot Ring",
+        "mainObjective": "Bring the clans' Moot Drum home from the royal treasury in Aurelis, as the treaty song says the Kingdom promised",
+        "questLocation": "Thousand Tents",
+        "questStatement": "Asked in the Moot Ring: the clans' great relic, the Moot Drum, was carried off in the treaty year and never returned, and the clans' copy of the treaty, a song of nineteen verses, says the Kingdom promised it back. Ashkai Redmane believes it is somewhere in Aurelis and wants it found and asked for properly, not stolen.",
+        "questDesignBrief": "A long C-rank social quest between the steppe and the capital. The drum sits in the royal treasury catalogued as 'barrel, decorative, large'. The party must learn the nineteen verses, find a scholar or treasury clerk who can match the song to the Kingdom's written treaty, locate the barrel, and petition the Crown to honour a promise it has forgotten making. Routes include the courts, a royal audience, an honest treasurer, or performing the whole song in an Aurelis square until the Crown is embarrassed into it. The Moot has expressly refused a theft, and stealing the drum would hand every young beastkin to the Demon Lord's Army recruiter.\nComplication: with both the Army and the Knight Order recruiting at the Horse Fair, the Crown would rather return the drum for something in exchange, and the Moot will not trade for its own property.\nPays: the Moot pays 250 Gold, collected one fire at a time, and the party is welcome at every fire on the steppe for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Moot Drum has been returned to the Moot Ring at Thousand Tents with the Crown's agreement, and the Moot has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "song",
+        "status": "hidden",
+        "objectives": {
+          "song": true,
+          "petition": true,
+          "NXPTmURl": true,
+          "ljYJUW2l": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 239
+      }
+    }
+  }
+}

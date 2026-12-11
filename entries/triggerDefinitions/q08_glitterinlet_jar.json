@@ -1,0 +1,49 @@
+{
+  "q08_glitterinlet_jar": {
+    "id": "q08_glitterinlet_jar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_glitterinlet_jar",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glitterinlet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Clan Longhouse"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Jar That Says Please",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Glitterinlet, eating or sleeping in the Clan Longhouse, or asking about work, the Syndicate's cargo or the humming under the floor?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Jar That Says Please"
+          },
+          {
+            "type": "story",
+            "instruction": "GLITTERINLET OFFER (once): over grilled fish in the Clan Longhouse, an old lizardfolk grandmother taps the warm planks at the far end and explains that the Syndicate's jar beneath them has said 'please' twice and grown a stair. The elders must decide what to do before the Army's raid, and the sky has been grey for nine days. She asks the party to help the village decide, for 200 Gold of dock money. The player may refuse; the jar hums either way."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 321
+      }
+    }
+  }
+}

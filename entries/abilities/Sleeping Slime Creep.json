@@ -1,0 +1,24 @@
+{
+  "Sleeping Slime Creep": {
+    "id": "Sleeping Slime Creep",
+    "components": {
+      "Ability": {
+        "name": "Sleeping Slime Creep",
+        "description": "Creep past a sleeping creature, a slime, a dozing goblin guard, a snoring ogre or a sleeping landlady at the Yuhana inns, without waking it, the bonus applying to every quiet step. Costs light stamina and patience, since you move at a crawl. Any loud armour defeats the purpose, as do squeaking boots, a jingling coin purse and a party member who sneezes. A creature that is only pretending to sleep, like a mimic, was awake all along.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 404
+      }
+    }
+  }
+}

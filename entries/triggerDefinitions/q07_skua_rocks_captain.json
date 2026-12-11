@@ -1,0 +1,44 @@
+{
+  "q07_skua_rocks_captain": {
+    "id": "q07_skua_rocks_captain",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_skua_rocks_captain",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Skua Rocks"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Captain the Skuas Guard",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering at Skua Rocks, sheltering in the lee of the stacks, working the guano or salvage, or asking the salvagers what is wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Captain the Skuas Guard"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a salvage boat sheltering in the lee hails the party, its crew in bandages under their hats. The wreck on the Wreck Teeth is full of dry cargo and the whole skua colony mobs anyone who goes near, and a Syndicate crew with nets is coming on the next calm. One salvager says quietly that he saw someone wave from the stern. They will tell the party everything they know for nothing; the captain, if alive, has money. Two or three sentences; the player may stay clear."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 284
+      }
+    }
+  }
+}

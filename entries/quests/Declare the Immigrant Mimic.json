@@ -1,0 +1,33 @@
+{
+  "Declare the Immigrant Mimic": {
+    "id": "Declare the Immigrant Mimic",
+    "components": {
+      "Quest": {
+        "name": "Declare the Immigrant Mimic",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the customs captain of Customs Hulk Nine, at the Form Desk",
+        "mainObjective": "Find the mimic hiding aboard and talk it through its declaration before the oni boarding crew find it first",
+        "questLocation": "Customs Hulk Nine",
+        "questStatement": "D-rank request, handed across the Form Desk in triplicate: 'Required, assistance closing an open declaration. One mimic, awake, wishing to immigrate. Location unknown.' The Verdanian trader 'Gull's Patience' cannot be cleared while the form is open, and the galley cook swears a sea chest keeps moving closer to the stove.",
+        "questDesignBrief": "Hide-and-seek with paperwork and a terrified applicant. The mimic filled in the form itself, honestly, because a Visitor in Marisol told it the Demon Continent treats awakened monsters as citizens; then it saw the oni and hid as a chest. Appraisal, a slow lantern search, warm food left by the stove or a calm voice in the Monster Declaration Booth draws it out; the oni with the boarding ropes find it by smashing every chest, which is fast and makes it bite. The declaration is the second puzzle: name, kind, temperament and 'does it bite', to which the true answer is 'only when frightened'. A party member of a monster race may learn they need a declaration too.\nComplication: the trader's captain wants the mimic declared as cargo, 1 Gold and property, and the mimic would rather go over the side than be owned.\nPays: the trader's captain pays 80 Gold to sail; the customs captain waives the 20 Gold undeclared-monster fine, and its form, for a mimic brought in unhurt.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The mimic aboard Customs Hulk Nine has been found unhurt and its declaration accepted as a person rather than cargo, or it has left freely, and the 'Gull's Patience' has been cleared. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "search",
+        "status": "hidden",
+        "objectives": {
+          "search": true,
+          "trust": true,
+          "IETqnEUK": true,
+          "NrQUW67y": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 294
+      }
+    }
+  }
+}

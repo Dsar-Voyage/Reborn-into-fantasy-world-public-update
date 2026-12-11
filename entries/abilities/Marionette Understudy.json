@@ -1,0 +1,24 @@
+{
+  "Marionette Understudy": {
+    "id": "Marionette Understudy",
+    "components": {
+      "Ability": {
+        "name": "Marionette Understudy",
+        "description": "Send your marionette out on strings of mana up to twenty paces: it walks, climbs, opens a latch, grabs a hat, peers round a corner or puts on a show loud enough to hold a crowd, and the bonus applies to its stealth, thievery or performance check. Costs mana each turn it works. It carries no more than a key, breaks to one solid hit, and a cut string drops it until you mend it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Puppeteer",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1380
+      }
+    }
+  }
+}

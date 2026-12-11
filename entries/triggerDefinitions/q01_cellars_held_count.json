@@ -1,0 +1,49 @@
+{
+  "q01_cellars_held_count": {
+    "id": "q01_cellars_held_count",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_cellars_held_count",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Counted Cellars"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Granary Hatch"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Held Until the Count Balances",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the granary hatch, reading the three sets of figures, talking with the Guild or legion clerks, or asking about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Held Until the Count Balances"
+          },
+          {
+            "type": "story",
+            "instruction": "HELD BELOW (once): the Guild clerk in her tent shows the party the board beside the hatch, where a new line reads 'Adventurers: 9'. Two parties are below and cannot come up until the count balances, she says, and she will not send fresh people down just to swap them. 100 Gold if they can bring both out properly. The legion clerk beside her looks happier than anyone should. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Stateless on the Centre Line": {
+    "id": "__generated_quest_progress__/Stateless on the Centre Line",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Stateless on the Centre Line",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has stepped off the Centre Line of Treaty Bridge into one realm with a valid stamp from both customs posts or a lawful admission under the treaty, with no soldier giving chase. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Stateless on the Centre Line"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 387
+      }
+    }
+  }
+}

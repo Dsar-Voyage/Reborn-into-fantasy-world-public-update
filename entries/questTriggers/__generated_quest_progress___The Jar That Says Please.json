@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Jar That Says Please": {
+    "id": "__generated_quest_progress__/The Jar That Says Please",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Jar That Says Please",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The elders of Glitterinlet have decided what becomes of the dungeon core under the Clan Longhouse, the decision has been carried out before the raid, and someone has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Jar That Says Please"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 332
+      }
+    }
+  }
+}

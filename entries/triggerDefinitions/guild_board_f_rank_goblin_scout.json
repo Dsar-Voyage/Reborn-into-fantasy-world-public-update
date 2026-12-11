@@ -1,0 +1,45 @@
+{
+  "guild_board_f_rank_goblin_scout": {
+    "id": "guild_board_f_rank_goblin_scout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_f_rank_goblin_scout",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "quest-status",
+            "questId": "Scout the Goblin Camp",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Scout the Goblin Camp"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): on the Guild Hall's notice board an F-rank scouting job on the goblin camp in the Beginner's Forest catches the eye in passing, with its pay. Do not read the whole board or stop the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 678
+      }
+    }
+  }
+}

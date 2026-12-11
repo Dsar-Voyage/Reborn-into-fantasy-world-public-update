@@ -1,0 +1,25 @@
+{
+  "milestone_level_60": {
+    "id": "milestone_level_60",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_60",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=60,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"SECOND SIGNATURE MOVE (once): the System chimes again: the character's growth has outpaced their first signature, and it asks for a second name, for a technique that only someone at this level could do. In the next fitting scene, let the character perform it for the first time where someone sees it, and let it be named by them, a companion or a stunned witness; offer one fitting name if the player does not. The status shows both signatures in brackets. Bards start pairing the two names in verse; the first rival, wherever they are, is visibly depressed.\"});effects.push({type:'write-boolean',key:\"ms_level_60_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 429
+      }
+    }
+  }
+}

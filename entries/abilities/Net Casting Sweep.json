@@ -1,0 +1,24 @@
+{
+  "Net Casting Sweep": {
+    "id": "Net Casting Sweep",
+    "components": {
+      "Ability": {
+        "name": "Net Casting Sweep",
+        "description": "Swing a weighted net out from a pier or a boat and haul back enough silver fish to feed the whole party for days, or a village festival for a night. Grants the bonus to the cast and the haul. Costs stamina, a sound net and a crew to pull. Needs a boat or a pier; from the shore it only tangles in the reeds. Monsters in the shoal tear the mesh, and the Merfolk of Mermaid Lagoon consider netting near their homes very rude.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1044
+      }
+    }
+  }
+}

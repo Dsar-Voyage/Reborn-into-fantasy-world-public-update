@@ -1,0 +1,35 @@
+{
+  "Whip": {
+    "id": "Whip",
+    "components": {
+      "ItemDefinition": {
+        "name": "Whip",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A braided leather whip the length of two men, with a weighted tip that cracks the air and wraps an ankle, a wrist or a weapon. Beast tamers carry one to signal and steer a partner rather than to strike; it stings more than it wounds, armour shrugs it off and close quarters tangle it. About 18 Gold. [ Lodge saddler | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
+  }
+}

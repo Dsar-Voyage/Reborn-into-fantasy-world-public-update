@@ -1,0 +1,33 @@
+{
+  "The Courier Who Smells of Nothing": {
+    "id": "The Courier Who Smells of Nothing",
+    "components": {
+      "Quest": {
+        "name": "The Courier Who Smells of Nothing",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Wing-Captain of the Ninth Wing, in the Riders' Mess at the Eyrie",
+        "mainObjective": "Find and stop the thief taking griffin eggs from the Egg Gallery",
+        "questLocation": "Eyrie of the Ninth Wing",
+        "questStatement": "C-rank commission from the Wing-Captain: three griffin eggs have gone from the Egg Gallery in a month, half the Wing is grounded because the griffins refuse anyone whose scent was near the nests, and the riders are one kit search away from a formal grudge. Find the thief before the fourth egg goes.",
+        "questDesignBrief": "An investigation in a fortress run by noses. The refusal board at the Smell Inspection Booth, the Air Post Office manifests and the claw marks of the satisfaction ledger all point at one passenger who has never been refused or rated: a Black Market Syndicate courier washed in a scentless soap. A stake-out in the warm Egg Gallery works if the party can stay still while mother griffins visit; a tamer can read the griffins' distress; a careful look at the booth shows that the stern inspector never actually sniffs. She lost her sense of smell twenty years ago, has bluffed every inspection since, and the Syndicate is blackmailing her. Violence near the nests brings the mother griffins down on everyone, and the courier fights hard.\nComplication: exposing the inspector ends a brave career and a lie the whole Eyrie loved; covering for her leaves the Syndicate's hook in place.\nPays: the Wing-Captain pays 350 Gold from the post fund for the thief named and stopped, and the griffins rate the party in the ledger, which matters more here.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The scentless courier has been caught, driven off or exposed so that no more eggs leave the Egg Gallery, and the party has decided, openly or not, what becomes of the inspector's secret. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "nests",
+        "status": "hidden",
+        "objectives": {
+          "nests": true,
+          "ZJv-MVV6": true,
+          "0rg_CwFP": true,
+          "C6klbf44": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

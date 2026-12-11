@@ -1,0 +1,53 @@
+{
+  "Obsidian Fields": {
+    "id": "Obsidian Fields",
+    "components": {
+      "Location": {
+        "name": "Obsidian Fields",
+        "basicInfo": "The Obsidian Fields are a wide stretch of volcanic glass near the centre of the Ash Plains, about 46 km south-south-west of Waystation Seven along a side track, a day and a half on foot or most of a day by horse. For kilometres the ground is black and glassy, fractured into plates, slabs and ridges that reflect the sky, broken by low ash dunes and steaming cracks. Obsidian is worth digging: a clean slab sells for 20 Gold to knife-makers and mages, a mirror blank for 60, and a flawless block for an enchanter several hundred. Nobody owns the fields; the Army sells digging claims at 5 Gold a season, and diggers mark them with signed forms weighted down with obsidian, so every ash storm redistributes the forms and is followed by a day of furious paperwork. The Diggers' Camp sits on the western edge where the track arrives, the Glass Flats stretch east from it, and Wraith Hollow is the sunken bowl at the centre where storms gather. Monsters run C to S rank: basilisks hunting the glass, hellhound packs, and in every ash storm the ash wraiths, grey figures that walk out of the dust. The Abyss lies three or four days north, Mount Cinder two days south. Play here is digging and claim disputes, wraith hunts, salvaging storm-buried wagons and getting buyers out before the next storm.",
+        "hiddenInfo": "Right now the ash wraiths have begun walking outside the storms, on still nights, always in the same direction: west toward Waystation Seven. A digger in the camp has found a slab of obsidian with a face inside it, looking out, and is trying to sell it before anyone notices it blinks. The structural secret: the fields are not volcanic. Three thousand years ago a Demon Lord and an ancient dragon fought here for four days, and the fire of their battle melted the plain to glass; the wraiths are the soldiers of both sides, still marching toward camps that are long gone. Under Wraith Hollow, in the deepest glass, the dragon's body lies whole, and its scales are worth more than the continent's yearly taxes.",
+        "x": 2,
+        "y": 0,
+        "radius": 4,
+        "region": "Ash Plains",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 35,
+          "max": 90
+        },
+        "visualTags": [
+          "black glass plain reflecting sky",
+          "ash dunes and steaming cracks",
+          "grey wraiths in a dust storm",
+          "diggers with pry-bars and sledges"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d49add89-b898-42fd-ad60-df55d73d1dfd.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Diggers' Camp": true,
+          "Glass Flats": true,
+          "Wraith Hollow": true
+        }
+      },
+      "Order": {
+        "order": 49
+      }
+    }
+  }
+}

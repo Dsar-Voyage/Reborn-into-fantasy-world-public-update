@@ -1,0 +1,24 @@
+{
+  "Frozen Moment Strike": {
+    "id": "Frozen Moment Strike",
+    "components": {
+      "Ability": {
+        "name": "Frozen Moment Strike",
+        "description": "Stop time for one heartbeat: the world freezes grey and silent, and you strike a single foe who cannot react, see or block, space damage to them alone as you cut through the moment itself. Witnesses see only a flash and the foe already falling, and rumours of your name spread across the region in a week. Once a day. You age a day for every use, and the Academy keeps a ledger. You cannot strike more than one foe or move far, and creatures outside time, gods and some demons, still see you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 605
+      }
+    }
+  }
+}

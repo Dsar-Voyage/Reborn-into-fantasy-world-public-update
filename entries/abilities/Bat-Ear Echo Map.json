@@ -1,0 +1,24 @@
+{
+  "Bat-Ear Echo Map": {
+    "id": "Bat-Ear Echo Map",
+    "components": {
+      "Ability": {
+        "name": "Bat-Ear Echo Map",
+        "description": "Hum a low note into a cave, cellar or dark house and listen to it come back: within a minute you know the shape of the place, its rooms, pits, doors and stairs, and roughly where something is breathing. Costs a little mana and a minute of quiet. Loud places such as a forge, a waterfall or a dwarven feast ruin the echo completely, and anything that does not breathe, such as a golem, a mimic or a patient skeleton, is invisible to it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 647
+      }
+    }
+  }
+}

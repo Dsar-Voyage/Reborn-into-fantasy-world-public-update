@@ -1,0 +1,24 @@
+{
+  "Mop Bucket Trap": {
+    "id": "Mop Bucket Trap",
+    "components": {
+      "Ability": {
+        "name": "Mop Bucket Trap",
+        "description": "Kick over a mop bucket, slosh the soapy floor and lay the mop handle across the doorway in one practised movement: anyone charging in that turn slips, falls and lands prone, and the bonus applies to your next strike on them. Lasts one turn. Maids and the Hajimari tavern staff invented it. Costs light stamina and a bucket of water; the soap is optional but traditional. Fliers, careful walkers and anything with many legs, like an arachne, are barely bothered.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "improvised_weapons",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 359
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Boulder Shoulder Lift": {
+    "id": "Boulder Shoulder Lift",
+    "components": {
+      "Ability": {
+        "name": "Boulder Shoulder Lift",
+        "description": "Get your shoulder under a cart, a fallen beam, a portcullis or a sleeping ogre's arm and lift it just long enough for someone trapped beneath to crawl free. The bonus applies to the lift. Costs heavy stamina, and three breaths is the most anyone can hold it. It is a lift, not a throw, so nothing moves far; anything heavier than a loaded wagon will not budge, and if the ogre wakes up mid-lift you now have a different problem entirely.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 385
+      }
+    }
+  }
+}

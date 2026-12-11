@@ -1,0 +1,24 @@
+{
+  "Shield Charge Rush": {
+    "id": "Shield Charge Rush",
+    "components": {
+      "Ability": {
+        "name": "Shield Charge Rush",
+        "description": "Lower your head, raise the shield and run: bludgeoning damage to a line of goblins, kobolds or bandits in front of you, and they go down in a heap. It is the most popular thing at the Fort Greywatch training yard. Costs heavy stamina and needs a few paces of run-up. It bounces off anything heavier than you, ogres, trolls and armoured horses included, and if it does, you are the one lying in the heap.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Town's Favourite Neighbour": {
+    "id": "Town's Favourite Neighbour",
+    "components": {
+      "Ability": {
+        "name": "Town's Favourite Neighbour",
+        "description": "Become everyone's friend in one town: the baker saves your rolls, the blacksmith sharpens for free, the guards wave you through and every grandmother reports gossip to you first. Grants the bonus to charm in that town, a small discount at every shop and help whenever you ask. Takes a season of real neighbourliness to earn. Neighbouring towns hear about it and want you too. It ends if you betray the town, and visitors from elsewhere are not part of it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1289
+      }
+    }
+  }
+}

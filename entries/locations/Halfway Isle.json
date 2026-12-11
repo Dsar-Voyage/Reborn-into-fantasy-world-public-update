@@ -1,0 +1,59 @@
+{
+  "Halfway Isle": {
+    "id": "Halfway Isle",
+    "components": {
+      "Location": {
+        "name": "Halfway Isle",
+        "basicInfo": "Halfway Isle is a volcanic island almost exactly halfway across the eastern sea, a neutral free port of about two thousand people where Verdanian and Demon Continent ships both put in. A low cone of black rock smokes gently at its western end, and the town clings to a crescent bay on the eastern shore. The Merchant's Guild holds the island's charter and runs it through the harbourmaster, who governs from a ledger; the Adventurer's Guild keeps one desk that honours both continents' cards. Verdanian stag pennants and the Army's black-and-crimson fly side by side, and the island's one law is that nobody's war is fought on it.\n\nThe Free Harbour fills the bay, a stone mole and timber wharves where the eastern packet anchors on its second night. Above it the Halfway Market climbs a terrace of awnings selling goods from both shores at both prices. The Halfway House, a tavern built across the island's surveyed midpoint, stands where market and harbour meet. The Serpent-Watch Tower holds the northern headland with its great horn, and Kettle Springs steams in a lava gully on the bay's southern side.\n\nShips from Port Town Marisol reach the island in about two days and go on to Port Noctara in two more, the four-day crossing; passage to the island alone is 25 Gold, and the full 50 Gold ticket includes the night ashore. Delta fishing boats from Reedwater make it in a day and a quarter, and a hired boat runs south to Mermaid Lagoon in an easy half-day for 6 Gold. A bed with dinner costs 3 Gold, a meal 1, a bath 2 and a hot-spring pass for the stay 5.\n\nThe island offers escort and serpent-watch shifts, salvage contracts, courier runs between rival offices that may not meet anywhere else and smuggler interdiction for whichever side pays. The comedy is the midpoint: a brass line across the Halfway House floor marks the exact middle of the crossing, Verdanians sit on the eastern side and demons on the western out of politeness, and a Visitor surveyor's finding that the island is slightly nearer Verdania is under formal appeal by the Army, in triplicate. Kettle Springs gives every stopover its yukata evening of borrowed robes, lanterns and harbour views.",
+        "hiddenInfo": "Right now a Verdanian noble house's steward and a Demon General's adjutant are both lodged at the Halfway House under false names and meet nightly in the boiler shed behind Kettle Springs; each believes the other is negotiating for their own master's rival, and the harbourmaster has noticed two ships whose papers match far too well. The Serpent-Watch keeper has logged an elder serpent circling closer each night for a week, and nobody has read the log. Historically, the island is not natural: a Hero's earth spell raised it from the sea two centuries ago as a staging fort for a war that ended before it was used, and the treaty that ended the war made it neutral. The fort's magazine survives, sealed behind an iron door under the Serpent-Watch Tower and still stocked with war-era fire-spell shells, and the volcano's slow warming is heating that door.",
+        "x": -12,
+        "y": -22,
+        "radius": 5,
+        "region": "Halfway Isle Waters",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
+        },
+        "visualTags": [
+          "smoking volcanic cone",
+          "black-sand harbour",
+          "basalt watchtower with bronze horn",
+          "stag and crimson flags side by side",
+          "steaming lava-rock springs"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fcfa93ea-09ac-487c-a4e0-8ea7530dd69a.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Free Harbour": true,
+          "Halfway Market": true,
+          "The Halfway House": true,
+          "Serpent-Watch Tower": true,
+          "Kettle Springs": true
+        }
+      },
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

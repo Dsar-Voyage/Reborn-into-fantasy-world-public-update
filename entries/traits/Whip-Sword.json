@@ -1,0 +1,43 @@
+{
+  "Whip-Sword": {
+    "id": "Whip-Sword",
+    "components": {
+      "Trait": {
+        "name": "Whip-Sword",
+        "description": "🐍 A flexible blade of thin, segmented steel that coils at your hip like a sleeping snake and lashes out across a room. You gain +3 flexible_weapons, +3 dagger_fighting and the technique Whip-Crack Warning, and start with a Coiled Serpent Blade. It deals slashing damage at a distance no sword reaches and curls around shields and guards. Until you master it, every miss risks the blade coming back at you: small cuts on your sleeves, ears and pride are part of the training, and your healer will start keeping a tab.",
+        "traitNarrativeEffects": "Duellists and fencing masters regard it with alarm and fascination; few have fought one. Guards ask the subject to keep it coiled indoors, innkeepers seat them away from the lamps, and Children want to see it crack. In a fight the subject controls space: a ring of steel that punishes anyone stepping in, strikes that wrap a buckler, a lash that takes a weapon from a hand. It is poor in a doorway and worse in a crowded corridor, where the blade has nowhere to go but into friends. A foe who survives the reach and closes meets the short, fast dagger at the hip. Growth: patient drills, scarred forearms and the day the blade stops biting its owner. Counters: tight spaces, heavy armour that turns the light edge, foes who grab the blade and pull, and opponents who close before the coil uncurls. Portrait: a coiled, segmented steel whip-blade worn in loops at the hip, a short dagger beside it and thin bandages on one forearm.",
+        "skills": [
+          {
+            "skill": "flexible_weapons",
+            "modifier": 3
+          },
+          {
+            "skill": "dagger_fighting",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Whip-Crack Warning"
+        ],
+        "startingItems": [
+          {
+            "item": "Coiled Serpent Blade",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 554
+      }
+    }
+  }
+}

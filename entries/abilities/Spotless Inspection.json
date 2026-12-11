@@ -1,0 +1,24 @@
+{
+  "Spotless Inspection": {
+    "id": "Spotless Inspection",
+    "components": {
+      "Ability": {
+        "name": "Spotless Inspection",
+        "description": "Glance around any room you have cleaned before and see what has changed: a dust line where a chest was moved, a scuff under the window, the faint white film on a poisoned cup, a letter put back in the wrong drawer. Grants the bonus to searching and spotting tampering there. Costs a moment's attention. The butler would be proud. It works only on rooms you know by heart, and a culprit who also cleans after themselves is a worthy rival.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "housekeeping",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1094
+      }
+    }
+  }
+}

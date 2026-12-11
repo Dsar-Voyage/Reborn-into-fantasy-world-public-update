@@ -1,0 +1,29 @@
+{
+  "rom_declined": {
+    "id": "rom_declined",
+    "components": {
+      "TriggerDefinition": {
+        "name": "rom_declined",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Dd]eclin|[Rr]eject|[Tt]urn(s|ed)? .{0,10}down|[Nn]ot the same way|[Jj]ust friends"
+          },
+          {
+            "type": "story",
+            "query": "A confession of feelings, by a party member or by an NPC, has just been declined."
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const K='declined',CD=48,T=check({type:'game-tick'})||0,R=storage.rom=storage.rom||{};if(R[K]!=null&&T<R[K]+CD){skip=true}else{R[K]=T;const P=check({type:'player-traits'})||{},X=/dere$|Sweetheart$|Harem L|Ojou|Onee|Little Sib|Childhood Fr|Princely Ch|Oblivious B|Smooth T|Hopeless Rom|Rival-to|Shy Bl|Pen Pal|Protector Cr|Fake Eng|Love Lang|Matchmaker f|Second-Lead/,k=[],t=[],m=[],y=[];for(const c of Object.keys(P).slice(0,6)){const a=P[c]||[];if(a.includes('Child'))k.push(c);else if(a.includes('Teenager'))t.push(c);if(a.includes('Not Interested'))m.push(c);else{const s=a.find(x=>X.test(x));if(s)y.push(c+\"'s Romance Style is \"+s)}}const J=a=>a.join(' and ');let f=y.length?y.join('; ')+': play the beat through it. ':'',g='';if(m.length)g+=J(m)+': Not Interested, so friendship only. ';if(k.length)g+=J(k)+': Child, so a friendship scene only. ';if(t.length)g+=J(t)+': Teenager, so a friendship scene with anyone not also a Teenager, and at most a chaste crush (blushing, a shared umbrella, a festival with friends) with a Teenager. ';const h='ROMANCE BEAT (Confession Declined Kindly): ',b=\"In the next scene handle the declined confession kindly: the one refused may be awkward for a scene or two, never hostile; the one who said no is not punished; friends rally with food and terrible advice. The refusal stands and is respected.\"+' ',z=g+\"Never force attraction; the player decides for their character. Scores move only by the usual rules. Teen rated: a kiss at most, then fade to black; never romance between an adult and a Child or Teenager.\";let i=h+b+f+z;if(i.length>1000)i=h+b+z;if(i.length>1000)i=(h+z).slice(0,1000);effects.push({type:'story',instruction:i});log('[ROM] '+K+' t'+T)}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 559
+      }
+    }
+  }
+}

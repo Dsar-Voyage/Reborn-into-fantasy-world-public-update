@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Why the Baths Are Cooling": {
+    "id": "__generated_quest_progress__/Why the Baths Are Cooling",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Why the Baths Are Cooling",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The real cause of the cooling spring at Moonfall Ryokan has been found and proven to both landlords, the hired parties have stood down without a fight, and the landlady has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Why the Baths Are Cooling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
+  }
+}

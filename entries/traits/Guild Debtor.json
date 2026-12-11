@@ -1,0 +1,36 @@
+{
+  "Guild Debtor": {
+    "id": "Guild Debtor",
+    "components": {
+      "Trait": {
+        "name": "Guild Debtor",
+        "description": "📒 You owe the Merchant's Guild money, and the debt follows you from town to town like a loyal dog with paperwork. You lose 5 trade, because every merchant checks the ledger before dealing with you, and gain +3 persuasion, because you have become very, very good at excuses. The debt is real, it does not vanish when ignored and no promise pays it down.",
+        "traitNarrativeEffects": "Every Merchant's Guild branch has the subject's file open. How the debt began is the player's to fill in. Merchants extend no credit and charge a little more; collectors in sober grey coats turn up at inns, festivals and once a funeral. The Adventurer's Guild may withhold part of a reward at the Merchant's Guild's request. It is a debt contract with interest and a payment schedule, never anything worse. The persuasion is the upside: they talk their way out of a fee and into a delay. The honest counters are paperwork and patience: an unpaid debt grows. Collectors are recurring comic antagonists with real power. Gold paid over is gone from the purse; a promise to pay counts for nothing in the ledger. They grow by settling it through work, trade or a deal with the Guild. Portrait: a dog-eared payment slip stamped in red ink poking out of a coat pocket.",
+        "skills": [
+          {
+            "skill": "trade",
+            "modifier": -5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 3
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 787
+      }
+    }
+  }
+}

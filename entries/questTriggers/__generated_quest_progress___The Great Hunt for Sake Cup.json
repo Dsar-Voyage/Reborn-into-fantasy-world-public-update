@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Great Hunt for Sake Cup": {
+    "id": "__generated_quest_progress__/The Great Hunt for Sake Cup",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Great Hunt for Sake Cup",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The great pack no longer threatens the roads, because Sake Cup has been tamed, turned on the trolls or killed, and the house that keeps the blind knows the truth of it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Great Hunt for Sake Cup"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 258
+      }
+    }
+  }
+}

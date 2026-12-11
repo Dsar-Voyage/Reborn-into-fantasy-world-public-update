@@ -1,0 +1,49 @@
+{
+  "q02_plates_crate": {
+    "id": "q02_plates_crate",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_plates_crate",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Treaty Bridge"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Imperial Tollbooth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Commemorative Plates at the Noon Handshake",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Imperial Tollbooth on Treaty Bridge, waiting to cross, talking with the customs officer or noticing the crate by the wall, rather than just paying and walking on?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Commemorative Plates at the Noon Handshake"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: as Lucilla Varro stamps the party's receipt she states the time, says it is eleven and forty minutes, and lets her eyes rest for one second on a crate marked 'commemorative plates' by the wall; something inside it breathes. She says nothing else. Later Piers Blyth, at the far end, mentions that he and his colleague would each find 40 Gold for anyone who made an inspection unnecessary. The party may ignore it all."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 106
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_greyblade_croquet": {
+    "id": "q03_greyblade_croquet",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_greyblade_croquet",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Greyblade Hamlet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Duelling Croquet Lawn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Croquet for the Ninth-Year Plot",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on Greyblade's croquet lawn or in the allotments, watching a match, talking with the pensioners, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Croquet for the Ninth-Year Plot"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): on the Duelling Croquet Lawn a retired archer and a retired mage stand at opposite hoops, not looking at each other, while the chairwoman pins a notice to the hedge: the ninth-year plot dispute will be settled by croquet within the week. Each claimant eyes the party as a possible partner, and the chairwoman asks whether they would rather referee for 10 Gold and a week of stew; the winner pays 15 Gold and a marrow. The player may refuse and simply watch, from a safe bench."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 116
+      }
+    }
+  }
+}

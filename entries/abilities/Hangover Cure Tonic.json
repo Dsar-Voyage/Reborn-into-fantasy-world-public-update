@@ -1,0 +1,24 @@
+{
+  "Hangover Cure Tonic": {
+    "id": "Hangover Cure Tonic",
+    "components": {
+      "Ability": {
+        "name": "Hangover Cure Tonic",
+        "description": "Brew a morning tonic from willow bark, ginger, salt, pickled plum and something bitter you do not name. One swallow clears a hangover and its penalties, and the Adventurer's Guild becomes your best customer at two Gold a bottle. Takes an afternoon to brew a dozen bottles. It tastes like a punishment and drinkers make sounds that frighten the Guild receptionist. It does nothing for poison, a real illness or a curse, and someone who drinks it before the drinking starts will simply be sober and miserable.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1019
+      }
+    }
+  }
+}

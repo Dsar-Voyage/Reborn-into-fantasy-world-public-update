@@ -1,0 +1,30 @@
+{
+  "cue_monster_hide_tanner": {
+    "id": "cue_monster_hide_tanner",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_monster_hide_tanner",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Monster Hide Tanner"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Hh]ide|[Pp]elt|[Tt]an\\b|[Tt]anning|[Ll]eather|[Ss]kin\\b|[Ss]crape|[Ff]ur\\b|[Ss]cale)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_monster_hide_tanner',T='Monster Hide Tanner',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Monster Hide Tanner: around hides, furs and leather the character judges them by feel and smell: strong, rotten, cursed, or actually somebody's coat. Extra result: they can preserve a hide in the field so it keeps its value, name its use (Ogre Hide for shield facings at about 40 Gold) and patch leather armour overnight. Outfitters respect them; everyone else stands upwind, because the smell of the trade never fully leaves.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 395
+      }
+    }
+  }
+}

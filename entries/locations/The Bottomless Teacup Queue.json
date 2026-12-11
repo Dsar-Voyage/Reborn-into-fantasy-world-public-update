@@ -1,0 +1,58 @@
+{
+  "The Bottomless Teacup Queue": {
+    "id": "The Bottomless Teacup Queue",
+    "components": {
+      "Location": {
+        "name": "The Bottomless Teacup Queue",
+        "basicInfo": "The Bottomless Teacup Queue is a Pop-Up Dungeon in the Yuhana Foothills, behind the roadside tea stall in a bamboo grove above a forest track east-south-east of Old Grandmother. The stall has always had a loyal queue. At some point it decided it wanted a longer one, and the System, which takes requests from odd places, made it a limited-time dungeon. The Yuhana Innkeepers' Association has asked it, in writing, to stop.\n\nThe announcement is a System window over every teahouse in the foothills, [Limited-Time Dungeon: The Bottomless Teacup Queue], with a countdown and a queue number. The Guild's sign-up sheet goes up under the stall's BACK SOON sign, and the registrar logs every dive by floor. The queue runs from the Queue Ticket Lantern up the Bamboo Switchbacks, past the Patient Bench Row and through the Steeping Room to the Rest Stop Stools, a stall within the stall, and ends at the Front of the Queue, where the Tea Master serves only those who beat it. The Guild counter pays a first-clear bounty to the first party served. When the event timer runs out the queue simply moves, all at once, and everyone in it finds themselves back at the lantern with their belongings and a cup of tea.\n\nTravellers on the track now stop at the stall on purpose between events, because the tea is excellent and there is, for once, no wait.",
+        "hiddenInfo": "Happening now: The stall is open and the tea is hot, the queue rope lies coiled under the counter, and the owner charges a copper extra for event tea. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Queue Ticket Lantern with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by the floor (9 in all) and pays the first-clear bounty at the counter.",
+        "x": 40,
+        "y": 26,
+        "radius": 5,
+        "region": "Yuhana Foothills",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 2,
+          "max": 100
+        },
+        "visualTags": [
+          "paper lantern dispensing queue tickets",
+          "rope barrier zigzagging up a bamboo slope",
+          "veranda benches with steaming teacups",
+          "steam room of tea jars and slow green leaves",
+          "lacquered counter with a bell marked NEXT"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05cd7873-1964-4181-b901-59e5d0853827.png"
+          }
+        },
+        "hidden": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Queue Ticket Lantern": true,
+          "Bamboo Switchbacks": true,
+          "Patient Bench Row": true,
+          "Steeping Room": true,
+          "Rest Stop Stools": true,
+          "Front of the Queue": true
+        }
+      },
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

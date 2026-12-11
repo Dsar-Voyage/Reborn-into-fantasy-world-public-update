@@ -1,0 +1,24 @@
+{
+  "Forest Wolf Companion": {
+    "id": "Forest Wolf Companion",
+    "components": {
+      "Ability": {
+        "name": "Forest Wolf Companion",
+        "description": "Spend three days with a forest wolf: leave meat at a distance, sit nearer each evening, never stare, and on the third night let it take food from your hand. It becomes a loyal companion that follows you, stands guard at night and fights beside you with slashing bites. Costs three days of patience and several Gold of meat. It is a wolf, not a soldier: it fights for you, not for a cause, flees fire, and if mistreated or starved it returns to the forest. Towns charge for it at the gate, and some inns refuse it outright.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 947
+      }
+    }
+  }
+}

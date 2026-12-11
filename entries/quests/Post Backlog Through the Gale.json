@@ -1,0 +1,33 @@
+{
+  "Post Backlog Through the Gale": {
+    "id": "Post Backlog Through the Gale",
+    "components": {
+      "Quest": {
+        "name": "Post Backlog Through the Gale",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the post clerk at the Air Post Office of the Eyrie",
+        "mainObjective": "Fly the grounded backlog of griffin post and raise the Ninth Wing's score in the satisfaction ledger",
+        "questLocation": "Eyrie of the Ninth Wing",
+        "questStatement": "C-rank courier work, chalked on the board: the griffin post is three days behind, sacks are piling up behind the counter and midwinter is coming. The clerk will pay anyone a griffin accepts to fly the backlog to the halls and the Offering Stair of Skyfang Peak in weather the riders will not touch.",
+        "questDesignBrief": "A delivery run where the vehicle has opinions. First the party must pass the Smell Inspection Booth, which means no garlic, kippers or visible nerves, and be accepted by a griffin, which takes patience and a name remembered. Then the routes: half a day to Hammerdeep through cloud, half a day to the Offering Stair past wyvern crags where a lone flier is stooped on, and back. Skilled riding, weather sense and a bucket of fish for the wyverns all help; a party that cannot fly can carry sacks on foot by the ice-stairs, slowly, for a lower score. The real stake is the compact carved behind the stables: if the Wing's ledger score falls below half by midwinter, the griffins may evict the riders.\nComplication: a griffin that dislikes its passenger will fly anyway and make a point of it, and a bad score from one griffin counts against the whole Wing.\nPays: the clerk pays 250 Gold for the backlog cleared, from the Wing's fees, and a passenger who rates well is offered a discount on every flight after; one who rates badly is offered a mule.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has flown or carried the Eyrie's backlog of post to its destinations, and the Ninth Wing's score in the satisfaction ledger has risen as a result. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "booth",
+        "status": "hidden",
+        "objectives": {
+          "booth": true,
+          "griffin": true,
+          "routes": true,
+          "LAuvJwPH": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  }
+}

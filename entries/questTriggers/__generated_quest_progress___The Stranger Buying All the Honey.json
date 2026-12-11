@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Stranger Buying All the Honey": {
+    "id": "__generated_quest_progress__/The Stranger Buying All the Honey",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Stranger Buying All the Honey",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has found the honey jar carrying the plan to break the Crown Prince's engagement, knows who the stranger is buying for, and has told the Abbess, who has decided what becomes of it. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Stranger Buying All the Honey"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
+  }
+}

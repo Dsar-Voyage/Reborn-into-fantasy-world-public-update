@@ -1,0 +1,24 @@
+{
+  "Water Blade": {
+    "id": "Water Blade",
+    "components": {
+      "Ability": {
+        "name": "Water Blade",
+        "description": "Shape water into a cutting edge and send it slicing at a target for water and slashing damage. A blue arc that leaves a wet line across the floor. Costs mana and works best near water; in a desert it is a thin spray. Earth and stone absorb it, ice freezes it mid-flight, and a Mana Shield splashes it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Water Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
+  }
+}

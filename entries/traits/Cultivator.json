@@ -1,0 +1,62 @@
+{
+  "Cultivator": {
+    "id": "Cultivator",
+    "components": {
+      "Trait": {
+        "name": "Cultivator",
+        "description": "☯️ A practitioner from the far mountain sects who refines inner energy toward the next breakthrough and talks about it constantly. You gain +10 qi_cultivation, +5 unarmed_combat, +5 alchemy, +2 willpower and +20 mana, learn Breathing in Stillness and Qi-Hardened Palm, and start with a Cultivation Manual and Cloth Trousers. You grow strong in slow, dramatic steps; until then you are a martial artist with a long vocabulary and pills of questionable origin.",
+        "traitNarrativeEffects": "Cultivators call strangers \"this junior\", meditate under waterfalls and announce each small breakthrough as if the heavens had moved. The Royal Academy of Magic argues whether qi is mana with better marketing. The manual is Volume One of nine and the rest have never been seen, so every cultivator chases rumours of lost scriptures. The pills are alchemy of uncertain quality; a bad one is a comic scene and a stomach ache. Qi-hardened palms ignore some armour and meditation recovers stamina faster than rest, but power comes slowly, and anything big, armoured or ranged in the early weeks is a real threat. Give them a rival sect, an insulted elder or a sneering young master. Pride is their honest counter and patience their strength. Each dramatic step is marked by a title in brackets on the status screen. Portrait: a thread-bound manual tucked into a sash, loose cloth trousers and a crossed robe, long hair tied in a topknot or tail, a straight seated or standing meditation posture.",
+        "skills": [
+          {
+            "skill": "qi_cultivation",
+            "modifier": 10
+          },
+          {
+            "skill": "unarmed_combat",
+            "modifier": 5
+          },
+          {
+            "skill": "alchemy",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Breathing in Stillness",
+          "Qi-Hardened Palm"
+        ],
+        "startingItems": [
+          {
+            "item": "Cultivation Manual",
+            "quantity": 1
+          },
+          {
+            "item": "Cloth Trousers",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 447
+      }
+    }
+  }
+}

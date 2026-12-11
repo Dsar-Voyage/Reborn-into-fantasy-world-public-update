@@ -1,0 +1,24 @@
+{
+  "Panic Crowd Command": {
+    "id": "Panic Crowd Command",
+    "components": {
+      "Ability": {
+        "name": "Panic Crowd Command",
+        "description": "One clear shout, \"Single line, to the east door, children first\", turns a panicking crowd in a fire, stampede or monster scare into an orderly line. Grants the bonus to leadership and gets bystanders out of the danger. Works once a scene; costs your voice and a little stamina. A second disaster in the same scene breaks it, a crowd under a fear spell or a mind effect does not listen, and you are now the most visible person in the room.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1246
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_first_strike_overkill": {
+    "id": "cheat_first_strike_overkill",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_first_strike_overkill",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "First Strike Overkill"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "greaterThanOrEqual",
+            "value": "D Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"First Strike Overkill\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||!/\\b(attack|strike|punch|kick|slash|stab|swing|smash|hit|charge|tackle|shoot|cut|thrust|headbutt|elbow)\\w*/i.test(AT)){skip=true}else{const c=W[0],o=S.fso=S.fso||{},f=o[c];if(f!=null&&T<=f+6){o[c]=T;skip=true}else{o[c]=T;effects.push({type:'story',instruction:'FIRST STRIKE OVERKILL: this is the first blow '+c+' lands in this fight, and it hits with absurd force: step its damage up two bands beyond what their training allows; goblins fly into the trees, doors cave in, a charging bear sits down to think. Every later blow in this fight is their normal strength. An enemy that survives it looks very annoyed.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 456
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Stone Stool Pillar": {
+    "id": "Stone Stool Pillar",
+    "components": {
+      "Ability": {
+        "name": "Stone Stool Pillar",
+        "description": "Stamp your heel and a pillar of packed earth rises under your feet, lifting you a storey up to see over a crowd, reach a ledge or stand above a flood. Costs a little mana; the pillar is solid enough to hold a horse. It stays afterwards, which the town council of Aurelis has written to the Guild about twice. It deals no earth damage, it cannot rise through paving or a wooden floor, and a strong blow or a heavy monster can topple it with you on top.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 526
+      }
+    }
+  }
+}

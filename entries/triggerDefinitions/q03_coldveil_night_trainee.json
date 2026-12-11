@@ -1,0 +1,49 @@
+{
+  "q03_coldveil_night_trainee": {
+    "id": "q03_coldveil_night_trainee",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_coldveil_night_trainee",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Shrine of the Cold Veil"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Plunge Pool"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Night Trainee Under the Falls",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Shrine of the Cold Veil's plunge pool, training under the falls, watching trainees, or asking for work or about the ice?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Night Trainee Under the Falls"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Plunge Pool the lean monk shows the party what he found at dawn: a skin of ice round the training rock, blue shards in the shallows and a training robe frozen stiff and neatly folded on the ledge, with coppers left on the Towel Hut counter. He asks, with some embarrassment, whether they would find the night trainee before the falls freeze to the top. He offers 30 Gold and a signed certificate. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 132
+      }
+    }
+  }
+}

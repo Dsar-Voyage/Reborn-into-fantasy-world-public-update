@@ -1,0 +1,40 @@
+{
+  "cafe_row_idol_debut": {
+    "id": "cafe_row_idol_debut",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cafe_row_idol_debut",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Visitor Cafe Row"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Idol Debut on Visitor Cafe Row",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Idol Debut on Visitor Cafe Row"
+          },
+          {
+            "type": "story",
+            "instruction": "CAFE ROW NOTICES (once): a notice on Visitor Cafe Row catches the eye in passing: the Starlight Idol Troupe's open debut spot next week. One sentence with what it offers, then continue the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 683
+      }
+    }
+  }
+}

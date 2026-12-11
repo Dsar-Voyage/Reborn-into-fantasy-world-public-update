@@ -1,0 +1,45 @@
+{
+  "q05_drowned_hymns": {
+    "id": "q05_drowned_hymns",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_drowned_hymns",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Who Cuts the Shrine's Mooring"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hymns for the Wrong Body",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drowned Shrine"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hymns for the Wrong Body"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the priestess finds the party and asks, with a webbed footprint still drying on her deck, for one more thing. The cutter is a person in the wrong body, and it has been croaking hymns at parties who kill its siblings. She will hear it and have the Church witness it, if someone can keep her bell ringing at every turn or bring the frog-man to her. The Church pays 45 Gold. The player may refuse; she will try alone, and the bell will suffer."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 206
+      }
+    }
+  }
+}

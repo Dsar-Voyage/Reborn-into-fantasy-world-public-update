@@ -1,0 +1,24 @@
+{
+  "Stairway Instinct": {
+    "id": "Stairway Instinct",
+    "components": {
+      "Ability": {
+        "name": "Stairway Instinct",
+        "description": "On any dungeon floor, follow the slope of the floor, the draught and the way monsters move, and find the stairs down within an hour. Grants the bonus to finding the way deeper. Costs an hour of searching, less with a map, and saves the party a night of wandering. Some floors have no stairs, only holes, ropes or a slide, and the stairs on the deepest floors are sometimes behind the boss, which is the point of the boss.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1150
+      }
+    }
+  }
+}

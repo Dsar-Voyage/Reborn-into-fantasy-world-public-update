@@ -1,0 +1,30 @@
+{
+  "cheat_achievement_unlocked": {
+    "id": "cheat_achievement_unlocked",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_achievement_unlocked",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Achievement Unlocked"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Achievement Unlocked\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.ach=S.ach||{};if(T<(o[c]==null?0:o[c])+10){skip=true}else{o[c]=T;const L=(check({type:'player-level'})||{})[c]||1;effects.push({type:'player-experience',operator:'add',value:20+5*L,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'ACHIEVEMENT UNLOCKED: a chime only '+c+' can hear. Name one bracketed achievement for something memorably silly, brave or both that they actually did in recent scenes, deadpan and specific, such as [Apologised to a Door] (never a deed already awarded, never a number). A tiny burst of experience follows. One line.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Cyclone Pillar": {
+    "id": "Cyclone Pillar",
+    "components": {
+      "Ability": {
+        "name": "Cyclone Pillar",
+        "description": "Spin a tower of wind from the ground up round a group of foes: they are lifted off their feet, spun and dropped, taking wind damage on the way up and bludgeoning damage on the way down. Lasts two turns. Costs a large share of mana. It throws up dust, leaves and anything loose, including your party's tent, and heavy monsters stay rooted. A wind mage of equal skill can spin it apart, and indoors it wrecks the room as surely as the foes.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 520
+      }
+    }
+  }
+}

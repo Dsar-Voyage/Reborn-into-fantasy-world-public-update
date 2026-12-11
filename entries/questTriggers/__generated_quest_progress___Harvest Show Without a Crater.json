@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Harvest Show Without a Crater": {
+    "id": "__generated_quest_progress__/Harvest Show Without a Crater",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Harvest Show Without a Crater",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Slowbrook's autumn harvest show has run to its prize-giving with no new crater in the Market Meadow, the prizes have been awarded without a fight, and the committee has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Harvest Show Without a Crater"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

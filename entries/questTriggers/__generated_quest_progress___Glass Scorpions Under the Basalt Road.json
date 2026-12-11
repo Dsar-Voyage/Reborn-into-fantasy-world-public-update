@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Glass Scorpions Under the Basalt Road": {
+    "id": "__generated_quest_progress__/Glass Scorpions Under the Basalt Road",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Glass Scorpions Under the Basalt Road",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The glass scorpion nest no longer breaks the basalt road west of Waystation Seven, the next convoy has passed safely, and the Army has paid the bounty. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Glass Scorpions Under the Basalt Road"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 490
+      }
+    }
+  }
+}

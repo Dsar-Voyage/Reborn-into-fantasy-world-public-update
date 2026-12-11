@@ -1,0 +1,49 @@
+{
+  "q03_vell_bad_intent": {
+    "id": "q03_vell_bad_intent",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_vell_bad_intent",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Vell Manor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Servants' Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Guests With Bad Intent",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Vell Manor's Servants' Hall, talking with the butler or the skeleton staff, or asking about work, the crypt or other visitors?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Guests With Bad Intent"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the head of the scrubbed table in the Servants' Hall the skeleton butler, Bertram Ossley, enters the party's names and intent in his ledger, then turns back three pages to another entry: a party who stated an intent to 'recover property' from the sealed tomb. The staff cannot go down to the crypt, he says, and apologise for it; he would be grateful if the Vell seal ring stayed where it is, and offers 60 Gold from the household float. The player may refuse; he will enter that too."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Declare the Immigrant Mimic": {
+    "id": "__generated_quest_progress__/Declare the Immigrant Mimic",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Declare the Immigrant Mimic",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The mimic aboard Customs Hulk Nine has been found unhurt and its declaration accepted as a person rather than cargo, or it has left freely, and the 'Gull's Patience' has been cleared. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Declare the Immigrant Mimic"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 294
+      }
+    }
+  }
+}

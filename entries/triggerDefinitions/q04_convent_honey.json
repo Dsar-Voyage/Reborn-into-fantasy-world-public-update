@@ -1,0 +1,49 @@
+{
+  "q04_convent_honey": {
+    "id": "q04_convent_honey",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_convent_honey",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lakeshore Convent"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Honey Terraces"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Stranger Buying All the Honey",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Lakeshore Convent as guests, working, praying, healing or asking the sisters what is wrong, rather than just passing by the gate?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Stranger Buying All the Honey"
+          },
+          {
+            "type": "story",
+            "instruction": "LAKESHORE CONVENT (once): after evening prayers Ysabeau Lisle, the Abbess, falls into step beside the party on the Honey Terraces as if by chance. A stranger has bought every jar at the gate shop for a fortnight; the convent would like to know who for, without anyone learning why the convent cares. 30 Gold, honey, and the curfew still applies. She says it all in the voice of someone discussing bees. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
+      }
+    }
+  }
+}

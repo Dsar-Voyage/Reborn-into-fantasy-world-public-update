@@ -1,0 +1,24 @@
+{
+  "Track Prey": {
+    "id": "Track Prey",
+    "components": {
+      "Ability": {
+        "name": "Track Prey",
+        "description": "Read the ground and the air to follow a trail or find where a monster is hiding, granting the bonus to tracking and perception outdoors. You crouch, touch the earth and point. Costs a turn. Paved cities, flying prey and heavy rain defeat it, and a trail that ends at a river is a trail that ends.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ranger",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Training Grounds Tournament": {
+    "id": "Training Grounds Tournament",
+    "components": {
+      "Quest": {
+        "name": "Training Grounds Tournament",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Academy's student council",
+        "mainObjective": "Compete in the Training Grounds Tournament and finish with your house's honour intact",
+        "questLocation": "aqI3gETC",
+        "questStatement": "Academy: the term's Training Grounds Tournament is open to every year, house points ride on it, and the student council has posted the bracket with the player's name already on it. The first bouts are in three days, and the player's rival has drawn the same half of the bracket.",
+        "questDesignBrief": "A tournament arc in miniature: three bouts, each against a different style, under rules on lethal spells and with healers at the sideline. The rival either respects the player afterwards or does not. Sabotage between bouts is a fair twist, and noble houses watch from the stands to scout. No one dies.\nComplication: someone has tampered with the duelling ward or the rescue golem, and it is set to fail during the player's next bout.\nPays: house points, a prize staff, and the student council's notice.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The tournament is over, the player has fought their bouts, and the final standings have been announced on the Training Grounds. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bracket",
+        "status": "hidden",
+        "objectives": {
+          "bracket": true,
+          "bout1": true,
+          "bout2": true,
+          "OMarsjf1": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

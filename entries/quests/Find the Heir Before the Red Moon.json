@@ -1,0 +1,33 @@
+{
+  "Find the Heir Before the Red Moon": {
+    "id": "Find the Heir Before the Red Moon",
+    "components": {
+      "Quest": {
+        "name": "Find the Heir Before the Red Moon",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the dowager of Crimsonroot Manor, by way of the Blood Bank Salon",
+        "mainObjective": "Find the missing heir of Crimsonroot Manor before the succession ball, and decide who learns where they were",
+        "questLocation": "Crimsonroot Manor",
+        "questStatement": "Court: the heir of the house has been missing for four nights, the succession ball is in three under the Night of the Red Moon, and six visiting houses each suspect another of hiding them. No vampire may enter another house's rooms uninvited, so the dowager is quietly asking donors, whose certificates admit them where the bank's business goes, to look.",
+        "questDesignBrief": "A country-house mystery under etiquette law. The donor's certificate opens the Salon and the Hall of Portraits; everywhere else takes a pretext, a footman's goodwill or an errand. Six entourages lie for their own reasons, the Rose Maze carries every secret to its sundial, and the bell board in the Butler's Pantry knows where everyone is. The heir is safe below stairs in livery, hidden by butlers who know everything, and would rather polish silver than rule. Violence ends an invitation for good; dragging the heir upstairs ends their trust.\nComplication: an agent of a rival house is bribing a footman with real biscuits to find the heir first, and the butlers will close ranks against anyone who looks like a rival's tool.\nPays: the dowager pays 700 Gold and a proper invitation to the house, entered in her ledger as a debt of honour.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The heir has been found and the dowager knows they are safe, before the succession ball, whether or not the heir agrees to take the house. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "salon",
+        "status": "hidden",
+        "objectives": {
+          "salon": true,
+          "rival": true,
+          "9E0dhXLr": true,
+          "1TiDS8Bw": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 248
+      }
+    }
+  }
+}

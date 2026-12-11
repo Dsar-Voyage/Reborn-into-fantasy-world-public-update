@@ -1,0 +1,24 @@
+{
+  "Borrowed Cart Plea": {
+    "id": "Borrowed Cart Plea",
+    "components": {
+      "Ability": {
+        "name": "Borrowed Cart Plea",
+        "description": "Convince a villager to lend a cart, a bed or a meal on nothing but a promise of help: fixing the fence, clearing the rats, carrying the hay. Grants the bonus to persuasion and gets you the loan today without Gold. Costs the promise, which you must actually keep before you leave the village. Break it and the whole village hears by supper, prices rise, and the next loan anywhere in the region is harder. It does not work on someone who has already been cheated by an adventurer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1197
+      }
+    }
+  }
+}

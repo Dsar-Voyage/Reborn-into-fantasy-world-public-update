@@ -1,0 +1,30 @@
+{
+  "mo_star_drop": {
+    "id": "mo_star_drop",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_star_drop",
+        "conditions": [
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "S Rank"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Aa]ttack|[Ss]trike|[Ss]lash|[Ss]tab|[Ss]hoot|[Cc]ast|[Ff]inish|[Bb]low|[Ss]wing|[Pp]unch"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const RK=l=>l<10?'F':l<20?'E':l<30?'D':l<40?'C':l<50?'B':l<70?'A':l<90?'S':'Calamity',LV=Math.max(1,...Object.values(check({type:'player-level'})||{}).map(Number).filter(x=>x>0));const sc=(M.sc&&M.sc.t>=T-1)?M.sc:{};const G=storage.diveGuardian===true,gq=((storage.dive||{}).run||{}).gq||{},b=sc.b;if((G||b)&&!(typeof M.dr==='number'&&T<M.dr+200)){const lv=G&&gq.lv?gq.lv:(b&&/^L\\d+/.test(b.r)?+b.r.slice(1):0),r=lv?RK(lv):(b&&b.r?b.r:RK(LV)),Y={F:['Uncommon','green'],E:['Uncommon','green'],D:['Rare','blue'],C:['Rare','blue'],B:['Epic','purple'],A:['Epic','purple'],S:['Legendary','gold'],Calamity:['Legendary','gold']}[r]||['Rare','blue'],nm=G&&gq.nm?gq.nm:(b?b.k:'the boss');M.dr=T;effects.push({type:'story',instruction:'STAR DROP: only if this critical blow ends the fight with '+nm+' (the engine\\'s result decides; add no damage). If it does, besides the ordinary rank drop the loot holds one named piece that exists nowhere else, invented for this boss (never a renamed authored item or one of the Legendary gear), named in Title Case for what it is and where it came from, '+Y[0]+' rarity ('+Y[1]+'), bonuses inside the '+Y[0]+' row of the item rules'+(Y[0]==='Legendary'?', with a limit (attunement, a cost per use, a voice or someone who wants it back)':'')+'. The System announces it once, [Unique drop: <item name> | '+Y[0]+'], in a '+Y[1]+' frame. It enters an inventory once, when taken. If the boss still stands, there is no special drop.'});log('[MO] drop '+r+' '+nm);skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 635
+      }
+    }
+  }
+}

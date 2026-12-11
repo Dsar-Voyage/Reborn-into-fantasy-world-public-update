@@ -1,0 +1,39 @@
+{
+  "Skill Steal": {
+    "id": "Skill Steal",
+    "components": {
+      "Trait": {
+        "name": "Skill Steal",
+        "description": "🩹 Take a skill from a defeated or willing target and leave them without it. You gain +5 thievery, +10 mana and the unique skill Steal Skill. It works once per target, the target loses what you gain, unique and racial skills refuse to move, and a Guild that learns of it will treat you as a weapon to be licensed or removed.",
+        "traitNarrativeEffects": "The subject reaches into a beaten foe and pulls a skill out: the bandit's swordsmanship, the beast's night sight, the mage's barrier. The loss is real for the target, which makes this the Kingdom's most feared cheat. Cheats, bloodline gifts and anything soul-bound cannot be taken. Victims remember. The Church calls it theft of the Goddess's gifts, the Demon Lord calls it interesting and the Thieves' Guild is impressed and alarmed.",
+        "skills": [
+          {
+            "skill": "thievery",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Steal Skill"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "bond_offer_sskel_1": {
+    "id": "bond_offer_sskel_1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_sskel_1",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sskel Broadshield",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sskel: Dry Wood for the Safe Room",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sskel: Dry Wood for the Safe Room"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Sskel Broadshield trusts the party enough to ask for dry firewood for the Safe Room hearth. Next time Sskel shares a scene with them, Sskel raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 524
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "q01_cellars_census_return": {
+    "id": "q01_cellars_census_return",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_cellars_census_return",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Counted Cellars"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Held Until the Count Balances"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Census Return for Colony Nine",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Census Return for Colony Nine"
+          },
+          {
+            "type": "story",
+            "instruction": "A RETURN TO FILE (once): the legion tally clerk at her folding desk calls the party over with the tithe ledger and an old census map. She has worked out why the dungeon counts: Colony Nine was struck off, and it wants back on. She asks them to copy the boards and carry the dungeon's return to Valcastra: 50 Gold from her, 100 from the Guild if the counting of adventurers stops. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
+  }
+}

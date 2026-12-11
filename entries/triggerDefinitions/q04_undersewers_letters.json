@@ -1,0 +1,49 @@
+{
+  "q04_undersewers_letters": {
+    "id": "q04_undersewers_letters",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_undersewers_letters",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis Undersewers"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lost Property Cistern"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Love Letters in the Silt",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Lost Property Cistern, sieving silt, searching for lost things or asking about requests to recover property, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Love Letters in the Silt"
+          },
+          {
+            "type": "story",
+            "instruction": "AURELIS UNDERSEWERS (once): on the bank by the Guild post a lady's companion in a very good coat is holding a handkerchief over her nose and a lavender ribbon in her other hand as a sample. She asks the party, briskly, whether they can find a bundle tied with this ribbon in the cistern, dry it and return it unread. 40 Gold. She says unread twice. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 168
+      }
+    }
+  }
+}

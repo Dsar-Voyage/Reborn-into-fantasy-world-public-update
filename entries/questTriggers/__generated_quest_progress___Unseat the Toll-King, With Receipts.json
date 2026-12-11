@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Unseat the Toll-King, With Receipts": {
+    "id": "__generated_quest_progress__/Unseat the Toll-King, With Receipts",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Unseat the Toll-King, With Receipts",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Toll-King has been defeated in the Throne Pit, the party has proved it at the Guild in Gatehold, and the Guild has paid them. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Unseat the Toll-King, With Receipts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
+      }
+    }
+  }
+}

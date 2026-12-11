@@ -1,0 +1,24 @@
+{
+  "Pull-to-Me Snag": {
+    "id": "Pull-to-Me Snag",
+    "components": {
+      "Ability": {
+        "name": "Pull-to-Me Snag",
+        "description": "Hook your will onto a foe or a dropped weapon up to twenty paces away and yank it toward you. A sword skids into your hand; an archer arrives at your feet faster than they would like and lands prone. Costs mana and a turn. You must see what you pull, and things too heavy for a team of horses do not move at all; instead you are pulled toward them, which is rarely the plan. Anything wedged, chained or held by a stronger grip stays put.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 613
+      }
+    }
+  }
+}

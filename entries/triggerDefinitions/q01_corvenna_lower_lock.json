@@ -1,0 +1,49 @@
+{
+  "q01_corvenna_lower_lock": {
+    "id": "q01_corvenna_lower_lock",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_corvenna_lower_lock",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Corvenna"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Canal Locks"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Crocodiles Under the Lower Lock",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Canal Locks, waiting for a barge, watching the paper drift, or asking the lock hands about work or the crocodiles?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Crocodiles Under the Lower Lock"
+          },
+          {
+            "type": "story",
+            "instruction": "LOCK TROUBLE (once): the lock-keeper leans out of her painted tower with a long pole. Crocodiles have come up the lower canal after the drifting notes, the lock hands will not fish paper, and one of the brutes swallowed a candidate's exam token yesterday. A young woman in a grey gown sits on the lock wall staring at the water. 15 Gold for the crocodiles, the keeper says, and the candidate will pay for the token. The party may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      }
+    }
+  }
+}

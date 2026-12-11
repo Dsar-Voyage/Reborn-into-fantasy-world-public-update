@@ -1,0 +1,44 @@
+{
+  "visit_lot_nine": {
+    "id": "visit_lot_nine",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Hero of Lot Nine",
+        "targetTurns": 3,
+        "beats": "A tall Visitor in an Imperial Confederacy greatcoat with a brass number plate on the collar (LOT 9, HERO, GRADE B-PLUS) finds the player: the Hero of Lot Nine, an adult from Earth summoned at the Arcanum Foundry in a batch of twelve and assessed like a crop. They carry a folding stool, a stopwatch and a Foundry file with the player's name on it. They explain, politely and very fast, that the Assessment Hall has ranked the player as a rival and wants a comparison, and that they themselves are seven months into a ten-year service contract they never agreed to. They time how long the player takes to answer anything. They offer a choice: a sanctioned rival bout at Treaty Bridge, or help getting out of the Foundry's contract, and they leave the Foundry file on the table, open at a page marked RIVAL: PENDING. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: The Rival Assessment"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lot Nine: Breach of Contract"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_lot_nine",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Hero of Lot Nine: \"Lot Nine: The Rival Assessment\" (stand against them) and \"Lot Nine: Breach of Contract\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

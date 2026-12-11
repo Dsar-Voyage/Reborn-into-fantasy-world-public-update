@@ -1,0 +1,30 @@
+{
+  "cue_carnival_fortune_teller": {
+    "id": "cue_carnival_fortune_teller",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_carnival_fortune_teller",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Carnival Fortune Teller"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ff]ortune|[Pp]alm|[Rr]ead (her|his|their|my)|[Ff]uture|[Cc]ards\\b|[Ff]estival|[Ff]air\\b|[Tt]ent"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ff]ortune|[Pp]alm|[Rr]ead (her|his|their|my)|[Ff]uture|[Cc]ards\\b|[Ff]estival|[Ff]air\\b|[Tt]ent)/.test(_A)){skip=true;}else{var K='cue_carnival_fortune_teller',T='Carnival Fortune Teller',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Carnival Fortune Teller: around fairs, tents and anyone curious about the future, the character reads people first: the nervous hands, the ring line, the question they really came to ask. Extra result: a reading (a copper for a palm, a silver for a prophecy) gets a stranger to reveal what they fear or want, and once in a while something else speaks through the cards and is right a little too often. Fairgoers queue; sceptics sneer and come back at night; real Oracles find them unsettling.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 416
+      }
+    }
+  }
+}

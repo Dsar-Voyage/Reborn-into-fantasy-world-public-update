@@ -1,0 +1,24 @@
+{
+  "Frost Rune Arrowheads": {
+    "id": "Frost Rune Arrowheads",
+    "components": {
+      "Ability": {
+        "name": "Frost Rune Arrowheads",
+        "description": "Carve a frost rune onto each arrowhead or bolt: on impact it bursts into rime and deals ice damage, slowing the target. One rune per head and ten minutes each, so a full quiver is an evening's work. Costs a little mana per head. The rune works once and then fades. Fire-aspected foes such as salamanders take extra damage, but frost giants and ice elementals barely notice it. Rangers at Lindmere's Ranger Lodge buy them at two Gold an arrow.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 709
+      }
+    }
+  }
+}

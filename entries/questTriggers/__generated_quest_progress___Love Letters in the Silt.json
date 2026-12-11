@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Love Letters in the Silt": {
+    "id": "__generated_quest_progress__/Love Letters in the Silt",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Love Letters in the Silt",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The lady's lavender-ribboned letters have been recovered and handed back to her companion, and the party has sworn truthfully that they were not read. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Love Letters in the Silt"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 179
+      }
+    }
+  }
+}

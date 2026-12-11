@@ -1,0 +1,46 @@
+{
+  "hc_arrive_act2": {
+    "id": "hc_arrive_act2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_arrive_act2",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "KyneniDI"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "cathedral"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "lodge"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 674
+      }
+    }
+  }
+}

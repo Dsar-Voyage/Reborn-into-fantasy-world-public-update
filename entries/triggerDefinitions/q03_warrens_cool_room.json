@@ -1,0 +1,49 @@
+{
+  "q03_warrens_cool_room": {
+    "id": "q03_warrens_cool_room",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_warrens_cool_room",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Sulphur Warrens"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sulphur Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Restock the Cool Room",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Sulphur Mouth registering, talking with the Guild clerk or porters, or asking for dungeon work or delivery jobs?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Restock the Cool Room"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): beside the egg-basket rack at the Sulphur Mouth an Association porter in a blue happi coat is stacking a bundle of folded towels, water skins and a box of salt biscuits, and the Guild clerk chalks a delivery on the warnings board: Cool Room restock, rope cut on the Sauna Floor, 70 Gold. A party staggers out of the cave soaked and blinking as she writes. The porter looks hopefully at the party. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
+  }
+}

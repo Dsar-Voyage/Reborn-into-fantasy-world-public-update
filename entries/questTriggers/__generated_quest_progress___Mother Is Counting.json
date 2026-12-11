@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Mother Is Counting": {
+    "id": "__generated_quest_progress__/Mother Is Counting",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Mother Is Counting",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The brood mother has been found and has learned of her clutch from the player, or has returned to the trench because of what the player did. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Mother Is Counting"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 424
+      }
+    }
+  }
+}

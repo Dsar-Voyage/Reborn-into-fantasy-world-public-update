@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Twelfth Floor Before the Storm": {
+    "id": "__generated_quest_progress__/Twelfth Floor Before the Storm",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Twelfth Floor Before the Storm",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All five divers from the twelfth floor are back in the Bell Mouth or on the Dive Hulk alive, and the bell has not fallen. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Twelfth Floor Before the Storm"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 246
+      }
+    }
+  }
+}

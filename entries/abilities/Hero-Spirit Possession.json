@@ -1,0 +1,24 @@
+{
+  "Hero-Spirit Possession": {
+    "id": "Hero-Spirit Possession",
+    "components": {
+      "Ability": {
+        "name": "Hero-Spirit Possession",
+        "description": "Let a dead warrior's spirit take your body for one turn: you move with their old skill, footwork and strength and strike with their best technique for slashing damage. Once a day, and the spirit must agree. You ache for two days afterwards in muscles you did not know you had. If the warrior was a bad person, they may say something terrible with your mouth. It cannot be used to fight a spirit's own living family, and holy wards break the possession.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 687
+      }
+    }
+  }
+}

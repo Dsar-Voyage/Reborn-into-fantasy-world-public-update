@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Sneeze-Bid on Lot Nine": {
+    "id": "__generated_quest_progress__/Sneeze-Bid on Lot Nine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sneeze-Bid on Lot Nine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Lot Nine has been settled in Portamarra before the dusk bell, by payment, resale or a pardon from the doge, and the player is not under a debt contract they did not choose. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sneeze-Bid on Lot Nine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 389
+      }
+    }
+  }
+}

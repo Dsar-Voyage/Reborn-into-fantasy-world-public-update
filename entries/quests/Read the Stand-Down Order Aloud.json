@@ -1,0 +1,33 @@
+{
+  "Read the Stand-Down Order Aloud": {
+    "id": "Read the Stand-Down Order Aloud",
+    "components": {
+      "Quest": {
+        "name": "Read the Stand-Down Order Aloud",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Army watch post on the Knights' Muster Ground",
+        "mainObjective": "Learn the forgotten script of the last milestone and read the stand-down order to the skeleton knights' captain",
+        "questLocation": "Skeleton Knight Road",
+        "questStatement": "A-rank Army request: three days ago, at noon under a clear sky, Regiment Zero marched outside a storm for the first time in a thousand years. The skeleton knights now stand in ranks across the basalt-road junction facing south-west, toward Waystation Seven and the coast. The Army has filed them as 'in transit, direction changed' and wants them stood down before they move again.",
+        "questDesignBrief": "A puzzle quest with a thousand armed witnesses. The order to stand down, unread for a millennium, is carved on the last milestone at the road's eastern end, sixty kilometres off; scholars' rubbings, comparison of the milestones' four faces, a translation skill or a Visitor's knack for languages can crack the script, and reading it aloud to the captain on his skeletal horse ends the march. Fighting the regiment is possible in clear weather (knights B, captains A) and hopeless in a storm. The knights salute Army carts and are not cruel.\nComplication: the knights follow their war-standard, which left The Furnace Below a month ago and now sits in a crate on a Port Noctara quay labelled as volcanic pickles; if it sails west, they will march into the sea after it.\nPays: the Army pays 2,000 Gold from Waystation Seven's account, and the courier who renews the regiment's Form 7-B every ten days asks to be told first.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The skeleton knights' captain has heard the stand-down order read aloud in its own script, and Regiment Zero has stopped marching. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "junction",
+        "status": "hidden",
+        "objectives": {
+          "junction": true,
+          "script": true,
+          "milestone": true,
+          "qKc2149N": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 278
+      }
+    }
+  }
+}

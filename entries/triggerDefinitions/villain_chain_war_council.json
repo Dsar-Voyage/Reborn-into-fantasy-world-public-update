@@ -1,0 +1,50 @@
+{
+  "villain_chain_war_council": {
+    "id": "villain_chain_war_council",
+    "components": {
+      "TriggerDefinition": {
+        "name": "villain_chain_war_council",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Recruit's Oath"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Seat at the War Council",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Seat at the War Council"
+          },
+          {
+            "type": "story",
+            "instruction": "ARMY ORDERS (once): the quartermaster mentions, too casually, that a seat on the War Council has fallen vacant and that the player's name is now on the list, beside three officers who want it. Two or three dry sentences."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  }
+}

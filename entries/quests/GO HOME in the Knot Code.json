@@ -1,0 +1,33 @@
+{
+  "GO HOME in the Knot Code": {
+    "id": "GO HOME in the Knot Code",
+    "components": {
+      "Quest": {
+        "name": "GO HOME in the Knot Code",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the old net-mender and the priest aboard the chapel boat",
+        "mainObjective": "Read what the bitten nets say and stop the fleet's dawn hunt on the Kraken Rocks",
+        "questLocation": "Codbank Shoals",
+        "questStatement": "Asked aboard the chapel boat: the nets are being bitten in rows, and an old net-mender has read the pattern in the knot code: GO HOME, over and over. The fleet captain of the week calls it a threat, has raised the bounty to 60 Gold a spawn and means to hunt the Kraken Rocks at dawn with every harpoon in the fleet. The priest thinks it is a warning.",
+        "questDesignBrief": "Investigation against a single dawn. The kraken spawn are the young of the great kraken under Gullcliff, which kept these waters safe for sixty years and has gone home to sulk; they learned the knot code from thousands of marked nets and are warning the fleet of a C-rank sea serpent working up from the bank's southern edge. The party can read the knots, find the knot-code mark scratched on the Kraken Rocks, scout the serpent, win next week's captaincy by landing the most cod, or simply hide the harpoons. A hunt kills the fleet's protectors; the spawn grab anyone leaning over a gunwale, and the rocks are worse to leave than to land on.\nComplication: some crews have lost three nets this season at 25 Gold each and want someone to pay in ink and beaks.\nPays: the priest pays 40 Gold from the net blessings and the net-mender adds 20; the fleet's purse pays bounty only on dead spawn.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fleet's dawn hunt on the Kraken Rocks has been called off with no kraken spawn killed, the fleet knows the bites were a warning, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "knots",
+        "status": "hidden",
+        "objectives": {
+          "knots": true,
+          "rocks": true,
+          "serpent": true,
+          "Odvh65uT": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 232
+      }
+    }
+  }
+}

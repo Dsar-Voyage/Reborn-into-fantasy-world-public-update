@@ -1,0 +1,36 @@
+{
+  "hc_act1_done_backstop": {
+    "id": "hc_act1_done_backstop",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_act1_done_backstop",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Holder's Copy: The Yellow Carbon"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct1Done",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "hcAct1Done",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 686
+      }
+    }
+  }
+}

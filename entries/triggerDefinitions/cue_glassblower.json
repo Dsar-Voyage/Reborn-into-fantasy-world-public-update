@@ -1,0 +1,30 @@
+{
+  "cue_glassblower": {
+    "id": "cue_glassblower",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_glassblower",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Glassblower"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Gg]lass|[Bb]ottle|[Vv]ial|[Pp]otion|[Ww]indow|[Ll]ens|[Ff]urnace|[Ff]lask)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_glassblower',T='Glassblower',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Glassblower: whenever glass is in the scene the character reads it like a signature: whose furnace, how old, how cheap. Extra result: they tell a cheap or forged potion by its bottle (an Alchemists' Circle stamp is pressed, a fake is painted), mend or seal a cracked vial, and know which alchemist ordered which shape this season. Alchemists treat them as a partner; a merchant selling coloured water as a 10 Gold Low Healing Potion suddenly needs to be elsewhere.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 409
+      }
+    }
+  }
+}

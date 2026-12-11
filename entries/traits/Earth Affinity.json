@@ -1,0 +1,44 @@
+{
+  "Earth Affinity": {
+    "id": "Earth Affinity",
+    "components": {
+      "Trait": {
+        "name": "Earth Affinity",
+        "description": "🪨 Stone, soil and metal answer you: walls rise, spikes thrust, the ground remembers your footing. You gain +10 earth_magic, +10 mana, resistance to earth and the spells Stone Wall and Earth Spike; you are vulnerable to wind. Earth is slow, heavy and reliable; you need ground under you, and a ship, a tower or a flying enemy leaves you with little to work with.",
+        "traitNarrativeEffects": "Earth casters are steady and patient and their magic is architecture: walls, pits, spikes, a bridge that holds. They are the best defenders in a party and the worst on a ship, where the sea is not their element and wind cuts straight through them. Dwarves respect the affinity; farmers hire it for wells and walls. Their spells take a moment to set and cannot be rushed, which is a cost against fast enemies.",
+        "skills": [
+          {
+            "skill": "earth_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Stone Wall",
+          "Earth Spike"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "wind"
+        ],
+        "resistances": [
+          "earth"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

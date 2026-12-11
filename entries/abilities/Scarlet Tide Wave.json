@@ -1,0 +1,24 @@
+{
+  "Scarlet Tide Wave": {
+    "id": "Scarlet Tide Wave",
+    "components": {
+      "Ability": {
+        "name": "Scarlet Tide Wave",
+        "description": "Spill a heavy portion of your own health in one long gash and send it out as a crimson wave that crashes over a group of foes: blood damage to all of them and a floor so slick they slip and fall. Costs a great deal of health, more than any healer is comfortable with, and you need someone ready to patch you up afterwards. Fliers are above it, barriers part it, and cleaning the floor of an inn after it costs at least ten Gold and the innkeeper's friendship.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "blood_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 640
+      }
+    }
+  }
+}

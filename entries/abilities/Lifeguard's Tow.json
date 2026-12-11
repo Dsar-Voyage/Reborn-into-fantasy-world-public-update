@@ -1,0 +1,24 @@
+{
+  "Lifeguard's Tow": {
+    "id": "Lifeguard's Tow",
+    "components": {
+      "Ability": {
+        "name": "Lifeguard's Tow",
+        "description": "Swim out to a drowning person, turn them on their back, hook an arm across their chest and tow them through waves to shore, keeping their head clear the whole way. Grants the bonus to the rescue and a lifelong friend. Costs most of your stamina; you both arrive exhausted and coughing. A panicking victim may drag you under first, so calm them first or wait, and heavy armour on either of you means you need a rope instead.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1116
+      }
+    }
+  }
+}

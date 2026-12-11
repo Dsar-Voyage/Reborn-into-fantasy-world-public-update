@@ -1,0 +1,24 @@
+{
+  "Dungeon Provenance Story": {
+    "id": "Dungeon Provenance Story",
+    "components": {
+      "Ability": {
+        "name": "Dungeon Provenance Story",
+        "description": "Convince the Guild that a dungeon core or relic came from somewhere other than where it did, with a story, a scuffed map and a witness who owes you. Grants the bonus to deception against guild clerks and appraisers. Costs a day of preparation and the witness's favour. Lying about dungeons is a guild offence; if caught you lose rank and pay a fine of about 200 Gold, and a cross-check against the dungeon's own records breaks the story.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "deception",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1224
+      }
+    }
+  }
+}

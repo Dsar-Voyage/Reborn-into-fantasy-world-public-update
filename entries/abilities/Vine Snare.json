@@ -1,0 +1,24 @@
+{
+  "Vine Snare": {
+    "id": "Vine Snare",
+    "components": {
+      "Ability": {
+        "name": "Vine Snare",
+        "description": "Call roots and vines from the ground to tangle a target's legs, holding them for a turn and dealing nature damage as thorns bite. Green growth erupts and twists. Costs mana and needs soil or living wood nearby; a stone dungeon floor yields weeds. Fire burns it off, blades cut it, and large monsters tear free.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Nature Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

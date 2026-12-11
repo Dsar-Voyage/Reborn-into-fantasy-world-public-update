@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Shared Mowing Day on the Courtesy": {
+    "id": "__generated_quest_progress__/Shared Mowing Day on the Courtesy",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Shared Mowing Day on the Courtesy",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A shared mowing day on the Courtesy Strip has passed with no blade drawn and no act of war declared, and both families accept how it ended. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Shared Mowing Day on the Courtesy"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 160
+      }
+    }
+  }
+}

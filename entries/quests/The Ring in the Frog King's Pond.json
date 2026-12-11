@@ -1,0 +1,33 @@
+{
+  "The Ring in the Frog King's Pond": {
+    "id": "The Ring in the Frog King's Pond",
+    "components": {
+      "Quest": {
+        "name": "The Ring in the Frog King's Pond",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a junior surveyor of a noble house in Aurelis, waiting at the Swallowed Coin Pond",
+        "mainObjective": "Net the noble house's seal ring out of the Swallowed Coin Pond when the Frog King coughs, and decide whose hand it goes into",
+        "questLocation": "Frogking's Mire Palace",
+        "questStatement": "Asked at the Swallowed Coin Pond: a junior surveyor of a noble house in Aurelis swears the Frog King swallowed her master's seal ring, with a folded paper inside it, during a survey of the reed beds. She will be dismissed if she goes home without it, and she cannot face the frog-men alone.",
+        "questDesignBrief": "A comedy of patience and nets with a hard choice at the end. The King coughs every few days; the party must cross the drifting stones of the Mud Moat and wait at the pond with other hopefuls, including a Visitor who has camped a season for his own ring, and argue about who saw what first. They can hurry it with coins fed to the King, a purgative from the Alchemists' Circle, or an audience on the Throne Pad. Anything that makes him cough too hard brings up the Dungeon Core inside him and ends the dungeon, to the Guild's fury. The folded paper is a signed drainage contract for the reed beds.\nComplication: the Visitor at the pond is sure the ring is his, and the frog-men steal every plank laid across the moat each night and stack them by the gate.\nPays: the surveyor pays 50 Gold for the ring, and Reedwater's lizardfolk would pay 40 Gold and a season of fish for the contract.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The noble seal ring and its drainage contract have been netted from the Swallowed Coin Pond and handed to the surveyor, the Reedwater council or another owner the party chose, without ending the dungeon. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "moat",
+        "status": "hidden",
+        "objectives": {
+          "moat": true,
+          "3LEhiLdl": true,
+          "W4XSkA_2": true,
+          "wywRdhOb": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 213
+      }
+    }
+  }
+}

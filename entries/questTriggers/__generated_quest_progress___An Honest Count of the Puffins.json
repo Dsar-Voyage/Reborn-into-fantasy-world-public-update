@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/An Honest Count of the Puffins": {
+    "id": "__generated_quest_progress__/An Honest Count of the Puffins",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/An Honest Count of the Puffins",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The hermit of Sealkeeper's Stack has either left with the envoy or given him a written answer for the Knight Order, the puffin count has been kept honest, and the envoy has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "An Honest Count of the Puffins"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 109
+      }
+    }
+  }
+}

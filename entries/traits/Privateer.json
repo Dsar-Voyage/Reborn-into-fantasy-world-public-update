@@ -1,0 +1,62 @@
+{
+  "Privateer": {
+    "id": "Privateer",
+    "components": {
+      "Trait": {
+        "name": "Privateer",
+        "description": "🏴 A licensed pirate who raids smugglers and enemy shipping under a Crown letter and insists the word pirate is slander. You gain +10 sailing, +5 swordsmanship, +5 navigation, +2 agility and +20 stamina, learn Rowboat Rhythm and Knot Mastery, and start with an Iron Sword and a Letter of Marque. You sail, swing on rigging and fight on wet decks; on dry land you walk as if the floor is moving. The letter says which ships you may take, and you read it creatively.",
+        "traitNarrativeEffects": "A privateer lives between pirate and navy. The Letter of Marque, signed by an admiral nobody can find, licenses seizing smugglers and enemy ships in Verdanian waters; it is revocable, argued over and the only thing between the privateer and a rope. The Merchant's Guild hires privateers as guards and complains about the fees, smugglers hate them and the Black Market Syndicate buys their prizes at a discount; navy officers call them pirates and borrow their charts. At sea they are formidable (knots in a storm, swordplay on a slick deck); on land they sway, overpay for rum and get lost in forests. The letter is a real document with real limits, and creative readings of it have consequences in the next port. Deep-sea monsters, a revoked letter and a crew wanting its share are the honest counters. The trait grows from a single boat to a ship, a crew and a reputation in every harbour. Portrait: an iron sword at the hip, a sea-stained long coat over a loose shirt and sash, a sealed letter in a waxed tube, a rolling, sea-legged stance.",
+        "skills": [
+          {
+            "skill": "sailing",
+            "modifier": 10
+          },
+          {
+            "skill": "swordsmanship",
+            "modifier": 5
+          },
+          {
+            "skill": "navigation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Rowboat Rhythm",
+          "Knot Mastery"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Letter of Marque",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 453
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_save_and_load_save": {
+    "id": "cheat_save_and_load_save",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_save_and_load_save",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Save and Load"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]ave [Pp]oint|[Ss]ave (my |the )?([Gg]ame|[Pp]rogress)|[Ss]et a save|[Qq]uick ?save"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Save and Load\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||/\\b(load|reload|return to)\\b/i.test(AT)){skip=true}else if(storage.oneLife===true){effects.push({type:'story',instruction:'SAVE AND LOAD: this is a one-life run. Show [Save data locked: one-life run]; nothing is saved. One line.'});}else{const c=W[0],o=S.save=S.save||{},l=check({type:'party-location'})||'',a=check({type:'party-area'})||'';o[c]={t:T,l:l,a:a,h:R('health',c)[0],s:R('stamina',c)[0],n:(o[c]&&o[c].n)||0};effects.push({type:'story',instruction:'SAVE AND LOAD: '+c+' fixes this moment as a save point (one at a time; any older save is gone). Nothing visible happens to anyone else. It will hold for about the next hour. One line.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 486
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Cobbler": {
+    "id": "Cobbler",
+    "components": {
+      "Trait": {
+        "name": "Cobbler",
+        "description": "👞 You make and mend shoes and boots, and every adventurer's feet eventually come to you. You gain +10 leatherworking and +5 trade, learn Hide Scraping Basics, and start with a Cobbler's Last and Awl in a canvas roll. You can read a person's travels from their soles, and you know which boots belong to a thief. The cost is the bench: long hours bent over leather, a sore back and customers who expect miracles from a boot they dragged through a dungeon.",
+        "traitNarrativeEffects": "Townsfolk read the subject as dependable and a little nosy, which is right. New travelling boots cost 8 Gold, a resoling 1, and the queue after a dungeon week is long. Feet tell everything: outer-heel wear means a swordsman, grey grit the mines, red mud someone was where they said they were not. The Guard sometimes brings a single boot from a crime scene. Scenes play at the bench with a client who lies about where they walked or a riding boot with a secret compartment. The Merchant's Guild knows them as a steady small trader; the Thieves' Guild knows they can identify its members by their shoes, uncomfortable for both. In a fight they have an awl, a hammer and a strong grip; long sieges, open battles and customers who never pay are the honest counters. Growth: a cobbler who shod the Hero becomes a tourist attraction. Portrait: a scarred leather apron over a plain shirt, a cobbler's hammer and awl at the belt, waxed thread looped at the wrist and fingertips stained brown.",
+        "skills": [
+          {
+            "skill": "leatherworking",
+            "modifier": 10
+          },
+          {
+            "skill": "trade",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Hide Scraping Basics"
+        ],
+        "startingItems": [
+          {
+            "item": "Cobbler's Last and Awl",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 488
+      }
+    }
+  }
+}

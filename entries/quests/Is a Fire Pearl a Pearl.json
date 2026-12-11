@@ -1,0 +1,33 @@
+{
+  "Is a Fire Pearl a Pearl": {
+    "id": "Is a Fire Pearl a Pearl",
+    "components": {
+      "Quest": {
+        "name": "Is a Fire Pearl a Pearl",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Guild dive captain at the Black Smoker Spires' buoy",
+        "mainObjective": "Win the case that the captain's fire pearls owe no tenth to the Court of the Pearl Throne",
+        "questLocation": "Black Smoker Spires",
+        "questStatement": "A-rank argument, of a kind: a Guild dive captain has surfaced with six large fire pearls promised to a Port Noctara lender, and the merfolk clerk on the raft at the buoy, slate in hand and parasol borrowed, has asked for the Court of the Pearl Throne's tenth. A tenth would ruin the captain, and the question has been before the courts of Coralline for forty years.",
+        "questDesignBrief": "A courtroom on a raft. The clerk is entirely fair and takes notes on every argument for the file. Lines of argument: a pearl formed in fire is not a pearl; the Spires are a dungeon and dungeon finds belong to finders under Guild rules; the Court's claim covers the eastern seas and the Spires lie under the Boiling Shallows; and forty years of precedent in the clerk's own slates. Evidence can be dived for: small pearls among the Tube Worm Gardens' roots show how they form, and an old merfolk legal slate lies in the Fire Pearl Hoard. Bribes are noted for the file. Pushing the clerk into the sea is an act of war with the Court of the Pearl Throne.\nComplication: the lender holds the captain's boat as collateral, and the clerk's ruling, whichever way it falls, becomes precedent for every party after.\nPays: the captain pays 1,000 Gold if the pearls clear untaxed and 300 if a smaller share is agreed; the clerk pays nothing but notes the party's names for Coralline.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Court of the Pearl Throne's clerk at the buoy has ruled on the dive captain's fire pearls after hearing the party's case, and the captain has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "f0up7NCR",
+        "status": "hidden",
+        "objectives": {
+          "evidence": true,
+          "argue": true,
+          "f0up7NCR": true,
+          "_rZaKkOi": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 356
+      }
+    }
+  }
+}

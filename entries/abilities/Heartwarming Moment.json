@@ -1,0 +1,24 @@
+{
+  "Heartwarming Moment": {
+    "id": "Heartwarming Moment",
+    "components": {
+      "Ability": {
+        "name": "Heartwarming Moment",
+        "description": "Do something genuinely kind in the middle of a fight: shield their wounded comrade, return their dropped charm, say their name gently. The enemy pauses, softens and remembers they have a heart. Grants the bonus to charm and persuasion with that foe, who holds their attack for a turn. Once a fight; costs your turn and your safety. They may still fight afterwards, it fails on anyone who cannot feel kindness, and a kind act staged as a trick ruins it forever.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "charm",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1287
+      }
+    }
+  }
+}

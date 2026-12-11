@@ -1,0 +1,33 @@
+{
+  "The Wraith in the Canteen Queue": {
+    "id": "The Wraith in the Canteen Queue",
+    "components": {
+      "Quest": {
+        "name": "The Wraith in the Canteen Queue",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Nanra Tenspoon, cook of Waystation Seven",
+        "mainObjective": "Keep the ash wraith that queues at Waystation Seven's canteen safe from the patrol's orders, and learn who it was",
+        "questLocation": "Waystation Seven",
+        "questStatement": "D-rank request, served with stew: in every ash storm a stray ash wraith drifts to the canteen's kitchen door, and it now stands politely in the queue, in the empty place at the end kept for no reason anyone will give. A storm is coming, and a courier has brought word that the next Army patrol along the road has orders to clear any wraith it finds inside a compound.",
+        "questDesignBrief": "A small, kind ghost story. Nanra Tenspoon has fed it for years and will not say why; Vharros Slate has a regulation for everything except this. Who the wraith was can be learned from the old prayers carved under the bunkhouse whitewash, from the Obsidian Fields' wraiths, who have begun walking west toward the waystation on still nights, or by sitting with it through a storm and offering it a spoon. Laying it to rest kindly, getting it entered on the waystation's rolls with a form from the Forms Office, or hiding it from the patrol are all answers; destroying it is easy, and Nanra Tenspoon will never cook for that party again.\nComplication: the wraith is the first of many: the fields' wraiths are walking this way, and the patrol's orders cover all of them.\nPays: Nanra Tenspoon pays 80 Gold and free meals for a season, to be eaten with a correct spoon grip.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The canteen's ash wraith has been laid to rest, entered on the waystation's rolls or kept safe from the patrol, and the party has learned who it was. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "dTj7PM-d",
+        "status": "hidden",
+        "objectives": {
+          "patrol": true,
+          "rest": true,
+          "dTj7PM-d": true,
+          "el8Lai57": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 285
+      }
+    }
+  }
+}

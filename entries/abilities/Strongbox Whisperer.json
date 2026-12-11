@@ -1,0 +1,24 @@
+{
+  "Strongbox Whisperer": {
+    "id": "Strongbox Whisperer",
+    "components": {
+      "Ability": {
+        "name": "Strongbox Whisperer",
+        "description": "Open a merchant's enchanted strongbox by feel and by sound, listening to the tumblers and the faint hum of its ward until both give way: the box opens and its ward does not sound. Takes a quiet hour in which you cannot be disturbed. The Merchant's Guild sells these boxes for 300 Gold and swears they cannot be opened. Mistakes trigger the alarm, a bell that rings for an hour, and a box with a mana lock still needs a mage.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "thievery",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 422
+      }
+    }
+  }
+}

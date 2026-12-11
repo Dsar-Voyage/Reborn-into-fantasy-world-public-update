@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_heros_party": {
+    "id": "gparty_tryout_offer_heros_party",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_heros_party",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Jj]oin\\w*.{0,40}[Hh]ero.?s [Pp]arty|[Hh]ero.?s [Pp]arty.{0,30}([Jj]oin|[Mm]ember|[Tt]ry ?out)"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: The Hero's Party",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "The Hero's Party"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: The Hero's Party"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining the Hero's Party (address of record: Aurelis). Brindle Quayside answers before anyone can stop her: the Party adds names that prove themselves beside it in a crisis, and every member has to sign Form P-2. Wynnael Saffrine apologises for the paperwork in advance. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 571
+      }
+    }
+  }
+}

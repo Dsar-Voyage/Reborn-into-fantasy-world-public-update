@@ -1,0 +1,30 @@
+{
+  "cheat_inn_to_inn_record": {
+    "id": "cheat_inn_to_inn_record",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_inn_to_inn_record",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Inn-to-Inn Fast Travel"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Ss]leep\\b|asleep|[Gg]o to bed|[Tt]urn in for|[Bb]ed down|until (morning|dawn)|for the night"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Inn-to-Inn Fast Travel\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length){skip=true}else{const l=check({type:'party-location'})||'',a=check({type:'party-area'})||'';storage.cheatInnNight=T;if(!l||!(/\\b(inn|tavern|taproom|hostel|ryokan|guesthouse)\\b/i.test(a+' '+l)||/\\binn\\b/i.test(AT))){skip=true}else{let nw=0;for(const c of W){const o=S.inns=S.inns||{},v=o[c]=o[c]||[];if(!v.some(x=>x.l===l&&x.a===a)){v.push({l:l,a:a});nw=1;while(v.length>60)v.shift();}}if(!nw){skip=true}else{effects.push({type:'story',instruction:'INN-TO-INN FAST TRAVEL: once '+W[0]+' has slept a full night here, this inn ('+(a||l)+' in '+l+') becomes a waypoint: their room key hums faintly. Mention it in one line at waking.'});}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 449
+      }
+    }
+  }
+}

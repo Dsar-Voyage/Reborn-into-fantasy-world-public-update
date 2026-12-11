@@ -1,0 +1,49 @@
+{
+  "q08_troll_gorge_ferry": {
+    "id": "q08_troll_gorge_ferry",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_troll_gorge_ferry",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Troll Gorge Springs"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rope Ferry"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Trolls at the Ferry Landing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Troll Gorge rope ferry, waiting with the stuck caravans or talking to the ferryman, or asking why the ferry is not running?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Trolls at the Ferry Landing"
+          },
+          {
+            "type": "story",
+            "instruction": "TROLL GORGE OFFER (once): under the ferry shelter the Army's cull notice, 500 Gold for the troll pair, flaps beside a crossed-out troll drawing, and two caravan masters offer 300 between them to anyone who gets them across with nobody killed. The thin lizardfolk ferryman counts the party twice and mutters that the trolls are not after the ferry. Across the river, two grey-green shapes sit very still. The player may take either job, or neither."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 330
+      }
+    }
+  }
+}

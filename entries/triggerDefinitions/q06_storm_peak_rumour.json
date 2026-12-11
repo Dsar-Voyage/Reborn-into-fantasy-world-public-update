@@ -1,0 +1,54 @@
+{
+  "q06_storm_peak_rumour": {
+    "id": "q06_storm_peak_rumour",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_storm_peak_rumour",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haze Market"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Gravedigger's Office"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 70
+          },
+          {
+            "type": "quest-status",
+            "questId": "Bring Back Whoever Is Still Floating",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the gravedigger's office or its slate of the lost, reading names or asking about overdue parties?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Bring Back Whoever Is Still Floating"
+          },
+          {
+            "type": "story",
+            "instruction": "RUMOUR (once): the gravedigger chalks two new party names on the slate of the lost, neither from the Abyss, and tells the party quietly that both went into the tallest peak of the Thunderhead Range, the one the Guild lists only as 'do not'. Their sponsors on the rim will pay 8,000 Gold for anyone brought out alive. The last word from inside came by thunder-glass: 'it is standing up'. Speak of the place only as the tallest peak. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
+      }
+    }
+  }
+}

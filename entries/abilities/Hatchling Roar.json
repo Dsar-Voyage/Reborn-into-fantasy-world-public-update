@@ -1,0 +1,24 @@
+{
+  "Hatchling Roar": {
+    "id": "Hatchling Roar",
+    "components": {
+      "Ability": {
+        "name": "Hatchling Roar",
+        "description": "Roar with a voice far too big for your small body, dealing sonic damage and frightening weaker monsters and animals into fleeing. Your chest glows and the sound rattles shutters. Costs stamina and leaves you hoarse and squeaky for a turn. Anything of higher level than you, or deafened, or used to dragons, is merely annoyed; adults of your kind find it adorable.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dragon Hatchling",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  }
+}

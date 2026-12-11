@@ -1,0 +1,24 @@
+{
+  "Slime Burn Dressing": {
+    "id": "Slime Burn Dressing",
+    "components": {
+      "Ability": {
+        "name": "Slime Burn Dressing",
+        "description": "Rinse, clean and dress acid burns, cuts and scrapes with boiled water and clean cloth so they heal in a few days without infection, no potion needed. Saves a Low Healing Potion, which is ten Gold, every time someone touches a slime they were told not to touch. Takes five minutes per patient. Needs clean cloth, which adventurers never carry, so you will be tearing up somebody's spare shirt. It does nothing for poison, broken bones or any wound bleeding hard, and an infected wound older than a day needs more than a dressing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 848
+      }
+    }
+  }
+}

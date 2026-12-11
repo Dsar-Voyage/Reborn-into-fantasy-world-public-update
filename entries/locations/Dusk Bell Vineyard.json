@@ -1,0 +1,55 @@
+{
+  "Dusk Bell Vineyard": {
+    "id": "Dusk Bell Vineyard",
+    "components": {
+      "Location": {
+        "name": "Dusk Bell Vineyard",
+        "basicInfo": "Dusk Bell Vineyard is a white farmhouse and vineyard inn on the legion road where it climbs north out of the coast country toward the Imperial Heartland, in the north of the Confederacy's southern cities. Portamarra is half a day's walk south and Old Vessaro a day and a half west-south-west by cart, about two days on foot; Valcastra is two days north by cart on the same road; and The Tower of One More Floor stands on the plain a day and a half's walk west-north-west. Coaches on the southern legion road stop at its gate to water the horses, and drivers always ask passengers to wait for the bells. Villa Marcelline, a general's vineyard two days north-east, is the nearest rival, and the two estates send each other a bottle every harvest with a note explaining what is wrong with it.\n\nThe owner is a retired ambassador of the Pepper Coast League who served thirty years in the Fine Court and was fined by forty cities, inland and coastal, an all-time record. On her retirement League custom required each city that had fined her to send a bell as a parting courtesy, and every one did, mostly to be rid of an old bell. She hung all forty on her courtyard's long wall, each labelled with the city and its largest fine on her, and rings them every dusk in the order she was fined, a quarter of an hour of ringing heard a kilometre down the road.\n\nThe inn is a long whitewashed farmhouse with a red tiled roof, blue shutters and a vine trellis over the courtyard, set among rows of low vines on a south-facing slope with olive hills behind. A bed and a jug of the house wine cost 3 Gold together, dinner of bread, olives, goat cheese and whatever is on the spit 1 more, and a bottle of the good red to take away 4. The wine is honest, dry and strong, and the owner will not sell it to anyone who has not rung a bell. Pickers are hired at harvest for 1 Gold a day and all they can eat, and the Guild posts the occasional job on the gate: giant snails in the vines (E), a wandering ogre in a bad year (C).\n\nYou meet coach passengers stretching their legs, vintners and pickers, League couriers who stop to report gossip to the owner, retired diplomats who come to argue with her, and travellers who stay a night and are still there in a week. The running gag is the bells: every guest is asked to choose a bell on arrival and ring it at dusk with the others, and the owner tells each guest the story of the fine on their bell, which is always longer than the guest expected and always ends with the city being wrong. Guests grow loyal to their bells and ask for the same one each year, and two old diplomats once fined by the same city have not spoken since one of them rang it first.",
+        "hiddenInfo": "Happening now: a delegation has arrived from Old Vessaro, two archons' clerks in faded tabards and a polite collector from the Thieves' Guild, with a bill. They say the bell labelled 'Old Vessaro' is not the parting courtesy Vessaro meant but the city's original dusk bell, shipped by clerical error twenty years ago, and the archons have just finished counting the vote to ask for it back, with interest at League rates, which they make 4,000 Gold; unpaid, they take the bell tonight. The owner has refused to discuss it before dusk, because it is her bell to ring tonight.\n\nStructural: the bell is older than anything in Vessaro, and its bronze carries, under the green, a founders' mark and a name, Portamarra, the same name cut on the buried gate under Vessaro's museum. The archons do not want the bell back for its value; they want it back before anyone cleans it. The papers in the locked chest in the Press Cellar settle the matter: a shipping note signed by an archon, sealed with Vessaro's seal and countersigned by a League witness, which makes the bell a lawful gift and the bill worthless. The owner wears the only key round her neck, knows perfectly well what is written on the bell, and has waited twenty years for someone to ask; meanwhile the collector's hired ogre is camped in the vines below the road, eating grapes and waiting for a signal.\n\nIn play: find the shipping note before the collector does, and decide who to show it to; clean the bell in front of witnesses and start an argument that will run for a century; or guard the bell wall through a night when two clerks, one thief and a hired ogre all want to borrow it.",
+        "x": 7,
+        "y": 35,
+        "radius": 2,
+        "region": "Confederacy Southern Cities",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Pepper Coast League"
+        ],
+        "npcLevelRange": {
+          "min": 5,
+          "max": 15
+        },
+        "visualTags": [
+          "white farmhouse among vines",
+          "long wall hung with forty bells",
+          "vine trellis courtyard at sunset",
+          "wine press and barrels in a cellar"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff5ea3ef-cadc-492f-a86b-88d6b836d8ed.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Bell Wall": true,
+          "Vine Courtyard": true,
+          "Press Cellar": true
+        }
+      },
+      "Order": {
+        "order": 75
+      }
+    }
+  }
+}

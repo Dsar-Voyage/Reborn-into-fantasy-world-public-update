@@ -1,0 +1,33 @@
+{
+  "Speak to the Hermit on the Hill": {
+    "id": "Speak to the Hermit on the Hill",
+    "components": {
+      "Quest": {
+        "name": "Speak to the Hermit on the Hill",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a clan elder at the Offering Cairn who cannot be the one to speak first",
+        "mainObjective": "Be the first to speak to the Visitor on the hill in twelve years, and get him and his hut off the summit before the phoenix rises",
+        "questLocation": "The Hill Nobody Builds On",
+        "questStatement": "Asked at the Offering Cairn, very quietly: the hut on the hill nobody builds on has started to glow at night, the potatoes come up charred and the goat will not go in. The clans have politely ignored the Visitor who lives there for twelve years, and now someone has to tell him to leave, and no elder can be the one.",
+        "questDesignBrief": "A social quest with a sleeping phoenix under the floor. The party must speak to a man who believes he is a hermit and finds being ignored the kindest thing anyone ever did for him, tell him what is under his hearth without breaking his heart, and move the hut, the potato patch and the goat before the rising. Honesty, a gentle lie, a new spot on another hill, a Moot procedure invented on the spot, or simply helping him dig all work. The phoenix has come to like him and will look for him when it wakes; a party that wakes it early by force faces a C-rank chick bright as a forge in a burning hut.\nComplication: a Black Market Syndicate buyer at Thousand Tents has guessed what the baked potatoes mean and sends diggers on the night the summit starts to glow.\nPays: the elder pays 30 Gold from a felt purse, and the hermit, once moved, gives a sack of baked potatoes worth 2 at Thousand Tents.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The hermit has been spoken to and has moved off the summit with his goat before the phoenix rose, nobody was burned, and the elder has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "speak",
+        "status": "hidden",
+        "objectives": {
+          "speak": true,
+          "floor": true,
+          "HMBaWVNO": true,
+          "2Sgrkwsr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 222
+      }
+    }
+  }
+}

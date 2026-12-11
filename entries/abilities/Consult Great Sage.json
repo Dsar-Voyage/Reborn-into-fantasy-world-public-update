@@ -1,0 +1,24 @@
+{
+  "Consult Great Sage": {
+    "id": "Consult Great Sage",
+    "components": {
+      "Ability": {
+        "name": "Consult Great Sage",
+        "description": "Ask the voice in your head: it answers in a calm, clipped tone with analysis, odds, a spell's weakness or a translation. Only you hear it; others see you tilt your head. Grants the bonus to any lore, appraisal or arcane check. Costs a little mana per question. The Sage only knows what you have perceived, cannot predict free choices, and has no sense of humour whatsoever.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Great Sage",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 120
+      }
+    }
+  }
+}

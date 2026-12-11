@@ -1,0 +1,30 @@
+{
+  "mo_lost_property": {
+    "id": "mo_lost_property",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_lost_property",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 150
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Gg]uild|[Cc]ounter|[Cc]lerk|[Rr]eception|[Rr]equest board|[Rr]eport in|[Tt]urn in|[Hh]and in"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const sc=(M.sc&&M.sc.t>=T-1)?M.sc:{};if(!sc.f&&storage.diveGuardian!==true&&!(typeof M.lp==='number'&&T<M.lp+200)){M.lp=T;effects.push({type:'story',instruction:'LOST PROPERTY: before the party\\'s business here is done, a clerk from the Lost Property desk (the Hall\\'s own clerk if one is authored here, otherwise a generated one with a name and a stamp) calls them over with a paper tag. They hold something the party lost, dropped, left behind or had taken earlier in the story, and they say exactly where and when it was handed in, with a small handling form to sign. If the story has shown such a loss and the thing is no longer in the party\\'s inventory, it returns exactly as it was, plus some wear and one odd detail (a ribbon, a snail, a polite note from the finder). If the story has shown none, it is plainly not theirs, and the clerk insists anyway: the player decides what to do, and nothing is added unless they take it. No fee unless the clerk names one of a single Gold and the player chooses to pay.'});log('[MO] lost property');skip=false}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 642
+      }
+    }
+  }
+}

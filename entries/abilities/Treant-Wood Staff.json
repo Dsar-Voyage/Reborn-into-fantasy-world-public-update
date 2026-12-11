@@ -1,0 +1,24 @@
+{
+  "Treant-Wood Staff": {
+    "id": "Treant-Wood Staff",
+    "components": {
+      "Ability": {
+        "name": "Treant-Wood Staff",
+        "description": "Carve a staff from treant heartwood: listen to the wood for a month, carve along its own lines and finish it with oil from the tree's own seeds. The staff boosts its wielder's nature and earth spells, which deal more nature and earth damage, and it puts out small green shoots in spring. Takes a month, and the treant must consent; Mossback Grove and the Heartwood treants judge the woodworker before giving anything. A stolen-wood staff rots in a season. Elven woodwrights who see it bow to you, then ask which tree.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "woodworking",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1001
+      }
+    }
+  }
+}

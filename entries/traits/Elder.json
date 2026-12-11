@@ -1,0 +1,49 @@
+{
+  "Elder": {
+    "id": "Elder",
+    "components": {
+      "Trait": {
+        "name": "Elder",
+        "description": "🧓 You are past fifty, or the equivalent for your race: grey, slower, and the person everyone in the village brings their problems to. You gain +2 intelligence, +5 history_lore and +5 arcane_lore, and lose 1 strength and 1 agility. The world offers you respect, seats and advice-seekers, and assumes you will not be the one swinging the sword.",
+        "traitNarrativeEffects": "Elders are heard in councils and temples and written off in the field, which an elder adventurer turns into an ambush. They know the old names, wars and spells; younger NPCs defer, humour or dismiss them by turns. Stamina is the honest cost; a cold night lands harder. Portrait: aged features with lined skin, grey or white hair, a settled posture, hands showing age. Female: cheek hollowed beneath the bone, jaw softened with a loosening line, brow lined, neck slender with visible cords. Male: cheek sunken, jaw heavy but slackened, brow deeply lined, neck corded and thinned. Otherwise: the species' own late stage.",
+        "skills": [
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          },
+          {
+            "skill": "arcane_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          },
+          {
+            "attribute": "strength",
+            "modifier": -1
+          },
+          {
+            "attribute": "agility",
+            "modifier": -1
+          }
+        ],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

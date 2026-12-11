@@ -1,0 +1,24 @@
+{
+  "Patient Explanation": {
+    "id": "Patient Explanation",
+    "components": {
+      "Ability": {
+        "name": "Patient Explanation",
+        "description": "Sit down with a beginner and explain any skill you know, a sword grip, a fire rune, a fair haggle, until they understand it in an hour. Grants the bonus to teaching, and the student can attempt the basics without failing on ignorance alone. Costs an hour and your patience. Stupid questions are allowed, and they will be asked. You can only teach what you yourself know, and understanding is not skill: they still have to practise.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "teaching",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1304
+      }
+    }
+  }
+}

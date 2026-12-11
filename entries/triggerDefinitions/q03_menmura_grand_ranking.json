@@ -1,0 +1,49 @@
+{
+  "q03_menmura_grand_ranking": {
+    "id": "q03_menmura_grand_ranking",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_menmura_grand_ranking",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Menmura"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grand Ranking Board"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Judge of the Grand Ranking",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering at Menmura's Grand Ranking Board or in the town square, reading the board, talking with critics or shop masters, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Judge of the Grand Ranking"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): a council member in a white headband, flanked by a Guild guard who looks as though he expects to be bitten, approaches the party at the Grand Ranking Board with a sealed scorecard. The fifth judge's seat for the autumn tasting must go to someone who has never eaten in Menmura, and the party qualifies, or nearly. The fee is 15 Gold, the Guild pays 3 a day for the guard detail, and forty-one bowls must be tasted in one afternoon. Across the square the shop masters have already noticed. The player may refuse, and the shop masters will look relieved and disappointed at once."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 108
+      }
+    }
+  }
+}

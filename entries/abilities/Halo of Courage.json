@@ -1,0 +1,24 @@
+{
+  "Halo of Courage": {
+    "id": "Halo of Courage",
+    "components": {
+      "Ability": {
+        "name": "Halo of Courage",
+        "description": "Lift a hand over an ally and a faint halo forms over their head: for a scene it steadies them against fear, dread and despair, the panic a wyvern's roar or a lich's gaze brings. Mind damage from fear is lessened. Costs mana to lay and a small trickle to keep. It makes them look insufferably saintly, which the rest of the party will mention. It does nothing against charm or confusion, and a demon or a dark mage can see it from a street away and target the halo first.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "light_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 562
+      }
+    }
+  }
+}

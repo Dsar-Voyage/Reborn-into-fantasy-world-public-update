@@ -1,0 +1,49 @@
+{
+  "q05_barrow_sheep": {
+    "id": "q05_barrow_sheep",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_barrow_sheep",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The King Barrow"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Barrow Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Four Hundred Sheep in Arrears",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party waiting at the Barrow Mouth for the wind, or asking about the bony footprints, the dead or the counted sheep?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Four Hundred Sheep in Arrears"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Guild clerk licks a finger, declares the night too still for diving, and mentions the other problem: skeletons walking out to touch every sheep on the nose, a ewe taken from Shepherd's Rest and a bronze bead left in its place. He holds the bead up. The Guild pays 100 Gold for a settlement he can write down, D rank. The player may refuse; the clerk shrugs and goes back to the wind-flag."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 194
+      }
+    }
+  }
+}

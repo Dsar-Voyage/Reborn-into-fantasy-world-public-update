@@ -1,0 +1,24 @@
+{
+  "Regenerate": {
+    "id": "Regenerate",
+    "components": {
+      "Ability": {
+        "name": "Regenerate",
+        "description": "Heal steadily for a few turns: cuts close, bruises fade, even a lost finger regrows by the end of the scene. Green light runs along the wounds. Costs stamina rather than mana and leaves you hungry. It will not restore a severed limb within a fight, cannot cure poison or curses, and fire and acid damage heal at half speed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Regeneration",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

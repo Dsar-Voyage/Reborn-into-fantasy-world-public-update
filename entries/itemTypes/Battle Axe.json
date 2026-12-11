@@ -1,0 +1,30 @@
+{
+  "Battle Axe": {
+    "id": "Battle Axe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Battle Axe",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A heavy single-bitted axe with a bearded blade and a thick hickory haft, dwarven in pattern if not always in make. It splits shields, doors and orc skulls with the same enthusiasm and hooks a shield rim aside, and it is slow to recover from a miss. About 70 Gold; a clan-marked Ironhold axe costs 300. [ Kingdom smiths | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 5
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
+  }
+}

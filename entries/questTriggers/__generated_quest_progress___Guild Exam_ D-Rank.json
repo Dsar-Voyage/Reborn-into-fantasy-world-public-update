@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Guild Exam: D-Rank": {
+    "id": "__generated_quest_progress__/Guild Exam: D-Rank",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guild Exam: D-Rank",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The character has come back up from the First Dungeon with every examinee who went down, Osgood Chalk has marked a pass on his slate, and the character's Guild Card is stamped D rank. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guild Exam: D-Rank"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
+      }
+    }
+  }
+}

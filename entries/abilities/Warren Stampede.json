@@ -1,0 +1,24 @@
+{
+  "Warren Stampede": {
+    "id": "Warren Stampede",
+    "components": {
+      "Ability": {
+        "name": "Warren Stampede",
+        "description": "Thump the ground three times and a stampede of wild horned rabbits pours out of the nearest warren to charge your foes: piercing damage to shins with the bonus, and foes knocked off balance for a turn. Costs stamina. Only where warrens are, in fields, meadows and forest edges, and the rabbits scatter once the charge is spent.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "lec-kilE",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1414
+      }
+    }
+  }
+}

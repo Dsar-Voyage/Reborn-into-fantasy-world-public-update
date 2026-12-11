@@ -1,0 +1,45 @@
+{
+  "bond_offer_kessrin_2": {
+    "id": "bond_offer_kessrin_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_kessrin_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Kessrin Hemm",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Kessrin: A Letter from Home",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Kessrin: Kitted by the Evening Bell"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Kessrin: A Letter from Home"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Kessrin Hemm trusts the party enough to ask them to open and read aloud a letter from her family. Next time Kessrin shares a scene with them, Kessrin raises it in her own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 528
+      }
+    }
+  }
+}

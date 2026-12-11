@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ride Out When the Iron Bell Rings": {
+    "id": "__generated_quest_progress__/Ride Out When the Iron Bell Rings",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ride Out When the Iron Bell Rings",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has ridden their lizard with Pumicefall Camp when it moved, or the bond has been released by Kin custom, and the guest-tent debt is settled. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ride Out When the Iron Bell Rings"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 414
+      }
+    }
+  }
+}

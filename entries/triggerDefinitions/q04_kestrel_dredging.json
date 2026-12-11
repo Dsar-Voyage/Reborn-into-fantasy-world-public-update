@@ -1,0 +1,49 @@
+{
+  "q04_kestrel_dredging": {
+    "id": "q04_kestrel_dredging",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_kestrel_dredging",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Kestrel Lake"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lakeside Promenade"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Something Is Dredging Off Heron Islet",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Kestrel Lake promenade, staying in town, talking to locals or asking about work or the lake, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Something Is Dredging Off Heron Islet"
+          },
+          {
+            "type": "story",
+            "instruction": "KESTREL LAKE REQUEST (once): Hubert Moorcroft, the lake warden, spots the party from his office door under the silver stag, raises his rolled copper megaphone and then, remembering they are standing next to him, lowers it. Something works the deep water off Heron Islet at night, the lake is dropping, and the champion swan has bitten two nobles this week. 50 Gold, E rank, before the regatta. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 157
+      }
+    }
+  }
+}

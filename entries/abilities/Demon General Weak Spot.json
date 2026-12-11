@@ -1,0 +1,24 @@
+{
+  "Demon General Weak Spot": {
+    "id": "Demon General Weak Spot",
+    "components": {
+      "Ability": {
+        "name": "Demon General Weak Spot",
+        "description": "Recall a Demon General's weakness from old legend, ballads and tavern songs: one fears mirrors, one cannot cross salt, one goes weak at the name of his first teacher. Use it to plan the assault and the party gains a real advantage against that General. Legends exaggerate, and the General has read them too, so some weaknesses are bait. Costs a day of recalling and sorting truth from bardic decoration. It covers named Generals only, not the faceless lesser demons around them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 820
+      }
+    }
+  }
+}

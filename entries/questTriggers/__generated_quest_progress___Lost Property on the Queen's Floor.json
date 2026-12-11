@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Lost Property on the Queen's Floor": {
+    "id": "__generated_quest_progress__/Lost Property on the Queen's Floor",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Lost Property on the Queen's Floor",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Haverly chapel's brass collection plate and the harvest hand's boots have been brought out of the Stolen Grain Vault and handed in at the Guild post at the Collapsed Furrow, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Lost Property on the Queen's Floor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 122
+      }
+    }
+  }
+}

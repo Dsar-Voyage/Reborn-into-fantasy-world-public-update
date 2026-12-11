@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Blade That Hums at Night": {
+    "id": "__generated_quest_progress__/The Blade That Hums at Night",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Blade That Hums at Night",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned what is causing the enchanted mithril and the humming blade in Hammerdeep Hall, has seen what is behind the sealed shaft's door or learned it beyond doubt, and has told Hild Steelword. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Blade That Hums at Night"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
+  }
+}

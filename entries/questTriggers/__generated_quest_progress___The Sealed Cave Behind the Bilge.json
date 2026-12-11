@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Sealed Cave Behind the Bilge": {
+    "id": "__generated_quest_progress__/The Sealed Cave Behind the Bilge",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Sealed Cave Behind the Bilge",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Both captives are out of Smugglers' Grotto, safe and free, before the Syndicate boat sails with them. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Sealed Cave Behind the Bilge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 200
+      }
+    }
+  }
+}

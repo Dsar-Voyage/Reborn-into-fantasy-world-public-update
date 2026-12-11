@@ -1,0 +1,49 @@
+{
+  "Trapwright Kobold": {
+    "id": "Trapwright Kobold",
+    "components": {
+      "Trait": {
+        "name": "Trapwright Kobold",
+        "description": "🪤 Trapwright Kobold (Kobold, trap path): every corridor looks like it is missing a tripwire, and you fix that from whatever is lying about. +2 intelligence, +1 agility, +30 stamina, +10 crafting; learn Pocket Deadfall. At level 30 it becomes Pitfall Grandmaster Kobold.",
+        "traitNarrativeEffects": "Traps are labelled in scrawl nobody can read later. Portrait: a small dog-headed kobold with digging paws, a belt of wire, pegs and string, a sly grin.",
+        "skills": [
+          {
+            "skill": "crafting",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Pressure Plate Pattern",
+          "Pocket Deadfall"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1423
+      }
+    }
+  }
+}

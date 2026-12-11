@@ -1,0 +1,33 @@
+{
+  "The Galley That Rowed Home Empty": {
+    "id": "The Galley That Rowed Home Empty",
+    "components": {
+      "Quest": {
+        "name": "The Galley That Rowed Home Empty",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the station prefect of Drumrock Naval Station",
+        "mainObjective": "Learn what became of the forty-eight sailors of the empty galley before the court of inquiry",
+        "questLocation": "Drumrock Naval Station",
+        "questStatement": "D-rank request, read out at the Inspection Pier after the forty questions: the patrol galley Fourth of the Second Squadron rowed into the slipway a week ago with every oar in time and nobody aboard. The court of inquiry sits at the noon gong tomorrow, and the prefect wants the truth before he signs forty-eight letters to forty-eight families.",
+        "questDesignBrief": "An investigation that turns into a labour negotiation. The clues are the galley's log, oars that twitch in their tholes when the Drummers' Gallery changes beat, and a letter from the Lashed Fleet signed by all forty-eight, unopened because it came on the wrong form. The party can get the letter copied onto the correct form by the grading clerk, sail to the Lashed Fleet and talk to the crew, test the drums on the empty hull, or testify at the court. There is nobody to fight; dragging the sailors back by force makes the Saltwind Captains' Union treat the party as strike-breakers along the whole coast.\nComplication: the drums can move empty ships, which the legion will call a weapon the moment it understands, and the log lists a passenger taken aboard at Old Vessaro, 'one hero, summoned, sealed orders', who did not walk off with the crew and is not aboard.\nPays: the prefect pays 90 Gold from the station chest and gives the party a pass through the forty questions for a year.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The prefect knows what became of the forty-eight sailors, the court of inquiry has sat with the true account before it, and the prefect has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "galley",
+        "status": "hidden",
+        "objectives": {
+          "galley": true,
+          "NCu1hHDX": true,
+          "69G6Cuyc": true,
+          "cZb9_Z9C": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
+  }
+}

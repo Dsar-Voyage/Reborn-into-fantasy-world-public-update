@@ -1,0 +1,28 @@
+{
+  "re_runaway_golem": {
+    "id": "re_runaway_golem",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Mayor's Golem Walks Off",
+        "targetTurns": 3,
+        "beats": "The town's parade golem, a clay giant twelve feet tall built for festivals, has walked off through the market toward the hills, gently and unstoppably, with the mayor's speech for tonight's ceremony rolled up in its fist. It is not violent; it is looking for something (the clay pit it was dug from, its sculptor's grave, or simply somewhere quiet). Stalls fall over in its wake, the town guard is useless, and the mayor wants the speech back before sunset. The player can stop it, follow it to learn what it wants, or help it get there. The scene ends when the golem is stopped, home or free, and the speech is recovered or rewritten.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_runaway_golem_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the golem: the mayor pays 25 Gold for the speech and the damage spared. If the golem found what it was looking for, one night a small clay token, warm to the touch, appears by the player's bed. The town tells the story at every festival after."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
+      }
+    }
+  }
+}

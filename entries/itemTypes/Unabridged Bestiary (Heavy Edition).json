@@ -1,0 +1,30 @@
+{
+  "Unabridged Bestiary (Heavy Edition)": {
+    "id": "Unabridged Bestiary (Heavy Edition)",
+    "components": {
+      "ItemDefinition": {
+        "name": "Unabridged Bestiary (Heavy Edition)",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A massive leather-bound monster encyclopedia with brass corners, weighing as much as a sack of flour. It deals bludgeoning blows that end most arguments, and it is also an excellent reference with a page on nearly everything that has tried to eat an adventurer. Swinging it costs a page now and then. About 40 Gold. [ Adventurer's Guild press | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 323
+      }
+    }
+  }
+}

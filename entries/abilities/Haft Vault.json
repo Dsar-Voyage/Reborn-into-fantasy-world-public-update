@@ -1,0 +1,24 @@
+{
+  "Haft Vault": {
+    "id": "Haft Vault",
+    "components": {
+      "Ability": {
+        "name": "Haft Vault",
+        "description": "Plant the haft and vault right over a foe, landing behind them with the blade already hooked around their front: next turn they cannot step back without walking into the edge. Costs stamina and a run of a few paces. Ceilings forbid it, so low dungeon floors and taverns are no good, soft ground lets the haft sink, and a foe who simply turns round has now been given your back for a moment, which is the opposite of the plan.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 312
+      }
+    }
+  }
+}

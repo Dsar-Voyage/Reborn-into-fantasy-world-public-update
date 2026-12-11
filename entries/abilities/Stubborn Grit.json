@@ -1,0 +1,24 @@
+{
+  "Stubborn Grit": {
+    "id": "Stubborn Grit",
+    "components": {
+      "Ability": {
+        "name": "Stubborn Grit",
+        "description": "You have no cheat, and that is the cheat: once per scene, resist a magical effect, curse, charm or mind attack outright with nothing but refusal, gaining the bonus. You set your jaw and the glow slides off you. Costs stamina. It does nothing against swords, fire or falling, and the Goddess finds it a little insulting.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Blessing Denied",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 132
+      }
+    }
+  }
+}

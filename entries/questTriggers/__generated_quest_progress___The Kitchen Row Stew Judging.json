@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Kitchen Row Stew Judging": {
+    "id": "__generated_quest_progress__/The Kitchen Row Stew Judging",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Kitchen Row Stew Judging",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Kitchen Row stew judging has been held, and the asking family has won the calm berth or ended the feud with the rival kitchen to both families' satisfaction, and the family has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Kitchen Row Stew Judging"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 89
+      }
+    }
+  }
+}

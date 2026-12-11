@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Earmuffs for the Mandrake Choir": {
+    "id": "__generated_quest_progress__/Earmuffs for the Mandrake Choir",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Earmuffs for the Mandrake Choir",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Six whole Mandrake Roots from the Mandrake Choir have been delivered to the herb gatherer, nobody was left stunned in the maze, the Court's rules were kept, and the gatherer has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Earmuffs for the Mandrake Choir"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Labyrinth Rewrite Survival": {
+    "id": "Labyrinth Rewrite Survival",
+    "components": {
+      "Ability": {
+        "name": "Labyrinth Rewrite Survival",
+        "description": "Survive a labyrinth that rewrites itself while you sleep, by marking walls with chalk that the dungeon cannot erase and memorising what changes. Grants the bonus to the party's survival and progress there. Costs constant vigilance and broken sleep. Once a dungeon. Adventurers across the Kingdom have heard of you, and the Guild asks you to train its rookies. The labyrinth considers you a personal rival from now on.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dungeoneering",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1157
+      }
+    }
+  }
+}

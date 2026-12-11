@@ -1,0 +1,24 @@
+{
+  "Assassin Vanish Breaker": {
+    "id": "Assassin Vanish Breaker",
+    "components": {
+      "Ability": {
+        "name": "Assassin Vanish Breaker",
+        "description": "Sense someone hiding nearby through stealth skills, an assassin's Vanish, a cloak of shadows or a Dark Elf's step: you know someone is there, the air pressure and silence are wrong, and the party is warned. You know they are there, not exactly where; the bonus applies to finding them next turn. Costs focus each turn you keep it up. A hidden person who leaves the area escapes your sense, and an invisible creature that has no body at all eludes you completely.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "perception",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 436
+      }
+    }
+  }
+}

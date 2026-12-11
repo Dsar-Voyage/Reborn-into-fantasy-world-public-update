@@ -1,0 +1,24 @@
+{
+  "Common Sense": {
+    "id": "Common Sense",
+    "components": {
+      "Ability": {
+        "name": "Common Sense",
+        "description": "Know what everyone around here knows: prices, roads, who to ask, which mushroom, what the Guild will and will not accept. Grants the bonus to survival, trade, etiquette or history_lore checks about ordinary life. Costs nothing. It knows nothing of nobles' secrets, dungeons below the first floor or anything a Visitor brought from Earth.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Villager",
+            "amount": 1
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
+  }
+}

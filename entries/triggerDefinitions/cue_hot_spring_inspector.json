@@ -1,0 +1,30 @@
+{
+  "cue_hot_spring_inspector": {
+    "id": "cue_hot_spring_inspector",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_hot_spring_inspector",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Hot Spring Inspector"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]pring|[Oo]nsen|[Pp]ool|[Tt]emperature|[Ii]nspect|[Mm]ineral|[Ss]oak|[Ss]team|[Vv]ent)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_hot_spring_inspector',T='Hot Spring Inspector',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Hot Spring Inspector: near springs, pools and steaming ground the character checks the water by habit: the sulphur smell, the colour at the edge, the temperature by wrist. Extra result: they notice whether a pool is safe, overheated, cursed or a sleeping fire salamander, and which inn has been watering its famous spring from a kettle. Innkeepers grow very polite and offer dinner; the character declines, then eats it. Bathers are towelled, inspectors professional.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 379
+      }
+    }
+  }
+}

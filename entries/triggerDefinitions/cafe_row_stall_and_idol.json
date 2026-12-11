@@ -1,0 +1,40 @@
+{
+  "cafe_row_stall_and_idol": {
+    "id": "cafe_row_stall_and_idol",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cafe_row_stall_and_idol",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Visitor Cafe Row"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Open a Stall on Visitor Cafe Row",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Open a Stall on Visitor Cafe Row"
+          },
+          {
+            "type": "story",
+            "instruction": "CAFE ROW NOTICES (once): a notice on Visitor Cafe Row catches the eye in passing: the Merchant's Guild leasing a free stall for the season. One sentence with what it offers, then continue the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
+  }
+}

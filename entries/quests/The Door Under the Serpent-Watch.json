@@ -1,0 +1,33 @@
+{
+  "The Door Under the Serpent-Watch": {
+    "id": "The Door Under the Serpent-Watch",
+    "components": {
+      "Quest": {
+        "name": "The Door Under the Serpent-Watch",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Lars Eriksson, keeper of the Serpent-Watch Tower on Halfway Isle",
+        "mainObjective": "Make the war-era magazine under the Serpent-Watch Tower safe before the volcano's heat sets off its fire-spell shells",
+        "questLocation": "Halfway Isle",
+        "questStatement": "C-rank job, brought by Lars Eriksson with nine years of logs under his arm: an elder serpent has circled closer each night for a week, and the iron door under the tower is now too hot to touch. Behind it, sealed two centuries ago, is a magazine of war-era fire-spell shells left by the Hero who raised the island from the sea.",
+        "questDesignBrief": "A slow bomb under a neutral island. The magazine was the staging fort's, and the volcano's warming is heating its door. The shells can be cooled with ice or water magic, carried out one by one through a passage that is now an oven, disarmed by an enchanter, or dumped at sea, where the elder serpent waits, drawn by the warmth. One shell going off would bring it into the bay and end the island's neutrality, because the Army and the Knight Order would both claim the rest as war material. Opening the door is the first test; deciding who learns what was inside is the second. The keeper's measurements say exactly how much time is left.\nComplication: the envoys' bodyguards both want the shells, and the elder serpent surfaces off the headland the night the work begins.\nPays: the harbourmaster pays 300 Gold from the harbour fund for the magazine made safe and kept off both continents' desks; either side would pay more for the shells.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The magazine under the Serpent-Watch Tower has been emptied, cooled or made safe, no shell has gone off, and the elder serpent has not been drawn into the bay. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "logs",
+        "status": "hidden",
+        "objectives": {
+          "logs": true,
+          "shells": true,
+          "GX7kTX-G": true,
+          "pRqvVF1V": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 310
+      }
+    }
+  }
+}

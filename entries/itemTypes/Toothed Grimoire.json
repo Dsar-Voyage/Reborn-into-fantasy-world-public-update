@@ -1,0 +1,30 @@
+{
+  "Toothed Grimoire": {
+    "id": "Toothed Grimoire",
+    "components": {
+      "ItemDefinition": {
+        "name": "Toothed Grimoire",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A leather-bound spellbook with a row of small sharp teeth along the edge of its cover. Held open, it is a steady spell focus with a dozen beginner spells inked inside; snapped shut on a hand, it bites for piercing damage. It bites thieves, the curious and occasionally its owner when it is hungry, which is whenever it has not been read aloud to for a day. About 70 Gold. [ Royal Academy restricted stacks | Fine | One-handed, bites ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Open a Stall on Visitor Cafe Row": {
+    "id": "__generated_quest_progress__/Open a Stall on Visitor Cafe Row",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Open a Stall on Visitor Cafe Row",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The stall has opened on Visitor Cafe Row, survived its first week, and secured the season lease from the Merchant's Guild. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Open a Stall on Visitor Cafe Row"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  }
+}

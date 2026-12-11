@@ -1,0 +1,24 @@
+{
+  "First Bestiary Page": {
+    "id": "First Bestiary Page",
+    "components": {
+      "Ability": {
+        "name": "First Bestiary Page",
+        "description": "Identify a monster nobody has recorded, from its tracks, smell, droppings and the expression on a frightened farmer, and write its first bestiary entry. The Adventurer's Guild pays twenty Gold and names the monster after you, so somewhere in the world a terrible creature now shares your surname. Takes a day of fieldwork and a notebook. Scholars from the Royal Academy of Magic travel to argue with you. Identifying it does not mean it is friendly, and the first entry is always revised after someone dies.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_lore",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 821
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_daily_login_bonus": {
+    "id": "cheat_daily_login_bonus",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_daily_login_bonus",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Daily Login Bonus"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b[Ss]leep\\b|asleep|[Gg]o to bed|[Tt]urn in for|[Bb]ed down|until (morning|dawn)|for the night"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Daily Login Bonus\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.login=S.login||{},s=o[c]=o[c]||{t:-99,n:0};if(T<s.t+6){skip=true}else{const br=s.n>0&&T>s.t+40;s.n=br?1:s.n+1;s.t=T;const G=['one Low Healing Potion','one Travel Rations','one Gacha Ticket','a rock (an ordinary stone, presented with full fanfare; flavour, not an item)','a rock (a very good rock, honestly; flavour, not an item)'];const g=s.n%7===0?'one Mid Healing Potion (the seventh-morning prize, with an unbearable chime)':G[Math.floor(Math.random()*G.length)];effects.push({type:'story',instruction:'DAILY LOGIN BONUS: when '+c+' wakes, the System greets them with a chime and a gift: '+g+'; add exactly that and nothing else. This is morning '+s.n+' of an unbroken streak.'+(br?' The streak had broken, and the System also sends a sad message that cannot be dismissed.':'')});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 464
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Purge the Rot": {
+    "id": "Purge the Rot",
+    "components": {
+      "Ability": {
+        "name": "Purge the Rot",
+        "description": "Burn out poison, acid scarring and disease with a white holy fire that runs through the patient's veins and touches only the sickness. Parasites, worm-rot and slime spores inside the body take holy damage and die; the patient feels a hot bath from the inside and smells faintly of incense for a day. One patient per casting, a full minute of chanting, and a third of your mana. Curses are not diseases and laugh at it, and a plague in a whole street needs a hundred castings, which is why the Church sells appointments.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 758
+      }
+    }
+  }
+}

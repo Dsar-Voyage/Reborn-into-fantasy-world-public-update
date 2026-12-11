@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Follow the Hermit's Directions Backwards": {
+    "id": "__generated_quest_progress__/Follow the Hermit's Directions Backwards",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Follow the Hermit's Directions Backwards",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The missing Guild punt has been recovered from the islands, the Merchant's Guild knows who unloaded its twelve crates, the hermit has not been blamed, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Follow the Hermit's Directions Backwards"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 215
+      }
+    }
+  }
+}

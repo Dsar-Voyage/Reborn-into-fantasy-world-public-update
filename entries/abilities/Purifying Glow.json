@@ -1,0 +1,24 @@
+{
+  "Purifying Glow": {
+    "id": "Purifying Glow",
+    "components": {
+      "Ability": {
+        "name": "Purifying Glow",
+        "description": "Fill a few paces around you with soft holy light for a few turns: curses weaken, illusions fade, undead and shadows take holy damage each turn and allies gain the bonus against fear. A warm radiance with motes drifting up. Costs mana each turn held. It reveals you as surely as a bonfire, and a Dark Pulse can snuff it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Light Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 146
+      }
+    }
+  }
+}

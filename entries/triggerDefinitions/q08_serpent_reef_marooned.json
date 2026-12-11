@@ -1,0 +1,49 @@
+{
+  "q08_serpent_reef_marooned": {
+    "id": "q08_serpent_reef_marooned",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_serpent_reef_marooned",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Serpent Reef"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Breaker Line"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Marooned on the Wreck-Hulk",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the Serpent Reef near the Breaker Line or The Wreck-Hulk around midday, watching the reef, or asking about a flashing light or stranded salvagers?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Marooned on the Wreck-Hulk"
+          },
+          {
+            "type": "story",
+            "instruction": "SERPENT REEF OFFER (once): at noon, from the Breaker Line, the party sees a bright mirror flashing from the tilted foredeck of The Wreck-Hulk: three short, three long, three short, over and over. A Visitor in the party may recognise it; anyone else can tell it is a person, not sunlight. Rowing over finds Priya Natarajan and her partner marooned, and a story about an egg boat under false colours. Show the signal; the player may ignore it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 346
+      }
+    }
+  }
+}

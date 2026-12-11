@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Missing Pages from the Eighth Mill": {
+    "id": "__generated_quest_progress__/Missing Pages from the Eighth Mill",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Missing Pages from the Eighth Mill",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The seed merchant's copying of the notebooks has been discovered and stopped, the family and the Visitor engineer know the truth, the youngest miller is no longer paid in sweets, and the eldest miller has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Missing Pages from the Eighth Mill"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "A Fair Wage for Forty-Seven": {
+    "id": "A Fair Wage for Forty-Seven",
+    "components": {
+      "Quest": {
+        "name": "A Fair Wage for Forty-Seven",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the rancher of Wobbleworth Slime Ranch, at the Ranch House",
+        "mainObjective": "Negotiate a wage, a day off and a name for the awakened slime forty-seven before the Beast Tamer's Lodge inspection",
+        "questLocation": "Wobbleworth Slime Ranch",
+        "questStatement": "F-rank request, posted by the rancher with apologies: a pale blue slime tagged forty-seven has asked, very politely, to be paid for six years in the jelly paddock, with Fifthdays off and a name that is not a number. The Beast Tamer's Lodge inspector arrives at the end of the month, and the rancher has not slept since.",
+        "questDesignBrief": "Labour negotiation between a slime and a farmer who both mean well. Forty-seven speaks in a careful wobbling voice and never wants to work unpaid overtime again; the rancher loves every slime and fears that if one is a person, any of them might be. Persuasion and bookkeeping find a wage the ranch can pay; insight or a Visitor's ear hears that forty-seven was a woman from Earth who died at a desk; the Visitors' Lodge certifies misplaced souls, the Tuskhand Union is sending a form, and the inspector treats awakened monsters as members, not stock. Nothing here needs fighting, though a slime stampede is hard to stop.\nComplication: the prize slime, four times Best in Show by eating judges' hats, has her eye on the inspector's very good hat, and a ranch whose stock eats its inspector loses its certificate.\nPays: the rancher pays 10 Gold and a crate of jelly; forty-seven pays nothing, because nobody has paid her yet, and she says so.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Forty-seven has a wage, a day off and a name she chose, the rancher has agreed to it in writing, the Beast Tamer's Lodge inspection has passed, and the rancher has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "meet",
+        "status": "hidden",
+        "objectives": {
+          "meet": true,
+          "terms": true,
+          "name": true,
+          "inspect": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
+  }
+}

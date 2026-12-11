@@ -1,0 +1,49 @@
+{
+  "q01_kettleforge_grudge_market": {
+    "id": "q01_kettleforge_grudge_market",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_kettleforge_grudge_market",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Kettleforge Hall"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Grudge Archive"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Hundred Grudges Bought Cheap",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Grudge Archive, reading or filing grudges, talking with the clerk, or asking about grudges or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Hundred Grudges Bought Cheap"
+          },
+          {
+            "type": "story",
+            "instruction": "A WORRIED CLERK (once): the archive clerk in sleeve-guards stops engraving a plate and beckons the party to the central desk. He shows them the same buyer's mark against hundreds of transferred grudges in the index, all bought from poor families, all by the Guild factor by the platform. He would like someone to find out why, quietly, for 150 Gold from the filing fees. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

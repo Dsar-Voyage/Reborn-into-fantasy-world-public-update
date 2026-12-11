@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Rogue Wyvern over the Mountain Shrine": {
+    "id": "__generated_quest_progress__/Rogue Wyvern over the Mountain Shrine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Rogue Wyvern over the Mountain Shrine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The wyvern no longer threatens Yuhana or the shrine, by defeat, taming or relocation, and the Association has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Rogue Wyvern over the Mountain Shrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

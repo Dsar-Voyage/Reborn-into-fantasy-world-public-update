@@ -1,0 +1,49 @@
+{
+  "q03_scarecrow_barley": {
+    "id": "q03_scarecrow_barley",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_scarecrow_barley",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Scarecrow Fields"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Leaning Scarecrow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Scarecrows' Barley Harvest",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Scarecrow Fields farm lane, watching the scarecrows, talking with travellers, or asking about work or the uncut barley?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Scarecrows' Barley Harvest"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the foot of the Leaning Scarecrow a thin Haverly clerk in town shoes is holding a deed and a ledger and keeping very still, because eleven scarecrows are watching him. He is the farmer's nephew. He explains that the barley will spoil, that he has hired a Menmura party to burn the scarecrows tonight for 15 Gold, and that he would honestly rather pay the party the same 15 Gold and a cartload of barley for a way that leaves him a farm. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 113
+      }
+    }
+  }
+}

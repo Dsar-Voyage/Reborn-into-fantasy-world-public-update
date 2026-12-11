@@ -1,0 +1,30 @@
+{
+  "cue_dungeon_tour_guide": {
+    "id": "cue_dungeon_tour_guide",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_dungeon_tour_guide",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Dungeon Tour Guide"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Dd]ungeon|[Tt]our|[Gg]uide|[Rr]uin|[Hh]istory|[Ss]ightsee|[Ff]lag|[Gg]roup|[Ll]ead (the|us|them)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Dd]ungeon|[Tt]our|[Gg]uide|[Rr]uin|[Hh]istory|[Ss]ightsee|[Ff]lag|[Gg]roup|[Ll]ead (the|us|them))/.test(_A)){skip=true;}else{var K='cue_dungeon_tour_guide',T='Dungeon Tour Guide',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Dungeon Tour Guide: in a dungeon, ruin or old site the character slips into the patter: who died on this floor and how, why that corridor collapsed, when to say 'please keep your hands inside the group'. Extra result: they know the safe route through the upper floors and one historical fact that turns into a clue, a shortcut or a warning. Strangers instinctively follow the raised hand; if something from a lower floor joins the group, they are the only one who knows what it is.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 397
+      }
+    }
+  }
+}

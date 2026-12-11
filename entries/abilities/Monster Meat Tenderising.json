@@ -1,0 +1,24 @@
+{
+  "Monster Meat Tenderising": {
+    "id": "Monster Meat Tenderising",
+    "components": {
+      "Ability": {
+        "name": "Monster Meat Tenderising",
+        "description": "Turn tough monster meat into dinner: horned rabbit, boar, giant insect, even a slice of wyvern tail. Pound it, marinate it in vinegar and crushed herbs, and cook it long and low until the fibres give up. The process boils out mild natural poisons, so a party eating it suffers no stomach status and gains a little health back. Costs an hour and a half and a sour-smelling camp. Strong venoms survive the pot, and anything cursed, undead or demon-tainted stays exactly as wrong as it was; a Monster Lore check tells you which is which.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cooking",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 898
+      }
+    }
+  }
+}

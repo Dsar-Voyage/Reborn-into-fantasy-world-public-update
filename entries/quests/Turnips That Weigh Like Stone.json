@@ -1,0 +1,33 @@
+{
+  "Turnips That Weigh Like Stone": {
+    "id": "Turnips That Weigh Like Stone",
+    "components": {
+      "Quest": {
+        "name": "Turnips That Weigh Like Stone",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the night ostler of Three Bells Crossroads, after midnight",
+        "mainObjective": "Learn what the heavy 'turnip' crates from Marisol hold and where the closed carriage takes them",
+        "questLocation": "Three Bells Crossroads",
+        "questStatement": "Every ten days a Marisol coach unloads crates marked 'turnips' that weigh like stone, and a closed carriage from the capital takes them after midnight without the bells being rung. The night ostler is paid 10 Gold a run to forget, has been writing it down, and would like someone else to know what he knows.",
+        "questDesignBrief": "A night-shift investigation in a busy yard. The crates hold Magic Crystals out of a Warehouse Row cellar in Marisol, bound for the Castle Summoning Chamber in Aurelis on one noble house's order. Approaches: sit up with the ostler in the Stable Yard and watch the handover; open a crate, which needs a crowbar and nerve; follow the carriage up the South-West Road; read the passenger book in the Common Room for the coach's regulars; or ask the gate-ringer why he never rings for it. A fight in the yard at night brings the whole inn and the Guild's front down on the party's heads.\nComplication: the innkeeper copies the passenger book for the Merchant's Guild every month, and the party's names are in it now.\nPays: the ostler pays the 10 Gold he was paid to forget; a Knight Order road sergeant who calls at the Bell Gate pays 40 Gold for proof of the crates' destination; the carriage's driver offers 30 to forget it too.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party knows what the 'turnip' crates contain and where the closed carriage delivers them, has proof of it, and the night ostler is safe. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "0jvmnNHW",
+        "status": "hidden",
+        "objectives": {
+          "carriage": true,
+          "0jvmnNHW": true,
+          "oms1ZcmJ": true,
+          "1WhqbREN": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 181
+      }
+    }
+  }
+}

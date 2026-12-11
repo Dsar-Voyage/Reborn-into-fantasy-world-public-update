@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Pie-Eating Contest, Graded E": {
+    "id": "__generated_quest_progress__/Pie-Eating Contest, Graded E",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Pie-Eating Contest, Graded E",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Harvest Fair pie-eating contest has been held with the party as entrant or referee, nobody was carried off the stage, the heavy pies or the cheat have been exposed, and the party has won or been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Pie-Eating Contest, Graded E"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
+  }
+}

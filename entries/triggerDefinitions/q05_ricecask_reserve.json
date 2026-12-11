@@ -1,0 +1,49 @@
+{
+  "q05_ricecask_reserve": {
+    "id": "q05_ricecask_reserve",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_ricecask_reserve",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Ricecask Isle"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Warming Hut"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Forty Years of Strait Reserve",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sheltering in the Warming Hut, tasting sake, or asking the crews about the missing barrels or the bout at dusk?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Forty Years of Strait Reserve"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): an oni crew chief in a quilted coat, sitting squarely on a floor slab that rings hollow when he shifts, pours the party a bowl-sized cup and asks them, very low, to stop tonight's bout. Both crews are wrong about the barrels, he says, and he cannot say why with an inspector due on the next barge. He pays 90 Gold and a cup of something better. The player may refuse; he drinks their cup himself."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 215
+      }
+    }
+  }
+}

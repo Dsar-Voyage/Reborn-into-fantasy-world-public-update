@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/One Towel at a Time": {
+    "id": "__generated_quest_progress__/One Towel at a Time",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/One Towel at a Time",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A large share of the Lost Towel Treasury has been returned to its owners, the main source of the losses has been stopped, the boiler's heat has dropped, and the inspector has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "One Towel at a Time"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 343
+      }
+    }
+  }
+}

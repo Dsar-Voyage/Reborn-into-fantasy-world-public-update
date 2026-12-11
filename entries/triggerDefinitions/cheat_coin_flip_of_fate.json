@@ -1,0 +1,30 @@
+{
+  "cheat_coin_flip_of_fate": {
+    "id": "cheat_coin_flip_of_fate",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_coin_flip_of_fate",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Coin Flip of Fate"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Ff]lip|[Tt]oss)\\w* (a |the |my )?(glowing )?coin|[Cc]oin [Ff]lip"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Coin Flip of Fate\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.coin=S.coin||{};if(U(o,c)){effects.push({type:'story',instruction:'COIN FLIP OF FATE: today\\'s flip is spent; no glowing coin appears and the action resolves on its own. One line.'});}else{o[c]={d:D,t:T};const h=Math.random()<0.5;effects.push({type:'story',instruction:'COIN FLIP OF FATE: a glowing coin appears in '+c+'\\'s palm, spins in the air while everyone holds their breath, and lands '+(h?'HEADS: whatever the dice gave, the story consequence of the action it was flipped over breaks brilliantly in their favour.':'TAILS: whatever the dice gave, the story consequence of the action it was flipped over goes wrong, in public.')+' It cannot be flipped again today or refused.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 472
+      }
+    }
+  }
+}

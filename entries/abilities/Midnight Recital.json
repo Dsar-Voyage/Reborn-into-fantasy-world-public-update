@@ -1,0 +1,24 @@
+{
+  "Midnight Recital": {
+    "id": "Midnight Recital",
+    "components": {
+      "Ability": {
+        "name": "Midnight Recital",
+        "description": "Give a whole graveyard a concert: sonic damage with the bonus to every hostile undead in earshot, and any mindless dead that dances to the end of the piece lies down and rests for good. Costs most of your stamina and three turns of playing. The living just hear music, a struck musician loses the piece, and it never works on undead people.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Skeleton",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1395
+      }
+    }
+  }
+}

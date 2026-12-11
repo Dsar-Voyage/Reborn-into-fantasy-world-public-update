@@ -1,0 +1,24 @@
+{
+  "Mud Mire Snare": {
+    "id": "Mud Mire Snare",
+    "components": {
+      "Ability": {
+        "name": "Mud Mire Snare",
+        "description": "Point at the ground under a foe and turn it to cold sucking mud: they sink to the knees, lose their next move and take light earth damage as the mire squeezes. Orc raiders, charging boars and goblin cavalry on wolves all go down the same way. Costs mana and needs soil underfoot; paved streets and stone dungeon floors resist, giving you a puddle. Flyers and anything very light skip across it, and it stays mud after, so do not run through it yourself.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "earth_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 527
+      }
+    }
+  }
+}

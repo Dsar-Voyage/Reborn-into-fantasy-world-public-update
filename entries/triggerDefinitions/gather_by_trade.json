@@ -1,0 +1,25 @@
+{
+  "gather_by_trade": {
+    "id": "gather_by_trade",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gather_by_trade",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Gg]ather|[Ff]orag|[Pp]ick|[Mm]ine|[Mm]ining|[Dd]ig|[Ff]ish|[Pp]rospect|[Hh]arvest|[Cc]ollect"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const GK={\"Mushroom Forager\":\"h\",\"Herbal Tea Seller\":\"h\",\"Alchemist\":\"h\",\"Pharmacist\":\"h\",\"Healer\":\"h\",\"Shaman\":\"h\",\"Hedge Witch\":\"h\",\"Dryad\":\"h\",\"Gravedigger\":\"o\",\"Golemancer\":\"o\",\"Dwarf\":\"o\",\"Fishmonger\":\"f\",\"Ferryman\":\"f\",\"Farmer\":\"c\",\"Villager\":\"c\",\"Village Brewer\":\"c\",\"Reaper\":\"c\"},KD=[[\"h\",\"\\\\b(herbs?|flowers?|wild plants|moss|berr(y|ies)|forag\\\\w*|mushrooms?|fung\\\\w*|petals?)\\\\b\"],[\"o\",\"\\\\b(mining|ores?|veins?|prospect\\\\w*|pickaxe|seam|quarry|mine (for|the|some|a|an)|dig for)\\\\b\"],[\"f\",\"\\\\b(fish|fishing|angl\\\\w+|cast (a|my) line|nets?)\\\\b\"],[\"c\",\"\\\\b(crops?|wheat|barley|vegetables?|potato(es)?|apples?|orchard|turnips?|cabbages?|rice)\\\\b\"]];const kd=KD.find(x=>new RegExp(x[1],'i').test(A)),W=Object.keys(TR).filter(w=>kd&&(TR[w]||[]).some(t=>GK[t]===kd[0])),c=W[0],ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)|corpse|carcass/i.test(A)&&S.line!==T;const r=Math.random(),CM={h:'Healing Herb x'+(2+Math.floor(r*3))+' where green things grow (mushrooms and berries are story-only food)',o:'Iron Ore x'+(1+Math.floor(r*3))+' where there is real rock to work: a mine, a cave, a quarry, a mountain face',f:(2+Math.floor(r*4))+' fresh fish, a story-only catch to eat or sell the same day for a tenth to a half Gold each',c:'a basket of produce, story-only, worth a few Gold at market or a good dinner'},G=S.ga=S.ga||{};if(!ok||T<(G[c]==null?-99:G[c])+6){skip=true}else{G[c]=T;S.line=T;effects.push({type:'story',instruction:'GATHERING BY TRADE: '+c+' knows where to look and what to leave. An honest hour yields '+CM[kd[0]]+'.'+' Add only that, and only if this place really has it; on a town street, a deck or bare stone with no vein, say so and add nothing. Others gathering beside them find the ordinary amount.'});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 628
+      }
+    }
+  }
+}

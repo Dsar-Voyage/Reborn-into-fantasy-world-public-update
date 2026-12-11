@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Holder's Copy: The Yellow Carbon": {
+    "id": "__generated_quest_progress__/Holder's Copy: The Yellow Carbon",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Holder's Copy: The Yellow Carbon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has asked the System about the yellow carbon copies in Hajimari Village, seen it lie with static and an overlong error, and seen a window showing how many copies it has delivered. Finding copies alone does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Holder's Copy: The Yellow Carbon"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 469
+      }
+    }
+  }
+}

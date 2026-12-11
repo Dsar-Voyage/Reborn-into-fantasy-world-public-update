@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Lost Property: One Regiment's Standard": {
+    "id": "__generated_quest_progress__/Lost Property: One Regiment's Standard",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Lost Property: One Regiment's Standard",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The skeleton regiment's claim has been processed, the knights have left Waystation Seven's gate or settled to wait without a fight, and the player has learned where the standard went. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Lost Property: One Regiment's Standard"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 418
+      }
+    }
+  }
+}

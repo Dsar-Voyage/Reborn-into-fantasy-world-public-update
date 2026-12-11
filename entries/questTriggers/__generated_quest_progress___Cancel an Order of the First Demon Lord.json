@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Cancel an Order of the First Demon Lord": {
+    "id": "__generated_quest_progress__/Cancel an Order of the First Demon Lord",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Cancel an Order of the First Demon Lord",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The first Demon Lord's order for one hundred thousand swords has been cancelled or stopped short of completion, and the weapons in the Hall have not woken. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Cancel an Order of the First Demon Lord"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 280
+      }
+    }
+  }
+}

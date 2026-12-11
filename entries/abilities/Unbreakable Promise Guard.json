@@ -1,0 +1,24 @@
+{
+  "Unbreakable Promise Guard": {
+    "id": "Unbreakable Promise Guard",
+    "components": {
+      "Ability": {
+        "name": "Unbreakable Promise Guard",
+        "description": "Name one ally aloud: until the fight ends, no blow reaches them while you can still stand, because you are always somehow in the way. You take every hit that was meant for them as well as your own. It is a promise, and it binds both ways: break formation, run or leave them and the shield's guard ends at once, and the ally may never fully trust you again. Poison already in them and spells on the mind are not blows and still land.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 256
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Spaceline Rend": {
+    "id": "Spaceline Rend",
+    "components": {
+      "Ability": {
+        "name": "Spaceline Rend",
+        "description": "Draw a line in the air with two fingers and cut the space a foe is standing in: space damage that ignores armour, shields and barriers alike, opening a thin bright seam that closes behind. Knights in plate find it extremely unfair. Costs heavy mana, and your aim must be exact; a near miss cuts the floor, the wall or the wagon behind them instead. Foes who keep moving are hard to line up, and a caster of space can stitch their own space shut against you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "space_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 588
+      }
+    }
+  }
+}

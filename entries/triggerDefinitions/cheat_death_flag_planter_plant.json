@@ -1,0 +1,30 @@
+{
+  "cheat_death_flag_planter_plant": {
+    "id": "cheat_death_flag_planter_plant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_death_flag_planter_plant",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Death Flag Planter"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Aa]fter (this|the) (battle|fight|war)|[Ww]hen this is over|go home and|[Mm]arry|be right back"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Death Flag Planter\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.dfp=S.dfp||{};if(o[c]){skip=true}else{o[c]={t:T,q:0,f:0};storage.cheatDfpOn=true;effects.push({type:'story',instruction:'DEATH FLAG PLANTED: '+c+' just said something doomed. From now to the end of this fight (or the next one, if none is under way) the universe tries very hard to kill '+c+' specifically: a stray arrow, a crumbling ledge, sudden reinforcements. Real danger, played straight, never a cheap instant death. If they are still standing when the fight ends, the world pays out.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 470
+      }
+    }
+  }
+}

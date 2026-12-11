@@ -1,0 +1,45 @@
+{
+  "Monster Butcher": {
+    "id": "Monster Butcher",
+    "components": {
+      "Trait": {
+        "name": "Monster Butcher",
+        "description": "🔪 You carve up what adventurers kill: cores out, hides off, fangs bagged and the good meat to the kitchen. You gain +10 monster_harvesting and +5 cooking, learn Slime Jelly Scoop, and start with a Butcher's Cleaver Set. A clean butcher doubles a haul's value and a bad one ruins it. You cannot take the Faints at Blood flaw. You have a strong opinion about wyvern tail and a trade that smells exactly as you would expect.",
+        "traitNarrativeEffects": "Every Guild town has a butcher's yard behind the hall, and the monster butcher runs it: core out clean, hide off in one piece, proof parts trimmed for the receptionist, meat graded for the kitchen or the bin. The butcher tells every party what their carelessness cost: jelly is worth twice as much scooped as splattered. The Black Market Syndicate wants the parts the Guild does not list. Monster meat is real food and the butcher knows which is delicious, which is poisonous and which tastes of regret; let a butcher's meal be a reward. In a fight the butcher knows every monster's weak point from taking thousands apart, and has a cleaver for each. Limits: the smell, the long days, and knowing anatomy is not surviving a live one. It grows into a famous name whose cuts fetch higher prices. Portrait: a canvas roll of cleavers and hooks at the belt, a heavy stained leather apron, rolled sleeves, a headscarf, forearms like a blacksmith's.",
+        "skills": [
+          {
+            "skill": "monster_harvesting",
+            "modifier": 10
+          },
+          {
+            "skill": "cooking",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Slime Jelly Scoop"
+        ],
+        "startingItems": [
+          {
+            "item": "Butcher's Cleaver Set",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [
+          "Faints at Blood"
+        ],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 470
+      }
+    }
+  }
+}

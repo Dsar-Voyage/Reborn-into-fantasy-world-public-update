@@ -1,0 +1,25 @@
+{
+  "milestone_level_50": {
+    "id": "milestone_level_50",
+    "components": {
+      "TriggerDefinition": {
+        "name": "milestone_level_50",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const L=50,LV=check({type:'player-level'})||{},M=storage.msSeen=storage.msSeen||{},K='l'+L,done=M[K]=M[K]||{};const who=Object.keys(LV).filter(c=>(LV[c]||0)>=L&&!done[c]);if(!who.length){skip=true}else{const c=who[0];done[c]=1;effects.push({type:'story',instruction:'For '+c+': '+\"WORLD NOTICE (once): the character has become a story. A travelling troupe performs a play loosely based on their deeds, gets several facts wrong and casts someone far more handsome; a fan club forms in one town and argues about details; children play at being them. The Hero's party, or whoever currently holds the Hero's office, sends a message that is half congratulation and half territorial. One of the Demon Lord's generals mentions their name at a war council, which a spy reports back. Use one beat per scene and let it change how rooms react.\"});effects.push({type:'write-boolean',key:\"ms_level_50_seen\",operator:'set',value:true});}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 428
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Well-Side Chatter": {
+    "id": "Well-Side Chatter",
+    "components": {
+      "Ability": {
+        "name": "Well-Side Chatter",
+        "description": "Spend an hour by the village well, the inn bar or the Guild's notice board and learn the three things everyone is talking about: the miller's new hat, the wolf seen on the north road, the priest's mysterious letter. Grants the bonus to gossip and one useful lead about the area. Costs an hour and a round of small talk. Accuracy is not guaranteed, entertainment is, and a town that distrusts outsiders tells you only about the weather.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1292
+      }
+    }
+  }
+}

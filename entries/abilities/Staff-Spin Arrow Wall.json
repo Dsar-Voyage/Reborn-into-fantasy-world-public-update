@@ -1,0 +1,24 @@
+{
+  "Staff-Spin Arrow Wall": {
+    "id": "Staff-Spin Arrow Wall",
+    "components": {
+      "Ability": {
+        "name": "Staff-Spin Arrow Wall",
+        "description": "Spin the staff before you in a blurred wheel of ash for one round, knocking arrows, sling stones, thrown knives and goblin spit aside for yourself and anyone tucked directly behind you; a goblin who steps into the wheel takes light bludgeoning damage. Costs heavy stamina and both hands, so you cannot strike that turn. Spells, breath attacks and boulders go straight through, a crossbow bolt at close range may crack the staff, and a second round of spinning needs a breath first or your arms give up.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 323
+      }
+    }
+  }
+}

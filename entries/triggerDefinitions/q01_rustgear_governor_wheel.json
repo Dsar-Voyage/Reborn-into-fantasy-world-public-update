@@ -1,0 +1,49 @@
+{
+  "q01_rustgear_governor_wheel": {
+    "id": "q01_rustgear_governor_wheel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_rustgear_governor_wheel",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Rustgear Deepworks"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Gate Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Requisition for the Governor Wheel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Deepworks' Gate Office, clocking in, reading the bounty board, talking with the Guild clerk, or asking about work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Requisition for the Governor Wheel"
+          },
+          {
+            "type": "story",
+            "instruction": "URGENT POSTING (once): the tired Guild clerk at the folding desk pins a fresh notice above the bounties and tells the party before they read it: three iron golems went down the old service tunnel toward Hammerdeep a week ago with a requisition for Hammerdeep's forge wheel, and nobody there knows. 250 Gold from the Clans to stop it, C-rank. The brass golem clerk beside her offers the party a time card. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

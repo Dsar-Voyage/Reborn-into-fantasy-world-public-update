@@ -1,0 +1,66 @@
+{
+  "Engineer": {
+    "id": "Engineer",
+    "components": {
+      "Trait": {
+        "name": "Engineer",
+        "description": "⚙️ Gears, springs, levers and a notebook full of things this world has not invented yet. Engineers build turrets, fix carts and explain the water wheel to a baffled baron. You gain +10 engineering, +5 crafting, +5 firearms, +2 intelligence and +10 stamina, and start with an Engineer's Toolkit, Leather Gloves and Cloth Trousers. Parts are scarce, dwarves are competitive and nothing you build works the first time.",
+        "traitNarrativeEffects": "Engineers are the Visitor's dream Job and the dwarves' rival: someone who sees a mill and starts sketching improvements. They deploy, tinker and shoot, and a party with an engineer has traps that work and a cart that holds. Materials are the leash, and the Ironhold Clans guard their own designs. Nobles fund them for prestige, the Imperial Confederacy for war. Portrait: a work jacket or vest with many pockets, goggles pushed up, tool roll and gloves, grease at the hands, a small mechanical device or a pistol at the belt.",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 10
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          },
+          {
+            "skill": "firearms",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Tinker",
+          "Deploy Turret"
+        ],
+        "startingItems": [
+          {
+            "item": "Engineer's Toolkit",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Gloves",
+            "quantity": 1
+          },
+          {
+            "item": "Cloth Trousers",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

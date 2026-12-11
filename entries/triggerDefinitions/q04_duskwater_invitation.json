@@ -1,0 +1,49 @@
+{
+  "q04_duskwater_invitation": {
+    "id": "q04_duskwater_invitation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_duskwater_invitation",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Villa Duskwater"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lake Terrace"
+          },
+          {
+            "type": "quest-status",
+            "questId": "An Invitation on Black Card",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Villa Duskwater, taking tea, talking to the butlers or guests or asking what the house needs, rather than just rowing past?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "An Invitation on Black Card"
+          },
+          {
+            "type": "story",
+            "instruction": "VILLA DUSKWATER (once): a butler in a black tailcoat appears beside the party without having been seen to arrive, bows to exactly the correct depth, and presents a card of black and silver. The house requires an escort, discreet and capable, for a guest at the midsummer garden party: a noble heir who once wrote a thank-you note. 140 Gold, counted twice. He mentions, in a level voice, that half the lake will be watching. The party may decline; he will bow again and vanish."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 154
+      }
+    }
+  }
+}

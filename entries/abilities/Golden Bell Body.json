@@ -1,0 +1,24 @@
+{
+  "Golden Bell Body": {
+    "id": "Golden Bell Body",
+    "components": {
+      "Ability": {
+        "name": "Golden Bell Body",
+        "description": "Wrap your whole body in a shell of qi so blows land like rain on a temple bell: slashing and bludgeoning damage you take is cut sharply for a scene, and struck, you ring faintly. Costs stamina every turn you hold it, and you cannot move faster than a walk. It does nothing against spells, poison or fire, and a blow that strikes the same spot twice cracks the bell. Oni monks test students by hitting them with a log until they ring.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "qi_cultivation",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 720
+      }
+    }
+  }
+}

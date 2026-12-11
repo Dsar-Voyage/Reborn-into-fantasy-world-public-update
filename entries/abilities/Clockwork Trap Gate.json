@@ -1,0 +1,24 @@
+{
+  "Clockwork Trap Gate": {
+    "id": "Clockwork Trap Gate",
+    "components": {
+      "Ability": {
+        "name": "Clockwork Trap Gate",
+        "description": "Design and build a drawbridge, gate or trap door with a hidden lock, a counterweighted latch, a secret lever, a sequence of knocks, that only you know how to open. Grants the bonus to securing a place. Costs a week to build and a few hundred Gold of iron and oak. It is very satisfying to watch in action. A determined thief or an earth mage may go through the wall instead, and losing the plans is losing the key.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1165
+      }
+    }
+  }
+}

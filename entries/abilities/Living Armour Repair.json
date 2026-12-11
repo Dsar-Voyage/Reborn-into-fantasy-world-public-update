@@ -1,0 +1,24 @@
+{
+  "Living Armour Repair": {
+    "id": "Living Armour Repair",
+    "components": {
+      "Ability": {
+        "name": "Living Armour Repair",
+        "description": "Repair a Living Armor adventurer or an animated suit so it heals properly: straighten the plates, re-rivet the joints, rebuild a lost gauntlet and polish the soul-crest inside the chest. The patient recovers a solid share of health that ordinary healing magic cannot reach, and rust and dents stop slowing them. Costs a few hours and the steel. They are very grateful and slightly creaky. It cannot restore a shattered soul-crest or a suit whose spirit has left, and a Living Armor patient will chat through the entire procedure.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "armorsmithing",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1011
+      }
+    }
+  }
+}

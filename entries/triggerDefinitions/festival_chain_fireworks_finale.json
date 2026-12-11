@@ -1,0 +1,45 @@
+{
+  "festival_chain_fireworks_finale": {
+    "id": "festival_chain_fireworks_finale",
+    "components": {
+      "TriggerDefinition": {
+        "name": "festival_chain_fireworks_finale",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Summer Festival Preparations"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Festival Fireworks Finale",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Festival Fireworks Finale"
+          },
+          {
+            "type": "story",
+            "instruction": "FESTIVAL SEASON (once): word arrives that Marisol's end-of-summer fireworks on Festival Pier are in trouble, the barge adrift, and the harbour festival committee is asking anyone who saved Hajimari's festival to help. A sentence or two."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bone Spear Volley": {
+    "id": "Bone Spear Volley",
+    "components": {
+      "Ability": {
+        "name": "Bone Spear Volley",
+        "description": "Bones lying on the ground sharpen into spikes and fly at your foes: several targets take piercing damage in one volley. Costs mana, and you need plenty of bones about, a graveyard, an old battlefield or a very messy dungeon floor. In a clean room it does nothing. Shields and barriers stop it, and afterwards the ground is covered in splintered bone, which the local undertaker will want a word about, and possibly a fee of five Gold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "necromancy",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 697
+      }
+    }
+  }
+}

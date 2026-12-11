@@ -1,0 +1,24 @@
+{
+  "Inverted Battlefield": {
+    "id": "Inverted Battlefield",
+    "components": {
+      "Ability": {
+        "name": "Inverted Battlefield",
+        "description": "Turn gravity upside down over an entire battlefield for one turn: the enemy falls into the sky, tumbles helplessly and lands hard when it ends. Allies must be holding a rope, a wall or a friend, or they fall up too. Once a day, and it drains your mana completely. Fliers are unaffected and simply look confused. Generals of the Demon Lord's Army now keep anchor chains on their standard-bearers because of you, and soldiers on both sides speak your name quietly.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 618
+      }
+    }
+  }
+}

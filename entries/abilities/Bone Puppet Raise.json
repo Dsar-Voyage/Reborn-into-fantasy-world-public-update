@@ -1,0 +1,24 @@
+{
+  "Bone Puppet Raise": {
+    "id": "Bone Puppet Raise",
+    "components": {
+      "Ability": {
+        "name": "Bone Puppet Raise",
+        "description": "Gather the bones on a floor and raise one skeleton for a scene: it stands, picks up a rusty sword and strikes for slashing damage, following simple orders. Costs mana, and it collapses into a heap the moment you fall asleep or are knocked out. One skeleton at a time. Blunt weapons and holy water break it quickly, and it cannot climb ladders. Necromancy goes much further; this is the dark arts' version for anyone who needs one bony friend in a hurry.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 744
+      }
+    }
+  }
+}

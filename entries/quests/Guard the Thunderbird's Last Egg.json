@@ -1,0 +1,33 @@
+{
+  "Guard the Thunderbird's Last Egg": {
+    "id": "Guard the Thunderbird's Last Egg",
+    "components": {
+      "Quest": {
+        "name": "Guard the Thunderbird's Last Egg",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Royal Academy scholars of Calmeye Sky Island",
+        "mainObjective": "Keep the wandering thunderbird and her egg alive until she settles on struck glass, against the egg hunters already climbing",
+        "questLocation": "Glassneedle Spires",
+        "questStatement": "A-rank Academy contract, issued through Calmeye's observatory: one spire of the Glassneedle has stopped taking lightning, and the thunderbird that nested on it is carrying her single egg from spire to spire looking for struck glass, attacking everything she passes. Black Market egg hunters are already on the slopes, dressed as scholars.",
+        "questDesignBrief": "A protection job against the weather and the people. The mother is A-rank and does not know the party is helping; she dives in lightning at anything near her egg. Finding her a nest means reading the night's strikes from the Storm Ledge, clearing a struck nest of its harpies or griffins, or making a tip take lightning again with copper, magic or nerve. The egg hunters are graded no lower than the party and know the routes. Metal on a ridge after dusk draws a bolt, and the metal check at the Storm Ledge is not a joke.\nComplication: the cut tip that started this was carried off by a Visitor now boasting in Haze Market, and the hunters' broker in Port Noctara is the same one who bought it.\nPays: the Royal Academy pays 2,000 Gold through Calmeye for the egg settled on struck glass and observed, and 200 Gold for every feather the mother sheds on the party, which she will.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The thunderbird and her egg are settled on a nest of struck glass in the Glassneedle Spires, and no egg hunter has taken the egg. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "ledge",
+        "status": "hidden",
+        "objectives": {
+          "ledge": true,
+          "z7hnaEs_": true,
+          "ILcXkwcr": true,
+          "5os_QHSY": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 261
+      }
+    }
+  }
+}

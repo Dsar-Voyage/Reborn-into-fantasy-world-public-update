@@ -1,0 +1,24 @@
+{
+  "Razor Wind Blades": {
+    "id": "Razor Wind Blades",
+    "components": {
+      "Ability": {
+        "name": "Razor Wind Blades",
+        "description": "Slash the air three times and three crescents of compressed wind fly out to cut: wind and slashing damage at range, each leaving a clean gash in bark and a whistling sound. The Heartwood's elf rangers clear brambles this way. Costs mana per crescent. In still, heavy air or underground the blades are weaker, they curve slightly with the real wind, and a solid shield or a stone wall stops them. They cannot bend round a corner once loosed.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 517
+      }
+    }
+  }
+}

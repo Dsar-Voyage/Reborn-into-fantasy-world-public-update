@@ -1,0 +1,33 @@
+{
+  "A Crate of Bright Jars": {
+    "id": "A Crate of Bright Jars",
+    "components": {
+      "Quest": {
+        "name": "A Crate of Bright Jars",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Royal Academy scholar at the Starlit Raft Camp",
+        "mainObjective": "Help the raft camp fill the Royal Academy's crate with forty jars bright enough to pass, before the Marisol boat sails in five days",
+        "questLocation": "Glowjelly Drift",
+        "questStatement": "Standing order: every summer the Royal Academy buys a crate of forty of the brightest lamp-jelly jars from the Starlit Raft Camp. This month the drift's light is dim and slow, the scholar's crate is a quarter full, and the Marisol boat sails in five days.",
+        "questDesignBrief": "A working-holiday puzzle. Bright jellies can still be found: in the drift's heart on a dark night, on the warm current's edge, and brightest of all at the Squid Rise, where the jellies flash white before a giant squid (C) surfaces. Netting needs gloves, vinegar and patience; the eldest teaches by pointing; the hunter will take passengers for a share of the beak. Each jar the System grades out loud.\nComplication: the brightest jellies gather where a giant squid has started following the rafts rather than the drift, and netting there means rowing under it.\nPays: 80 Gold from the Academy for the crate, the scholar's letter of thanks, and a place on the rafts for any season.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Royal Academy's crate of forty bright jars has been filled and passed by the scholar, and has gone on the Marisol boat. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "net",
+        "status": "hidden",
+        "objectives": {
+          "net": true,
+          "bright": true,
+          "rise": true,
+          "crate": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 432
+      }
+    }
+  }
+}

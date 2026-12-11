@@ -1,0 +1,24 @@
+{
+  "Whisper Wind": {
+    "id": "Whisper Wind",
+    "components": {
+      "Ability": {
+        "name": "Whisper Wind",
+        "description": "Carry your voice to one person anywhere within sight or a known place nearby, and hear their reply, or silence your own steps and voice for a few turns. A faint ripple in the air. Grants the bonus to stealth when used for silence. Costs little mana. A sonic burst or a loud spell breaks the quiet, and the message can be overheard by other wind users.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sound Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 164
+      }
+    }
+  }
+}

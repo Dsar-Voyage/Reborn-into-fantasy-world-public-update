@@ -1,0 +1,33 @@
+{
+  "Forty Years of Strait Reserve": {
+    "id": "Forty Years of Strait Reserve",
+    "components": {
+      "Quest": {
+        "name": "Forty Years of Strait Reserve",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the oni crew chief who keeps the warming hut's fire",
+        "mainObjective": "Stop a feud between two House crews and get a drunk kraken spawn out of the secret sake cistern before the levy inspector lands",
+        "questLocation": "Ricecask Isle",
+        "questStatement": "Asked in the Warming Hut: two barge crews from rival Red Iron Houses are fogbound on the isle, each accusing the other of stealing barrels, and they mean to settle it by a bout on the Tasting Rock at dusk. The crew chief who keeps the fire, who looks very worried for an oni, says both are wrong and asks for help before the levy inspector lands on the next barge.",
+        "questDesignBrief": "Comedy with a feud at stake. Under the hut's hollow floor slab lies a cistern of Strait Reserve, decanted a tenth of a cup per barrel for forty years and never counted for the Demon Lord's Army levy; a D-rank kraken spawn found its flooded sea entrance and drinks it nightly, and the chief has been topping it up a barrel at a time. The party can stop the bout, win it and tell the truth, coax the spawn out with music or rice, lure it with its own wavering song, or keep the inspector busy on the Tasting Rock. A real fight in the cistern alerts the isle and floods the Reserve with sea.\nComplication: the inspector is honest and the levy owed is ten years; the losing House will demand a rematch at the terraces that could run a generation.\nPays: the crew chief pays 90 Gold and a cup of the Strait Reserve, and the winning crew pays for the next round.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bout has ended without a feud between the Houses, the kraken spawn is out of the sake cistern, the levy inspector has left satisfied, and the crew chief has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bout",
+        "status": "hidden",
+        "objectives": {
+          "bout": true,
+          "slab": true,
+          "levy": true,
+          "-eITkZYS": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 226
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "route_gatehold_to_menmura": {
+    "id": "route_gatehold_to_menmura",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_gatehold_to_menmura",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "lessThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": false,
+        "scope": "party",
+        "script": "/*\"The Kelpwood\":\"s\",\"Wreckers' Rise\":\"t\",\"Booming Caves\":\"w\",\"Cliffside Curry House\":\"t\",\"Silkdeep Gully\":\"t\",\"The Eldest Grove\":\"w\",\"The King Barrow\":\"t\",\"Gullcliff\":\"t\",\"Blackpool Peat Cuttings\":\"w\",\"Saltpiling\":\"t\",\"Frogking's Mire Palace\":\"t\",\"Mistwillow Islands\":\"w\",\"Floating Shrine of Small Tides\":\"t\",\"Bog Troll Fen\":\"w\",\"Moon Run Plain\":\"w\",\"The Hill Nobody Builds On\":\"t\",\"Drakeford\":\"t\",\"Griffin Ridge\":\"w\",\"Ricecask Isle\":\"t\",\"Serpent Narrows\":\"s\",\"The Frozen Galleon\":\"t\",\"Wyvern Perch Light\":\"t\",\"Codbank Shoals\":\"s\",\"Isle of Lost Nets\":\"s\",\"The Please Do Not\":\"s\",\"Lit Buoy Nineteen\":\"t\",\"Seamount Bell\":\"t\",\"Crimsonroot Manor\":\"t\",\"The Endless Stacks\":\"d\",\"Hydra Floodwood\":\"w\",\"Glowmoss Canopy Inn\":\"t\",\"Thunderdrum Terraces\":\"t\",\"Hellhound Ravine\":\"w\",\"Troll King's Larder\":\"d\",\"Glassneedle Spires\":\"w\",\"Calmeye Sky Island\":\"w\",\"The Storm Throne\":\"t\",\"Haze Market\":\"t\",\"Basilisk Ravines\":\"w\",\"The Steaming Dead Lakes\":\"w\",\"The Horned Maze\":\"d\",\"Pumicefall Camp\":\"t\",\"Skeleton Knight Road\":\"w\",\"The Furnace Below\":\"t\",\"Basalt Academy of the Dark Arts\":\"t\",\"The Dungeon of Sincere Apologies\":\"d\",\"Basalt Organ Shore\":\"s\",\"Redleaf Visitors' Rest\":\"t\",\"Horned Fiend Hills\":\"w\",\"Customs Hulk Nine\":\"t\",\"Skua Rocks\":\"s\",\"Galley of the Lost Writ\":\"t\",\"Silt Plume Bar\":\"s\",\"The Free Buoy Tavern\":\"t\",\"Coralline\":\"t\",\"The Wandering Sandbars\":\"s\",\"Turtle Rest Islet\":\"t\",\"The Coral Maze\":\"t\",\"The Numbered Whirlpools\":\"s\",\"Temple of the Two Currents\":\"t\",\"Bell Rock\":\"t\",\"Glowjelly Drift\":\"s\",\"The Isle of Probably\":\"s\",\"Deepwatch Pearl Station\":\"t\",\"Stiltwreck\":\"t\",\"The Brood Mother's Trench\":\"s\",\"Reefwarden Light\":\"t\",\"Winter Serpent Trench\":\"s\",\"Graveyard of Hulls\":\"s\",\"Serpent Watchers' Raft\":\"t\",\"Glitterinlet\":\"t\",\"Serpent Sunning Sands\":\"w\",\"Steamfloor Farm\":\"t\",\"Troll Gorge Springs\":\"w\",\"The Boiler Bathhouse\":\"d\",\"Redpod\":\"t\",\"Pilgrims' Ember Seat\":\"t\",\"Crystal Rush Camp\":\"t\",\"Salamander Kings' Court\":\"t\",\"Boiling Sea Egg Station\":\"t\",\"The Steam Walls\":\"s\",\"Black Smoker Spires\":\"t\",\"The Scarecrow's Hay Bale Maze\":\"d\",\"Rut's Grand Detour\":\"d\",\"Fort Password Please\":\"d\",\"The Heron's Complaints Office\":\"d\",\"The Picking Ladder to Nowhere\":\"d\",\"The Second-Day Stew Tent\":\"d\",\"The Bottomless Teacup Queue\":\"d\",\"The Runaway Cart's Overtime Line\":\"d\",\"The Goat's Customs Maze\":\"d\",\"Jingle's Wishing Fountain Works\":\"d\",\"The Great Sheep Recount\":\"d\",\"The Rice Cooker Terraces\":\"d\",\"The Ash Plains Duty Roster\":\"d\"}}*/"
+      },
+      "Template": {},
+      "Order": {
+        "order": 660
+      }
+    }
+  }
+}

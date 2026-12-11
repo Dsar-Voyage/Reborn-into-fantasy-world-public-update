@@ -1,0 +1,24 @@
+{
+  "Inferno Pillar": {
+    "id": "Inferno Pillar",
+    "components": {
+      "Ability": {
+        "name": "Inferno Pillar",
+        "description": "Mark the ground under a foe with a red glyph and a heartbeat later a column of fire bursts upward, fire damage that reaches to the ceiling and beyond. Monsters on the column are blasted up; monsters beside it are scorched. Costs heavy mana and a clear line of sight to the spot. The ceiling is now on fire too, and in the First Dungeon it is also very angry stone. A target who sees the glyph can step off it, and anything that lives in lava finds the experience refreshing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 495
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Run the Moon Run Beside the Herd": {
+    "id": "Run the Moon Run Beside the Herd",
+    "components": {
+      "Quest": {
+        "name": "Run the Moon Run Beside the Herd",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "an elder of the Clan Moot at the Starting Cairns, the one nobody has bribed",
+        "mainObjective": "Settle the Moon Run's route across the aurochs calving ground before the race kills someone",
+        "questLocation": "Moon Run Plain",
+        "questStatement": "Asked at the Starting Cairns: the stormhorn aurochs have calved in the dip at the heart of the plain, squarely across the Moon Run's line, and half the elders say move the route while the other half say the herd will move. The foxkin bookmakers have each bribed an elder. The one elder nobody bribed wants an outsider to find out what the run used to be before somebody's child is trampled.",
+        "questDesignBrief": "A festival quest about tradition. The worn lowest carving on the oldest cairn shows the first run, beside the herd; the herd's white-muzzled matriarch walks behind a young rabbitkin racer who trains alone in the dip; Thunder Ford's storms are a C-rank thunder spirit the aurochs follow. The answer is to run with the herd at its pace, guarding the calves from wolves and griffins as the first run did. The party must read the cairn, protect the rabbitkin from a bookmaker who wants her out, convince the Moot, and ideally run the three days under every rule on the Rules Pole. A stampede at the first roll of thunder can kill anyone in the dip.\nComplication: the bookmakers stand to lose fortunes, and the Visitor who was ruled out for wheels is very keen to help.\nPays: the elder pays 40 Gold, the Beast Tamer's Lodge adds 20 for a calving season with no calf lost, and the 10 Gold entry fee is waived.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Moot has agreed to run the Moon Run beside the aurochs herd, the race has been run with no racer or calf trampled, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "carving",
+        "status": "hidden",
+        "objectives": {
+          "carving": true,
+          "racer": true,
+          "moot": true,
+          "run": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 221
+      }
+    }
+  }
+}

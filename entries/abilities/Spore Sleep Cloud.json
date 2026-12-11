@@ -1,0 +1,24 @@
+{
+  "Spore Sleep Cloud": {
+    "id": "Spore Sleep Cloud",
+    "components": {
+      "Ability": {
+        "name": "Spore Sleep Cloud",
+        "description": "Scatter a handful of puffball spores and blow them over a crowd: everyone breathing nearby takes light nature damage and grows heavy-eyed, and weaker foes fall asleep for a turn or two. Costs mana and a pouch of spores gathered from a fairy ring. The cloud drifts, so a breeze can carry it back over the party. Masks, held breath, wind magic or a slime with no nose all ignore it, and the undead are not even slightly sleepy.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 626
+      }
+    }
+  }
+}

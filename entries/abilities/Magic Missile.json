@@ -1,0 +1,24 @@
+{
+  "Magic Missile": {
+    "id": "Magic Missile",
+    "components": {
+      "Ability": {
+        "name": "Magic Missile",
+        "description": "Fire a bolt of pure mana that always flies straight and never misses an unprotected target, dealing modest damage of your chosen affinity. A glowing dart streaks from a pointed finger. Costs little mana and is the Mage's bread and butter. A mana shield or Anti-Magic Field stops it dead, and the damage is small against anything armoured.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Mage",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
+  }
+}

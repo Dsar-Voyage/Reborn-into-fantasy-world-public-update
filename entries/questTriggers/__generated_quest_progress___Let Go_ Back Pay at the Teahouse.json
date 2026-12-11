@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Let Go: Back Pay at the Teahouse": {
+    "id": "__generated_quest_progress__/Let Go: Back Pay at the Teahouse",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Let Go: Back Pay at the Teahouse",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The enchanter dismissed by the Party That Let You Go has been found at Switchback Pass Teahouse and their unpaid shares have been decided at Guild arbitration or settled to the enchanter's satisfaction. A plan or a conversation does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Let Go: Back Pay at the Teahouse"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 374
+      }
+    }
+  }
+}

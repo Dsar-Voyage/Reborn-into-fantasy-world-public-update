@@ -1,0 +1,66 @@
+{
+  "Trapper": {
+    "id": "Trapper",
+    "components": {
+      "Trait": {
+        "name": "Trapper",
+        "description": "🪤 A patient hunter who wins by being somewhere else when the trap goes off. Trappers snare game, harvest monsters cleanly and turn any trail into a problem for whoever walks it. You gain +10 survival, +5 crafting, +5 monster_harvesting, +2 intelligence and +20 stamina, learn Snare Line and Goblin Ear Trimming, and start with Rope, a Dagger and Leather Boots. Traps take time, and nothing ever walks into one while you are watching.",
+        "traitNarrativeEffects": "A trapper reads a trail, picks the spot and waits, and the narration should reward the waiting: set the snare in one scene, find what it caught in the next. Villages hire trappers for horned rabbits in the turnips and wolves at the fold; the Guild buys their clean kills at a better grade. In a straight fight they are an ordinary person with a knife, so they choose the ground, and a foe who charges in from nowhere or simply flies is the honest counter. Every trapper has caught a party member by accident at least once. The trait grows from snares to deadfalls to the forest itself working for them. Portrait: a hooded hunting jacket with many pockets, coiled rope and wire at the belt, a skinning knife, mud-stained leather boots and a patient squint.",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 10
+          },
+          {
+            "skill": "crafting",
+            "modifier": 5
+          },
+          {
+            "skill": "monster_harvesting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Snare Line",
+          "Goblin Ear Trimming"
+        ],
+        "startingItems": [
+          {
+            "item": "Rope",
+            "quantity": 1
+          },
+          {
+            "item": "Dagger",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Boots",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1406
+      }
+    }
+  }
+}

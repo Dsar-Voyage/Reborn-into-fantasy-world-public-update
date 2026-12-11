@@ -1,0 +1,30 @@
+{
+  "cue_mushroom_forager": {
+    "id": "cue_mushroom_forager",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_mushroom_forager",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Mushroom Forager"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ff]orag|[Mm]ushroom|[Bb]err|[Hh]erb|[Gg]ather|[Pp]ick\\b|[Ff]orest|[Ww]oods|[Bb]asket)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_mushroom_forager',T='Mushroom Forager',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Mushroom Forager: in woods and wild ground the character sees the food and medicine others walk past: which mushroom heals, which one kills, which one makes a goblin sing. Extra result: they gather a basket worth 3 to 15 Gold to a kitchen (more to an alchemist for the dangerous ones), find one useful herb for a wound or a fever, and warn the party off one deadly look-alike. Kitchens pay; alchemists ask no questions; goblins follow at a respectful distance.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 406
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q05_silkdeep_cocoon": {
+    "id": "q05_silkdeep_cocoon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_silkdeep_cocoon",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Silkdeep Gully"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Webbed Bridge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Cut Down the Humming Cocoon",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Webbed Bridge, asking for a permit, for work, or for news of the missing ranger patrol?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Cut Down the Humming Cocoon"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): at the permit desk the Court ranger stops chalking her slate of days and asks the party straight out. One of her patrol is wrapped alive in the Cocoon Gallery and can still hum; the Matron re-forms at the new moon in four nights. The Court pays 200 Gold through the Guild runner, who adds 50 for the second ranger. Before anything else she checks their packs for fire and drops any she finds in the jar. The player may refuse; she then asks the next party sitting in the moss."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 191
+      }
+    }
+  }
+}

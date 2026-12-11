@@ -1,0 +1,30 @@
+{
+  "cue_core_polisher": {
+    "id": "cue_core_polisher",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_core_polisher",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Core Polisher"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Cc]ore|[Pp]olish|[Gg]em|[Jj]ewel|[Cc]rystal|[Gg]low|[Cc]rack|[Ss]hine|[Rr]ing)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_core_polisher',T='Core Polisher',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Core Polisher: when a monster core, gem or crystal is in hand, the character reads its glow like a jeweller: cracked or whole, rank by colour, stored mana by depth. Extra result: a core they clean sells at its true worth, often a few Gold above the raw price (an E-rank core near 10 instead of 8), and they spot a cracked or faked one at a glance. Merchants send them their stock; nobles ask whether their goblin-heart pendant is real.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 393
+      }
+    }
+  }
+}

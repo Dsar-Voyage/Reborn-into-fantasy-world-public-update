@@ -1,0 +1,49 @@
+{
+  "q04_grave_caretaker": {
+    "id": "q04_grave_caretaker",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_grave_caretaker",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Grave of the Third Hero"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Mossy Stone"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Caretaker Sits on the Grave",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Grave of the Third Hero, visiting the stone, talking to the caretaker or the priest, rather than just passing on the road?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Caretaker Sits on the Grave"
+          },
+          {
+            "type": "story",
+            "instruction": "GRAVE OF THE THIRD HERO (once): at the top of the hill the elderly caretaker sits squarely on the grave with a flask and a blanket, the Church priest stands three paces off holding a spade and a writ, and two knights study their boots. Both of them turn to the party with relief. The priest offers 40 Gold for help; the caretaker offers a sweet, and later 3 Gold and the tin. The party may decline and simply sign the guestbook."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 163
+      }
+    }
+  }
+}

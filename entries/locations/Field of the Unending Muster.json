@@ -1,0 +1,56 @@
+{
+  "Field of the Unending Muster": {
+    "id": "Field of the Unending Muster",
+    "components": {
+      "Location": {
+        "name": "Field of the Unending Muster",
+        "basicInfo": "The Field of the Unending Muster is a battlefield of the Second Border War on both banks of the Marchwater in the south of the Western Marches, where the river runs wide and shallow through a flowery meadow before swinging east toward the sea. Marchford is a day's walk south down the river road, Treaty Bridge a little over a day's walk west-south-west upstream, Fort Greywatch about a day and a quarter east-south-east, and the Earthwork Catacombs under two days' walk south-south-west over the gorse hills. A hundred years ago two armies met here, one in Verdanian blue and one in Imperial red, and neither went home.\n\nThey are still here. On the east bank about two thousand dead Verdanian soldiers stand in their overgrown trenches in rotted blue tabards; on the west bank about two thousand dead legionaries hold their lines behind rusted shields in faded red. At every dusk, when a horn that nobody blows sounds from the meadow, both lines charge, meet in No-One's Meadow by the ford, fight until full dark and fall. At dawn they are back in their trenches, standing to arms. The Third Border War was fought around them, both sides taking a detour; the treaty was signed forty years ago, but nobody told the dead, and neither line will be the first to leave the field.\n\nThe skeletons and dead legionaries are D rank, slow by day and fierce at dusk; their officers are C, and they do not attack anyone who stays off the meadow and the trench lips. The Church has blessed the field twice, without effect, and posts a priest each summer to keep the living back. Bone Dust from the trench floors sells at 2 Gold a jar to alchemists, a D core from a fallen skeleton at 25, though the Knight Order and the legion have both asked the Guild not to buy them, and the Guild posts no work here.\n\nLiving families from both banks come to picnic on the ridge to the north and watch the dusk charge, which is the finest spectacle in the Marches. Snack sellers sell roast chestnuts at a copper a cone, lemon ices and honey cakes, a blanket hire is a copper, and on the anniversary night a good spot costs 1 Gold. Children cheer for the colours of their bank, and bookmakers take bets on which line will push the other further. You meet picnicking families, snack sellers, bookmakers, the Church's priest with a bell, historians with notebooks, and the descendants of the fallen, who come to watch their great-grandparents fight. The running gag is the cheering: the dead have learned to hear it, and the line with the louder crowd fights better.",
+        "hiddenInfo": "Happening now: last winter a hard frost cracked the bones of the blue line's rear ranks, and three ranks did not re-form in spring. The red line has pushed the meadow fight a little further east every dusk for a month. The two dead officers in the treaty tent have begun to talk, in voices like dry leaves, and the red officer has told the priest that when his line takes the far trench the campaign resumes and the legion marches east, which by his hundred-year-old orders means Fort Greywatch, then Hajimari. At the current rate the red line takes the blue trench in about nine dusks.\n\nStructural: neither officer will sign the treaty on the table first because its draft says 'signed first by the party suing for peace', and neither will be the one who asked. Both would sign at once if their quills touched the paper at the same moment, which needs a living witness of rank on each side. The blue line accepts reinforcements: anyone who stands in a blue tabard in the trench at dusk is counted, and fights beside the dead until dark, unharmed if they hold the line. The ridge's snack seller with the chestnut barrow is the blue officer's great-granddaughter and has his signet in her apron. Under the tent's floor lies a sealed supply cache of the Second War, still guarded.\n\nIn play: raise living volunteers in blue to hold the line until spring; bring a Verdanian and an Imperial officer of rank to hold the quills together; or out-cheer the other bank on a night when it matters.",
+        "x": -8,
+        "y": 38,
+        "radius": 5,
+        "region": "Western Marches",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 40
+        },
+        "visualTags": [
+          "skeleton soldiers in rotted blue tabards",
+          "dead legionaries behind rusted red shields",
+          "flowery meadow by a shallow ford",
+          "families picnicking on a grassy ridge at dusk",
+          "tattered command tent"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/860b0df7-67e3-4abe-a31e-9adc6dd59430.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Blue Line Trenches": true,
+          "Red Line Trenches": true,
+          "No-One's Meadow": true,
+          "Picnic Ridge": true,
+          "The Unsigned Treaty Tent": true
+        }
+      },
+      "Order": {
+        "order": 85
+      }
+    }
+  }
+}

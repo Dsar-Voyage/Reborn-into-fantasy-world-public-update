@@ -1,0 +1,45 @@
+{
+  "court_chain_royal_ball": {
+    "id": "court_chain_royal_ball",
+    "components": {
+      "TriggerDefinition": {
+        "name": "court_chain_royal_ball",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Engagement Question"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Host the Royal Ball",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Host the Royal Ball"
+          },
+          {
+            "type": "story",
+            "instruction": "COURT INVITATION (once): a letter sealed by the Royal Household's master of ceremonies informs the player's house that it has the honour of hosting this season's ball in the Royal Ballroom. Rival houses already expect it to fail. Deliver it in a few sentences."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
+  }
+}

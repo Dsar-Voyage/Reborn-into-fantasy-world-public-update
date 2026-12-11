@@ -1,0 +1,24 @@
+{
+  "Sense Death Flag": {
+    "id": "Sense Death Flag",
+    "components": {
+      "Ability": {
+        "name": "Sense Death Flag",
+        "description": "Feel a death flag rise: a red marker only you see hovers over a person, a path or a choice that leads to someone dying soon. Grants the bonus to perception and dungeoneering when danger is near. Costs a little mana. It says who and roughly when, not how, and it cannot see flags on anyone above your level or on the Goddess's plans.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Death Flag Sense",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 131
+      }
+    }
+  }
+}

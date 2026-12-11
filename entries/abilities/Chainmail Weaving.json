@@ -1,0 +1,24 @@
+{
+  "Chainmail Weaving": {
+    "id": "Chainmail Weaving",
+    "components": {
+      "Ability": {
+        "name": "Chainmail Weaving",
+        "description": "Weave a chainmail shirt over a week: draw wire, wind it on a mandrel, cut the rings, and close each one by hand through four of its neighbours. The finished shirt turns slashing damage from swords, axes and claws for its wearer. Each ring is hand-closed and your fingers ache for days afterwards. Costs a week and about thirty Gold of wire. Chainmail does little against crushing blows or a thrusting point driven hard, and it rusts in a week of rain unless oiled. A shirt of your own make is the pride of any new adventurer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "armorsmithing",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1006
+      }
+    }
+  }
+}

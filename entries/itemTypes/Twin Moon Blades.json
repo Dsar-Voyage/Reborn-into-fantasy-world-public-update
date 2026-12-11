@@ -1,0 +1,30 @@
+{
+  "Twin Moon Blades": {
+    "id": "Twin Moon Blades",
+    "components": {
+      "ItemDefinition": {
+        "name": "Twin Moon Blades",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A pair of curved short swords, one silver and one gold, shaped like crescent moons. Built for spinning, flashing two-handed fighting, they deal slashing damage. In the sun they dazzle; in a dungeon they mostly look expensive. A thief always wants the gold one. About 75 Gold the pair. [ Court of the Pearl Throne smith | Fine | Both hands ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "dual_wielding",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 333
+      }
+    }
+  }
+}

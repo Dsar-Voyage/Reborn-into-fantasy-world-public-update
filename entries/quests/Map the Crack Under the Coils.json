@@ -1,0 +1,33 @@
+{
+  "Map the Crack Under the Coils": {
+    "id": "Map the Crack Under the Coils",
+    "components": {
+      "Quest": {
+        "name": "Map the Crack Under the Coils",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the scholar of the Serpent Watchers' Raft, through an Adventurer's Guild contract",
+        "mainObjective": "Dive to the Sleeping Coils and map the crack in the trench floor without waking the serpents",
+        "questLocation": "Winter Serpent Trench",
+        "questStatement": "A-rank contract: the serpents of Winter Serpent Trench are waking in the depth of winter, the Boiling Bulge turns twice a day and the hum has changed pitch. The Guild wants divers at three hundred fathoms to look at the floor under the sleeping coils, and it pays A-rank rates because nobody will go down for less.",
+        "questDesignBrief": "A stealth dive among hundreds of sleeping C and B rank serpents. The party needs water-breathing charms, a ward against cold and a plan for light, since a lamp shone in a sleeping eye wakes it. Stealth, swimming, magic that dims or warms, and merfolk guides who know the coils all help; a fight down there is the whole trench waking slowly and then all at once. The map, once made, shows a fissure running west toward the Boiling Shallows and warm water rising through the coils. The merfolk know what sleeps in the lowest cut and will tell only a party that promises not to report it to the Guild.\nComplication: the kraken sleeps in the lowest cut under a blanket of serpents and does not like warm water either, and the crack runs straight toward it.\nPays: the Guild pays 1,500 Gold for the map through the raft, 500 more for a flask of the warm water; the merfolk pay nothing and offer a secret kept.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party has dived to the floor of Winter Serpent Trench, mapped the crack under the Sleeping Coils and delivered the map to the raft's scholar or the Guild, and has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gear",
+        "status": "hidden",
+        "objectives": {
+          "gear": true,
+          "dive": true,
+          "hW8RX7IZ": true,
+          "SIn-2Uud": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 329
+      }
+    }
+  }
+}

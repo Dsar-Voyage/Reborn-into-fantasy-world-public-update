@@ -1,0 +1,49 @@
+{
+  "q02_twelfth_echo": {
+    "id": "q02_twelfth_echo",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_twelfth_echo",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Chalkmilk Caves"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Milk Pool Mouth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Twelfth Echo Calls Home",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Milk Pool Mouth of the Chalkmilk Caves, talking to the boatmen or the children, or asking about the echoes, rather than just looking in from the boat?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Twelfth Echo Calls Home"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the boatman who rowed the party in shushes them, and from deep inside the caves a man's voice calls a word that might be 'hello'. He says it sounds like a fisherman from the cove, drowned two years back, and that the man's mother has offered 40 Gold of her savings to whoever brings him home or stops the voice. He will not go past the third echo. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
+  }
+}

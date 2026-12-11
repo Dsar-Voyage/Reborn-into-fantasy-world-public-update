@@ -1,0 +1,66 @@
+{
+  "Freshwater Crab": {
+    "id": "Freshwater Crab",
+    "components": {
+      "Trait": {
+        "name": "Freshwater Crab",
+        "description": "🦀 A palm-sized freshwater crab from a clean mountain stream, with a brown shell, two small pincers and eyes on stalks. Your saltwater cousins run a Crab Kingdom on the Wandering Sandbars and never write; you have a flat rock and strong opinions about it. You gain +2 vitality, +1 agility, +20 health, +20 stamina, +10 swimming and +5 to stealth and grappling, you resist slashing and water, and you learn Pincer Grip. You are vulnerable to bludgeoning and lightning: a boot cracks you, and a spark runs straight through a wet shell.",
+        "traitNarrativeEffects": "Freshwater crabs live only in clean water, so villagers who find one take it as a sign the stream is safe to drink, right up until they think of soup. The subject breathes in or out of water while its gills stay damp, so a dry road means a drink at every well. It walks sideways faster than forwards, sees all round on its stalk eyes, hides under a flat stone in a heartbeat and talks in a small clicking voice. Its claws are never hands: it drags, pinches and carries small things, but cannot write, tie a knot or hold a sword. The real danger is size: a boot, a heron, a hungry cook, a child with a bucket. The heart is that it never lets go. Scenes should give them the stream, the rock and the moment someone who laughed at a crab learns about pinches. Portrait: a palm-sized freshwater crab with a smooth rounded brown or olive shell, two small pincers held up, eight thin jointed legs and two black eyes on short stalks, beads of water on the shell; a crab body only, never a person with crab claws.",
+        "skills": [
+          {
+            "skill": "swimming",
+            "modifier": 10
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "grappling",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "agility",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Pincer Grip"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "bludgeoning",
+          "lightning"
+        ],
+        "resistances": [
+          "slashing",
+          "water"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1463
+      }
+    }
+  }
+}

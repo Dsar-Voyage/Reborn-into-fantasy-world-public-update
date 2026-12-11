@@ -1,0 +1,24 @@
+{
+  "Teaching Spellbook": {
+    "id": "Teaching Spellbook",
+    "components": {
+      "Ability": {
+        "name": "Teaching Spellbook",
+        "description": "Write a spellbook so clear, well illustrated and patiently explained that anyone with the right affinity who studies it for a week can learn one spell. Grants the bonus to teaching that spell. Costs a season of writing and a hundred Gold of materials. The Royal Academy of Magic wants royalties and will sue for them. Students without the affinity learn nothing but theory, and a pirated copy with typos produces exciting accidents.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "scribing",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1131
+      }
+    }
+  }
+}

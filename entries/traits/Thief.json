@@ -1,0 +1,66 @@
+{
+  "Thief": {
+    "id": "Thief",
+    "components": {
+      "Trait": {
+        "name": "Thief",
+        "description": "🪙 Quick hands, quicker feet and a flexible view of property. Thieves open locks, lift purses, spot traps and are the reason dungeons pay out. You gain +10 thievery, +5 stealth, +5 perception, +2 luck and +20 stamina, and start with a Dagger, Lockpicks and a Traveler's Cloak. Guards remember faces and the Thieves' Guild expects dues.",
+        "traitNarrativeEffects": "Everyone checks their pockets after reading a thief's Job. In a dungeon they are indispensable (chests, traps, locked doors, loot the knight cannot reach); in a city, a liability with charm. The Thieves' Guild runs the trade and dislikes freelancers; the Merchant's Guild dislikes everyone in it. A thief caught in the open is a thief caught, so fights are avoided or ended early. Portrait: a hooded cloak, light practical clothes with many pockets and pouches, a dagger at the belt, lockpicks or small tools visible at the wrist or hip, soft boots.",
+        "skills": [
+          {
+            "skill": "thievery",
+            "modifier": 10
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "luck",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Pickpocket",
+          "Trap Sense"
+        ],
+        "startingItems": [
+          {
+            "item": "Dagger",
+            "quantity": 1
+          },
+          {
+            "item": "Lockpicks",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  }
+}

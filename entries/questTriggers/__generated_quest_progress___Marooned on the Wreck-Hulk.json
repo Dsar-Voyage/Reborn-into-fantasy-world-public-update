@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Marooned on the Wreck-Hulk": {
+    "id": "__generated_quest_progress__/Marooned on the Wreck-Hulk",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Marooned on the Wreck-Hulk",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The two marooned salvagers have been taken safely off The Wreck-Hulk, the egg boat under false colours has been exposed or stopped, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Marooned on the Wreck-Hulk"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 357
+      }
+    }
+  }
+}

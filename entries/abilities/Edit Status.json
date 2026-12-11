@@ -1,0 +1,24 @@
+{
+  "Edit Status": {
+    "id": "Edit Status",
+    "components": {
+      "Ability": {
+        "name": "Edit Status",
+        "description": "Open your own status screen and move points: shift some of one attribute into another for the scene, or hide a line from Appraisal. Blue text rewrites itself under your finger. Costs heavy mana and once per day. You cannot create points, only move them, cannot edit another person's screen, and the Goddess's audit log sees every edit; a bad edit leaves you weak somewhere.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Status Manipulation",
+            "amount": 1
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
+      }
+    }
+  }
+}

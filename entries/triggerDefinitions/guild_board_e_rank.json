@@ -1,0 +1,45 @@
+{
+  "guild_board_e_rank": {
+    "id": "guild_board_e_rank",
+    "components": {
+      "TriggerDefinition": {
+        "name": "guild_board_e_rank",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Adventurer's Guild Hall"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "quest-status",
+            "questId": "Clear the Goblin Camp",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Clear the Goblin Camp"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST BOARD (once): the party is strong enough for E-rank work, and the receptionist says so while pinning up a promotion-track request: subjugating the goblin camp. Name it and its pay in a sentence or two, then let the player choose. No ceremony."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

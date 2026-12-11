@@ -1,0 +1,45 @@
+{
+  "q04_kelpwood_sinkers": {
+    "id": "q04_kelpwood_sinkers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_kelpwood_sinkers",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Hull Entered in Another Hand"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Catch the Sinkers at the Weed's Edge",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Kelpwood"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Catch the Sinkers at the Weed's Edge"
+          },
+          {
+            "type": "story",
+            "instruction": "TALLYHOOK FOLLOW-UP (once): a Union cutter with a blue pennant finds the party with a sealed note from the Admiral: the sinkers are named, but she needs them caught in the act at the Kelpwood's edge, with proof, before the month is out. 300 Gold, receipt in triplicate, and a Union crew if they want one. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 182
+      }
+    }
+  }
+}

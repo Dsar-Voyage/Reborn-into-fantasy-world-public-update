@@ -1,0 +1,24 @@
+{
+  "Call Dragon": {
+    "id": "Call Dragon",
+    "components": {
+      "Ability": {
+        "name": "Call Dragon",
+        "description": "Call your contracted dragon to the battlefield for a few turns: it arrives with a roar, breathes fire or its own element, and carries you if asked. Costs most of your mana and the dragon's goodwill; once per day. It will not come indoors, underground or where it would die, it takes a turn to arrive, and it has opinions about being called for small things.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Dragon Contract",
+            "amount": 1
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 10
+      },
+      "Template": {},
+      "Order": {
+        "order": 110
+      }
+    }
+  }
+}

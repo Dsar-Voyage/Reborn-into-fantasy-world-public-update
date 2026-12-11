@@ -1,0 +1,43 @@
+{
+  "Guild Receptionist": {
+    "id": "Guild Receptionist",
+    "components": {
+      "Trait": {
+        "name": "Guild Receptionist",
+        "description": "📋 You sit behind the Guild counter, smile, take quest reports and tell adventurers they are not the right rank for the dragon. You gain +10 etiquette and +5 gossip, learn Correct Guildmaster Bow, and start with a Receptionist's Stamp Set. You know every regular's rank, debt and love life, and secretly run the building. Adventurers propose to you weekly; you have a stamp for that. Misusing the stamps is a firing offence.",
+        "traitNarrativeEffects": "The receptionist is the Adventurer's Guild's face, memory and gatekeeper. They decide which notices a party sees, whether a report is complete, whether a reward is paid today or after a second inspection, and whether a new Visitor's strange status screen is a problem for the guildmaster or a curiosity for the clerk. Play the counter as a stage: the smile that hides exhaustion, the stamp that comes down like a gavel, the drawer of rejected proposals. They know which party is falling apart and which F-rank is stronger than their rank says; the Guild trusts them over its records. Etiquette is their armour: a receptionist can refuse a duke so politely he thanks them. Most Guild fights end when they raise their voice. Limits: the rules, the hours and the danger of becoming everyone's confidant. It grows until the guildmaster consults them before deciding anything. Portrait: a wooden case of brass stamps, a neat Guild uniform with a badge at the collar, hair pinned tidily, a bright professional smile.",
+        "skills": [
+          {
+            "skill": "etiquette",
+            "modifier": 10
+          },
+          {
+            "skill": "gossip",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Correct Guildmaster Bow"
+        ],
+        "startingItems": [
+          {
+            "item": "Receptionist's Stamp Set",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 462
+      }
+    }
+  }
+}

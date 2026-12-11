@@ -1,0 +1,24 @@
+{
+  "Guild Map Reading": {
+    "id": "Guild Map Reading",
+    "components": {
+      "Ability": {
+        "name": "Guild Map Reading",
+        "description": "Read any guild map, even the badly drawn ones with a goblin doodled over the river, and know where its mistakes are: the bridge that washed out, the inn that moved, the scale that changes halfway across. Grants the bonus to travel and planning with any map. Costs a few minutes of squinting. The mapmaker will not thank you for pointing it out. A deliberately false map with a magic seal still takes a careful second look.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1137
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Dagger": {
+    "id": "Dagger",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dagger",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A hand-long double-edged blade in a belt sheath: the universal tool of adventurers, cooks, thieves and nobles who never expect to need it. Quick, easy to hide and right for prising out a slime core or cutting a purse string, with no reach to speak of. About 15 Gold. [ Verdanian smiths | Common | Any hand, off hand ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "swordsmanship",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
+  }
+}

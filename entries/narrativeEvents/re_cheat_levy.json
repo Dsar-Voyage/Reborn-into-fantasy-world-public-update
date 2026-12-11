@@ -1,0 +1,28 @@
+{
+  "re_cheat_levy": {
+    "id": "re_cheat_levy",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Unfair Advantage Levy",
+        "targetTurns": 3,
+        "beats": "A tax collector with a royal seal, or something that looks like one, has set up a desk in the square to collect the new Unfair Advantage Levy on cheat skills: one Gold per point of cheat, measured by a brass instrument that beeps. Visitors queue furiously; natives are delighted. The collector wants to assess the player next. The truth is whichever the player uncovers first: a pair of con artists, a real tax nobody understands, or a Crown experiment. The player can pay, argue, prove their cheat is useless, investigate, or expose the levy. The scene ends when the levy is paid, dismissed or exposed.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_cheat_levy_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the levy: if it was a scam, the town returns what was taken and pays the player a tenth of the con artists' purse (about 30 Gold). If it was real, the player gets a stamped receipt that exempts them for a year and becomes the town's unofficial advocate for Visitors."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  }
+}

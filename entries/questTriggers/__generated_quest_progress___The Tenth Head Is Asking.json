@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Tenth Head Is Asking": {
+    "id": "__generated_quest_progress__/The Tenth Head Is Asking",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Tenth Head Is Asking",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The hydra no longer threatens the floodwood's channels, because the shrine bell has been rung and its heads have gone quiet or because it is dead, and the ferry families know which. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Tenth Head Is Asking"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
+      }
+    }
+  }
+}

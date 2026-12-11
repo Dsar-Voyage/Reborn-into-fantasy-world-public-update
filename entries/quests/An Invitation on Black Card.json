@@ -1,0 +1,33 @@
+{
+  "An Invitation on Black Card": {
+    "id": "An Invitation on Black Card",
+    "components": {
+      "Quest": {
+        "name": "An Invitation on Black Card",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the head butler of Villa Duskwater, in person and in tissue paper",
+        "mainObjective": "See the Verdanian heir safely through the midsummer garden party at Villa Duskwater and keep her family out of a treason trial",
+        "questLocation": "Villa Duskwater",
+        "questStatement": "The butlers of Villa Duskwater require an escort for a guest: a noble heir of twenty, invited because she answered last year's black card with a handwritten thank-you note. The Crown, the Demon Lord's Army, a Church inquisitor and a rival noble house are all watching her attendance, and she is coming anyway, with a cake.",
+        "questDesignBrief": "A social escort under four kinds of surveillance. The gentleman in the straw hat is mortified that a thank-you note became a diplomatic incident. Approaches: escort the heir openly by the demon boatman's crossing from the town jetty; arrange for so many witnesses that no one can call it treason; find what the rival house plans to say at the next ball and spoil it; keep the inquisitor's men off the lawn without a fight; or let the gentleman simply thank her for the note in front of a Knight Order patrol, which reports it as 'the usual'. Violence on the lawn turns gossip into evidence.\nComplication: the rival house has paid a servant to slip a demon-script letter into the heir's cake box, and the inquisitor intends to open it on the jetty.\nPays: the butlers pay 140 Gold, counted twice and wrapped in tissue; the heir's family, if they are spared a trial, add 60 Gold and a standing invitation to their own house.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The heir has attended the midsummer garden party at Villa Duskwater and gone home, no charge of treason can stand against her family, and the party is over without bloodshed on the lawn. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "heir",
+        "status": "hidden",
+        "objectives": {
+          "heir": true,
+          "watchers": true,
+          "party": true,
+          "home": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 165
+      }
+    }
+  }
+}

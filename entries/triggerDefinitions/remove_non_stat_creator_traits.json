@@ -1,0 +1,25 @@
+{
+  "remove_non_stat_creator_traits": {
+    "id": "remove_non_stat_creator_traits",
+    "components": {
+      "TriggerDefinition": {
+        "name": "remove_non_stat_creator_traits",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 3
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const P=/^(Portrait Style|Portrait Frame|Body|Hair Pattern|Hair Detail|Facial Hair|Eye Pattern|Outfit|Accessory|Marking|Piercing|Expression|Pose|Background) - /,S=/ (Build|Skin|Hair|Eyes)$/,N=['Bald','Bob Cut','Buzz Cut','Drill Curls','Hair Bun','Hime Cut','Ponytail','Side Ponytail','Twin Braids','Twin Tails','Undercut'];\nconst held=check({type:'player-traits'})||{},found=[];\nfor(const who in held){const list=Array.isArray(held[who])?held[who]:[];for(const t of list){const n=typeof t==='string'?t:(t&&t.name)||'';if(n&&(P.test(n)||S.test(n)||N.indexOf(n)>=0)&&found.indexOf(n)<0)found.push(n);}}\nif(!found.length){skip=true;}else{const batch=found.slice(0,10);for(const n of batch)effects.push({type:'player-traits',operator:'remove',value:n,target:'allPlayers'});const s=storage.visualTraitCleanup||{};s.removed=(s.removed||0)+batch.length;s.tick=check({type:'game-tick'})||0;storage.visualTraitCleanup=s;log('[VISUAL TRAITS] removed '+batch.join(', ')+(found.length>batch.length?'; '+(found.length-batch.length)+' more next turn':''));}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 685
+      }
+    }
+  }
+}

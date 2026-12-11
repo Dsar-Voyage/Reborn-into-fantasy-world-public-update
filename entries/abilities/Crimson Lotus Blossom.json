@@ -1,0 +1,24 @@
+{
+  "Crimson Lotus Blossom": {
+    "id": "Crimson Lotus Blossom",
+    "components": {
+      "Ability": {
+        "name": "Crimson Lotus Blossom",
+        "description": "Petals of flame unfold around one foe like a red lotus, then close on them with a roar: heavy fire damage to a single target. The petals take two turns to bloom, glowing brighter while the target can see exactly what is coming. Costs a heavy slice of mana. A clever foe runs out of the flower before it closes, a water mage can drown it in a burst of steam, and creatures of fire, salamanders and magma slimes, merely enjoy the warmth. Very pretty; Mount Cinder's cults paint it on their banners.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 493
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "Glacierheart Vault": {
+    "id": "Glacierheart Vault",
+    "components": {
+      "Location": {
+        "name": "Glacierheart Vault",
+        "basicInfo": "Glacierheart Vault is a B-rank dungeon grown inside the Glacierheart, a glacier that pours down a high cirque in the east of the Ironhold High Peaks, and its mouth is a blue arch of ice forty paces high where dwarven ice-miners cut the blocks that chill every brewery in Ironhold. The dungeon regrows its walls overnight, so the ice never runs out and the breweries can afford it; the miners treat it as a quarry with monsters and call the work 'harvest'. It lies two days' climb south of the Sawtooth Traverse's Ice-Stair Head, a long day and a half south-west of Skyfang Peak across the snowfields, two days on foot south-east of the Eyrie of the Ninth Wing along the ridges, and two days' descent by ice-stair and cart-rail to Rattlecart Junction. Ice blocks go down by sledge and chute and reach Kettleforge Hall in three days still sharp at the corners.\n\nThe Ironhold Clans hold it, and an Ice Warden of the miners' fellowship keeps the mouth. There is no Guild post: parties apply to the Warden, pay 1 Gold a head for a permit stamped on a slate tag, show a C rank or better on their cards, and owe the Clans a tenth of every core. Cutting crews have right of way on every floor. Everyone must be out by the night bell at dusk, because the walls regrow at night and close every passage with fresh ice; anyone still inside is found in the morning, standing, very surprised and in need of a chisel. Monsters re-form with the walls nightly, and the deep cache refreezes every new moon.\n\nThere are eight floors. Below the Miners' Mouth, the Blue Galleries take floors one to three, with the Frozen Brewery Floor branching off the third; the Ice-Fall Stair spirals down floors four to six; the Troll Warren is the seventh; and the eighth holds the Frost Troll King's Throne and the cache behind it. Ice wraiths and frost slimes at the low end of B haunt the galleries, ice golems (B) guard the brewery copy, frost trolls (B) ambush on the stair and den in the warren, and the boss, a frost troll king at the low end of A, sits on the first barrel of Ironhold Black ever brewed, frozen solid, and does not get up for anyone weaker.\n\nA cut block of glacier ice sells for 3 Gold at the mouth and 6 in the halls; a B-rank core fetches about 400 Gold; frost troll blood and hide go to alchemists and tanners. The cache gives frozen kegs, lost mining gear and cores the size of a fist. At the mouth by day are the Warden, cutting crews in sheepskin and spiked boots, sledge teams, a tea stall at 1 Gold, and parties stamping their feet. Play is harvest escort, rescue of crews caught by the night bell, troll culls and the long attempt on the throne. The running gag is the breweries' order book posted at the mouth, listing who wants how much ice by when, always somehow urgent.",
+        "hiddenInfo": "Happening now: a crew cutting for Kettleforge's autumn order went too deep on the third floor and broke a shaft straight down into the Troll Warren, and frost trolls are climbing it toward the light. Six miners are trapped on the Frozen Brewery Floor behind a troll sitting in the only door, with the night bell five hours off. The Ice Warden has stopped all cutting, and Kettleforge and Hammerdeep have both sent factors to complain, separately and loudly.\n\nStructurally, the dungeon's core is the first barrel. Two thousand years ago the first brewers of Ironhold Black left their first cask to chill in the glacier, and it was strong enough to grow a dungeon round itself. Every brewery in Ironhold still keeps a yeast line descended from that cask, which is why Ironhold Black fights back when served warm. The glacier regrows because the barrel is keeping itself cold. The Frost Troll King is its drinking companion, not its guardian: the trolls are the dungeon's oldest customers, and the King yields the throne to anyone who pours a proper toast from the barrel in the old style, which no living dwarf remembers. Cut too much ice and the barrel warms, the walls stop regrowing and every Black in Ironhold goes flat at once.\n\nIn play: get the six miners out past the seated troll before the night bell entombs them; negotiate a cutting quota between the Warden, the breweries and the Frost Troll King, who has views; find the old toast in the Grudge Archive at Kettleforge and pour it at the throne, or try to carry the first barrel out and end the dungeon, the ice and possibly the beer.",
+        "x": 8,
+        "y": -29,
+        "radius": 5,
+        "region": "Ironhold High Peaks",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Ironhold Clans"
+        ],
+        "npcLevelRange": {
+          "min": 40,
+          "max": 55
+        },
+        "visualTags": [
+          "blue ice arch in a glacier face",
+          "ice-miners sawing glowing blocks",
+          "frozen copy of a brewery in clear ice",
+          "frost trolls in a dome of black ice",
+          "barrel frozen solid under a troll throne"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57e82766-1691-407f-869c-9d2d3cb904c5.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Miners' Mouth": true,
+          "Blue Galleries": true,
+          "Frozen Brewery Floor": true,
+          "Ice-Fall Stair": true,
+          "Troll Warren": true,
+          "Frost Troll King's Throne": true,
+          "First Barrel Cache": true
+        }
+      },
+      "Order": {
+        "order": 56
+      }
+    }
+  }
+}

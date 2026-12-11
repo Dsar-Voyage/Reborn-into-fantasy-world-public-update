@@ -1,0 +1,24 @@
+{
+  "Clockwork Strike Echo": {
+    "id": "Clockwork Strike Echo",
+    "components": {
+      "Ability": {
+        "name": "Clockwork Strike Echo",
+        "description": "Strike a foe cleanly and your last attack repeats itself a heartbeat later, as if time hiccuped: the same swing, arrow or spell lands again with its own damage type, slashing, piercing, fire or any other. Duellists in Valcastra call it unsporting and then try to learn it. Costs mana each time. It needs a clean hit to echo; a blocked or missed strike echoes as a blocked or missed strike. The echo cannot be aimed differently, and a foe who steps aside after the first blow dodges the second.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "time_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 600
+      }
+    }
+  }
+}

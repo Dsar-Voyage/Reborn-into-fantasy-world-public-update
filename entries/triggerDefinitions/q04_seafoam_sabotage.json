@@ -1,0 +1,49 @@
+{
+  "q04_seafoam_sabotage": {
+    "id": "q04_seafoam_sabotage",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_seafoam_sabotage",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Seafoam Stage"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pier Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Accidents on the Seafoam Stage",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Seafoam Stage, queuing, watching a show, shopping at the stalls or asking for work, rather than just passing along the beach?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Accidents on the Seafoam Stage"
+          },
+          {
+            "type": "story",
+            "instruction": "SEAFOAM STAGE (once): at the Pier Gate a harassed Visitor stage manager with a clipboard checks the party's weapons with unusual interest and asks whether they do security. Three accidents in ten days, a dancer through the boards on the last chorus, and the fan club has formed a guard. 50 Gold, E rank, and front-row cushions. Behind him a queue in five colours of coat is watching. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cheat_drop_rate_up": {
+    "id": "cheat_drop_rate_up",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_drop_rate_up",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Drop Rate Up"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Drop Rate Up\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.drop=S.drop||{},s=String(check({type:'story'})||'');if(T<(o[c]==null?-9:o[c])+2||!/\\b(defeated|slain|killed|falls? (dead|still)|dies|dead|dissolves|collapses|bursts|finished off|goes still)\\b/i.test(s)||!/\\b(monster|slime|goblin|wolf|wolves|orc|beast|boar|rabbit|bear|wyvern|spider|lizard|skeleton|zombie|bat|serpent|troll|ogre|kobold|harpy|basilisk|golem|mimic|drake|insect|minotaur|chimera)/i.test(s)){skip=true}else{o[c]=T;if(Math.random()>=0.25){skip=true}else{const e=/\\b(E-rank|D-rank|C-rank|B-rank|orc|ogre|wyvern|troll|minotaur|basilisk|chimera|golem)/i.test(s)?'E-Rank':'F-Rank';effects.push({type:'story',instruction:'DROP RATE UP: the monster '+c+' helped defeat leaves more behind. When it is harvested, add one extra '+e+' Monster Core on top of its normal parts, described plainly. Only if '+c+' actually helped defeat it and it is a monster that drops anything at all.'});}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 467
+      }
+    }
+  }
+}

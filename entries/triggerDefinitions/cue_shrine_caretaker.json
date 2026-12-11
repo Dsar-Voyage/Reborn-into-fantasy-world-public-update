@@ -1,0 +1,30 @@
+{
+  "cue_shrine_caretaker": {
+    "id": "cue_shrine_caretaker",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_shrine_caretaker",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Shrine Caretaker"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]hrine|[Pp]ray|[Oo]ffering|[Ss]pirit|[Ss]weep|[Ll]amp|[Tt]emple|[Gg]host|[Ii]ncense)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_shrine_caretaker',T='Shrine Caretaker',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Shrine Caretaker: at shrines, offerings and anything spiritual the character notices what a priest would miss: the lamp left unlit, the offering eaten by something that is not a fox, the small spirit moving the furniture. Extra result: they can politely ask a minor spirit to stop, help or move along, and the right small offering (a rice cake, a cup of tea) earns its goodwill. The lesser gods know them by name; priests find them practical; a local spirit may follow them home for a day.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 417
+      }
+    }
+  }
+}

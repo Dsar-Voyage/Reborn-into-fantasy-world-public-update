@@ -1,0 +1,24 @@
+{
+  "Steal Skill": {
+    "id": "Steal Skill",
+    "components": {
+      "Ability": {
+        "name": "Steal Skill",
+        "description": "Touch a defeated or helpless target and take one of their skills for yourself, leaving them without it. Dark light runs from their chest to yours and their screen shows a blank line. Costs heavy mana and a day's use. Fails against anyone of higher level, against Unique Skills and against the unwilling who still stand; stealing from the innocent is known to the Church.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Skill Steal",
+            "amount": 1
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 10
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
+  }
+}

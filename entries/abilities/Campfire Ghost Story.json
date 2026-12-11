@@ -1,0 +1,24 @@
+{
+  "Campfire Ghost Story": {
+    "id": "Campfire Ghost Story",
+    "components": {
+      "Ability": {
+        "name": "Campfire Ghost Story",
+        "description": "Tell a campfire tale, the headless knight of Beginner's Forest or the dungeon that ate a merchant, so well that a tired party stays awake and laughing through the night watch. Grants the bonus to performance and to the watch's perception checks for the night. Costs your own rest, since you must keep talking. Told too well, the Healer will not sleep at all and is useless tomorrow, and it does nothing for anyone already asleep.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1257
+      }
+    }
+  }
+}

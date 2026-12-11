@@ -1,0 +1,49 @@
+{
+  "q06_crimsonroot_missing_heir": {
+    "id": "q06_crimsonroot_missing_heir",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_crimsonroot_missing_heir",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Crimsonroot Manor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Blood Bank Salon"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Find the Heir Before the Red Moon",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Blood Bank Salon, donating, taking tea or talking with the staff, rather than just passing through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Find the Heir Before the Red Moon"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): as the nurse hands the party their certificates, tea and 5 Gold, a footman in wine-red livery murmurs that the dowager would be grateful for a word. In a quiet corner of the Salon she explains, with perfect courtesy, that her heir has been missing four nights and the succession ball is in three, and asks the party to look where her own people may not. 700 Gold and a proper invitation. The party may decline; she will thank them for coming all the same."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 237
+      }
+    }
+  }
+}

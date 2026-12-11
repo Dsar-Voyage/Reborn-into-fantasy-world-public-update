@@ -1,0 +1,49 @@
+{
+  "q03_signpost_quickest_way": {
+    "id": "q03_signpost_quickest_way",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_signpost_quickest_way",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Signpost Crossing"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Ranger Hut"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Follow the Quickest Way",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Signpost Crossing's Ranger Hut, eating soup, studying the trail maps, or asking for directions, work or news of lost travellers?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Follow the Quickest Way"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Ranger Hut the weary half-elf ranger ladles nettle soup and, without being asked, taps the board by the door: her own warning about the arm reading 'The quickest way', and under it a rescue request from a Lindmere woman whose brother followed it and has not come back, 40 Gold. On the lookout stump outside the fairies are silent. The ranger asks the party plainly whether they will go. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 139
+      }
+    }
+  }
+}

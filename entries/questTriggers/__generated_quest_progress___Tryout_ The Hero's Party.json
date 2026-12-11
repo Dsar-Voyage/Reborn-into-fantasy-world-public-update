@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: The Hero's Party": {
+    "id": "__generated_quest_progress__/Tryout: The Hero's Party",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: The Hero's Party",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate stood with the Hero's Party through a public crisis, kept the standard up and the Hero on his feet, and every remaining member signed Form P-2 and gave them the emblem. Being thanked from a balcony does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: The Hero's Party"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 483
+      }
+    }
+  }
+}

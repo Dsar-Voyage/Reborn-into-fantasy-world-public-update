@@ -1,0 +1,24 @@
+{
+  "Protagonist's Rallying Cry": {
+    "id": "Protagonist's Rallying Cry",
+    "components": {
+      "Ability": {
+        "name": "Protagonist's Rallying Cry",
+        "description": "A shout that cracks across the battlefield and brings every fallen ally back to their feet for one more turn of fighting, swords up, wounds forgotten. Grants the bonus to leadership and restores a little health and stamina to every ally who can hear you. Once a fight; costs all your remaining stamina and your voice, which is gone for the rest of the day. Allies who are truly dead do not rise. Soldiers across the Kingdom tell the story and swear they heard it themselves.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1253
+      }
+    }
+  }
+}

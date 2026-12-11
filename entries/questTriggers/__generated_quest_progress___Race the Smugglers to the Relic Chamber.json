@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Race the Smugglers to the Relic Chamber": {
+    "id": "__generated_quest_progress__/Race the Smugglers to the Relic Chamber",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Race the Smugglers to the Relic Chamber",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Relic Chamber's reliquaries have been brought out in the spring-tide window and delivered to Teague Ashwell or another owner the party chose, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Race the Smugglers to the Relic Chamber"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

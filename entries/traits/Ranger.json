@@ -1,0 +1,66 @@
+{
+  "Ranger": {
+    "id": "Ranger",
+    "components": {
+      "Trait": {
+        "name": "Ranger",
+        "description": "🌲 Wilderness, tracks and a bow for when words fail: rangers guide caravans, hunt monsters through the Beginner's Forest and know which mushrooms are dinner. You gain +10 tracking, +5 archery, +5 survival, +2 vitality and +20 stamina, and start with a Longbow, a Traveler's Cloak and Rope. Cities make you itch and courtly manners are not in the kit.",
+        "traitNarrativeEffects": "Rangers are the party's eyes outside the walls: they read a day-old trail, find water, hear the thing in the brush and camp where nothing will eat them. Inside a city they are a woodsman in a bad mood. Nobles hire them for hunts and the Guild for escorts; their loyalty is to the party and the land before any crown. Dungeons blunt their tracking: stone keeps few footprints. Portrait: a hooded travelling cloak in muted greens or browns, a longbow and quiver, leather armour, a knife at the belt, rope or a coiled line, worn boots.",
+        "skills": [
+          {
+            "skill": "tracking",
+            "modifier": 10
+          },
+          {
+            "skill": "archery",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Track Prey",
+          "Camouflage"
+        ],
+        "startingItems": [
+          {
+            "item": "Longbow",
+            "quantity": 1
+          },
+          {
+            "item": "Traveler's Cloak",
+            "quantity": 1
+          },
+          {
+            "item": "Rope",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

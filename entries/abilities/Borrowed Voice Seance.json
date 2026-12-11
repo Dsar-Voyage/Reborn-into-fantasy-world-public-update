@@ -1,0 +1,24 @@
+{
+  "Borrowed Voice Seance": {
+    "id": "Borrowed Voice Seance",
+    "components": {
+      "Ability": {
+        "name": "Borrowed Voice Seance",
+        "description": "Let a willing ghost borrow your mouth for one conversation: it speaks through you in its own voice, words and manners, so a widow can talk to her husband or a guild can question its dead guildmaster. You remember every word. Costs mana and a little willpower, and your voice is hoarse for a day afterwards. The ghost must agree and can leave whenever it likes. It cannot use your hands, and a ghost who lies in life will lie in death too.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spirit_channeling",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 681
+      }
+    }
+  }
+}

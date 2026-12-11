@@ -1,0 +1,24 @@
+{
+  "Poison Ivy Grove": {
+    "id": "Poison Ivy Grove",
+    "components": {
+      "Ability": {
+        "name": "Poison Ivy Grove",
+        "description": "Seed a stretch of ground with poisonous vines that grow knee-high in a minute: anyone walking through without your leave takes poison and nature damage and itches for an hour. The grove lasts a day and costs a large share of mana, plus a pouch of seeds bought at Thornwitch Cottage for twelve Gold. It cannot tell an innocent traveller from a bandit, so mark it. Fliers, fire and anyone patient enough to walk around it are unaffected, and local farmers will not thank you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 628
+      }
+    }
+  }
+}

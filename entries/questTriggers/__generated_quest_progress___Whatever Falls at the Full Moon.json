@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Whatever Falls at the Full Moon": {
+    "id": "__generated_quest_progress__/Whatever Falls at the Full Moon",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Whatever Falls at the Full Moon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The full moon has passed at Ashring Field, and whatever fell into the Scorched Circle was met by the party before the legion took charge of it, or the party ensured nothing fell at all. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Whatever Falls at the Full Moon"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
+      }
+    }
+  }
+}

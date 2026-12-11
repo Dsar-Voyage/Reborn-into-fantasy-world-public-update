@@ -1,0 +1,30 @@
+{
+  "cheat_misfortune_lightning_rod_switch": {
+    "id": "cheat_misfortune_lightning_rod_switch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_misfortune_lightning_rod_switch",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Misfortune Lightning Rod"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]ightning [Rr]od|[Mm]isfortune"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Misfortune Lightning Rod\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');const o=S.rod=S.rod||{};if(!W.length){skip=true}else if(/\\b(stop|off|suppress|hold|switch|turn|block|let go)\\w*/i.test(AT)&&!/\\b(back on|resume|again)\\b/i.test(AT)){o.off=T+12;effects.push({type:'story',instruction:'MISFORTUNE LIGHTNING ROD: '+W[0]+' stops drawing the bad luck for this scene. Ordinary luck returns to everyone nearby, and things get visibly worse for the party at once. Show it.'});}else if(/\\b(back on|resume|again|start)\\b/i.test(AT)){o.off=0;effects.push({type:'story',instruction:'MISFORTUNE LIGHTNING ROD: the bad luck flows back into '+W[0]+'. One line.'});}else skip=true;"
+      },
+      "Template": {},
+      "Order": {
+        "order": 469
+      }
+    }
+  }
+}

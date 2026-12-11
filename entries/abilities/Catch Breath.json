@@ -1,0 +1,24 @@
+{
+  "Catch Breath": {
+    "id": "Catch Breath",
+    "components": {
+      "Ability": {
+        "name": "Catch Breath",
+        "description": "Steady yourself mid-fight and recover a portion of stamina and a little health in one deep breath. Shoulders drop, a long exhale, and the colour returns to your face. Costs the turn's movement. It does not clear poison, bleeding or curses, cannot be used twice in the same fight, and leaves you still for a heartbeat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Second Wind",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 174
+      }
+    }
+  }
+}

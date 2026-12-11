@@ -1,0 +1,24 @@
+{
+  "Wind Push": {
+    "id": "Wind Push",
+    "components": {
+      "Ability": {
+        "name": "Wind Push",
+        "description": "Thrust a palm and a shove of air hits a foe like a running dog: light wind damage and a step backwards, enough to knock a goblin off a ledge or a horned rabbit out of the air. Costs a little mana. Heavy things, ogres, golems and anyone braced behind a shield, just lean into it and keep coming. It cannot lift a foe off the ground, and fired into a headwind it barely arrives. Good for creating space, poor for winning anything.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 513
+      }
+    }
+  }
+}

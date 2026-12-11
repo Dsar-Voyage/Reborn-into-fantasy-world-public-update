@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Mild, Which Is Hot": {
+    "id": "__generated_quest_progress__/Mild, Which Is Hot",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Mild, Which Is Hot",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The fishing crews have eaten a pot of Mild cooked by the player at the Cliffside Curry House, and the owner has either taught them the recipe or sent them away. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Mild, Which Is Hot"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 405
+      }
+    }
+  }
+}

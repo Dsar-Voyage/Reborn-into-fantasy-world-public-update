@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Census Return for Colony Nine": {
+    "id": "__generated_quest_progress__/A Census Return for Colony Nine",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Census Return for Colony Nine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Counted Cellars' census return has been delivered to the census office in Valcastra and accepted or formally refused, and the party has brought word back to the dungeon's boards. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Census Return for Colony Nine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mo_boss_turn": {
+    "id": "mo_boss_turn",
+    "components": {
+      "TriggerDefinition": {
+        "name": "mo_boss_turn",
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Ss]tagger|[Rr]eel|[Ww]ound|[Cc]rack|[Ll]imp|[Ff]alter|[Bb]uckl|[Ss]hatter|[Gg]roan|[Hh]owl"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "skip=true;try{const T=check({type:'game-tick'}),M=(storage.mo&&typeof storage.mo==='object')?storage.mo:(storage.mo={});const s=String(check({type:'story'})||'');const G=storage.diveGuardian===true,gq=((storage.dive||{}).run||{}).gq||{},bm=s.match(new RegExp(\"\\\\b(boss|floor guardian|guardian of|heavenly king|demon lord|dungeon master|warlord|chieftain|matriarch|alpha|elite|(goblin|orc|kobold|slime|bandit|lich|ogre|troll) (king|queen|lord|chief)|named (monster|beast)|ancient dragon|elder dragon|Ashdown|Gertrude|Eustace|Hekkara|Vorrhak|Dakka|Morikawa|Ossiander|Hortense)\\\\b\",'i'));if((G||bm)&&!/\\b(defeated|bursts? into (a )?core|surrenders?|yields|gives up|falls (still|silent) for good|is beaten)\\b/i.test(s)){const L=String(check({type:'party-location'})||''),k=(L+'|'+(G&&gq.nm?gq.nm:bm[0])).slice(0,90),BP=M.bp=M.bp||{};for(const x of Object.keys(BP))if(T>BP[x]+60)delete BP[x];if(!(k in BP)){BP[k]=T;const X=[\"sheds its outer armour or hide and shows a glowing seam beneath, faster now and badly exposed at that seam\",\"flies into a rage: it hits harder and wider, and stops guarding one flank at all\",\"splits into two smaller, quicker halves that must both be stopped, each weaker than the whole\",\"changes the ground itself (a flooded floor, falling stones, a ring of fire or thick fog) and fights from it\",\"calls minions or loose debris to its side and spends its own turns protecting one particular spot\",\"switches to a ranged pattern with a long, readable wind-up before each big attack\",\"turns to defence, curling around something it values, which is now its weak point\",\"takes on a new element or stance, resisting what hurt it so far and fragile against its opposite\"],i=Math.floor(Math.random()*X.length),nm=G&&gq.nm?gq.nm:bm[0];effects.push({type:'story',instruction:'SECOND FORM: the boss in this fight ('+nm+') is losing and changes the rules once: on its next action it '+X[i]+'. Show it as a held moment of sharp detail fitted to this boss. The new form has one weakness; a character who looks for it (perception, monster_lore or appraisal, or a cheat that reads monsters) and succeeds learns what it means, and nobody is told unasked. Tactics and look change, never its level, health or the engine\\'s results, and only once this fight. If the boss is already down or is an ordinary monster, ignore this.'});log('[MO] form '+i+' '+k);skip=false}}}catch(e){skip=true}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 636
+      }
+    }
+  }
+}

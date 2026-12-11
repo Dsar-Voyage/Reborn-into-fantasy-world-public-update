@@ -1,0 +1,49 @@
+{
+  "Rainspout Gargoyle": {
+    "id": "Rainspout Gargoyle",
+    "components": {
+      "Trait": {
+        "name": "Rainspout Gargoyle",
+        "description": "🌧️ Rainspout Gargoyle (Gargoyle Pup, rain path): your mouth becomes a gutter spout that drinks rain and spits it hard enough to topple a man. +2 vitality, +1 strength, +30 health, +10 water_magic; learn Gutter Spout. At level 30 it becomes Floodgate Gargoyle.",
+        "traitNarrativeEffects": "Rain days are the subject's happiest, and passers-by stop standing under it. Portrait: a hound-sized dark wet-stone gargoyle with a wide gutter-spout mouth, water dripping from its jaw and stone wings.",
+        "skills": [
+          {
+            "skill": "water_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          },
+          {
+            "attribute": "strength",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Well-Rope Climb",
+          "Gutter Spout"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1450
+      }
+    }
+  }
+}

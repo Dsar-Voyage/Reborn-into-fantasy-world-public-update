@@ -1,0 +1,62 @@
+{
+  "health": {
+    "id": "health",
+    "components": {
+      "Resource": {
+        "name": "health",
+        "initialValue": 90,
+        "maxValue": 90,
+        "rechargeRate": 0,
+        "restRechargeMultiplier": 1,
+        "color": "#ef4444",
+        "gainPerLevel": 14,
+        "isHealth": true,
+        "usageInstructions": "Health (HP) is the status screen's life bar. It changes only when a character takes explicit injury: a blade, a claw, a spell that lands, a fall, poison, a curse. Use integer values.\n\n--- DAMAGE SEVERITY RANGES ---\nNo Health Loss (0): missed, parried, blocked by a shield or barrier, dodged, resisted, or too weak to pass an established defense (a slime's nudge against plate armor).\nGraze (5-10): glancing cut, shallow burn, a goblin's club off the shoulder, a weak spell through cover.\nLight Hit (12-22): clean shallow wound, solid punch, novice spell, arrow graze, bite from a small monster.\nStandard Hit (24-40): real combat wound from a trained adventurer or a C-rank monster, a direct Fireball, a spear thrust that gets through.\nHeavy Hit (42-65): an A-rank sword technique, an orc chieftain's axe, a wyvern's tail, a lightning spell at full power.\nSevere Hit (66-100): a demon general's strike, dragon breath at the edge, a boss monster's signature attack.\nCatastrophic (100+): a Demon Lord or an elder dragon landing cleanly; only for level 60+ sources against a target that could not avoid it.\n\n--- MODIFIERS ---\nLevel gap: a source 15+ levels above its target steps up one band; 15+ below steps down one. Resistances halve, vulnerabilities add half again, immunities zero the hit. Armor and barriers reduce by their stated amount. An S Rank adds one band. A D Rank lands a reduced hit. A finishing blow stated in the action on a defenseless or vastly weaker target may take the whole bar.\n\n--- RECOVERY ---\nHP does not recharge during a turn. Low Healing Potion restores 30, Mid 70, High 150. Heal restores by the caster's healing_magic. A night at an inn restores about a third; a week of rest restores all. Being at 0 HP means defeat (see death handling), not an instant erasure."
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  },
+  "stamina": {
+    "id": "stamina",
+    "components": {
+      "Resource": {
+        "name": "stamina",
+        "initialValue": 45,
+        "maxValue": 45,
+        "rechargeRate": 4,
+        "restRechargeMultiplier": 3,
+        "color": "#22c55e",
+        "gainPerLevel": 5,
+        "isHealth": false,
+        "usageInstructions": "Stamina (SP) is spent by the body: sword techniques, sprinting, dodging, climbing, carrying, bracing a shield, a long day on the road, a martial artist's Ki Burst. Use integer values.\n\n--- STAMINA COST RANGES ---\nNo Cost (0): standing, talking, walking, eating, a slow careful search. A cheat whose own rule already charged it this turn (a Gacha Skill pull, Healing Light's Full Heal): never charge it again.\nMinor (2-4): a quick dodge, a short sprint, one light attack, vaulting a fence, a single sword swing.\nModerate (5-8): a normal melee exchange, repeated dodges, a weapon technique like Blade Flash or Shield Bash, climbing under pressure, carrying a wounded companion.\nHeavy (9-14): a prolonged fight at full effort, Rampage, a forced march, an all-out technique, hauling a cart out of mud.\nExtreme (15+): fighting past exhaustion, a desperate final technique, running a dungeon floor without rest.\nAt 0 SP the character is winded: no techniques, slower movement, penalties until they rest.\n\n--- RECOVERY ---\nStamina returns each turn, quickly when resting, eating or sleeping. Stamina Potion restores 25. A hearty meal from a Chef restores more. Elves and Catkin tire slower; Dwarves and Oni carry further."
+      },
+      "Template": {},
+      "Order": {
+        "order": 1
+      }
+    }
+  },
+  "dj67YMBP": {
+    "id": "dj67YMBP",
+    "components": {
+      "Resource": {
+        "name": "mana",
+        "initialValue": 40,
+        "maxValue": 40,
+        "rechargeRate": 3,
+        "restRechargeMultiplier": 3,
+        "color": "#3b82f6",
+        "gainPerLevel": 6,
+        "isHealth": false,
+        "usageInstructions": "Mana (MP) is spent by magic and Unique Skills: casting, sustaining a barrier, enchanting, summoning, appraising, teleporting, any cheat with a stated mana cost. Use integer values.\n\n--- MANA COST RANGES ---\nNo Cost (0): passive racial senses, reading your own status, holding an unused staff, a cheat described as passive (Appraisal Eye's glance at an item, Item Box storing a small object). A cheat whose own rule already charged it this turn (a Gacha Skill pull, Healing Light's Full Heal): never charge it again.\nMinor (2-4): a light spell, a cantrip-scale Fireball, a short Appraise of a person, a brief Mana Shield, a small Heal.\nModerate (5-9): a full combat spell (Fireball, Ice Lance, Thunderbolt), Heal on a serious wound, Summon Familiar, Imbue Weapon, a Short Warp.\nHeavy (10-16): Flame Wall or Frost Field over an area, Grand Barrier, Raise Skeleton, Teleport a party, a cheat's active use at full strength.\nExtreme (17-30): Grand Spell, Full Heal, Stop Time, Create Object of real size, Call Dragon, anything the ability text calls exhausting.\nOver-limit: a spell that would take mana below 0 fails or fizzles weakly; at 0 the caster is dizzy and cannot cast until some recovers. Mana Overflow and similar cheats change the ceiling, not this rule.\n\n--- RECOVERY ---\nMana returns slowly each turn, faster when resting, meditating or sleeping. Mana Potion restores 30. A night's sleep restores all."
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
+      }
+    }
+  }
+}

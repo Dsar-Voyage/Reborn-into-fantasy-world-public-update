@@ -1,0 +1,24 @@
+{
+  "Wall-Kick Rebound": {
+    "id": "Wall-Kick Rebound",
+    "components": {
+      "Ability": {
+        "name": "Wall-Kick Rebound",
+        "description": "Kick off a wall to change direction in mid-air, climbing a narrow gap between two walls in a few bounds or reaching a ledge, a window or a chandelier no one else can reach, with the bonus to the jump. Costs stamina for each kick. It needs a wall, or a tree trunk, or a pillar, and a sturdy one; rotten wood, slick ice or a mimic pretending to be a wall gives way, and the landing at the top is still your problem.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
+      }
+    }
+  }
+}

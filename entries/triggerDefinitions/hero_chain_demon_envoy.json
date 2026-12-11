@@ -1,0 +1,50 @@
+{
+  "hero_chain_demon_envoy": {
+    "id": "hero_chain_demon_envoy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hero_chain_demon_envoy",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 12
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "First Expedition of the Hero"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Demon Lord's Envoy",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Demon Lord's Envoy"
+          },
+          {
+            "type": "story",
+            "instruction": "HERO'S CHAIN (once): word reaches the Hero that a ship under a truce flag has docked at Port Town Marisol carrying an envoy of the Demon Lord, and the Crown wants its Hero there to receive the message and keep the envoy alive. A few sentences, then the player's choice."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
+      }
+    }
+  }
+}

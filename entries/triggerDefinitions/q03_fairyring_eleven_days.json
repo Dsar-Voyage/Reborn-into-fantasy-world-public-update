@@ -1,0 +1,49 @@
+{
+  "q03_fairyring_eleven_days": {
+    "id": "q03_fairyring_eleven_days",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_fairyring_eleven_days",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Fairy Ring Glade"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bargaining Stump"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Eleven Days Inside the Ring",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at Fairy Ring Glade's Bargaining Stump, trading with the fairies, watching the ring, or asking about work or the dancing party?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Eleven Days Inside the Ring"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Bargaining Stump the fairy queen Bluebell rises to the party's eye level, yawns behind her hand, denies it by decree, and points her needle sceptre at the ring, where four adventurers dance in a slow happy spiral, faintly transparent. Eleven more days, she says, unless someone has a better trade: a song nobody in the Hollows has heard. A chalk slate copies the families' 120 Gold reward from Lindmere. The player may refuse, very carefully."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 146
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q07_redleaf_two_moons": {
+    "id": "q07_redleaf_two_moons",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_redleaf_two_moons",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Redleaf Visitors' Rest"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Translation Desk"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Newcomer with Two Moons",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at Redleaf Visitors' Rest, sitting at the Translation Desk, or asking the Lodge clerk for news, forms or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Newcomer with Two Moons"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Lodge clerk squints up from a letter in demon script, offers a boiled sweet from the jar and asks if the party has a few days. A newcomer in a coat of fish-scale cloth, from a world with two moons, is cheerfully filling in her eleventh form on the veranda, and the Lodge elders are arguing by letter about whether she counts. The clerk pays 60 Gold and a month's bunk for proof before the next letter. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 281
+      }
+    }
+  }
+}

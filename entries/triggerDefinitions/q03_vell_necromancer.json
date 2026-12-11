@@ -1,0 +1,49 @@
+{
+  "q03_vell_necromancer": {
+    "id": "q03_vell_necromancer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_vell_necromancer",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Vell Manor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Blue Tea Parlour"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Necromancer Who Keeps Visiting",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sitting in Vell Manor's Blue Tea Parlour, taking tea, resting between rooms, or asking the ghost-maid questions about the house or its visitors?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Necromancer Who Keeps Visiting"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): in the Blue Tea Parlour the ghost-maid, Prudence Hollyhock, pours the party's tea and, asked anything about the house, answers that and also, unusually, that a young gentleman from the Academy calls every Fifthday to bind the staff, and that she has laid him a cup. She looks with visible hope for the right question. If the party asks, she adds that the Academy has posted 25 Gold for him in Haverly. The player may refuse; she will dim the lamps a little."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
+  }
+}

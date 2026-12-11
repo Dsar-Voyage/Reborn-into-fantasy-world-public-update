@@ -1,0 +1,40 @@
+{
+  "Cursed Dancing Boots": {
+    "id": "Cursed Dancing Boots",
+    "components": {
+      "ItemDefinition": {
+        "name": "Cursed Dancing Boots",
+        "category": "Armor",
+        "description": "Red leather boots with silver buckles that make every step light and every leap effortless. Whenever music plays within earshot, a busker, a hymn, a war drum, they dance, and so does the wearer, gracefully and without stopping until the music does. Only the Church can get them off, about 150 Gold, and the priest asks the choir to wait outside. [ Festival cobbler, long ago | Cursed | Any feet ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 10
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "performance",
+            "value": 3
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "value": 1
+          }
+        ],
+        "mediaContent": "",
+        "slot": "feet"
+      },
+      "Template": {},
+      "Order": {
+        "order": 160
+      }
+    }
+  }
+}

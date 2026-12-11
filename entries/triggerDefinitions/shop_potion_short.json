@@ -1,0 +1,39 @@
+{
+  "shop_potion_short": {
+    "id": "shop_potion_short",
+    "components": {
+      "TriggerDefinition": {
+        "name": "shop_potion_short",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Bb]uy|[Pp]urchase)\\b(?![^.?!]*\\b([Mm]id|[Hh]igh)\\b)[^.?!]*[Hh]ealing [Pp]otion"
+          },
+          {
+            "type": "player-item",
+            "item": "Gold",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "SHOP COUNTER: a Low Healing Potion is 10 Gold and the buyer holds less than that, so no sale happens and nothing changes hands. The clerk names the price, keeps the vial on the shelf and mentions the Guild's F-rank board."
+          }
+        ],
+        "recurring": true
+      },
+      "Template": {},
+      "Order": {
+        "order": 688
+      }
+    }
+  }
+}

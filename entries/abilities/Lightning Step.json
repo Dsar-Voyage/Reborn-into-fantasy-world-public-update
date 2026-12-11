@@ -1,0 +1,24 @@
+{
+  "Lightning Step": {
+    "id": "Lightning Step",
+    "components": {
+      "Ability": {
+        "name": "Lightning Step",
+        "description": "Move as a bolt: cross the room before anyone blinks and strike with the bonus, leaving a crackling afterimage. Costs mana and stamina and jolts your own joints; use it twice in a row and your hands shake. Gravity and earth magic can ground you mid-step, and you cannot carry anyone.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Lightning Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
+  }
+}

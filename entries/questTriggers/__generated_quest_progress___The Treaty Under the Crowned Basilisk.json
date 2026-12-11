@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Treaty Under the Crowned Basilisk": {
+    "id": "__generated_quest_progress__/The Treaty Under the Crowned Basilisk",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Treaty Under the Crowned Basilisk",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The signed treaty renewal has been presented at the Abyss rim before it expired. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Treaty Under the Crowned Basilisk"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 271
+      }
+    }
+  }
+}

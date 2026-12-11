@@ -1,0 +1,24 @@
+{
+  "Poisoned Cup Trace": {
+    "id": "Poisoned Cup Trace",
+    "components": {
+      "Ability": {
+        "name": "Poisoned Cup Trace",
+        "description": "Find which cup, dish or bottle at a table was poisoned, when the poison went in and by whose hand, from rim stains, smells and the order of service. Grants the bonus to investigation and clears suspicion from the innocent at the table. Once a scene; you never taste anything, which is the whole point. It identifies poison damage that has already been done but does not cure it, and magical poisons that leave no trace need alchemy or healing magic.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1334
+      }
+    }
+  }
+}

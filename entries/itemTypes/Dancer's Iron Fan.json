@@ -1,0 +1,30 @@
+{
+  "Dancer's Iron Fan": {
+    "id": "Dancer's Iron Fan",
+    "components": {
+      "ItemDefinition": {
+        "name": "Dancer's Iron Fan",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A folding fan of thin iron ribs under painted silk, a crane in flight across its face. Shut, it parries a blade; open, its edges cut; snapped wide, it throws a small gust that scatters dust, sparks and an opponent's footing. It is weighted for dancing, not brawling, and a heavy axe will fold the ribs. Troupes in Aurelis sell them in matched pairs for festivals. About 50 Gold. [ Starlight Idol Troupe prop maker | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 230
+      }
+    }
+  }
+}

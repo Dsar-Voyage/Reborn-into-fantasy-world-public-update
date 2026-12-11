@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Neutral Palate for an Old Grudge": {
+    "id": "__generated_quest_progress__/A Neutral Palate for an Old Grudge",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Neutral Palate for an Old Grudge",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The grudge between Kettleforge Hall and Hammerdeep Hall has been settled by a contest the party judged honestly, or by a combat or gift the party brought about, and the Grudge Archive has recorded the settlement. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Neutral Palate for an Old Grudge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      }
+    }
+  }
+}

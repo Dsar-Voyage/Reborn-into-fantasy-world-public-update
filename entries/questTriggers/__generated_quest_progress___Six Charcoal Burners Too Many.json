@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Six Charcoal Burners Too Many": {
+    "id": "__generated_quest_progress__/Six Charcoal Burners Too Many",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Six Charcoal Burners Too Many",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The six deserters have reached the Knight Order's inspector alive with their copy of the patrol log, and Marchford has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Six Charcoal Burners Too Many"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

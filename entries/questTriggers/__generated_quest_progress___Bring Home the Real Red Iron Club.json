@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Bring Home the Real Red Iron Club": {
+    "id": "__generated_quest_progress__/Bring Home the Real Red Iron Club",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Bring Home the Real Red Iron Club",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The real Red Iron Club has been won back fairly from the Duskhollow house and hangs in the Hall of Asking, with the secret kept. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Bring Home the Real Red Iron Club"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 284
+      }
+    }
+  }
+}

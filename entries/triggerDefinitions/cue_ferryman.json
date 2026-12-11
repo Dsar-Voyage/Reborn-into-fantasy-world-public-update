@@ -1,0 +1,30 @@
+{
+  "cue_ferryman": {
+    "id": "cue_ferryman",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_ferryman",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Ferryman"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Rr]iver|[Ff]erry|[Cc]ross\\b|[Cc]rossing|[Bb]oat|[Cc]urrent|[Ll]ake\\b|[Ww]ade|[Oo]ar)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_ferryman',T='Ferryman',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Ferryman: at a river, lake or crossing the character reads the water at once: the current under the calm, the sandbar, the river spirit sulking in the reeds. Extra result: they can pole or row a party across where others would swim, choose the safe crossing, and know the fair fare (a copper or two). Other boatmen trade news of who crossed this month; the river seems, on a good day, to be on their side, and refuses passengers who will not pay.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 401
+      }
+    }
+  }
+}

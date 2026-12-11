@@ -1,0 +1,24 @@
+{
+  "Thunderhead Calling": {
+    "id": "Thunderhead Calling",
+    "components": {
+      "Ability": {
+        "name": "Thunderhead Calling",
+        "description": "Stand on high ground for an hour and gather a thunderstorm over a valley: clouds pile up, the air turns heavy and electric, and for an afternoon it rains and strikes as storms do. Battles and festivals end abruptly; harvests may be lost. Costs most of your mana and does lightning damage to whatever the storm chooses, including you if you stand on a hill holding a staff. You cannot aim the storm's bolts without other spells, and once called it will not leave early.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 544
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The General's Treading Test": {
+    "id": "__generated_quest_progress__/The General's Treading Test",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The General's Treading Test",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has earned the general's trust at Villa Marcelline and delivered his sealed campaign analysis to a palace secretary in Valcastra, or has refused it knowingly after hearing what it is. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The General's Treading Test"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 68
+      }
+    }
+  }
+}

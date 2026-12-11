@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Three Centuries of Back Wages": {
+    "id": "__generated_quest_progress__/Three Centuries of Back Wages",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Three Centuries of Back Wages",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Rustgear golems have been paid their back wages by a lawful employer, and the party has decided what is done with the Unfinished Thing: finished, dismantled or left. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Three Centuries of Back Wages"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status_screen_on_request": {
+    "id": "status_screen_on_request",
+    "components": {
+      "TriggerDefinition": {
+        "name": "status_screen_on_request",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 0
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[\\s\\S]"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "(function(){\nvar A=[].concat(check({type:'action-text'})||[]).join(' '),first=!storage.stOn;\nif(!first&&!/\\bstatus\\b(?!\\s*(quo|of|report|crystal|symbol))/i.test(A)){skip=true;return;}\nstorage.stOn=true;\nvar h=function(l){var o={};for(var i=0;i<l.length;i++)o[l[i]]=1;return o;},U=h([\"Appraisal Eye\",\"World Map\",\"Mind Reading\",\"Clairvoyance\",\"Great Sage\",\"Death Flag Sense\",\"Earth Knowledge Library\",\"Magic Smartphone\",\"Item Box\",\"Creation Magic\",\"Weapon Storehouse\",\"Perfect Transmutation\",\"Divine Palate\",\"Golden Harvest\",\"Mana Overflow\",\"Experience Multiplier\",\"Growth Cheat\",\"Skill Copy\",\"Skill Steal\",\"Parallel Thought\",\"Predator\",\"Status Manipulation\",\"Absolute Defense\",\"Instant Death\",\"Time Stop\",\"Barrier Magic\",\"Shadow Clone\",\"Holy Sword Contract\",\"Dragon Contract\",\"Teleportation\",\"Regeneration\",\"Undying\",\"Healing Light\",\"Return Gate\",\"Gacha Skill\",\"Lucky Star\",\"Charm\",\"Save and Load\",\"Monster Friend\",\"Tongue of All Beings\",\"Blessing Denied\",\"Vending Machine Summon\",\"Bottomless Bento\",\"Loading Screen Tips\",\"Inn-to-Inn Fast Travel\",\"Pause Menu\",\"Achievement Unlocked\",\"Tutorial Fairy\",\"Next-Day Delivery\",\"Screenshot Memory\",\"Rubber Stamp of Approval\",\"Critical Refund\",\"Health Bar Vision\",\"First Strike Overkill\",\"Aggro Magnet\",\"Perfect Parry Counter\",\"Rage Gauge\",\"Combo Counter\",\"Boss Slayer Only\",\"Spell Eater\",\"Endless Quiver\",\"Daily Login Bonus\",\"Pity Counter\",\"Drop Rate Up\",\"Misfortune Lightning Rod\",\"Death Flag Planter\",\"Coin Flip of Fate\",\"Convenient Coincidence\",\"Rarity Upgrade\",\"Fortune Cookie Oracle\",\"Main Character Monologue\",\"Spotless Sanctuary\",\"Instant Hot Spring\",\"Power Nap\",\"Comfort Food Cure\",\"Tea Time Truce\",\"Slow Life Barrier\",\"Pet Magnet\",\"Overnight Renovation\",\"Blessed Laundry\",\"Instant Tailor\"]),C=h([\"Swordsman\",\"Knight\",\"Paladin\",\"Dark Knight\",\"Berserker\",\"Martial Artist\",\"Spearman\",\"Archer\",\"Ranger\",\"Gunner\",\"Assassin\",\"Thief\",\"Mage\",\"Sage\",\"Healer\",\"Priest\",\"Summoner\",\"Necromancer\",\"Spirit Mage\",\"Enchanter\",\"Alchemist\",\"Blacksmith\",\"Engineer\",\"Pharmacist\",\"Merchant\",\"Chef\",\"Farmer\",\"Bard\",\"Beast Tamer\",\"Noble\",\"Household Servant\",\"Villager\",\"Hero\",\"Dungeon Master\",\"Ronin\",\"Twin-Blade Duelist\",\"Reaper\",\"Temple Monk\",\"Arena Wrestler\",\"Cavalier\",\"Battle Dancer\",\"Debtors' Jailer\",\"Shaman\",\"Hedge Witch\",\"Rune Knight\",\"Chronomancer\",\"Illusionist\",\"Cultivator\",\"Oracle\",\"Golemancer\",\"Magical Girl\",\"Spy\",\"Detective\",\"Privateer\",\"Sky Knight\",\"Tavern Brawler\",\"Shieldbearer\",\"Knife Thrower\",\"Trapper\",\"Rainmaker\",\"Court Mage\",\"Warder\",\"Bell Exorcist\",\"Gem Cutter\",\"Scroll Scribe\",\"Puppeteer\",\"Card Sharp\",\"War Drummer\",\"Envoy\",\"Gunmage\",\"Ballast Mage\",\"Demon Contractor\",\"Bounty Hunter\",\"Town Guard\"]);\nvar lv=check({type:'player-level'})||{},tr=check({type:'player-traits'})||{},\nhp=check({type:'player-resource',resource:'health'})||{},mp=check({type:'player-resource',resource:'mana'})||{},sp=check({type:'player-resource',resource:'stamina'})||{},out=[];\nObject.keys(tr).forEach(function(n){var t=tr[n]||[],f=function(M){return t.filter(function(x){return M[x];});},j=f(C),u=f(U);\nout.push(n+': Level '+lv[n]+', HP '+hp[n]+', MP '+mp[n]+', SP '+sp[n]+', Job '+(j.length?j.join(' and '):'none yet')+(u.length?', Unique Skills '+u.join(', '):''));});\nvar s=first?\"SYSTEM ONBOARDING (once): early in this turn the character sees their status screen for the first time in this world, or checks it out of habit if a native. Render a compact in-fiction window: Name, Race, Age, Job, Level, HP/MP/SP, Skills, Titles, Unique Skills. Every number but the age comes from the ENGINE VALUES below and no other number appears: HP, MP and SP show the current value only; attributes and skill levels are never numbered. Job is the Class in the values, never the Past Life or Side Job; Unique Skills are the Cheat Skills on the sheet. Natives find it ordinary; Visitors react. Keep it short.\":\"STATUS ON REQUEST: the character opens their status screen. Render the same compact window: Name, Race, Age, Job, Level, HP/MP/SP, Skills, Titles, Unique Skills. Every number but the age comes from the ENGINE VALUES below and no other number appears: HP, MP and SP show the current value only; attributes and skill levels are never numbered. Job is the Class in the values, never the Past Life or Side Job; Unique Skills are the Cheat Skills on the sheet. Only they see it unless they project it. No onboarding, no level-up that has not happened; back to the scene in a sentence.\",add=' ENGINE VALUES, copy exactly: '+out.join(' | ')+'.';\neffects.push({type:'story',instruction:s+add.slice(0,995-s.length)});\n})();\n"
+      },
+      "Template": {},
+      "Order": {
+        "order": 443
+      }
+    }
+  }
+}

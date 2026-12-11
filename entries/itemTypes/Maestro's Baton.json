@@ -1,0 +1,30 @@
+{
+  "Maestro's Baton": {
+    "id": "Maestro's Baton",
+    "components": {
+      "ItemDefinition": {
+        "name": "Maestro's Baton",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A slim ebony conductor's baton that channels sound magic. In a practised hand it directs sonic spells with precision, sharpening a hum into a note that cracks glass across a hall. It breaks easily, and a snapped baton leaves its holder conducting with a finger and a scowl. Orchestras offer to buy it. About 40 Gold. [ Aurelis opera house | Fine | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 324
+      }
+    }
+  }
+}

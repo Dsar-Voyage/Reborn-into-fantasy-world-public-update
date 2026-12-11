@@ -1,0 +1,30 @@
+{
+  "Moon-Dated Trail Map": {
+    "id": "Moon-Dated Trail Map",
+    "components": {
+      "ItemDefinition": {
+        "name": "Moon-Dated Trail Map",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A hand-copied map of the Fairy Hollows trails from the ranger hut at Signpost Crossing, dated in ink with the moon it was drawn under. The fairies move the paths, so it is accurate until the next full moon and wrong in interesting ways after. About 5 Gold. [ Signpost Crossing rangers | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 415
+      }
+    }
+  }
+}

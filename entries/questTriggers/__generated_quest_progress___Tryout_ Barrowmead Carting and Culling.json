@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tryout: Barrowmead Carting and Culling": {
+    "id": "__generated_quest_progress__/Tryout: Barrowmead Carting and Culling",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tryout: Barrowmead Carting and Culling",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The candidate rode a full round of the Barrowmead cart, every passenger was home before dark, and Ulf, Harl and Marigold signed Form P-2, with the goat's 'Meh' counted as a yes, and gave them the emblem. Starting the round, or a day that broke down on the road, does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tryout: Barrowmead Carting and Culling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 477
+      }
+    }
+  }
+}

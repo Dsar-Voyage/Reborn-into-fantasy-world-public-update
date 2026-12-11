@@ -1,0 +1,66 @@
+{
+  "Sage": {
+    "id": "Sage",
+    "components": {
+      "Trait": {
+        "name": "Sage",
+        "description": "📜 A scholar of magic first and a caster second: the Sage knows what a spell is, where it came from and why the Academy banned it. You gain +10 arcane_lore, +5 spellcasting, +5 history_lore, +2 intelligence and +30 mana, and start with a Mage's Staff, Mage Robe and Wizard Hat. Sages are slow to act and insufferable to argue with, and the Academy will want you on its faculty.",
+        "traitNarrativeEffects": "Sages are the party's reference library and the Kingdom's advisors: courts, academies and guilds defer to their reading of a ward, a prophecy or a treaty. In a fight they think first, which saves lives and costs turns; fast enemies beat them. The Academy, the Church and the Crown all consider sages theirs. Portrait: a long scholar's robe, a pointed or brimmed wizard hat, a carved staff, spectacles or a monocle possibly, books or scroll cases at the belt; an air of study.",
+        "skills": [
+          {
+            "skill": "arcane_lore",
+            "modifier": 10
+          },
+          {
+            "skill": "spellcasting",
+            "modifier": 5
+          },
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Arcane Insight",
+          "Grand Spell"
+        ],
+        "startingItems": [
+          {
+            "item": "Mage's Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          },
+          {
+            "item": "Wizard Hat",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_sappers_tunnel": {
+    "id": "q02_sappers_tunnel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_sappers_tunnel",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Earthwork Catacombs"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sappers' Entrance"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Turn the Sappers from Treaty Bridge",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Sappers' Entrance of the Earthwork Catacombs, signing the clerk's log, hiring glow-stones or asking about diving, rather than just crossing the gorse ridge?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Turn the Sappers from Treaty Bridge"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the Guild clerk at the camp table writes 'no dungeon visited' in the log against the party's names, then turns the book round to show them a sketch of the tunnel net with a new line running north-east. It points at Treaty Bridge. He asks them to stop it or prove it, pays 120 Gold, and admits he has no idea whom to tell. Picks sound below. The party may refuse; he will log that as a visit that did not happen."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
+  }
+}

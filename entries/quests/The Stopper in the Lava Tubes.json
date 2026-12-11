@@ -1,0 +1,33 @@
+{
+  "The Stopper in the Lava Tubes": {
+    "id": "The Stopper in the Lava Tubes",
+    "components": {
+      "Quest": {
+        "name": "The Stopper in the Lava Tubes",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the assayer of Crystal Rush Camp, through the Guild's Ember Springs desk",
+        "mainObjective": "Unseal the Lava Tube Galleries without flooding the drake's nest in the caldera",
+        "questLocation": "Mount Cinder",
+        "questStatement": "A-rank request: a fire crystal golem the size of a chapel has woken in Mount Cinder's Lava Tube Galleries and sealed itself into the main tube, and since it did, the lava that used to drain through the galleries is rising in the Drake's Caldera instead. The prospectors want their tubes open. The drake on the summit wants something done before her nest floods, and has said so in writing.",
+        "questDesignBrief": "A puzzle wearing a fight. The golem is A rank and grew out of the mountain's own crystal where the prospectors cracked a tube too deep; it is not guarding anything, it is plugging a leak. Smash it and the galleries flood and the crystal seams are lost for a generation; leave it and the caldera rises toward three eggs. Cutting a relief tube with earth magic or Ironhold tunnelling, talking terms with Hortense, the drake, who carries her registration papers and expects them read, moving the golem by heat and weight, or brokering a deal between the camp and the summit all have a place, and a straight fight in lava light is there for those who want it.\nComplication: the prospectors have been chipping crystal off the golem's body for a week to sell, and every chip makes it angrier and larger.\nPays: Crystal Rush Camp pays 2,500 Gold through the Guild, and if her nest is safe Hortense adds a fire crystal from her own hoard and a formal letter of thanks, which is rarer.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The lava in the Drake's Caldera has stopped rising, Hortense's nest is safe, the Lava Tube Galleries are passable again, and Crystal Rush Camp has paid through the Guild. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "Sh3aEBze",
+        "status": "hidden",
+        "objectives": {
+          "golem": true,
+          "caldera": true,
+          "tubes": true,
+          "Sh3aEBze": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 492
+      }
+    }
+  }
+}

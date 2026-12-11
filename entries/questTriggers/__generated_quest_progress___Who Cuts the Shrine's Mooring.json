@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Who Cuts the Shrine's Mooring": {
+    "id": "__generated_quest_progress__/Who Cuts the Shrine's Mooring",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Who Cuts the Shrine's Mooring",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has found the mooring-cutter and learned that it is the awakened frog-man of the Drowned Shrine trying to be heard, the cutting has stopped, and the shrine is moored with its bell ringing at every turn. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Who Cuts the Shrine's Mooring"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
+  }
+}

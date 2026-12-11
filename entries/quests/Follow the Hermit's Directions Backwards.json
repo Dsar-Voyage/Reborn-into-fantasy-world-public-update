@@ -1,0 +1,33 @@
+{
+  "Follow the Hermit's Directions Backwards": {
+    "id": "Follow the Hermit's Directions Backwards",
+    "components": {
+      "Quest": {
+        "name": "Follow the Hermit's Directions Backwards",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "two Merchant's Guild agents searching the islands with a hired party",
+        "mainObjective": "Find the Guild punt the mist took, and the truth of how it went missing",
+        "questLocation": "Mistwillow Islands",
+        "questStatement": "E-rank request posted by the Merchant's Guild: a punt with forty crates of barge cargo bound for Reedwater vanished in the Mistwillow Islands a month ago, and its crew came home on foot saying the mist took it. The Guild pays 50 Gold for its recovery. The hermit who sells directions has stopped selling them.",
+        "questDesignBrief": "A mystery in the mist. The hermit's directions always land a traveller one islet to the left, on purpose; followed exactly backwards they lead to the hollow under the Heron Rookery, where a sleeping mist spirit keeps everything that drifts into it, dry and safe. The punt is there with twenty-eight crates: its crew unloaded twelve onto a Syndicate boat and set it loose to claim the insurance. The party can befriend the hermit, map the drift, follow the Syndicate punt that poles through at night with lamps hooded, or wade the rookery shallows past giant herons. The spirit returns things if asked nicely and allowed to keep a button.\nComplication: the Guild's agents are ready to blame the hermit, and the spirit's hollow holds a century of lost things, some of them reported stolen.\nPays: the Merchant's Guild pays 50 Gold for the punt and 30 more for proof of the fraud.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The missing Guild punt has been recovered from the islands, the Merchant's Guild knows who unloaded its twelve crates, the hermit has not been blamed, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "hermit",
+        "status": "hidden",
+        "objectives": {
+          "hermit": true,
+          "hollow": true,
+          "punt": true,
+          "truth": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 215
+      }
+    }
+  }
+}

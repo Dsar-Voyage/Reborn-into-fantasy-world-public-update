@@ -1,0 +1,49 @@
+{
+  "q08_archive_misfiled_record": {
+    "id": "q08_archive_misfiled_record",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_archive_misfiled_record",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lost Souls Archive"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Lost Property Counter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Record Filed Under the Wrong World",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Lost Souls Archive's Lost Property Counter with the archivist, or asking about something lost?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Record Filed Under the Wrong World"
+          },
+          {
+            "type": "story",
+            "instruction": "ARCHIVE OFFER (once): the archivist in his grey cardigan looks up from the claims ledger, adjusts his spectacles and rings the counter bell, as he has every day for weeks. A soul record filed under a world that ended long ago belongs to someone alive below, and its owner is a Visitor in the party, or one they know. He holds it out with both hands and warns that its last page has a line in the Goddess's hand and another scratched out. The player may decline to take it."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 327
+      }
+    }
+  }
+}

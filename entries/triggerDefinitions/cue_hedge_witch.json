@@ -1,0 +1,30 @@
+{
+  "cue_hedge_witch": {
+    "id": "cue_hedge_witch",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_hedge_witch",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Hedge Witch"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Cc]urse|[Hh]ex|[Pp]otion|[Bb]rew|[Cc]harm|[Cc]auldron|[Hh]erb|[Ll]ock of|[Gg]rudge)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_hedge_witch',T='Hedge Witch',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Hedge Witch: around curses, potions and grudges the character smells the work at once: whose hex this is, what it was brewed from, how long it will hold. Extra result: they identify or loosen one curse for a fee (10 to 50 Gold by its strength), brew a useful draught from village herbs overnight, or lay a patient hex with a lock of hair. Love charms they refuse to sell. Villagers visit after dark; the Church disapproves in public and sends a cousin round in private.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 362
+      }
+    }
+  }
+}

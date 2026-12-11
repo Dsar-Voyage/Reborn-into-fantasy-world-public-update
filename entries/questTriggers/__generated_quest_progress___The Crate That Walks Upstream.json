@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Crate That Walks Upstream": {
+    "id": "__generated_quest_progress__/The Crate That Walks Upstream",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Crate That Walks Upstream",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The walking crate has been found, the Court and the wharf-master know why it will not deliver itself, and it is either safely with the Court's people, delivered, or settled at the wharf without being harmed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Crate That Walks Upstream"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 164
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Pendulum Dowsing": {
+    "id": "Pendulum Dowsing",
+    "components": {
+      "Ability": {
+        "name": "Pendulum Dowsing",
+        "description": "Swing a pendulum on a thread over a map: it pulls toward a lost ring, child, goat or purse within a day's walk. An hour of patience and a little mana, and you must know clearly what you seek. Things hidden by magic, such as items in an Item Box, a warded vault or a goat that has wandered into a fairy ring, make the pendulum spin wildly. It gives direction and rough distance only, and it cannot find something that does not want to be found.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "divination",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 729
+      }
+    }
+  }
+}

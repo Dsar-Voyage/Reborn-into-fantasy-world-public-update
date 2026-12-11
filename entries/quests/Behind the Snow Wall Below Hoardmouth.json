@@ -1,0 +1,33 @@
+{
+  "Behind the Snow Wall Below Hoardmouth": {
+    "id": "Behind the Snow Wall Below Hoardmouth",
+    "components": {
+      "Quest": {
+        "name": "Behind the Snow Wall Below Hoardmouth",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the dwarven smiths at the Snore Flue of Skyfang Peak",
+        "mainObjective": "Stop the Confederacy survey team chipping the sleeping dragon's scales before the shortening snores wake him",
+        "questLocation": "Skyfang Peak",
+        "questStatement": "A-rank commission from the Flue smiths: the dragon Eustace's snore interval has shortened from forty-seven minutes to forty-one this season, and the flame runs hotter. Behind a snow wall below Hoardmouth Ledge, a survey team from Arcanum Foundry under Junia Corvo is chipping scale from his tail-tip to grind into a summoning circle. The smiths want it stopped without telling the Moot, which would form a committee.",
+        "questDesignBrief": "A stealth and diplomacy quest beside a Calamity-grade sleeper. Up the Offering Stair, the party finds the team behind its snow wall: two surveyors, a legion sapper, a cook and a mage cadet who has stopped speaking above a whisper, behind on a quota. Junia Corvo is a battle-cohort mage of A rank who knows exactly how dangerous this is and has orders anyway. The party can persuade her the quota is not worth the peak, sabotage the tools, fake a waking to drive them off, or fight, quietly; any noise near the tail risks waking Eustace, and a woken dragon is the end of the quest and possibly the range.\nComplication: Junia Corvo's cadet is terrified of failing her orders, not of the dragon, and will chip scale alone at night if the team is sent home empty-handed.\nPays: the smiths' crews pay 1,500 Gold between them for the team gone and the tail left alone, and a crucible slot at the Flue, which is booked a year ahead.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Arcanum Foundry survey team has stopped taking scale from the dragon's tail and left Skyfang Peak, and the dragon has not woken. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "flue",
+        "status": "hidden",
+        "objectives": {
+          "flue": true,
+          "team": true,
+          "stop": true,
+          "XAHlqN0F": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 75
+      }
+    }
+  }
+}

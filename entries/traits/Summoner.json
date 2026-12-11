@@ -1,0 +1,66 @@
+{
+  "Summoner": {
+    "id": "Summoner",
+    "components": {
+      "Trait": {
+        "name": "Summoner",
+        "description": "🜚 You do not fight; your contracted creatures do. Summoners bind familiars and beasts with mana and pacts and spend battles directing them. You gain +10 summoning, +5 mana_control, +5 monster_lore, +2 intelligence and +30 mana, and start with a Wooden Staff, Mage Robe and a Magic Crystal. Lose your summons and you are a thin person with a stick, and inns charge extra for the familiar.",
+        "traitNarrativeEffects": "Summoners travel with company: a familiar on the shoulder, a bound beast at heel, a circle chalked at every camp. Their power is their contracts and the mana to hold them; a dispelled or slain summon is a turn lost and a bond damaged. The Beast Tamer's Lodge calls them cheats, the Academy a department, and villages mind the monster at the table. Portrait: a mage's robe with sigils or pact marks, a staff, a small familiar perched or curled nearby, a satchel of chalk and crystals; often ritual jewellery.",
+        "skills": [
+          {
+            "skill": "summoning",
+            "modifier": 10
+          },
+          {
+            "skill": "mana_control",
+            "modifier": 5
+          },
+          {
+            "skill": "monster_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Summon Familiar",
+          "Summon Pact"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          },
+          {
+            "item": "Magic Crystal",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

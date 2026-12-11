@@ -1,0 +1,30 @@
+{
+  "Puddle-Glass Bead": {
+    "id": "Puddle-Glass Bead",
+    "components": {
+      "ItemDefinition": {
+        "name": "Puddle-Glass Bead",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A blue glass bead on a cord that always looks wet, blessed by a minor goddess of puddles. Its wearer keeps their footing on wet stone, mud and slick decks, and never steps in a puddle by accident. It does nothing about deep water, and on a dry day it is slightly damp to touch. About 2 Gold. [ Minor shrine of puddles | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "value": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 353
+      }
+    }
+  }
+}

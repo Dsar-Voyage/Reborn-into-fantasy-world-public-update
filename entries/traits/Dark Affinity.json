@@ -1,0 +1,48 @@
+{
+  "Dark Affinity": {
+    "id": "Dark Affinity",
+    "components": {
+      "Trait": {
+        "name": "Dark Affinity",
+        "description": "🌑 Shadow gathers to you: bindings of darkness, pulses that drain, a cloak the eye slides off. You gain +5 dark_arts, +5 shadow_magic, +10 mana, resistance to dark and the spells Shadow Bind and Dark Pulse; you are vulnerable to holy. Dark magic is legal in the Kingdom only barely, holy light hurts you badly, and every priest who sees your casting assumes the worst.",
+        "traitNarrativeEffects": "Dark casters are the genre's edgelords and its misunderstood heroes, and NPCs cannot tell which from the casting. Their magic restrains, drains and hides, strong against the living and useless against the undead who share its nature. Holy magic burns them and cathedrals feel like sunburn. The Church watches, the Demon Continent welcomes and the Thieves' Guild hires. Natives keep their distance; children are fascinated. The affinity does not make the subject evil, and nobody will believe that at first.",
+        "skills": [
+          {
+            "skill": "dark_arts",
+            "modifier": 5
+          },
+          {
+            "skill": "shadow_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Shadow Bind",
+          "Dark Pulse"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy"
+        ],
+        "resistances": [
+          "dark"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
+      }
+    }
+  }
+}

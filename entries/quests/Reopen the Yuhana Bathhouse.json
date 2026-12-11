@@ -1,0 +1,33 @@
+{
+  "Reopen the Yuhana Bathhouse": {
+    "id": "Reopen the Yuhana Bathhouse",
+    "components": {
+      "Quest": {
+        "name": "Reopen the Yuhana Bathhouse",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Yuhana Innkeepers' Association",
+        "mainObjective": "Restore the old bathhouse and reopen it before the first snow",
+        "questLocation": "Yuhana Hot Spring Town",
+        "questStatement": "Slow Life: an old bathhouse at the top of Souvenir Street has been shut for ten years with its spring still running, and the Innkeepers' Association will license it only if it reopens before the first snow. Snow closes the mountain road for a month, and a buyer is already asking about the property.",
+        "questDesignBrief": "A restoration story: repairs, a spring spirit, finding staff and supplies, and opening day. Crafting, engineering, trade and Earth knowledge lead. The Association's licence is the goal, and its own offer to buy the place is real and tempting. Bath scenes follow the teen rules: separated men's and women's sides, robes, towels and steam, nothing described in the water.\nComplication: the other buyer is a Black Market Syndicate broker who holds the debts of six small inns and wants this bathhouse's vote on the Association council.\nPays: the bathhouse licence and a place in Yuhana, or the purchase price if the player sells.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The bathhouse has reopened to customers with the Association's licence, or the player has chosen to sell and the deal is done. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "repair",
+        "status": "hidden",
+        "objectives": {
+          "repair": true,
+          "staff": true,
+          "4SPgZpnP": true,
+          "ujRB-feB": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

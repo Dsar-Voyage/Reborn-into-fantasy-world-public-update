@@ -1,0 +1,30 @@
+{
+  "cheat_slow_life_barrier_claim": {
+    "id": "cheat_slow_life_barrier_claim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_slow_life_barrier_claim",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Slow Life Barrier"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Mm]y (own )?([Ff]arm|[Hh]ome|[Ff]ield|[Gg]arden|[Ll]and|[Hh]omestead|[Pp]lot)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Slow Life Barrier\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;const AT=[].concat(check({type:'action-text'})||[]).join(' ');if(!W.length||!/\\b(this is|claim|declare|mark|register|settle|call|name)\\w*/i.test(AT)){skip=true}else{const c=W[0],l=check({type:'party-location'})||'',a=check({type:'party-area'})||'';if(!l){skip=true}else{const o=S.slb=S.slb||{};o[c]={l:l,a:a,seen:T};effects.push({type:'story',instruction:'SLOW LIFE BARRIER: '+c+' names '+(a||l)+' in '+l+' as their own land. The barrier settles here only if it is land they hold by right and have worked with their own hands; if it is borrowed, conquered or merely visited, nothing takes and their wounds will not mend here. One quiet line: the air settles, the gate feels heavier to strangers.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 477
+      }
+    }
+  }
+}

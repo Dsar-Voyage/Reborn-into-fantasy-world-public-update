@@ -1,0 +1,24 @@
+{
+  "Scarecrow Sentinel": {
+    "id": "Scarecrow Sentinel",
+    "components": {
+      "Ability": {
+        "name": "Scarecrow Sentinel",
+        "description": "Animate a scarecrow, statue or suit of old armour to guard a field, gate or door for a night: a crystal in its chest, a rune on its back and the order to strike intruders. It deals bludgeoning damage to anyone who crosses its line before dawn. Lasts one night, and costs a crystal and an hour. It does not know friends from foes: anyone who crosses the line is an intruder, including you, the party and the cat. A careful thief who reads the rune with Arcane Lore or carries a token can walk right past it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "golem_crafting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1031
+      }
+    }
+  }
+}

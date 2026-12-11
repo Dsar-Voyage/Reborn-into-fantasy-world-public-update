@@ -1,0 +1,25 @@
+{
+  "cheat_loading_screen_tips": {
+    "id": "cheat_loading_screen_tips",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_loading_screen_tips",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Loading Screen Tips"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Loading Screen Tips\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],l=check({type:'party-location'})||'',a=check({type:'party-area'})||'',o=S.tips=S.tips||{},v=o[c]=o[c]||[];const kl='L:'+l,ka='A:'+l+'>'+a;let w='';if(l&&v.indexOf(kl)<0){v.push(kl);w=l;}if(a&&v.indexOf(ka)<0){v.push(ka);if(!w)w=a+' in '+l;}while(v.length>300)v.shift();if(!w||T<2){skip=true}else{effects.push({type:'story',instruction:'LOADING SCREEN TIPS: on entering '+w+' for the first time, a line of floating text only '+c+' can read appears: \"Tip: ...\". Write one true, specific and slightly useless detail about '+w+' (a draught, a creaking stair, a cat that lies), something the world will honour later. Never a warning about the real danger here. One line; '+c+' may pause in the doorway to read it.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 447
+      }
+    }
+  }
+}

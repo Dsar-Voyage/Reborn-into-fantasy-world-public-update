@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Runt at the Hunters' Blind": {
+    "id": "__generated_quest_progress__/A Runt at the Hunters' Blind",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Runt at the Hunters' Blind",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The great hunt has been turned onto the trolls or called off because the oni followed the pup's evidence, and the pup is alive and free to choose its pack. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Runt at the Hunters' Blind"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 408
+      }
+    }
+  }
+}

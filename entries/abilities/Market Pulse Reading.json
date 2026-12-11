@@ -1,0 +1,24 @@
+{
+  "Market Pulse Reading": {
+    "id": "Market Pulse Reading",
+    "components": {
+      "Ability": {
+        "name": "Market Pulse Reading",
+        "description": "Spend an hour in any market and know what is cheap, what is dear and why: the iron shortage from Gatehold, the glut of fish at Port Town Marisol, the price of salt doubling before the festival. Grants the bonus to trade in that market for the day. Costs an hour of walking stalls and a few small purchases. Prices change daily, so the reading spoils by tomorrow, and it says nothing about who is cornering the market on purpose.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1235
+      }
+    }
+  }
+}

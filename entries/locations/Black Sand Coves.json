@@ -1,0 +1,55 @@
+{
+  "Black Sand Coves": {
+    "id": "Black Sand Coves",
+    "components": {
+      "Location": {
+        "name": "Black Sand Coves",
+        "basicInfo": "The Black Sand Coves are a run of hidden beaches at the head of the longest inlet on the Black Sand Coast, where the cliffs close around a dozen small coves of glittering black sand invisible from the sea until a boat is already inside. They lie about 75 km south of Ember Springs by a valley track, two and a half days on foot or a day and a half by horse, and Port Noctara is five or six days north on foot. The Black Market Syndicate runs them as its main landing on the continent, avoiding the licensed port, and the Demon Lord's Army raids them by season. Smugglers' Landing is the largest cove, where boats beach and cargo comes ashore; the Tide Caves riddle the cliffs behind it and serve as warehouses; Watchers' Cliff above holds the lookout. The Army publishes its raid schedule a month ahead on the noticeboard of every valley town, because it publishes everything, so on the day the smugglers leave a swept cove and a thank-you note. Monsters run D to A rank: sea serpents hauled out to sun in late summer, giant crabs, harpies on the cliffs and kraken spawn in the inlet. Play here is smuggling runs, Army raids, rescues, Syndicate deals and buried cargo, and in the quiet season the main cove is a beach where off-duty crews swim in plain bathing suits and picnic on the warm sand.",
+        "hiddenInfo": "Right now two Visitors abducted in Marisol are held behind a locked door in the Tide Caves, waiting for a Confederacy ship due at the next new moon. The broker who arranged it is the one caught and held in the Demon Lord's Castle Dungeons, and the cove crew do not yet know he is talking. The structural secret: the Tide Caves were cut two centuries ago by the Demon Lord's Army as a secret naval base, and its lizardfolk marines can still enter by a flooded passage from the inlet. The Army tolerates the smuggling because it always knows where to find everyone, and its seasonal raids arrest only those who have stopped paying the unofficial harbour fee the Army files under 'information'.",
+        "x": 25,
+        "y": 34,
+        "radius": 4,
+        "region": "Black Sand Coast",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [
+          "Black Market Syndicate"
+        ],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 70
+        },
+        "visualTags": [
+          "glittering black-sand coves",
+          "cliffs leaning over dark water",
+          "crates under tarpaulins by lantern",
+          "sea caves with iron rings"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/031caf3a-5289-4792-9fc8-53b8ea8c7043.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Smugglers' Landing": true,
+          "Tide Caves": true,
+          "Watchers' Cliff": true
+        }
+      },
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

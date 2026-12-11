@@ -1,0 +1,33 @@
+{
+  "Nobody Opens the Cellar Door": {
+    "id": "Nobody Opens the Cellar Door",
+    "components": {
+      "Quest": {
+        "name": "Nobody Opens the Cellar Door",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the head butler of Villa Duskwater, after the garden party",
+        "mainObjective": "Learn what the old door in the Villa Duskwater wine cellar guards before the Church inquisitor opens it",
+        "questLocation": "Villa Duskwater",
+        "questStatement": "After the garden party the Church inquisitor has a writ to search the villa's cellar, and the head butler has asked the party, as a personal favour and against the house rule, to find out what lies past the oak door before the Church does. The butlers will not cross the chalk line; they say it is not their door.",
+        "questDesignBrief": "A sealed-door mystery with two centuries of grief behind it. The door opens on the old hunting lodge tunnel, 25 km under the lake path to the honey store at Lakeshore Convent, where a summoned Hero who refused to march east was kept until death and visited every summer by the Demon Lord of that age. The rule left to the butlers is that nobody opens it until a Hero knocks. Approaches: knock from the cellar side and see what answers; walk to the convent and find the honey store's end of the tunnel; read the treaty of peace filed under 'pending' in the Library of Unread Treaties; or persuade the inquisitor the cellar holds only wine. Forcing the door with violence or magic brings the tunnel down.\nComplication: the inquisitor wants a demon secret for the Grand Cathedral, and what he would find is a Hero the Church locked away.\nPays: the head butler pays 160 Gold and swears the house's discretion; the Abbess of Lakeshore Convent, if the party reaches her end, asks for silence and pays in honey and a bed.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The party knows what lies past the cellar door and where the tunnel leads, and the Church inquisitor has left Villa Duskwater without opening it or exposing the Hero's story. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "J6s_C1m-",
+        "status": "hidden",
+        "objectives": {
+          "tunnel": true,
+          "writ": true,
+          "J6s_C1m-": true,
+          "LMWdbJJ_": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 167
+      }
+    }
+  }
+}

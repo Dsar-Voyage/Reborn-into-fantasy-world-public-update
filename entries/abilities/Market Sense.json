@@ -1,0 +1,24 @@
+{
+  "Market Sense": {
+    "id": "Market Sense",
+    "components": {
+      "Ability": {
+        "name": "Market Sense",
+        "description": "Judge what a thing is worth here and now and who will pay most for it: a dungeon haul, a rumour, a Visitor's strange recipe. You weigh the item in your palm and name a figure. Grants the bonus to trade and appraisal checks about value. Costs a turn of thought. It tells you the price, not the item's hidden stats or curses.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Merchant",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
+      }
+    }
+  }
+}

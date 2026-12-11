@@ -1,0 +1,24 @@
+{
+  "Encouragement That Works": {
+    "id": "Encouragement That Works",
+    "components": {
+      "Ability": {
+        "name": "Encouragement That Works",
+        "description": "Say exactly the right encouraging thing, not flattery, the true thing, so a discouraged student tries once more and succeeds. Grants the bonus to the student's next check of that skill and clears despair or self-doubt. Once a day per student; costs your attention and honesty. Students can tell when you are lying, and praise they know is false makes them worse. It does nothing for someone who does not want to learn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "teaching",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1307
+      }
+    }
+  }
+}

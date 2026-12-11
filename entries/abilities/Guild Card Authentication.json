@@ -1,0 +1,24 @@
+{
+  "Guild Card Authentication": {
+    "id": "Guild Card Authentication",
+    "components": {
+      "Ability": {
+        "name": "Guild Card Authentication",
+        "description": "Look once at a guild card, a coin, a seal or a pass and tell the real thing from a forgery, by the System's own seal on its status. Grants the bonus to detecting fakes. Costs a moment. The Adventurer's Guild and the city watch value people with this. Excellent forgers need a second look, cards stolen from their real owners are still genuine, and a Thieves' Guild forger may simply ask what you want to keep quiet.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1174
+      }
+    }
+  }
+}

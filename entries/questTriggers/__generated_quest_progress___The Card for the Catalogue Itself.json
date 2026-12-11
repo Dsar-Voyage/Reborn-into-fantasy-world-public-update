@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Card for the Catalogue Itself": {
+    "id": "__generated_quest_progress__/The Card for the Catalogue Itself",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Card for the Catalogue Itself",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has stood before the Head Librarian in her Index and either defeated her or filed the missing card, and the Guild clerk at the door knows which. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Card for the Catalogue Itself"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 252
+      }
+    }
+  }
+}

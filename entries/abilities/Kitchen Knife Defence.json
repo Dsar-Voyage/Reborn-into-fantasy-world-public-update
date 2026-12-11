@@ -1,0 +1,24 @@
+{
+  "Kitchen Knife Defence": {
+    "id": "Kitchen Knife Defence",
+    "components": {
+      "Ability": {
+        "name": "Kitchen Knife Defence",
+        "description": "Turn aside an incoming blade with a short knife held close to the body, then nick the attacker's wrist on the way past: slashing damage, and they may fumble the next swing. Every inn kitchen at Three Bells Crossroads has a cook who knows this, usually because of a customer. Costs a little stamina. The knife must already be in your hand, a spear or halberd simply outreaches it, and a heavy blow from an ogre's club is not a thing a kitchen knife turns.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dagger_fighting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 273
+      }
+    }
+  }
+}

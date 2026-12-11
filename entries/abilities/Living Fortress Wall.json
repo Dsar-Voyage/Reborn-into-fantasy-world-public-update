@@ -1,0 +1,24 @@
+{
+  "Living Fortress Wall": {
+    "id": "Living Fortress Wall",
+    "components": {
+      "Ability": {
+        "name": "Living Fortress Wall",
+        "description": "Plant your feet and become the line: slashing and bludgeoning damage aimed at the allies behind you is mostly stopped this round, because it has to go through you first. The Knight Order of Verdania teaches it in a wall of twenty; you do it alone. Every blow you take comes out of your health, not your stamina. Ranged attacks from the flanks, flyers and spells over your head still reach the people you are protecting.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 255
+      }
+    }
+  }
+}

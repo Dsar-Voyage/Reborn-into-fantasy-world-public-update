@@ -1,0 +1,49 @@
+{
+  "q01_cairnmoot_understudy": {
+    "id": "q01_cairnmoot_understudy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_cairnmoot_understudy",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Cairnmoot"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Sheepdog Trial Field"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Understudy at the Succession Trial",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the sheepdog trial field, watching the dogs, talking with handlers, or asking about work or the coming succession trial, rather than just passing by?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Understudy at the Succession Trial"
+          },
+          {
+            "type": "story",
+            "instruction": "UNDERSTUDY REQUEST (once): at the trial field an eastern clans' handler in oiled wool, crouched beside a lame black and white champion with a bandaged paw, notices the party. She explains in a few lines: the succession trial runs on the first dry morning, the champion is out with a thorn nobody can explain, and the understudy, a young dog called Thistle, freezes when people watch. She offers 40 Gold to get Thistle through a clean course and 15 for the name of whoever did this. The party may say no; she will ask someone else."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
+      }
+    }
+  }
+}

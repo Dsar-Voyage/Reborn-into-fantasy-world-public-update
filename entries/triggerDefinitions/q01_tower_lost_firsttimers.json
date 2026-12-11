@@ -1,0 +1,49 @@
+{
+  "q01_tower_lost_firsttimers": {
+    "id": "q01_tower_lost_firsttimers",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_tower_lost_firsttimers",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Tower of One More Floor"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Hundred Floors"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Lost Where the Stairs Moved",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the tower's lowest floors, climbing, following the chalk arrows, joining a tour, or asking the instructors for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Lost Where the Stairs Moved"
+          },
+          {
+            "type": "story",
+            "instruction": "A MISSING TOUR (once): a Guild instructor with a whistle and a clipboard is counting her tour group and coming up four short. She tells the party in a rush that four first-timers camped on the eighties last night, the stairs moved at dawn, and their tickets expire at dusk. 25 Gold to bring them to a landing. The party may refuse; she will go alone, and she is not much better at stairs."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
+      }
+    }
+  }
+}

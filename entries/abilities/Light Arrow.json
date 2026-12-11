@@ -1,0 +1,24 @@
+{
+  "Light Arrow": {
+    "id": "Light Arrow",
+    "components": {
+      "Ability": {
+        "name": "Light Arrow",
+        "description": "Fire an arrow of condensed light for holy damage, bright enough to blind for a moment and deadly to undead and shadows. A gold streak and a flash. Costs little mana. Mirrors and bright daylight weaken it, a Shadow Bind can smother it before release, and against the living it is only a sharp sting.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Light Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 145
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Fever-Breaking Touch": {
+    "id": "Fever-Breaking Touch",
+    "components": {
+      "Ability": {
+        "name": "Fever-Breaking Touch",
+        "description": "Rest a palm on the patient's brow and draw the heat out of them like steam off a bowl. A fever breaks, a mild poison fades and the sweating stops within the minute, and the patient usually falls asleep mid-sentence. Needs a full minute of unbroken skin contact and a moderate sip of mana, so it is useless while anyone is still swinging at you. It treats the body only: a curse, a hex or a Demon Continent rot ignores the touch, and the healer feels the cold of it in their own hand.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 753
+      }
+    }
+  }
+}

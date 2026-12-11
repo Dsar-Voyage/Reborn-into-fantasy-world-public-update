@@ -1,0 +1,33 @@
+{
+  "The Lantern on the Crag at Night": {
+    "id": "The Lantern on the Crag at Night",
+    "components": {
+      "Quest": {
+        "name": "The Lantern on the Crag at Night",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild lead box in the cairn at Shepherds' Approach",
+        "mainObjective": "Catch the egg thieves on the Nesting Ledges and end the wyverns' raids on the moor's flocks",
+        "questLocation": "Wyvern Crag",
+        "questStatement": "C-rank request in the Guild's lead box: the wyverns of the Crag have doubled their raids on the moor's flocks since spring, and the shepherds of Shepherd's Rest are pooling money to cull the whole colony. A young shepherd says, if pressed, that he has seen a hooded lantern on the Crag at night. The Beast Tamer's Lodge wants the egg thieves found before a cull destroys the colony.",
+        "questDesignBrief": "A stakeout on a granite tor and a conspiracy reaching down to the inn. The thieves are two pleasant 'naturalists' lodging at Shepherd's Rest, Philippa Lowe one of them, who climb to the Nesting Ledges at dusk with rope and a hooded lantern and sell to a Black Market Syndicate buyer who collects at the inn every tenth day with a cart of 'wool'. The party can watch the ledges, follow the lantern, find the shepherd who saw it, catch the buyer with the cart, or put stolen eggs back on warm stone before they cool. Fighting on a ledge thirty metres up among C-rank wyverns who blame everyone is a fast way down.\nComplication: Philippa loves the wyverns and means every word of her lectures, and the shepherds would rather the colony died than hear it.\nPays: the Beast Tamer's Lodge pays 200 Gold for the thieves stopped and the eggs returned, and the shepherds put 60 of their cull money toward the party instead.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The egg thieves of Wyvern Crag have been caught or driven off, their Syndicate buyer has lost the trade, the stolen eggs are back or accounted for, the cull is called off, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "lantern",
+        "status": "hidden",
+        "objectives": {
+          "lantern": true,
+          "Zs6JLD2I": true,
+          "kHzq1FL6": true,
+          "ht94MzoK": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 241
+      }
+    }
+  }
+}

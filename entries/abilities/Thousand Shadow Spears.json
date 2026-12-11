@@ -1,0 +1,24 @@
+{
+  "Thousand Shadow Spears": {
+    "id": "Thousand Shadow Spears",
+    "components": {
+      "Ability": {
+        "name": "Thousand Shadow Spears",
+        "description": "Clench your fist and every shadow in the room spikes upward at once: under tables, behind pillars, beneath the foes themselves, dark and piercing damage to every foe that stands on one. Duskhollow's dark elves call it the Floor of Spears. Once a fight. Costs a heavy share of mana. It needs shadows, so a brightly lit hall or an open noon field gives you very few spears, and a light mage who floods the room first leaves you none.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 580
+      }
+    }
+  }
+}

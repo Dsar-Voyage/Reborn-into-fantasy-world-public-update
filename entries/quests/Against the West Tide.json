@@ -1,0 +1,33 @@
+{
+  "Against the West Tide": {
+    "id": "Against the West Tide",
+    "components": {
+      "Quest": {
+        "name": "Against the West Tide",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a Court of the Pearl Throne warden at the temple's Current Gate",
+        "mainObjective": "Escort a Court warden through the Hall of the West Tide to the Flooded Altar against a current twice its usual strength",
+        "questLocation": "Temple of the Two Currents",
+        "questStatement": "C-rank request, signed by hand at the Current Gate because the warden would rather not sing it: she must reach the Flooded Altar to measure the currents for the Court, the Hall of the West Tide is pouring twice its usual strength, and her last escort was swept out into the race and came up in a whirlpool.",
+        "questDesignBrief": "A dungeon escort against the water itself. The western hall pushes divers along like a gale; going against it takes ropes, anchors, strength from pillar to pillar, earth magic to cut steps, or wind and water magic to break the flow. West-current spirits at C stop mid-blow to argue their side of the old quarrel at length, and a party that agrees with both sides is attacked by both for hypocrisy; listening well, or arguing back, buys passage. Kraken spawn and shock eels nest in the cracks. The slack-water window is an hour, and a party below when the race runs shelters in the Still Water Room for the next. Her measurements are what the Court will act on.\nComplication: the warden is afraid of eels and too proud to say so, and her measurements will show the Tide-Sovereign holding the altar with one hand.\nPays: the Court pays 200 Gold for the warden brought to the altar and back, and 50 more if her instruments survive.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Court warden has reached the Flooded Altar, taken her measurements and returned to the surface alive with the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "gate",
+        "status": "hidden",
+        "objectives": {
+          "gate": true,
+          "hall": true,
+          "rRPnKssS": true,
+          "Apl02a-v": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 315
+      }
+    }
+  }
+}

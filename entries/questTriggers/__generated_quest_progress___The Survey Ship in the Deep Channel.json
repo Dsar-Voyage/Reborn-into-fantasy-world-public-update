@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Survey Ship in the Deep Channel": {
+    "id": "__generated_quest_progress__/The Survey Ship in the Deep Channel",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Survey Ship in the Deep Channel",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The survey ship has been found, its harbour soundings have been recovered and given to a side of the party's choosing or destroyed, and the party has been paid or knowingly refused payment. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Survey Ship in the Deep Channel"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  }
+}

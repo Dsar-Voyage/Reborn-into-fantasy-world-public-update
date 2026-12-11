@@ -1,0 +1,56 @@
+{
+  "hc_clue_foundry": {
+    "id": "hc_clue_foundry",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_foundry",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Routing Marks",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Arcanum Foundry"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Heroes' Barracks"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Rr]afael|[Mm]endoza|[Hh]ero\\b|[Cc]op(y|ies)|[Cc]arbon|[Yy]ellow|[Ww]hite room|[Ss]ummon"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): near Rafael Mendoza, the Hero who asks about white rooms, a status window opens for the party alone: [Delivery Failed: No Route. Holder Never Passed the Departure Gate. Courier Requested.] A yellow copy settles into a party member's hand. It is Rafael's, filled in after the fact in the Goddess's own handwriting and blotted, with 'I am so sorry. Nobody asked you.' where his answer should be. Every other copy was signed by its holder; this one could only be written for him. Giving it to him is the party's choice. Keep it kind."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct3Clue",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "rafael"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 607
+      }
+    }
+  }
+}

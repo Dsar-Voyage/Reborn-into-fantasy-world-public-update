@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Sauce That Was Almost Right": {
+    "id": "__generated_quest_progress__/The Sauce That Was Almost Right",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Sauce That Was Almost Right",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Mossa Blackbean has brewed a batch she accepts as the 'right' sauce with the party's help, her secret has not got out, and she has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Sauce That Was Almost Right"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 359
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cheat_bottomless_bento": {
+    "id": "cheat_bottomless_bento",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_bottomless_bento",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Bottomless Bento"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]ento|[Ll]unch ?box"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Bottomless Bento\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.bento=S.bento||{};if(U(o,c)){effects.push({type:'story',instruction:'BOTTOMLESS BENTO: the lacquered box is empty until tomorrow; it refills once a day. One line.'});}else{o[c]={d:D,t:T};effects.push({type:'story',instruction:'BOTTOMLESS BENTO: the lacquered box holds today\\'s single meal, still warm: the meal '+c+' ate on their last day on Earth. If '+c+' does not already hold a Convenience Store Bento, add exactly one to their inventory; if they do, nothing new appears (leftovers vanish at dawn). It feeds one person; sharing starts a fight over the egg. The smell carries, and hungry monsters may follow it.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 446
+      }
+    }
+  }
+}

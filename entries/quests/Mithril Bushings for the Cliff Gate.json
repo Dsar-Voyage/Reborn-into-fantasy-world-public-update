@@ -1,0 +1,33 @@
+{
+  "Mithril Bushings for the Cliff Gate": {
+    "id": "Mithril Bushings for the Cliff Gate",
+    "components": {
+      "Quest": {
+        "name": "Mithril Bushings for the Cliff Gate",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Sten Gatekeep, gate-warden of Gatehold, in private after the dusk ceremony",
+        "mainObjective": "Get mithril bushings cast and fitted so the Cliff Gate can truly shut",
+        "questLocation": "Gatehold",
+        "questStatement": "C-rank commission, offered after the dusk ceremony with nobody else in earshot: the gate-warden needs mithril bushings for the Cliff Gate's cracked hinge-wheel, which only Hammerdeep Hall's forges can cast. He has petitioned the Clan Moot for forty years, and the Toll Hall's arms ledgers say he may need the gate to shut for real within forty days.",
+        "questDesignBrief": "A commission with politics at both ends. Mithril can be bought at ruinous price, traded for on Smithy Row, or won from Deepforge Mine, whose last vein lies behind a sealed door for good reason. Hammerdeep Hall is three days north by cart and its Clan Moot has refused every petition; the party can argue the case with the Toll Hall's figures, find a smith willing to cast without leave, or shame the Moot. Fitting means lowering the painted curtain and swinging the real gate in the night for the first time in eighty years, unseen. Thieves on the road want the mithril.\nComplication: the gate's secret must stay a secret, the Confederacy's arms buyers would pay a great deal to keep the gate open, and the Moot's answer is that Ironhold sells to all comers.\nPays: Sten Gatekeep pays 300 Gold from the wardens' fund, and the party's names go into the gate clan's book of those who closed the gate.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Mithril bushings have been cast and fitted to the Cliff Gate's hinge-wheel, the gate has been swung shut and opened again, and Sten Gatekeep has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "-RiIT8Hz",
+        "status": "hidden",
+        "objectives": {
+          "mithril": true,
+          "cast": true,
+          "fit": true,
+          "-RiIT8Hz": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
+  }
+}

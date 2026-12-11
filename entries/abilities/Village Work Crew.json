@@ -1,0 +1,24 @@
+{
+  "Village Work Crew": {
+    "id": "Village Work Crew",
+    "components": {
+      "Ability": {
+        "name": "Village Work Crew",
+        "description": "Keep a dozen villagers working through a long day, barn-raising, flood-banking or harvesting before the rain, without a single walkout or quarrel. Grants the bonus to leadership and finishes a day's work for a village, which earns goodwill and often a meal. Costs your own full day of labour beside them. They expect lunch at noon sharp, and if it is late the crew goes home; it does not work on people who were never willing to help.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1245
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Ledger Discrepancy": {
+    "id": "Ledger Discrepancy",
+    "components": {
+      "Ability": {
+        "name": "Ledger Discrepancy",
+        "description": "Sit down with a merchant's or official's books and find the fraud hidden inside: the doubled invoice, the grain that never arrived, the name written small in the margin. Grants the bonus to investigation of records, and you learn who took the money and roughly how much. Takes a day with the ledger and costs a lot of candles, about 1 Gold. A second, honest-looking set of books hidden elsewhere fools it, and you need legal access or the theft becomes yours.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1331
+      }
+    }
+  }
+}

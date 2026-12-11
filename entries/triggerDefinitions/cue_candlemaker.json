@@ -1,0 +1,30 @@
+{
+  "cue_candlemaker": {
+    "id": "cue_candlemaker",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_candlemaker",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Candlemaker"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Cc]andle|[Ww]ax\\b|[Ll]ight|[Ll]amp|[Ss]hrine|[Ww]ick|[Dd]ark\\b|[Ll]antern|[Ss]cent)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_candlemaker',T='Candlemaker',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Candlemaker: around light, shrines and dark rooms the character knows candles the way a vintner knows wine: tallow or beeswax, how long it burns, who bought it. Extra result: they judge from a burnt-down candle how long someone sat in a room, keep a flame alive in a draught, or supply the right candle for a shrine rite, which the lesser spirits notice and favour. Shrine keepers smile; one noble's study, they know, burns three a night and is hiding something.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 408
+      }
+    }
+  }
+}

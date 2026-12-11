@@ -1,0 +1,64 @@
+{
+  "PHCY0bCR": {
+    "id": "PHCY0bCR",
+    "components": {
+      "Trait": {
+        "name": "Centaur",
+        "description": "🐎 A human torso on a horse's body and the herd politics of the southern grasslands, where centaurs run the post roads and look down on carriages. You gain +2 strength, +1 vitality, +30 health, +30 stamina, +10 archery and +5 to athletics and navigation, you resist earth, and you learn Rabbit-for-Supper Shot. You are vulnerable to gravity: a heavy four-legged body cannot leap out of a well of weight. You carry heavy loads, cover horse distances and shoot well at a gallop, but stairs, ladders, dungeon trapdoors and inn rooms are a daily humiliation.",
+        "traitNarrativeEffects": "A centaur covers about 60 km a day, paid in stamina, and a lamed leg is a crisis. Innkeepers charge them the stable rate and mean it kindly; dungeons are a negotiation with every corridor; most shops can be entered only with the head and the shoulders. Offering to ride a centaur is the gravest insult in their language and several in other people's; carrying a rider is a rare honour given to a friend, never a service, and the narration never saddles or bridles one. Steppe clans bargain with the Crown as equals and keep the beastkin trade roads open, so caravan masters respect them and nobles find them hard to impress. Guards measure the gate and sigh. In a fight they hit like a cart and loose arrows at a gallop; four planted hooves keep them standing through quakes and rockfalls, but a gravity spell or a bad fall pins and lames a centaur where it would only knock a human down, and they are a big target for archers and a slow one in a tight space. The clan matters: an insult to one is a race at dawn and a long memory. Scenes should play the doorways for comedy and the open road for glory. Portrait: a full human upper body from the waist up joined smoothly at the waist to a horse's body with four legs, hooves, barrel, hindquarters and a long tail, a coat in a horse colour with hair and tail usually matching, human ears and eyes, a broad belt or sash covering the join; the human half always clothed, saddlebags or a pack harness on the horse half, braids with beads in hair and tail, never a saddle or bridle.",
+        "skills": [
+          {
+            "skill": "archery",
+            "modifier": 10
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "navigation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          },
+          {
+            "resource": "stamina",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Rabbit-for-Supper Shot"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "gravity"
+        ],
+        "resistances": [
+          "earth"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1501
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Treat-Pocket Diplomacy": {
+    "id": "Treat-Pocket Diplomacy",
+    "components": {
+      "Ability": {
+        "name": "Treat-Pocket Diplomacy",
+        "description": "Always have the right snack: dried meat for wolves, honey for bears, oats for horses, a carefully wrapped egg for the griffin. Offer it at the right moment and any beast that is not enraged or hunting warms to you for the scene, letting the party pass, ending a bluff charge or making a mount willing to carry a stranger. Costs the snack, which you somehow always have, and a few Gold a week to keep the pockets stocked. Dragons have expensive tastes, monsters bred for battle refuse food mid-fight, and some snacks attract worse things.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 949
+      }
+    }
+  }
+}

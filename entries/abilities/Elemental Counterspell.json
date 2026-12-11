@@ -1,0 +1,24 @@
+{
+  "Elemental Counterspell": {
+    "id": "Elemental Counterspell",
+    "components": {
+      "Ability": {
+        "name": "Elemental Counterspell",
+        "description": "Read an incoming spell's affinity and answer it with its opposite in the same instant: water against fire, earth against lightning, wind against earth. The two spells meet in the air with a noise like a slammed door and cancel, steam and grit raining on everyone. Costs as much mana as the enemy spent. You must know or guess the affinity correctly, and you must hold an opposing one; a guess wrong feeds the enemy spell instead. Holy, dark, space and void spells have no simple opposite and cannot be met this way.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 468
+      }
+    }
+  }
+}

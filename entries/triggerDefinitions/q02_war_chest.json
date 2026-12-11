@@ -1,0 +1,44 @@
+{
+  "q02_war_chest": {
+    "id": "q02_war_chest",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_war_chest",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Earthwork Catacombs"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Both Seals Intact on the War Chest",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Earthwork Catacombs, resting in the entrance cut, talking to the people camped there or asking about treasure below, rather than just passing over the ridge?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Both Seals Intact on the War Chest"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a woman with a notebook, a sketching board and no goats introduces herself as a goatherd and asks whether the party has strong backs. Behind the engineer's tomb below is a ceasefire pay chest sealed by both realms; she will pay 60 Gold to see it brought up with both seals intact, and she very much wants to know who will receive it. She does not mention which realm pays her. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
+  }
+}

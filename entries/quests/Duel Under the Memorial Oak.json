@@ -1,0 +1,33 @@
+{
+  "Duel Under the Memorial Oak": {
+    "id": "Duel Under the Memorial Oak",
+    "components": {
+      "Quest": {
+        "name": "Duel Under the Memorial Oak",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the swordswoman of Greyblade Hamlet and the residents' committee",
+        "mainObjective": "Keep the full-moon meeting at the Memorial Oak from becoming a war, and see the old enemies' business finished",
+        "questLocation": "Greyblade Hamlet",
+        "questStatement": "The full moon has come and so has the general: an old demon with a cane and a healer's year left, and two grandsons of B rank who have not unpacked. The committee has appointed the party seconds, referees and, in a clause added at midnight, peacekeepers: C-rank work by its own grading.",
+        "questDesignBrief": "A duel that may not be one. The general wants to apologise for the pass, where his soldiers died because he lied to them about the odds, and he cannot say it in front of his grandsons. The swordswoman may still want her fight and may not remember the letter by evening. The two can fight one honourable round under rules the party drafts, or never cross blades at all. The grandsons can be beaten, which wins nothing, or told. Sixty pensioners with walking-stick blades stand ready to defend the hamlet from a misunderstanding, and bloodshed under the oak becomes an incident between a hamlet and an army.\nComplication: the neighbour across the hedge, who has claimed for forty years that he could beat her, means to fight the general first so that she does not have to.\nPays: the committee pays 150 Gold as agreed; if the apology is heard, the general gives the party his old Army seal, which opens doors on the Demon Continent.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The meeting at the Memorial Oak has taken place at the full moon, the general and the swordswoman have settled their business by duel or by word, nobody has died, the grandsons have left without a feud, and the committee has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "seconds",
+        "status": "hidden",
+        "objectives": {
+          "seconds": true,
+          "grandsons": true,
+          "oak": true,
+          "settle": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
+  }
+}

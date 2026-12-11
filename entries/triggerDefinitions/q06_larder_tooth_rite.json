@@ -1,0 +1,49 @@
+{
+  "q06_larder_tooth_rite": {
+    "id": "q06_larder_tooth_rite",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_larder_tooth_rite",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Troll King's Larder"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cave Mouth Shrine"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Tooth Rite in a Hungry Dungeon",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Cave Mouth Shrine talking with the young oni warriors waiting in silence on the ledge?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Tooth Rite in a Hungry Dungeon"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the ledge outside the shrine sits a young oni warrior in new armour, very still, with her family standing behind her like a wall. Her mother asks whether the party would sponsor her and go in with her, because the rite cannot wait for the larder to reopen, and the trolls are hungry. She must take the tooth herself. 450 Gold. The party may refuse; the warrior will thank them and go on sitting."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 249
+      }
+    }
+  }
+}

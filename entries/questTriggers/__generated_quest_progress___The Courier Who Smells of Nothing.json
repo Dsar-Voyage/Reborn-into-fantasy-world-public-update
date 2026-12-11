@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Courier Who Smells of Nothing": {
+    "id": "__generated_quest_progress__/The Courier Who Smells of Nothing",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Courier Who Smells of Nothing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The scentless courier has been caught, driven off or exposed so that no more eggs leave the Egg Gallery, and the party has decided, openly or not, what becomes of the inspector's secret. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Courier Who Smells of Nothing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

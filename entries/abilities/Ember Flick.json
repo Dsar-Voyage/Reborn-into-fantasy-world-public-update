@@ -1,0 +1,24 @@
+{
+  "Ember Flick": {
+    "id": "Ember Flick",
+    "components": {
+      "Ability": {
+        "name": "Ember Flick",
+        "description": "Flick an ember the size of a pea from your thumb at a foe: light fire damage and, on a good roll, a sleeve, tail or beard that catches and must be patted out, costing them their next move. Goblins find it deeply insulting. Costs a little mana and can be thrown again next turn. Wasted on anything wet, slimy or made of stone, and a slime simply absorbs it with a hiss. It cannot set a large fire on its own unless the target was standing in straw, which happens more than it should.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fire_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 489
+      }
+    }
+  }
+}

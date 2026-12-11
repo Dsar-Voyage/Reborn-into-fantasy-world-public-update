@@ -1,0 +1,33 @@
+{
+  "Reopen the Old Nursery Chimney": {
+    "id": "Reopen the Old Nursery Chimney",
+    "components": {
+      "Quest": {
+        "name": "Reopen the Old Nursery Chimney",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild eastern Hall, after the party's report",
+        "mainObjective": "Reopen the sealed nursery chimney below the Pressure Gate, or lead the brood home, and stop the building",
+        "questLocation": "Black Smoker Spires",
+        "questStatement": "A-rank, offered by the Guild officer who finally opened the eighty-year-old box: the old nursery chimney below the Pressure Gate lies sealed under fallen pillars and eighty years of crust. If it is reopened, or the leviathan's brood led back down to it, the building toward the coast stops; if not, an inlet of the Black Sand Coast will boil.",
+        "questDesignBrief": "Engineering under crushing water. The rockfall below the Pressure Gate must be cleared with earth magic, blasting powder bought dear in Port Noctara, golem strength or patient digging on failing charms, while the pressure-shaped stone guardians stop anyone who passes without a ward. The brood has scattered north along the new pillars; one is the young leviathan stealing baskets at the Boiling Sea Egg Station, and sea-cooked eggs are the best lure on the sea. When the old chimney breathes again, the leviathan turns from its work to it. Killing the leviathan instead leaves the core building alone.\nComplication: clearing the rockfall releases eighty years of trapped heat at once, and the Cool Pocket safe room may not survive it.\nPays: the Guild pays 2,500 Gold for the building stopped; the Black Sand Coast villages, Glitterinlet first, add about 200 Gold and dried fish for a winter.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The old nursery chimney below the Pressure Gate has been reopened or the leviathan's brood led back to it, the vents have stopped building toward the coast, and the Guild has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "iTI9tiz1",
+        "status": "hidden",
+        "objectives": {
+          "brood": true,
+          "iTI9tiz1": true,
+          "FFBP2Rff": true,
+          "2BUQhBQf": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 355
+      }
+    }
+  }
+}

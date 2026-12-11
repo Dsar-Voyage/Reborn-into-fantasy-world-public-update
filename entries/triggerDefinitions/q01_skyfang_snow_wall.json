@@ -1,0 +1,49 @@
+{
+  "q01_skyfang_snow_wall": {
+    "id": "q01_skyfang_snow_wall",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_skyfang_snow_wall",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Skyfang Peak"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Snore Flue"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Behind the Snow Wall Below Hoardmouth",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Snore Flue, watching the smiths and the flame, reading the tally board, or asking about the dragon or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Behind the Snow Wall Below Hoardmouth"
+          },
+          {
+            "type": "story",
+            "instruction": "FORTY-ONE MINUTES (once): as the crimson column dies back, a smith in a scorched leather hood taps the brass tally board for the party: forty-one minutes, down from forty-seven. Lower, she says the flame runs hot and there is a Foundry team chipping the sleeper's tail below the ledge. The crews will pay 1,500 Gold to see them off quietly, and nobody tells the Moot. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "visit_let_go_party_offer_fallback": {
+    "id": "visit_let_go_party_offer_fallback",
+    "components": {
+      "TriggerDefinition": {
+        "name": "visit_let_go_party_offer_fallback",
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "visit_let_go_party",
+            "operator": "equals",
+            "value": "completed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Let Go: Back Pay at the Teahouse",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Let Go: One Run, Full Share",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Let Go: Back Pay at the Teahouse"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Let Go: One Run, Full Share"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_let_go_party",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are open regarding The Party That Let You Go: \"Let Go: Back Pay at the Teahouse\" (stand against them) and \"Let Go: One Run, Full Share\" (work with them). Both are offered, neither is accepted; do not push the player toward either."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 503
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Perfect Service": {
+    "id": "Perfect Service",
+    "components": {
+      "Ability": {
+        "name": "Perfect Service",
+        "description": "Anticipate what a person needs and have it ready: tea, a chair, the right word, an exit. Grants the bonus to etiquette, perception and persuasion checks in service of another. A bow, a tray, impeccable timing. Costs nothing but attention. It does not work for yourself, and a master who wants to be displeased cannot be served out of it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Household Servant",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 2
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
+  }
+}

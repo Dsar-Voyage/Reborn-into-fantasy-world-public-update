@@ -1,0 +1,29 @@
+{
+  "Suppressing Fire": {
+    "id": "Suppressing Fire",
+    "components": {
+      "Ability": {
+        "name": "Suppressing Fire",
+        "description": "Fire repeatedly into an area to force enemies behind cover and pin them for a turn, granting the party the bonus to move or act freely. Smoke, noise and splinters flying. Costs several shots and most of your stamina. It deals little damage; fearless or deafened foes advance anyway, and a Mana Shield shrugs off every ball.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gunner",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "amount": 15
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 77
+      }
+    }
+  }
+}

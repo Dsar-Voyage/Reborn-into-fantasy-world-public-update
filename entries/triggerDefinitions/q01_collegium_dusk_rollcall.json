@@ -1,0 +1,49 @@
+{
+  "q01_collegium_dusk_rollcall": {
+    "id": "q01_collegium_dusk_rollcall",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_collegium_dusk_rollcall",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Imperial Collegium of War"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Parade Gate"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Found Before Dusk Roll-Call",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Collegium's gate or grounds, auditing a lecture, signing in, or asking about the exchange students or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Found Before Dusk Roll-Call"
+          },
+          {
+            "type": "story",
+            "instruction": "A SUMMONS (once): the gate clerk records the party's arrival to the minute, then hands them a slip in plain paper instead of red: the Commandant asks to see them now. In her office full of ticking clocks she tells them, very calmly, that a Verdanian exchange student is missing, that dusk roll-call is at the eighth hour, and that she will pay 300 Gold of her own for the girl back by then. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 54
+      }
+    }
+  }
+}

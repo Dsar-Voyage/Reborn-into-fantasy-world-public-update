@@ -1,0 +1,24 @@
+{
+  "Copy Skill": {
+    "id": "Copy Skill",
+    "components": {
+      "Ability": {
+        "name": "Copy Skill",
+        "description": "Watch a skill being used and copy it at a beginner level into your own status screen: a sword form, a recipe, a spell chant. Your eyes flicker and the name appears on your screen. Costs mana and a full scene of watching; one copy per day. Unique Skills, cheats and racial traits cannot be copied, and a copied skill still needs practice to grow.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Skill Copy",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

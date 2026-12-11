@@ -1,0 +1,44 @@
+{
+  "visit_destiny_merchant": {
+    "id": "visit_destiny_merchant",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Merchant of Destinies",
+        "targetTurns": 3,
+        "beats": "A cart that was not there a moment ago creaks to a stop, hung with hundreds of small glass jars, each holding a slowly turning thread of light: the stall of the Merchant of Destinies. The merchant is round, cheerful and dressed in patchwork of every colour, with an abacus that clicks on its own. The jars are labelled in neat ink: Chosen One (slightly used), Tragic Backstory (family size), Rival for Life (warranty void if killed), A Quiet Farm (out of stock). The merchant has come because the player's destiny reads as 'oversupplied' and they would like to buy some of it, or sell them something to balance the books. They demonstrate nothing; they only describe, with relish and complete honesty about the prices. They leave one sealed jar on the table 'on approval', tip their hat and roll away down a road that was not there either. Timing: the visitor waits for a gap. A battle, a confession or two people having a moment runs its course first, and they turn up in the pause after it, a little apologetic about the queue. They speak for themselves only: the player's lines, decisions and feelings are the player's to give. Steel does not settle this visit. A swing at them glances off like a stamped form bouncing off a desk, and they excuse themselves. The scene ends when the offer is on the table, the keepsake is left behind and the door has closed behind them.",
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Destinies Sold Here: The Recall"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Destinies Sold Here: Special Delivery"
+          },
+          {
+            "type": "write-boolean",
+            "key": "visit_met_destiny_merchant",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "visitsMet",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "story",
+            "instruction": "Two paths are now open regarding The Merchant of Destinies: \"Destinies Sold Here: The Recall\" (stand against them) and \"Destinies Sold Here: Special Delivery\" (work with them). Both now sit in the journal as offers. Neither counts as accepted until the player says so in their own words; nobody nudges and nothing starts on their behalf. One, both or none, today or a year from now: the player's call."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
+  }
+}

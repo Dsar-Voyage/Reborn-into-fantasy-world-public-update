@@ -1,0 +1,49 @@
+{
+  "q05_nets_shipnet": {
+    "id": "q05_nets_shipnet",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_nets_shipnet",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Isle of Lost Nets"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Driftwood Fort"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Net Big Enough for a Ship",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Driftwood Fort, eating at the stew pot, trading salvage, or asking the council about the island or the net on the north beach?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Net Big Enough for a Ship"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the castaway council meets under the figurehead while the party eats, and its chair, a sunburnt woman with a ledger, asks them outright: the spirit's new net could catch a ship, the Drakeford fleet passes in four days, and none of them has the heart to tell her no. They pay 35 Gold from finders' fees. The Visitor at the stew pot says she only wants to see somewhere. The player may refuse; the council votes on it instead."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 222
+      }
+    }
+  }
+}

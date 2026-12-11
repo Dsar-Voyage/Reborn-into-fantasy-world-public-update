@@ -1,0 +1,24 @@
+{
+  "Crystal Recharge": {
+    "id": "Crystal Recharge",
+    "components": {
+      "Ability": {
+        "name": "Crystal Recharge",
+        "description": "Lay a finger on a drained mana crystal, an enchanted lantern, a Foundry device or a Visitor's dead smartphone and feed it a careful trickle of current until it hums with charge again. Visitors will pay 5 Gold a charge and weep with gratitude. Costs a little mana and a minute of patience. Overcharge it and the crystal cracks with a pop, doing lightning damage to your hand, and phones are extremely fragile about this. It cannot repair a broken device, only fill an empty one.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 537
+      }
+    }
+  }
+}

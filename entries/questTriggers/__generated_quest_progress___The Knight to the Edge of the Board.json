@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Knight to the Edge of the Board": {
+    "id": "__generated_quest_progress__/The Knight to the Edge of the Board",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Knight to the Edge of the Board",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has learned that the knight move carries a legion order to garrison Cairnmoot, and has acted on it before the move went down the chain: warned someone in Cairnmoot, changed or stopped the move, or knowingly let it go. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Knight to the Edge of the Board"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

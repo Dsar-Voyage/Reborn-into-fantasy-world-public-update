@@ -1,0 +1,30 @@
+{
+  "Fanfare Brass Whistle": {
+    "id": "Fanfare Brass Whistle",
+    "components": {
+      "ItemDefinition": {
+        "name": "Fanfare Brass Whistle",
+        "category": "Accessory",
+        "slot": "Accessory",
+        "description": "A small brass whistle on a chain that plays a short triumphant fanfare when blown, blessed by a minor goddess of dramatic entrances. It announces its owner at every door, whether they like it or not: sometimes it blows itself, usually during a stealth mission. Crowds turn to look; guards turn to look harder. About 4 Gold. [ Minor shrine of dramatic entrances | Common | Any wearer ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "performance",
+            "value": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "charisma",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 360
+      }
+    }
+  }
+}

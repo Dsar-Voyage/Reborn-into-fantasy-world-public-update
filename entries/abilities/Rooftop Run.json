@@ -1,0 +1,24 @@
+{
+  "Rooftop Run": {
+    "id": "Rooftop Run",
+    "components": {
+      "Ability": {
+        "name": "Rooftop Run",
+        "description": "Run the rooftops of a town at street speed, leaping alleys up to three paces wide and dropping from eaves to balconies, the bonus applying to chases and to reaching a place by the high road. Costs stamina each turn. Tiles break and owners shout, and the Aurelis watch fines rooftop runners 5 Gold when it catches them. Wet slate, thatch and gaps wider than three paces stop you, and a lookout on a tower sees you coming a long way off.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 395
+      }
+    }
+  }
+}

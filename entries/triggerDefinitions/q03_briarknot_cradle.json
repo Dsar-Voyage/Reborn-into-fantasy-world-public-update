@@ -1,0 +1,45 @@
+{
+  "q03_briarknot_cradle": {
+    "id": "q03_briarknot_cradle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_briarknot_cradle",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Find the Envoys in the Thorns"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Briarknot Labyrinth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Better Cradle for the Core",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Better Cradle for the Core"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): the freed envoys find the party with the treant's message, delivered very slowly: the core it guards is a newborn it has raised for forty years, the core wants to root in warm ground, and the treant does not know how to give it that without closing the Yuhana trail. It asks for a better place. The Court will pay 80 Gold and a favour. Out on the trail the outer hedge has crept another dozen paces south. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
+  }
+}

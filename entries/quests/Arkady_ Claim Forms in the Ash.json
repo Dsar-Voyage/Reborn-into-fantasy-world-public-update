@@ -1,0 +1,33 @@
+{
+  "Arkady: Claim Forms in the Ash": {
+    "id": "Arkady: Claim Forms in the Ash",
+    "components": {
+      "Quest": {
+        "name": "Arkady: Claim Forms in the Ash",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Arkady Sorokin, Visitor geologist of the Diggers' Camp, holding one soggy page",
+        "mainObjective": "Gather Arkady's storm-scattered claim forms across the camp and refile them at Waystation Seven",
+        "questLocation": "Obsidian Fields",
+        "questStatement": "An ash storm has scattered Arkady's claim forms across the Diggers' Camp again: under tents, in a cookpot, stuck to a mule. Without a full set refiled, the Army can sell his claim to the next buyer. He asks the player to help collect the pages and carry them to the forms office at Waystation Seven, and he will explain, at length, why the fields are not volcanic.",
+        "questDesignBrief": "The first bond quest, comic and gentle. The player learns who Arkady is: a field geologist from Earth, an earnest pedant who calls everyone 'colleague' and draws diagrams in the ash. Each lost page is a small scene: a digger who wants a lecture in exchange, a mule that ate a corner, a page somebody has drawn on. Do not open the face in the slab here; at most the player notices him glance back toward his tent.\nComplication: one page has blown onto the Glass Flats, where the glass is thin; Arkady knows exactly where to step and will not stop explaining why.\nPays: trust; a small polished obsidian chip with a lecture attached (a story token) and 3 Gold for the carrying.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Arkady's full set of claim forms has been gathered and refiled at Waystation Seven with the party's help. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "pages",
+        "status": "hidden",
+        "objectives": {
+          "pages": true,
+          "flats": true,
+          "filed": true,
+          "_ZEyZDB4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 448
+      }
+    }
+  }
+}

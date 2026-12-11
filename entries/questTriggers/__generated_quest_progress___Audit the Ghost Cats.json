@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Audit the Ghost Cats": {
+    "id": "__generated_quest_progress__/Audit the Ghost Cats",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Audit the Ghost Cats",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has established how many cats on the Portamarra payroll are real, traced where the ghost cats' fish goes, and placed the finding with someone of their choosing, and the clerk has paid them. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Audit the Ghost Cats"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
+  }
+}

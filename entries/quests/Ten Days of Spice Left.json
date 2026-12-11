@@ -1,0 +1,33 @@
+{
+  "Ten Days of Spice Left": {
+    "id": "Ten Days of Spice Left",
+    "components": {
+      "Quest": {
+        "name": "Ten Days of Spice Left",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Visitor who runs the Cliffside Curry House",
+        "mainObjective": "Get the Cliffside Curry House its spices before the pots run dry, and keep the point safe from sea serpents",
+        "questLocation": "Cliffside Curry House",
+        "questStatement": "E-rank request in effect, though the owner would never post one: her spices come from the Demon Continent by smuggler, her smuggler was arrested by the coast patrol twelve days ago, and the ledger on the kitchen nail says ten days of spice left. She has started rationing the Lantern grade.",
+        "questDesignBrief": "A cooking quest that is secretly coastal defence. The serpents of the southern seas cannot bear one of her eastern chillies, and the smoke from her chimney has halved sightings off the point since the cafe opened. Approaches: get the half-demon boatman out of the Marisol lockup by law or bail; bring a cask of spice from Smugglers' Grotto; grow or find a substitute chilli with herbalism and luck; or prove with the lighthouse keepers' log that the curry is a defence and get the spice licensed by the Merchant's Guild. Breaking a man out of a Crown lockup is a crime, and a curry house cannot hide a fugitive.\nComplication: serpent season has started early and hungry, and the eastern ships pass the cape on their first day out.\nPays: the owner pays 40 Gold and a free bowl of any grade for life; the lighthouse keepers add 20 Gold if the serpent sightings stay low.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Cliffside Curry House has a lasting supply of its spices again, the Lantern grade is back on the slate, and no ship has been lost to serpents off the point meanwhile. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "kitchen",
+        "status": "hidden",
+        "objectives": {
+          "kitchen": true,
+          "boatman": true,
+          "point": true,
+          "MzqqreVc": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 198
+      }
+    }
+  }
+}

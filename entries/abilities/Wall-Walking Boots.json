@@ -1,0 +1,24 @@
+{
+  "Wall-Walking Boots": {
+    "id": "Wall-Walking Boots",
+    "components": {
+      "Ability": {
+        "name": "Wall-Walking Boots",
+        "description": "Choose a wall or ceiling and make it your floor for a scene: you walk up the side of a tower or along a dungeon roof as easily as down a lane. Your hair, cloak and coin purse hang the wrong way, which unsettles everyone watching and makes coins fall out. Costs mana to start and a little each time you change surfaces. A slick wall still sends you sliding, and if you are knocked unconscious your down returns to normal, usually at the worst possible height.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 610
+      }
+    }
+  }
+}

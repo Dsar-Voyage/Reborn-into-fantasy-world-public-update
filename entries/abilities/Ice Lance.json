@@ -1,0 +1,24 @@
+{
+  "Ice Lance": {
+    "id": "Ice Lance",
+    "components": {
+      "Ability": {
+        "name": "Ice Lance",
+        "description": "Form a lance of ice and launch it for ice and piercing damage, slowing the target with frost. A glittering shaft and a frosted trail. Costs mana. Fire melts it in flight, a shield shatters it, and against cold-blooded or undead foes the slow does nothing; the point still hurts.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Ice Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
+  }
+}

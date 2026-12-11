@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Poem for the Third Balcony": {
+    "id": "__generated_quest_progress__/A Poem for the Third Balcony",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Poem for the Third Balcony",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The letter has reached the house elder at the third balcony at the appointed minute without the carrier being identified, and the elder's answer has been brought back to Nessaline Rowe. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Poem for the Third Balcony"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 282
+      }
+    }
+  }
+}

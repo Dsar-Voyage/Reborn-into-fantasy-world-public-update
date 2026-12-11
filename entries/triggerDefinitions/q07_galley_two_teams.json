@@ -1,0 +1,49 @@
+{
+  "q07_galley_two_teams": {
+    "id": "q07_galley_two_teams",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_galley_two_teams",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Noctara"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Eastern Guild Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Two Recovery Teams, One Tide",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Eastern Guild Hall in Port Noctara, reading the quest board or asking the receptionists for C-rank or sea work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Two Recovery Teams, One Tide"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the Eastern Guild Hall's great board a fresh C-rank posting asks for an escort for a recovery team into the Galley of the Lost Writ, one low tide in and out, Army salvage permit supplied, 250 Gold. The receptionist stamps it with the air of someone who has stamped it before, and does not mention that she has. Two or three sentences; the player may pass."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 285
+      }
+    }
+  }
+}

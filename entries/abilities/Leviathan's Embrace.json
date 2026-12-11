@@ -1,0 +1,24 @@
+{
+  "Leviathan's Embrace": {
+    "id": "Leviathan's Embrace",
+    "components": {
+      "Ability": {
+        "name": "Leviathan's Embrace",
+        "description": "Raise a great serpent of water out of a lake, river or sea and coil it round a large foe: water damage and crushing for two turns while it squeezes and drags. Sea serpents off Serpent Reef have been held this way, and Port Town Marisol's sailors tell the story at every tavern. Needs open water within a stone's throw. Costs most of your mana. The coils can be cut by a strong enough blade or boiled by fire, and if the foe is bigger than the lake, the lake loses.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "water_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 509
+      }
+    }
+  }
+}

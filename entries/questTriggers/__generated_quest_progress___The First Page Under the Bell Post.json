@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The First Page Under the Bell Post": {
+    "id": "__generated_quest_progress__/The First Page Under the Bell Post",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The First Page Under the Bell Post",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The treaty's first page has been recovered from the Bell Post, its meaning settled before witnesses of both peoples, and the noble's steward has no lawful claim to plough the Courtesy. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The First Page Under the Bell Post"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 161
+      }
+    }
+  }
+}

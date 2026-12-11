@@ -1,0 +1,33 @@
+{
+  "Rum Ration Strike at Tallyhook": {
+    "id": "Rum Ration Strike at Tallyhook",
+    "components": {
+      "Quest": {
+        "name": "Rum Ration Strike at Tallyhook",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Elected Admiral of the Saltwind Captains' Union, between meetings",
+        "mainObjective": "End the rum ration strike that has stopped every Union ship in Port Tallyhook before the Knight Order's squadron arrives",
+        "questLocation": "Port Tallyhook",
+        "questStatement": "D-rank job posted in the Grievance Hall: the Admiral cut the rum ration to pay for the hunt for the ship-sinkers, and the whole Union has gone on strike under the charter. Every ship in port is idle, a Knight Order squadron is fitting out in Marisol, and the Admiral needs her crews back before it sails.",
+        "questDesignBrief": "A labour dispute among polite pirates. The charter makes the ration a right and the strike lawful, and the Peg and Patch keeps the official ration on its chalkboard. Approaches: find the money elsewhere so the ration can be restored; negotiate in the Grievance Hall, in triplicate; send to Marisol, whose merchants have been known to send rum; or prove the Pension Chest is short and the cut is not the Admiral's fault, which helps and hurts at once. Breaking a strike by force breaks the charter, and every crew in port will remember.\nComplication: someone in the tavern wants the strike to run until the squadron arrives, and is buying rounds to keep it going.\nPays: the Admiral pays 100 Gold from the Union's chest, receipt in triplicate; the striking crews, if the ration is restored fairly, pay a round and make the party honorary members at 5 Gold waived.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The rum ration strike at Port Tallyhook has ended by agreement under the charter, and the Union's ships are crewed and working again. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "aAiPLBIN",
+        "status": "hidden",
+        "objectives": {
+          "money": true,
+          "aAiPLBIN": true,
+          "1V0EDcWa": true,
+          "YozPkCJe": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 191
+      }
+    }
+  }
+}

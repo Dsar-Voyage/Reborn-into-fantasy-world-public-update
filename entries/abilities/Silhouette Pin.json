@@ -1,0 +1,24 @@
+{
+  "Silhouette Pin": {
+    "id": "Silhouette Pin",
+    "components": {
+      "Ability": {
+        "name": "Silhouette Pin",
+        "description": "Throw a black needle of shadow at a foe's shadow where it lies on the ground: dark damage, and for a turn they cannot move from the spot, stuck by their own outline. Fleeing thieves, charging orcs and dodgy merchants all stop dead. Costs a good share of mana. Fails if their shadow moves first, if they have no shadow, in total darkness or under a light from directly above, and a light spell from behind them pulls their shadow off your needle.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 576
+      }
+    }
+  }
+}

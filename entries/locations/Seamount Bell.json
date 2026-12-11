@@ -1,0 +1,60 @@
+{
+  "Seamount Bell": {
+    "id": "Seamount Bell",
+    "components": {
+      "Location": {
+        "name": "Seamount Bell",
+        "basicInfo": "Seamount Bell is a B-rank dungeon on a drowned seamount in the south-west of the Eastern Sea Deep, entered through a giant bronze diving bell anchored mouth-down over the roof of a sunken temple about twenty metres below the surface. The bell holds air, and beneath it the temple runs down the seamount's flank in fifteen floors of air-pocket halls and flooded galleries around a core nobody has seen. The Adventurer's Guild registers it and runs every dive from the Dive Hulk, an old three-masted hulk moored above the summit, where a dive-master, a pump crew and a Guild clerk live on a deck full of hoses, ropes and drying socks. The Please Do Not lies 68 km north, under a day's sail; the forest coast below The Endless Stacks is about 80 km east and Hydra Floodwood 108 km north-east, a day and a half; Port Noctara is about 100 km south-east, a day and a half under sail. A Guild tender leaves Port Noctara every tenth day and carries divers for 12 Gold.\n\nEntry follows the Guild's rules: a party of up to six with a B-rank leader, a 20 Gold dive fee per head, a signature in the Bell Log and the hulk's safety briefing, which is sung. Divers go down a weighted rope with a borrowed breathing charm, 15 Gold a day and forfeit if lost, and come up inside the bell, where a leather hose from the hulk's pumps keeps the air fresh. Floors one to five are the Air Pocket Halls, six to ten the Pressure Galleries and the Anglerfish Lanterns, and the last five descend to the Abyssal Organ, the boss hall. The Divers' Pocket, a sealed chamber the Guild keeps stocked, is the safe room; the Sunken Reliquary lies behind the organ.\n\nSpawns are drowned acolytes, mindless dead in rotted robes (D to C), giant crabs and shock eels (C), ghost jellyfish whose sting numbs (C), and in the deep galleries anglerfish the size of carts (B). The boss is a kraken graded at the top of B that has grown its arms through the temple's great pipe organ and plays it; its music does sonic damage and its ink blinds. Monsters re-form within days, chests within weeks, and the organ is never silent for long. A B-rank core fetches 250 Gold on the hulk, kraken ink 100 a jar, temple silver by weight; the Reliquary has given up pearl chalices, blessed bells and the cores of deep monsters. The running gag is music: parties hum to equalise pressure, the dive-master corrects their pitch, and the kraken has been learning the tunes, so every party now meets a boss playing a slightly wrong version of the last party's song.",
+        "hiddenInfo": "Happening now: the pump crew has found that four links of the bell's anchor chain have been filed halfway through with a fresh, careful file, and a storm is due in two days. A party of five is on the twelfth floor and not due up for three. The dive-master wants them out; the Guild clerk wants the chain repaired first, which takes a smith and a week; a salvage cutter flying no flag has been anchored a kilometre off for nine days, fishing for nothing.\n\nThe structural secrets: the salvagers are working for a Black Market Syndicate broker in Port Noctara who has noticed that under the Guild's own rules a dungeon whose entrance is lost is unregistered, and that unregistered wrecks belong to whoever raises them. If the bell falls the air goes, the Guild's claim lapses, and the Syndicate means to bring up the Reliquary with hired merfolk. The temple was not built by any surface people. It was the shrine of the merfolk city on the deep floor, abandoned when the seamount sank further, and the core is its great pearl, which the city's elders would like back. The kraken was the shrine's keeper and is the last thing that remembers the hymns; it attacks only when the music stops.\n\nIn play: get the party on the twelfth floor out before the storm and the chain go together; find who holds the file on the salvage cutter, and why they are paying merfolk; or keep the organ playing long enough to reach the Reliquary without a fight.",
+        "x": -29,
+        "y": -39,
+        "radius": 5,
+        "region": "Eastern Sea Deep",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Adventurer's Guild"
+        ],
+        "npcLevelRange": {
+          "min": 40,
+          "max": 55
+        },
+        "visualTags": [
+          "giant bronze diving bell underwater",
+          "drowned temple halls with trapped air",
+          "anglerfish lures glowing in the dark",
+          "old hulk with air hoses on deck",
+          "kraken arms through organ pipes"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94047d5f-3be4-4178-b327-8bc4e92bc855.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Bell Mouth": true,
+          "Air Pocket Halls": true,
+          "Pressure Galleries": true,
+          "Anglerfish Lanterns": true,
+          "Divers' Pocket": true,
+          "Abyssal Organ": true,
+          "Sunken Reliquary": true
+        }
+      },
+      "Order": {
+        "order": 154
+      }
+    }
+  }
+}

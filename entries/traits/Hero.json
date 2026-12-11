@@ -1,0 +1,62 @@
+{
+  "Hero": {
+    "id": "Hero",
+    "components": {
+      "Trait": {
+        "name": "Hero",
+        "description": "🌟 The Job the Goddess hands out once a generation, with a Holy Sword and a kingdom's expectations attached. The Hero is an office, not a virtue. You gain +10 swordsmanship, +5 leadership, +5 athletics, +2 willpower and +30 health, and start with a Holy Sword and Leather Armor. The Crown, the Church and the Demon Lord all know your name, and none will leave you alone.",
+        "traitNarrativeEffects": "The Hero's status line is a public event: Guild clerks stand, nobles invite, the Church sends chaperones and the Demon Lord's Army sends spies. The Holy Sword hums at demons and is a diplomatic incident in their cities. Everyone assumes the Hero good and the Demon Lord evil; neither is required. A Hero who wants a farm fights harder for it than for a dungeon. The Hero's Party exists and may or may not want the subject in it. Portrait: a shining sword at the hip or back, light armour with a cloak in bright heroic colours, a crest or sigil of the Goddess somewhere visible, a clean confident bearing.",
+        "skills": [
+          {
+            "skill": "swordsmanship",
+            "modifier": 10
+          },
+          {
+            "skill": "leadership",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Hero's Resolve",
+          "Holy Sword Strike"
+        ],
+        "startingItems": [
+          {
+            "item": "Holy Sword",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
+      }
+    }
+  }
+}

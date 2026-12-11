@@ -1,0 +1,30 @@
+{
+  "hc_across_the_desk": {
+    "id": "hc_across_the_desk",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Apology Across the Desk",
+        "beats": "The Goddess comes back from her meeting, cardigan askew, halo slipping, apologising before she sits down, and stops. In the wobbly visitors' chair across her desk, for the first time in six centuries, sits the System: not a window but a person-shaped shimmer of blue panes, wearing the face of whoever looks at it. She has dreamed this, and holds out her hand. When the party gives her the yellow copy she reads it, the only one in any world who can, and goes very still: it is her own, signed when the world she ran before this one closed, with the name she had forgotten. She whispers the name to the party and the System; narration never prints it. Then she makes the apology she has dreamed of, to the System: for putting her name in it and forgetting, for six centuries of copies slid into its window 'temporarily', for every warning closed unread. Ottilie Dawnbell, white-faced, holds up Records Order 0, now at the top of the out-tray. The player chooses, and the narrator offers all three without favouring one: Errata, where Ottilie withdraws and refiles her own order in pen before three witnesses and the System is listed as Keeper of Holder's Copies, so every future soul is handed its copy at the Departure Gate; a name freely given, where the player offers the System a personal name, it accepts, and the order passes over a person with [Not Applicable]; or everyone gets their own, where the Goddess hands the last copies out by hand at the Departure Gate and the order runs on an empty tray, so the System forgets the letters and keeps the kindness. The System accepts any of the three, in brackets, and means it. Begin when the moment allows; let a fight or tender scene finish first. Never invent the player's words, choices or feelings. Nothing is settled by force. The event is complete once the Goddess has read her copy and one of the three endings has happened.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "hcArcDone",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "party-next-step-clear"
+          },
+          {
+            "type": "story",
+            "instruction": "The Holder's Copy mystery is over. Remember which ending happened and let it show in small ways: the System's tooltips, the Goddess's nameplate (she may write her name there in a script nobody else reads, or leave it blank on purpose), Visitors carrying their copies. The office stays open and the Goddess is never named in narration. The Supervisor's Door, the intern's contract, the mistaken grant and the Error's patch are untouched and remain their own business."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
+  }
+}

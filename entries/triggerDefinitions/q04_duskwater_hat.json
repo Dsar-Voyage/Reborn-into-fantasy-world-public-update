@@ -1,0 +1,49 @@
+{
+  "q04_duskwater_hat": {
+    "id": "q04_duskwater_hat",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_duskwater_hat",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Villa Duskwater"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Boathouse"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Gentleman's Hat Has Gone Overboard",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Villa Duskwater boathouse or jetty, arriving, leaving or talking to the boatman, rather than just passing on the lake?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Gentleman's Hat Has Gone Overboard"
+          },
+          {
+            "type": "story",
+            "instruction": "VILLA DUSKWATER (once): the tall grey demon boatman stands on the jetty pointing out across the lake at a small straw-coloured dot, and hands the party a folded note on black-edged paper: the gentleman's hat, today, 40 Gold, and the brim must not be examined by anyone on the Villa Shore. He does not speak. He does not row faster. The party may decline, and he will go on pointing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

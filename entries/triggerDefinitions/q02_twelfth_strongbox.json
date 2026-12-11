@@ -1,0 +1,49 @@
+{
+  "q02_twelfth_strongbox": {
+    "id": "q02_twelfth_strongbox",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_twelfth_strongbox",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Pepper Wreck"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Divers' Raft"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Raise the Twelfth House Strongbox",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the Divers' Raft at the Pepper Wreck, talking to the divers, asking about salvage or work, or asking why three crews are racing, rather than just sailing by?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Raise the Twelfth House Strongbox"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: within a minute of the party stepping onto the Divers' Raft, three offers arrive at once: a Merchant's Guild factor with a parasol offers 300 Gold for the captain's strongbox, a Lashed Fleet captain offers 250 and a berth for life, and two hard men with a pepper house's mark offer 400 to see it never come up. Under the raft the buoy jerks; the kraken is angry. An old diver in a straw hat says nothing. The party may refuse all three and simply dive for sacks."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 76
+      }
+    }
+  }
+}

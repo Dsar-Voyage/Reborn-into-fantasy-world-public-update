@@ -1,0 +1,24 @@
+{
+  "Horned Rabbit Butchery": {
+    "id": "Horned Rabbit Butchery",
+    "components": {
+      "Ability": {
+        "name": "Horned Rabbit Butchery",
+        "description": "Break a horned rabbit or a forest boar down into the cuts a cook wants, loin, shank, belly, and set the horns and tusks aside for the alchemist, so nothing goes to waste. Grants the bonus to butchery and to selling the parts. Costs an hour and a cleaver. The Chef at the Guild tavern loves you. Meat spoils in a day without salt or cold, and a beast killed by poison is good for horns only, unless you want to meet a healer.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1067
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Water Affinity": {
+    "id": "Water Affinity",
+    "components": {
+      "Trait": {
+        "name": "Water Affinity",
+        "description": "💧 Water bends to you: streams, rain, blood in a wound, the damp in the air. You gain +10 water_magic, +10 mana, resistance to water and the spells Water Blade and Healing Rain; you are vulnerable to lightning. You need water nearby to do your best work, deserts are a special misery, and a soaked caster in a thunderstorm is a target.",
+        "traitNarrativeEffects": "Water casters are calm, adaptable and most dangerous near a river or in the rain. Their magic cuts, cleans and heals; in a dry dungeon it draws from waterskins and sweat and runs thin. Lightning finds them easily and hurts. Sailors, farmers and healers love them, fire mages resent them and Port Town Marisol pays well. They tend to notice the weather before anyone else.",
+        "skills": [
+          {
+            "skill": "water_magic",
+            "modifier": 10
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Water Blade",
+          "Healing Rain"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "lightning"
+        ],
+        "resistances": [
+          "water"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
+  }
+}

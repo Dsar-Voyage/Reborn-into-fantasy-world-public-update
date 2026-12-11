@@ -1,0 +1,24 @@
+{
+  "Haggle": {
+    "id": "Haggle",
+    "components": {
+      "Ability": {
+        "name": "Haggle",
+        "description": "Talk a price down, up or sideways: buy cheaper, sell higher, or turn a bribe into a favour. Grants the bonus to a trade check. Visibly a smile, a shrug and a hand that keeps the purse closed a moment longer. Costs nothing but time. Fixed guild rates, nobles who do not need the money and Mind Reading cheats are immune.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Merchant",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 1
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
+      }
+    }
+  }
+}

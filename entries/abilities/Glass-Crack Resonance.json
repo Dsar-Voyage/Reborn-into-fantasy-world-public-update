@@ -1,0 +1,24 @@
+{
+  "Glass-Crack Resonance": {
+    "id": "Glass-Crack Resonance",
+    "components": {
+      "Ability": {
+        "name": "Glass-Crack Resonance",
+        "description": "Tap a pane of glass, a stone pillar or a crystal and listen for its note, then sing it back louder until the object cracks apart, dealing sonic damage to it and to anyone holding it. Takes a full turn of singing, during which you cannot move. It works on locks, windows, crystal golems and the gems in a cursed crown, but not on wood, cloth or flesh, and a second voice singing off-key beside you breaks the resonance.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sound_magic",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 648
+      }
+    }
+  }
+}

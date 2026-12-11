@@ -1,0 +1,57 @@
+{
+  "hc_start_forty_forms": {
+    "id": "hc_start_forty_forms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_start_forty_forms",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Routing Marks",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Demon Lord's Castle"
+          },
+          {
+            "type": "read-boolean",
+            "key": "hcAct3Clue",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Throne Hall"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Hh]ekkara|[Dd]emon|[Nn]otice|[Mm]arks|[Cc]op(y|ies)|[Rr]ead|[Ss]how|[Ff]orm|[Bb]ow|[Kk]neel"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "hc_forty_forms"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: Routing Marks",
+            "objectiveId": "1QItWr-F"
+          }
+        ],
+        "recurring": false,
+        "scope": "party",
+        "script": "const L=[\"visit_lot_nine\", \"visit_recruiter\", \"visit_auditor\", \"visit_sorry_dungeon\", \"visit_betrothed\", \"visit_let_go_party\", \"visit_destiny_merchant\", \"visit_talking_error\"].concat(storage.reIds||[]);for(const a of L){if(check({type:'narrative-event-status',eventId:a})==='active'){skip=true;break;}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 615
+      }
+    }
+  }
+}

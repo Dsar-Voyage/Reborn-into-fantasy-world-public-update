@@ -1,0 +1,33 @@
+{
+  "The Goblins' Crayon Ledger": {
+    "id": "The Goblins' Crayon Ledger",
+    "components": {
+      "Quest": {
+        "name": "The Goblins' Crayon Ledger",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a goblin clerk of the Ear-Count Office, on the Toll-King's behalf",
+        "mainObjective": "Get the goblins' cart ledger to someone in Gatehold who will act before the Knight Order's purge",
+        "questLocation": "Goblin Toll Warren",
+        "questStatement": "D-rank request, read aloud by a goblin clerk standing on a crate: a Knight Order column of thirty is due at the mine mouth in six days to purge the Warren over a receipt, and the Toll-King wishes his ledgers to be seen by someone who reads. He offers payment from the Copper Hoard, in a bucket, with a receipt.",
+        "questDesignBrief": "A delivery that is really an exposure. The sacking-bound ledgers in the Ear-Count Office record every ore cart that has passed under the Gatehold toll line, in crayon, and they are the only record of the front company's trade. The party can carry them to the gate-warden or the Toll Hall in Gatehold, a day north-east, meet the column on the ore road and show its captain the receipt, or help the Toll-King levy his new toll on purges, payable in advance, lawfully. The ledger shelf is booby-trapped with a bucket of spores, the front company's men will try to burn the books, and a fight with thirty knights at the mine mouth ends the Warren.\nComplication: an officer at Fort Greywatch who wants the receipt for forty-eight sacks of Imperial pepper to vanish is urging the purge, and the ledgers name his supply coach too.\nPays: the Toll-King pays a bucket of copper worth 80 Gold, receipted; the gate clan pays 60 Gold more for the ledgers.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Knight Order column has not purged the Goblin Toll Warren, the goblins' cart ledgers have reached someone in Gatehold who acts on them, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "bvVnmCFR",
+        "status": "hidden",
+        "objectives": {
+          "ledgers": true,
+          "column": true,
+          "bvVnmCFR": true,
+          "QTFhd6bJ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
+  }
+}

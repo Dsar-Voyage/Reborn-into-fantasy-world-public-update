@@ -1,0 +1,24 @@
+{
+  "Hidden Blade Fan": {
+    "id": "Hidden Blade Fan",
+    "components": {
+      "Ability": {
+        "name": "Hidden Blade Fan",
+        "description": "Your folding fan has a steel edge under the painted silk: flick it open and strike for slashing damage, a thin red line where a moment ago there was a compliment. Guards at every Aurelis ball search for swords and daggers and never think to search a fan. Costs light stamina. The edge is short, so it barely scratches armour or hide, a fan that has been used this way must be resharpened for 15 Gold, and anyone who sees it once will search fans forever.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 345
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Shade-Twin Exchange": {
+    "id": "Shade-Twin Exchange",
+    "components": {
+      "Ability": {
+        "name": "Shade-Twin Exchange",
+        "description": "Trade places in an instant with anyone standing in your shadow, friend or foe, or with your own shadow itself, stepping out where it lay. Dark elf duellists fight this way, and it makes guards very confused. Costs mana and deals no dark damage. The light must be behind you so your shadow falls where you want to go, in darkness or flat noon light it does not work, and a foe who knows the trick steps out of your shadow and waits.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shadow_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 578
+      }
+    }
+  }
+}

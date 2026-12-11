@@ -1,0 +1,24 @@
+{
+  "Lost Sheep Finder": {
+    "id": "Lost Sheep Finder",
+    "components": {
+      "Ability": {
+        "name": "Lost Sheep Finder",
+        "description": "Find where a lost sheep, goat, dog or child wandered within a few hours of looking: a tuft of wool on a thorn, a small footprint in a ditch, a trampled patch of clover. The Guild pays 5 to 15 Gold for each, and parents pay in pie. Costs a few hours. Cliffs, rivers and deep forest make it harder, a child hiding on purpose is a different problem, and worried parents make it urgent and follow you shouting.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 453
+      }
+    }
+  }
+}

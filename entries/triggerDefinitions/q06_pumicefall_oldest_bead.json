@@ -1,0 +1,49 @@
+{
+  "q06_pumicefall_oldest_bead": {
+    "id": "q06_pumicefall_oldest_bead",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_pumicefall_oldest_bead",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Pumicefall Camp"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Writ Dispute Tent"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Writ in the Oldest Bead",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party sitting in on the Writ dispute in the Writ Dispute Tent, taking tea or talking with the lawyers?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Writ in the Oldest Bead"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): after the session, as the three hundred and first volume goes back on the shelf, the grey-bearded Army lawyer pours the party more tea and confides that he is getting old, that he would like to know before he retires, and that he suspects the elders keep the answer in a bead. 200 Gold from his pension for the truth. He is plainly fond of everyone in the tent. The party may refuse; he will offer figs."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 266
+      }
+    }
+  }
+}

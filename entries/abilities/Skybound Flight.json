@@ -1,0 +1,24 @@
+{
+  "Skybound Flight": {
+    "id": "Skybound Flight",
+    "components": {
+      "Ability": {
+        "name": "Skybound Flight",
+        "description": "Step into the air and fly on the wind for a scene at the speed of a galloping horse, banking round towers and skimming rivers. People in towns below point and shout, children run after you, and harpies treat you as a rival. Costs mana each turn; when it runs low you come down whether you meant to or not. Storms and thunderheads throw you around and can drop you, archers love a slow-turning target, and you cannot carry anyone heavier than a cat. It does no wind damage.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 521
+      }
+    }
+  }
+}

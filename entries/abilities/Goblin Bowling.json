@@ -1,0 +1,24 @@
+{
+  "Goblin Bowling": {
+    "id": "Goblin Bowling",
+    "components": {
+      "Ability": {
+        "name": "Goblin Bowling",
+        "description": "Grab one goblin by the ankle, swing and send it bowling into its friends: bludgeoning damage to the goblin and to everything it hits, and a fair chance the rest of the band falls over. Works with kobolds, imps and small orcs; adventurers at the First Dungeon keep score. Costs a burst of stamina. Anything bigger than a small orc cannot be swung, armoured targets are heavy and hurt your shoulder, and goblins who have seen it before stand further apart.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 337
+      }
+    }
+  }
+}

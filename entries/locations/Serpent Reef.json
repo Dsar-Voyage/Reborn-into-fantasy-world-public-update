@@ -1,0 +1,54 @@
+{
+  "Serpent Reef": {
+    "id": "Serpent Reef",
+    "components": {
+      "Location": {
+        "name": "Serpent Reef",
+        "basicInfo": "Serpent Reef is where the eastern sea's serpents breed, a jagged line of black rock and coral several kilometres long at the centre of the sea that bears its name, and the reason every ship keeps north to the Halfway Isle route. Salvagers from Port Noctara and Halfway Isle work it in shallow boats, and the Demon Lord's Army has posted a sign on the highest rock reading 'Not Army Property'.\n\nThe Breaker Line runs along the reef's crest, white with surf all day. Behind it to the south lie the Clutch Caves, warm sea caves where serpents lay their eggs in late summer. At the reef's eastern end, jammed upright on a spur, sits The Wreck-Hulk, the largest of its wrecks.\n\nFrom Port Noctara it is just over a day south-west by boat; from Halfway Isle a day and a half south-east; from the coast below Ember Springs a day west. An egg-boat seat costs 15 Gold; the Guild buys a serpent egg for 120 Gold, a Serpent Scale for 30 and a C core for 80. Sea serpents (C) nest here, kraken spawn (D) and young serpents (E) swarm the pools, and elder serpents (B) and an A-rank brood mother guard the clutches in season.\n\nPlay is salvage, egg-retrieval and cull quests, rescuing stranded crews, mapping The Wreck-Hulk and arguing with the Beast Tamer's Lodge over whether eggs should be taken. The comic detail is the figurehead: a gilded lion knocked off The Wreck-Hulk landed by the Clutch Caves, and the brood mother has adopted it, bringing it a fish every morning and attacking anyone who insults it.",
+        "hiddenInfo": "Right now a Black Market Syndicate egg boat flying Merchant's Guild colours is taking whole clutches for a Confederacy buyer who wants serpent mounts for war galleys, and its crew has marooned two honest salvagers on The Wreck-Hulk to keep them quiet; the pair flash a mirror at noon, and the Serpent-Watch on Halfway Isle has logged it as 'sunlight, odd'. Structurally, the reef is not rock: its black spine is the fossil backbone of a Calamity-grade sea creature that died here before the Kingdom was founded, and its lingering mana warms the Clutch Caves, which is why serpents breed nowhere else. Appraisal cast on the black rock returns a status screen with every line blank except Race, which reads a name nobody can pronounce.",
+        "x": -9,
+        "y": 12,
+        "radius": 4,
+        "region": "lOBaD_EN",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 20,
+          "max": 60
+        },
+        "visualTags": [
+          "white surf on a black reef",
+          "serpent crests breaking the water",
+          "wrecked three-master on a spur",
+          "steaming sea caves",
+          "rafts of red kelp"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e59093a1-b3de-4800-b6e4-cbdb239e4f88.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Breaker Line": true,
+          "Clutch Caves": true,
+          "The Wreck-Hulk": true
+        }
+      },
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

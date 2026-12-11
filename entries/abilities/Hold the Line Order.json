@@ -1,0 +1,24 @@
+{
+  "Hold the Line Order": {
+    "id": "Hold the Line Order",
+    "components": {
+      "Ability": {
+        "name": "Hold the Line Order",
+        "description": "Command a battle line so it holds against a charge that should break it: shields locked, spears down, your voice carrying over the noise for one battle. Grants the bonus to leadership and to the line's defence, and resists the fear a charge brings. Costs your stamina and your position at the front. Every soldier who sees you falter falters too, so if you are wounded or flee, the whole line breaks at once; flanking cavalry ignores it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1250
+      }
+    }
+  }
+}

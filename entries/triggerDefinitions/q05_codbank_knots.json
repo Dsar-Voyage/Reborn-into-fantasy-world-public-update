@@ -1,0 +1,49 @@
+{
+  "q05_codbank_knots": {
+    "id": "q05_codbank_knots",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_codbank_knots",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Codbank Shoals"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Fleet Anchorage"
+          },
+          {
+            "type": "quest-status",
+            "questId": "GO HOME in the Knot Code",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Fleet Anchorage, visiting the chapel boat or other crews, or asking about the bitten nets, the bounty or work with the fleet?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "GO HOME in the Knot Code"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): on the chapel boat's deck, among torn nets laid side by side, the old net-mender runs a finger along a row of slashes and reads it to the party: GO HOME. The priest beside her says the fleet hunts the Kraken Rocks at dawn and nobody listens to the priest in cod season. They pay 60 Gold between them to stop it, D rank. The fleet captain's pennant flies over boats sharpening harpoons. The player may refuse; the priest rings his bell anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 221
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Merchant's Iron Abacus": {
+    "id": "Merchant's Iron Abacus",
+    "components": {
+      "ItemDefinition": {
+        "name": "Merchant's Iron Abacus",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A heavy iron abacus with brass beads, built for counting and for hitting people. It calculates prices to the Gold faster than any clerk and deals bludgeoning blows that bruise as well as it counts. Merchants respect it; thieves avoid the stall. The beads rattle loudly enough to hear across a market. About 35 Gold. [ Merchant's Guild workshop | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "trade",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 328
+      }
+    }
+  }
+}

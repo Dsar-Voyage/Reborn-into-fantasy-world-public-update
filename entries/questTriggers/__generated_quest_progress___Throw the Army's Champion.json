@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Throw the Army's Champion": {
+    "id": "__generated_quest_progress__/Throw the Army's Champion",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Throw the Army's Champion",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A member of the party, adopted into a house, has thrown the Army's champion in the Grand Wrestling Ring and the double levy has been refused. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Throw the Army's Champion"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 255
+      }
+    }
+  }
+}

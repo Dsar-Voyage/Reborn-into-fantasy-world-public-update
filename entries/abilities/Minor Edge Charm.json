@@ -1,0 +1,24 @@
+{
+  "Minor Edge Charm": {
+    "id": "Minor Edge Charm",
+    "components": {
+      "Ability": {
+        "name": "Minor Edge Charm",
+        "description": "Trace a quick rune along a blade's edge and it hums with a hidden sharpness: strikes deal extra slashing damage for a full day. Costs a little mana and two minutes with the chisel. One weapon at a time; charming a second makes the first go dull. It works only on edged weapons, so maces, staffs and fists get nothing, and an anti-magic field or a dispel strips it at once. Dwarven smiths sniff that a properly forged edge would not need it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 777
+      }
+    }
+  }
+}

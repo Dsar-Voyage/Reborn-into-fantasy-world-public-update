@@ -1,0 +1,29 @@
+{
+  "Grand Spell": {
+    "id": "Grand Spell",
+    "components": {
+      "Ability": {
+        "name": "Grand Spell",
+        "description": "Cast a spell at full chant with the Sage's whole knowledge behind it: a storm, a pillar of fire, a rain of ice, hitting an area with heavy damage of your affinity. The sky answers and the ground glows with a circle. Costs most of your mana and two turns of chanting that any foe can interrupt. Allies in the area are not spared, and the Church writes down who casts these.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Sage",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 20
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q03_honeyhum_bait_line": {
+    "id": "q03_honeyhum_bait_line",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_honeyhum_bait_line",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Honeyhum Meadows"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Beekeeper's Folly"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Break the Bait Line",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Beekeeper's Folly in Honeyhum Meadows, buying honey, listening to the beekeeper, or asking about work or the early swarm?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Break the Bait Line"
+          },
+          {
+            "type": "story",
+            "instruction": "QUEST OFFER (once): at the Beekeeper's Folly the Visitor beekeeper opens his netted door before the party can knock softly, with three killer bees riding on his hat, and spreads a notebook of bee-dance drawings across his table. The swarm is not swarming, he insists; it is following something south toward Yuhana, and he can prove it. He pays 25 Gold and four jars of honey to whoever finds out what. The player may refuse; he will keep talking anyway."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q04_grotto_vault": {
+    "id": "q04_grotto_vault",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_grotto_vault",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Smugglers' Grotto"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pirate Tunnels"
+          },
+          {
+            "type": "quest-status",
+            "questId": "One Cask, Black Sauce, Do Not Open",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party exploring the Pirate Tunnels under Smugglers' Grotto or asking about the Lost Pirate Vault, rather than just drinking at the dock?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "One Cask, Black Sauce, Do Not Open"
+          },
+          {
+            "type": "story",
+            "instruction": "SMUGGLERS' GROTTO (once): in the Pirate Tunnels the party passes a carving of a ship and a crowned skull, and a drunk old smuggler sitting under it tells them, unprompted, that the vault door at the end opens only to a word in the pirate queen's own language, and that the harpies down the coast still sing it. He has tried every word he knows. The party may ignore him."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 190
+      }
+    }
+  }
+}

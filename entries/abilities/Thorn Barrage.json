@@ -1,0 +1,24 @@
+{
+  "Thorn Barrage": {
+    "id": "Thorn Barrage",
+    "components": {
+      "Ability": {
+        "name": "Thorn Barrage",
+        "description": "Draw on a living plant or a pocket of seeds and fling a hail of hardened thorns at one foe: nature and piercing damage, with a good chance of lodging a thorn in a joint. Costs mana and some of your plants, which go brown and sulk. You need a potted plant, a hedge or a seed pouch within reach. Shields and plate armour turn most of the volley, fire turns the thorns to ash in the air, and there is little point using it inside a bare stone dungeon.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "nature_magic",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 623
+      }
+    }
+  }
+}

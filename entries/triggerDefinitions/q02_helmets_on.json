@@ -1,0 +1,49 @@
+{
+  "q02_helmets_on": {
+    "id": "q02_helmets_on",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_helmets_on",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Deepforge Mine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Cart Tunnel"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Helmets On in the Golem Galleries",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party in the Cart Tunnel of Deepforge Mine or about to descend it, and does it notice someone running up the incline or a commotion below?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Helmets On in the Golem Galleries"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a young Visitor with no helmet comes running up the Cart Tunnel's incline, sees the 'Walk, Do Not Run' sign, slows to an agonised fast walk, and begs the party to help: his three friends rode a cart down and the golems have them. Above, the Guild post's bell is ringing; the post pays 50 Gold for the rescue. Below, something large and polite repeats 'Helmets'. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 103
+      }
+    }
+  }
+}

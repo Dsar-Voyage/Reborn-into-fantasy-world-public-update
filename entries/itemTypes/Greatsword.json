@@ -1,0 +1,30 @@
+{
+  "Greatsword": {
+    "id": "Greatsword",
+    "components": {
+      "ItemDefinition": {
+        "name": "Greatsword",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A two-handed steel blade as tall as its wielder, with a long ricasso and a broad guard, swung in sweeping arcs that clear a room. Berserkers and dragonkin love it; doorways, low ceilings and crowded corridors do not. Heavy to carry and hard to stop once moving. About 220 Gold. [ Verdanian smiths | Fine | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 6
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
+      }
+    }
+  }
+}

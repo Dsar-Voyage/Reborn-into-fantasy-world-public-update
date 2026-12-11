@@ -1,0 +1,56 @@
+{
+  "The Goat's Customs Maze": {
+    "id": "The Goat's Customs Maze",
+    "components": {
+      "Location": {
+        "name": "The Goat's Customs Maze",
+        "basicInfo": "The Goat's Customs Maze is a Pop-Up Dungeon in the Western Marches, on the gorse hillside near Marchford where a boundary stone stands that the Kingdom and the Confederacy have each moved four times. A goat stands on the painted border line there most days, refusing to choose a side, and when the System opens this limited-time dungeon it lists the goat as host, nationality pending.\n\nThe announcement hangs over the hillside in two copies, one for each country, [Limited-Time Dungeon: The Goat's Customs Maze], with countdowns that disagree by a minute. The Guild posts its notice and sign-up sheet on the barrier pole, and the registrar logs each dive floor by floor, in both countries' formats. The maze runs from the Kingdom Customs Booth through the Confederacy Customs Booth and the Pasture of Nobody's Taxes to the Goat on the Painted Line, where the goat, now the size of a cart horse, must be beaten or talked into picking a side. Both governments claim the first-clear bounty is theirs to pay, so the Guild counter pays it. When the timer runs out the booths fold away, and anyone inside is set down at the boundary stone with their belongings, freshly stamped twice.\n\nAfter each event the stone carries one more mark, and both countries deny having made it.",
+        "hiddenInfo": "Happening now: The boundary stone stands on its hill with a mark nobody admits to, both flags fly a few paces apart, and the goat is on the line. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Kingdom Customs Booth with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by the floor (7 in all) and pays the first-clear bounty at the counter.",
+        "x": -36,
+        "y": -3,
+        "radius": 5,
+        "region": "Western Marches",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 100
+        },
+        "visualTags": [
+          "striped customs booth on a gorse hill",
+          "painted line running through every path",
+          "two booths in rival national colours",
+          "pasture split down the middle by a bright line",
+          "cart-horse-sized goat before a tall boundary stone"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5137502a-5187-447d-b516-2605d6dfae71.png"
+          }
+        },
+        "hidden": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Kingdom Customs Booth": true,
+          "Confederacy Customs Booth": true,
+          "Pasture of Nobody's Taxes": true,
+          "Goat on the Painted Line": true
+        }
+      },
+      "Order": {
+        "order": 220
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Fifty-Two Bowls for Levy Week": {
+    "id": "Fifty-Two Bowls for Levy Week",
+    "components": {
+      "Quest": {
+        "name": "Fifty-Two Bowls for Levy Week",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the ninth house's cooking matron at the Guest Longhouse",
+        "mainObjective": "Keep the Guest Longhouse's tables full through levy week and serve the welcome feast for the Army's champion without the meat that has stopped coming",
+        "questLocation": "Thunderdrum Terraces",
+        "questStatement": "Work: the ninth house feeds every visitor to Thunderdrum until they cannot stand, and in five days the Army's champion and every house's cousins arrive at once. The young warriors who bring the meat came back empty, the store holds nine racks, and the matron would rather close the village than serve a short bowl.",
+        "questDesignBrief": "A kitchen-and-hospitality story in a village of three-metre wrestlers. Millet, chillies and mountain greens are plentiful; meat must be hunted at Hellhound Ravine at the blind's booking price, bought on the Hold's lower road, traded for sake, or stretched by a cookery the matron has never seen. The young warriors have carried meat by the sack out of the frozen back caves of the Troll King's Larder for three years and think the trolls never noticed. The feast is politics: the champion's welcome sets the mood for the levy bout.\nComplication: the meat's old source is why the trolls are coming out early, and filling the tables the old way would make the trolls worse.\nPays: 5 Gold a day and keep, a 120 Gold bonus if the feast leaves every guest unable to stand, the ninth house's banner colour, and the Grand Champion's private gratitude.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The welcome feast for the Army's champion has been served at the Guest Longhouse with every guest fed, and the player knows where the meat used to come from. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "dinner",
+        "status": "hidden",
+        "objectives": {
+          "dinner": true,
+          "source": true,
+          "larder": true,
+          "nPHLOLrr": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 413
+      }
+    }
+  }
+}

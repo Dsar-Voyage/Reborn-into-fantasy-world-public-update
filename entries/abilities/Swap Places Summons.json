@@ -1,0 +1,24 @@
+{
+  "Swap Places Summons": {
+    "id": "Swap Places Summons",
+    "components": {
+      "Ability": {
+        "name": "Swap Places Summons",
+        "description": "Swap places in a blink with any of your active summons in the same scene, so you are suddenly behind the troll and your wolf is suddenly in your shoes. Escapes ambushes, crosses chasms and sets up flanks. Costs a sharp dose of mana each use. The summon resents being used as a doormat and may refuse a second swap in the same fight. Barriers, warded rooms and space-affinity anchors block it, and if the summon stood somewhere dreadful, you are now standing there.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "summoning",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 769
+      }
+    }
+  }
+}

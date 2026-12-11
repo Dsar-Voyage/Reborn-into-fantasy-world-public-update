@@ -1,0 +1,58 @@
+{
+  "Arcanum Foundry": {
+    "id": "Arcanum Foundry",
+    "components": {
+      "Location": {
+        "name": "Arcanum Foundry",
+        "basicInfo": "Arcanum Foundry is a walled Confederacy research fortress in the north-east of the Northern Provinces, officially an agricultural institute and in fact the place where Imperial engineers perform Hero Summonings without asking the Goddess. A Foundry Prefect commands it, a chief engineer runs the circles, a legion cohort guards the walls, and a staff of clerks, assessors, drill instructors and cooks keeps everything on schedule; summonings happen at noon on the first day of the month, weather permitting. Inside the grey walls, the Gate Bastion handles arrivals and passes; the Summoning Floor is a domed hall of rune-cut circles; the Assessment Hall reads each new arrival on a status crystal; the Heroes' Barracks houses the summoned in tidy numbered rooms; and the Refectory feeds everyone at fixed hours and is the only place anyone talks.\n\nThe Foundry lies two and a half days by carriage north of Valcastra on the legion road, two on a good horse, and three days on foot west of Hammerdeep Hall over the ridges. A closed military road runs to the gate, and civilians on it are turned back politely and then less politely. Summoned arrivals are housed and fed free, issued two grey uniforms, a numbered bracelet and a pamphlet titled 'So You Have Been Summoned: Your First Forty Days', which has a quiz at the end, and are offered a commission at 30 Gold a month by the end of the week. Outsiders enter only with a legion pass, a supply contract or a very good disguise; contractors are paid 40 Gold for each Magic Crystal delivered, and the Foundry always needs more.\n\nPlay here is infiltration and rescue, smuggling a summoned Hero out or a spy in, delivering crystals and seeing too much, accepting a commission and learning the Confederacy from inside, or arguing with an assessor over whether a Unique Skill that makes perfect toast is strategic. The comedy hook is the complaints box by the gate, emptied every evening into the furnace with a receipt. The circle is calibrated to call adults only, a rule the Prefect cites in every argument as proof of the Foundry's ethics.",
+        "hiddenInfo": "Under the Summoning Floor sits a captured dungeon core the size of a cart, chained in iron and fed Magic Crystals, and the circle above it is a stolen Church ritual with the line asking the Goddess's consent chiselled out. It works, but it skips the white antechamber: arrivals come without a Unique Skill and without any memory of the Goddess. Three Heroes summoned this way live in the Barracks, trained from arrival and loyal, and one has started asking the cooks what a white room is. Right now the next summoning is four days away and the Foundry is four Magic Crystals short; the Black Market broker supplying them is late. Last month's summoning brought no person at all, only a crate of soy sauce, which is now a state secret, locked in the Prefect's office and tasted nightly by the chief engineer.\n\nRegion secret: the colony granaries hold three years of grain against a war the colonies have not been told about.",
+        "x": 17,
+        "y": 23,
+        "radius": 5,
+        "region": "Confederacy Northern Provinces",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Imperial Confederacy"
+        ],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 55
+        },
+        "visualTags": [
+          "grey walled fortress on a bare rise",
+          "domed hall of silver runes",
+          "glowing status crystal",
+          "numbered barracks rooms",
+          "legionaries in red cloaks"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5481eca-a71d-48da-8278-f00b520d2e0e.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Gate Bastion": true,
+          "Summoning Floor": true,
+          "Assessment Hall": true,
+          "Heroes' Barracks": true,
+          "Refectory": true
+        }
+      },
+      "Order": {
+        "order": 24
+      }
+    }
+  }
+}

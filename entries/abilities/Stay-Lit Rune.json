@@ -1,0 +1,24 @@
+{
+  "Stay-Lit Rune": {
+    "id": "Stay-Lit Rune",
+    "components": {
+      "Ability": {
+        "name": "Stay-Lit Rune",
+        "description": "Take a chisel and a flat stone, carve a small flame rune and set it by a fire, lamp or forge: the flame stays lit for a month without fuel running low, through wind and rain. Ten minutes of work and a little mana. Blacksmiths, inns and lighthouse keepers pay three to five Gold a rune. It keeps an existing flame going but cannot start one, it will not stop water from drowning the fire, and a careless kick can crack the stone and end it early.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "rune_carving",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 704
+      }
+    }
+  }
+}

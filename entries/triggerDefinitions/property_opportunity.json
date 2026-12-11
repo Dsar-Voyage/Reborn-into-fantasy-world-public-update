@@ -1,0 +1,30 @@
+{
+  "property_opportunity": {
+    "id": "property_opportunity",
+    "components": {
+      "TriggerDefinition": {
+        "name": "property_opportunity",
+        "conditions": [
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Tt]own|[Cc]ity|[Vv]illage|[Ii]nn\\b|[Mm]arket|[Gg]uild [Hh]all|[Ss]quare"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "var K='property_opportunity',n=check({type:'game-tick'}),v=storage[K];if(typeof v==='number'&&n>=v&&n-v<150){skip=true;}else{storage[K]=n;};if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"PROPERTY OPPORTUNITY (one beat, when a natural pause comes in town): the character's reputation now attracts sellers. Someone approaches with a real property offer fitted to the region: a village cottage for about 3,000 Gold, a townhouse in Aurelis for about 12,000, a haunted manor at a suspicious discount, a failing inn whose owner wants to retire, a shop next to a dungeon entrance, or a farm with a deed and a resident slime. Give the price, one thing wrong with it and one reason it is better than it looks. Nothing changes hands until the full price is paid from Gold the party actually holds: a reputation, a promise or a famous name pays nothing, though a notary of the Merchant's Guild can draw up a deed (a Key Item) once the Gold is counted. If they cannot pay, the seller leaves an address and the offer becomes a lead. Do not push the sale; the player decides.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 442
+      }
+    }
+  }
+}

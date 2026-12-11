@@ -1,0 +1,30 @@
+{
+  "Straight Man's Paper Fan": {
+    "id": "Straight Man's Paper Fan",
+    "components": {
+      "ItemDefinition": {
+        "name": "Straight Man's Paper Fan",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A big folded-paper fan, stiffened with glue and painted with the word NO, built to smack people on the head when they say something stupid. It deals nonlethal bludgeoning damage and stuns for a moment with a very loud slap that makes every bystander laugh. It never kills, never cuts and never seems to wear out. Nobles who are hit by it never forget who did it. About 10 Gold. [ Comedy theatre prop maker | Crude | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          },
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 345
+      }
+    }
+  }
+}

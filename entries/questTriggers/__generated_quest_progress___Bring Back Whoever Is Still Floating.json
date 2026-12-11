@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Bring Back Whoever Is Still Floating": {
+    "id": "__generated_quest_progress__/Bring Back Whoever Is Still Floating",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Bring Back Whoever Is Still Floating",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At least one member of the lost S-rank parties has been brought out of the tallest peak alive and back to Haze Market or the Abyss rim. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Bring Back Whoever Is Still Floating"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 264
+      }
+    }
+  }
+}

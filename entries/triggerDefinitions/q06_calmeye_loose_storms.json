@@ -1,0 +1,49 @@
+{
+  "q06_calmeye_loose_storms": {
+    "id": "q06_calmeye_loose_storms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_calmeye_loose_storms",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Calmeye Sky Island"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Weather Observatory"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Storms Out of Their Jars",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying at the Weather Observatory, taking a spare bed, talking with the scholars or asking what is wrong on the island?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Storms Out of Their Jars"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): three scholars are arguing in the observatory's common room when the party comes in, and all three stop to accuse one another of breaking the jars in the Rain Archive. Through the window a small grey storm is raining furiously on the orchard. The head scholar asks the party, wearily, to catch the storms: B-rank, 600 Gold and free beds for a season. Today's forecast on the board reads 'Clear'. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 252
+      }
+    }
+  }
+}

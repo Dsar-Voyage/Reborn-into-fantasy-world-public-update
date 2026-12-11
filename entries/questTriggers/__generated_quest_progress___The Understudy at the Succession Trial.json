@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Understudy at the Succession Trial": {
+    "id": "__generated_quest_progress__/The Understudy at the Succession Trial",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Understudy at the Succession Trial",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The understudy dog has run the succession trial with the party's help, and the party has learned who planted the thorn in the champion's paw and told the eastern handler or the Moot. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Understudy at the Succession Trial"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

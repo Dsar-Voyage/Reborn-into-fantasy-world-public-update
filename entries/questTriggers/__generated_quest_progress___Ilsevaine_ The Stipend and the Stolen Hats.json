@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Ilsevaine: The Stipend and the Stolen Hats": {
+    "id": "__generated_quest_progress__/Ilsevaine: The Stipend and the Stolen Hats",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Ilsevaine: The Stipend and the Stolen Hats",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Ilse's stipend has been paid out of the castle treasury, the stolen hats are back with their owners, and Ilse has thanked the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Ilsevaine: The Stipend and the Stolen Hats"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 433
+      }
+    }
+  }
+}

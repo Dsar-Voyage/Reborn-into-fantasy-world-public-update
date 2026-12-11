@@ -1,0 +1,49 @@
+{
+  "q07_noctara_tax_audit": {
+    "id": "q07_noctara_tax_audit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_noctara_tax_audit",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Noctara"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Writ Office"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Audit a Demon's Tax Return",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party waiting at the Writ Office's windows, filing forms or applying for a Writ, or asking the clerks for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Audit a Demon's Tax Return"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): while the party waits at the Writ Office counter, a dark elf clerk at window nine pins a posting to the board: an outside auditor wanted, any people, literate, unrelated to the taxpayer, for the return of a retired Demon General who has declared his manor a hobby and his wyvern a dependant. 80 Gold, paid per form. She looks hopefully at the party. Two or three dry sentences; the player may decline in writing."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 312
+      }
+    }
+  }
+}

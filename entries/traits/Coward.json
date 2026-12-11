@@ -1,0 +1,36 @@
+{
+  "Coward": {
+    "id": "Coward",
+    "components": {
+      "Trait": {
+        "name": "Coward",
+        "description": "😰 Fear is sensible and you are very sensible. You gain +3 stealth, because the first to hide is the last to die, and lose 5 intimidation, because nobody is scared of someone behind the barrel. You are alive, which the brave are frequently not, and your party will stop teasing you about the time you ran.",
+        "traitNarrativeEffects": "The subject runs first, hides best and survives everything. They notice the exits, hear the danger and refuse to open the suspicious door, which keeps the party alive and makes them the butt of every tavern story. Courage comes to them rarely, in a rush, and lands hard when it does. Knights are embarrassed by them; thieves respect the instinct. The genre gives them one great moment and makes them earn it.",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 3
+          },
+          {
+            "skill": "intimidation",
+            "modifier": -5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
+  }
+}

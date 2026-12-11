@@ -1,0 +1,37 @@
+{
+  "Rage Gauge": {
+    "id": "Rage Gauge",
+    "components": {
+      "Trait": {
+        "name": "Rage Gauge",
+        "description": "😤 Every hit you take and every failure you suffer fills a red gauge only you can see; when it fills, your next action comes with a roar and a large bonus, then the gauge empties and starts again. You gain +5 intimidation and +20 health. A few blows or botched attempts fill it in a hard fight. Hard limits: the bonus applies to one action only, is spent the moment you act, aimed well or not, and cannot be stored. Side effect: friends learn to step back when your eye starts twitching.",
+        "traitNarrativeEffects": "Companions learn the signs: a twitching eye, clenched teeth, a low noise like a kettle. Enemies find each blow they land makes the next exchange more dangerous, and veterans learn to finish the subject quickly or not hit them at all. Berserker clans and orc warbands see a kindred spirit; the Church preaches patience at them, pointedly. A failed lockpick, a slip on a ledge and a rival's taunt all feed the gauge. Make the full gauge feel earned and loud, and let the player choose the spend: a crushing blow, a terrifying shout, a leap across a gap, a door torn off. Intimidation grows from a reputation for coming back angrier. The gag is the subject failing small things on purpose to fill it, which the gauge counts and the party finds alarming. Honest counters: enemies who strike once and hard, foes who avoid hitting them, bursts wasted on the wrong action and situations that need calm. Portrait: nothing visible.",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 583
+      }
+    }
+  }
+}

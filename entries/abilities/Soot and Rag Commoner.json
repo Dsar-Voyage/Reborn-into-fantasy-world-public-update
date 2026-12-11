@@ -1,0 +1,24 @@
+{
+  "Soot and Rag Commoner": {
+    "id": "Soot and Rag Commoner",
+    "components": {
+      "Ability": {
+        "name": "Soot and Rag Commoner",
+        "description": "In a minute, become a poor commoner with soot on your face, rags over your clothes and a hungry slouch. Grants the bonus to disguise against guards, watchmen and anyone looking for a well-dressed adventurer. Costs a minute and a handful of soot; you will smell of chimney all day. Nobles never look at the poor anyway, so it works on them by default, but shopkeepers watch the poor very closely and will follow you down the aisle.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1317
+      }
+    }
+  }
+}

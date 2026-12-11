@@ -1,0 +1,33 @@
+{
+  "The Necromancer Who Keeps Visiting": {
+    "id": "The Necromancer Who Keeps Visiting",
+    "components": {
+      "Quest": {
+        "name": "The Necromancer Who Keeps Visiting",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Prudence Hollyhock, ghost-maid of the Blue Tea Parlour, and an Academy notice at Haverly",
+        "mainObjective": "Find out what the unlicensed Academy necromancer wants with the skeleton staff, and settle him kindly",
+        "questLocation": "Vell Manor",
+        "questStatement": "Told by the ghost-maid of the Blue Tea Parlour, who answers only what she is asked: every Fifthday a young man studying the dark arts without a licence comes in by the servants' door to bind the skeleton staff to his command. They show him out, enter him in the ledger and, lately, set him a place at table. The Academy has posted an E-rank notice in Haverly for its missing student.",
+        "questDesignBrief": "A haunted-house social problem. The student is lonely, gifted and failing, and the only people who take his visits seriously are dead. His binding never works, because the staff have stated their names and intent so often that they are persons in law. Insight finds what he wants (company, a family, a pass mark); persuasion, a tutor, a staged success or a post with the household can settle him. Handing him to the Academy is legal and breaks a household's new habit. Hurting him is unthinkable in a house where Prudence pours the tea.\nComplication: his latest attempt uses a time spell copied from the Academy's restricted shelf, and the stopped clock in the Grand Ballroom has begun to tick.\nPays: the Academy's discipline office pays 25 Gold for his safe return or settlement; Prudence pays in tea and one answer, volunteered, to any question.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Academy student has stopped trying to bind the Vell Manor staff, he has been settled with the household's and the Academy's agreement, the Grand Ballroom clock has not been set running, and the Academy has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "parlour",
+        "status": "hidden",
+        "objectives": {
+          "parlour": true,
+          "student": true,
+          "want": true,
+          "4le3Exn4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 154
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q06_glowmoss_east_hammock": {
+    "id": "q06_glowmoss_east_hammock",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_glowmoss_east_hammock",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Glowmoss Canopy Inn"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Hammock Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The East Hammock Takes a Day",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party staying the night or resting in Hammock Hall, choosing hammocks or asking about the inn?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The East Hammock Takes a Day"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): while the party chooses hammocks, the wife says frankly that they should not take the last one on the east side, and the husband says frankly that they should, because someone needs to. Between them they explain the four lost days, the red leaves and the courier now drafting a complaint to the Guild, and offer 200 Gold to whoever sorts it out. Both stand by until the party answers. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 243
+      }
+    }
+  }
+}

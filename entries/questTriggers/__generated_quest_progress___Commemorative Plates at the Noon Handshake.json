@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Commemorative Plates at the Noon Handshake": {
+    "id": "__generated_quest_progress__/Commemorative Plates at the Noon Handshake",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Commemorative Plates at the Noon Handshake",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The drugged Visitor from the 'commemorative plates' crate has been freed before reaching Arcanum Foundry and is safe, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Commemorative Plates at the Noon Handshake"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 117
+      }
+    }
+  }
+}

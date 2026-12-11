@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Crate of Bright Jars": {
+    "id": "__generated_quest_progress__/A Crate of Bright Jars",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Crate of Bright Jars",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Royal Academy's crate of forty bright jars has been filled and passed by the scholar, and has gone on the Marisol boat. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Crate of Bright Jars"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 432
+      }
+    }
+  }
+}

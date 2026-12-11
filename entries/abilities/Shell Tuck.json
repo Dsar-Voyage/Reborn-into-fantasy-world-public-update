@@ -1,0 +1,24 @@
+{
+  "Shell Tuck": {
+    "id": "Shell Tuck",
+    "components": {
+      "Ability": {
+        "name": "Shell Tuck",
+        "description": "Pull your head, hands and feet into your shell: until your next turn, bludgeoning, slashing and piercing damage mostly skates off it, and the bonus applies to resisting being moved or knocked down. Costs a little stamina. Inside the shell you cannot see, move or act, fire and lightning reach you fine, and anyone strong enough can flip you over, which takes a turn to undo.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Tortoisekin",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1375
+      }
+    }
+  }
+}

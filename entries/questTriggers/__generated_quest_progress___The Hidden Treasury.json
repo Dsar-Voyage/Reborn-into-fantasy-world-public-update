@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Hidden Treasury": {
+    "id": "__generated_quest_progress__/The Hidden Treasury",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Hidden Treasury",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Hidden Treasury has been opened, its contents reported to the Guild registry, and the finder's share has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Hidden Treasury"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
+  }
+}

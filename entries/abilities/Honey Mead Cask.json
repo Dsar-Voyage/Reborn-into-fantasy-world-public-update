@@ -1,0 +1,24 @@
+{
+  "Honey Mead Cask": {
+    "id": "Honey Mead Cask",
+    "components": {
+      "Ability": {
+        "name": "Honey Mead Cask",
+        "description": "Brew a sweet honey mead: dissolve honey in warm water, add spices and yeast and leave it in a cask for a month. It sells for three Gold a jug at any inn, and a jug makes a fine gift to a dwarf, a village elder or a noble's steward. Takes a month in the cask and about eight Gold of honey per cask. Honey from a beekeeper costs less than honey taken from a forest giant bee nest, and the bees want royalties: every time you open a cask, there is a buzz at the window. A cask opened early tastes of disappointment.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "brewing",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1018
+      }
+    }
+  }
+}

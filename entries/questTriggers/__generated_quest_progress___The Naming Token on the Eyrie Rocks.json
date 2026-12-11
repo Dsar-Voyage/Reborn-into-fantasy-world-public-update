@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Naming Token on the Eyrie Rocks": {
+    "id": "__generated_quest_progress__/The Naming Token on the Eyrie Rocks",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Naming Token on the Eyrie Rocks",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The young wolfkin is down safe from the Eyrie Rocks with a naming token the griffins have accepted, the poacher no longer holds the stolen egg, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Naming Token on the Eyrie Rocks"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 225
+      }
+    }
+  }
+}

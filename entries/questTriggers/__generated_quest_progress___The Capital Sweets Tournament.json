@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Capital Sweets Tournament": {
+    "id": "__generated_quest_progress__/The Capital Sweets Tournament",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Capital Sweets Tournament",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Capital Sweets Tournament's final has been judged and the player knows how they placed. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Capital Sweets Tournament"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
+      }
+    }
+  }
+}

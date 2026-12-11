@@ -1,0 +1,49 @@
+{
+  "q01_mossbrae_troll_stones": {
+    "id": "q01_mossbrae_troll_stones",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_mossbrae_troll_stones",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Mossbrae Bog"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Troll's Bridge"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Forty Stones Short of Citizenship",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the troll's bridge or among the bog's shepherds, meeting the troll, asking about the boundary quarrel, or asking for work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Forty Stones Short of Citizenship"
+          },
+          {
+            "type": "story",
+            "instruction": "BOUNDARY TROUBLE (once): a western grazing elder with two dogs and a sack of sprouting turnips finds the party near the troll's bridge. In a few lines he explains that the troll has taken the last of the wall, the line has moved four hundred paces, the other clan has hired guards and his own has hired blades for the moonless night, and he would honestly rather pay 50 Gold for a settlement than a funeral. The troll, at the end of its bridge, raises a hand politely. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

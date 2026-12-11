@@ -1,0 +1,62 @@
+{
+  "Illusionist": {
+    "id": "Illusionist",
+    "components": {
+      "Trait": {
+        "name": "Illusionist",
+        "description": "🎭 A mage of false walls, phantom soldiers and convincing doors that are not there. You gain +10 illusion_magic, +5 deception, +5 performance, +2 intelligence and +30 mana, learn Paint the Wall and Mouse Phantom, and start with a Wooden Staff and a Mage Robe. You win fights nobody notices and lose to anyone who shuts their eyes and walks forward. Three casinos and the Royal Opera have banned you, justly.",
+        "traitNarrativeEffects": "Done right the work is invisible: bandits chase a phantom goblin, a guard sees unbroken wall where the party climbed through. Illusions are sight only unless the mage pays more mana for sound, and touch reveals them, so the craft is staging: where people look, what they expect, how long they believe. The Royal Opera banned one after a phantom dragon, the Thieves' Guild would love to hire one, and the Royal Academy of Magic respects the school and distrusts its students. Guards who hear of an illusionist start poking walls. In a fight they are a weak caster with a crowd of distractions; the blind, the stubborn, anyone who throws dust and watches where it lands, and every dog are honest counters. The deception and performance make them good liars and better storytellers. The trait grows toward fooling an army, and the question of whether the mage still knows what is real. Portrait: a long mana-woven robe in deep colours, a plain oak staff, a faint shimmer at the fingertips, a knowing half-smile.",
+        "skills": [
+          {
+            "skill": "illusion_magic",
+            "modifier": 10
+          },
+          {
+            "skill": "deception",
+            "modifier": 5
+          },
+          {
+            "skill": "performance",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "intelligence",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 30
+          }
+        ],
+        "abilities": [
+          "Paint the Wall",
+          "Mouse Phantom"
+        ],
+        "startingItems": [
+          {
+            "item": "Wooden Staff",
+            "quantity": 1
+          },
+          {
+            "item": "Mage Robe",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 446
+      }
+    }
+  }
+}

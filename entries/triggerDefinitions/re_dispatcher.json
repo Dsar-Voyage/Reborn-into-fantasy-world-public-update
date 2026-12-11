@@ -1,0 +1,24 @@
+{
+  "re_dispatcher": {
+    "id": "re_dispatcher",
+    "components": {
+      "TriggerDefinition": {
+        "name": "re_dispatcher",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "script": "const T=check({type:'game-tick'})||0,X=storage.evx;let N=storage.nre;if(!N||typeof N!=='object')N=storage.nre={next:15,t:{}};if(storage.oneLife!==true&&/one-life run|save data locked/i.test([].concat(check({type:'story'})||[]).join(' '))){storage.oneLife=true;log('[NRE] one-life run noted @'+T);}const P=[[\"re_wrong_hero\",\"t\",1,3],[\"re_cheap_room\",\"t\",1,3],[\"re_stuck_wagon\",\"w\",1,3],[\"re_lost_tour_group\",\"d\",1,3],[\"re_guild_audit\",\"t\",3,2],[\"re_floating_market\",\"s\",3,2],[\"re_monster_moving_day\",\"w\",5,2],[\"re_goddess_survey\",\"a\",6,2],[\"re_runaway_golem\",\"t\",8,2],[\"re_retiring_mimic\",\"d\",8,2],[\"re_misdelivered_cheat\",\"w\",10,2],[\"re_closing_down_sale\",\"t\",10,2],[\"re_rival_reincarnator\",\"t\",15,2],[\"re_serpent_toothache\",\"s\",15,2],[\"re_boss_on_strike\",\"d\",20,2],[\"re_dragon_interview\",\"w\",25,1],[\"re_cheat_levy\",\"t\",30,1],[\"re_retired_general\",\"t\",40,1]];if(!storage.reIds||storage.reIds.length!==P.length)storage.reIds=P.map(p=>p[0]);let go=null;if(X&&X.T===T&&!X.cb&&!X.rt&&X.c&&T>=N.next){const s=id=>check({type:'narrative-event-status',eventId:id});const OLD=[\"visit_lot_nine\",\"visit_recruiter\",\"visit_auditor\",\"visit_sorry_dungeon\",\"visit_betrothed\",\"visit_let_go_party\",\"visit_destiny_merchant\",\"visit_talking_error\",\"hc_not_available\",\"hc_held_breath\",\"hc_forty_forms\",\"hc_out_of_season\",\"hc_across_the_desk\"];if(OLD.concat(storage.reIds).some(id=>s(id)==='active')){N.next=T+3;}else{const C=P.filter(p=>{if(!(p[1]===X.c||p[1]==='a')||X.LV<p[2])return false;const v=s(p[0]);return v!=='completed'&&v!=='active'&&(v!=='stopped'||T>=(N.t[p[0]]||0)+150);});if(!C.length||Math.random()<0.5){N.next=T+5;}else{let w=0;C.forEach(p=>{w+=p[3];});let r=Math.random()*w;go=C[C.length-1];for(const p of C){r-=p[3];if(r<=0){go=p;break;}}}}}if(go){N.t[go[0]]=T;N.next=T+30+Math.floor(Math.random()*21);effects.push({type:'narrative-event-start',eventId:go[0]});effects.push({type:'story',instruction:\"RANDOM EVENT: a short scene from the world's random events has begun. Bring it in at the next natural pause, never in the middle of a fight, within the next turn. Its people speak for themselves; the player's words, choices and feelings are the player's own. The player may help, bargain, decline or walk away, and the scene ends cleanly whichever they choose.\"});log('[NRE] start '+go[0]+' @'+T);}else{skip=true;}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 667
+      }
+    }
+  }
+}

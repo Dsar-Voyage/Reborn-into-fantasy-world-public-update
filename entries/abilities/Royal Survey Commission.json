@@ -1,0 +1,24 @@
+{
+  "Royal Survey Commission": {
+    "id": "Royal Survey Commission",
+    "components": {
+      "Ability": {
+        "name": "Royal Survey Commission",
+        "description": "Accept a commission from the Verdanian Crown and map an entire region, every road, river, village and boundary stone, settling three border disputes along the way by proving whose fence is where. Kingdoms and lords change their laws to match your lines. Costs a year of work, assistants and a royal stipend. Once a year at most. Depending on whose land you measured short, you are knighted or sued, and occasionally both.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1085
+      }
+    }
+  }
+}

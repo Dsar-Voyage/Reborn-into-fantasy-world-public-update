@@ -1,0 +1,30 @@
+{
+  "cue_wyvern_post_rider": {
+    "id": "cue_wyvern_post_rider",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_wyvern_post_rider",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Wyvern Post Rider"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ww]yvern|[Ff]ly\\b|[Ff]light|[Ss]ky\\b|[Rr]oof|[Ww]ind|[Mm]ail|[Ss]addle|[Ll]anding)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_wyvern_post_rider',T='Wyvern Post Rider',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Wyvern Post Rider: in the air, on rooftops or around flying beasts the character reads the wind and the animal: which thermal lifts, which roof will hold a wyvern, which beast is about to sulk. Extra result: they can calm a nervous flying mount, pick a safe landing in a town, or judge a flight's time to within an hour (a week of road is a day by air). Post staff treat them as one of theirs; the wyvern that belongs to the Post still has opinions about them.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 399
+      }
+    }
+  }
+}

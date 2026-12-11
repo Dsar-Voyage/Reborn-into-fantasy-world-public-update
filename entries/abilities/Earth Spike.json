@@ -1,0 +1,24 @@
+{
+  "Earth Spike": {
+    "id": "Earth Spike",
+    "components": {
+      "Ability": {
+        "name": "Earth Spike",
+        "description": "Thrust a spike of stone up from the ground under a target for earth and piercing damage, knocking them off their feet. A crack, a jolt and a shard of rock. Costs mana and needs ground beneath the target; it does nothing to flyers or anyone on a wooden deck. Wind-light foes leap aside, and a Stone Wall of their own absorbs it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Earth Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 140
+      }
+    }
+  }
+}

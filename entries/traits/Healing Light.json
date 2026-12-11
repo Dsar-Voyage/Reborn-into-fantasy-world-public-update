@@ -1,0 +1,39 @@
+{
+  "Healing Light": {
+    "id": "Healing Light",
+    "components": {
+      "Trait": {
+        "name": "Healing Light",
+        "description": "🌅 A warm light from your hands closes any wound, cures any sickness and once in a long while brings someone back. You gain +5 healing_magic, +20 mana and the unique skill Full Heal. A full heal empties most of your mana, resurrection costs far more and does not always work, and every sick village within fifty miles will hear your name.",
+        "traitNarrativeEffects": "A crushed leg whole, a plague purged, a dying man standing: the Church's miracle in a Visitor's hands, and the Church notices. The subject manages only a few full heals a day, and raising the dead is rare and exhausting. Queues form. Nobles kidnap politely and bandits less so. Dark-aligned allies feel the light as a sting and the undead as fire. The subject cannot heal their own exhaustion.",
+        "skills": [
+          {
+            "skill": "healing_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Full Heal"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 84
+      }
+    }
+  }
+}

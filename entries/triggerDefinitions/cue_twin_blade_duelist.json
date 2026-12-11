@@ -1,0 +1,30 @@
+{
+  "cue_twin_blade_duelist": {
+    "id": "cue_twin_blade_duelist",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_twin_blade_duelist",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Twin-Blade Duelist"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Dd]uel|[Tt]win|[Bb]oth (blades|swords)|[Dd]ual|[Pp]arry|[Ss]lash|[Ss]pin|[Bb]ow\\b|[Ss]trik"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Dd]uel|[Tt]win|[Bb]oth (blades|swords)|[Dd]ual|[Pp]arry|[Ss]lash|[Ss]pin|[Bb]ow\\b|[Ss]trik)/.test(_A)){skip=true;}else{var K='cue_twin_blade_duelist',T='Twin-Blade Duelist',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Twin-Blade Duelist: in a fight or a duel the character performs: a bow first, one blade parrying while the other cuts, every exchange played to whoever is watching. Extra result: against a single quick opponent they land the extra cut the rhythm opens, and a watching crowd turns towards them. If the foe hits harder than it moves, the show costs them. Goblins who fail to bow cause genuine offence; spectators throw coins; rival duelists demand a rematch at noon.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 354
+      }
+    }
+  }
+}

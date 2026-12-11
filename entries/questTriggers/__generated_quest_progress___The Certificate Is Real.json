@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Certificate Is Real": {
+    "id": "__generated_quest_progress__/The Certificate Is Real",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Certificate Is Real",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has recovered from the Nine-Tear, the council's offer is accepted or refused, and the fate of the town's certificate secret, and of the clerk who opened the box, is settled by the player's choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Certificate Is Real"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 426
+      }
+    }
+  }
+}

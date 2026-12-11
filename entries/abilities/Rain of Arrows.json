@@ -1,0 +1,29 @@
+{
+  "Rain of Arrows": {
+    "id": "Rain of Arrows",
+    "components": {
+      "Ability": {
+        "name": "Rain of Arrows",
+        "description": "Loose a volley into the air that falls across an area several paces wide, dealing piercing damage to everything beneath, friend or foe. The sky darkens briefly with shafts. Costs several arrows and heavy stamina and takes a full turn to loose. Roofs, caves and raised shields ruin it, and the damage to each target is modest; it breaks formations.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Archer",
+            "amount": 1
+          },
+          {
+            "type": "skill",
+            "variable": "archery",
+            "amount": 15
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

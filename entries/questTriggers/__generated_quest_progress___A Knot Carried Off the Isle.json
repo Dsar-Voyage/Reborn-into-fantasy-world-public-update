@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Knot Carried Off the Isle": {
+    "id": "__generated_quest_progress__/A Knot Carried Off the Isle",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Knot Carried Off the Isle",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has left or is free to leave the Isle of Lost Nets on a boat of their choosing, with their salvage entry settled, and has either carried the net spirit's knot or told her plainly why not. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Knot Carried Off the Isle"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 412
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_tide_table": {
+    "id": "q02_tide_table",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_tide_table",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Wreck of the Persistent Gull"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Barnacled Ribs"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Last Year's Tide Table",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Barnacled Ribs of the Persistent Gull, waiting on the bar, talking to the boatmen or checking the tide, rather than just climbing straight in?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Last Year's Tide Table"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: a boatman eating a sandwich on his upturned boat holds out his chalked slate and the Guild's printed table side by side, and says he cannot read but he can count waves, and they do not agree by about two hours. Three new Visitors rowed out on the printed table and are in the captain's cabin. He will row the party free all season if they bring them out. The party may refuse; he will go on counting waves."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
+  }
+}

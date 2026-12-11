@@ -1,0 +1,24 @@
+{
+  "Crest at a Glance": {
+    "id": "Crest at a Glance",
+    "components": {
+      "Ability": {
+        "name": "Crest at a Glance",
+        "description": "Glance at any noble crest, on a carriage, a ring or a wax seal, and name the house, its motto and its current scandal. Know that a silver heron on green means a house that lost its lands at cards, and that you should not mention cards. Lets you greet nobles correctly and avoid fatal insults. Costs a glance. New houses take a moment and earn a sniff of disdain from you that they will notice. A forged crest still looks right unless the forger got the motto wrong, which they usually do.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "history_lore",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 825
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Quickdraw Hip Shot": {
+    "id": "Quickdraw Hip Shot",
+    "components": {
+      "Ability": {
+        "name": "Quickdraw Hip Shot",
+        "description": "Draw from the belt and fire from the hip before an unready foe has finished deciding to attack: piercing damage, landing first in the turn. Every Visitor who arrives with ideas about cowboys wants this one. Costs the shot and the turn's reload afterwards. It is far less accurate than an aimed shot, beyond a few paces it mostly frightens pigeons, and a foe who already has a blade drawn and is watching your hand is not unready.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 261
+      }
+    }
+  }
+}

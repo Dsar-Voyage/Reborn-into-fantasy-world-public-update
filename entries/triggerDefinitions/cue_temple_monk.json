@@ -1,0 +1,30 @@
+{
+  "cue_temple_monk": {
+    "id": "cue_temple_monk",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_temple_monk",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Temple Monk"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]taff\\b|[Mm]editat|[Pp]ray|[Ss]weep|[Ss]et (the|a) bone|[Ss]ermon|[Ss]par\\b|[Kk]nock out"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Ss]taff\\b|[Mm]editat|[Pp]ray|[Ss]weep|[Ss]et (the|a) bone|[Ss]ermon|[Ss]par\\b|[Kk]nock out)/.test(_A)){skip=true;}else{var K='cue_temple_monk',T='Temple Monk',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Temple Monk: when the character fights, meditates or tends the hurt, they do it the temple way: the plain staff, the strike that ends a fight without ending a life, the bone set before the sermon. Extra result: an opponent they beat walks away bruised and oddly reflective, and an ally they treat after a fight recovers faster than expected. They are slow to anger and hard to knock down. Villagers bring them their injured; thugs regret it; a defeated bandit may ask to sweep the courtyard.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 356
+      }
+    }
+  }
+}

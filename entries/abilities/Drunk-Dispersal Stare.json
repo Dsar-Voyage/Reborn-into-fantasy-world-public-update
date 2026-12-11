@@ -1,0 +1,24 @@
+{
+  "Drunk-Dispersal Stare": {
+    "id": "Drunk-Dispersal Stare",
+    "components": {
+      "Ability": {
+        "name": "Drunk-Dispersal Stare",
+        "description": "Fix a drunk or a bully with a flat, patient stare until they back off, mutter something about having somewhere to be, and buy someone else a drink. Grants the bonus to intimidation against one person. Costs nothing but a moment of nerve. It works on loners; a bully with three friends behind him is braver, and a drunk who is too drunk to notice you is immune. Staring down the innkeeper's nephew in Hajimari Village is technically allowed and socially unwise.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1208
+      }
+    }
+  }
+}

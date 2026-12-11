@@ -1,0 +1,49 @@
+{
+  "q05_drakeford_barn": {
+    "id": "q05_drakeford_barn",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_drakeford_barn",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Drakeford"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Feed Barns"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The South Barn's Tenthday Thief",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Feed Barns, sleeping in the hay, or asking the watchmen about work or the short meat count?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The South Barn's Tenthday Thief"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a wolfkin watchman with a lantern and two dogs shows the party the tally board on the south barn door, short every tenth day since spring, and the watch captain offers 25 Gold, E rank, for the thief. A younger watchman standing behind him says nothing and looks at his boots. The caravan master, the captain adds, will sit on the thief personally. The player may refuse; the watch walks on."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 213
+      }
+    }
+  }
+}

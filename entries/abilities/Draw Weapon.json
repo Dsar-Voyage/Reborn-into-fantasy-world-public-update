@@ -1,0 +1,24 @@
+{
+  "Draw Weapon": {
+    "id": "Draw Weapon",
+    "components": {
+      "Ability": {
+        "name": "Draw Weapon",
+        "description": "Pull any weapon you have stored from a rift of light beside you, ready in hand this turn: a lance for the charge, a bow for the tower, a hammer for the golem. Grants the bonus to the first attack with it. Costs mana per draw and the weapon must have been stored before. Living things and armour cannot be stored, and a Null field seals the storehouse.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Weapon Storehouse",
+            "amount": 1
+          }
+        ],
+        "bonus": 10,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 121
+      }
+    }
+  }
+}

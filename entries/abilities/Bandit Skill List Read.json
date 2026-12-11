@@ -1,0 +1,24 @@
+{
+  "Bandit Skill List Read": {
+    "id": "Bandit Skill List Read",
+    "components": {
+      "Ability": {
+        "name": "Bandit Skill List Read",
+        "description": "Look at a human or demon foe before a fight and read their visible skill list: [Swordsmanship], [Fire Magic], [Backstab], so the party knows what is coming and who to keep away from the healer. Grants the bonus to the party's first turn against them. Costs a focused look. Hidden skills stay hidden, unique skills show only their names, and a foe who notices you reading may be offended, or prepared, or both.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1176
+      }
+    }
+  }
+}

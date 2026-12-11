@@ -1,0 +1,61 @@
+{
+  "hc_clue_lodge": {
+    "id": "hc_clue_lodge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_clue_lodge",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Visitor Cafe Row"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ll]odge|[Rr]egist|[Ll]edger|[Cc]ount|[Hh]ow many|[Cc]op(y|ies)|[Rr]ecord|[Hh]asegawa"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "HOLDER'S COPY CLUE (once): Hasegawa Ichiro of the Visitors' Lodge, or a Lodge clerk on his word, counts the register from its first page: 24,117 Visitors ever recorded, the summoned class of thirty and those who went home included, the Confederacy's summoned never registered. If the party has the System's total of 24,118, the clerk counts again and gets the same answer: one copy more than there have ever been Visitors. Nobody knows whose it is. Do not answer it."
+          },
+          {
+            "type": "write-boolean",
+            "key": "hcAct2Lodge",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "KyneniDI"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: One Copy Too Many",
+            "objectiveId": "lodge"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 606
+      }
+    }
+  }
+}

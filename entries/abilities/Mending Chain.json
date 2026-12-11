@@ -1,0 +1,24 @@
+{
+  "Mending Chain": {
+    "id": "Mending Chain",
+    "components": {
+      "Ability": {
+        "name": "Mending Chain",
+        "description": "Cast one heal that leaps from hand to ally to ally like a skipping stone of light: full strength on the first, weaker on the second, a gentle touch on the third. Any undead it passes between them takes a sting of holy damage on the way. Costs a heavy mouthful of mana, and every link needs clear line of sight; a pillar, a curtain of smoke or a large ogre in the way breaks the chain at that step. It cannot jump back to an ally it has already touched this turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "healing_magic",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 757
+      }
+    }
+  }
+}

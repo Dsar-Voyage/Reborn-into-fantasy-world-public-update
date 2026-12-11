@@ -1,0 +1,41 @@
+{
+  "hc_arrive_act4": {
+    "id": "hc_arrive_act4",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hc_arrive_act4",
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Shrine of the Way Back"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-complete",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "objectiveId": "LLFXuNN2"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "Holder's Copy: Deliver by Hand Only",
+            "objectiveId": "oSUP7i4S"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 676
+      }
+    }
+  }
+}

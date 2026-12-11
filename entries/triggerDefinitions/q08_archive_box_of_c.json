@@ -1,0 +1,49 @@
+{
+  "q08_archive_box_of_c": {
+    "id": "q08_archive_box_of_c",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_archive_box_of_c",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Lost Souls Archive"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Endless Shelves"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Cardigan and a Box of C",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time among the Lost Souls Archive's shelves, or offering to help the archivist with his sorting?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Cardigan and a Box of C"
+          },
+          {
+            "type": "story",
+            "instruction": "ARCHIVE OFFER (once): among the Endless Shelves the archivist appears with a rolling ladder and a progress chart, and, seeing willing hands, produces a grey cardigan, a sleeve garter and a box labelled Cats, Assorted; Car Keys; Confessions Never Made. He mentions that the last volunteer went to shelve Confessions two years ago and has not come back, and that he would be grateful. There is no Gold here. The player may refuse politely."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 328
+      }
+    }
+  }
+}

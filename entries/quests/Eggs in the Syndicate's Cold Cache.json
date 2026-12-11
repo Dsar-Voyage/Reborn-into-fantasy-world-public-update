@@ -1,0 +1,33 @@
+{
+  "Eggs in the Syndicate's Cold Cache": {
+    "id": "Eggs in the Syndicate's Cold Cache",
+    "components": {
+      "Quest": {
+        "name": "Eggs in the Syndicate's Cold Cache",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Wing-Captain of the Ninth Wing, after the courier was caught",
+        "mainObjective": "Recover the three stolen griffin eggs from the Syndicate's ice house before they hatch",
+        "questLocation": "Eyrie of the Ninth Wing",
+        "questStatement": "B-rank recovery: the courier has talked, or his papers have. The three stolen eggs sit in a Black Market Syndicate ice house off the road south, three days below the Eyrie, waiting for a buyer from Valcastra who wants a griffin for a general. A griffin chick takes as its rider the first face it sees, and the eggs are due within the month.",
+        "questDesignBrief": "A raid, a rescue and a race against hatching. The ice house is a farm cellar packed with glacier ice and guarded by Syndicate hands from D to B rank, with a buyer's agent due any day. Stealth gets the eggs out cold; a frontal raid works but rough handling cracks shells; a forged buyer's letter or a griffin rider overhead gets the party in by the door. The eggs must be kept warm on the way home, in down and hot stones or against a body, and every hour on the road counts. If an egg hatches on the road, the chick chooses whoever it sees, and the Eyrie's compact says a chosen rider cannot be refused.\nComplication: the buyer's agent offers 3,000 Gold an egg to look the other way and holds it; the general who ordered the griffin will want to know who stopped him.\nPays: the Wing-Captain pays 700 Gold for all three eggs returned and free passage on the griffin post for a year; 200 an egg for fewer.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The stolen griffin eggs have been brought back to the Egg Gallery at the Eyrie of the Ninth Wing, or have hatched with chicks that chose their riders and came home, and the Wing-Captain has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "cache",
+        "status": "hidden",
+        "objectives": {
+          "cache": true,
+          "eggs": true,
+          "warm": true,
+          "HsROCUOo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  }
+}

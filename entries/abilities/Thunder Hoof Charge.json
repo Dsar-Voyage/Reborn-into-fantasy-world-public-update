@@ -1,0 +1,24 @@
+{
+  "Thunder Hoof Charge": {
+    "id": "Thunder Hoof Charge",
+    "components": {
+      "Ability": {
+        "name": "Thunder Hoof Charge",
+        "description": "Drive your mount into a charge so heavy the ground shakes under its hooves: bludgeoning damage to everything in the path, foes knocked aside, carts overturned and the party's own tent probably flattened. Once a day. The stormhorn aurochs of the steppe were the first to teach it, involuntarily. Costs most of your stamina and the mount's. It needs a long straight run and a big, sturdy mount; a pony produces a vigorous trot, and walls do not move.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mounted_combat",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 376
+      }
+    }
+  }
+}

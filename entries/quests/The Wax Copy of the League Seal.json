@@ -1,0 +1,33 @@
+{
+  "The Wax Copy of the League Seal": {
+    "id": "The Wax Copy of the League Seal",
+    "components": {
+      "Quest": {
+        "name": "The Wax Copy of the League Seal",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the clerk of seals at the League Counting House in Portamarra",
+        "mainObjective": "Find the wax copy of the League's seal and trace the forged permits it has stamped",
+        "questLocation": "Portamarra",
+        "questStatement": "D-rank follow-up, from the League Counting House: with the great seal ring home, the League has learned that a wax copy was taken from it before it flew, and forged permits have moved two hundred sacks past the tariff. The counting house wants the copy found and the permits traced before the eleven pepper houses vote again.",
+        "questDesignBrief": "A forgery trail between a city and a cliff. Forged permits carry a seal a hair too sharp, and the League's tally clerks on Pepper Quay can be taught to spot them. The smuggler crew lands in Sneezing Cove on Pepperwind Headland and climbs the Smugglers' Steps; the olive farmer knows their whistle; the Thieves' Guild works Warehouse Nine's night shift and knows who bought blank permit paper. A stake-out, a sting with a false cargo, a bargain with the Thieves' Guild or an honest audit of the permits all lead to the copy. Fighting on a cliff stair at night is dangerous, and a dead smuggler names nobody.\nComplication: the forged permits moved pepper that one of the hoarding houses wanted sold quietly, so finding the copy shows which house protected the smugglers, and the vote on the hoard stands at six to five.\nPays: the League pays 100 Gold for the wax copy and 2 Gold for each forged permit brought in, at the counting house's side window.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wax copy of the League's seal has been found and destroyed or surrendered to the League, the forged permits have been traced to the crew and whoever protected them, and the League has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "permits",
+        "status": "hidden",
+        "objectives": {
+          "permits": true,
+          "patron": true,
+          "fy7FGwnd": true,
+          "qkmWMAt2": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 80
+      }
+    }
+  }
+}

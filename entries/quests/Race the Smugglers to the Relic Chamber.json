@@ -1,0 +1,33 @@
+{
+  "Race the Smugglers to the Relic Chamber": {
+    "id": "Race the Smugglers to the Relic Chamber",
+    "components": {
+      "Quest": {
+        "name": "Race the Smugglers to the Relic Chamber",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Teague Ashwell, the Church priest camped in the Bell Tower",
+        "mainObjective": "Recover the Relic Chamber's twelve reliquaries for the Church in the two-hour spring-tide window, before the smugglers' crew",
+        "questLocation": "Drowned Shrine",
+        "questStatement": "Asked in the Bell Tower: the Church has quietly sent a priest to bring home the twelve silver reliquaries under the Drowned Shrine's altar before the next lowest spring tide, and a crew from Smugglers' Grotto has bought the same tide table. The stone door opens for about two hours. Teague Ashwell cannot do it alone and has been told not to tell the Guild.",
+        "questDesignBrief": "A heist race in a flooded dungeon. The party must reach the drain grate before the altar through the Flooded Nave at the right moment, get past the ox-sized toad in the shrine's gold mitre, top of D, and carry twelve reliquaries out before the door rolls shut. Every monster here is technically blessed, so holy magic heals them, which Teague learns the hard way unless warned. The smugglers can be raced, outbid, fooled with a false tide reading, or bargained with; Ksa Tidecutter at the Tide Gate is polite and bets on everything. A fight in waist-deep water two minutes from the door closing can trap everyone inside for a fortnight.\nComplication: the Church's secrecy breaks the Guild's registration rules, and some reliquaries are missing the badges an awakened frog-man has been carrying out one at a time.\nPays: the Church pays 120 Gold through Teague on delivery of the reliquaries to the Bell Tower; Ksa Tidecutter offers 200 to look the other way.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Relic Chamber's reliquaries have been brought out in the spring-tide window and delivered to Teague Ashwell or another owner the party chose, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "LTs_uCXa",
+        "status": "hidden",
+        "objectives": {
+          "toad": true,
+          "LTs_uCXa": true,
+          "9q_8uMcD": true,
+          "8iyW4zAD": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

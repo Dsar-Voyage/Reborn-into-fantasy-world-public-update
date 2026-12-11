@@ -1,0 +1,55 @@
+{
+  "The Kelpwood": {
+    "id": "The Kelpwood",
+    "components": {
+      "Location": {
+        "name": "The Kelpwood",
+        "basicInfo": "The Kelpwood is a kelp forest in the north of the Southern Sea, a floating canopy of red and gold weed a kilometre across, rooted twenty metres down on a shoal of black rock and spread on the surface in a mat so thick that in places a light person can walk on it. Port Tallyhook is 41 km west-north-west, half a day's sail; Dolphin Light 21 km south-west; Old Shell Island 91 km north-north-west; Bell Rock about a day and a half east; and Port Town Marisol a day and a half north by ship. From a masthead it looks like a burnt-orange island that moves with the swell, and the coasting traders give it a wide berth.\n\nNobody owns it. The Court of the Pearl Throne regards it as weather and the Saltwind Captains' Union as a navigational hazard, and the only people who live on it are the kelp-cutters, a raft camp of a few dozen families from the Sunward Coast who harvest its weed. Red kelp boiled down gives a dye the colour of sunset, sold in Marisol at 2 Gold a bale, and the gold kelp is dried, salted and eaten, by the cutters with enthusiasm and by Visitors in tears, because it tastes of something they remember. A Visitor once called it 'the most important plant in this world' and was given a lifetime supply.\n\nThe Kelpwood is famous, and avoided, for the kraken spawn. Every spring the deep's krakens come up to lay in the clear pools inside the canopy, the eggs hanging in the weed like bunches of grapes until they hatch into spawn, D rank, dog-sized and quick, with eight arms and a beak, which feed in the forest all summer before going down to the deep. Fishermen will not drop nets here; a net brings up spawn. Older spawn grow to the length of a rowing boat by autumn, and once in a generation a brood-guard, a full kraken at C rank, stays among the eggs.\n\nOn the sea floor below lies an old anchor graveyard, the anchors of ships that tried to cross the weed and had to cut their cables, some of them centuries old, among them a few anchors of silver from ships nobody remembers. Diving to it needs a merfolk breathing charm or a Water Affinity mage, and the spawn. The Adventurer's Guild pays C- and D-rank rates through Marisol, 60 to 400 Gold, to escort the kelp-cutters' harvest, to cull spawn before they reach the trade lanes, and to recover cargo from ships the weed has caught.\n\nYou meet kelp-cutters on rafts with long hooked blades, their children on lookout with bells, merfolk who come to trade and complain, divers with weighted ropes, Union crews passing at a distance, Academy students counting eggs, and spawn, which come up under the raft edges to look at the visitors with large dark eyes.",
+        "hiddenInfo": "Happening now: this spring's spawn is the largest on record, by count and by size: the cutters' oldest member has never seen eggs in the outer pools before, a spawn the length of a boat took a raft corner last week, and the Academy students' tallies have doubled. The cutters talk of leaving the Kelpwood for the season, ending their year's dye, and the northern trade lanes will see spawn by midsummer.\n\nStructurally, something is feeding the spawn, and it is cargo. The crew sinking ships in the Southern Sea under the Saltwind Union's pennant brings its prizes to the Kelpwood's edge, sets the crews adrift in their boats within sight of the trade lane and scuttles the hulls in the weed, where the canopy hides the wrecks from any masthead. The holds are full of salt fish, salt pork and grain, and the spawn have been feasting all spring. Three fresh hulls lie in the anchor graveyard with their names chiselled off and their numbers changed, and the cutters' headwoman has a nameboard she pulled from the weed hidden under her bunk, because the name on it is her cousin's ship. Old Shell Island's sleeping turtle, 91 km away, tastes the spawn on the current and is waking to come and eat them, which would solve one problem and cause a much larger one.\n\nIn play: dive the anchor graveyard and bring up the fresh hulls' proof for Port Tallyhook's Admiral; defend the kelp-cutters' raft through a hatching night; or catch the sinkers' ship at the weed's edge with its next prize in tow.",
+        "x": -2,
+        "y": 33,
+        "radius": 5,
+        "region": "Southern Sea",
+        "complexityType": "wilderness",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 15,
+          "max": 35
+        },
+        "visualTags": [
+          "floating red and gold kelp canopy at sea",
+          "kraken eggs hanging in clear pools",
+          "raft camp of kelp-cutters with hooked blades",
+          "anchors scattered on a green sea floor",
+          "tentacles rising beside a raft"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55c8cd00-40a3-4ced-85c0-b3a784eb73a4.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Kelp Canopy": true,
+          "Kelpwood Spawn Beds": true,
+          "Anchor Graveyard": true,
+          "Kelp-Cutters' Raft": true
+        }
+      },
+      "Order": {
+        "order": 128
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "Gunner": {
+    "id": "Gunner",
+    "components": {
+      "Trait": {
+        "name": "Gunner",
+        "description": "🔫 Black powder in a world of swords. Firearms are a dwarven novelty here, and a gunner is a curiosity who kills at forty paces and then spends a turn reloading. You gain +10 firearms, +5 engineering, +5 perception, +2 agility and +10 stamina, and start with a Flintlock Pistol and Leather Armor. Powder is expensive, wet powder useless and the noise draws everything within a mile.",
+        "traitNarrativeEffects": "A gunshot turns every head; most natives have never heard one. Gunners are usually Visitors or dwarven-trained, and their weapon outranges a bow and misfires in the rain. The Knight Order calls guns dishonourable, the Guild calls them loud and the Imperial Confederacy is very interested. Each shot is a decision: reloading takes time and ammunition comes from one dwarf in the Capital. Portrait: a flintlock pistol holstered at the hip or a rifle slung, a powder horn and shot pouch, leather armour or a long coat, goggles or a brimmed hat; the look of a tinkerer-soldier.",
+        "skills": [
+          {
+            "skill": "firearms",
+            "modifier": 10
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Precise Shot",
+          "Suppressing Fire"
+        ],
+        "startingItems": [
+          {
+            "item": "Flintlock Pistol",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Muddy Goblin Trail": {
+    "id": "Muddy Goblin Trail",
+    "components": {
+      "Ability": {
+        "name": "Muddy Goblin Trail",
+        "description": "Follow a fresh trail of muddy goblin prints, broken twigs and dropped bones back to the camp it came from, for the Guild's F-rank goblin culls in the Beginner's Forest. The bonus applies to finding the camp before the goblins find you. Costs an hour or two of walking with your head down. Rain washes the easy prints away within hours, goblins sometimes walk in circles on purpose, and the camp may be bigger than the Guild posting said.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

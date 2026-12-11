@@ -1,0 +1,24 @@
+{
+  "Mid-Air Twist": {
+    "id": "Mid-Air Twist",
+    "components": {
+      "Ability": {
+        "name": "Mid-Air Twist",
+        "description": "The anime twist: in the middle of a jump or a fall, turn your whole body in the air so that an arrow, a thrown spear or a bolt of magic passes through the space you just left. Once a turn, the bonus applies to the evasion. Costs stamina and requires you to be airborne already. If you are pushed, struck or caught in a second attack you land badly and prone, and a spell that fills a space rather than flying at you still hits.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 397
+      }
+    }
+  }
+}

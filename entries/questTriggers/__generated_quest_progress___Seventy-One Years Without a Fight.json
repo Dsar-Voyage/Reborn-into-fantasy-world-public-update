@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Seventy-One Years Without a Fight": {
+    "id": "__generated_quest_progress__/Seventy-One Years Without a Fight",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Seventy-One Years Without a Fight",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Syndicate agent who started the fight at the Neutral Table has been unmasked, both the Union crew and the Army patrol accept it, and nobody in the party threw a punch aboard. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Seventy-One Years Without a Fight"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 301
+      }
+    }
+  }
+}

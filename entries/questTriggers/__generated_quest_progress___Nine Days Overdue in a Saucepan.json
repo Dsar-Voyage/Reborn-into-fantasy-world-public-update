@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Nine Days Overdue in a Saucepan": {
+    "id": "__generated_quest_progress__/Nine Days Overdue in a Saucepan",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Nine Days Overdue in a Saucepan",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Volume one is back on the Circulation Desk of the Endless Stacks, and the junior archivist is himself again and alive. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Nine Days Overdue in a Saucepan"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
+      }
+    }
+  }
+}

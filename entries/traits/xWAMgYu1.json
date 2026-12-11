@@ -1,0 +1,69 @@
+{
+  "xWAMgYu1": {
+    "id": "xWAMgYu1",
+    "components": {
+      "Trait": {
+        "name": "Orc",
+        "description": "🐗 Big, tusked and clan-bound, from the hills and the Demon Continent, where an orc's word is a contract and a clan with a contract makes the best caravan guards alive. Western villages see the tusks and assume raiders. You gain +2 strength, +1 vitality, +1 willpower, +30 health, +20 stamina, +10 shield_defense and +5 to heavy_weapons and intimidation, you resist bludgeoning and poison, and you learn Spoken Oath. You are vulnerable to mind: charm and fear slip past a mind built for plain dealing.",
+        "traitNarrativeEffects": "Orcs greet by stating their clan and their oath, and expect the same; doubting an oath to an orc's face is a grave insult, and touching another orc's tusk starts a feud. Settled orcs are citizens in the east and tolerated labour in the west, where the Guild still buys tusks from the wild ones that have no names. Orcs are direct, love a good argument and respect anyone who keeps a promise, whatever their race. They eat anything and shrug off a punch. Their honest counters are trickery, charm and anyone who twists an oath's exact words. Scenes should give them the oath: the moment the bribe is refused, the long walk to keep a promise to someone long gone. Portrait: a tall, broad, heavily muscled humanoid with green, grey-green or olive skin, two lower tusks rising from a strong jaw, a heavy brow, pointed ears, coarse dark hair often braided, clan tattoos or ritual scars on the arms; human hands and feet, no tail or horns.",
+        "skills": [
+          {
+            "skill": "shield_defense",
+            "modifier": 10
+          },
+          {
+            "skill": "heavy_weapons",
+            "modifier": 5
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "vitality",
+            "modifier": 1
+          },
+          {
+            "attribute": "willpower",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 30
+          },
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Spoken Oath"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "mind"
+        ],
+        "resistances": [
+          "bludgeoning",
+          "poison"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1510
+      }
+    }
+  }
+}

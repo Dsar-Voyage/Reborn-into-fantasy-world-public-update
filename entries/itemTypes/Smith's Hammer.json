@@ -1,0 +1,35 @@
+{
+  "Smith's Hammer": {
+    "id": "Smith's Hammer",
+    "components": {
+      "ItemDefinition": {
+        "name": "Smith's Hammer",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A short-hafted forge hammer with a square face and a cross peen, worn smooth at the grip. Meant for iron and perfectly willing to be used on a skull, though its short haft gives no reach. A dwarf will judge its owner by its condition. About 12 Gold. [ Village smithy | Common | One-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 2
+          },
+          {
+            "type": "skill",
+            "variable": "blacksmithing",
+            "value": 4
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

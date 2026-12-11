@@ -1,0 +1,24 @@
+{
+  "Arm Lock Submission": {
+    "id": "Arm Lock Submission",
+    "components": {
+      "Ability": {
+        "name": "Arm Lock Submission",
+        "description": "Catch an arm, turn it the wrong way and lock it at the elbow until the foe yields or drops their weapon; the bonus applies to forcing the drop, and a foe who refuses takes bludgeoning damage as the joint strains. Costs stamina each turn and a grip already held. People yield, and arrest squads use it to end a brawl without a death. Monsters do not understand the concept of yielding and bite instead, anything without elbows, like a slime or a serpent, cannot be locked, and a foe with a second weapon hand still has it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "grappling",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 335
+      }
+    }
+  }
+}

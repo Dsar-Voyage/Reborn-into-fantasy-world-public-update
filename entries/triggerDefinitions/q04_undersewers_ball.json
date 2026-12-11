@@ -1,0 +1,45 @@
+{
+  "q04_undersewers_ball": {
+    "id": "q04_undersewers_ball",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_undersewers_ball",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Small Box, No Questions"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Aurelis Undersewers"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Rat King Grows After Every Ball",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Rat King Grows After Every Ball"
+          },
+          {
+            "type": "story",
+            "instruction": "AURELIS UNDERSEWERS FOLLOW-UP (once): the city sewer-keeper, smelling exactly as expected and entirely cheerful, unrolls a damp chart on the Guild counter in front of the party. Twenty years of measurements: the rat king grows after every royal ball. Now that the casket is out, he would like it proven before the next one. 30 Gold of his own, and the Guild will pay more for a ruling. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
+      }
+    }
+  }
+}

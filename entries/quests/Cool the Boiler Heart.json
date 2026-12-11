@@ -1,0 +1,33 @@
+{
+  "Cool the Boiler Heart": {
+    "id": "Cool the Boiler Heart",
+    "components": {
+      "Quest": {
+        "name": "Cool the Boiler Heart",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Adventurer's Guild desk at the Boiler Bathhouse's Ticket Window",
+        "mainObjective": "Open the relief valves in the Sauna Labyrinth and bring the boiler down before it bursts",
+        "questLocation": "The Boiler Bathhouse",
+        "questStatement": "C-rank contract, posted on the Guild trestle by the Ticket Window: the boiler under the Boiler Bathhouse is in the red, the Scalding Floor is boiling outright and the hamlet below is woken by knocking in the hill. The Guild says the boiler is a bathhouse and the inspectorate says it is a dungeon, so the desk clerk has posted this one himself, at his own expense.",
+        "questDesignBrief": "A dungeon dive with a timer on the wall. The party descends past the Lukewarm Floor's bath slimes and the Scalding Floor's fire spirits, rinsing before every pool or being mobbed. The relief valves are two iron wheels rusted shut behind a cedar panel in the deepest corner of the Sauna Labyrinth; the skeleton attendant at the Ticket Window, the old stoker still on shift, will say where if someone buys a ticket and asks politely. Opening them weakens the boiler elemental, high B rank, in the Boiler Heart; the party can then defeat it, or rest in the Cold Plunge and hold the needle down. Every hit on the boiler makes it knock louder.\nComplication: the valves vent scalding steam through the Labyrinth for an hour, and whoever turns the second wheel is standing in it.\nPays: the desk clerk pays 300 Gold, the rice farmers of the hamlet add 20 and a sack of rice, and the C core sells for 80 at the Ember Springs desk.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Boiler Bathhouse's relief valves have been opened and the boiler elemental defeated or the boiler brought back out of the red, and the Guild desk clerk has paid the party. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "ticket",
+        "status": "hidden",
+        "objectives": {
+          "ticket": true,
+          "descend": true,
+          "valves": true,
+          "heart": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 342
+      }
+    }
+  }
+}

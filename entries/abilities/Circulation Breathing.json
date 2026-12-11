@@ -1,0 +1,24 @@
+{
+  "Circulation Breathing": {
+    "id": "Circulation Breathing",
+    "components": {
+      "Ability": {
+        "name": "Circulation Breathing",
+        "description": "Sit, breathe slowly, and draw mana in on the inhale and round the body on the exhale, the way the Holy Church's novices are taught on cold stone floors. You recover a little mana every turn you do nothing else, and soreness from a spell backlash eases. Costs only time; in a camp or at a hot spring in Yuhana it is pleasant, and between fights it saves potions at 10 Gold each. Any hit, shout or sudden movement breaks the rhythm and you start again. It cannot cure poison or curse damage, and it is useless in a fight.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mana_control",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 478
+      }
+    }
+  }
+}

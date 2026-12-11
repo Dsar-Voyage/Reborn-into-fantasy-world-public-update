@@ -1,0 +1,24 @@
+{
+  "Soul-Rot Bolt": {
+    "id": "Soul-Rot Bolt",
+    "components": {
+      "Ability": {
+        "name": "Soul-Rot Bolt",
+        "description": "Hurl a bolt of black fire that eats at life: the target takes dark damage on impact and curse damage each turn for three turns as it rots inward. Costs mana and a small bite of your own health, which hurts. A healer's cure or a holy blessing ends the curse part early. Undead take only the first hit, and golems shrug off the rot entirely. The Royal Academy forbids teaching it, which is why the library copy is so worn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 746
+      }
+    }
+  }
+}

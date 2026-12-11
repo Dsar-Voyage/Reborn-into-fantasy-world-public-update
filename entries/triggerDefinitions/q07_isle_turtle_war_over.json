@@ -1,0 +1,45 @@
+{
+  "q07_isle_turtle_war_over": {
+    "id": "q07_isle_turtle_war_over",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_isle_turtle_war_over",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Bell That Rings on Calm Water"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tell the Turtle the War Is Over",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Isle of Probably"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tell the Turtle the War Is Over"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): a Saltwind Union sloop finds the party with a letter in the bell-keeper's careful merfolk hand, smelling faintly of fish soup. The seals were right: what answered the bell's second note is the Isle of Probably, which is the back of a turtle that served the Court in the old war, and it is swimming home to the call with seventy castaways aboard. She asks the party to reach it first. A few sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 307
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cue_shaman": {
+    "id": "cue_shaman",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_shaman",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Shaman"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(?:[Ss]pirit|[Dd]rum|[Oo]ffering|[Hh]eal|[Rr]iver|[Ww]ind\\b|[Bb]argain|[Cc]hant|[Rr]itual)"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var K='cue_shaman',T='Shaman',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"CLASS CUE, Shaman: when the character drums, chants, heals or speaks to a place, the local spirit (river, wind, old tree) listens and names its price. Extra result: a fair offering (bread, song, a promise kept) buys a small favour: a warning, a calmer river, a healing that holds better, a path through the hills. Spirits keep score. Hill villagers welcome them; Spirit Mages argue that commanding is better; the shaman maintains that negotiating is the whole point.\"}]);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 361
+      }
+    }
+  }
+}

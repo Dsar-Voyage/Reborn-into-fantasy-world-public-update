@@ -1,0 +1,49 @@
+{
+  "q07_maze_tithe_diver": {
+    "id": "q07_maze_tithe_diver",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_maze_tithe_diver",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Coral Maze"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Bubble Entry"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Diver Who Skips the Tithe",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering at the Coral Maze guard boat, handing in pearls for the tithe, or asking the Court's warden what is wrong?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Diver Who Skips the Tithe"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the Court's warden on the guard boat slams a shell tithe box down, a third too light, and writes on her slate in very angry letters: someone dives the maze at night without a charm and takes the best pearls before the count. She pays 50 Gold for the diver and the pearls, 30 more for whoever buys them, and asks the party to keep their voices down, because the Guild clerk thinks it is his fault. Two or three sentences; the player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Slime Culling at Slime Meadow": {
+    "id": "__generated_quest_progress__/Slime Culling at Slime Meadow",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Slime Culling at Slime Meadow",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The slime swarm in Slime Meadow has been thinned, driven off or relocated, and the party has handed proof to a Guild counter and been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Slime Culling at Slime Meadow"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

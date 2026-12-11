@@ -1,0 +1,43 @@
+{
+  "Dungeon Janitor": {
+    "id": "Dungeon Janitor",
+    "components": {
+      "Trait": {
+        "name": "Dungeon Janitor",
+        "description": "🧹 You clean dungeons between adventuring parties: mop up slime, reset the easy traps and sweep away bones before the next group arrives. You gain +10 housekeeping and +5 dungeoneering, learn Five-Minute Tidy, and start with a Dungeon Mop. The dungeon tolerates you as staff. You know every floor, every shortcut and which monsters are just tired; your contract says nothing about hazard pay.",
+        "traitNarrativeEffects": "Almost nobody above ground knows dungeon janitors exist. The janitor goes in after the adventurers come out, mops the slime, resets the beginner traps and puts up WET FLOOR in four scripts, and the dungeon treats them as furniture: monsters ignore them, traps do not trigger for them, and sometimes a goblin carries a bucket. Keep that truce real and fragile; a janitor who picks a fight, steals loot or brings an adventurer down without leave breaks it. The Adventurer's Guild employs them through a subcontractor nobody can name; Dungeon Masters respect them as fellow professionals; slimes fear the mop. In a fight the janitor has a mop and every trap within reach. Limits: a low wage, a strange truce and floors they have never been allowed below. It grows into the one person who knows a dungeon better than its master. Portrait: a long-handled mop and a wheeled bucket, a patched grey work coverall with a lantern clipped to the strap, rubber-soled boots, a bored, unafraid expression.",
+        "skills": [
+          {
+            "skill": "housekeeping",
+            "modifier": 10
+          },
+          {
+            "skill": "dungeoneering",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Five-Minute Tidy"
+        ],
+        "startingItems": [
+          {
+            "item": "Dungeon Mop",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 471
+      }
+    }
+  }
+}

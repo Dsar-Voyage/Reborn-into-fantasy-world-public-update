@@ -1,0 +1,45 @@
+{
+  "q06_haze_forged_permits": {
+    "id": "q06_haze_forged_permits",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_haze_forged_permits",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Rescue Contract Through the Hatch"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Haze Market"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Stamped the Forged Permits",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Stamped the Forged Permits"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): an Army provost in black and crimson finds the party in Haze Market with a sealed order from the commandant at the rim: the forger must be named before the full permit quota reopens, 500 Gold for a name, B-rank. Across the square, at the permit counter, the senior permit clerk watches the provost and does not blink. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 257
+      }
+    }
+  }
+}

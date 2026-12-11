@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Whose Law Governs the Beer": {
+    "id": "__generated_quest_progress__/Whose Law Governs the Beer",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Whose Law Governs the Beer",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Both courts have accepted a ruling on the Dappled Stag's beer that keeps the inn open on both sides of the treaty line. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Whose Law Governs the Beer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
+  }
+}

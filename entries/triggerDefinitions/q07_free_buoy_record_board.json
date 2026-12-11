@@ -1,0 +1,49 @@
+{
+  "q07_free_buoy_record_board": {
+    "id": "q07_free_buoy_record_board",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_free_buoy_record_board",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Free Buoy Tavern"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Rope Ladder Bar"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Seventy-One Years Without a Fight",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party drinking or doing business at the Free Buoy Tavern's bar, or asking about the wiped record board, the quarrel aboard or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seventy-One Years Without a Fight"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the record board by the ladder reads zero days in fresh chalk, and the quartermaster, a broad old pirate with a bosun's whistle, sets a cup in front of the party and a receipt beside it. Someone started a fight at the Neutral Table, both sides blame the other, the Union's hearing depends on the answer, and he pays 120 Gold, less the table fee, for the truth found without a single punch thrown aboard. Two or three sentences; the player may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 290
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Matchmaker's Gossip": {
+    "id": "Matchmaker's Gossip",
+    "components": {
+      "Ability": {
+        "name": "Matchmaker's Gossip",
+        "description": "Know who in town secretly likes whom, the blacksmith and the herbalist, the guard captain and the widowed baker, and nudge two shy adults toward the same festival dance. Grants the bonus to gossip and charm, and one adult romance in town takes a step forward. Once a season; costs a festival's worth of meddling. It may go terribly, ending in a public argument and two people who blame you, and it does nothing for anyone who does not already care.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gossip",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1298
+      }
+    }
+  }
+}

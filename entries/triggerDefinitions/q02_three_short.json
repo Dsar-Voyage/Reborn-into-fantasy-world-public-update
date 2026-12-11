@@ -1,0 +1,49 @@
+{
+  "q02_three_short": {
+    "id": "q02_three_short",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_three_short",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Deepforge Mine"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Pithead Yard"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Short and One Long",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Pithead Yard of Deepforge Mine, hiring helmets, talking with the mine-warden or asking about the knocking or the sealed door, rather than just gearing up and diving?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Short and One Long"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: Vigdis Deephelm hands the party their hired helmets, checks the straps twice, and then, nailing up a new placard reading 'If You Hear Knocking, You Didn't', asks if they would go and listen anyway. It is three short and one long, at the old shift change. She pays 250 Gold for the truth and wants the seal left alone. She taps the rhythm on the post without noticing. The party may refuse; she says it will probably solve itself."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 102
+      }
+    }
+  }
+}

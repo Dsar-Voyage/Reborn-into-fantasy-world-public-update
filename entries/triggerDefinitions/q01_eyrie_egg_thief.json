@@ -1,0 +1,49 @@
+{
+  "q01_eyrie_egg_thief": {
+    "id": "q01_eyrie_egg_thief",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_eyrie_egg_thief",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Eyrie of the Ninth Wing"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Riders' Mess"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Courier Who Smells of Nothing",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Eyrie's riders' mess, eating, reading the satisfaction ledger, talking with riders, or asking why so many flights are grounded?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Courier Who Smells of Nothing"
+          },
+          {
+            "type": "story",
+            "instruction": "THE WING-CAPTAIN (once): over the porridge cauldron in the riders' mess, the Wing-Captain, a grey-bearded dwarf in flying leathers, sits down opposite the party without asking. Three eggs gone in a month, half the Wing grounded, and she will not search her own riders' kit if an outsider can find the thief first. She offers 350 Gold and a good word in the ledger. The party may refuse; she will search the kit, and the riders will file a grudge."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

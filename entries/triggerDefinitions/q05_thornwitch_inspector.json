@@ -1,0 +1,49 @@
+{
+  "q05_thornwitch_inspector": {
+    "id": "q05_thornwitch_inspector",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_thornwitch_inspector",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Thornwitch Cottage"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Opening Brambles"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Inspector Lost in the Brambles",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the brambles or the cottage counter, buying, haggling, or asking about the voice calling for help in the thicket?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Inspector Lost in the Brambles"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): somewhere deep in the brambles a thin voice calls for help, as it has at intervals all week. The path opens for the party a stride at a time, and at its end Sock sits on the counter and states her terms: the Circle's second inspector is lost in there, the first is a hedgehog in the basket, and she wants both gone before a third arrives. The Circle pays 50 Gold; the counter-curse is on the slate. The player may refuse; Sock recommends the bundle."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 227
+      }
+    }
+  }
+}

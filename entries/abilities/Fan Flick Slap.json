@@ -1,0 +1,24 @@
+{
+  "Fan Flick Slap": {
+    "id": "Fan Flick Slap",
+    "components": {
+      "Ability": {
+        "name": "Fan Flick Slap",
+        "description": "Snap your war fan shut across a wrist, a knuckle or a cheek with a crack like a dropped teacup: light bludgeoning damage and a great deal of humiliation, and the bonus applies to your next social check against anyone who saw it. Excellent for rude nobles and suitors who will not take no for an answer. Costs almost nothing. It is a slap, not a wound, so monsters ignore the insult entirely, and slapping a duke in public starts a duel or a scandal, often both.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 344
+      }
+    }
+  }
+}

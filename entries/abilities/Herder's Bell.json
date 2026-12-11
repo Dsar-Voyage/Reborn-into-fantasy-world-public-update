@@ -1,0 +1,24 @@
+{
+  "Herder's Bell": {
+    "id": "Herder's Bell",
+    "components": {
+      "Ability": {
+        "name": "Herder's Bell",
+        "description": "Ring the herd bell in the slimes' own rhythm: ordinary slimes stop, turn and wobble toward you, calm enough to lead, sort by colour or pull apart before they merge. Grants the bonus to calming, luring and herding slimes, and to breaking up a merge before a King Slime forms. Costs light stamina and a steady wrist. Starving wild slimes, a merge already bigger than a cart, and anything that only looks like a slime ignore it, and a dropped cheese undoes it at once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "animal_taming",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1417
+      }
+    }
+  }
+}

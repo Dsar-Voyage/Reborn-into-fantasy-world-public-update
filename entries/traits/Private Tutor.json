@@ -1,0 +1,43 @@
+{
+  "Private Tutor": {
+    "id": "Private Tutor",
+    "components": {
+      "Trait": {
+        "name": "Private Tutor",
+        "description": "📝 You teach letters, numbers, etiquette and history to merchants' and nobles' children, and to grown adventurers who never learned to read. You gain +10 teaching and +5 history_lore, learn Patient Explanation, and start with a Tutor's Slate and Chalk and a book of exercises nobody finishes. You are patient, underpaid and the reason someone's heir can count. The cost is your station: you live in other people's houses, eat at the edge of their table and are dismissed the moment you know too much.",
+        "traitNarrativeEffects": "Households treat the subject as half servant, half family. A lesson costs a merchant 1 Gold, a noble family pays 20 a month with board, and an adult adventurer who wants to read a quest board pays what they can. They explain anything so a beginner understands, making them the party's natural instructor, and see a household's private life, from whispered debts to an heir who is not what the family claims. Scenes play with an illiterate veteran ashamed to ask. Teaching children is warm, patient and wholesome; nothing romantic touches it. Nobles compete for tutors whose students pass the Royal Academy of Magic exam. In a fight they have a slate that blocks a thrown ink pot and command over anyone who was ever a schoolchild. A spoiled student, a family scandal and an unpaying employer are the honest counters. Growth: a tutor whose pupil becomes a duke or a Guild master is suddenly well connected. Portrait: a plain but neat coat or dress in sober colours, chalk dust on the sleeves, a framed slate carried under one arm and spectacles on a cord.",
+        "skills": [
+          {
+            "skill": "teaching",
+            "modifier": 10
+          },
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Patient Explanation"
+        ],
+        "startingItems": [
+          {
+            "item": "Tutor's Slate and Chalk",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 501
+      }
+    }
+  }
+}

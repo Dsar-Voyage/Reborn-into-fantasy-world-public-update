@@ -1,0 +1,46 @@
+{
+  "gparty_tryout_offer_counter_and_curse": {
+    "id": "gparty_tryout_offer_counter_and_curse",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_tryout_offer_counter_and_curse",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]ounter and [Cc]urse|[Jj]oin\\w*.{0,30}(Sock|the cat)|(Sock|the cat).{0,30}[Jj]oin"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tryout: Counter and Curse",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "guildParty",
+            "operator": "notEquals",
+            "value": "Counter and Curse"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tryout: Counter and Curse"
+          },
+          {
+            "type": "story",
+            "instruction": "PARTY TRYOUT (once): the player asked about joining Counter and Curse (address of record: Thornwitch Cottage). The cat on the counter names the price of a line on the form: win one argument with her, fetch one made-to-order ingredient from the wood, and lift one customer's curse, bundle sold. Nobody has managed the first part yet. One or two lines in character (by a note on the Guild board if the party is elsewhere), then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 570
+      }
+    }
+  }
+}

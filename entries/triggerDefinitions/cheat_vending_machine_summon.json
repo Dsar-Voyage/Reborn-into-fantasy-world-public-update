@@ -1,0 +1,30 @@
+{
+  "cheat_vending_machine_summon": {
+    "id": "cheat_vending_machine_summon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_vending_machine_summon",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Vending Machine Summon"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Vv]ending [Mm]achine"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Vending Machine Summon\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function U(o,c){const u=o[c];return !!u&&D<=u.d&&T<u.t+24;}if(!W.length){skip=true}else{const c=W[0],o=S.vend=S.vend||{};if(U(o,c)){effects.push({type:'story',instruction:'VENDING MACHINE SUMMON: '+c+' has already called the machine today. Nothing appears except, for a blink, a dark machine with a hand-lettered SOLD OUT sign. No drink, no Gold taken. One line.'});}else{o[c]={d:D,t:T};const r=Math.random(),p=r<0.25?'one Energy Drink':r<0.5?'one Mana Potion':r<0.75?'one Stamina Potion':r<0.9?'a can of chilled tea (drink it in scene; not an inventory item)':'a can that is empty and smug (nothing)';effects.push({type:'story',instruction:'VENDING MACHINE SUMMON: a humming, brightly lit vending machine appears beside '+c+' with a cheerful chime. It takes coins only. If '+c+' feeds it 1 to 3 Gold from their own purse, remove that Gold and it drops exactly '+p+'; add nothing else. If they hold no Gold it rejects them and dispenses nothing. Either way it vanishes after about a minute, sometimes keeping the change, and today\\'s machine is spent. The hum and the light draw curious onlookers.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 445
+      }
+    }
+  }
+}

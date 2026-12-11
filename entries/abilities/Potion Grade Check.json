@@ -1,0 +1,24 @@
+{
+  "Potion Grade Check": {
+    "id": "Potion Grade Check",
+    "components": {
+      "Ability": {
+        "name": "Potion Grade Check",
+        "description": "Look at a potion and read its grade and freshness: Low, Mid or High, brewed last week or last year, watered down or honest. Grants the bonus to buying potions and spotting fakes. Costs a moment. Merchants hate this. You pay fair price, ten Gold for a real Low Healing Potion and not twelve for coloured water. It tells you what the potion is, not who brewed it, and some poisons are labelled as cures.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 10
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1173
+      }
+    }
+  }
+}

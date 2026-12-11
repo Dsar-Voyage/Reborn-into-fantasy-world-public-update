@@ -1,0 +1,24 @@
+{
+  "Noble Privilege": {
+    "id": "Noble Privilege",
+    "components": {
+      "Ability": {
+        "name": "Noble Privilege",
+        "description": "Invoke your name and house to open a door closed to others: an audience, a private room, credit at a merchant, a guard who looks away. The signet ring catches the light. Costs standing with your house each use and works once per scene. It fails abroad, in the Demon Continent and with the Thieves' Guild, and a disowned heir has no privilege at all.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Noble",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 83
+      }
+    }
+  }
+}

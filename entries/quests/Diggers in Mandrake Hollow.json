@@ -1,0 +1,33 @@
+{
+  "Diggers in Mandrake Hollow": {
+    "id": "Diggers in Mandrake Hollow",
+    "components": {
+      "Quest": {
+        "name": "Diggers in Mandrake Hollow",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Winifred Mossop, the hermit of the Walking Cottage, from her bench",
+        "mainObjective": "Stop the Alchemists' Circle crew digging mandrakes without the Court's leave before the grove warden wakes",
+        "questLocation": "Mossback Grove",
+        "questStatement": "D-rank trouble, reported by the hermit from her bench rather than posted, because her letters never arrive: a crew with earmuffs and a handcart is digging mandrakes in Mandrake Hollow without the Court's leave, and has left a trail of trampled saplings. Her cottage has walked twice this month, and she would like it to stop.",
+        "questDesignBrief": "A trespass with a sleeping giant underneath it. The crew works for the Alchemists' Circle on a contract that does not mention the Court, under a foreman who believes his papers. Persuasion, the Court's law, a bargain with the elves, a fair contract arranged through Lindmere or simply standing in the way can end it. Fighting in the Hollow brings snap-vines and stirring treants. Greatroot, the grove warden that carries the hermit's cottage, is A rank and half awake, and if it wakes fully the whole grove wakes with it; fire, axes and carving knives near the oaks are how that starts.\nComplication: the Circle's buyer in Lindmere has promised the crew double for a full cart by the end of the week, and the foreman has decided to dig at night.\nPays: Winifred pays 20 Gold, a seed cake and a season of nettle tea; the Court pays 70 Gold through the elves at Lindmere for the crew gone and the saplings replanted.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Alchemists' Circle crew has stopped digging and left Mossback Grove, the trampled saplings have been replanted, the grove warden has settled back to sleep, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "cottage",
+        "status": "hidden",
+        "objectives": {
+          "cottage": true,
+          "replant": true,
+          "ZEpFiTzh": true,
+          "3WL2Lq5b": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
+  }
+}

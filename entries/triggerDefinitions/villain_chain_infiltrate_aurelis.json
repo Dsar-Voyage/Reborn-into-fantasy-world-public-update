@@ -1,0 +1,50 @@
+{
+  "villain_chain_infiltrate_aurelis": {
+    "id": "villain_chain_infiltrate_aurelis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "villain_chain_infiltrate_aurelis",
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThan",
+            "value": 1
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 15
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "A Seat at the War Council"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Infiltrate Aurelis for the Army",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Infiltrate Aurelis for the Army"
+          },
+          {
+            "type": "story",
+            "instruction": "WAR COUNCIL ORDERS (once): the War Council issues sealed orders: cross the sea under a false name and learn what the Crown in Aurelis is planning before the season turns. Deliver the orders in a few sentences; what the player does with them is theirs."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
+      }
+    }
+  }
+}

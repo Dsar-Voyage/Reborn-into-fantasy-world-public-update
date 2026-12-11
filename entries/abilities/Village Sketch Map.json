@@ -1,0 +1,24 @@
+{
+  "Village Sketch Map": {
+    "id": "Village Sketch Map",
+    "components": {
+      "Ability": {
+        "name": "Village Sketch Map",
+        "description": "Walk a village or a dungeon floor once, then sit down with charcoal and paper and sketch it accurately: streets, wells, shops, stairs and the dead end where the goblins lurk. Grants the bonus to recalling the layout. Costs an hour and a sheet of paper. The Adventurer's Guild pays five Gold for a clean copy of a floor it lacks. Rooms you never saw stay blank, and a dungeon that shifts makes yesterday's sketch a souvenir.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "cartography",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1076
+      }
+    }
+  }
+}

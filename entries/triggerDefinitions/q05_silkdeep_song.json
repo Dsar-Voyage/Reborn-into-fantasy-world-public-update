@@ -1,0 +1,49 @@
+{
+  "q05_silkdeep_song": {
+    "id": "q05_silkdeep_song",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q05_silkdeep_song",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Silkdeep Gully"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Weavers' Hollow"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Song for the Spider Matron",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in Weavers' Hollow, or asking about the humming knot, the spider at the arch or the webs spreading toward the hamlet?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Song for the Spider Matron"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a Court ranger resting in Weavers' Hollow nods at the silver knot humming in the wall and at the spider sitting very still in the arch. She tells the party whose grave-tree this is, that the elders at the bridge are debating a burn, and that the old weaver's song once kept the Matron spinning gold instead of climbing. The delegation would pay 300 Gold for the song found and sung. The player may refuse; the ranger goes back to listening."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 192
+      }
+    }
+  }
+}

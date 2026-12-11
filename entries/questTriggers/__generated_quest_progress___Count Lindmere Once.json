@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Count Lindmere Once": {
+    "id": "__generated_quest_progress__/Count Lindmere Once",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Count Lindmere Once",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has delivered Lindmere's census rolls to the Crown, and both councils have accepted or formally refused them. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Count Lindmere Once"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 400
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Wind Blade Fan": {
+    "id": "Wind Blade Fan",
+    "components": {
+      "Ability": {
+        "name": "Wind Blade Fan",
+        "description": "Swing the fan in one sharp, closing stroke and throw a pale crescent of compressed air that flies across the room: wind and slashing damage at range, slicing ribbons, lantern cords and sometimes goblins. The Royal Academy of Magic insists this is not a spell and cannot explain it. Costs stamina rather than mana. The crescent fades past a stone's throw, thick walls and tower shields stop it, and a strong wind blowing the other way can scatter it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 350
+      }
+    }
+  }
+}

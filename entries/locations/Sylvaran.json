@@ -1,0 +1,58 @@
+{
+  "Sylvaran": {
+    "id": "Sylvaran",
+    "components": {
+      "Location": {
+        "name": "Sylvaran",
+        "basicInfo": "Sylvaran is the capital of the elves and the seat of the Court of the Deep Wood, a city of about eight thousand grown into the branches of the Elder Tree at the centre of the Heartwood. The Elder Tree is taller than any tower in Aurelis, its trunk two hundred paces round, and the city climbs it in rings: houses shaped from living wood, platforms on the great limbs, stairways of root, bridges to the lesser trees around it and moonlamps everywhere. The Court governs from here in the name of an Elder Queen who has held the title for four centuries; a council of elders speaks for her, and a guest clerk, new in the post at only a hundred and twenty years, arranges appointments. Outsiders enter only by invitation, with a message the Court wants, or escorted by a ranger they have impressed, and a guest wears a bracelet of living vine that flowers on the day the invitation ends.\n\nThe way in is a ranger path about 40 km east of Lindmere, a day and a half on foot (horses wait at Lindmere's Ranger Lodge), so roughly eight days from Aurelis in all. Thornwitch Cottage lies under two days south-south-east, Howling Stones about two and a half days east-south-east on the steppe's edge, and Thousand Tents three and a half days east.\n\nGuests arrive at the Root Gate at the foot of the tree, climb by the Lantern Bridges, trade and eat at the Moonlamp Market on the middle limbs, petition the elders at the Hall of the Court high in the crown, and bathe in the Canopy Baths, warm pools in hollow branches with posted hours and house robes. Elves do not sell for coin here, mostly; guests pay in Verdanian goods, stories or labour, though one stall accepts Gold from guests 'for practice'. A guest meal is a 'light' supper of nine courses. Play is diplomacy, petitions that take a decade beside quests that must be done by sunset, delivering runaways' letters, guarding the canopy against giant spiders, and learning elven etiquette, which has four hundred rules and one exception. Festivals fill the bridges with lantern light and harp music, and the Midsummer moon-viewing at the Canopy Baths is the most sought-after invitation in the north.",
+        "hiddenInfo": "The Elder Tree has begun to flower in its crown for the first time in four hundred years. Elven record ties a flowering to only two events, a queen's passing and a queen's becoming something else, and the four elders who know what the Elder Queen has become argue about it in the Hall of the Court every night while the city is told it is a pleasant spring. The Queen's chamber at the top of the crown has been sealed for sixty years, and a fairy who slipped in last month came out speaking only in rhyme. Structurally, the Elder Tree is the root of every moonwell and border spring in the Wood, and the Court's oath-slats, kept in a gallery beneath the Hall, are cut from its fallen wood; whoever sits in the sealed chamber can feel every one of them.",
+        "x": -26,
+        "y": -4,
+        "radius": 5,
+        "region": "Heartwood",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [
+          "Court of the Deep Wood"
+        ],
+        "npcLevelRange": {
+          "min": 12,
+          "max": 65
+        },
+        "visualTags": [
+          "city in a colossal tree",
+          "living-root bridges",
+          "white-blue moonlamps",
+          "elves in long pale robes",
+          "canopy pools in hollow branches"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/00fb3f74-ed8f-404f-80f2-6d0985d8b6cd.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Root Gate": true,
+          "Lantern Bridges": true,
+          "Moonlamp Market": true,
+          "Hall of the Court": true,
+          "Canopy Baths": true
+        }
+      },
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

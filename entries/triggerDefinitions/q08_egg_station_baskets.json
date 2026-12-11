@@ -1,0 +1,49 @@
+{
+  "q08_egg_station_baskets": {
+    "id": "q08_egg_station_baskets",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q08_egg_station_baskets",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Boiling Sea Egg Station"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Egg Stall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Who Stacks the Baskets",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Boiling Sea Egg Station, eating at the Egg Stall or helping the cook, or asking about the stolen baskets or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Who Stacks the Baskets"
+          },
+          {
+            "type": "story",
+            "instruction": "EGG STATION OFFER (once): behind the Egg Stall the horned cook in her straw hat cracks an egg, grades it 'cross', and tells the party about the cut ropes and the neat stacks of empty baskets at dawn. She will pay 150 Gold, the same as the Guild party with the harpoons, plus a dozen eggs a day for a week, to whoever finds out who is doing it, and she would rather nobody gets harpooned until she knows. The player may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 341
+      }
+    }
+  }
+}

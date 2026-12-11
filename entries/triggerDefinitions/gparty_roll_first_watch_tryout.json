@@ -1,0 +1,31 @@
+{
+  "gparty_roll_first_watch_tryout": {
+    "id": "gparty_roll_first_watch_tryout",
+    "components": {
+      "TriggerDefinition": {
+        "name": "gparty_roll_first_watch_tryout",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Tryout: First Watch"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "guildParty",
+            "operator": "set",
+            "value": "First Watch"
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 573
+      }
+    }
+  }
+}

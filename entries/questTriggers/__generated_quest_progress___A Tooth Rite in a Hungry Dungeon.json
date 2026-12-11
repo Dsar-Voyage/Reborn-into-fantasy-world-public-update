@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Tooth Rite in a Hungry Dungeon": {
+    "id": "__generated_quest_progress__/A Tooth Rite in a Hungry Dungeon",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Tooth Rite in a Hungry Dungeon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The young warrior has come out of Troll King's Larder alive with a troll's tooth for her rite. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Tooth Rite in a Hungry Dungeon"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 260
+      }
+    }
+  }
+}

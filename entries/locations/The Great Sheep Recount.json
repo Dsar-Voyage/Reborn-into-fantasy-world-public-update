@@ -1,0 +1,57 @@
+{
+  "The Great Sheep Recount": {
+    "id": "The Great Sheep Recount",
+    "components": {
+      "Location": {
+        "name": "The Great Sheep Recount",
+        "basicInfo": "The Great Sheep Recount is a Pop-Up Dungeon in the Stormcrown Highlands, inside an old round sheepfold on a high heather ridge. The legion census office counts the sheep there every year and the count always goes up, though nobody has ever seen a lamb. Dozy Ume, goddess of afternoon naps, appears to have taken an interest, and the result is a limited-time dungeon where counting sheep is the main hazard.\n\nIt opens with a System window over the ridge, [Limited-Time Dungeon: The Great Sheep Recount], a countdown, and a sheep total that changes as it is read. The Guild posts its notice and sign-up sheet on the census board, and the registrar logs dives by floor. Inside, the Census Board Stile drops into the Counting Pens and then the Drowsy Heather Dell, with the Hut With Someone Else's Fire as a nap room, and at the bottom waits the Pen of the Uncountable Ewe, home to a sheep the size of a barn. The first party to beat her, or count her properly, earns a first-clear bounty at the Guild counter. When the event timer runs out the fold yawns, and anyone still inside wakes on the stile, rested, with everything they brought and found.\n\nAfter every event the census board shows more sheep than the shepherd owns, and the census office files the extra ones as pending.",
+        "hiddenInfo": "Happening now: The fold is whole again on its ridge, the shepherd's hut smells faintly of someone else's peat, and the census board shows more sheep than the shepherd owns. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Census Board Stile with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by the floor (7 in all) and pays the first-clear bounty at the counter.",
+        "x": -4,
+        "y": 24,
+        "radius": 5,
+        "region": "Stormcrown Highlands",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 100
+        },
+        "visualTags": [
+          "round stone sheepfold on a heather ridge",
+          "census board with a rising chalk count",
+          "sheep jumping drystone walls in slow arcs",
+          "sunken hollow of purple heather and sleepers",
+          "barn-sized grey ewe under a violet sky"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8b159bc-b563-4ac8-87b0-097d82393fa7.png"
+          }
+        },
+        "hidden": true,
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": false,
+        "areas": {
+          "Census Board Stile": true,
+          "Counting Pens": true,
+          "Drowsy Heather Dell": true,
+          "Hut With Someone Else's Fire": true,
+          "Pen of the Uncountable Ewe": true
+        }
+      },
+      "Order": {
+        "order": 222
+      }
+    }
+  }
+}

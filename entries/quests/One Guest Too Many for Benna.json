@@ -1,0 +1,33 @@
+{
+  "One Guest Too Many for Benna": {
+    "id": "One Guest Too Many for Benna",
+    "components": {
+      "Quest": {
+        "name": "One Guest Too Many for Benna",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Benna Lullaby, matron of the Red Iron Hold nursery",
+        "mainObjective": "See the Demon General's recruiting officer leave Red Iron Hold before the new-moon gathering, without a brawl near the nursery",
+        "questLocation": "Red Iron Hold",
+        "questStatement": "Request, between lullabies: a Demon General's recruiting officer has been a guest in the Hold since spring, buying sake for young warriors and promising a march west, and two clans have pledged. Benna Lullaby, matron of the nursery, wants him gone from the Hold before the new moon, and she would rather not put down a baby to see to it.",
+        "questDesignBrief": "A social eviction in a culture where guests are sacred. The officer has broken no law and has the best seat in the drinking hall. He can be out-argued in front of the young warriors, out-drunk on the Brewery Terraces under the board's strict rules, exposed with proof of whose orders he really serves, or challenged in the Thunder Ring, which the high chief will allow and the officer will try to dodge. A fight on the lowest terrace wakes forty children, and Benna Lullaby will settle that personally.\nComplication: Gurrum Ironback wants the new-moon vote honest even if it goes against him, and an officer driven out by trickery makes martyrs of the pledged clans.\nPays: Benna Lullaby pays 300 Gold saved from the nursery's sweets fund, and sings for the party, which stops brawls three terraces up.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The recruiting officer has left Red Iron Hold before the new-moon gathering, and no brawl has broken out near the nursery. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "benna",
+        "status": "hidden",
+        "objectives": {
+          "benna": true,
+          "officer": true,
+          "gone": true,
+          "DKOR9vwu": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 283
+      }
+    }
+  }
+}

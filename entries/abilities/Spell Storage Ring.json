@@ -1,0 +1,24 @@
+{
+  "Spell Storage Ring": {
+    "id": "Spell Storage Ring",
+    "components": {
+      "Ability": {
+        "name": "Spell Storage Ring",
+        "description": "Pour a finished spell into a ring, wand or staff and hold it there like a breath, then release it later with a flick and no chant: a stored fireball, ice lance or wind blade of its own damage type. The ring grows warm and faintly humming while it is full. Costs the spell's mana when stored. One stored spell at a time, it fades after a day, and a stored spell cannot be changed or aimed differently from the way you shaped it. A thief who takes the ring takes the spell, and so does any mage with Mana Thread work.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "spellcasting",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 472
+      }
+    }
+  }
+}

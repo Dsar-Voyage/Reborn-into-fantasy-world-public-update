@@ -1,0 +1,24 @@
+{
+  "Thousand Pilgrims' Staff": {
+    "id": "Thousand Pilgrims' Staff",
+    "components": {
+      "Ability": {
+        "name": "Thousand Pilgrims' Staff",
+        "description": "Every staff-wielding pilgrim, monk, shepherd and grandfather in the Kingdom has heard your name. Seek one out in any village, teahouse or convent and they will teach you one trick in an afternoon: a route, a hold, a secret, or a free bed; the bonus applies to one check of their choosing, and a taught strike lands for bludgeoning damage. Once a season. Strangers now challenge you to friendly bouts at every inn, the teahouse at Switchback Pass has your portrait, and refusing a grandfather is unthinkable.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "staff_fighting",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 330
+      }
+    }
+  }
+}

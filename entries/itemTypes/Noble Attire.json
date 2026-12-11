@@ -1,0 +1,35 @@
+{
+  "Noble Attire": {
+    "id": "Noble Attire",
+    "components": {
+      "ItemDefinition": {
+        "name": "Noble Attire",
+        "category": "Armor",
+        "slot": "body",
+        "description": "A tailored doublet and breeches or a structured gown in house colours, with discreet silk padding at the ribs for the balls where people get stabbed. It opens doors in the Noble Quarter and closes them in the Lower Town, and it guards a reputation far better than a body. About 250 Gold. [ Aurelis court tailor | Fine | Tailored to the wearer ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "armor",
+            "value": 1
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "value": 5
+          },
+          {
+            "type": "skill",
+            "variable": "etiquette",
+            "value": 3
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
+  }
+}

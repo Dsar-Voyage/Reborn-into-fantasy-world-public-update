@@ -1,0 +1,30 @@
+{
+  "Tax Ledger": {
+    "id": "Tax Ledger",
+    "components": {
+      "ItemDefinition": {
+        "name": "Tax Ledger",
+        "category": "Tool",
+        "slot": "Tool",
+        "description": "A thick ledger bound in grey leather under the Crown's stag seal, listing who owes what and who swore they had already paid. Opened on a shop counter it settles arguments about debts in the Crown's favour, and carried down a market street it empties that street. Lose it and a whole district celebrates; forge an entry and the Crown hangs the forger. About 6 Gold for a blank one. [ Verdanian Crown treasury | Common | Any hand ]",
+        "bonuses": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "value": 1
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
+      }
+    }
+  }
+}

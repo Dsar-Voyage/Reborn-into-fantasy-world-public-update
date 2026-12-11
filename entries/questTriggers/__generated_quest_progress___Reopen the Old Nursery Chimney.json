@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Reopen the Old Nursery Chimney": {
+    "id": "__generated_quest_progress__/Reopen the Old Nursery Chimney",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Reopen the Old Nursery Chimney",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The old nursery chimney below the Pressure Gate has been reopened or the leviathan's brood led back to it, the vents have stopped building toward the coast, and the Guild has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Reopen the Old Nursery Chimney"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 355
+      }
+    }
+  }
+}

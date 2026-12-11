@@ -1,0 +1,24 @@
+{
+  "Kestrel Lake Calm": {
+    "id": "Kestrel Lake Calm",
+    "components": {
+      "Ability": {
+        "name": "Kestrel Lake Calm",
+        "description": "Spend a slow afternoon on a quiet bank with anyone who will sit beside you. Nobody has to catch anything. By sunset a companion's fear, stress or grief eases and any status of terror, panic or despair is lifted; they sleep properly that night. Grants the bonus to calming and comforting checks during the outing. Costs an afternoon and two rods. It cannot be rushed, it does not work during a battle, and a curse that causes the fear stays put.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fishing",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1045
+      }
+    }
+  }
+}

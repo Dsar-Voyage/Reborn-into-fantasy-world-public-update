@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Hull Entered in Another Hand": {
+    "id": "__generated_quest_progress__/The Hull Entered in Another Hand",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Hull Entered in Another Hand",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has named the ship sinking vessels under the Union's pennant, where it hides and who paid for it, with proof the Admiral accepts. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Hull Entered in Another Hand"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 192
+      }
+    }
+  }
+}

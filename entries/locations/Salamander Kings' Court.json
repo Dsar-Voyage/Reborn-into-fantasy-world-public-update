@@ -1,0 +1,58 @@
+{
+  "Salamander Kings' Court": {
+    "id": "Salamander Kings' Court",
+    "components": {
+      "Location": {
+        "name": "Salamander Kings' Court",
+        "basicInfo": "The Salamander Kings' Court is an A-rank dungeon of the Advanced grade in a network of lava tubes in the south-east of the Cinder Highlands, where great salamanders and fire elementals have built, around a core in the oldest tube, a court in perfect imitation of the Demon Lord's: a gate with guards, a herald, a war council, galleries, a throne and a treasury of fire crystal. Its gate opens on the side of a low black cone about 45 km south-south-east of Mount Cinder, a day and a half on foot over the lava; Crystal Rush Camp is about 67 km west-south-west, two days; the Pilgrims' Ember Seat about 57 km north-west; and the sea cliffs above the Boiling Sea Egg Station about 67 km south-west. Ember Springs is four days west by the Army track and the lava fields.\n\nThe Demon Lord's Army mapped the first halls forty years ago, filed the survey in triplicate and wants nothing more to do with it. The Adventurer's Guild registers dives at its eastern Hall in Port Noctara and its desk in Ember Springs, and its rules are strict: parties of up to six, a party leader of B rank or better, fire-wards on every member, and an Army highlands permit stamped at the Ember Springs survey post for 5 Gold. Inside, the Lava Gate leads to the Herald's Hall, then to the War Council of Lava and the Ember Galleries, with the Cooling Grotto as safe room, and the Salamander King's Throne and the Crystal Treasury beyond.\n\nThe spawns run B to A: salamander guards and great salamanders (B), fire elementals (B to A) and magma-skinned golems (A) in the galleries. The boss is the salamander king, a great salamander as long as a galley with a crown of fused fire crystal, graded at the very top of A rank. Monsters re-form within a week; the king re-forms within a month and resumes the throne with a speech about treachery; the crystals regrow over a season. The treasure is fire crystal: small stones at 150 Gold, fist-sized at 800, flawless ones beyond price, and an A core at 1,500. A contract here pays 1,000 to 5,000 Gold, and the Army pays nobody to go in.\n\nInside, everything is black glassy stone ribbed like a throat, lit red-gold by lava channels and crystal, and hot enough to kill without a ward. The running gag is the herald. Every party that enters is announced at the door of the Herald's Hall by a salamander herald in a voice of fire, who reads out each member's System Titles in full, from Slayer Of Wyverns to Fell Into The Same Well Twice, at a volume that carries to the throne; no fight begins until the announcement is complete, and the court's monsters wait respectfully, and sometimes applaud.",
+        "hiddenInfo": "Happening now: the salamander king has sent the Demon Lord an invitation to a duel. The herald walked out of a vent in the Demon Lord's Castle courtyard a week ago, still smoking, read the challenge aloud with full titles and left a scroll of fused glass that cannot be opened without fire. The War Council is divided: the office cannot ignore a formal challenge without losing face, accept it without recognising the Court as a power, or send the holder into a lava tube, so it will send a champion or a party of seconds with a reply, and is quietly looking for someone deniable.\n\nThe structural secrets: under the Army's oldest code, whoever defeats the Demon Lord in a formally accepted duel may claim the office, and the king knows it, because the core copied its court from a dragonkin Demon Lord who sheltered in these tubes three centuries ago and talked law to the walls for a month, and the War Council of Lava has debated the king's succession ever since. The far western tube of the Court ends under Crystal Rush Camp, where a cart-sized crystal has just been found, and the herald has lodged a claim on it for the treasury. The Cooling Grotto's spring flows from the Boiling Shallows' vents, and if the new chimney there grows, the grotto will boil.\n\nIn play: carry the Demon Lord's reply into the Court as seconds, and survive the herald reading your titles; stand as champion in a duel the office cannot afford to lose; or persuade the king that a lawful claim on the crystal at Crystal Rush Camp is worth more to him than a war.",
+        "x": 18,
+        "y": -6,
+        "radius": 5,
+        "region": "Cinder Highlands",
+        "complexityType": "complex",
+        "detailType": "detailed",
+        "factions": [],
+        "npcLevelRange": {
+          "min": 55,
+          "max": 70
+        },
+        "visualTags": [
+          "lava gate guarded by salamanders",
+          "fire elementals in council round a lava pool",
+          "galleries of glowing fire crystals",
+          "great salamander on a throne of lava",
+          "salamander herald with a frill of flame"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b03d172-e450-4074-8b24-2ddf9947bedf.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Lava Gate": true,
+          "Herald's Hall": true,
+          "War Council of Lava": true,
+          "Ember Galleries": true,
+          "Cooling Grotto": true,
+          "Salamander King's Throne": true,
+          "Crystal Treasury": true
+        }
+      },
+      "Order": {
+        "order": 208
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Nerve-Fire Reflex": {
+    "id": "Nerve-Fire Reflex",
+    "components": {
+      "Ability": {
+        "name": "Nerve-Fire Reflex",
+        "description": "Send lightning through your own nerves until the world seems to slow: you act first next turn, and you dodge one attack that would have hit, moving before your eyes have fully seen it. Duellists in Valcastra pay well to learn it. Costs mana and a little health, as a burn on the fingertips, and your hands shake for an hour after, spoiling archery or crafting. It does no lightning damage to foes, cannot stack with itself, and a second attack in the same turn finds you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "lightning_magic",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 542
+      }
+    }
+  }
+}

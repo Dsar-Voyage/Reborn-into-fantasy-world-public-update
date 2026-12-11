@@ -1,0 +1,24 @@
+{
+  "Plague Early Warning": {
+    "id": "Plague Early Warning",
+    "components": {
+      "Ability": {
+        "name": "Plague Early Warning",
+        "description": "Look at a single patient with a strange fever, rash or cough and know days before the Holy Church notices that a plague or epidemic is starting, what it is and how it spreads. A quarantine can begin early and hundreds of lives can be saved. Getting anyone to listen is a separate roll: lords fear trade losses, priests fear losing face, and merchants will offer you money to be quiet. It names the disease and its spread, not the cure, and cursed plagues fool it.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 854
+      }
+    }
+  }
+}

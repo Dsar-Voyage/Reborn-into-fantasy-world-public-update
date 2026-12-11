@@ -1,0 +1,33 @@
+{
+  "Open a Stall on Visitor Cafe Row": {
+    "id": "Open a Stall on Visitor Cafe Row",
+    "components": {
+      "Quest": {
+        "name": "Open a Stall on Visitor Cafe Row",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild stall office",
+        "mainObjective": "Open a stall on Visitor Cafe Row and keep it running through its first week",
+        "questLocation": "Aurelis",
+        "questStatement": "Business: a stall has come free on Visitor Cafe Row, and the Merchant's Guild will lease it for the season to whoever opens with a product and a permit. Three other applicants want it, and the stall office decides within the week.",
+        "questDesignBrief": "A small-business job: a product (Earth food is the classic, but anything works), a permit, suppliers, pricing, a first rush and a rival stall. Cooking, trade, persuasion and crafting lead. Customers are generated, and one of them is always trouble; the Visitors' Lodge elders give advice whether asked or not.\nComplication: the ingredient the product depends on is scarce in the Capital, and a rival applicant has quietly bought up the market's supply.\nPays: the season lease and its profit, about 10 to 40 Gold in a good week.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The stall has opened on Visitor Cafe Row, survived its first week, and secured the season lease from the Merchant's Guild. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "CSW-hD_c",
+        "status": "hidden",
+        "objectives": {
+          "product": true,
+          "week": true,
+          "CSW-hD_c": true,
+          "Imq6EzYP": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
+  }
+}

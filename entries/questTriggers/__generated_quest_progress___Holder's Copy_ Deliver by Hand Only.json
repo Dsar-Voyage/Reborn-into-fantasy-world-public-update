@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Holder's Copy: Deliver by Hand Only": {
+    "id": "__generated_quest_progress__/Holder's Copy: Deliver by Hand Only",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Holder's Copy: Deliver by Hand Only",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has taken the Goddess's undeliverable yellow copy from the Returned Items Shelf and stepped through the lit Chalk Gate with it into the white. Finding the copy without carrying it through does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Holder's Copy: Deliver by Hand Only"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 472
+      }
+    }
+  }
+}

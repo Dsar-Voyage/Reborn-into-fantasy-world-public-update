@@ -1,0 +1,24 @@
+{
+  "Patron Funding Pitch": {
+    "id": "Patron Funding Pitch",
+    "components": {
+      "Ability": {
+        "name": "Patron Funding Pitch",
+        "description": "Pitch the party's next venture to a noble or merchant, with a map, a plan and a clear share of the profit, and walk out with funding: 100 to 500 Gold, gear or a ship's passage. Grants the bonus to persuasion and trade for the pitch. Costs a day of preparation and a written agreement. The patron wants a return and a report, and failing to deliver costs reputation with them and their friends. A patron who has been burned by adventurers needs proof, not a speech.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1200
+      }
+    }
+  }
+}

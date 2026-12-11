@@ -1,0 +1,49 @@
+{
+  "q02_cache_cave": {
+    "id": "q02_cache_cave",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_cache_cave",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Snowcap Saddle"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Avalanche Shelter"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Dig Out the Cache Cave",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Has the party stopped in the Avalanche Shelter on Snowcap Saddle, sheltering, resting or asking the arguing smugglers what has happened, rather than just crossing the col?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Dig Out the Cache Cave"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the three smugglers by the stove stop arguing when the party comes in out of the wind, and one of them, who insists they are all shepherds, asks if anyone knows earth magic, a good pick and no questions. Five friends and a goat are alive behind a boulder; a second slab hangs over them. They have 60 Gold between them. Smoke blows back down the flue. The party may refuse; the arguing resumes."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Diggers in Mandrake Hollow": {
+    "id": "__generated_quest_progress__/Diggers in Mandrake Hollow",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Diggers in Mandrake Hollow",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Alchemists' Circle crew has stopped digging and left Mossback Grove, the trampled saplings have been replanted, the grove warden has settled back to sleep, and the party has been paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Diggers in Mandrake Hollow"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
+  }
+}

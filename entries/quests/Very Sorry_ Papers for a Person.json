@@ -1,0 +1,33 @@
+{
+  "Very Sorry: Papers for a Person": {
+    "id": "Very Sorry: Papers for a Person",
+    "components": {
+      "Quest": {
+        "name": "Very Sorry: Papers for a Person",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Dungeon Who Is Very Sorry, who asked for help and apologised to a door",
+        "mainObjective": "Get the Dungeon Who Is Very Sorry recognised as a person at the Adventurer's Guild in Aurelis",
+        "questLocation": "Aurelis",
+        "questStatement": "The Dungeon Who Is Very Sorry wants to be a person on paper, so that the Guild cannot post a bounty on it and it can register its own floors as a safe training dungeon. Guild law already says an awakened slime is a person. Nobody has ever asked whether an awakened dungeon is.",
+        "questDesignBrief": "A legal comedy with real stakes. The Adventurer's Guild Hall in Aurelis has a form for everything except this. The party needs a precedent (the slime ruling), a sponsor (a Guild member of rank), a medical opinion (the Church or the Academy), and the dungeon itself in the hall, shedding pebbles. Opponents include a clerk, a rival party with a bounty to collect and an Academy scholar who would rather dissect it. Winning makes the dungeon a citizen and a landlord of monsters.\nComplication: the dungeon's monsters keep growing while the case is heard, and one of them follows it into the Guild Hall.\nPays: the dungeon pays as dungeons pay: a chest of ore worth about 250 Gold, one rare gem and free entry to its floors for life.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Adventurer's Guild in Aurelis has ruled on the Dungeon Who Is Very Sorry's status after the party argued its case, recognising it as a person or settling its future in another agreed way. An attempt or a petition alone does not count."
+        },
+        "activeObjectiveId": "DYS6JJl-",
+        "status": "hidden",
+        "objectives": {
+          "precedent": true,
+          "opinion": true,
+          "DYS6JJl-": true,
+          "AcPp-6Ua": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 371
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Right-Buyer Matching": {
+    "id": "Right-Buyer Matching",
+    "components": {
+      "Ability": {
+        "name": "Right-Buyer Matching",
+        "description": "Ask around for a day and sell a dungeon haul to exactly the right buyer, the collector who wants that specific fang or the alchemist short of wyvern scales, for double the Guild price. Grants the bonus to trade for the sale. Costs a day and some legwork. The buyer must exist in the town, rare or illegal items draw unwelcome attention, and selling around the Guild too often makes the receptionist very formal with you.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "trade",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1236
+      }
+    }
+  }
+}

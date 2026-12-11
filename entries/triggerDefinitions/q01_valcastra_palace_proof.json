@@ -1,0 +1,49 @@
+{
+  "q01_valcastra_palace_proof": {
+    "id": "q01_valcastra_palace_proof",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_valcastra_palace_proof",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Valcastra"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Palace Steps"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Proof Carried up the Palace Steps",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time on the Palace Steps, queuing with a petition, watching the clerks, or asking about the Emperor, the generals or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Proof Carried up the Palace Steps"
+          },
+          {
+            "type": "story",
+            "instruction": "A BASKET MARKED URGENT (once): a petitions office secretary sorting baskets halfway up the steps slips a folded paper into the party's hands with their queue ticket and does not look up. It asks them to meet her at the Aqueduct Baths at dusk, about the Western Marches, for 800 Gold. If they come, she explains in a few lines and in a low voice. The party may simply not go."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 62
+      }
+    }
+  }
+}

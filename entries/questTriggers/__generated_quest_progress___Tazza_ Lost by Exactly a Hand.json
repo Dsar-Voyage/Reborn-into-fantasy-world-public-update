@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Tazza: Lost by Exactly a Hand": {
+    "id": "__generated_quest_progress__/Tazza: Lost by Exactly a Hand",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Tazza: Lost by Exactly a Hand",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The race across the harbour mouth has been run, and Tazza and the party have settled what she offered at the finish, as crewmates or as sweethearts by both their choices. An attempt, a promise to try later or an interrupted scene does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Tazza: Lost by Exactly a Hand"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 441
+      }
+    }
+  }
+}

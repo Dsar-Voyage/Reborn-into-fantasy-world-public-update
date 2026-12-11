@@ -1,0 +1,33 @@
+{
+  "Number Ten Turns the Wrong Way": {
+    "id": "Number Ten Turns the Wrong Way",
+    "components": {
+      "Quest": {
+        "name": "Number Ten Turns the Wrong Way",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the cape fishermen working the edge of the Numbered Whirlpools",
+        "mainObjective": "Find the fishing boat lost in the new whirlpool between Number Seven and Number Nine, and bring her crew home",
+        "questLocation": "The Numbered Whirlpools",
+        "questStatement": "D-rank request from the cape villages, posted at the lighthouse and in every cape harbour: a fishing boat went to look at the new whirlpool the keepers have pencilled on the chart as Number Ten, and has not come back. It opens again at the next spring tide, in nine days, wider than Seven and turning the other way.",
+        "questDesignBrief": "A sea rescue in a whirlpool nobody has charted. The boat is turning slowly in Number Ten's outer ring with her crew alive and very dizzy, held because the whirlpool turns against the race. Reaching it means timing the race, hiring a pilot at 5 Gold, crossing the Kraken Feeding Race and its D-rank spawn, and waiting in the Calm Between for the right minute; getting out means a line run from a stronger boat, wind magic, or the padded tub borrowed from the Whirlpool Three ride. Sounding Number Ten for the keepers' chart shows the two currents are no longer equal, a clue that leads to the Temple of the Two Currents half a day south-east.\nComplication: Number Ten closes at the end of the spring tide, and anything still in it goes down to the floor of the race.\nPays: the cape villages pay 80 Gold pooled for the crew brought home; the lighthouse keepers pay 10 for an honest sounding for the chart.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fishing boat's crew from Number Ten are home alive, and the party has come out of the race before the whirlpool closed. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "chart",
+        "status": "hidden",
+        "objectives": {
+          "chart": true,
+          "cross": true,
+          "GaF9HBy7": true,
+          "H-tsvWuh": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 313
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Gust Fan Push": {
+    "id": "Gust Fan Push",
+    "components": {
+      "Ability": {
+        "name": "Gust Fan Push",
+        "description": "Swing the open fan in long, steady strokes to push smoke, poison gas, spores, a skunk beast's spray or simply a bad smell away from the party, clearing a path a few paces wide for the scene. The bonus applies to resisting the cloud while you fan. Costs stamina for every turn of fanning. Large clouds take several swings, a wind blowing the other way wins, and the fan does nothing at all against a gas that is actually a living thing, such as a mist wraith.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 15
+          }
+        ],
+        "bonus": 6,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 346
+      }
+    }
+  }
+}

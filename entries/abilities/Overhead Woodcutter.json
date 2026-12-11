@@ -1,0 +1,24 @@
+{
+  "Overhead Woodcutter": {
+    "id": "Overhead Woodcutter",
+    "components": {
+      "Ability": {
+        "name": "Overhead Woodcutter",
+        "description": "Lift the axe, hammer or greatsword over your head, plant your feet like a woodcutter at a stubborn stump and bring it down with all your weight: heavy slashing or bludgeoning damage, depending on the head. The Ironhold Clans teach children this on firewood. Costs stamina and a slow wind-up anyone watching can see coming. A quick foe simply steps aside, and in a low dungeon corridor the swing meets the ceiling first, which the ceiling enjoys more than you do.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 188
+      }
+    }
+  }
+}

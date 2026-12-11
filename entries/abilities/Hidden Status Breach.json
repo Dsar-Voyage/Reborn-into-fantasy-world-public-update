@@ -1,0 +1,24 @@
+{
+  "Hidden Status Breach": {
+    "id": "Hidden Status Breach",
+    "components": {
+      "Ability": {
+        "name": "Hidden Status Breach",
+        "description": "Read a status that is hidden or protected by magic, such as a Demon General's or a disguised spy's, including their real name, rank and hidden skills, and any disguise they wear. Grants the bonus to the party's next checks against them. Costs mana and a strain that leaves you with a headache. Once a day. They feel you looking, and anyone powerful enough to hide their status is powerful enough to be very annoyed.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1180
+      }
+    }
+  }
+}

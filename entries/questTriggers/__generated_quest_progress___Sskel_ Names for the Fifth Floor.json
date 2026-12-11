@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Sskel: Names for the Fifth Floor": {
+    "id": "__generated_quest_progress__/Sskel: Names for the Fifth Floor",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sskel: Names for the Fifth Floor",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Sskel and the party have said his first party's names on the fifth floor and come back to the Safe Room, where he has said his thank-you to the carved rule. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sskel: Names for the Fifth Floor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

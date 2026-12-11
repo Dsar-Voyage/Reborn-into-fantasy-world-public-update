@@ -1,0 +1,24 @@
+{
+  "Fan Shield Snap": {
+    "id": "Fan Shield Snap",
+    "components": {
+      "Ability": {
+        "name": "Fan Shield Snap",
+        "description": "Snap an iron fan open into a ribbed steel circle a moment before something hits you, catching a thrown dagger, a dart, an arrow or a hairpin in the folds with a satisfying clink. One small projectile a turn, and you may keep the dagger; snap it shut on a close thrower's fingers for light bludgeoning damage. Costs light stamina and a quick wrist. Crossbow bolts at close range punch through the silk, it cannot catch a spell, a spear or anything heavier than a bottle, and a painted fan without iron ribs is simply ruined.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 25
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slime_meadow_first_level": {
+    "id": "slime_meadow_first_level",
+    "components": {
+      "TriggerDefinition": {
+        "name": "slime_meadow_first_level",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Slime Meadow"
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "8-9ZUZ8q"
+          },
+          {
+            "type": "quest-status",
+            "questId": "A Slime's First Level",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Slime's First Level"
+          },
+          {
+            "type": "story",
+            "instruction": "SYSTEM NOTICE (once): the slime's status screen chimes with a first objective: survive the forest and reach the next level. Render it as a short in-fiction System message, then return to the meadow."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
+  }
+}

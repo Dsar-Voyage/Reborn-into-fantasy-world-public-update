@@ -1,0 +1,24 @@
+{
+  "Rooftop Quarry Chase": {
+    "id": "Rooftop Quarry Chase",
+    "components": {
+      "Ability": {
+        "name": "Rooftop Quarry Chase",
+        "description": "Track someone over rooftops, through windows, down drainpipes and across washing lines at a run, never losing them, with the bonus to every chase check in a town. Once a day. Costs heavy stamina, and you need a head for heights; acrobatics helps. A quarry who jumps across a gap you cannot, or who teleports, ends the chase, and the owners of the windows you go through will want a word, and possibly 5 Gold.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 460
+      }
+    }
+  }
+}

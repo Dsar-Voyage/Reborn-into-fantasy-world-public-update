@@ -1,0 +1,43 @@
+{
+  "Slime Herder": {
+    "id": "Slime Herder",
+    "components": {
+      "Trait": {
+        "name": "Slime Herder",
+        "description": "🫧 You keep a herd of tame slimes for their jelly, which alchemists buy by the bucket. You gain +10 animal_taming and +5 alchemy, learn Herder's Bell, and start with a Slime Feed Sack. Slimes need feeding, sorting by colour and keeping away from the cheese, and you know the warning signs of a King Slime forming. The feed sack also attracts wild ones.",
+        "traitNarrativeEffects": "The pasture is muddy, wobbling blue, green and amber, with a fence that is mostly a suggestion. The herder sorts them by colour, since mixed colours make strange jelly and sometimes a colour nobody wanted, and scoops jelly for the Alchemists' Circle, who pay by the bucket and complain about the grade. Give the herd personalities: the blue that follows the herder home, the amber that has started to grow. A King Slime forms when too many slimes merge; the herder reads the signs first, a slime that stops answering the bell, a pen gone quiet, and ignoring them is a village-sized problem. The calming touch works on horses, oxen and frightened animals too. Slime race characters find the profession deeply awkward; the Beast Tamer's Lodge considers herders cousins. In a fight the herder has a bell, a sack and a herd that might help. Limits: mud, wandering slimes and the cheese. It grows into the largest slime ranch in the region. Portrait: a sack of mixed feed on one shoulder with a hand bell tied to it, muddy boots and rolled trousers, a wide straw hat, faintly glistening gloves.",
+        "skills": [
+          {
+            "skill": "animal_taming",
+            "modifier": 10
+          },
+          {
+            "skill": "alchemy",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Herder's Bell"
+        ],
+        "startingItems": [
+          {
+            "item": "Slime Feed Sack",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 473
+      }
+    }
+  }
+}

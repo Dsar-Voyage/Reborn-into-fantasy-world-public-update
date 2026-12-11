@@ -1,0 +1,24 @@
+{
+  "Dragon Scale Salvage": {
+    "id": "Dragon Scale Salvage",
+    "components": {
+      "Ability": {
+        "name": "Dragon Scale Salvage",
+        "description": "Remove a dragon's scales, teeth, claws and blood without scratching or spoiling any, using diamond chisels, silver buckets and immense patience over several days. The Adventurer's Guild auctions the lot in the Capital, and every smith and alchemist in the Kingdom comes to bid. Costs days of work, rare tools and guards. Once a year. A dragon's kin may want the body back for burial, and arguing with them is fire damage on a heroic scale.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 75
+          }
+        ],
+        "bonus": 16,
+        "cooldown": 7
+      },
+      "Template": {},
+      "Order": {
+        "order": 1073
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Paladin": {
+    "id": "Paladin",
+    "components": {
+      "Trait": {
+        "name": "Paladin",
+        "description": "✝️ A warrior sworn to the Goddess, armed with a mace, a prayer and the Church's authority behind both. You gain +10 swordsmanship, +5 healing_magic, +5 shield_defense, +2 willpower and +20 mana, and start with a Holy Mace, Chainmail and a Holy Amulet. The Church expects obedience and tithes, demons and undead see a target, and your oath will be tested in public.",
+        "traitNarrativeEffects": "Paladins carry the Church's weight: villagers kneel, undead recoil, demons bristle and heretics go quiet. Holy power is strongest against the dark and dull against an ordinary bandit; the healing is real and modest. A paladin who lies, abandons the weak or shelters a demon feels the Goddess's attention cool, and the Church's politics are theirs whether they like it or not. Portrait: chainmail or plate with white or gold Church colours, a holy symbol worn openly, a mace or sword and shield, a cloak or tabard bearing the Goddess's sign.",
+        "skills": [
+          {
+            "skill": "swordsmanship",
+            "modifier": 10
+          },
+          {
+            "skill": "healing_magic",
+            "modifier": 5
+          },
+          {
+            "skill": "shield_defense",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "willpower",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Holy Smite",
+          "Divine Protection"
+        ],
+        "startingItems": [
+          {
+            "item": "Holy Mace",
+            "quantity": 1
+          },
+          {
+            "item": "Chainmail",
+            "quantity": 1
+          },
+          {
+            "item": "Holy Amulet",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

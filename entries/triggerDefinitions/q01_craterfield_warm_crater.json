@@ -1,0 +1,49 @@
+{
+  "q01_craterfield_warm_crater": {
+    "id": "q01_craterfield_warm_crater",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_craterfield_warm_crater",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Craterfield Commons"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Seconds' Pavilion"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Crater That Keeps Getting Deeper",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the Seconds' Pavilion, registering or watching a duel, talking with the duel clerk, or asking about the fenced crater or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Crater That Keeps Getting Deeper"
+          },
+          {
+            "type": "story",
+            "instruction": "A STRANGE DUEL (once): the grey-haired duel clerk closes her register and taps last week's entry, a duel that lasted under a second. The crater it left is still warm and deeper every day, the Foundry has fenced it, and the Collegium is offering 250 Gold through her for the spell's name and the hole closed. A frog on the pavilion pole is faintly glowing. The party may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
+  }
+}

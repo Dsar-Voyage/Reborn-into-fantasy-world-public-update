@@ -1,0 +1,24 @@
+{
+  "Weightless": {
+    "id": "Weightless",
+    "components": {
+      "Ability": {
+        "name": "Weightless",
+        "description": "Cancel gravity on yourself or an ally for a few turns: float, fall slowly, leap rooftops, lift a boulder with one hand. Hair drifts upward and feet leave the floor. Costs mana each turn. A weightless person is easily blown or pushed, a Gravity Press reverses it instantly, and landing when it ends takes timing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Gravity Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 8,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 152
+      }
+    }
+  }
+}

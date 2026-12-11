@@ -1,0 +1,30 @@
+{
+  "Harvest Scythe": {
+    "id": "Harvest Scythe",
+    "components": {
+      "ItemDefinition": {
+        "name": "Harvest Scythe",
+        "category": "Weapon",
+        "slot": "Weapon",
+        "description": "A long-handled farm scythe whose blade a village smith re-forged with a proper war edge, the grip wrapped in black cloth to stop it slipping in rain. It cuts slashing arcs wide enough to clear a ring of goblins and is hopeless in a corridor, a doorway or a crowded inn. It still mows wheat beautifully, and farmers stop to admire the stroke. About 45 Gold. [ Village smith | Common | Two-handed ]",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 3
+          },
+          {
+            "type": "skill",
+            "variable": "scythe_fighting",
+            "value": 2
+          }
+        ],
+        "mediaContent": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 228
+      }
+    }
+  }
+}

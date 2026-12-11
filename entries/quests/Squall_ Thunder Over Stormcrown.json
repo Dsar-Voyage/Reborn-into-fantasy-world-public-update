@@ -1,0 +1,33 @@
+{
+  "Squall: Thunder Over Stormcrown": {
+    "id": "Squall: Thunder Over Stormcrown",
+    "components": {
+      "Quest": {
+        "name": "Squall: Thunder Over Stormcrown",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Squall, grounded by thunder and for once not joking about it",
+        "mainObjective": "Learn why Squall fears lightning and go with him to the place over the Stormcrown Highlands where his father fell",
+        "questLocation": "Calmeye Sky Island",
+        "questStatement": "In thunder Squall grounds himself and everyone else, whatever they pay, and for once he does not grin about it. Afterwards he mentions, too casually, that he has a letter for Cairnmoot in the Stormcrown Highlands and has never flown that way. He asks whether the player would come along.",
+        "questDesignBrief": "The thing he does not talk about: birdkin are struck from the sky, and his father, a Crown Post courier, was, over the Stormcrown Highlands. The quest is a journey with him: a clear-day flight, or the road if the player will not fly; a stop with the hill clans at Cairnmoot, where Morag Fellhall's moot may remember a courier who fell; the place the clans mark for it; and whatever Squall needs to say there. He does not have to stop being afraid; he has to stop being alone with it.\nComplication: the Highlands keep their own weather and read nobody's board; a storm rises on the way home.\nPays: trust. His father's brass courier badge if it is found, or a feather from his own wing if not (a story token), and he stops joking about storms around the player.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Squall and the party have reached the place over the Stormcrown Highlands where his father fell, he has said what he needed to say there, and they have come home. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "grounded",
+        "status": "hidden",
+        "objectives": {
+          "grounded": true,
+          "journey": true,
+          "place": true,
+          "HPkglPjQ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 446
+      }
+    }
+  }
+}

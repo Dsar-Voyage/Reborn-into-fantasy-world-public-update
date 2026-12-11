@@ -1,0 +1,33 @@
+{
+  "Hold the Codbank Against the Serpent": {
+    "id": "Hold the Codbank Against the Serpent",
+    "components": {
+      "Quest": {
+        "name": "Hold the Codbank Against the Serpent",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the chapel boat's priest at the Fleet Anchorage",
+        "mainObjective": "Hold the Codbank fleet's anchorage against a C-rank sea serpent, with the great kraken and its young as allies",
+        "questLocation": "Codbank Shoals",
+        "questStatement": "Asked aboard the chapel boat: now that the great kraken under Gullcliff has stopped sulking, it has come back out to the Codbank, and found a sea serpent as long as the chapel boat working up from the bank's southern edge toward the anchorage. The priest wants the fleet to stand with the kraken and its young rather than flee or, worse, harpoon the wrong monster.",
+        "questDesignBrief": "A C-rank sea battle fought from fishing boats. The serpent comes at the turn of the tide across shallows where the swell steepens; the kraken and its D-rank spawn will fight it if the fleet does not attack them first, and the spawn can be signalled in the old net-menders' knot code. The party can rally thirty boats, string nets across the bank to slow the serpent, harpoon it from the chapel boat, coordinate the kraken by knotted signals, or lure the serpent back to deep water. Every boat that rams it risks being rolled on the shallows.\nComplication: the fleet captain of the week has a bounty out on kraken spawn, and some crews still mean to collect it in the confusion.\nPays: the fleet's common purse pays 220 Gold if no boat is lost, and Serpent Scales and a C core sell at Gullcliff.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sea serpent has been killed or driven off the Codbank, the fleet anchorage is safe, the fleet did not harm the kraken or its young, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "rally",
+        "status": "hidden",
+        "objectives": {
+          "rally": true,
+          "signal": true,
+          "gLN0gAoL": true,
+          "xGQY9gIl": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 208
+      }
+    }
+  }
+}

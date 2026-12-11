@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Six Crates of Snow That Never Melts": {
+    "id": "__generated_quest_progress__/Six Crates of Snow That Never Melts",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Six Crates of Snow That Never Melts",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Six crates of never-melting snow from the Frozen Galleon's hold have been delivered to the Visitor shaved-ice seller, and he has paid. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Six Crates of Snow That Never Melts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 229
+      }
+    }
+  }
+}

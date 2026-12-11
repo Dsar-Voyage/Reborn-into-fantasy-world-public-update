@@ -1,0 +1,24 @@
+{
+  "Summon Familiar": {
+    "id": "Summon Familiar",
+    "components": {
+      "Ability": {
+        "name": "Summon Familiar",
+        "description": "Call your bound familiar, a small spirit beast of your affinity, for the scene: it scouts, fetches, distracts and can make a weak attack. It appears in a puff of coloured light and chatters. Costs mana to call and a trickle to keep. If it is killed you cannot resummon it until the next day and you feel the hit, and it is useless in a Null field.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Summoner",
+            "amount": 1
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
+      }
+    }
+  }
+}

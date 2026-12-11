@@ -1,0 +1,49 @@
+{
+  "q04_tallyhook_strike": {
+    "id": "q04_tallyhook_strike",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q04_tallyhook_strike",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Port Tallyhook"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "The Peg and Patch"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Rum Ration Strike at Tallyhook",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in Port Tallyhook's tavern or on its quay, drinking, lodging or asking for work or news, rather than just landing and leaving?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Rum Ration Strike at Tallyhook"
+          },
+          {
+            "type": "story",
+            "instruction": "PORT TALLYHOOK (once): the Peg and Patch has fallen silent under a strike banner, and the tavern keeper is chalking the cut ration onto the board when a Union bosun with a ledger sits down by the party. The Admiral, who is in a meeting, will pay 100 Gold to anyone who can end the strike under the charter before the Knight Order's squadron sails. The party may decline; the bosun will note it in triplicate."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 180
+      }
+    }
+  }
+}

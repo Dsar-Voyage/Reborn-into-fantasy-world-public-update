@@ -1,0 +1,63 @@
+{
+  "attributeNames": [
+    "strength",
+    "agility",
+    "vitality",
+    "intelligence",
+    "willpower",
+    "charisma",
+    "luck"
+  ],
+  "lowAttributeTraits": {},
+  "maxStartingAttribute": 17,
+  "lowAttributeThreshold": 4,
+  "attributeBonusModifier": 2.5,
+  "attributeStatModifiers": {
+    "strength": [
+      {
+        "variable": "health",
+        "amount": 1
+      }
+    ],
+    "vitality": [
+      {
+        "variable": "health",
+        "amount": 1
+      }
+    ],
+    "agility": [
+      {
+        "variable": "stamina",
+        "amount": 1
+      }
+    ],
+    "charisma": [
+      {
+        "variable": "stamina",
+        "amount": 1
+      }
+    ],
+    "intelligence": [
+      {
+        "variable": "mana",
+        "amount": 1
+      }
+    ],
+    "willpower": [
+      {
+        "variable": "mana",
+        "amount": 1
+      }
+    ]
+  },
+  "attributeDamageModifiers": {
+    "strength": 0.5,
+    "agility": 0.5,
+    "intelligence": 0.5
+  },
+  "attributeDamageReductionModifiers": {
+    "vitality": 1
+  },
+  "startingAttributeValue": 9,
+  "startingAttributePoints": 20
+}

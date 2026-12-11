@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Hold the Blue Line Nine Dusks": {
+    "id": "__generated_quest_progress__/Hold the Blue Line Nine Dusks",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Hold the Blue Line Nine Dusks",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The dead red line no longer threatens to take the blue trench and march east, by a held line, a signed treaty or another lasting settlement, and the priest has paid the party. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Hold the Blue Line Nine Dusks"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
+  }
+}

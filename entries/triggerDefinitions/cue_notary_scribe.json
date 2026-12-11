@@ -1,0 +1,30 @@
+{
+  "cue_notary_scribe": {
+    "id": "cue_notary_scribe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cue_notary_scribe",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Notary Scribe"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Cc]ontract|[Ss]ign|[Ss]eal|[Ww]ill\\b|[Aa]greement|[Dd]eed|[Ww]itness|[Dd]ocument|[Ll]etter"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "var _A=[].concat(check({type:'action-text'})||[]).join(' ');if(!/\\b(?:[Cc]ontract|[Ss]ign|[Ss]eal|[Ww]ill\\b|[Aa]greement|[Dd]eed|[Ww]itness|[Dd]ocument|[Ll]etter)/.test(_A)){skip=true;}else{var K='cue_notary_scribe',T='Notary Scribe',n=check({type:'game-tick'}),p=check({type:'player-traits'})||{},s=storage[K]||{},f=false;for(var c in p){var l=p[c]||[];if(l.indexOf(T)<0)continue;var v=s[c];if(typeof v==='number'&&n>=v&&n-v<8)continue;s[c]=n;f=true;}storage[K]=s;skip=!f;if(!skip){effects.push(...[{\"type\": \"story\", \"instruction\": \"TRADE CUE, Notary Scribe: when a contract, deed, letter or agreement is in play, the character reads every line and makes everyone else read it too. Extra result: they find the clause that matters (the penalty, the hidden term, the debt that passes to the heir) and can draft or witness a binding paper that the Guild and the courts will honour. Honest parties are relieved; dishonest ones remember an appointment elsewhere. Splitting parties ask them to settle the loot.\"}]);}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 385
+      }
+    }
+  }
+}

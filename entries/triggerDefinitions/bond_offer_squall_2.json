@@ -1,0 +1,45 @@
+{
+  "bond_offer_squall_2": {
+    "id": "bond_offer_squall_2",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_squall_2",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Squall Highcote",
+            "operator": "greaterThanOrEqual",
+            "value": 45
+          },
+          {
+            "type": "quest-status",
+            "questId": "Squall: Thunder Over Stormcrown",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Squall: Sulking Wyverns, Sorted Mail"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Squall: Thunder Over Stormcrown"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Squall Highcote trusts the party enough to mention, too casually, a letter for Cairnmoot he has never flown. Next time Squall shares a scene with them, Squall raises it in his own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 519
+      }
+    }
+  }
+}

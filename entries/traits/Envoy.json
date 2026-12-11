@@ -1,0 +1,62 @@
+{
+  "Envoy": {
+    "id": "Envoy",
+    "components": {
+      "Trait": {
+        "name": "Envoy",
+        "description": "🕊️ A professional go-between who carries offers, softens refusals and keeps two angry parties at one table until somebody blinks. You gain +10 persuasion, +5 etiquette, +5 history_lore, +2 charisma and +20 stamina, learn Knight's Table Manners and Liar's Twitch Reading, and start with Noble Attire and a Quill and Ledger. Both sides will blame you, and the dinner is never as good as it smells.",
+        "traitNarrativeEffects": "An envoy is welcome in the Noble Quarter, on a clan's war camp and at a dungeon's front gate, because someone has to talk first. The narration should make words the action: a bad offer improved, an insult reframed, a treaty that holds because the envoy found the one thing both sides wanted. They know titles, old grudges and which fork is a weapon. In a fight they have nothing but their voice, so a foe who will not talk is the honest counter, along with a forged letter and a rival envoy. The trait grows from carrying messages to writing the terms. Portrait: neat travelling noble attire in muted colours, a sealed letter case, a ledger under one arm, an open, attentive expression.",
+        "skills": [
+          {
+            "skill": "persuasion",
+            "modifier": 10
+          },
+          {
+            "skill": "etiquette",
+            "modifier": 5
+          },
+          {
+            "skill": "history_lore",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "charisma",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Knight's Table Manners",
+          "Liar's Twitch Reading"
+        ],
+        "startingItems": [
+          {
+            "item": "Noble Attire",
+            "quantity": 1
+          },
+          {
+            "item": "Quill and Ledger",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1416
+      }
+    }
+  }
+}

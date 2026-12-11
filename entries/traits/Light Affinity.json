@@ -1,0 +1,48 @@
+{
+  "Light Affinity": {
+    "id": "Light Affinity",
+    "components": {
+      "Trait": {
+        "name": "Light Affinity",
+        "description": "✨ Radiance answers you: arrows of light, a glow that burns away rot, a brightness the dark cannot stand. You gain +5 healing_magic, +5 light_magic, +10 mana, resistance to holy and the spells Light Arrow and Purifying Glow; you are vulnerable to dark. Light is the Church's element and the Church will want you; shadow magic cuts you deep, and your spells are mild against anything that is not undead, demonic or cursed.",
+        "traitNarrativeEffects": "Light casters shine, sometimes literally, and are read by everyone as the Goddess's own. Undead and demons flinch from them; bandits do not. Their magic cleanses, reveals and burns the dark, and healing comes naturally. Shadow and curse magic find them soft. The Church recruits aggressively and asks few questions, which is how light casters end up in politics. Dark elves and demons in the party find the glow uncomfortable and say so.",
+        "skills": [
+          {
+            "skill": "healing_magic",
+            "modifier": 5
+          },
+          {
+            "skill": "light_magic",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [
+          {
+            "resource": "dj67YMBP",
+            "modifier": 10
+          }
+        ],
+        "abilities": [
+          "Light Arrow",
+          "Purifying Glow"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "dark"
+        ],
+        "resistances": [
+          "holy"
+        ],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
+  }
+}

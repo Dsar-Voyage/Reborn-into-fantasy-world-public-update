@@ -1,0 +1,24 @@
+{
+  "Typhoon Fan Dance": {
+    "id": "Typhoon Fan Dance",
+    "components": {
+      "Ability": {
+        "name": "Typhoon Fan Dance",
+        "description": "Open both fans and begin a slow dance that grows into a storm: a typhoon gathers around you, wind damage to everything in a field around you for several turns, roofs lifting, carts rolling and ships heeling in harbour. Once a day. Port Town Marisol has a bylaw about it now. Costs nearly all your stamina and leaves you unable to stand when it ends. You are calm at the eye and nobody else is, and fliers caught in the outer winds are thrown off course, including friendly ones.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "fan_combat",
+            "amount": 90
+          }
+        ],
+        "bonus": 19,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 354
+      }
+    }
+  }
+}

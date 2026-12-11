@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Refundable on Return": {
+    "id": "__generated_quest_progress__/Refundable on Return",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Refundable on Return",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has recovered its deposits or settled with the guide, had the plots refunded or cancelled, and either left Haze Market by its own means or found honest work there. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Refundable on Return"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 411
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q01_hammerdeep_chair_backs": {
+    "id": "q01_hammerdeep_chair_backs",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_hammerdeep_chair_backs",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hammerdeep Hall"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Moot Hall"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Break the Chair-Back Filibuster",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time in the Moot Hall, watching the session, talking with clan delegates, or asking about the Moot's business or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Break the Chair-Back Filibuster"
+          },
+          {
+            "type": "story",
+            "instruction": "ON THE BENCHES (once): a red-bearded delegate of the younger clans squeezes onto the backless bench beside the party, groaning about her spine. The oldest clan has been talking about chair backs for three weeks to block a vote, she says, and the eight younger clans will pay 300 Gold to anyone who can end it. On the dais, Moot-speaker Orvar Firstforge calls for further discussion of lumbar support. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
+      }
+    }
+  }
+}

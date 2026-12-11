@@ -1,0 +1,33 @@
+{
+  "Guild Exam: D-Rank": {
+    "id": "Guild Exam: D-Rank",
+    "components": {
+      "Quest": {
+        "name": "Guild Exam: D-Rank",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Osgood Chalk, dungeon registrar at the First Dungeon, for the Guild's examinations board",
+        "mainObjective": "Pass the D-rank practical: lead three assigned examinees to the fifth-floor Safe Room and sign every one of them back out",
+        "questLocation": "The First Dungeon",
+        "questStatement": "D-rank exam: the Guild asks every adventurer in the D-rank band to sit a practical before the stamp. Osgood Chalk hands each candidate three strangers from the morning's list, sends them after a sealed chalk token waiting in the fifth-floor Safe Room, and writes one rule on his slate: everyone who signs in signs out.",
+        "questDesignBrief": "A dungeon test that marks the candidate on the people, not the token. The three examinees are a loud E-rank who wants to lead, a mage who freezes at the first goblin, and a catkin scout who will not say a word. Fighting through the corridors, reading which of the wall's chalk arrows still tell the truth, steadying the frightened one, letting the loud one lead somewhere safe, or turning back to pull a rival examination group out of a pit trap all count. Osgood has passed candidates who came up empty-handed with everyone, and failed one who came up with the token alone.\nComplication: one of the three is a Guild examiner playing hopeless and marking everything, and the fifth-floor guardian has re-formed early, so its iron doors are rattling while the group rests next door.\nPays: promotion to D rank stamped at the registry desk, the 20 Gold examination fee waived, and a 30 Gold purse that Osgood counts out in coppers.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The character has come back up from the First Dungeon with every examinee who went down, Osgood Chalk has marked a pass on his slate, and the character's Guild Card is stamped D rank. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "roster",
+        "status": "hidden",
+        "objectives": {
+          "roster": true,
+          "signout": true,
+          "0G7owLsU": true,
+          "alSuZ3qn": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
+      }
+    }
+  }
+}

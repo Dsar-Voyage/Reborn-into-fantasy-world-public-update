@@ -1,0 +1,33 @@
+{
+  "Eels Bought by Night on Smokehouse Row": {
+    "id": "Eels Bought by Night on Smokehouse Row",
+    "components": {
+      "Quest": {
+        "name": "Eels Bought by Night on Smokehouse Row",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild factor at the Floating Market's brass scale",
+        "mainObjective": "Find why Reedwater's eel run is half what it should be and who is selling eels to Smokehouse Row by night",
+        "questLocation": "Reedwater",
+        "questStatement": "E-rank job from the Merchant's Guild factor: the eel run is half what it should be, Smokehouse Row has been buying eels by night from Lantern Cape boats that never stop at the Ferry Steps, and the Guild's tally of smoked eel no longer matches its tally of caught eel. The factor wants to know where the eels come from before the midsummer Eel Festival.",
+        "questDesignBrief": "An investigation on the water at night. The party can watch the eastern pilings after dark, follow a punt without lamps, question lizardfolk divers whose willow traps come up empty at dawn, or hire on with a smoker as night labour. The trail leads to fine-mesh nets strung across the side channels south of town, where the run is caught before it reaches the traps and sold back to Smokehouse Row through Lantern Cape boats at twice the price. Cutting the nets is easy; catching the netters means a fight on punts in the dark against smugglers who know the channels better. A smoker caught buying loses a smokehouse his family has held for generations.\nComplication: the smokers bought because the run was short and they had orders to fill, and one of them is everybody's friend.\nPays: the factor pays 45 Gold for the nets found and the boats named, and Smokehouse Row pays a string of smoked eel a day for a month.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The night nets have been found and removed, the Lantern Cape boats no longer sell eels to Smokehouse Row, the eel run reaches Reedwater's traps again, and the factor has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "DzpPl-I3",
+        "status": "hidden",
+        "objectives": {
+          "boats": true,
+          "nets": true,
+          "end": true,
+          "DzpPl-I3": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 242
+      }
+    }
+  }
+}

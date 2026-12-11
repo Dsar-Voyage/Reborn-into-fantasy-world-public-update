@@ -1,0 +1,56 @@
+{
+  "Wobbleworth Slime Ranch": {
+    "id": "Wobbleworth Slime Ranch",
+    "components": {
+      "Location": {
+        "name": "Wobbleworth Slime Ranch",
+        "basicInfo": "Wobbleworth Slime Ranch is a family farm on the open downs south-east of Hajimari Village, a day's walk down a flint lane from the village, where slimes are raised like cattle. The First Dungeon's chalk hills lie under two days' walk to the south-west, Chalk Giant Hill half a day south-west, and the white Harpy Cliffs two and a half days east-south-east on the coast. The ranch is forty acres of rolling grass inside low fences, a whitewashed farmhouse, a cool stone dairy and a long barn, with around three hundred slimes, green, blue and pink, bouncing in the paddocks with painted tags on cords. Three generations of the same family have run it. The present rancher, a broad, sunburnt woman with a crook and a bell, knows every slime by name, colour, temper and favourite snack, and talks to them all day.\n\nThe ranch sells slime jelly skimmed, strained and potted at 1 Gold a jar, twice the Guild's price for raw jelly and worth it: soap-makers, glue-makers and alchemists across the downs buy it for potion bases. Small cores that the slimes shed when they split each spring sell at 2 Gold to the Alchemists' Circle, and breeding stock goes to the Beast Tamer's Lodge, which certifies the ranch and sends its trainees here for a season to learn handling at 5 Gold a week, board included. Visitors come to look at the slimes and go quiet, because a field of them on a summer evening is exactly what they imagined. Pens, buckets and a slime-handler's apron can be hired for an afternoon at 1 Gold.\n\nThe ranch is famous for the county show. Every summer at the Downs Show in Starterbrook, the prize slime, a large, glossy, rose-pink beauty, has won Best in Show four years running by eating the judges' hats, which the show's rules, drafted by a cautious committee, do not forbid. Judges now arrive in their oldest hats and some bring a spare. People met here are the rancher, her grown son and his husband who run the dairy, a grandmother who sorts tags and remembers every slime since her childhood, Beast Tamer's Lodge trainees covered in jelly, jelly buyers from Starterbrook and Hajimari, and wild slimes from the woods who come to the fence to look. Monsters are F rank: wild slimes and horned rabbits on the downs, wolves at night after the pups, which the slimes deal with by sitting on them. The running gag is escapes. Every slime on the ranch has escaped at least once, and every one has come back on its own, usually with a sock. Play here is herding, jelly runs, the show, recovering stray slimes from the downs, and the ranch's present problem, which is a question of wages.",
+        "hiddenInfo": "Happening now: last week a pale blue slime tagged forty-seven rolled up to the farmhouse door, formed a small round face, said 'Good morning' in a careful wobbling voice, and asked, very politely, to be paid. She has worked the jelly paddock six years, she says, and would like a fair wage, Fifthdays off and a name that is not a number. The rancher, who loves every slime on the ranch, has not slept since: if one is a person, any might be. A Beast Tamer's Lodge inspector is due at the end of the month to renew the ranch's certificate, and the Lodge treats awakened monsters as members, not livestock.\n\nStructurally, forty-seven is a Visitor: a woman from Earth who died of overwork at a desk and was reborn in the wrong body by a clerical error the Goddess has not noticed, and who is, to her surprise, happy as a slime and simply wants never again to work unpaid overtime. She has asked the Tuskhand Union for a membership form. And the ranch is not an ordinary pasture: its spring and lower paddock sit on the ley line that links the waking core under Hajimari's south field to the First Dungeon, which is why Wobbleworth slimes are the healthiest in the Kingdom, why the prize slime keeps growing, and why forty-seven will not be the last to wake.\n\nIn play: negotiate forty-seven's wages and her name between a slime and a rancher who both mean well; carry her case to the Visitors' Lodge desk for misplaced souls; keep the prize slime away from the Beast Tamer's Lodge inspector's very good hat.",
+        "x": 16,
+        "y": 26,
+        "radius": 2,
+        "region": "Hajimari Downs",
+        "complexityType": "simple",
+        "detailType": "detailed",
+        "factions": [
+          "Beast Tamer's Lodge"
+        ],
+        "npcLevelRange": {
+          "min": 1,
+          "max": 10
+        },
+        "visualTags": [
+          "paddocks of bouncing coloured slimes",
+          "whitewashed farmhouse with show ribbons",
+          "patchwork escape fence",
+          "rancher with a crook and bell"
+        ],
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a3911b9-39f7-4574-bd0b-35be86364414.png"
+          }
+        },
+        "visited": false,
+        "lastVisitedTick": -1,
+        "visitedAreas": [],
+        "initialKnown": true,
+        "areas": {
+          "Jelly Paddocks": true,
+          "Slime Dairy": true,
+          "Ranch House": true,
+          "Escape Fence": true
+        }
+      },
+      "Order": {
+        "order": 97
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "q02_survey_ship": {
+    "id": "q02_survey_ship",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_survey_ship",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hooks from the Sardine King's Crown"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Survey Ship in the Deep Channel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Buoy Line"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Survey Ship in the Deep Channel"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP OFFER: within a day of the hooks going home, the two quiet men in fishermen's smocks each find the party alone, each sure the other is a fisherman. Each wants the eagle-stamped hook and the gig's name board from the Pearl Cache, which together can find the survey ship sunk in the Buoy Line's deep channel, and each offers 120 Gold for what it carried. Keep it to a few lines; the party may refuse both."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 84
+      }
+    }
+  }
+}

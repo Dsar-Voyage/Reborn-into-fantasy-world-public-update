@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Audience with the Crown": {
+    "id": "__generated_quest_progress__/Audience with the Crown",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Audience with the Crown",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The audience has ended with the Hero's terms of service accepted, renegotiated or refused in front of the court. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Audience with the Crown"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
+      }
+    }
+  }
+}

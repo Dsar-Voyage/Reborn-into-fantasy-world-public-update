@@ -1,0 +1,33 @@
+{
+  "Escort the Wagon to Marisol": {
+    "id": "Escort the Wagon to Marisol",
+    "components": {
+      "Quest": {
+        "name": "Escort the Wagon to Marisol",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant's Guild, posted through the Adventurer's Guild",
+        "mainObjective": "Escort the merchant's wagon safely to Port Town Marisol",
+        "questLocation": "Port Town Marisol",
+        "questStatement": "E-rank request: a merchant's wagon must reach Port Town Marisol with its cargo before the eastern ship sails, and the forest road has had wolves and worse this month. The ship leaves on the tenth day whether the cargo is aboard or not.",
+        "questDesignBrief": "A road job with a client in the cart. The merchant is generated in play and has opinions, a secret about the cargo, or both. Wolves, a broken axle, a toll-taker with no right to the toll and bad weather are fair obstacles, and the merchant feeds the escort on the road. A damaged cargo cuts the fee; an impressed merchant becomes a contact in Marisol.\nComplication: the cargo is not quite what the manifest says, and someone waiting on the road knows it; whether the party asks, looks or simply delivers is the player's choice.\nPays: the merchant pays 35 Gold on delivery at Marisol through the Guild, plus meals on the road.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wagon and its cargo have arrived in Port Town Marisol and the merchant has paid the escort fee. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "Qb6sw9qc",
+        "status": "hidden",
+        "objectives": {
+          "road": true,
+          "trouble": true,
+          "arrive": true,
+          "Qb6sw9qc": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

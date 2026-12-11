@@ -1,0 +1,43 @@
+{
+  "Trap Inspector": {
+    "id": "Trap Inspector",
+    "components": {
+      "Trait": {
+        "name": "Trap Inspector",
+        "description": "🪤 You check dungeon floors for traps before parties go in, licensed by the Guild and paid by the floor. You gain +10 dungeoneering and +5 engineering, learn Pressure Plate Pattern, and start with a Trap Inspector's Pole. Pressure plates, tripwires and suspicious chests are your trade. You still have every finger you started with, a credential in your line, and the first expert trap you miss will cost you one.",
+        "traitNarrativeEffects": "A trap inspector walks ahead tapping tiles, sliding the pole's mirror under doors and poking chests from three paces away. The Adventurer's Guild licenses them and publishes their floor reports, which make a dungeon's reputation. Give traps shape and logic: a tile pattern that repeats, a draught where a pit should be, a chest whose hinges are too new. Expert floors are a duel with the trap maker, and a Dungeon Master who learns an inspector's habits designs a trap just for them. The engineering lets the inspector disarm, jam or deliberately set off a trap on enemies. In a fight they stand on the safe tile. Limits: magical traps that ignore poles, illusions over the floor and the day the inspector gets confident. It grows toward the dungeons whose names make adventurers go quiet. Portrait: a three-section jointed pole with a mirror and a hook, padded gloves with all ten fingers, knee pads over sturdy trousers, a cautious, crouched stance.",
+        "skills": [
+          {
+            "skill": "dungeoneering",
+            "modifier": 10
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Pressure Plate Pattern"
+        ],
+        "startingItems": [
+          {
+            "item": "Trap Inspector's Pole",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 472
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "q02_fourth_page": {
+    "id": "q02_fourth_page",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_fourth_page",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Tollbridge Fourteen"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Tariff Booth"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Void Fourth Page",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party at the Tariff Booth of Tollbridge Fourteen, paying, arguing about the toll, reading the tariff or asking the bridge-dwarf what is wrong, rather than just paying and crossing?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Void Fourth Page"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the bridge-dwarf charges the party for asking, issues the receipt, and then, unusually, slides a second receipt through the low window marked 'request for help, no charge'. He cannot stop charging the fourth page because the tariff is law, he did not print it, and he hates it. He offers 25 Gold of his own wages and his tea to anyone who proves it void before Tenthday. He charges himself two coppers for complaining. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
+  }
+}

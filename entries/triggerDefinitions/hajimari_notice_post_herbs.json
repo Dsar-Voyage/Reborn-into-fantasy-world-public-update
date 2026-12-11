@@ -1,0 +1,40 @@
+{
+  "hajimari_notice_post_herbs": {
+    "id": "hajimari_notice_post_herbs",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hajimari_notice_post_herbs",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Square"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Healing Herb Delivery",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Healing Herb Delivery"
+          },
+          {
+            "type": "story",
+            "instruction": "VILLAGE NOTICE POST (once): the Village Square's notice post carries a small request, mentioned in passing: the apothecary asking for Healing Herbs from the forest. Name the pay (a few Gold and a potion). A sentence or two in the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 679
+      }
+    }
+  }
+}

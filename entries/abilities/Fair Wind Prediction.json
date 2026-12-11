@@ -1,0 +1,24 @@
+{
+  "Fair Wind Prediction": {
+    "id": "Fair Wind Prediction",
+    "components": {
+      "Ability": {
+        "name": "Fair Wind Prediction",
+        "description": "Read the clouds, the swell, the colour of sunset and the gulls' behaviour, and say tomorrow's wind and weather at sea: fair, squally, or stay in port. Grants the bonus to planning a voyage and to avoiding weather. Costs a quiet hour on deck at dusk. Rarely wrong, and a merchant captain at Port Town Marisol pays five Gold for the forecast. Weather magic and sea monsters do not follow the sky's rules, and captains who ignore you will blame you anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "sailing",
+            "amount": 20
+          }
+        ],
+        "bonus": 7,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1103
+      }
+    }
+  }
+}

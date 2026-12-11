@@ -1,0 +1,33 @@
+{
+  "Found Before Dusk Roll-Call": {
+    "id": "Found Before Dusk Roll-Call",
+    "components": {
+      "Quest": {
+        "name": "Found Before Dusk Roll-Call",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Commandant of the Imperial Collegium of War, in her Clock Office",
+        "mainObjective": "Find the missing Verdanian exchange student before dusk roll-call",
+        "questLocation": "Imperial Collegium of War",
+        "questStatement": "C-rank commission: a Verdanian exchange student missed dawn roll-call and has not been seen since. If she is not at dusk roll-call the Commandant must notify the Verdanian envoy, and Valcastra will close the exchange, which three factions inside the Collegium would like. The Commandant wants outsiders, because she cannot trust her own staff to want her found.",
+        "questDesignBrief": "A search against a clock in a building where everyone is listening. The student found a brass listening tube behind her room's panelling in the Exchange Wing, followed it, and is under the Siege Sandpit in the old countermine tunnels, mapping a network of tubes from every Verdanian room to a single office. The Exchange Wing shows the pulled panel; the guards, the gate clerk's ledger and cadet gossip narrow the search; a half-buried hatch in the sandpit leads down. The office the tubes lead to is the Commandant's. Bringing the girl back with her map is the job; who sees the map is the choice.\nComplication: the Commandant is a Visitor whose Unique Skill shows where every person under her command is at every minute, except underground, which is why this is the first cadet she has lost and why she is frightened; she has never used the tubes.\nPays: the Commandant pays 300 Gold of her own for the student back by dusk roll-call, and the student offers her map, which is worth more.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The missing Verdanian exchange student has been found and brought back to the Collegium in time for dusk roll-call, and the party has decided what happens to her map of the listening tubes. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "room",
+        "status": "hidden",
+        "objectives": {
+          "room": true,
+          "jfnwMwqy": true,
+          "94C9_3ER": true,
+          "KXw9aWhZ": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/The Seventy-Fourth Castaway's Vote": {
+    "id": "__generated_quest_progress__/The Seventy-Fourth Castaway's Vote",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Seventy-Fourth Castaway's Vote",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Castaway Parliament's division has been held with the seventy-fourth castaway voting freely, and the Guild cutter has sailed or stayed by its captain's own choice. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Seventy-Fourth Castaway's Vote"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
+      }
+    }
+  }
+}

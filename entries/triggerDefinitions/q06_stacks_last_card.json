@@ -1,0 +1,49 @@
+{
+  "q06_stacks_last_card": {
+    "id": "q06_stacks_last_card",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_stacks_last_card",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Endless Stacks"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Study Carrel"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Card for the Catalogue Itself",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party resting in the Study Carrel, reading what is in its drawer or talking over what lies deeper in the Stacks?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Card for the Catalogue Itself"
+          },
+          {
+            "type": "story",
+            "instruction": "DISCOVERY (once): in the Study Carrel's drawer, under the note reading 'Rest, then return your books', the party finds a Guild notice that someone filed by writing it at this desk: 2,500 Gold for the Head Librarian's fall, A-rank. Clipped to it is a blank index card with one word on it in elegant handwriting: 'Please'. Show both in a sentence or two; the party may leave them in the drawer."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 241
+      }
+    }
+  }
+}

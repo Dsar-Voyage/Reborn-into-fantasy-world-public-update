@@ -1,0 +1,49 @@
+{
+  "q07_turtle_rest_hatching": {
+    "id": "q07_turtle_rest_hatching",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q07_turtle_rest_hatching",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Turtle Rest Islet"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Shaved Ice Hut"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Hatching Night on Turtle Rest",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party buying shaved ice at the hut, resting on Turtle Rest Islet, or listening to the old man's stories?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hatching Night on Turtle Rest"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): the old man with the plaited grey beard pours the party a cup of the Captain's syrup on the house and, between a story about three navies and a serpent, asks if they will stand watch tomorrow night. It is hatching night; crabs dig, gulls dive, and he glances at the black schooner off the reef and does not explain it. The Tide Council pays 30 Gold for an honest count. Two or three sentences; the player may say no."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 295
+      }
+    }
+  }
+}

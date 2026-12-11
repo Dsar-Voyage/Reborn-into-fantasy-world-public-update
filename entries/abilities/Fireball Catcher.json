@@ -1,0 +1,24 @@
+{
+  "Fireball Catcher": {
+    "id": "Fireball Catcher",
+    "components": {
+      "Ability": {
+        "name": "Fireball Catcher",
+        "description": "Angle the shield so a spell splits around it rather than into it: fire, ice or lightning damage is cut sharply for you and for anyone standing right behind you. The paint never recovers, and the Royal Academy's dueling instructors find it offensive. Costs stamina and a turn of facing the caster. It works on spell bolts and breath, not on curses, mind effects or a spell that bursts behind you, and a wooden shield may catch fire anyway.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "shield_defense",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 254
+      }
+    }
+  }
+}

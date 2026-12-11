@@ -1,0 +1,45 @@
+{
+  "q03_menmura_mill_wall": {
+    "id": "q03_menmura_mill_wall",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q03_menmura_mill_wall",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Last Barrel of Soy Sauce"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Menmura"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Open the Noodle Mill Wall",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Open the Noodle Mill Wall"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP (once): the trail of the soy sauce points further back. Let the party notice, or be told by the Lodge clerk, that the brewer learned from the founder, and that the founder's grandchildren at the Noodle Mill keep meaning to scrub a damp patch behind the oldest millstone that smells of bread and salt. The grandchildren offer 20 Gold and a year of flour for whatever is in their wall, if the wall survives; the council will add 30 if it is shared. The player may leave the wall alone."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 109
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "A Wedding Through Both Chapel Doors": {
+    "id": "A Wedding Through Both Chapel Doors",
+    "components": {
+      "Quest": {
+        "name": "A Wedding Through Both Chapel Doors",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the priest of the Border Chapel in Marchford",
+        "mainObjective": "See a cross-bank wedding through at the Border Chapel with both families still at the feast",
+        "questLocation": "Marchford",
+        "questStatement": "E-rank request, posted on the Border Chapel's ford door between the banns: a goatherd from the Verdanian bank and a charcoal burner from the Confederate bank marry in four days, and their families cannot agree on which door, which menu, which flag or which bank's cheese. The priest wants the wedding to happen and both families to stay for the cake.",
+        "questDesignBrief": "Slow-life diplomacy between two grown families. The couple, both adults, want only each other and the cake; their parents want a hundred small victories. The party can negotiate the feast at the Two-Menu Tavern at one agreed price, rent matching flags from the Flag Shop, stage the vows on the flat rock in the ford so that nobody crosses, let the billy goat judge, or simply find what each parent actually fears. Nobody needs to be fought; a brawl at a wedding is remembered for fifty years.\nComplication: a patrol is due down the road on the wedding morning, the whole town will change flags in the middle of the vows, and the groom's family is hiding one of the six deserters in the wedding party.\nPays: the two families pay 25 Gold between them, in both mints, and a wheel of each bank's cheese.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wedding at Marchford's Border Chapel has taken place with both families present and reconciled enough to share the feast, and the party has been paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "families",
+        "status": "hidden",
+        "objectives": {
+          "families": true,
+          "feast": true,
+          "rjseDX2H": true,
+          "oRxpNCAo": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 104
+      }
+    }
+  }
+}

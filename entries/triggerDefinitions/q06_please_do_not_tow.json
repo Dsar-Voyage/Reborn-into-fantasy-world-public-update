@@ -1,0 +1,44 @@
+{
+  "q06_please_do_not_tow": {
+    "id": "q06_please_do_not_tow",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q06_please_do_not_tow",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Please Do Not"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Tow the Supply Boat Out Politely",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party lingering at The Please Do Not, talking with a Guild crew, reading the buoy's logbook or asking what is wrong on this water, rather than sailing straight through?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Tow the Supply Boat Out Politely"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER (once): a Guild survey cutter is tied up at the Polite Buoy, and its captain, whispering as the regulations require, asks whether the party are the sort who tow. The supply boat for Lit Buoy Nineteen has been going round in the Slow Whirl for days and its crew will not row, because something came up under them. B-rank, 450 Gold from the Guild when the boat reaches the buoy. She raises her hat to the buoy before naming the price. The party may refuse; she will log it politely."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 233
+      }
+    }
+  }
+}

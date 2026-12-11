@@ -1,0 +1,30 @@
+{
+  "craft_brew_recipe": {
+    "id": "craft_brew_recipe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "craft_brew_recipe",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Bb]rew|[Cc]ook|[Bb]ak[ei]|istil|erment|immer|[Gg]rill|[Rr]oast|[Ff]r[yi]|[Mm]ak|[Pp]repar"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "A Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const H='alchemy:Alchemist,Cultivator,Slime Herder;cooking:Chef,Street Food Vendor,Caravan Cook,Monster Butcher,Household Servant;brewing:Hedge Witch,Herbal Tea Seller,Village Brewer;medicine:Pharmacist,Healer'.split(';').map(g=>g.split(':')),V=/\\b(brew|cook|bak(e|es|ed|ing)\\b|distil|ferment|simmer|grill|roast|fry|fried)/i,O=/\\b(potion|elixir|salve|pill|stew|soup|curry|meal|dish|dinner|bread|cake|pie|skewer|feast|tea|ale|tonic|remedy|antidote)/i,hit=t=>H.findIndex(g=>g[1].split(',').indexOf(t)>=0),W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>hit(t)>=0)),c=W[0],i=c?hit(TR[c].find(t=>hit(t)>=0)):-1,L=i>=0?H[i][0]:'',ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)/i.test(A)&&(V.test(A)||(/\\b(mak|made|prepar|craft|buil|fix|repair|mend)/i.test(A)&&O.test(A)))&&S.line!==T;const MT='herbs=herb|leaf|flower|moss|root=Healing Herb, Moon Moss or Mandrake Root#jelly and honey=jelly|slime|honey=Slime Jelly, Queen\\'s Jelly or Royal Honey#venom=venom|sting|poison=Giant Bee Stinger, Serpent Venom or Wyvern Venom Sac#monster blood=blood=Troll Blood or Basilisk Blood#fire and spice=fire|salt|chill?i|pepper|spice=Fire Salt, Chimera Fire Gland or Nine-Tear Chilli Paste#monster meat=meat|steak|tail|boar|rabbit|wyvern=monster meat from the butcher (story-only food) or Dried Meat'.split('#').map(x=>x.split('=')),DM=[0,5,0,0];if(!ok){skip=true}else{const R=S.rec=S.rec||{},D=S.rcd=S.rcd||{},hv=(R[c]||'').split(','),m=MT.find(x=>new RegExp(x[1],'i').test(A))||MT[DM[i]];if(hv.indexOf(m[0])>=0||T<(D[c]==null?-99:D[c])+12){skip=true}else{D[c]=T;S.line=T;R[c]=hv.concat([m[0]]).filter(Boolean).join(',');effects.push({type:'story',instruction:'RECIPE DISCOVERED ('+L+', '+m[0]+'): working with '+m[2]+', '+c+' spots what no teacher mentioned: a new recipe for that material family, with a short Title Case name in a workbook or on the status screen. Knowledge, not an item: add nothing for it. '+c+' can repeat it with the same materials, tools and time.'+' Only if those materials are really in the work. It never costs them their own tools.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 622
+      }
+    }
+  }
+}

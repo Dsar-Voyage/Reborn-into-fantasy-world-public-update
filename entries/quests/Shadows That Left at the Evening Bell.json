@@ -1,0 +1,33 @@
+{
+  "Shadows That Left at the Evening Bell": {
+    "id": "Shadows That Left at the Evening Bell",
+    "components": {
+      "Quest": {
+        "name": "Shadows That Left at the Evening Bell",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "a captain of Duskhollow's silent watch, in writing, since the watch does not speak",
+        "mainObjective": "Return Duskhollow's lost shadows or end the thing they have become",
+        "questLocation": "Duskhollow",
+        "questStatement": "A-rank request: in Duskhollow, shadows have begun to leave their owners at the evening bell. Forty dark elves now cast none, and the loose shadows have gathered in the Rootstair into something with a shape, an appetite and very good manners. The house elders want it destroyed before the city's sunset greetings become a scandal.",
+        "questDesignBrief": "A ghost story with a ledger. The gathered shadow is A rank in the dark and politely lethal; it bows before it strikes. Every one of the forty broke an oath sworn at the Oathstone Court, and their shadows walked out on them. Destroy the beast and the forty never cast a shadow again, and the record of what they broke is wiped. Each shadow comes home if its owner keeps the oath or confesses it, which means asking proud people to admit things in a city that treats lateness as an insult. Fighting in the Rootstair, tracking shadows by lantern, bargaining with the beast, or quietly persuading the forty one by one all work.\nComplication: the elder who posted the request is one of the forty, and the shadow knows it, and is very courteous about it.\nPays: the house council pays 3,000 Gold, and the watch adds an archer's escort anywhere in the Night Forests for a season.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The gathered shadow no longer haunts Duskhollow's Rootstair, its shadows have gone home or the beast has been ended, and the house council has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "walks",
+        "status": "hidden",
+        "objectives": {
+          "walks": true,
+          "rootstair": true,
+          "oaths": true,
+          "17_orAuA": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 495
+      }
+    }
+  }
+}

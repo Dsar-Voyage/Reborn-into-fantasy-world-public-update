@@ -1,0 +1,24 @@
+{
+  "Midnight Contract": {
+    "id": "Midnight Contract",
+    "components": {
+      "Ability": {
+        "name": "Midnight Contract",
+        "description": "At sunset, bargain with the dark for one night: until dawn your dark spells are twice as strong and the shadows lean toward you. Once a week. The price comes due at sunrise: the sun stings your skin, holy damage you take is heightened for the whole of the next day, and every dog in the street barks at you. Signing it in a church, on holy ground or under a full moon fails outright, and the dark always remembers the deal.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "dark_arts",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 747
+      }
+    }
+  }
+}

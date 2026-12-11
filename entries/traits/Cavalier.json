@@ -1,0 +1,62 @@
+{
+  "Cavalier": {
+    "id": "Cavalier",
+    "components": {
+      "Trait": {
+        "name": "Cavalier",
+        "description": "🐴 A lance-and-saddle fighter trained to charge in formation, who very probably does not own a horse. You gain +10 mounted_combat, +5 riding, +5 spear_fighting, +2 vitality and +20 health, learn Saddle Swing and Trample Order, and start with an Iron Spear and Chainmail. A horse costs 400 Gold and the Crown issues one only after the riding exam, so most new cavaliers fight on foot while describing what they would do on horseback.",
+        "traitNarrativeEffects": "Mounted, a cavalier hits like a cart: a charge breaks a bandit line and a warhorse tramples what falls. Dismounted, they are a decent spearman in heavy rings with feelings about it. Track the horse as a real, expensive partner: feed, stable and rest, a fear of dragons and fire, and grief plus a budget crisis if it dies. Until they own one they rent nags, borrow the miller's pony and lecture the party on cavalry doctrine. The Knight Order of Verdania sees almost-knights, the Crown a riding exam waiting to happen. Formidable in the open, much less in dungeons, forests and streets; braced pikes are the honest counter, and the chainmail is slow on foot and loud on stairs. The trait grows from horseless trainee to a rider and mount who trust each other completely. Portrait: a long iron spear held upright, knee-length chainmail over a padded gambeson, riding boots with spurs, a crest or ribbon on the shoulder for a unit that may not exist yet.",
+        "skills": [
+          {
+            "skill": "mounted_combat",
+            "modifier": 10
+          },
+          {
+            "skill": "riding",
+            "modifier": 5
+          },
+          {
+            "skill": "spear_fighting",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "vitality",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Saddle Swing",
+          "Trample Order"
+        ],
+        "startingItems": [
+          {
+            "item": "Iron Spear",
+            "quantity": 1
+          },
+          {
+            "item": "Chainmail",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 439
+      }
+    }
+  }
+}

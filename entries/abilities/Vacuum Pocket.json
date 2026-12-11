@@ -1,0 +1,24 @@
+{
+  "Vacuum Pocket": {
+    "id": "Vacuum Pocket",
+    "components": {
+      "Ability": {
+        "name": "Vacuum Pocket",
+        "description": "Close your fist and pull the air from around a foe's head: their breath goes, they take wind damage, and for a turn they cannot speak, shout or chant a spell. Rival mages call it the rudest spell in the Royal Academy. Costs heavy mana and a clear line of sight. Fails entirely on things that do not breathe, undead, golems, slimes and living armour, and a foe who was already holding their breath loses nothing until the next turn.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "wind_magic",
+            "amount": 50
+          }
+        ],
+        "bonus": 12,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 519
+      }
+    }
+  }
+}

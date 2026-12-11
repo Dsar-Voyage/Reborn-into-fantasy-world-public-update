@@ -1,0 +1,45 @@
+{
+  "q02_wax_copy": {
+    "id": "q02_wax_copy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_wax_copy",
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Matriarch's Seal Ring"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Wax Copy of the League Seal",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Portamarra"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Wax Copy of the League Seal"
+          },
+          {
+            "type": "story",
+            "instruction": "FOLLOW-UP OFFER: in Portamarra, a League clerk of seals in a green sleeve-guard intercepts the party with a sealed note: thanks for the ring, and an embarrassment. Someone took a wax copy before the harpy flew, and forged League permits have already moved two hundred sacks of pepper during the hoard. The counting house will pay 100 Gold for the copy and 2 Gold a forged permit, before the eleven houses vote again. A sentence or two; the party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
+  }
+}

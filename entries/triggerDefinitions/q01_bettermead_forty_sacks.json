@@ -1,0 +1,49 @@
+{
+  "q01_bettermead_forty_sacks": {
+    "id": "q01_bettermead_forty_sacks",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q01_bettermead_forty_sacks",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Colony Fourteen"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Fortified Granary"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Forty Sacks Short in Bettermead",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party spending time at the colony's granary or among the colonists, reading the chalked counts, helping with the harvest, or asking about the missing grain or work?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Forty Sacks Short in Bettermead"
+          },
+          {
+            "type": "story",
+            "instruction": "THE COUNT (once): the grey-cropped prefect is chalking this year's difference on the granary door, forty sacks, when he sees the party watching. He tells them stiffly that an auditor arrives in six days, the door was barred from inside last week, and he will pay 30 Gold to whoever finds the thief. Behind him, two farmers with knotted cord exchange a look. The party may decline."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
+  }
+}

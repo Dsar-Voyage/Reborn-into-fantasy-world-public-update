@@ -1,0 +1,24 @@
+{
+  "Living Rock Listening": {
+    "id": "Living Rock Listening",
+    "components": {
+      "Ability": {
+        "name": "Living Rock Listening",
+        "description": "Kneel, lay a palm on bare stone and sit in silence for an hour while the mountain talks: you hear the empty tunnels, the slow seams of ore, the water tables, and the heavy shapes of buried monsters within a kilometre. Grants the bonus to any mining, tracking or dungeon check below ground afterwards. Costs an hour of total stillness and a stiff back. The mountain is a slow talker and has no opinion about anything above ground or made of magic.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "mining",
+            "amount": 60
+          }
+        ],
+        "bonus": 14,
+        "cooldown": 6
+      },
+      "Template": {},
+      "Order": {
+        "order": 1060
+      }
+    }
+  }
+}

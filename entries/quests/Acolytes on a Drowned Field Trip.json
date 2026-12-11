@@ -1,0 +1,33 @@
+{
+  "Acolytes on a Drowned Field Trip": {
+    "id": "Acolytes on a Drowned Field Trip",
+    "components": {
+      "Quest": {
+        "name": "Acolytes on a Drowned Field Trip",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Guild tide board at the Tide Gate, posted on the Church's behalf",
+        "mainObjective": "Escort four Church acolytes into the Flooded Nave to sing the noon service at the drowned altar, and bring them out again",
+        "questLocation": "Drowned Shrine",
+        "questStatement": "E-rank escort posted for the Church: because the Drowned Shrine was never deconsecrated, the Church still holds services there, and four acolytes from Aurelis must sing one at its drowned altar before they can be ordained. They need escorts through the Flooded Nave at low water and back. They have been warned about the frog-men and not about the fine print.",
+        "questDesignBrief": "An escort comedy with real stakes. The acolytes are earnest, adult and armed with healing magic, and every monster in the shrine is technically blessed, so their holy spells heal the frog-men and eels they strike. The party must time the dive by the tide board, keep four people in robes out of the Eel Cloister's shock-eel corners and water that rises over the head at high tide, and get them singing at the altar while frog-men croak the same hymns. They can fight sparingly with steel, persuade the acolytes to sing instead of cast, or join the frog-men's own service hour. Every frog-man killed upsets something in the Croaking Gallery that is listening.\nComplication: one acolyte has orders to report any sign of an awakened monster to the Grand Cathedral, not to the Guild.\nPays: the Church pays 50 Gold on all four acolytes' safe return, and the senior acolyte blesses the party's gear.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The four acolytes have sung the service at the Drowned Shrine's altar and all four are back at the Tide Gate alive, and the Church has paid. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "d_LDpUe1",
+        "status": "hidden",
+        "objectives": {
+          "nave": true,
+          "service": true,
+          "d_LDpUe1": true,
+          "PByJZMhB": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 219
+      }
+    }
+  }
+}

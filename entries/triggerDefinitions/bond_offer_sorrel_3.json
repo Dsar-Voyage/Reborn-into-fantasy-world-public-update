@@ -1,0 +1,45 @@
+{
+  "bond_offer_sorrel_3": {
+    "id": "bond_offer_sorrel_3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "bond_offer_sorrel_3",
+        "conditions": [
+          {
+            "type": "npc-relationship",
+            "npc": "Sorrel Moonhearth",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "quest-status",
+            "questId": "Sorrel: The Second Tail",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Sorrel: The Man Who Was Given a Purse"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sorrel: The Second Tail"
+          },
+          {
+            "type": "story",
+            "instruction": "BOND REQUEST: Sorrel Moonhearth trusts the party enough to ask them, for the third time and meaning it, to a lantern night. Next time Sorrel shares a scene with them, Sorrel raises it in their own voice; never summoned for it, never mid-fight, and yes, later or no are all fine."
+          }
+        ],
+        "recurring": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 511
+      }
+    }
+  }
+}

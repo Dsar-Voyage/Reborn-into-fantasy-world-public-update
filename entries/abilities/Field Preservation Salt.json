@@ -1,0 +1,24 @@
+{
+  "Field Preservation Salt": {
+    "id": "Field Preservation Salt",
+    "components": {
+      "Ability": {
+        "name": "Field Preservation Salt",
+        "description": "Rub harvested parts with coarse salt, ash and dried herbs and pack them in oilcloth so hides, horns and meat keep a full week on the road instead of a day. Grants the bonus to keeping a haul sellable. Costs an hour and about five Gold of salt per cart. Saves a fortune on long hunts far from a town. It does nothing for cores or blood, which need cold or magic, and a warm, wet journey halves the week.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "monster_harvesting",
+            "amount": 40
+          }
+        ],
+        "bonus": 11,
+        "cooldown": 5
+      },
+      "Template": {},
+      "Order": {
+        "order": 1070
+      }
+    }
+  }
+}

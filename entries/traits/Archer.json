@@ -1,0 +1,66 @@
+{
+  "Archer": {
+    "id": "Archer",
+    "components": {
+      "Trait": {
+        "name": "Archer",
+        "description": "🏹 A bow, a quiver and the patience to let someone else be hit first. Archers end fights before they start and are useless once a goblin stands on their boots. You gain +10 archery, +5 perception, +5 tracking, +2 agility and +20 stamina, and start with a Short Bow, Leather Cap and Leather Armor. Arrows cost money and run out at the worst time.",
+        "traitNarrativeEffects": "Archers hang back and the party learns to protect them. Their eyes are the early warning and their bow the answer to flyers, casters and anything better not touched. Rain, wind, close quarters and an empty quiver are the honest limits; a melee fighter who closes the distance has won half the fight. Villages like archers because they bring back game. Portrait: a bow carried or slung, a quiver at the hip or back, light leather armour and cap, a bracer on the drawing arm, practical greens and browns.",
+        "skills": [
+          {
+            "skill": "archery",
+            "modifier": 10
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "tracking",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "agility",
+            "modifier": 2
+          }
+        ],
+        "resources": [
+          {
+            "resource": "stamina",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Piercing Shot",
+          "Rain of Arrows"
+        ],
+        "startingItems": [
+          {
+            "item": "Short Bow",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Cap",
+            "quantity": 1
+          },
+          {
+            "item": "Leather Armor",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
+  }
+}

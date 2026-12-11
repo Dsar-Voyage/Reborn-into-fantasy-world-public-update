@@ -1,0 +1,30 @@
+{
+  "route_aurelis_to_royal_academy": {
+    "id": "route_aurelis_to_royal_academy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "route_aurelis_to_royal_academy",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "^(?!.*\\b[Aa]sk)[^?]*$"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Tt]ake|[Cc]atch|[Bb]oard|[Pp]ay for|[Rr]ide|[Hh]ire|[Uu]se|[Tt]eleport|[Ss]ail|[Ff]ly)\\b"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "let D=null;try{D=JSON.parse(triggers['route_royal_academy_to_aurelis'].script.slice(2,-2)+triggers['route_aurelis_to_marisol_teleport'].script.slice(2,-2)+triggers['route_marisol_to_aurelis_teleport'].script.slice(2,-2)+triggers['route_aurelis_to_yuhana'].script.slice(2,-2)+triggers['route_yuhana_to_aurelis'].script.slice(2,-2));}catch(e){}const L=check({type:'party-location'})||'',A=[].concat(check({type:'action-text'})||[]).join(' ');let h=null;if(D){const O=storage.routeFrom||L;for(const r of D.r){if(r[0]===O&&new RegExp(r[8]).test(A)){h=r;break;}}if(!h)for(const r of D.r){if(r[0]===L&&new RegExp(r[8]).test(A)){h=r;break;}}}if(!h){skip=true;}else{const M=D.m[h[2]],b=h[1];let s='TRAVEL ROUTE ('+M[0]+', '+h[0]+' to '+b+'): '+D.l[h[6]]+'the party takes the '+M[1]+' to '+b+'. Each traveller hands over '+h[3]+' Gold of their own as the fare (name who pays), '+(M[0]==='teleport'?'paid to the Church clerk at the circle; nobody pays more Gold than they hold, and a promise, tab or famous name pays nothing. Whoever cannot pay is sent anyway and signs the Church Teleport Debt Ledger; the next Church they enter collects, with a sermon.':'paid before boarding; nobody pays more Gold than they hold, and a promise, tab or famous name pays nothing. Whoever cannot pay works the passage (luggage, bailing, mucking out) and arrives tired; nobody rides free.')+' Otherwise the journey takes '+h[4]+'.'+['',' Let the day pass in summary.',' Let the days pass in summary.'][h[5]]+' One short montage beat: '+M[2]+'. Route notes: '+h[7]+' Then arrive at '+b+' with one concrete arrival detail and hand the scene back.'+(M[0]==='teleport'?'':' No encounter on the way unless the player plays the journey out.');const TK=check({type:'game-tick'}),RP=storage.routePaid;if(RP&&RP.b===b&&RP.o===h[0]&&TK-RP.t<=8){s=s.replace(/Each traveller hands over [\\s\\S]*?(Otherwise the journey takes)/,'This passage was already paid on the interrupted trip; nobody pays again. $1');}else{storage.routePaid={o:h[0],b:b,t:TK};}effects.push({type:'party-location',operator:'set',value:b});effects.push({type:'story',instruction:s});storage.routeTick=check({type:'game-tick'});log('[ROUTE] '+h[0]+' > '+b);}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 647
+      }
+    }
+  }
+}

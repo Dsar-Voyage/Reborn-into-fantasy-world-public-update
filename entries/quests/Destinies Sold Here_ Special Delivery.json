@@ -1,0 +1,33 @@
+{
+  "Destinies Sold Here: Special Delivery": {
+    "id": "Destinies Sold Here: Special Delivery",
+    "components": {
+      "Quest": {
+        "name": "Destinies Sold Here: Special Delivery",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Merchant of Destinies, who left a jar on approval",
+        "mainObjective": "Deliver a sealed destiny to its buyer at the Night Bazaar in Duskhollow without opening it",
+        "questLocation": "Duskhollow",
+        "questStatement": "The Merchant of Destinies has an order to fill: one sealed jar, labelled only PAID IN FULL, to be delivered to a buyer at the Night Bazaar in Duskhollow. Do not open it, do not shake it, do not let anyone else hold it. The commission is generous because three couriers have failed.",
+        "questDesignBrief": "A courier job across the world with a cargo everyone wants. The jar hums when danger is near and grows heavier when the carrier lies. Thieves, rival merchants, a destiny-hunter from the Church and the previous couriers (who now each believe they are the Chosen One) all want it. The buyer at the Night Bazaar is someone the party will not expect. Opening the jar is possible and changes the quest: the destiny inside is real and starts working on whoever is nearest.\nComplication: halfway there, the jar's label rewrites itself with the player's name.\nPays: a 2,000 Gold commission paid by the Merchant of Destinies on delivery, and a free sample jar labelled Minor Good Fortune.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The sealed destiny jar has been delivered to its buyer at the Night Bazaar in Duskhollow, or the party has opened it or decided its fate on purpose and dealt with the consequences. An attempt or a lost jar does not count."
+        },
+        "activeObjectiveId": "MBwvM4z3",
+        "status": "hidden",
+        "objectives": {
+          "thieves": true,
+          "bazaar": true,
+          "MBwvM4z3": true,
+          "bUb1umh4": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 377
+      }
+    }
+  }
+}

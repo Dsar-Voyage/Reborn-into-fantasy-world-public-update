@@ -1,0 +1,33 @@
+{
+  "Knock on the Supervisor's Door": {
+    "id": "Knock on the Supervisor's Door",
+    "components": {
+      "Quest": {
+        "name": "Knock on the Supervisor's Door",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the clerk spirit and the bench of appellants who wait for a signature",
+        "mainObjective": "Persuade the Goddess that she is the Department's missing supervisor and get the order signed",
+        "questLocation": "Department of Reincarnation Appeals",
+        "questStatement": "Not a Guild posting: the hearing has ruled for the noodle seller, but the order needs a supervisor's signature, and the Supervisor's Door has not opened in six centuries. A single gold hair is caught in its hinge, the handle is warm, and the souls on the bench have waited so long that they have made friends.",
+        "questDesignBrief": "The Department has no supervisor: the post was created for the Goddess herself, who forgot she held it, so every signature waits for her and she does not know there is a queue. The party must work that out from the gold hair, the founding papers in the oldest filing cabinet, the clerk spirit's memory or the souls on the bench, and then bring her to the door. She is apologetic, scatterbrained and never named; she must be found at her own desk in the Goddess's Office, persuaded, and walked over without being lost to her in-trays. Once she understands she will feel terrible about eleven million files, and the party can steer her to sign the noodle seller's order first.\nComplication: opening the door makes her responsible for the whole backlog, and she may try to sign everything at once, including things that should not be granted.\nPays: the Goddess, mortified, refills every mug in the Department, gives each party member a [Title] and, on waking, a voucher that the Holy Church of the Goddess honours for 100 Gold.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Goddess has accepted that she is the Department's supervisor and has signed the order undoing the mistaken cat grant behind the Supervisor's Door. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "UvmH2S5b",
+        "status": "hidden",
+        "objectives": {
+          "goddess": true,
+          "door": true,
+          "UvmH2S5b": true,
+          "tD_hwq1D": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 336
+      }
+    }
+  }
+}

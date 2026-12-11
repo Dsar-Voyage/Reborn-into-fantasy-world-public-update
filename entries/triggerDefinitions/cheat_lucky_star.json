@@ -1,0 +1,30 @@
+{
+  "cheat_lucky_star": {
+    "id": "cheat_lucky_star",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_lucky_star",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lucky Star"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "E Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Lucky Star\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;if(!W.length){skip=true}else{const c=W[0],o=S.luck=S.luck||{};if(T<(o[c]==null?-99:o[c])+8||Math.random()>=0.25){skip=true}else{o[c]=T;effects.push({type:'story',instruction:'LUCKY STAR: fortune leans '+c+'\\'s way unasked: a small coincidence softens this failure into a partial result (the trap misfires, the arrow misses by a hair, the merchant misreads the price). Resolve it as a D Rank (Scraped By) with one small cost instead of a clean failure. It cannot be aimed or repeated on demand.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Event Horizon Throne": {
+    "id": "Event Horizon Throne",
+    "components": {
+      "Ability": {
+        "name": "Event Horizon Throne",
+        "description": "Become the centre of the world for a single turn. Every foe in sight is dragged toward you as if you were a small dark star, crushed with gravity and void damage, while the ground around you folds inward. Once a year, and afterwards you cannot cast a spell for a day. Allies must be well clear or protected behind a barrier. Even a Demon General feels it in the bones. Scholars at the Academy write treatises about the event, and the Goddess files a note about local physics.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "gravity_magic",
+            "amount": 100
+          }
+        ],
+        "bonus": 21,
+        "cooldown": 8
+      },
+      "Template": {},
+      "Order": {
+        "order": 619
+      }
+    }
+  }
+}

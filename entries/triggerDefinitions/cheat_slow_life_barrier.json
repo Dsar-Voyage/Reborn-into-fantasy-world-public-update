@@ -1,0 +1,25 @@
+{
+  "cheat_slow_life_barrier": {
+    "id": "cheat_slow_life_barrier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "cheat_slow_life_barrier",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Slow Life Barrier"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const N=\"Slow Life Barrier\",T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},W=Object.keys(TR).filter(k=>(TR[k]||[]).indexOf(N)>=0),S=storage.cheat=storage.cheat||{},D=storage.cheatDay||0;function R(r,c){const B={health:[90,14],mana:[40,6],stamina:[45,5]}[r],L=(check({type:'player-level'})||{})[c]||1,v=(check({type:'player-resource',resource:r})||{})[c]||0,X=storage.cheatMax=storage.cheatMax||{},k=r+'|'+c,m=Math.max(X[k]||0,v,B[0]+B[1]*(L-1));X[k]=m;return [v,m];}function A(r,n,c,g){const x=R(r,c),a=Math.max(0,Math.min(n,x[1]-x[0]));if(a>0)effects.push({type:'player-resource',resource:r,operator:'add',value:a,target:g||'satisfyingPlayers'});return a;}if(!W.length){skip=true}else{const c=W[0],o=S.slb=S.slb||{},h=o[c];if(!h){skip=true}else{const l=check({type:'party-location'})||'',a=check({type:'party-area'})||'';if(l!==h.l||(h.a&&a!==h.a)){skip=true}else{if(T>(h.seen||0)+100)h.weak=T+5;h.seen=T;const n=(h.weak&&T<h.weak)?2:5;if(R('health',c)[0]<=0||!A('health',n,c))skip=true;}}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 478
+      }
+    }
+  }
+}

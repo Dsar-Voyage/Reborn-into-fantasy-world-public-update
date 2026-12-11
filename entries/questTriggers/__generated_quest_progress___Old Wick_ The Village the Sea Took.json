@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Old Wick: The Village the Sea Took": {
+    "id": "__generated_quest_progress__/Old Wick: The Village the Sea Took",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Old Wick: The Village the Sea Took",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has found what remains of the drowned village at low tide and brought it, or its names, back to Old Wick in the Lantern Room. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Old Wick: The Village the Sea Took"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 467
+      }
+    }
+  }
+}

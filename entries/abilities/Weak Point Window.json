@@ -1,0 +1,24 @@
+{
+  "Weak Point Window": {
+    "id": "Weak Point Window",
+    "components": {
+      "Ability": {
+        "name": "Weak Point Window",
+        "description": "Read where a monster or person is weakest right now, the cracked scale, the old wound, the gap in the armour, and where they are guarding. Your next attack against them gains the bonus and lands on the weak point, whatever its damage type. Costs a moment's focus before the strike. A foe that sees you looking may shift their guard, and creatures with no body, like ghosts and slimes, have no weak points to see.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "appraisal",
+            "amount": 30
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 1177
+      }
+    }
+  }
+}

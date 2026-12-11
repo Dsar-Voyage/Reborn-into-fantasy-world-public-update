@@ -1,0 +1,28 @@
+{
+  "re_goddess_survey": {
+    "id": "re_goddess_survey",
+    "components": {
+      "NarrativeEvent": {
+        "title": "Customer Satisfaction Survey",
+        "targetTurns": 2,
+        "beats": "Time stops mid-step. A winged courier from the Goddess's Office appears with a clipboard: Window 4 is running a Customer Satisfaction Survey of souls. Five questions, asked with great seriousness: how satisfied the player is with their life here, one to five; whether they would recommend dying to a friend; a rating of their cheat skill or lack of one; any complaints about the manner of their arrival; and may the Office contact them again. A native gets the Native Soul Edition with stranger questions. A low score earns a sincere apology, a high score a sticker; sarcasm is recorded faithfully, and refusing is respected and filed. Nobody else notices the pause. The scene ends when the survey is submitted or declined and time starts again.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_goddess_survey_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the survey: show one System window ([Survey received. Thank you for your feedback.]). If the player rated their life badly, luck turns once in their favour during the next day of play, narrated as a coincidence. The Office may send a follow-up form months from now."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

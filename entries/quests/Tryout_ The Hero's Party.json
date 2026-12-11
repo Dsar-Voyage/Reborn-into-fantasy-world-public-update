@@ -1,0 +1,33 @@
+{
+  "Tryout: The Hero's Party": {
+    "id": "Tryout: The Hero's Party",
+    "components": {
+      "Quest": {
+        "name": "Tryout: The Hero's Party",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Hero's Party, in the Grand Cathedral's guest hall",
+        "mainObjective": "Get your name onto the Hero's Party roll",
+        "questLocation": "Aurelis",
+        "questStatement": "Tryout: the Hero's Party adds new names the old way, by proof beside the Party in a crisis. Stand with Kurose Daiki, Wynnael Saffrine and Brindle Quayside through one public appearance that goes wrong, keep the standard up and the Hero on his cards, and win every member's signature on Form P-2.",
+        "questDesignBrief": "A ceremony that turns into an emergency. The appearance is a blessing in the Grand Cathedral, a festival balcony or a ribbon-cutting at the Guild Hall; then the crowd surges, a monster loose from a menagerie crashes the square, or the speech cards vanish and the Hero has to speak in his own words for once. The place is earned by the work nobody sees (the standard, the crowd, the cards), never by stealing the Hero's moment. Form P-2 needs every member's signature, so each is won separately: Brindle cheerfully, Wynnael with an apology, Kurose with a look that says he noticed. If the Party's roll has changed, whoever is left signs.\nComplication: the Knight Order escort wants the candidate questioned, and someone in the crowd carries a Council seal and a grudge.\nPays: the Party stipend, free lodging under the royal charter, a Party sword and the white-and-gold emblem.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The candidate stood with the Hero's Party through a public crisis, kept the standard up and the Hero on his feet, and every remaining member signed Form P-2 and gave them the emblem. Being thanked from a balcony does not count."
+        },
+        "activeObjectiveId": "appear",
+        "status": "hidden",
+        "objectives": {
+          "appear": true,
+          "crisis": true,
+          "5Mm0QIql": true,
+          "p-NmpkUL": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 478
+      }
+    }
+  }
+}

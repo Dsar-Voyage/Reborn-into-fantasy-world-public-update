@@ -1,0 +1,24 @@
+{
+  "Short Warp": {
+    "id": "Short Warp",
+    "components": {
+      "Ability": {
+        "name": "Short Warp",
+        "description": "Blink a few paces to any spot you can see: behind the enemy, past the gap, out of the fireball. A ring of violet light and a soft pop. Costs mana and leaves you a touch dizzy. You cannot warp through solid walls or wards, cannot carry anyone, and a gravity field drags the warp off target.",
+        "requirements": [
+          {
+            "type": "trait",
+            "variable": "Space Affinity",
+            "amount": 1
+          }
+        ],
+        "bonus": 9,
+        "cooldown": 4
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
+  }
+}

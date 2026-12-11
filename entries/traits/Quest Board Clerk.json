@@ -1,0 +1,43 @@
+{
+  "Quest Board Clerk": {
+    "id": "Quest Board Clerk",
+    "components": {
+      "Trait": {
+        "name": "Quest Board Clerk",
+        "description": "📌 You write the quest notices, check whether the client is lying about the size of the wolf and decide what rank a job really is. You gain +10 investigation and +5 scribing, learn Clue Gathering, and start with a Quest Notice Pad. Half the Guild's deaths come from bad notices, so you take it seriously. Every notice you sign is a judgement someone may die on if you get it wrong.",
+        "traitNarrativeEffects": "The quest board clerk is the Adventurer's Guild's first line of defence against lies. A farmer swears the \"wolf\" is ordinary and offers 10 Gold; the clerk reads the claw marks on the barn, notices the missing cow, raises the job to E-rank and the pay to match, and the farmer complains for a week. Merchants misrank escort jobs and nobles post vague notices; the red pencil crosses out every lie it finds. Let the clerk's margin notes be the clue that saves a party. This season's jobs are a map of every problem the town has, and clients who lied to them avoid them in the street. In a fight they are a clerk with sharp pins and sharper eyes. Limits: a desk job, a small salary and the guilt of a notice that was wrong. It grows into deciding what the town's adventurers fight. Portrait: a thick pad of Guild quest forms with a red pencil behind one ear, a pot of pins at the belt, ink-stained cuffs, a sceptical squint.",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 10
+          },
+          {
+            "skill": "scribing",
+            "modifier": 5
+          }
+        ],
+        "attributes": [],
+        "resources": [],
+        "abilities": [
+          "Clue Gathering"
+        ],
+        "startingItems": [
+          {
+            "item": "Quest Notice Pad",
+            "quantity": 1
+          }
+        ],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 463
+      }
+    }
+  }
+}

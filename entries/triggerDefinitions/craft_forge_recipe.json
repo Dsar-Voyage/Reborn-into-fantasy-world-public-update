@@ -1,0 +1,30 @@
+{
+  "craft_forge_recipe": {
+    "id": "craft_forge_recipe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "craft_forge_recipe",
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ff]org|[Ss]mith|[Ww]hittl|[Cc]arv|[Aa]ssembl|[Tt]inker|[Rr]epair|[Mm]end|[Cc]raft|[Bb]uil|[Mm]ak"
+          },
+          {
+            "type": "action-success-level",
+            "operator": "equals",
+            "value": "A Rank"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "player",
+        "script": "const T=check({type:'game-tick'}),TR=check({type:'player-traits'})||{},S=storage.craft=storage.craft||{},A=[].concat(check({type:'action-text'})||[]).join(' ');const H='smithing:Blacksmith,Dwarf,Master Craftsman;woodwork:Toymaker,Road Sign Painter;gem and glass work:Core Polisher,Glassblower;device work:Engineer,Golemancer,Gnome,Locksmith,Trap Inspector;workshop craft:Candlemaker'.split(';').map(g=>g.split(':')),V=/\\b(forg|reforg|smith|whittl|carv|assembl|tinker)/i,O=/\\b(sword|blade|dagger|axe|spear|armou?r|helm|shield|hinge|bow|staff|toy|sign|wheel|ring|lens|glass|lock|trap|gear|golem|candle|lantern)/i,hit=t=>H.findIndex(g=>g[1].split(',').indexOf(t)>=0),W=Object.keys(TR).filter(k=>(TR[k]||[]).some(t=>hit(t)>=0)),c=W[0],i=c?hit(TR[c].find(t=>hit(t)>=0)):-1,L=i>=0?H[i][0]:'',ok=c&&!/\\b(attack|stab|kill|fight|parry|shoot)/i.test(A)&&(V.test(A)||(/\\b(mak|made|prepar|craft|buil|fix|repair|mend)/i.test(A)&&O.test(A)))&&S.line!==T;const MT='ore=iron|ore|steel=Iron Ore#mithril=mithril=Mithril Ingot#scale and shell=scale|scute|shell|chitin=Wyvern Scale, Chitin Plate or Turtle Shell Plate#horn and fang=horn|tusk|fang|bone=Orc Tusk, Wyvern Fang or Minotaur Horns#fine wood=wood|timber|plank=Treant Heartwood or Mimicwood#crystal=crystal|core|gem|glass=a Magic Crystal, a graded Monster Core or Storm Glass#golem parts=golem|clockwork|gear|rune-?iron=Rune-Iron or a Golem Command Plate'.split('#').map(x=>x.split('=')),DM=[0,4,5,6,4];if(!ok){skip=true}else{const R=S.rec=S.rec||{},D=S.rcd=S.rcd||{},hv=(R[c]||'').split(','),m=MT.find(x=>new RegExp(x[1],'i').test(A))||MT[DM[i]];if(hv.indexOf(m[0])>=0||T<(D[c]==null?-99:D[c])+12){skip=true}else{D[c]=T;S.line=T;R[c]=hv.concat([m[0]]).filter(Boolean).join(',');effects.push({type:'story',instruction:'RECIPE DISCOVERED ('+L+', '+m[0]+'): working with '+m[2]+', '+c+' spots what no teacher mentioned: a new recipe for that material family, with a short Title Case name in a workbook or on the status screen. Knowledge, not an item: add nothing for it. '+c+' can repeat it with the same materials, tools and time.'+' Only if those materials are really in the work. It never costs them their own tools.'});}}"
+      },
+      "Template": {},
+      "Order": {
+        "order": 619
+      }
+    }
+  }
+}

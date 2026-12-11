@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/Excellent Benefits: Probationary Period": {
+    "id": "__generated_quest_progress__/Excellent Benefits: Probationary Period",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Excellent Benefits: Probationary Period",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has signed the probationary contract at the Port Noctara Writ Office and delivered the pickled sea-eel convoy to its garrison, or ended the trial job in a way the Army recorded. An attempt or a promise does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Excellent Benefits: Probationary Period"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 367
+      }
+    }
+  }
+}

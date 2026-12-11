@@ -1,0 +1,24 @@
+{
+  "Capital Road Finder": {
+    "id": "Capital Road Finder",
+    "components": {
+      "Ability": {
+        "name": "Capital Road Finder",
+        "description": "Stand at any crossroads, look at the ruts, the milestones and the way the carts lean, and know which way runs to the main road between any two towns in the Kingdom without a map. Grants the bonus to finding the highway. Costs a moment's thought. Freshly summoned Visitors stop walking in circles around Hajimari Village. Side roads, farm tracks and forest paths are a matter of luck, and a signpost turned by pranksters still fools you once.",
+        "requirements": [
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "amount": 5
+          }
+        ],
+        "bonus": 5,
+        "cooldown": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 1136
+      }
+    }
+  }
+}

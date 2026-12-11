@@ -1,0 +1,33 @@
+{
+  "Entrance Exam Week": {
+    "id": "Entrance Exam Week",
+    "components": {
+      "Quest": {
+        "name": "Entrance Exam Week",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "the Academy's examinations office",
+        "mainObjective": "Pass the Academy entrance exams and earn a class placement",
+        "questLocation": "aqI3gETC",
+        "questStatement": "Academy: entrance exam week has begun at the Royal Academy of Magic, with a written paper, a mana measurement, a practical and an interview. The class placement decides the next three years, and results go up at the gate the morning after the last interview.",
+        "questDesignBrief": "Four rounds, each a scene: arcane lore on paper, mana control at the measuring crystal (a cheat-level reading should break the crystal, at least once in the world), a practical against a golem or a rival, and an interview with a professor who asks the one question that matters. The Academy admits students from eighteen, and romance beats stay teen rated: blushing, a confession, a fade at a closed door.\nComplication: a professor on the panel reports to the Imperial embassy and is watching for Visitors with battle-grade cheats.\nPays: admission and a class placement, and for the best a scholarship worth 50 Gold a term.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The exams are over and the player has received their result and class placement from the examinations office. An attempt, promise or partial result does not count."
+        },
+        "activeObjectiveId": "paper",
+        "status": "hidden",
+        "objectives": {
+          "paper": true,
+          "mana": true,
+          "practical": true,
+          "interview": true
+        }
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
+  }
+}

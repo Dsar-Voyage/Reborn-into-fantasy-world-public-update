@@ -1,0 +1,45 @@
+{
+  "hajimari_escort_request": {
+    "id": "hajimari_escort_request",
+    "components": {
+      "TriggerDefinition": {
+        "name": "hajimari_escort_request",
+        "conditions": [
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Village Square"
+          },
+          {
+            "type": "player-level",
+            "operator": "greaterThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "quest-status",
+            "questId": "Escort the Wagon to Marisol",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Escort the Wagon to Marisol"
+          },
+          {
+            "type": "story",
+            "instruction": "ESCORT REQUEST (once): a merchant's wagon is stopped in the Village Square, the driver fretting about the forest road to Port Town Marisol, and asks the party if they take escort work at the Guild's rate. One or two lines of dialogue, the pay named, then back to the scene."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
+  }
+}

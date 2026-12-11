@@ -1,0 +1,49 @@
+{
+  "q02_puffin_count": {
+    "id": "q02_puffin_count",
+    "components": {
+      "TriggerDefinition": {
+        "name": "q02_puffin_count",
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Sealkeeper's Stack"
+          },
+          {
+            "type": "party-area",
+            "operator": "equals",
+            "value": "Seal Shingle"
+          },
+          {
+            "type": "quest-status",
+            "questId": "An Honest Count of the Puffins",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "story",
+            "query": "Is the party on the Seal Shingle at Sealkeeper's Stack, waiting for the ladder, talking to the envoy or asking about the hermit, rather than just landing for a moment?"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "An Honest Count of the Puffins"
+          },
+          {
+            "type": "story",
+            "instruction": "OFFER: the young Knight Order envoy at the cold camp on the shingle leaps up, very glad to see anyone, and explains that the hermit has read the Crown's letter, hung it under the sword on his coat peg, and will not leave until the puffins are counted. He offers 30 Gold from his travel purse for the hermit aboard or an answer he can take home. The very large seal watches him from his own seat. The party may refuse."
+          }
+        ],
+        "recurring": false,
+        "scope": "party"
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
+      }
+    }
+  }
+}

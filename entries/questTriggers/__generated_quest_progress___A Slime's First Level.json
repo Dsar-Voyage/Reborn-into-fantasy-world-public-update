@@ -1,0 +1,27 @@
+{
+  "__generated_quest_progress__/A Slime's First Level": {
+    "id": "__generated_quest_progress__/A Slime's First Level",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Slime's First Level",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The slime has reached its first level up and chosen what its first new skill or evolution will be. An attempt, promise or partial result does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Slime's First Level"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

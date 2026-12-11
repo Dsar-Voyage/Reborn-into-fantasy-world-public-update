@@ -1,0 +1,73 @@
+{
+  "IfwWhZWx": {
+    "id": "IfwWhZWx",
+    "components": {
+      "Trait": {
+        "name": "Vampire",
+        "description": "🩸 Undying, pale, strong and thirsty, with a daylight problem and a Church problem. Vampires are the Kingdom's favourite villain and occasionally its quietest nobles. You gain +2 strength, +2 agility, +1 charisma, +50 health, +20 mana and +5 to dark_arts, stealth and persuasion; you are immune to poison, resist dark, blood and ice, and are vulnerable to holy and fire. Blood is a need, not a flavour, and someone will notice the bite marks.",
+        "traitNarrativeEffects": "Vampires move with a predator's quiet and a noble's manners, and sunlight makes them sluggish, sick and reckless rather than ash. The thirst is a recurring cost: hunger, bargains, bottled blood from the Black Market, consenting friends. Holy symbols, consecrated ground and Church inquisitors are real dangers; fire is worse. Old vampire houses exist in the Capital's shadows and will have an opinion about a new one. Villagers reach for stakes. Portrait: human-standard build, pale or ashen skin, visible fangs, eyes often red or unusually bright; no horns, tail or wings unless another trait adds them.",
+        "skills": [
+          {
+            "skill": "dark_arts",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          }
+        ],
+        "attributes": [
+          {
+            "attribute": "strength",
+            "modifier": 2
+          },
+          {
+            "attribute": "agility",
+            "modifier": 2
+          },
+          {
+            "attribute": "charisma",
+            "modifier": 1
+          }
+        ],
+        "resources": [
+          {
+            "resource": "health",
+            "modifier": 50
+          },
+          {
+            "resource": "dj67YMBP",
+            "modifier": 20
+          }
+        ],
+        "abilities": [
+          "Blood Drain"
+        ],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "vulnerabilities": [
+          "holy",
+          "fire"
+        ],
+        "resistances": [
+          "dark",
+          "blood",
+          "ice"
+        ],
+        "immunities": [
+          "poison"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1485
+      }
+    }
+  }
+}

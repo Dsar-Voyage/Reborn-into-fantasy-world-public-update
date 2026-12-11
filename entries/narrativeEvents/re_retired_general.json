@@ -1,0 +1,28 @@
+{
+  "re_retired_general": {
+    "id": "re_retired_general",
+    "components": {
+      "NarrativeEvent": {
+        "title": "The Retired Demon General",
+        "targetTurns": 3,
+        "beats": "The tall, scarred, very polite man running the town's new flower shop is, unmistakably, a retired general of the Demon Continent's armies trying to live quietly under a bad false name. Someone has recognised him: a bounty hunter, an old rival, or a former soldier who wants him back for one last war. He asks the player, quietly, for help keeping his peace. The player can protect him, expose him, broker a truce with whoever is hunting him, or let the past catch up with him. The scene ends when the threat is settled and the general either keeps his shop or leaves town.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "re_retired_general_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the general: if he kept his shop, he sends the player flowers on important days and once, without a word, appears at their side in a real fight. If he left, he leaves a sealed letter promising a favour the Demon Continent will honour."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
+  }
+}

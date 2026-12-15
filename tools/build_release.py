@@ -3,7 +3,8 @@
 
 Input: the published Creator API world document (as returned by GET /worlds/<id>), in either the
 old layout (triggers, quests ... at the top of initialGameState) or the Voyage 2.52 layout
-(triggerDefinitions, parties[""]), or the Voyage engine v38 layout (initialGameState.entities, 2026-12-02 on).
+(triggerDefinitions, parties[""]), or the Voyage engine v38/v39 layout (initialGameState.entities, 2026-12-02 on; v39 companion components from
+2026-12-15 stay inside their record's entry).
 Old-layout input is written in the 2.52 layout. v38 input is written as is (world files keep `entities`), and its
 records are split into one section per record type (npcs, locations, areas, triggerDefinitions ...), each entry keyed
 by its entity id (the key a v38 world and save use; usually the record's name, an 8-character id when the name
@@ -118,6 +119,11 @@ TYPE_SEC = {"Trait": "traits", "Area": "areas", "TriggerDefinition": "triggerDef
             "TraitCategory": "traitCategories", "Resource": "resources", "Realm": "realms", "Arc": "arcs",
             "WorldVoice": "worldVoices", "Objective": "objectives"}
 EXTRA_TYPES = ("Order", "Template")
+# Voyage engine v39 (heroesVersion 39, compatibilityRevision 9, production 2026-12-15): places, factions, lore, skills,
+# resources, trait categories, narrative events and world voices carry companion components next to their record type.
+# They belong to the record and ride along in its entry; they never decide the section.
+COMPANIONS = ("Name", "Description", "Discovery", "Secrets", "SceneImages", "DetailGeneration", "Place", "Transform",
+              "CircleCollider2D", "PlacePaths", "FactionPresence", "NPCLevelRange", "VisualTags")
 # sections whose value is a map of named entries: each entry also gets its own file
 ENTRY_SECTIONS = ("abilities", "aiInstructions", "characterArchetypes", "encounterElements", "factions", "gameModes",
                   "itemTypes", "locationArchetypes", "locations", "npcTypes", "npcs", "parties.narrativeEvents",
@@ -146,7 +152,7 @@ def sections_of(G):
     for k, v in G.items():
         if k == "entities":
             for eid, e in v.items():
-                types = [t for t in e["components"] if t not in EXTRA_TYPES]
+                types = [t for t in e["components"] if t not in EXTRA_TYPES and t not in COMPANIONS]
                 if len(types) != 1 or types[0] not in TYPE_SEC:
                     sys.exit(f"ERROR: entity {eid} has record types {types}; add them to TYPE_SEC")
                 out.setdefault(TYPE_SEC[types[0]], {})[eid] = e
@@ -179,7 +185,10 @@ def safe_name(key, used):
 
 def label_of(key, v):
     if isinstance(v, dict) and isinstance(v.get("components"), dict):
-        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
+        nm = (v["components"].get("Name") or {}).get("name")
+        if isinstance(nm, str) and nm.strip():
+            return nm.strip()
+        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES and t not in COMPANIONS), v)
     if isinstance(v, dict):
         for f in ("name", "title", "displayName"):
             if isinstance(v.get(f), str) and v[f].strip():

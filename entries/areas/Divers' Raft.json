@@ -3,23 +3,31 @@
     "id": "Divers' Raft",
     "components": {
       "Area": {
-        "description": "A broad raft of lashed barrels and old ship planks is moored beside the buoy, with a tarpaulin shelter, a brazier for warming divers, a rack of drying pepper on canvas and a chalkboard of the day's prices: a dried sack 20 Gold, a brass fitting 5, an ink sac 15. A League agent sits under a striped umbrella with a waterproof ledger, taking a third of every sack, and merfolk traders hang off the edge selling breathing charms at 10 Gold an hour. Divers sit wrapped in blankets drinking peppered tea and arguing over salvage shares by the old rule, finder's half. An old diver in a straw hat says little and dives deepest. The raft creaks constantly, the planks are slick, and anyone who falls asleep on it wakes up seasoned.",
-        "paths": [
-          "Masthead Buoy"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4df4b0ff-aa29-4c05-bbd1-463f05475e58.png"
-          }
-        },
+        "parentLocation": "The Pepper Wreck"
+      },
+      "Name": {
         "name": "Divers' Raft"
+      },
+      "Description": {
+        "text": "A broad raft of lashed barrels and old ship planks is moored beside the buoy, with a tarpaulin shelter, a brazier for warming divers, a rack of drying pepper on canvas and a chalkboard of the day's prices: a dried sack 20 Gold, a brass fitting 5, an ink sac 15. A League agent sits under a striped umbrella with a waterproof ledger, taking a third of every sack, and merfolk traders hang off the edge selling breathing charms at 10 Gold an hour. Divers sit wrapped in blankets drinking peppered tea and arguing over salvage shares by the old rule, finder's half. An old diver in a straw hat says little and dives deepest. The raft creaks constantly, the planks are slick, and anyone who falls asleep on it wakes up seasoned."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4df4b0ff-aa29-4c05-bbd1-463f05475e58.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Masthead Buoy"
+        ]
       }
     }
   }

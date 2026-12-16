@@ -3,50 +3,67 @@
     "id": "Lakeshore Convent",
     "components": {
       "Location": {
-        "name": "Lakeshore Convent",
-        "basicInfo": "Lakeshore Convent is a walled house of the Holy Church on the far northwest shore of Kestrel Lake, half a day up the lake by boat from the resort town, three days by carriage from Aurelis and four and a half days' walk south of Lindmere. Gray stone walls enclose a chapel with a slender bell tower, a healing hall where novice healers train by treating the valley's sick for free, and long terraces of beehives running down to the water. The Abbess runs the convent with a prioress, sisters, novices and lay brothers, and the visible sign of her rule is the curfew bell: it rings at dusk, the gate shuts, and anyone outside, guest, novice or bishop, sleeps in the boathouse. Noble houses send grown daughters here to reflect after scandals, broken engagements and unwise letters, at 300 Gold a year, the same as the Academy and, the sisters say, more educational. The honey is famous across the Kingdom, selling for 3 Gold a jar at the gate shop and twice that in Aurelis, and guests may stay for 2 Gold with supper and prayers. Play here centers on healing study, escorts for reflecting noblewomen, beekeeping that turns into killer-bee work in high summer, and the curfew itself: the Abbess is said to hear a shoe on gravel at three hundred paces, and the lake wall has a ladder that is officially not there.",
-        "hiddenInfo": "Happening now: the honey jars are the post. For decades the reflecting noblewomen have sealed letters to sweethearts, allies and lawyers beneath the wax lids, and the gate shop sells particular jars to particular buyers from Kestrel Lake, with the sisters' quiet tolerance. This season one jar carries a noble house's plan to break the Crown Prince's engagement at the next ball, and a stranger has started buying all the honey. The convent itself was once a royal hunting lodge, and two centuries ago a summoned Hero who refused to march on the Demon Lord was kept here, comfortably and without permission to leave, until death. The honey store was the Hero's room, the Hero's name is scratched under its whitewash, and the convent's celebrated healing method is the Hero's Unique Skill, preserved in writing.",
-        "x": -27,
-        "y": -6,
-        "radius": 2,
-        "region": "Northroad Vale",
-        "complexityType": "simple",
+        "entryAreaId": "Healing Hall",
+        "parentRegion": "Northroad Vale"
+      },
+      "Order": {
+        "order": 12
+      },
+      "Transform": {
+        "position": {
+          "x": -27,
+          "y": -6
+        }
+      },
+      "Name": {
+        "name": "Lakeshore Convent"
+      },
+      "Description": {
+        "text": "Lakeshore Convent is a walled house of the Holy Church on the far northwest shore of Kestrel Lake, half a day up the lake by boat from the resort town, three days by carriage from Aurelis and four and a half days' walk south of Lindmere. Gray stone walls enclose a chapel with a slender bell tower, a healing hall where novice healers train by treating the valley's sick for free, and long terraces of beehives running down to the water. The Abbess runs the convent with a prioress, sisters, novices and lay brothers, and the visible sign of her rule is the curfew bell: it rings at dusk, the gate shuts, and anyone outside, guest, novice or bishop, sleeps in the boathouse. Noble houses send grown daughters here to reflect after scandals, broken engagements and unwise letters, at 300 Gold a year, the same as the Academy and, the sisters say, more educational. The honey is famous across the Kingdom, selling for 3 Gold a jar at the gate shop and twice that in Aurelis, and guests may stay for 2 Gold with supper and prayers. Play here centers on healing study, escorts for reflecting noblewomen, beekeeping that turns into killer-bee work in high summer, and the curfew itself: the Abbess is said to hear a shoe on gravel at three hundred paces, and the lake wall has a ladder that is officially not there."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Holy Church of the Goddess"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the honey jars are the post. For decades the reflecting noblewomen have sealed letters to sweethearts, allies and lawyers beneath the wax lids, and the gate shop sells particular jars to particular buyers from Kestrel Lake, with the sisters' quiet tolerance. This season one jar carries a noble house's plan to break the Crown Prince's engagement at the next ball, and a stranger has started buying all the honey. The convent itself was once a royal hunting lodge, and two centuries ago a summoned Hero who refused to march on the Demon Lord was kept here, comfortably and without permission to leave, until death. The honey store was the Hero's room, the Hero's name is scratched under its whitewash, and the convent's celebrated healing method is the Hero's Unique Skill, preserved in writing."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/03498cf5-da3b-40f2-aa77-6062c4cebc1c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "grey-walled lakeside convent",
           "slender bell tower",
           "terraced beehives",
           "healers in white aprons",
           "curfew gate at dusk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/03498cf5-da3b-40f2-aa77-6062c4cebc1c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Healing Hall": true,
-          "Honey Terraces": true,
-          "Curfew Boathouse": true
-        }
+        ]
       },
-      "Order": {
-        "order": 12
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Holy Church of the Goddess"
+        ]
       }
     }
   }

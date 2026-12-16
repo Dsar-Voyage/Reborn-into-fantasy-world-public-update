@@ -3,24 +3,32 @@
     "id": "Sitting Stones",
     "components": {
       "Area": {
-        "description": "The ledge is a broad shelf of smooth black rock on the mountain's western shoulder, warm from below like a hearthstone, with a long drop on its outer edge to a valley of gray pumice and the orange-cracked lava field beyond. Flat stones worn into shallow seats run along it in a row, each polished by generations of pilgrims, where dragonkin sit in plain gray robes, eyes closed, hands on knees, their scales dusty with ash. The summit smokes across the valley, and the drake can sometimes be seen circling it. Nobody speaks here, and ash falls like warm snow on still days. The rock is hot enough by noon to burn through a thin robe, and the edge has no rail.",
-        "paths": [
+        "parentLocation": "Pilgrims' Ember Seat"
+      },
+      "Name": {
+        "name": "Sitting Stones"
+      },
+      "Description": {
+        "text": "The ledge is a broad shelf of smooth black rock on the mountain's western shoulder, warm from below like a hearthstone, with a long drop on its outer edge to a valley of gray pumice and the orange-cracked lava field beyond. Flat stones worn into shallow seats run along it in a row, each polished by generations of pilgrims, where dragonkin sit in plain gray robes, eyes closed, hands on knees, their scales dusty with ash. The summit smokes across the valley, and the drake can sometimes be seen circling it. Nobody speaks here, and ash falls like warm snow on still days. The rock is hot enough by noon to burn through a thin robe, and the edge has no rail."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/40532c9d-c96b-4b03-bc2e-6ccaa15545c2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pilgrim Tents",
           "Ash Prayer Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/40532c9d-c96b-4b03-bc2e-6ccaa15545c2.png"
-          }
-        },
-        "name": "Sitting Stones"
+        ]
       }
     }
   }

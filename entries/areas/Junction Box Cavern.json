@@ -3,24 +3,32 @@
     "id": "Junction Box Cavern",
     "components": {
       "Area": {
-        "description": "This huge cavern holds a dozen lines crossing on trestles at different heights, all run from a forest of switching levers on a stone platform in the middle. Copper wire runs everywhere, humming. Ore spills from overturned carts in glittering heaps, and signal lamps change color with nobody at the levers. Somewhere above, a cart has been going round the same loop for a very long time.",
-        "paths": [
+        "parentLocation": "The Runaway Cart's Overtime Line"
+      },
+      "Name": {
+        "name": "Junction Box Cavern"
+      },
+      "Description": {
+        "text": "This huge cavern holds a dozen lines crossing on trestles at different heights, all run from a forest of switching levers on a stone platform in the middle. Copper wire runs everywhere, humming. Ore spills from overturned carts in glittering heaps, and signal lamps change color with nobody at the levers. Somewhere above, a cart has been going round the same loop for a very long time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b86f129e-2799-4388-bd49-8fb6211615d3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Downhill Switchback Rails",
           "Breakroom Siding"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b86f129e-2799-4388-bd49-8fb6211615d3.png"
-          }
-        },
-        "name": "Junction Box Cavern"
+        ]
       }
     }
   }

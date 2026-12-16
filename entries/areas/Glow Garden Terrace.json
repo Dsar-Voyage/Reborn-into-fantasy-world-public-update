@@ -3,24 +3,32 @@
     "id": "Glow Garden Terrace",
     "components": {
       "Area": {
-        "description": "The terrace is the inn's top platform, open to the sky above the canopy, where low tables sit among potted glowing plants: blue fern, violet lilies, pale fungi on logs and climbing vines with lantern-shaped flowers, so guests dine by plant-light. On clear nights the red moon and the stars are close overhead and the forest canopy spreads below like a dark sea. A small stone stove, carefully fenced and fed only with mana-coals, simmers the mushroom stew in an iron pot. The couple serve at dusk and before dawn, standing at the table until each bowl is finished. Guests returning from the Abyss sit in silence and look at the sky, and the couple bring them a second bowl unasked and free, which they deny. The railings are low and the menu board leans against them.",
-        "paths": [
+        "parentLocation": "Glowmoss Canopy Inn"
+      },
+      "Name": {
+        "name": "Glow Garden Terrace"
+      },
+      "Description": {
+        "text": "The terrace is the inn's top platform, open to the sky above the canopy, where low tables sit among potted glowing plants: blue fern, violet lilies, pale fungi on logs and climbing vines with lantern-shaped flowers, so guests dine by plant-light. On clear nights the red moon and the stars are close overhead and the forest canopy spreads below like a dark sea. A small stone stove, carefully fenced and fed only with mana-coals, simmers the mushroom stew in an iron pot. The couple serve at dusk and before dawn, standing at the table until each bowl is finished. Guests returning from the Abyss sit in silence and look at the sky, and the couple bring them a second bowl unasked and free, which they deny. The railings are low and the menu board leans against them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3130690c-8e9e-47f0-b0ef-aaa788b0e639.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rope Lift",
           "Hammock Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3130690c-8e9e-47f0-b0ef-aaa788b0e639.png"
-          }
-        },
-        "name": "Glow Garden Terrace"
+        ]
       }
     }
   }

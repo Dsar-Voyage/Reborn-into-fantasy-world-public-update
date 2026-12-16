@@ -3,24 +3,32 @@
     "id": "Scoring Obelisk",
     "components": {
       "Area": {
-        "description": "A tall square obelisk of pale stone stands on a mound at the field's centre, carved on all four faces with victors' names and duel dates, two hundred years of them in tiny careful letters, with famous duels marked by a star. Much of the lower stone is scorched, melted or cracked where losers have argued with it, and one corner is missing entirely. A stonemason carves new names at 2 Gold a letter, paid by the winner. Visitors read it for names they know, while spectators bet on whose name will go up next. Oddity: one face carries a name added by no mason, cut overnight in perfectly smooth letters, beside last week's date, and nobody can read the script.",
-        "paths": [
+        "parentLocation": "Craterfield Commons"
+      },
+      "Name": {
+        "name": "Scoring Obelisk"
+      },
+      "Description": {
+        "text": "A tall square obelisk of pale stone stands on a mound at the field's centre, carved on all four faces with victors' names and duel dates, two hundred years of them in tiny careful letters, with famous duels marked by a star. Much of the lower stone is scorched, melted or cracked where losers have argued with it, and one corner is missing entirely. A stonemason carves new names at 2 Gold a letter, paid by the winner. Visitors read it for names they know, while spectators bet on whose name will go up next. Oddity: one face carries a name added by no mason, cut overnight in perfectly smooth letters, beside last week's date, and nobody can read the script."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12cd2a6b-a21b-4768-9d65-87950018e1f8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crater Rows",
           "Breakfast Embankment"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12cd2a6b-a21b-4768-9d65-87950018e1f8.png"
-          }
-        },
-        "name": "Scoring Obelisk"
+        ]
       }
     }
   }

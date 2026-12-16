@@ -3,24 +3,32 @@
     "id": "Mast Forest",
     "components": {
       "Area": {
-        "description": "A forest of sunken masts rises from the bottom on every side, gray and stripped, some leaning and some crossed, the tallest breaking the surface as bare poles hung with weed and gull mess. Rotted rigging still hangs between them in green curtains and crow's nests stand above the water like little towers. Salvage boats tie up to the masts that break the surface; the boats' token numbers are painted on boards nailed to the wood. Through the blue water, the masts drop into shadow and the shapes of decks and hulls stack below. Fish school among the spars and gulls sit on every top. Old rigging snags lines and divers alike, and on calm days a mast creaks as the hull under it shifts.",
-        "paths": [
+        "parentLocation": "Graveyard of Hulls"
+      },
+      "Name": {
+        "name": "Mast Forest"
+      },
+      "Description": {
+        "text": "A forest of sunken masts rises from the bottom on every side, gray and stripped, some leaning and some crossed, the tallest breaking the surface as bare poles hung with weed and gull mess. Rotted rigging still hangs between them in green curtains and crow's nests stand above the water like little towers. Salvage boats tie up to the masts that break the surface; the boats' token numbers are painted on boards nailed to the wood. Through the blue water, the masts drop into shadow and the shapes of decks and hulls stack below. Fish school among the spars and gulls sit on every top. Old rigging snags lines and divers alike, and on calm days a mast creaks as the hull under it shifts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51c60ac7-7e40-44d0-a41d-6b28cd706e6a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hull Halls",
           "Anchor Chains"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51c60ac7-7e40-44d0-a41d-6b28cd706e6a.png"
-          }
-        },
-        "name": "Mast Forest"
+        ]
       }
     }
   }

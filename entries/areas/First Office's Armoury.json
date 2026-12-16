@@ -3,23 +3,31 @@
     "id": "First Office's Armoury",
     "components": {
       "Area": {
-        "description": "A sealed vault stands behind the forge hall with walls of black steel plate, where the weapons of the first Demon Lord stand on racks and stands of obsidian: a greatsword that refuses to be sheathed, a spear of red iron, a shield that shows the face of whoever holds it, armor set for a body larger than any living Lord's, and a gap in the racks where a war-standard once stood. Each piece hums with old enchantment. An S-rank core glows in a niche. Under Army law, it all belongs to the office and finders are paid a tenth of its valuation. The air is cold, the only cold air in the Furnace, and the weapons turn very slightly to follow anyone who walks past.",
-        "paths": [
-          "Forge-Master's Anvil"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/83a3ec55-815e-4543-b523-8c05f20ac890.png"
-          }
-        },
+        "parentLocation": "The Furnace Below"
+      },
+      "Name": {
         "name": "First Office's Armoury"
+      },
+      "Description": {
+        "text": "A sealed vault stands behind the forge hall with walls of black steel plate, where the weapons of the first Demon Lord stand on racks and stands of obsidian: a greatsword that refuses to be sheathed, a spear of red iron, a shield that shows the face of whoever holds it, armor set for a body larger than any living Lord's, and a gap in the racks where a war-standard once stood. Each piece hums with old enchantment. An S-rank core glows in a niche. Under Army law, it all belongs to the office and finders are paid a tenth of its valuation. The air is cold, the only cold air in the Furnace, and the weapons turn very slightly to follow anyone who walks past."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/83a3ec55-815e-4543-b523-8c05f20ac890.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Forge-Master's Anvil"
+        ]
       }
     }
   }

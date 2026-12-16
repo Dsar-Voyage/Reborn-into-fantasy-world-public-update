@@ -3,24 +3,32 @@
     "id": "Visitor Cafe Row",
     "components": {
       "Area": {
-        "description": "A narrow cobbled lane behind the Central Market is lined with bright-painted shopfronts, each with a doorbell: a pink-and-cream maid cafe with frilled curtains, a butler cafe, a catkin cafe whose servers nap in the sunny window by contract, a library cafe, a tea house opposite, a ramen stall still hunting for soy sauce, a bookshop of handwritten novels and a sweet shop selling the Capital's only reliable chocolate. At the far end, an open-air stage hung with star bunting hosts the Starlight Idol Troupe every fifth evening. Mornings bring deliveries and chalkboard menus; afternoons bring students, adventurers and disguised nobles; evenings bring fans with glow wands and an aproned bouncer.",
-        "paths": [
+        "parentLocation": "Aurelis"
+      },
+      "Name": {
+        "name": "Visitor Cafe Row"
+      },
+      "Description": {
+        "text": "A narrow cobbled lane behind the Central Market is lined with bright-painted shopfronts, each with a doorbell: a pink-and-cream maid cafe with frilled curtains, a butler cafe, a catkin cafe whose servers nap in the sunny window by contract, a library cafe, a tea house opposite, a ramen stall still hunting for soy sauce, a bookshop of handwritten novels and a sweet shop selling the Capital's only reliable chocolate. At the far end, an open-air stage hung with star bunting hosts the Starlight Idol Troupe every fifth evening. Mornings bring deliveries and chalkboard menus; afternoons bring students, adventurers and disguised nobles; evenings bring fans with glow wands and an aproned bouncer."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ea3607a-261d-4316-9317-baec5a1c5568.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Central Market",
           "Lower Town"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ea3607a-261d-4316-9317-baec5a1c5568.png"
-          }
-        },
-        "name": "Visitor Cafe Row"
+        ]
       }
     }
   }

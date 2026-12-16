@@ -3,24 +3,32 @@
     "id": "Teahouse Verandah",
     "components": {
       "Area": {
-        "description": "A long verandah of dark cedar boards runs under deep eaves along the teahouse front, lined with low benches and red cushions, hung with paper lanterns and wind chimes, and facing over the hairpin bend. The view runs down the Yuhana river's ravine, white water under maples, and back across the green plain to Aurelis, where the Academy's floating tower shows as a white speck on clear days. Travelers can sit with tea at a few coppers and baskets of pork dumplings at 1 Gold while their horses rest, watching carriages labor up the switchbacks below. In autumn the maples burn red and the benches are full by noon. A rail runs along the edge; the drop beyond is longer than it looks.",
-        "paths": [
+        "parentLocation": "Switchback Pass Teahouse"
+      },
+      "Name": {
+        "name": "Teahouse Verandah"
+      },
+      "Description": {
+        "text": "A long verandah of dark cedar boards runs under deep eaves along the teahouse front, lined with low benches and red cushions, hung with paper lanterns and wind chimes, and facing over the hairpin bend. The view runs down the Yuhana river's ravine, white water under maples, and back across the green plain to Aurelis, where the Academy's floating tower shows as a white speck on clear days. Travelers can sit with tea at a few coppers and baskets of pork dumplings at 1 Gold while their horses rest, watching carriages labor up the switchbacks below. In autumn the maples burn red and the benches are full by noon. A rail runs along the edge; the drop beyond is longer than it looks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e5680c4-7518-4054-9a0e-ab7b449dd91c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Map Wall Room",
           "Hairpin Stable Shed"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e5680c4-7518-4054-9a0e-ab7b449dd91c.png"
-          }
-        },
-        "name": "Teahouse Verandah"
+        ]
       }
     }
   }

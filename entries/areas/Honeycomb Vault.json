@@ -3,23 +3,31 @@
     "id": "Honeycomb Vault",
     "components": {
       "Area": {
-        "description": "The treasure chamber is a hollow behind the Heart of Thorns, its walls made entirely of old golden honeycomb built by generations of the maze's bees, glowing amber where the green light comes through. Combs of Royal Honey, darker and thicker than any other, drip into a bowl of living wood; a jar of it fetches 20 Gold. Set into the wax are the things the maze has collected: E-rank cores from fallen monsters, lockets, rings, lucky coins, children's charms and keepsakes of travelers it turned around, each pressed into the comb as if filed. Bees work the walls quietly here and ignore a calm visitor. Taking anything but honey breaks the Court's rule, and the treant always knows.",
-        "paths": [
-          "Heart of Thorns"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0237197d-b8ed-4f0a-9573-44cbc6316361.png"
-          }
-        },
+        "parentLocation": "Briarknot Labyrinth"
+      },
+      "Name": {
         "name": "Honeycomb Vault"
+      },
+      "Description": {
+        "text": "The treasure chamber is a hollow behind the Heart of Thorns, its walls made entirely of old golden honeycomb built by generations of the maze's bees, glowing amber where the green light comes through. Combs of Royal Honey, darker and thicker than any other, drip into a bowl of living wood; a jar of it fetches 20 Gold. Set into the wax are the things the maze has collected: E-rank cores from fallen monsters, lockets, rings, lucky coins, children's charms and keepsakes of travelers it turned around, each pressed into the comb as if filed. Bees work the walls quietly here and ignore a calm visitor. Taking anything but honey breaks the Court's rule, and the treant always knows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0237197d-b8ed-4f0a-9573-44cbc6316361.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Heart of Thorns"
+        ]
       }
     }
   }

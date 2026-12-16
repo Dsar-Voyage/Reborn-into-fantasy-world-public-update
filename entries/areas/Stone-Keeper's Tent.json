@@ -3,24 +3,32 @@
     "id": "Stone-Keeper's Tent",
     "components": {
       "Area": {
-        "description": "A patched round felt tent stands at the hill's sheltered eastern foot, gray with age and darned in a dozen colors, with a stovepipe through the roof and a woodpile half the tent's height beside the door. Ruvo Stonesong, the old wolfkin stone-keeper, has lived here for 51 years: inside are felt rugs, a low stove, a kettle always on, a bed of furs, and bundles of the naming ribbons he gives to every newly named pup. He takes no money; he asks for firewood and that nobody shout 'echo'. Travelers sit by his stove and are told, from whatever the stones are repeating about them, exactly who they are. A stout stick by the door is for wolves and, he says, for people who shout.",
-        "paths": [
+        "parentLocation": "Howling Stones"
+      },
+      "Name": {
+        "name": "Stone-Keeper's Tent"
+      },
+      "Description": {
+        "text": "A patched round felt tent stands at the hill's sheltered eastern foot, gray with age and darned in a dozen colors, with a stovepipe through the roof and a woodpile half the tent's height beside the door. Ruvo Stonesong, the old wolfkin stone-keeper, has lived here for 51 years: inside are felt rugs, a low stove, a kettle always on, a bed of furs, and bundles of the naming ribbons he gives to every newly named pup. He takes no money; he asks for firewood and that nobody shout 'echo'. Travelers sit by his stove and are told, from whatever the stones are repeating about them, exactly who they are. A stout stick by the door is for wolves and, he says, for people who shout."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b9769d6-9ea4-4496-af09-fda3913ece47.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Naming Circle",
           "Firewood Slope"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b9769d6-9ea4-4496-af09-fda3913ece47.png"
-          }
-        },
-        "name": "Stone-Keeper's Tent"
+        ]
       }
     }
   }

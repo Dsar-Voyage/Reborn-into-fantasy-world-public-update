@@ -3,24 +3,32 @@
     "id": "Cats' Payroll Office",
     "components": {
       "Area": {
-        "description": "The small blue-and-white tiled office at the quay's head has a counter at cat height and another at human height, scales, a tape measure on a hook and shelves of green-leather ledgers, one per warehouse. A portrait of the founding mouser hangs over the desk under a laurel wreath. Every morning the inspectors bring in cats for weighing and a paw-print on the roll, and a clerk pays each in fish from a covered barrel, a copper's worth a day, with the amount entered to the fish. Kittens are registered as apprentices at half pay. The office smells of fish and ink and is full of cats waiting for their wages with great dignity. The ledgers balance perfectly, which is strange, because the barrel never empties as quickly as it should.",
-        "paths": [
+        "parentLocation": "Portamarra"
+      },
+      "Name": {
+        "name": "Cats' Payroll Office"
+      },
+      "Description": {
+        "text": "The small blue-and-white tiled office at the quay's head has a counter at cat height and another at human height, scales, a tape measure on a hook and shelves of green-leather ledgers, one per warehouse. A portrait of the founding mouser hangs over the desk under a laurel wreath. Every morning the inspectors bring in cats for weighing and a paw-print on the roll, and a clerk pays each in fish from a covered barrel, a copper's worth a day, with the amount entered to the fish. Kittens are registered as apprentices at half pay. The office smells of fish and ink and is full of cats waiting for their wages with great dignity. The ledgers balance perfectly, which is strange, because the barrel never empties as quickly as it should."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20193ea6-7036-47e4-bb77-e1fac527ae38.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "League Counting House",
           "Pepper Quay"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20193ea6-7036-47e4-bb77-e1fac527ae38.png"
-          }
-        },
-        "name": "Cats' Payroll Office"
+        ]
       }
     }
   }

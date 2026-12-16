@@ -3,39 +3,49 @@
     "id": "Basalt Coast",
     "components": {
       "Region": {
-        "name": "Basalt Coast",
-        "x": 4,
-        "y": 0,
-        "realm": "The Other World",
-        "factions": [
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 4,
+          "y": 0
+        }
+      },
+      "Order": {
+        "order": 25
+      },
+      "Name": {
+        "name": "Basalt Coast"
+      },
+      "Description": {
+        "text": "[Frontier · High] The Basalt Coast is the Demon Continent's western shore, where the four-day crossing from Marisol ends at black basalt cliffs, columns of hexagonal stone standing in the surf and beaches of dark volcanic sand. Behind the cliffs, a basalt plateau rises in steps, cut by short valleys of red-leaf trees that glow blue along the roads at night. Days are hard and bright, dusks are purple, the Night of the Red Moon crimson; summer is long, hot and dry, the ash-gray winter mostly wind. This is the continent's front door and its most diverse coast: demons and half-demons, oni porters, dark elf clerks, dragonkin officers, lizardfolk marines, old-house vampires, undead archivists, beastkin who left the Kingdom, awakened monsters and a stared-at few human traders and Visitors. Off the roads D- to A-rank monsters prowl; sea serpents are routine offshore.\n\nPort Noctara, the one licensed port, lies in the west; anyone who leaves it without a Demon Lord's Writ is escorted, politely, wherever they go, and smugglers use sea caves to its north. The Demon Lord's Castle and its fortress city stand on the plateau 40 km north-northeast of the port, up a single switchback road; a Verdanian Hero taken thirty years ago is still said to be a guest there. The Basalt Academy of the Dark Arts, a black-stone campus half a day east of the Castle, teaches curses, summoning and the long paperwork of the office to students of every race over eighteen; half the curriculum is form-filling and the 'evil' classes are mostly about consequences. A Verdanian exchange student has enrolled unannounced, and the War Council wants to know who sent her. The Dungeon of Sincere Apologies, a D-rank dungeon in a basalt gully a day south of the Castle, triggers every trap with a written apology and bows before every attack, and the Guild grades it gently; its newest notes carry names, as if it were confessing. Basalt Organ Shore, hollow columns in the Eastern Sea Approaches west of the port, pipes chords day and night, with harpies on the stacks and a blowhole that fires spray thirty meters at high tide; lately it plays a melody each flood tide and the harpies sing along. Redleaf Visitors' Rest, a Visitors' Lodge safehouse in a red-leaf valley three days east of Port Noctara, is where newly arrived Visitors learn the forms, the customs and which spices to avoid; a newcomer claims a world unknown to the Lodge. The Horned Fiend Hills, scrubby basalt hills in the east toward the Ash Plains, run along the road to Waystation Seven, with a burnt orchard and an Army firebreak; something has driven the fiends from the plains onto the road.\n\nFitted-basalt roads run from the port to Ember Springs, three days south on foot, Waystation Seven, six east, and Duskhollow, four or five north; waystations house westerners showing a Writ or Guild Card. Carriages: Ember Springs three days for 8 Gold with a bath stop, Waystation Seven four and a half for 10, Duskhollow three for 12; the Academy carriage runs from the Castle in half a day for 6, students with forms only, and a salvagers' boat runs to Stiltwreck in a day for 8, Writ checked on return. The four-day crossing from Port Town Marisol costs 50 Gold with cabin and meals, or 24 a leg from Halfway Isle. Teleport circles in the Castle's city and Port Noctara serve licensed users at 100 Gold.\n\nBy band: D in the valleys around the Rest and in the Apologies; C hellhounds on the plateau; B to A horned fiends and the big packs in the Hills. The Demon Lord's Army runs the coast as police, customs and government in one. No formal war with Verdania has been fought in a decade, yet officers talk of a march west; The Visitors' Lodge shelters Visitors from both sides. The Houses of the Long Night lend the Castle money and opinions and invite it to balls fifty years ahead.\n\nNeighboring regions: Night Forests to the north, Ash Plains to the east, Hot Spring Valleys to the south and Eastern Sea Approaches to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/730ba8fb-2c7d-4398-84a2-53f1650b3a0e.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 95
+      },
+      "FactionPresence": {
+        "factionIds": [
           "Demon Lord's Army",
           "Adventurer's Guild",
           "The Visitors' Lodge",
           "Black Market Syndicate",
           "Houses of the Long Night"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 95
-        },
-        "basicInfo": "[Frontier · High] The Basalt Coast is the Demon Continent's western shore, where the four-day crossing from Marisol ends at black basalt cliffs, columns of hexagonal stone standing in the surf and beaches of dark volcanic sand. Behind the cliffs, a basalt plateau rises in steps, cut by short valleys of red-leaf trees that glow blue along the roads at night. Days are hard and bright, dusks are purple, the Night of the Red Moon crimson; summer is long, hot and dry, the ash-gray winter mostly wind. This is the continent's front door and its most diverse coast: demons and half-demons, oni porters, dark elf clerks, dragonkin officers, lizardfolk marines, old-house vampires, undead archivists, beastkin who left the Kingdom, awakened monsters and a stared-at few human traders and Visitors. Off the roads D- to A-rank monsters prowl; sea serpents are routine offshore.\n\nPort Noctara, the one licensed port, lies in the west; anyone who leaves it without a Demon Lord's Writ is escorted, politely, wherever they go, and smugglers use sea caves to its north. The Demon Lord's Castle and its fortress city stand on the plateau 40 km north-northeast of the port, up a single switchback road; a Verdanian Hero taken thirty years ago is still said to be a guest there. The Basalt Academy of the Dark Arts, a black-stone campus half a day east of the Castle, teaches curses, summoning and the long paperwork of the office to students of every race over eighteen; half the curriculum is form-filling and the 'evil' classes are mostly about consequences. A Verdanian exchange student has enrolled unannounced, and the War Council wants to know who sent her. The Dungeon of Sincere Apologies, a D-rank dungeon in a basalt gully a day south of the Castle, triggers every trap with a written apology and bows before every attack, and the Guild grades it gently; its newest notes carry names, as if it were confessing. Basalt Organ Shore, hollow columns in the Eastern Sea Approaches west of the port, pipes chords day and night, with harpies on the stacks and a blowhole that fires spray thirty meters at high tide; lately it plays a melody each flood tide and the harpies sing along. Redleaf Visitors' Rest, a Visitors' Lodge safehouse in a red-leaf valley three days east of Port Noctara, is where newly arrived Visitors learn the forms, the customs and which spices to avoid; a newcomer claims a world unknown to the Lodge. The Horned Fiend Hills, scrubby basalt hills in the east toward the Ash Plains, run along the road to Waystation Seven, with a burnt orchard and an Army firebreak; something has driven the fiends from the plains onto the road.\n\nFitted-basalt roads run from the port to Ember Springs, three days south on foot, Waystation Seven, six east, and Duskhollow, four or five north; waystations house westerners showing a Writ or Guild Card. Carriages: Ember Springs three days for 8 Gold with a bath stop, Waystation Seven four and a half for 10, Duskhollow three for 12; the Academy carriage runs from the Castle in half a day for 6, students with forms only, and a salvagers' boat runs to Stiltwreck in a day for 8, Writ checked on return. The four-day crossing from Port Town Marisol costs 50 Gold with cabin and meals, or 24 a leg from Halfway Isle. Teleport circles in the Castle's city and Port Noctara serve licensed users at 100 Gold.\n\nBy band: D in the valleys around the Rest and in the Apologies; C hellhounds on the plateau; B to A horned fiends and the big packs in the Hills. The Demon Lord's Army runs the coast as police, customs and government in one. No formal war with Verdania has been fought in a decade, yet officers talk of a march west; The Visitors' Lodge shelters Visitors from both sides. The Houses of the Long Night lend the Castle money and opinions and invite it to balls fifty years ahead.\n\nNeighboring regions: Night Forests to the north, Ash Plains to the east, Hot Spring Valleys to the south and Eastern Sea Approaches to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/730ba8fb-2c7d-4398-84a2-53f1650b3a0e.jpg"
-          }
-        },
-        "initialKnown": true
-      },
-      "Order": {
-        "order": 25
+        ]
       }
     }
   }

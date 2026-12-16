@@ -3,23 +3,31 @@
     "id": "Pearl Cache",
     "components": {
       "Area": {
-        "description": "A small dry nook lies behind the Throne Pool, reached through a crack a person must turn sideways to pass, with a floor of white sand heaped against the walls in drifts. Pearls lie in the sand like hail, ranging from seed pearls to one or two the size of cherries; lost lures of brass and feather hang from the walls on threads of weed, beside coins, a pocket knife and a brass bell. Propped against the back wall stands a boat's name board, painted blue with white letters and an eagle and a number in bronze. A chest of pale coral re-forms in the corner each month. It is quiet and smells of salt. Taking more than one handful of pearls makes the sand slide and the crack begin to close.",
-        "paths": [
-          "Throne Pool"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98b103d7-cf95-4091-a79a-c42adf8f3b3c.png"
-          }
-        },
+        "parentLocation": "Grotto of the Sardine King"
+      },
+      "Name": {
         "name": "Pearl Cache"
+      },
+      "Description": {
+        "text": "A small dry nook lies behind the Throne Pool, reached through a crack a person must turn sideways to pass, with a floor of white sand heaped against the walls in drifts. Pearls lie in the sand like hail, ranging from seed pearls to one or two the size of cherries; lost lures of brass and feather hang from the walls on threads of weed, beside coins, a pocket knife and a brass bell. Propped against the back wall stands a boat's name board, painted blue with white letters and an eagle and a number in bronze. A chest of pale coral re-forms in the corner each month. It is quiet and smells of salt. Taking more than one handful of pearls makes the sand slide and the crack begin to close."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/98b103d7-cf95-4091-a79a-c42adf8f3b3c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Throne Pool"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Battle-Mage Range",
     "components": {
       "Area": {
-        "description": "A walled range of packed earth half a kilometer long is divided into numbered posts by low stone walls, with targets of iron, stone and straw at measured distances, many scorched black, melted or frozen. Earth berms rise at the far end, pitted with craters. Cadets in gray with red sashes stand at the posts and cast on an instructor's whistle: fire, ice, lightning and earth in timed volleys, while an instructor on a tower records hits with flags. A licensed post costs outsiders 3 Gold an hour. Hazard: the whistle is the only signal, a spell cast out of turn is a severe offense, and walking downrange between whistles is very nearly fatal.",
-        "paths": [
+        "parentLocation": "Imperial Collegium of War"
+      },
+      "Name": {
+        "name": "Battle-Mage Range"
+      },
+      "Description": {
+        "text": "A walled range of packed earth half a kilometer long is divided into numbered posts by low stone walls, with targets of iron, stone and straw at measured distances, many scorched black, melted or frozen. Earth berms rise at the far end, pitted with craters. Cadets in gray with red sashes stand at the posts and cast on an instructor's whistle: fire, ice, lightning and earth in timed volleys, while an instructor on a tower records hits with flags. A licensed post costs outsiders 3 Gold an hour. Hazard: the whistle is the only signal, a spell cast out of turn is a severe offense, and walking downrange between whistles is very nearly fatal."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c45fe7f-4856-4404-a9ce-05cfe6542b3f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lecture Amphitheatre",
           "Siege Sandpit"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c45fe7f-4856-4404-a9ce-05cfe6542b3f.png"
-          }
-        },
-        "name": "Battle-Mage Range"
+        ]
       }
     }
   }

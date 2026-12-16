@@ -3,23 +3,31 @@
     "id": "Cellar Hideout",
     "components": {
       "Area": {
-        "description": "A damp vaulted cellar lies under the tower, reached by a stone stair behind the hearth, lit by a lantern and two candles in bottles, and smelling of earth, pepper and wet wool. Loot is stacked along the walls on planks and sorted by flag: Verdanian goods against the east wall under a blue rag, Imperial goods against the west wall under a red rag, and anything unclear in the middle. Crates of Imperial pepper with pasted-on Verdanian labels stand by the stair. A clerk's desk in the corner holds the account books, a box of informers' notes and a rolled charter in a leather tube. The crew meets here when something goes wrong. Water seeps in after rain, the lantern smokes, and the floor slopes so that a dropped coin always rolls to the Imperial side.",
-        "paths": [
-          "Flag Cupboard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0905e40-5834-4a7d-a122-1af2d60ef69a.png"
-          }
-        },
+        "parentLocation": "Turncoat Tower"
+      },
+      "Name": {
         "name": "Cellar Hideout"
+      },
+      "Description": {
+        "text": "A damp vaulted cellar lies under the tower, reached by a stone stair behind the hearth, lit by a lantern and two candles in bottles, and smelling of earth, pepper and wet wool. Loot is stacked along the walls on planks and sorted by flag: Verdanian goods against the east wall under a blue rag, Imperial goods against the west wall under a red rag, and anything unclear in the middle. Crates of Imperial pepper with pasted-on Verdanian labels stand by the stair. A clerk's desk in the corner holds the account books, a box of informers' notes and a rolled charter in a leather tube. The crew meets here when something goes wrong. Water seeps in after rain, the lantern smokes, and the floor slopes so that a dropped coin always rolls to the Imperial side."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0905e40-5834-4a7d-a122-1af2d60ef69a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Flag Cupboard"
+        ]
       }
     }
   }

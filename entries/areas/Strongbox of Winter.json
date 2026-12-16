@@ -3,23 +3,31 @@
     "id": "Strongbox of Winter",
     "components": {
       "Area": {
-        "description": "The narrow strongroom lies under the captain's cabin, reached by a hatch under the chart table and a ladder of frozen rungs, with its walls lined with iron plates furred white. In the middle, bolted to the deck, sits a sea-chest-sized iron strongbox, frozen shut inside a block of blue ice that glows from within, with the Dungeon Core's light pulsing through it like a slow heartbeat. Around it lie the ship's lost log in a waxed canvas cover, a few chests that re-form monthly with silver and old cores, and frozen coins. Breaking the ice takes hours or a great deal of fire. The cold here burns exposed skin, and the hull timbers on this deck have started, faintly, to drip.",
-        "paths": [
-          "Ice Captain's Cabin"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3a5de3b-c9c8-410c-85c4-b052034af63e.png"
-          }
-        },
+        "parentLocation": "The Frozen Galleon"
+      },
+      "Name": {
         "name": "Strongbox of Winter"
+      },
+      "Description": {
+        "text": "The narrow strongroom lies under the captain's cabin, reached by a hatch under the chart table and a ladder of frozen rungs, with its walls lined with iron plates furred white. In the middle, bolted to the deck, sits a sea-chest-sized iron strongbox, frozen shut inside a block of blue ice that glows from within, with the Dungeon Core's light pulsing through it like a slow heartbeat. Around it lie the ship's lost log in a waxed canvas cover, a few chests that re-form monthly with silver and old cores, and frozen coins. Breaking the ice takes hours or a great deal of fire. The cold here burns exposed skin, and the hull timbers on this deck have started, faintly, to drip."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3a5de3b-c9c8-410c-85c4-b052034af63e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Ice Captain's Cabin"
+        ]
       }
     }
   }

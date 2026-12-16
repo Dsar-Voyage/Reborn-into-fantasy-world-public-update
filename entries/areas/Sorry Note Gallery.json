@@ -3,24 +3,32 @@
     "id": "Sorry Note Gallery",
     "components": {
       "Area": {
-        "description": "The third floor is a long gallery of black stone whose walls are papered from floor to ceiling with apology notes on thin gray paper, overlapping like scales, written in a shaky, careful script and pinned with thorns. Lanterns of pale glass hang at intervals and the notes stir in a draft nobody can trace. Stone golems at D stand in alcoves and step out only if a note is torn. Readers come for the notes, scholars copy them, and parties who stop to read are rarely attacked, because the golems wait politely until they finish. Most notes apologize for small harms. The newest wall near the stair down is different: it carries 41 notes in an older hand, each signed with a name, and the golems will not let anyone take one.",
-        "paths": [
+        "parentLocation": "The Dungeon of Sincere Apologies"
+      },
+      "Name": {
+        "name": "Sorry Note Gallery"
+      },
+      "Description": {
+        "text": "The third floor is a long gallery of black stone whose walls are papered from floor to ceiling with apology notes on thin gray paper, overlapping like scales, written in a shaky, careful script and pinned with thorns. Lanterns of pale glass hang at intervals and the notes stir in a draft nobody can trace. Stone golems at D stand in alcoves and step out only if a note is torn. Readers come for the notes, scholars copy them, and parties who stop to read are rarely attacked, because the golems wait politely until they finish. Most notes apologize for small harms. The newest wall near the stair down is different: it carries 41 notes in an older hand, each signed with a name, and the golems will not let anyone take one."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37d809b3-2a67-4342-a872-1c9ced38bf2c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Regrettable Trap Corridor",
           "Compensation Fountain"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37d809b3-2a67-4342-a872-1c9ced38bf2c.png"
-          }
-        },
-        "name": "Sorry Note Gallery"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Watch Spire",
     "components": {
       "Area": {
-        "description": "A needle of bare rock rises fifty paces above the Eyrie, reached by an iron ladder pinned into the stone and topped with a railed platform barely wide enough for two. A great brass horn on a swivel points down the valleys, and a spyglass on a stand looks northeast to the white fang of Skyfang Peak. A rider in a sheepskin coat keeps watch for wyverns, blowing one long note for a wyvern, two for a flight and three for anything bigger, which has happened once. Wind screams around the rock day and night. Hazard: ice forms on the ladder rungs without warning, and the duty rider is tied to the rail at all times.",
-        "paths": [
-          "Landing Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ed973e6-15dd-4dc0-b162-4b0dfdee3049.png"
-          }
-        },
+        "parentLocation": "Eyrie of the Ninth Wing"
+      },
+      "Name": {
         "name": "Watch Spire"
+      },
+      "Description": {
+        "text": "A needle of bare rock rises fifty paces above the Eyrie, reached by an iron ladder pinned into the stone and topped with a railed platform barely wide enough for two. A great brass horn on a swivel points down the valleys, and a spyglass on a stand looks northeast to the white fang of Skyfang Peak. A rider in a sheepskin coat keeps watch for wyverns, blowing one long note for a wyvern, two for a flight and three for anything bigger, which has happened once. Wind screams around the rock day and night. Hazard: ice forms on the ladder rungs without warning, and the duty rider is tied to the rail at all times."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ed973e6-15dd-4dc0-b162-4b0dfdee3049.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Landing Ledge"
+        ]
       }
     }
   }

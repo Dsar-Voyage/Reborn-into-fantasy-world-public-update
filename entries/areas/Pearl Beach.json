@@ -3,25 +3,33 @@
     "id": "Pearl Beach",
     "components": {
       "Area": {
-        "description": "Pearl Beach is a long curve of fine white sand on the largest sandbar's inner face, sloping gently into bottle-glass water. Coral and teal parasols stand in rows, a volleyball net hangs between two whalebone posts and a line of driftwood changing huts with canvas doors stands atop the beach under a board of rules in two scripts. Visitors in swimsuits, rash guards and beach wraps arrive with the morning boat, play volleyball and build sand-sculptures through the afternoon, and gather for sunset. A merfolk lifeguard in a sea-silk vest watches from a tall shell chair. The sand grows hot by noon, and the only shade is rented.",
-        "paths": [
+        "parentLocation": "Mermaid Lagoon"
+      },
+      "Name": {
+        "name": "Pearl Beach"
+      },
+      "Description": {
+        "text": "Pearl Beach is a long curve of fine white sand on the largest sandbar's inner face, sloping gently into bottle-glass water. Coral and teal parasols stand in rows, a volleyball net hangs between two whalebone posts and a line of driftwood changing huts with canvas doors stands atop the beach under a board of rules in two scripts. Visitors in swimsuits, rash guards and beach wraps arrive with the morning boat, play volleyball and build sand-sculptures through the afternoon, and gather for sunset. A merfolk lifeguard in a sea-silk vest watches from a tall shell chair. The sand grows hot by noon, and the only shade is rented."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2568f5-1c6c-4576-a09f-06c3dcf06268.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sandbar Pavilion",
           "Coral Gardens",
           "Tide Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2568f5-1c6c-4576-a09f-06c3dcf06268.png"
-          }
-        },
-        "name": "Pearl Beach"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Overtime Corridor",
     "components": {
       "Area": {
-        "description": "A long corridor of black glass is cracked with orange light, its walls lined with roster boards stretching into the distance, every one adding another shift. A clock at each end runs in a different direction, and the lanterns flicker as if tired. Things in Army helmets march up and down in perfect step, and none looks as if it has slept.",
-        "paths": [
+        "parentLocation": "The Ash Plains Duty Roster"
+      },
+      "Name": {
+        "name": "Overtime Corridor"
+      },
+      "Description": {
+        "text": "A long corridor of black glass is cracked with orange light, its walls lined with roster boards stretching into the distance, every one adding another shift. A clock at each end runs in a different direction, and the lanterns flicker as if tired. Things in Army helmets march up and down in perfect step, and none looks as if it has slept."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ef06d98-9562-439e-a61f-1ed311b99751.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lunch Break Bunker",
           "Watch Commander's Box"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4ef06d98-9562-439e-a61f-1ed311b99751.png"
-          }
-        },
-        "name": "Overtime Corridor"
+        ]
       }
     }
   }

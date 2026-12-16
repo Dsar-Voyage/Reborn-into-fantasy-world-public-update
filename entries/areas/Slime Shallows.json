@@ -3,24 +3,32 @@
     "id": "Slime Shallows",
     "components": {
       "Area": {
-        "description": "Warm, waist-deep shallows lie on the bars' sheltered southern side, with water bath-warm by noon and so clear that the white sand glows. Sea slimes, F rank and translucent blue-green, bask by the hundred like floating jellies, stacking on one another in the sun, and a careless wader comes out with three stuck to each leg. Guild clearers in rash guards work through them with buckets and nets, paid a copper a slime and half a Gold a jar of jelly at Halfway Isle. Needle urchins cluster on coral heads among the seagrass. Young merfolk from the Lagoon race through to scatter the slimes. The water here is so calm that a dropped coin can be seen from the surface and the slimes always get to it first.",
-        "paths": [
+        "parentLocation": "The Wandering Sandbars"
+      },
+      "Name": {
+        "name": "Slime Shallows"
+      },
+      "Description": {
+        "text": "Warm, waist-deep shallows lie on the bars' sheltered southern side, with water bath-warm by noon and so clear that the white sand glows. Sea slimes, F rank and translucent blue-green, bask by the hundred like floating jellies, stacking on one another in the sun, and a careless wader comes out with three stuck to each leg. Guild clearers in rash guards work through them with buckets and nets, paid a copper a slime and half a Gold a jar of jelly at Halfway Isle. Needle urchins cluster on coral heads among the seagrass. Young merfolk from the Lagoon race through to scatter the slimes. The water here is so calm that a dropped coin can be seen from the surface and the slimes always get to it first."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88160034-6bba-430d-becb-a3e488fba241.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Moving Bars",
           "Sunbathing Spit"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88160034-6bba-430d-becb-a3e488fba241.png"
-          }
-        },
-        "name": "Slime Shallows"
+        ]
       }
     }
   }

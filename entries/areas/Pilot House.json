@@ -3,24 +3,32 @@
     "id": "Pilot House",
     "components": {
       "Area": {
-        "description": "A squat hut of gray hull planking stands on the town's southern edge, its roof a capsized longboat with the keel still on top, and a slate on the door lists which pilots are in and which are drowned, the second list kept short. Inside, reef pilots sit at a long table over cups of kelp tea and hand-drawn charts of the spurs pinned under glass, each chart signed and dated because the reef moves. A pilot costs 10 Gold a crossing, paid before and not after, and the good ones refuse to take a boat out in fog for any price. Lizardfolk and merfolk pilots outnumber the rest. A string of shark teeth hangs over the door, one per crossing the house has lost, and a bell rings when a boat is overdue.",
-        "paths": [
+        "parentLocation": "Stiltwreck"
+      },
+      "Name": {
+        "name": "Pilot House"
+      },
+      "Description": {
+        "text": "A squat hut of gray hull planking stands on the town's southern edge, its roof a capsized longboat with the keel still on top, and a slate on the door lists which pilots are in and which are drowned, the second list kept short. Inside, reef pilots sit at a long table over cups of kelp tea and hand-drawn charts of the spurs pinned under glass, each chart signed and dated because the reef moves. A pilot costs 10 Gold a crossing, paid before and not after, and the good ones refuse to take a boat out in fog for any price. Lizardfolk and merfolk pilots outnumber the rest. A string of shark teeth hangs over the door, one per crossing the house has lost, and a bell rings when a boat is overdue."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7aa46b59-5337-4e36-8507-4f8f67a5420f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wreckwood Platforms",
           "Diving Pier"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7aa46b59-5337-4e36-8507-4f8f67a5420f.png"
-          }
-        },
-        "name": "Pilot House"
+        ]
       }
     }
   }

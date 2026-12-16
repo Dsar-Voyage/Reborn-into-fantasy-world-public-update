@@ -3,23 +3,31 @@
     "id": "Lightning Gate",
     "components": {
       "Area": {
-        "description": "The gate is a narrow cleft in the peak's southern flank, three paces wide and fifty high, its walls lined with fused glass in green and black that crackles with standing charge. The air tastes of copper and smells of struck stone. Blue sparks crawl along every edge, hair stands on end at the threshold, and a party's own breath arcs. Storm elementals (S), walking columns of cloud lit from inside, drift out of the cleft at dusk and back at dawn. Old pitons of wood and horn mark the climb up from the scree, and a weathered Guild post at the foot carries one painted plank reading 'do not, really', with room for more. Inside the cleft, every footstep rings like a bell.",
-        "paths": [
-          "Hall of Echoes"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbe4a22b-5005-4ea7-9206-1046df1c0bac.png"
-          }
-        },
+        "parentLocation": "The Storm Throne"
+      },
+      "Name": {
         "name": "Lightning Gate"
+      },
+      "Description": {
+        "text": "The gate is a narrow cleft in the peak's southern flank, three paces wide and fifty high, its walls lined with fused glass in green and black that crackles with standing charge. The air tastes of copper and smells of struck stone. Blue sparks crawl along every edge, hair stands on end at the threshold, and a party's own breath arcs. Storm elementals (S), walking columns of cloud lit from inside, drift out of the cleft at dusk and back at dawn. Old pitons of wood and horn mark the climb up from the scree, and a weathered Guild post at the foot carries one painted plank reading 'do not, really', with room for more. Inside the cleft, every footstep rings like a bell."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbe4a22b-5005-4ea7-9206-1046df1c0bac.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Hall of Echoes"
+        ]
       }
     }
   }

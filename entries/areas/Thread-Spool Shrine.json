@@ -3,24 +3,32 @@
     "id": "Thread-Spool Shrine",
     "components": {
       "Area": {
-        "description": "A small round shrine of gray stone stands in the outer ring beneath a slate dome, and parties tie off their threads to an iron ring on a central post before going deeper, so the post is buried in a great colored knot of thousands of strands. The dungeon respects it: no monster crosses its threshold and the minotaurs touch their horns to the wall as they pass. Benches line the walls, a spring runs into a basin, and a box of spare spools left by past parties sits by the door, free to take. Parties rest, rewind and untangle here, and votive horns hang from pegs. A fresh red thread runs from the knot all the way to the maze's center, uncut, tied at the far end to something.",
-        "paths": [
+        "parentLocation": "The Horned Maze"
+      },
+      "Name": {
+        "name": "Thread-Spool Shrine"
+      },
+      "Description": {
+        "text": "A small round shrine of gray stone stands in the outer ring beneath a slate dome, and parties tie off their threads to an iron ring on a central post before going deeper, so the post is buried in a great colored knot of thousands of strands. The dungeon respects it: no monster crosses its threshold and the minotaurs touch their horns to the wall as they pass. Benches line the walls, a spring runs into a basin, and a box of spare spools left by past parties sits by the door, free to take. Parties rest, rewind and untangle here, and votive horns hang from pegs. A fresh red thread runs from the knot all the way to the maze's center, uncut, tied at the far end to something."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09efa2ac-5f27-490a-b6f7-85234f0f0f73.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Horned Gate",
           "Labyrinth Rings"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09efa2ac-5f27-490a-b6f7-85234f0f0f73.png"
-          }
-        },
-        "name": "Thread-Spool Shrine"
+        ]
       }
     }
   }

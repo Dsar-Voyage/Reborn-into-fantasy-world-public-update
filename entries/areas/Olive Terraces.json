@@ -3,24 +3,32 @@
     "id": "Olive Terraces",
     "components": {
       "Area": {
-        "description": "Dry stone terraces climb the headland's landward slope, planted with old olive trees wind-bent into shapes like breaking waves, their silver leaves always rattling. A whitewashed farmhouse with a blue door stands at the top among goat pens and a well; on its gatepost a board carries the League's reward notice for the seal ring and the farmer's own notice beneath it, 'No Climbing Without Asking'. The farmer works the terraces from dawn with a sling at her belt and a pocket of olive stones, and hits harpies, smugglers and League guards with equal accuracy. Olives sell at 1 Gold a basket and water is free. Goats wander everywhere. A harpy steals her spoons every morning at the same hour, and she has started keeping a list.",
-        "paths": [
+        "parentLocation": "Pepperwind Headland"
+      },
+      "Name": {
+        "name": "Olive Terraces"
+      },
+      "Description": {
+        "text": "Dry stone terraces climb the headland's landward slope, planted with old olive trees wind-bent into shapes like breaking waves, their silver leaves always rattling. A whitewashed farmhouse with a blue door stands at the top among goat pens and a well; on its gatepost a board carries the League's reward notice for the seal ring and the farmer's own notice beneath it, 'No Climbing Without Asking'. The farmer works the terraces from dawn with a sling at her belt and a pocket of olive stones, and hits harpies, smugglers and League guards with equal accuracy. Olives sell at 1 Gold a basket and water is free. Goats wander everywhere. A harpy steals her spoons every morning at the same hour, and she has started keeping a list."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33707e90-9c0b-416b-a33c-340f569ec6b2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ruined Lighthouse",
           "Smugglers' Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33707e90-9c0b-416b-a33c-340f569ec6b2.png"
-          }
-        },
-        "name": "Olive Terraces"
+        ]
       }
     }
   }

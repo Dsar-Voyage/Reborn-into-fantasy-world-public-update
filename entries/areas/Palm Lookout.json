@@ -3,24 +3,32 @@
     "id": "Palm Lookout",
     "components": {
       "Area": {
-        "description": "The islet's tallest palm leans out over the reef at the northern end, with a crow's nest of lashed driftwood and sailcloth built into its crown and a rope ladder running up its trunk. A brass spyglass hangs on a hook in the crow's nest, alongside a small bell for warning the beach. The old pirate climbs it every morning and evening to watch for gulls, crabs, weather and, he says, old enemies, and sits up there for an hour at sunset doing nothing. From the top, all the southwest shallows spread out: the Lagoon's sandbars to the north, the cape's lighthouse to the west and the dark line of the deep to the south. The trunk is carved near the top with forty years of tally marks, and a black-hulled schooner is now in view.",
-        "paths": [
+        "parentLocation": "Turtle Rest Islet"
+      },
+      "Name": {
+        "name": "Palm Lookout"
+      },
+      "Description": {
+        "text": "The islet's tallest palm leans out over the reef at the northern end, with a crow's nest of lashed driftwood and sailcloth built into its crown and a rope ladder running up its trunk. A brass spyglass hangs on a hook in the crow's nest, alongside a small bell for warning the beach. The old pirate climbs it every morning and evening to watch for gulls, crabs, weather and, he says, old enemies, and sits up there for an hour at sunset doing nothing. From the top, all the southwest shallows spread out: the Lagoon's sandbars to the north, the cape's lighthouse to the west and the dark line of the deep to the south. The trunk is carved near the top with forty years of tally marks, and a black-hulled schooner is now in view."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46719528-00b1-448a-a13f-830b0e0f8d39.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Nesting Beach",
           "Shaved Ice Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46719528-00b1-448a-a13f-830b0e0f8d39.png"
-          }
-        },
-        "name": "Palm Lookout"
+        ]
       }
     }
   }

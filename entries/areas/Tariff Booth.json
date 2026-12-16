@@ -3,24 +3,32 @@
     "id": "Tariff Booth",
     "components": {
       "Area": {
-        "description": "A squat booth of gray granite stands at the bridge's east end, roofed with stone slabs, with a slot window at chest height for humans and a lower one for dwarves, and a brass bell to ring for service. Beside the window, in an oak frame under glass, the tariff is posted in four pages of tiny black print, the fourth newer and whiter than the rest. Inside, the bridge-dwarf's seat is a high stool among a cashbox, a stamp, an inkpad, a kettle and pigeonholes of receipt books; a trapdoor in the floor leads down to forty years of filed receipts. A stone bench outside serves waiting carters. The road here is cobbled and the wind comes up the gorge cold. Arguing at the window is charged at two coppers a complaint and the dwarf counts sighs as complaints.",
-        "paths": [
+        "parentLocation": "Tollbridge Fourteen"
+      },
+      "Name": {
+        "name": "Tariff Booth"
+      },
+      "Description": {
+        "text": "A squat booth of gray granite stands at the bridge's east end, roofed with stone slabs, with a slot window at chest height for humans and a lower one for dwarves, and a brass bell to ring for service. Beside the window, in an oak frame under glass, the tariff is posted in four pages of tiny black print, the fourth newer and whiter than the rest. Inside, the bridge-dwarf's seat is a high stool among a cashbox, a stamp, an inkpad, a kettle and pigeonholes of receipt books; a trapdoor in the floor leads down to forty years of filed receipts. A stone bench outside serves waiting carters. The road here is cobbled and the wind comes up the gorge cold. Arguing at the window is charged at two coppers a complaint and the dwarf counts sighs as complaints."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e16811bd-81de-46df-aa11-336143e452da.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Gorge Span",
           "Underbridge Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e16811bd-81de-46df-aa11-336143e452da.png"
-          }
-        },
-        "name": "Tariff Booth"
+        ]
       }
     }
   }

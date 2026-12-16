@@ -3,25 +3,33 @@
     "id": "The Rat Throne",
     "components": {
       "Area": {
-        "description": "The boss chamber is the old Settling Cistern, a round brick vault with a dry central island, where the dungeon core glows dull red in the brickwork high on the wall like an eye. On the island stands a throne of junk built by rats, broken chairs, a cart wheel, a gilded mirror frame, a candelabrum and a bishop's crook, and on it sits a giant rat king, a single pony-sized rat crowned with a bent tiara, its tail knotted into a dozen lesser rats that fight beside it. Swarms pour from the walls whenever it squeals. Graded at the very top of E and growing, it re-forms about ten days after a kill. Deep water rings the island, with a fallen beam as the only way across, and the rats retreat behind it in ranks.",
-        "paths": [
+        "parentLocation": "Aurelis Undersewers"
+      },
+      "Name": {
+        "name": "The Rat Throne"
+      },
+      "Description": {
+        "text": "The boss chamber is the old Settling Cistern, a round brick vault with a dry central island, where the dungeon core glows dull red in the brickwork high on the wall like an eye. On the island stands a throne of junk built by rats, broken chairs, a cart wheel, a gilded mirror frame, a candelabrum and a bishop's crook, and on it sits a giant rat king, a single pony-sized rat crowned with a bent tiara, its tail knotted into a dozen lesser rats that fight beside it. Swarms pour from the walls whenever it squeals. Graded at the very top of E and growing, it re-forms about ten days after a kill. Deep water rings the island, with a fallen beam as the only way across, and the rats retreat behind it in ranks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ecb4a3e0-0156-4721-bd1c-90870fa1fac9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Alchemists' Runoff",
           "Slime Filter Bed",
           "Crown Drain Hoard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ecb4a3e0-0156-4721-bd1c-90870fa1fac9.png"
-          }
-        },
-        "name": "The Rat Throne"
+        ]
       }
     }
   }

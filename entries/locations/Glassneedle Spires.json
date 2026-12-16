@@ -3,49 +3,62 @@
     "id": "Glassneedle Spires",
     "components": {
       "Location": {
-        "name": "Glassneedle Spires",
-        "basicInfo": "The Glassneedle Spires are the needle peaks in the north of the Thunderhead Range, a forest of black and red rock towers hundreds of meters tall, so thin and steep that their tips take lightning nightly and have fused into caps of glowing glass that shine until dawn. Nobody lives here or governs them. There are no roads: Red Iron Hold is about 100 km southwest, four or five days of scrambling over the range; Troll King's Larder is 84 km west; and The Horned Maze is about 105 km south across the border into the Abyssal Highlands, a journey of three hard days. Calmeye Sky Island floats about 31 km to the south-southeast, high above the cloud, and the tallest and darkest peak of the range stands about 66 km south-southeast, where the cloud is always thickest. Post wyverns from Calmeye drop collectors on the Storm Ledge by day for 40 Gold and collect them again for another 40, if they are still there.\n\nBy day the spires are black needles in gray cloud, wet, streaked red with iron and loud with wind that never drops below a gale; at dusk the storm settles on them, the lightning begins, and by midnight every tip is a glowing point of green-white glass under a roof of flickering cloud. The air smells of rain on hot stone. Collectors come for the glass: fulgurite, branching tubes of lightning-glass from the ledges, fetches 30 Gold for a finger-length piece and 400 for an arm-length branch at the Academy's buyers, a hand-sized shard of tip glass fetches 100, and a whole tip brings several thousand. Thunderbird feathers sell for 200 Gold each and thunderbird eggs, laid only on struck glass, go to the Black Market for more than a townhouse.\n\nMonsters here are graded B at least and often worse. Storm harpies (B) hunt the slopes in screaming flocks, storm griffins (B to A) patrol the ridges, frost trolls (B) hold the caves below the ledges, and the thunderbirds that nest on the tallest spires are graded A, the oldest S, with wings of slate-blue feathers and bolts of lightning in their dives. Lightning strikes any metal carried on a ridge after dusk.\n\nWho you meet: a few hardened collectors who winter in the caves, Academy scholars from Calmeye with copper instruments wrapped in leather, Black Market egg hunters pretending to be scholars, and the occasional Visitor who heard about the view. The running gag is the metal check. Collectors climb with wooden pitons, horn buttons, bone buckles and glass knives, and at the Storm Ledge veterans make every newcomer turn out their pockets and throw anything metal off the cliff. Nightly lightning strikes the heap of forgotten spoons, coins and belt buckles at the cliff foot, now fused into a large and rather beautiful sculpture. A slate at the ledge counts collectors who went down the slow way and those who went down the fast way.",
-        "hiddenInfo": "Happening now: one of the spires has stopped taking lightning. Its tip is gone, cut off clean a month ago, and the storm that ought to strike there has begun gathering further south every night, so that the Abyssal Highlands' northern rim now sees bolts it never saw before. The thunderbird that nested on that spire has abandoned the cold glass and is carrying her single egg from spire to spire, looking for a nest that is still struck, attacking everything she passes.\n\nThe structural secrets: the tip was cut and carried off by a Visitor collector from the Abyss camps, the largest tip ever taken, and sold in Port Noctara for 9,000 Gold to a broker who means to sell it on to the Royal Academy. The collector is now spending the money in Haze Market, telling everyone about it. The spires themselves are not mountains but the points of something buried. They ground the range's storms into whatever sits beneath the tallest peak to the southeast, and a spire that stops taking lightning is a chain that has come loose. Calmeye's scholars have measured the charge that is building and do not yet understand it.\n\nIn play: trace the cut tip from the boasting Visitor in Haze Market to the broker in Port Noctara and bring it back up a spire in a gale; guard the wandering thunderbird and her egg until she finds a struck nest, against egg hunters who are already climbing; or escort an Academy team from Calmeye onto the quiet spire at night to measure what is no longer there.",
-        "x": -3,
-        "y": 40,
-        "radius": 5,
-        "region": "Thunderhead Range",
-        "complexityType": "wilderness",
+        "entryAreaId": "Glass Tips",
+        "parentRegion": "Thunderhead Range"
+      },
+      "Order": {
+        "order": 162
+      },
+      "Transform": {
+        "position": {
+          "x": -3,
+          "y": 40
+        }
+      },
+      "Name": {
+        "name": "Glassneedle Spires"
+      },
+      "Description": {
+        "text": "The Glassneedle Spires are the needle peaks in the north of the Thunderhead Range, a forest of black and red rock towers hundreds of meters tall, so thin and steep that their tips take lightning nightly and have fused into caps of glowing glass that shine until dawn. Nobody lives here or governs them. There are no roads: Red Iron Hold is about 100 km southwest, four or five days of scrambling over the range; Troll King's Larder is 84 km west; and The Horned Maze is about 105 km south across the border into the Abyssal Highlands, a journey of three hard days. Calmeye Sky Island floats about 31 km to the south-southeast, high above the cloud, and the tallest and darkest peak of the range stands about 66 km south-southeast, where the cloud is always thickest. Post wyverns from Calmeye drop collectors on the Storm Ledge by day for 40 Gold and collect them again for another 40, if they are still there.\n\nBy day the spires are black needles in gray cloud, wet, streaked red with iron and loud with wind that never drops below a gale; at dusk the storm settles on them, the lightning begins, and by midnight every tip is a glowing point of green-white glass under a roof of flickering cloud. The air smells of rain on hot stone. Collectors come for the glass: fulgurite, branching tubes of lightning-glass from the ledges, fetches 30 Gold for a finger-length piece and 400 for an arm-length branch at the Academy's buyers, a hand-sized shard of tip glass fetches 100, and a whole tip brings several thousand. Thunderbird feathers sell for 200 Gold each and thunderbird eggs, laid only on struck glass, go to the Black Market for more than a townhouse.\n\nMonsters here are graded B at least and often worse. Storm harpies (B) hunt the slopes in screaming flocks, storm griffins (B to A) patrol the ridges, frost trolls (B) hold the caves below the ledges, and the thunderbirds that nest on the tallest spires are graded A, the oldest S, with wings of slate-blue feathers and bolts of lightning in their dives. Lightning strikes any metal carried on a ridge after dusk.\n\nWho you meet: a few hardened collectors who winter in the caves, Academy scholars from Calmeye with copper instruments wrapped in leather, Black Market egg hunters pretending to be scholars, and the occasional Visitor who heard about the view. The running gag is the metal check. Collectors climb with wooden pitons, horn buttons, bone buckles and glass knives, and at the Storm Ledge veterans make every newcomer turn out their pockets and throw anything metal off the cliff. Nightly lightning strikes the heap of forgotten spoons, coins and belt buckles at the cliff foot, now fused into a large and rather beautiful sculpture. A slate at the ledge counts collectors who went down the slow way and those who went down the fast way."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 60,
-          "max": 95
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: one of the spires has stopped taking lightning. Its tip is gone, cut off clean a month ago, and the storm that ought to strike there has begun gathering further south every night, so that the Abyssal Highlands' northern rim now sees bolts it never saw before. The thunderbird that nested on that spire has abandoned the cold glass and is carrying her single egg from spire to spire, looking for a nest that is still struck, attacking everything she passes.\n\nThe structural secrets: the tip was cut and carried off by a Visitor collector from the Abyss camps, the largest tip ever taken, and sold in Port Noctara for 9,000 Gold to a broker who means to sell it on to the Royal Academy. The collector is now spending the money in Haze Market, telling everyone about it. The spires themselves are not mountains but the points of something buried. They ground the range's storms into whatever sits beneath the tallest peak to the southeast, and a spire that stops taking lightning is a chain that has come loose. Calmeye's scholars have measured the charge that is building and do not yet understand it.\n\nIn play: trace the cut tip from the boasting Visitor in Haze Market to the broker in Port Noctara and bring it back up a spire in a gale; guard the wandering thunderbird and her egg until she finds a struck nest, against egg hunters who are already climbing; or escort an Academy team from Calmeye onto the quiet spire at night to measure what is no longer there."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12a32eb8-cc9c-4c9b-818e-73267befcc34.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 60,
+        "max": 95
+      },
+      "VisualTags": {
+        "tags": [
           "black needle peaks with glowing glass tips",
           "lightning over a forest of spires",
           "thunderbirds with slate-blue wings",
           "ledges covered in branching glass tubes",
           "climbers roped with wooden pitons"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12a32eb8-cc9c-4c9b-818e-73267befcc34.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Glass Tips": true,
-          "Thunderbird Nests": true,
-          "Storm Ledge": true,
-          "Fulgurite Fields": true
-        }
+        ]
       },
-      "Order": {
-        "order": 162
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

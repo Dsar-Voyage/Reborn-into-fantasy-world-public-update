@@ -3,24 +3,32 @@
     "id": "Moonlamp Glade",
     "components": {
       "Area": {
-        "description": "The way in opens into a glade floored in deep moss the color of old bottles, under trunks so tall the canopy is a gray ceiling of mist far overhead. Moonlamps hang from the lowest branches, still higher than a temple roof: pale globes of captured moonlight in cages of grown wood, each throwing a pool of silver on the moss, and none has ever gone out. A ranger post stands at the southern edge, a platform grown into a buttress root with the bark strip of acceptable reasons nailed to it. Pilgrims wait on a fallen log while the rangers decide. Fallen moonlamp leaves lie silver-veined on the moss; they may be picked up, never plucked, and the rangers count.",
-        "paths": [
+        "parentLocation": "The Eldest Grove"
+      },
+      "Name": {
+        "name": "Moonlamp Glade"
+      },
+      "Description": {
+        "text": "The way in opens into a glade floored in deep moss the color of old bottles, under trunks so tall the canopy is a gray ceiling of mist far overhead. Moonlamps hang from the lowest branches, still higher than a temple roof: pale globes of captured moonlight in cages of grown wood, each throwing a pool of silver on the moss, and none has ever gone out. A ranger post stands at the southern edge, a platform grown into a buttress root with the bark strip of acceptable reasons nailed to it. Pilgrims wait on a fallen log while the rangers decide. Fallen moonlamp leaves lie silver-veined on the moss; they may be picked up, never plucked, and the rangers count."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/264cfa92-d8a9-47d3-9251-e5b94038e3bb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Warden's Ring",
           "Root Bridge Gully"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/264cfa92-d8a9-47d3-9251-e5b94038e3bb.png"
-          }
-        },
-        "name": "Moonlamp Glade"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Ice-Fall Stair",
     "components": {
       "Area": {
-        "description": "Floors four to six form a great spiral shaft where frozen waterfalls hang in pale blue columns and a stair of ice steps, roughened by the miners' picks and fixed with iron pins and rope, winds down around them past dark crevasses. Ledges open onto side caves full of icicles. Frost trolls (B), gray-white and furred with frost, wait above the stair in the frozen falls and drop on parties. The cold here burns, and lantern oil thickens. Cutters take long columns of the clearest ice for the halls' great tables. Hazard: the stair's pins are rechecked each morning, and every morning a few have been pulled out by something with large hands.",
-        "paths": [
+        "parentLocation": "Glacierheart Vault"
+      },
+      "Name": {
+        "name": "Ice-Fall Stair"
+      },
+      "Description": {
+        "text": "Floors four to six form a great spiral shaft where frozen waterfalls hang in pale blue columns and a stair of ice steps, roughened by the miners' picks and fixed with iron pins and rope, winds down around them past dark crevasses. Ledges open onto side caves full of icicles. Frost trolls (B), gray-white and furred with frost, wait above the stair in the frozen falls and drop on parties. The cold here burns, and lantern oil thickens. Cutters take long columns of the clearest ice for the halls' great tables. Hazard: the stair's pins are rechecked each morning, and every morning a few have been pulled out by something with large hands."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/95d0f8cd-44a0-4265-b84a-9ae671612869.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blue Galleries",
           "Troll Warren"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/95d0f8cd-44a0-4265-b84a-9ae671612869.png"
-          }
-        },
-        "name": "Ice-Fall Stair"
+        ]
       }
     }
   }

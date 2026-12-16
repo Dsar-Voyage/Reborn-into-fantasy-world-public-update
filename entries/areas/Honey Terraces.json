@@ -3,24 +3,32 @@
     "id": "Honey Terraces",
     "components": {
       "Area": {
-        "description": "Terraces of dry-stone walls step down the slope from the convent wall to the lake, each terrace holding a row of straw and timber beehives painted white, with lavender, thyme and clover planted between them and a narrow stone stair running down through the middle. Sisters in white veils and long gloves tend the hives with smoke pots and wooden frames, singing low because the bees prefer it. The honey store, a squat stone building with a thick door at the top terrace, holds the season's wax-sealed jars. The gate shop sells a jar for 3 Gold. The terraces hum all summer and glitter with bees; in high summer killer bees from the orchards raid the hives, and the sisters have strong feelings on the matter. Visitors who run on the stair get stung.",
-        "paths": [
+        "parentLocation": "Lakeshore Convent"
+      },
+      "Name": {
+        "name": "Honey Terraces"
+      },
+      "Description": {
+        "text": "Terraces of dry-stone walls step down the slope from the convent wall to the lake, each terrace holding a row of straw and timber beehives painted white, with lavender, thyme and clover planted between them and a narrow stone stair running down through the middle. Sisters in white veils and long gloves tend the hives with smoke pots and wooden frames, singing low because the bees prefer it. The honey store, a squat stone building with a thick door at the top terrace, holds the season's wax-sealed jars. The gate shop sells a jar for 3 Gold. The terraces hum all summer and glitter with bees; in high summer killer bees from the orchards raid the hives, and the sisters have strong feelings on the matter. Visitors who run on the stair get stung."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a48a455-04cb-4ad4-8bd8-c531c98bd250.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Healing Hall",
           "Curfew Boathouse"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a48a455-04cb-4ad4-8bd8-c531c98bd250.png"
-          }
-        },
-        "name": "Honey Terraces"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Safe Room",
     "components": {
       "Area": {
-        "description": "The square stone chamber stands beside the fifth-floor boss doors, under a faintly glowing door sigil no monster has ever crossed; smaller safe rooms on other floors keep the same rules. A spring runs into a basin, a ring of lanterns never goes out, and scratched benches circle a hearth with a soot-black chimney crack. Forty years of graffiti cover the walls—tally marks, party names and a rule in old handwriting: rest, eat, go home. It is warm and dry, and the core's hum is gentle here. Parties rest here before facing the guardian at any hour, a dead campfire usually waits, and sometimes someone wakes on these benches with no memory of how they arrived.",
-        "paths": [
+        "parentLocation": "The First Dungeon"
+      },
+      "Name": {
+        "name": "Safe Room"
+      },
+      "Description": {
+        "text": "The square stone chamber stands beside the fifth-floor boss doors, under a faintly glowing door sigil no monster has ever crossed; smaller safe rooms on other floors keep the same rules. A spring runs into a basin, a ring of lanterns never goes out, and scratched benches circle a hearth with a soot-black chimney crack. Forty years of graffiti cover the walls—tally marks, party names and a rule in old handwriting: rest, eat, go home. It is warm and dry, and the core's hum is gentle here. Parties rest here before facing the guardian at any hour, a dead campfire usually waits, and sometimes someone wakes on these benches with no memory of how they arrived."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d096903b-ba81-4102-90bf-daf3d9e24c44.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Entrance Hall",
           "First Floor Corridors",
           "Fifth Floor Boss Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d096903b-ba81-4102-90bf-daf3d9e24c44.png"
-          }
-        },
-        "name": "Safe Room"
+        ]
       }
     }
   }

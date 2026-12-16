@@ -3,23 +3,31 @@
     "id": "Unclaimed Cargo",
     "components": {
       "Area": {
-        "description": "The treasure hold lies under the admiral's cabin, a long, dark space of curved ribs, flooded waist-deep, stacked with unclaimed cargo: crates of sealed wine, bolts of sea-silk in oilcloth at 50 Gold, racks of rust-proof cutlasses at 90, C cores at 80 glowing in a net, and purses of old Army silver, a century's back wages, worth about 30 Gold each by weight. Each crate carries a tag addressed to a crewman by name. Kraken spawn nest among the crates and a mimic sits in the shape of the paymaster's second strongbox. The hold restocks each new moon. Salvagers say that the tags change and that a party taking wages tagged for a sailor sometimes finds the purse lighter by exactly what the sailor owed.",
-        "paths": [
-          "Drowned Admiral's Cabin"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2a15ed9-b91c-42f7-8ec4-743b701ebdf3.png"
-          }
-        },
+        "parentLocation": "Galley of the Lost Writ"
+      },
+      "Name": {
         "name": "Unclaimed Cargo"
+      },
+      "Description": {
+        "text": "The treasure hold lies under the admiral's cabin, a long, dark space of curved ribs, flooded waist-deep, stacked with unclaimed cargo: crates of sealed wine, bolts of sea-silk in oilcloth at 50 Gold, racks of rust-proof cutlasses at 90, C cores at 80 glowing in a net, and purses of old Army silver, a century's back wages, worth about 30 Gold each by weight. Each crate carries a tag addressed to a crewman by name. Kraken spawn nest among the crates and a mimic sits in the shape of the paymaster's second strongbox. The hold restocks each new moon. Salvagers say that the tags change and that a party taking wages tagged for a sailor sometimes finds the purse lighter by exactly what the sailor owed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2a15ed9-b91c-42f7-8ec4-743b701ebdf3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Drowned Admiral's Cabin"
+        ]
       }
     }
   }

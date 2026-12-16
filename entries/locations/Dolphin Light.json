@@ -3,50 +3,67 @@
     "id": "Dolphin Light",
     "components": {
       "Location": {
-        "name": "Dolphin Light",
-        "basicInfo": "Dolphin Light is a small lighthouse on a black rock in the northwest of the Southern Sea, on the coastal trade lane that runs between the Confederacy's southern ports and Port Town Marisol. Marisol lies 112 km north-northeast, a day and a quarter by ship; Old Shell Island lies 104 km north, the Chalkmilk Caves a day's sail west, the Kelpwood 21 km northeast and Port Tallyhook 35 km northwest, which coasting captains mention in lowered voices. The rock is a hundred paces across, all black stone, weed and gulls, and holds a squat white tower of three stories, a stone kitchen at its foot and a flight of steps down to the water.\n\nA merfolk keeper runs the light, a broad, silver-scaled man retired from the Court of the Pearl Throne, who keeps a mana lamp burning in the gallery and sleeps in a seawater tank on the ground floor. His real work, though, is the dolphins. A pod of thirty lives around the rock, trained to guide ships through the summer-afternoon squalls that blow up in an hour and pass in another: a ship that rings its bell three times off the rock is met by dolphins, who lead it through the safe water around the reefs with leaps the helmsman can follow even in rain.\n\nThe dolphins expect fish for it, one fish per dolphin per ship, double in a squall, and they keep count. So does the keeper, in chalk on the kitchen wall, and the tallies are compared every evening at the Dolphin Steps, with clicks and splashing when they disagree. The Merchant's Guild pays the keeper 1 Gold for every ship guided and covers the fish bill; the fish arrive weekly from Marisol by boat in barrels and make up the largest single fish order on the coast.\n\nVisitors who come by boat may climb the tower for a copper, buy a cup of fish soup in the kitchen for 1 Gold, or sleep on a pallet by the stove for 2. Coasting captains sometimes put in to pay their respects, and their crews come to feed the dolphins by hand at the steps, which the dolphins permit for a fee in fish. The Adventurer's Guild has posted requests here twice in twenty years, both to chase off kraken spawn (D) that came up the steps; otherwise the dolphins handle young sea serpents (E) themselves, as a pod, without asking for overtime.\n\nThe running gag is the tally. Every captain who has ever been guided past Dolphin Light has a line on the kitchen wall, and the dolphins never forget a short payment. A captain who paid twelve fish for a thirteen-dolphin escort will find, ten years later, that the thirteenth dolphin has waited.\n\nVisitors meet the keeper, coasting captains and their crews, fish-boat men unloading barrels, merfolk relatives of the keeper who surface to gossip, a Guild inspector once a season, and dolphins, who arrive at the steps the moment a barrel is opened.",
-        "hiddenInfo": "Happening now: the dolphins have refused to guide one particular ship, a black-hulled coasting schooner with a merchant's papers and a Marisol registry, three times this month, turning away from it in a squall and leaving it to find the reef passage alone. Its captain has come to the rock in a fury, demanding to know why and offering to pay double. The keeper has told him he does not know, which is true, and has not told him that the dolphins clicked at the schooner the way they click at a kraken.\n\nStructurally, the schooner supplies the crew sinking ships in the Southern Sea, whose attacks are blamed on Port Tallyhook's Union. It carries the crew's food, water and new hull numbers out of Marisol under honest papers, and it has been to the edge of the Kelpwood every ten days. The dolphins smell kraken spawn on its hull and will not lead anything that smells like that through their waters. The keeper's chalk tally, compared against the Guild's ledger of ships guided, would show the schooner's dates exactly, and the Guild's ledger in Marisol is kept by a junior who already asks too many questions. A dolphin with a torn fin, the pod's eldest, has started following the schooner at a distance.\n\nIn play: read the tally against the schooner's sailings and find where it really goes; win the dolphins' trust, at a fair rate in fish, to follow the schooner to the Kelpwood; or keep the furious captain from doing something drastic on the steps when he works out that someone has noticed.",
-        "x": -18,
-        "y": 18,
-        "radius": 2,
-        "region": "Southern Sea",
-        "complexityType": "simple",
+        "entryAreaId": "Dolphin Lamp Gallery",
+        "parentRegion": "Southern Sea"
+      },
+      "Order": {
+        "order": 127
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": 18
+        }
+      },
+      "Name": {
+        "name": "Dolphin Light"
+      },
+      "Description": {
+        "text": "Dolphin Light is a small lighthouse on a black rock in the northwest of the Southern Sea, on the coastal trade lane that runs between the Confederacy's southern ports and Port Town Marisol. Marisol lies 112 km north-northeast, a day and a quarter by ship; Old Shell Island lies 104 km north, the Chalkmilk Caves a day's sail west, the Kelpwood 21 km northeast and Port Tallyhook 35 km northwest, which coasting captains mention in lowered voices. The rock is a hundred paces across, all black stone, weed and gulls, and holds a squat white tower of three stories, a stone kitchen at its foot and a flight of steps down to the water.\n\nA merfolk keeper runs the light, a broad, silver-scaled man retired from the Court of the Pearl Throne, who keeps a mana lamp burning in the gallery and sleeps in a seawater tank on the ground floor. His real work, though, is the dolphins. A pod of thirty lives around the rock, trained to guide ships through the summer-afternoon squalls that blow up in an hour and pass in another: a ship that rings its bell three times off the rock is met by dolphins, who lead it through the safe water around the reefs with leaps the helmsman can follow even in rain.\n\nThe dolphins expect fish for it, one fish per dolphin per ship, double in a squall, and they keep count. So does the keeper, in chalk on the kitchen wall, and the tallies are compared every evening at the Dolphin Steps, with clicks and splashing when they disagree. The Merchant's Guild pays the keeper 1 Gold for every ship guided and covers the fish bill; the fish arrive weekly from Marisol by boat in barrels and make up the largest single fish order on the coast.\n\nVisitors who come by boat may climb the tower for a copper, buy a cup of fish soup in the kitchen for 1 Gold, or sleep on a pallet by the stove for 2. Coasting captains sometimes put in to pay their respects, and their crews come to feed the dolphins by hand at the steps, which the dolphins permit for a fee in fish. The Adventurer's Guild has posted requests here twice in twenty years, both to chase off kraken spawn (D) that came up the steps; otherwise the dolphins handle young sea serpents (E) themselves, as a pod, without asking for overtime.\n\nThe running gag is the tally. Every captain who has ever been guided past Dolphin Light has a line on the kitchen wall, and the dolphins never forget a short payment. A captain who paid twelve fish for a thirteen-dolphin escort will find, ten years later, that the thirteenth dolphin has waited.\n\nVisitors meet the keeper, coasting captains and their crews, fish-boat men unloading barrels, merfolk relatives of the keeper who surface to gossip, a Guild inspector once a season, and dolphins, who arrive at the steps the moment a barrel is opened."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the dolphins have refused to guide one particular ship, a black-hulled coasting schooner with a merchant's papers and a Marisol registry, three times this month, turning away from it in a squall and leaving it to find the reef passage alone. Its captain has come to the rock in a fury, demanding to know why and offering to pay double. The keeper has told him he does not know, which is true, and has not told him that the dolphins clicked at the schooner the way they click at a kraken.\n\nStructurally, the schooner supplies the crew sinking ships in the Southern Sea, whose attacks are blamed on Port Tallyhook's Union. It carries the crew's food, water and new hull numbers out of Marisol under honest papers, and it has been to the edge of the Kelpwood every ten days. The dolphins smell kraken spawn on its hull and will not lead anything that smells like that through their waters. The keeper's chalk tally, compared against the Guild's ledger of ships guided, would show the schooner's dates exactly, and the Guild's ledger in Marisol is kept by a junior who already asks too many questions. A dolphin with a torn fin, the pod's eldest, has started following the schooner at a distance.\n\nIn play: read the tally against the schooner's sailings and find where it really goes; win the dolphins' trust, at a fair rate in fish, to follow the schooner to the Kelpwood; or keep the furious captain from doing something drastic on the steps when he works out that someone has noticed."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/870219f9-667c-427e-94bf-87d3abc9540a.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "small white lighthouse on a black rock",
           "dolphins leaping ahead of a ship in rain",
           "merfolk keeper on stone steps with a fish barrel",
           "chalk tally marks on a kitchen wall",
           "mana lamp glowing in a lighthouse gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/870219f9-667c-427e-94bf-87d3abc9540a.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dolphin Lamp Gallery": true,
-          "Keeper's Kitchen": true,
-          "Dolphin Steps": true
-        }
+        ]
       },
-      "Order": {
-        "order": 127
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild"
+        ]
       }
     }
   }

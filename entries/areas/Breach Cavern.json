@@ -3,24 +3,32 @@
     "id": "Breach Cavern",
     "components": {
       "Area": {
-        "description": "The Breach Cavern is a ragged chamber where the dwarven tunnel breaks into the dungeon: on one side, cut granite and timber props, on the other, smooth glassy stone glowing faintly blue, as if the rock had been poured. The dwarves' last dig lies abandoned at the hole, with picks, a lunch pail and a half-written shift report. The dungeon has copied the safety signs onto its own walls in glowing letters, spelled slightly wrong. A Safe Room niche on the far side, kept monster-free by the dungeon's own rules, is where parties rest and eat. Clay golems shuffle out from the blue side now and then to check helmets.",
-        "paths": [
+        "parentLocation": "Deepforge Mine"
+      },
+      "Name": {
+        "name": "Breach Cavern"
+      },
+      "Description": {
+        "text": "The Breach Cavern is a ragged chamber where the dwarven tunnel breaks into the dungeon: on one side, cut granite and timber props, on the other, smooth glassy stone glowing faintly blue, as if the rock had been poured. The dwarves' last dig lies abandoned at the hole, with picks, a lunch pail and a half-written shift report. The dungeon has copied the safety signs onto its own walls in glowing letters, spelled slightly wrong. A Safe Room niche on the far side, kept monster-free by the dungeon's own rules, is where parties rest and eat. Clay golems shuffle out from the blue side now and then to check helmets."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6b5049c-5b54-423f-9583-83690f136d63.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cart Tunnel",
           "Golem Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6b5049c-5b54-423f-9583-83690f136d63.png"
-          }
-        },
-        "name": "Breach Cavern"
+        ]
       }
     }
   }

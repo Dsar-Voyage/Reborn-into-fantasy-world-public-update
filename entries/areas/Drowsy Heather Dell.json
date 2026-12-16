@@ -3,24 +3,32 @@
     "id": "Drowsy Heather Dell",
     "components": {
       "Area": {
-        "description": "A wide sunken hollow lies carpeted in purple heather, warm as an afternoon in late summer, with bees droning and a soft wind that smells of honey and sleep. Gray felted wool hangs from the walls in drifts like cloud. Sleeping things lie all over the hollow, monsters and sheep curled up together, and some talk in their sleep about numbers.",
-        "paths": [
+        "parentLocation": "The Great Sheep Recount"
+      },
+      "Name": {
+        "name": "Drowsy Heather Dell"
+      },
+      "Description": {
+        "text": "A wide sunken hollow lies carpeted in purple heather, warm as an afternoon in late summer, with bees droning and a soft wind that smells of honey and sleep. Gray felted wool hangs from the walls in drifts like cloud. Sleeping things lie all over the hollow, monsters and sheep curled up together, and some talk in their sleep about numbers."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c500da28-f911-45a4-902d-f1971ebcc7d9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Counting Pens",
           "Hut With Someone Else's Fire"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c500da28-f911-45a4-902d-f1971ebcc7d9.png"
-          }
-        },
-        "name": "Drowsy Heather Dell"
+        ]
       }
     }
   }

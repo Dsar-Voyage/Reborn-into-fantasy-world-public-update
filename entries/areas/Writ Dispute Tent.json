@@ -3,24 +3,32 @@
     "id": "Writ Dispute Tent",
     "components": {
       "Area": {
-        "description": "A long tent of gray felt has its own carpets, cushions, a low table and a samovar, and every Tenthday afternoon the Kin's lawyers and the Army's lawyer meet here to continue the three-century argument over whether nomads need a Demon Lord's Writ to cross the plains. Bound volumes of the proceedings, 301 of them, stand on shelves along one side. Tea and dried figs are served. The Army's lawyer, a gray-bearded demon in black and crimson robes, has his own cushion with his name embroidered on it. Spectators are welcome and the Kin consider it the plains' best entertainment. A ruling has nearly been reached four times, and each time someone has remembered an earlier volume.",
-        "paths": [
+        "parentLocation": "Pumicefall Camp"
+      },
+      "Name": {
+        "name": "Writ Dispute Tent"
+      },
+      "Description": {
+        "text": "A long tent of gray felt has its own carpets, cushions, a low table and a samovar, and every Tenthday afternoon the Kin's lawyers and the Army's lawyer meet here to continue the three-century argument over whether nomads need a Demon Lord's Writ to cross the plains. Bound volumes of the proceedings, 301 of them, stand on shelves along one side. Tea and dried figs are served. The Army's lawyer, a gray-bearded demon in black and crimson robes, has his own cushion with his name embroidered on it. Spectators are welcome and the Kin consider it the plains' best entertainment. A ruling has nearly been reached four times, and each time someone has remembered an earlier volume."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6cb6798-8127-4e4c-8502-ac9c767b24f8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ash Tasters' Circle",
           "Glass Tent Bazaar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6cb6798-8127-4e4c-8502-ac9c767b24f8.png"
-          }
-        },
-        "name": "Writ Dispute Tent"
+        ]
       }
     }
   }

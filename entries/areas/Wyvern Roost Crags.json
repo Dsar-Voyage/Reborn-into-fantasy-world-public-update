@@ -3,24 +3,32 @@
     "id": "Wyvern Roost Crags",
     "components": {
       "Area": {
-        "description": "A row of fang-shaped crags runs along the ridge's middle, each streaked white with droppings and topped with a wyvern basking like a lizard in the hard white sun, wings half open. The gray-green wyverns (C to B) watch the path with yellow eyes; the matriarch, larger and scarred, holds the tallest fang. Bones and fish skeletons litter the ledges, with pieces of rope, a boot and a remarkable collection of lost hats. The toll stones here have been polished smooth by use. Wyvern scale, venom sacs and wing membrane fetch good prices below. Hazard: a wyvern stoops from above and behind, and the first warning is its shadow passing over the snow.",
-        "paths": [
+        "parentLocation": "Sawtooth Traverse"
+      },
+      "Name": {
+        "name": "Wyvern Roost Crags"
+      },
+      "Description": {
+        "text": "A row of fang-shaped crags runs along the ridge's middle, each streaked white with droppings and topped with a wyvern basking like a lizard in the hard white sun, wings half open. The gray-green wyverns (C to B) watch the path with yellow eyes; the matriarch, larger and scarred, holds the tallest fang. Bones and fish skeletons litter the ledges, with pieces of rope, a boot and a remarkable collection of lost hats. The toll stones here have been polished smooth by use. Wyvern scale, venom sacs and wing membrane fetch good prices below. Hazard: a wyvern stoops from above and behind, and the first warning is its shadow passing over the snow."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6def3966-8291-479c-9a0e-91e926b5dc7b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Knife Edge",
           "Halfway Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6def3966-8291-479c-9a0e-91e926b5dc7b.png"
-          }
-        },
-        "name": "Wyvern Roost Crags"
+        ]
       }
     }
   }

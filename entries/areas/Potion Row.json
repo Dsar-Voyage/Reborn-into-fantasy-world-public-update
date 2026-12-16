@@ -3,25 +3,33 @@
     "id": "Potion Row",
     "components": {
       "Area": {
-        "description": "Potion Row is a muddy street of stalls under colored awnings running from the long building to the palisade gate, selling potions at Abyss prices: Low Healing Potion 30 Gold, Mid 120, Mana Potion 45, Antidote 36, Return Scrolls at 150, and dozens of things in unlabeled bottles at prices that depend on the customer's face. Racks of glass vials glitter red, blue and green in the purple light. Alchemists brew on braziers behind the stalls and the street smells of mint, iron and burned sugar, while hawkers shout. A Guild assessor checks one stall a day at random and the other stalls sell their dubious stock that afternoon. Bottles labeled 'storm-safe' are not, and the stall that sells them has been rebuilt four times.",
-        "paths": [
+        "parentLocation": "Haze Market"
+      },
+      "Name": {
+        "name": "Potion Row"
+      },
+      "Description": {
+        "text": "Potion Row is a muddy street of stalls under colored awnings running from the long building to the palisade gate, selling potions at Abyss prices: Low Healing Potion 30 Gold, Mid 120, Mana Potion 45, Antidote 36, Return Scrolls at 150, and dozens of things in unlabeled bottles at prices that depend on the customer's face. Racks of glass vials glitter red, blue and green in the purple light. Alchemists brew on braziers behind the stalls and the street smells of mint, iron and burned sugar, while hawkers shout. A Guild assessor checks one stall a day at random and the other stalls sell their dubious stock that afternoon. Bottles labeled 'storm-safe' are not, and the stall that sells them has been rebuilt four times."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0b29c1b-22d6-45b3-bb88-11ab40e8688b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drop Exchange",
           "Storm Shelter",
           "Bunk Tents"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0b29c1b-22d6-45b3-bb88-11ab40e8688b.png"
-          }
-        },
-        "name": "Potion Row"
+        ]
       }
     }
   }

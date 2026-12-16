@@ -3,24 +3,32 @@
     "id": "Tide Pools",
     "components": {
       "Area": {
-        "description": "At low tide, a shelf of flat black rock on the island's southern shore lies exposed, broken into dozens of clear pools of every size, each caught in old net and holding what the net trapped: crabs, small fish, starfish, anemones, a lobster, and, once, a confused seal. Giant shore crabs, cartwheel-sized and of E rank, defend the larger pools and nip at boots. The net-hunters' children fish here with lines and the stew pot depends on their catch. Glass floats lie wedged in the cracks. At high tide the shelf floods and the pools vanish. The rock is weed-slick and the tide comes back across it faster than a person can walk, so the pickers keep one eye on the sea.",
-        "paths": [
+        "parentLocation": "Isle of Lost Nets"
+      },
+      "Name": {
+        "name": "Tide Pools"
+      },
+      "Description": {
+        "text": "At low tide, a shelf of flat black rock on the island's southern shore lies exposed, broken into dozens of clear pools of every size, each caught in old net and holding what the net trapped: crabs, small fish, starfish, anemones, a lobster, and, once, a confused seal. Giant shore crabs, cartwheel-sized and of E rank, defend the larger pools and nip at boots. The net-hunters' children fish here with lines and the stew pot depends on their catch. Glass floats lie wedged in the cracks. At high tide the shelf floods and the pools vanish. The rock is weed-slick and the tide comes back across it faster than a person can walk, so the pickers keep one eye on the sea."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/888bdc26-f007-4297-ac4d-07adc245a25a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Net Dunes",
           "Driftwood Fort"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/888bdc26-f007-4297-ac4d-07adc245a25a.png"
-          }
-        },
-        "name": "Tide Pools"
+        ]
       }
     }
   }

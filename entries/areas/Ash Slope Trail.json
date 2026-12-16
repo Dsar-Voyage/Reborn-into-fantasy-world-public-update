@@ -3,24 +3,32 @@
     "id": "Ash Slope Trail",
     "components": {
       "Area": {
-        "description": "The pilgrim trail runs from the southern trailhead to the crater rim, climbing in long switchbacks through slopes of loose gray ash and stunted, wind-bent pine, edged with white-painted stones and marked with small stone statues every few hundred paces, each wearing a red knitted cap. A rest hut of timber and bark stands at every hour of the climb, with benches, a water barrel, a kettle and a keeper who sells tea at a copper and noodles at 1 Gold. The lowest hut is the shrine keepers' home. Pilgrims climb in straw hats with wooden staffs and little bells. Ash slides under the feet on the steep sections and fills boots. Fog comes down fast on the upper slope and the painted stones then become the only way up.",
-        "paths": [
+        "parentLocation": "Old Grandmother"
+      },
+      "Name": {
+        "name": "Ash Slope Trail"
+      },
+      "Description": {
+        "text": "The pilgrim trail runs from the southern trailhead to the crater rim, climbing in long switchbacks through slopes of loose gray ash and stunted, wind-bent pine, edged with white-painted stones and marked with small stone statues every few hundred paces, each wearing a red knitted cap. A rest hut of timber and bark stands at every hour of the climb, with benches, a water barrel, a kettle and a keeper who sells tea at a copper and noodles at 1 Gold. The lowest hut is the shrine keepers' home. Pilgrims climb in straw hats with wooden staffs and little bells. Ash slides under the feet on the steep sections and fills boots. Fog comes down fast on the upper slope and the painted stones then become the only way up."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/064fc7b7-198e-40b6-aadf-046678d52ab2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Steam Vents",
           "Monkey Ridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/064fc7b7-198e-40b6-aadf-046678d52ab2.png"
-          }
-        },
-        "name": "Ash Slope Trail"
+        ]
       }
     }
   }

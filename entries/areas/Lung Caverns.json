@@ -3,25 +3,33 @@
     "id": "Lung Caverns",
     "components": {
       "Area": {
-        "description": "The caverns lie beneath the shell's plates, reached by a crack in the moss ridges, where the dungeon has hollowed great curving halls of pale bone-colored shell lit by glowing barnacles. Every hour, now every forty minutes, the caverns breathe: a deep rumble, then a hot wind that blows from the depths strong enough to knock a person flat and roll them toward the openings, followed by a long slow inhale that pulls the other way. Cave bats roost in the ceiling cracks between breaths, E rank and very angry when blown loose. Parties tie ropes to iron pins hammered into the floor by earlier delvers and count the breaths. The air is warm, damp and smells of salt and old fish. Wind-borne rocks are the real hazard.",
-        "paths": [
+        "parentLocation": "Old Shell Island"
+      },
+      "Name": {
+        "name": "Lung Caverns"
+      },
+      "Description": {
+        "text": "The caverns lie beneath the shell's plates, reached by a crack in the moss ridges, where the dungeon has hollowed great curving halls of pale bone-colored shell lit by glowing barnacles. Every hour, now every forty minutes, the caverns breathe: a deep rumble, then a hot wind that blows from the depths strong enough to knock a person flat and roll them toward the openings, followed by a long slow inhale that pulls the other way. Cave bats roost in the ceiling cracks between breaths, E rank and very angry when blown loose. Parties tie ropes to iron pins hammered into the floor by earlier delvers and count the breaths. The air is warm, damp and smells of salt and old fish. Wind-borne rocks are the real hazard."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6bee5cb2-10f3-4366-9599-b9a57a07f7a3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Moss Ridge Corridors",
           "Moss Hut",
           "Dream Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6bee5cb2-10f3-4366-9599-b9a57a07f7a3.png"
-          }
-        },
-        "name": "Lung Caverns"
+        ]
       }
     }
   }

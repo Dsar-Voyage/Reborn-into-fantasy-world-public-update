@@ -3,25 +3,33 @@
     "id": "Lakeside Promenade",
     "components": {
       "Area": {
-        "description": "The promenade is a broad walk of pale paving along the lake through mid-town, lined with clipped lime trees, iron lamp posts and benches facing the water. A green-roofed white bandstand stands at its center, where a brass band plays on summer evenings, and behind it are cafes, an ice cream parlor, a bookseller and the lake warden's office with the silver stag over the door. Mornings bring nobles walking dogs and nurses with prams; afternoons, couples and ice cream; evenings, lanterns, music and promenading in one's best. Gossip moves along it faster than boats. Every summer the regatta grandstand goes up here, facing the course.",
-        "paths": [
+        "parentLocation": "Kestrel Lake"
+      },
+      "Name": {
+        "name": "Lakeside Promenade"
+      },
+      "Description": {
+        "text": "The promenade is a broad walk of pale paving along the lake through mid-town, lined with clipped lime trees, iron lamp posts and benches facing the water. A green-roofed white bandstand stands at its center, where a brass band plays on summer evenings, and behind it are cafes, an ice cream parlor, a bookseller and the lake warden's office with the silver stag over the door. Mornings bring nobles walking dogs and nurses with prams; afternoons, couples and ice cream; evenings, lanterns, music and promenading in one's best. Gossip moves along it faster than boats. Every summer the regatta grandstand goes up here, facing the course."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57757351-6214-4bac-b134-0fe688466624.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Swan Boat Jetty",
           "Kestrel Beach",
           "Villa Shore"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57757351-6214-4bac-b134-0fe688466624.png"
-          }
-        },
-        "name": "Lakeside Promenade"
+        ]
       }
     }
   }

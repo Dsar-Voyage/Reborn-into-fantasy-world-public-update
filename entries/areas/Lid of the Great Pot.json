@@ -3,23 +3,31 @@
     "id": "Lid of the Great Pot",
     "components": {
       "Area": {
-        "description": "A domed chamber of black stone is cracked with red light, its floor forming the rim of a huge iron pot sunk into the rock, with a threshing-floor-broad lid set on top and steam hissing out around its edge. A boat-sized wooden paddle lies beside it. On the lid stands its keeper, an iron construct shaped like a smaller pot, hissing with impatience.",
-        "paths": [
-          "Water Wheel Mill"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20aedac4-f51b-4358-95ca-992cc44b468c.png"
-          }
-        },
+        "parentLocation": "The Rice Cooker Terraces"
+      },
+      "Name": {
         "name": "Lid of the Great Pot"
+      },
+      "Description": {
+        "text": "A domed chamber of black stone is cracked with red light, its floor forming the rim of a huge iron pot sunk into the rock, with a threshing-floor-broad lid set on top and steam hissing out around its edge. A boat-sized wooden paddle lies beside it. On the lid stands its keeper, an iron construct shaped like a smaller pot, hissing with impatience."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20aedac4-f51b-4358-95ca-992cc44b468c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Water Wheel Mill"
+        ]
       }
     }
   }

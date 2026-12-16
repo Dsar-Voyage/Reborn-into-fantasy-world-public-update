@@ -3,24 +3,32 @@
     "id": "Cheat Skill Orchard",
     "components": {
       "Area": {
-        "description": "The orchard covers a south-facing slope where every tree bears fruit all year, with apples, pears, plums, cherries and peaches ripe on the same branches at once, under blossom that never quite falls. The trees stand in perfect rows on mown grass, with ladders, baskets and a small whitewashed fruit store atop the slope. Its owner, a quiet Visitor in a cardigan, refuses to explain how and answers every question about it with an offer of a pear. Fruit costs 1 Gold a basket, and bees from the former general's hives work the blossom. Wasps are a hazard in every season at once, and fruit eaten straight from the tree is so sweet it has made a visiting knight weep.",
-        "paths": [
+        "parentLocation": "Slowbrook Valley"
+      },
+      "Name": {
+        "name": "Cheat Skill Orchard"
+      },
+      "Description": {
+        "text": "The orchard covers a south-facing slope where every tree bears fruit all year, with apples, pears, plums, cherries and peaches ripe on the same branches at once, under blossom that never quite falls. The trees stand in perfect rows on mown grass, with ladders, baskets and a small whitewashed fruit store atop the slope. Its owner, a quiet Visitor in a cardigan, refuses to explain how and answers every question about it with an offer of a pear. Fruit costs 1 Gold a basket, and bees from the former general's hives work the blossom. Wasps are a hazard in every season at once, and fruit eaten straight from the tree is so sweet it has made a visiting knight weep."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa2f32dc-005d-4171-af01-c43ec9d8b1aa.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Valley Road",
           "Hot Spring Cowshed"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa2f32dc-005d-4171-af01-c43ec9d8b1aa.png"
-          }
-        },
-        "name": "Cheat Skill Orchard"
+        ]
       }
     }
   }

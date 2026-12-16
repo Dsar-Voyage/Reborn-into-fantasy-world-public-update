@@ -3,24 +3,32 @@
     "id": "Signal Tower",
     "components": {
       "Area": {
-        "description": "The four-story square tower of black basalt stands at the compound's southeast corner, with a ladder inside, a lookout platform on top under a slate roof, a mast for pennants and a great signal mirror on a swivel. From the platform the Ash Plains spread flat and gray in every direction, the basalt road running north and south, the old road a faint line to the northeast. A watch is kept day and night for the brown line on the southeastern horizon that means an ash storm about two hours off, and when that line appears, gray pennants go up the mast, the mirror flashes to the next post down the road and the horn sounds. A logbook records every storm. The platform's railing is scoured smooth by ash and the wind up here never stops.",
-        "paths": [
+        "parentLocation": "Waystation Seven"
+      },
+      "Name": {
+        "name": "Signal Tower"
+      },
+      "Description": {
+        "text": "The four-story square tower of black basalt stands at the compound's southeast corner, with a ladder inside, a lookout platform on top under a slate roof, a mast for pennants and a great signal mirror on a swivel. From the platform the Ash Plains spread flat and gray in every direction, the basalt road running north and south, the old road a faint line to the northeast. A watch is kept day and night for the brown line on the southeastern horizon that means an ash storm about two hours off, and when that line appears, gray pennants go up the mast, the mirror flashes to the next post down the road and the horn sounds. A logbook records every storm. The platform's railing is scoured smooth by ash and the wind up here never stops."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/143079d3-397a-49a4-a559-7b011c953c95.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Forms Office",
           "Canteen"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/143079d3-397a-49a4-a559-7b011c953c95.png"
-          }
-        },
-        "name": "Signal Tower"
+        ]
       }
     }
   }

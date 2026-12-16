@@ -3,24 +3,32 @@
     "id": "Lost Hours Office",
     "components": {
       "Area": {
-        "description": "Inside a hollow beech stump with a round green door and a window of thin mica, a fairy clerk at a bark desk keeps the market's account of borrowed time in a great ledger, writing with a quill of a wren's feather. People who have stepped into a fairy ring and lost hours or days come here to repay them by working an hour of errands for every hour owed, singing, or telling stories; others, foolishly, come to borrow more, to finish a task or sleep an extra night, at interest. A moss bench outside seats the blinking humans who queue here. A slate over the door gives the current rate: two hours back for one lent. Lately the clerk is anxious and checks the ledger's balance hourly.",
-        "paths": [
+        "parentLocation": "The Toadstool Bazaar"
+      },
+      "Name": {
+        "name": "Lost Hours Office"
+      },
+      "Description": {
+        "text": "Inside a hollow beech stump with a round green door and a window of thin mica, a fairy clerk at a bark desk keeps the market's account of borrowed time in a great ledger, writing with a quill of a wren's feather. People who have stepped into a fairy ring and lost hours or days come here to repay them by working an hour of errands for every hour owed, singing, or telling stories; others, foolishly, come to borrow more, to finish a task or sleep an extra night, at interest. A moss bench outside seats the blinking humans who queue here. A slate over the door gives the current rate: two hours back for one lent. Lately the clerk is anxious and checks the ledger's balance hourly."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d927fc2-124e-4b11-995a-6213d842a08a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spore Lantern Lane",
           "Warden's Toadstool"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d927fc2-124e-4b11-995a-6213d842a08a.png"
-          }
-        },
-        "name": "Lost Hours Office"
+        ]
       }
     }
   }

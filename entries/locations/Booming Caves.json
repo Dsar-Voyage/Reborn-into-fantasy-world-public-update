@@ -3,49 +3,62 @@
     "id": "Booming Caves",
     "components": {
       "Location": {
-        "name": "Booming Caves",
-        "basicInfo": "The Booming Caves are a system of sea caves under the southern cliffs of the Lantern Cape, south of Smugglers' Grotto, where the high tide drives into the chambers and blows back out through a crack in the cliff with a boom like a giant door slamming. Smugglers' Grotto is 43 km north, half a day by boat; Wreckers' Rise is 21 km north, under a day on foot; the Singing Dunes lie 47 km west-north-west along the shore; Cape Lantern Lighthouse is a little under two days east; and Port Town Marisol lies 81 km west-north-west, where on very still nights the booms can be heard faintly across the bay, and the harbor's old women say the cape is knocking.\n\nNobody owns or lives in the caves. The cliff above is covered in gorse and thrift, with a blowhole throwing spray thirty meters up at every boom, a landmark visible for a day's sail. The way in is by boat at half tide through a sea arch, or by a goat path down a gully on the cliff's west side to a ledge of rock steps worn smooth by smugglers' boots. Inside, the main chamber fills and empties with the tide every few minutes, the upper chambers hold a colony of cave bats (E) thick with guano, and the deep tidal pools are a nursery for kraken spawn (D), which come in from the open sea to grow where nothing larger can follow. Giant crabs and urchins work the lower ledges.\n\nSmugglers time their runs by the booms: between two booms lies a window of about four minutes for a boat to slip through the arch, unload on the ledge and slip out, and every crew on the cape keeps a boom-count in its head like a heartbeat. The Black Market Syndicate and the Thieves' Guild both use the caves as an overflow store when the Grotto is watched, by an unspoken agreement over who uses which ledge. The Knight Order's coast patrol knows, and does not like boats in the arch.\n\nThe Adventurer's Guild pays D- and C-rank rates, 60 to 300 Gold, to cull kraken spawn before they reach the trade lanes, to collect bat guano, which the Alchemists' Circle buys at 3 Gold a sack, and to recover goods for whoever lost them, without asking whose. Kraken ink sells at 20 Gold a flask, a spawn's beak at 10. Fishermen say the caves are safe if you count, and nobody who stopped counting is there to disagree.\n\nThere is no shelter, water or welcome: smugglers on the ledge assume visitors are the patrol, and the patrol assumes they are smugglers. The cave bats assume everyone is food.\n\nVisitors encounter smuggling crews counting under their breath, guano collectors in masks, spawn hunters with nets and gaffs, a patrol boat at the arch, and old wreckers from the Rise who come down to listen to the booms and shake their heads.",
-        "hiddenInfo": "Happening now: the booms have changed rhythm. For as long as anyone remembers, the caves have boomed in a steady beat at every tide, but in the last month there is an extra, softer boom between the great ones, off the beat, and the four-minute window has shrunk to three. A Syndicate boat was caught in the arch a week ago and lost its cargo and its mast. The old wreckers at the Rise say it means something has moved in; the smugglers have stopped running; the Syndicate and the Thieves' Guild are each sure the other has blocked a passage to keep the caves to itself, and are about to fight about it on the ledge.\n\nStructurally, something has moved in, and it is suffering. A young sea serpent, E rank and the length of a fishing boat, has wedged itself into the blow passage behind the Boom Hall with a fisherman's drift net wrapped around its jaws and its fins, unable to open its mouth and too weak to swim out against the tide. Its breathing makes the extra boom, while the narrowed passage shortens the window. The kraken spawn in the pool have kept away from it out of instinct. It will die in a few weeks, and when it does, the full-grown serpent that has been circling the cape since serpent season began, C rank and very large, will come in to find it.\n\nIn play: free the young serpent from the net without being eaten for the trouble; keep the Syndicate and the Thieves' Guild from fighting on the ledge over a blockage neither caused; or guide the mother serpent away from the cape before she starts looking.",
-        "x": -22,
-        "y": -13,
-        "radius": 5,
-        "region": "Lantern Cape",
-        "complexityType": "wilderness",
+        "entryAreaId": "Boom Hall",
+        "parentRegion": "Lantern Cape"
+      },
+      "Order": {
+        "order": 130
+      },
+      "Transform": {
+        "position": {
+          "x": -22,
+          "y": -13
+        }
+      },
+      "Name": {
+        "name": "Booming Caves"
+      },
+      "Description": {
+        "text": "The Booming Caves are a system of sea caves under the southern cliffs of the Lantern Cape, south of Smugglers' Grotto, where the high tide drives into the chambers and blows back out through a crack in the cliff with a boom like a giant door slamming. Smugglers' Grotto is 43 km north, half a day by boat; Wreckers' Rise is 21 km north, under a day on foot; the Singing Dunes lie 47 km west-north-west along the shore; Cape Lantern Lighthouse is a little under two days east; and Port Town Marisol lies 81 km west-north-west, where on very still nights the booms can be heard faintly across the bay, and the harbor's old women say the cape is knocking.\n\nNobody owns or lives in the caves. The cliff above is covered in gorse and thrift, with a blowhole throwing spray thirty meters up at every boom, a landmark visible for a day's sail. The way in is by boat at half tide through a sea arch, or by a goat path down a gully on the cliff's west side to a ledge of rock steps worn smooth by smugglers' boots. Inside, the main chamber fills and empties with the tide every few minutes, the upper chambers hold a colony of cave bats (E) thick with guano, and the deep tidal pools are a nursery for kraken spawn (D), which come in from the open sea to grow where nothing larger can follow. Giant crabs and urchins work the lower ledges.\n\nSmugglers time their runs by the booms: between two booms lies a window of about four minutes for a boat to slip through the arch, unload on the ledge and slip out, and every crew on the cape keeps a boom-count in its head like a heartbeat. The Black Market Syndicate and the Thieves' Guild both use the caves as an overflow store when the Grotto is watched, by an unspoken agreement over who uses which ledge. The Knight Order's coast patrol knows, and does not like boats in the arch.\n\nThe Adventurer's Guild pays D- and C-rank rates, 60 to 300 Gold, to cull kraken spawn before they reach the trade lanes, to collect bat guano, which the Alchemists' Circle buys at 3 Gold a sack, and to recover goods for whoever lost them, without asking whose. Kraken ink sells at 20 Gold a flask, a spawn's beak at 10. Fishermen say the caves are safe if you count, and nobody who stopped counting is there to disagree.\n\nThere is no shelter, water or welcome: smugglers on the ledge assume visitors are the patrol, and the patrol assumes they are smugglers. The cave bats assume everyone is food.\n\nVisitors encounter smuggling crews counting under their breath, guano collectors in masks, spawn hunters with nets and gaffs, a patrol boat at the arch, and old wreckers from the Rise who come down to listen to the booms and shake their heads."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the booms have changed rhythm. For as long as anyone remembers, the caves have boomed in a steady beat at every tide, but in the last month there is an extra, softer boom between the great ones, off the beat, and the four-minute window has shrunk to three. A Syndicate boat was caught in the arch a week ago and lost its cargo and its mast. The old wreckers at the Rise say it means something has moved in; the smugglers have stopped running; the Syndicate and the Thieves' Guild are each sure the other has blocked a passage to keep the caves to itself, and are about to fight about it on the ledge.\n\nStructurally, something has moved in, and it is suffering. A young sea serpent, E rank and the length of a fishing boat, has wedged itself into the blow passage behind the Boom Hall with a fisherman's drift net wrapped around its jaws and its fins, unable to open its mouth and too weak to swim out against the tide. Its breathing makes the extra boom, while the narrowed passage shortens the window. The kraken spawn in the pool have kept away from it out of instinct. It will die in a few weeks, and when it does, the full-grown serpent that has been circling the cape since serpent season began, C rank and very large, will come in to find it.\n\nIn play: free the young serpent from the net without being eaten for the trouble; keep the Syndicate and the Thieves' Guild from fighting on the ledge over a blockage neither caused; or guide the mother serpent away from the cape before she starts looking."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/06914fcb-a535-4722-b548-8982a5bd1d55.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "vast sea cave filling with a thundering tide",
           "spray bursting from a clifftop blowhole",
           "kraken spawn coiled in a tidal pool",
           "cave bats thick on a guano-white ceiling",
           "smugglers on wet rock steps between waves"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/06914fcb-a535-4722-b548-8982a5bd1d55.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Boom Hall": true,
-          "Kraken Pool": true,
-          "Bat Roost": true,
-          "Boom-Timed Ledge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 130
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

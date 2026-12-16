@@ -3,24 +3,32 @@
     "id": "Hut With Someone Else's Fire",
     "components": {
       "Area": {
-        "description": "A shepherd's hut of stone and turf stands in a corner of the hollow, its peat fire lit, its kettle warm and its door hung with a tag reading NAP ROOM, NO COUNTING. Inside are two bunks, a crook on the wall and the smell of somebody else's peat. Nothing in the dungeon comes through the door, and anyone who rests here wakes properly rested.",
-        "paths": [
+        "parentLocation": "The Great Sheep Recount"
+      },
+      "Name": {
+        "name": "Hut With Someone Else's Fire"
+      },
+      "Description": {
+        "text": "A shepherd's hut of stone and turf stands in a corner of the hollow, its peat fire lit, its kettle warm and its door hung with a tag reading NAP ROOM, NO COUNTING. Inside are two bunks, a crook on the wall and the smell of somebody else's peat. Nothing in the dungeon comes through the door, and anyone who rests here wakes properly rested."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10f525cf-5532-4825-ae84-ffd8d5b3afc3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drowsy Heather Dell",
           "Pen of the Uncountable Ewe"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10f525cf-5532-4825-ae84-ffd8d5b3afc3.png"
-          }
-        },
-        "name": "Hut With Someone Else's Fire"
+        ]
       }
     }
   }

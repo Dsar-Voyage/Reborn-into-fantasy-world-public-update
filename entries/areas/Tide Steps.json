@@ -3,25 +3,33 @@
     "id": "Tide Steps",
     "components": {
       "Area": {
-        "description": "A broad stair of ancient gray stone stands on the outer sandbar, half-drowned at high tide and dry at low, its treads worn into hollows and crusted with barnacles. At low water it becomes the lagoon's market and meeting place: merfolk traders spread pearls, sea-silk and tide-charts on the upper steps, landfolk bring bread, soap and lamp oil, and the Tide Council's clerk takes complaints at a shell desk on the top step. Gulls fight over scraps. When the tide turns, everyone climbs, still haggling, until the last trade is shouted from the top. At dusk, pilots and boat captains sit to settle the next day's passages.",
-        "paths": [
+        "parentLocation": "Mermaid Lagoon"
+      },
+      "Name": {
+        "name": "Tide Steps"
+      },
+      "Description": {
+        "text": "A broad stair of ancient gray stone stands on the outer sandbar, half-drowned at high tide and dry at low, its treads worn into hollows and crusted with barnacles. At low water it becomes the lagoon's market and meeting place: merfolk traders spread pearls, sea-silk and tide-charts on the upper steps, landfolk bring bread, soap and lamp oil, and the Tide Council's clerk takes complaints at a shell desk on the top step. Gulls fight over scraps. When the tide turns, everyone climbs, still haggling, until the last trade is shouted from the top. At dusk, pilots and boat captains sit to settle the next day's passages."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/277ef07d-c681-42b6-a288-c83224833c5d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pearl Beach",
           "Sandbar Pavilion",
           "Shellspire Village"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/277ef07d-c681-42b6-a288-c83224833c5d.png"
-          }
-        },
-        "name": "Tide Steps"
+        ]
       }
     }
   }

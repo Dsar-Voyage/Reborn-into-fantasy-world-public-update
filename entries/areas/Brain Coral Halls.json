@@ -3,25 +3,33 @@
     "id": "Brain Coral Halls",
     "components": {
       "Area": {
-        "description": "The wide, winding passages are walled with great domes of brain coral, ridged and grooved, glowing a steady blue that pulses slowly with the core's rhythm and lights the white sand floor. Side openings lead off in every direction, and the layout shifts between dives. Sea slimes and needle urchins, F rank, crowd the floor and ceilings; a giant crab sometimes wanders in from the beds. Halfway along, a hollow in the coral holds perfectly still water, glowing faintly gold, that no monster enters: the safe room, where parties rest and repair charms, with its coral scratched with hand-sign graffiti. Chalk marks do not stay on wet coral, so delvers mark turns with knotted string, which the coral slowly grows over.",
-        "paths": [
+        "parentLocation": "The Coral Maze"
+      },
+      "Name": {
+        "name": "Brain Coral Halls"
+      },
+      "Description": {
+        "text": "The wide, winding passages are walled with great domes of brain coral, ridged and grooved, glowing a steady blue that pulses slowly with the core's rhythm and lights the white sand floor. Side openings lead off in every direction, and the layout shifts between dives. Sea slimes and needle urchins, F rank, crowd the floor and ceilings; a giant crab sometimes wanders in from the beds. Halfway along, a hollow in the coral holds perfectly still water, glowing faintly gold, that no monster enters: the safe room, where parties rest and repair charms, with its coral scratched with hand-sign graffiti. Chalk marks do not stay on wet coral, so delvers mark turns with knotted string, which the coral slowly grows over."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab7f83b6-f4a2-4a9a-97bc-1c80b3d47757.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bubble Entry",
           "Eel Tunnels",
           "Oyster Beds"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab7f83b6-f4a2-4a9a-97bc-1c80b3d47757.png"
-          }
-        },
-        "name": "Brain Coral Halls"
+        ]
       }
     }
   }

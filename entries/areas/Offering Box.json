@@ -3,24 +3,32 @@
     "id": "Offering Box",
     "components": {
       "Area": {
-        "description": "The shrine hall's front is a raised porch of gray cedar boards under the curved shingle eaves, where a large wooden offering box with a slatted top stands before the doors and a thick bell rope hangs above it. The keeper sits on a cushion beside it with a ledger, an abacus and a basket, counting the fruit toll as visitors drop it in and recording each piece in columns by type and date. Charms on red cords hang on a board at a copper each, and a shelf behind the keeper holds nine years of string-bound ledgers. Inside the open doors, the hall is dim, with a small altar to the mountain's fire spirit and the Goddess side by side. The hall's floorboards are warm underfoot, warmer every day, and a thin smell of smoke rises through the cracks.",
-        "paths": [
+        "parentLocation": "Monkeybath Shrine"
+      },
+      "Name": {
+        "name": "Offering Box"
+      },
+      "Description": {
+        "text": "The shrine hall's front is a raised porch of gray cedar boards under the curved shingle eaves, where a large wooden offering box with a slatted top stands before the doors and a thick bell rope hangs above it. The keeper sits on a cushion beside it with a ledger, an abacus and a basket, counting the fruit toll as visitors drop it in and recording each piece in columns by type and date. Charms on red cords hang on a board at a copper each, and a shelf behind the keeper holds nine years of string-bound ledgers. Inside the open doors, the hall is dim, with a small altar to the mountain's fire spirit and the Goddess side by side. The hall's floorboards are warm underfoot, warmer every day, and a thin smell of smoke rises through the cracks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07e63f38-c3e2-4f93-af71-316899184821.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Red Gate Steps",
           "Monkey Bath"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/07e63f38-c3e2-4f93-af71-316899184821.png"
-          }
-        },
-        "name": "Offering Box"
+        ]
       }
     }
   }

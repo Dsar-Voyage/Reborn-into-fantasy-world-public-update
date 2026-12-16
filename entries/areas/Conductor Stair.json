@@ -3,26 +3,34 @@
     "id": "Conductor Stair",
     "components": {
       "Area": {
-        "description": "The spiral stair is cut into the mountain's core, broad as a road and winding down farther than any lamp shows, its rock veined thickly with copper-red ore that carries lightning down from the peak in pulses. Every few seconds a bolt runs down the veins with a crack and a flash, lighting the stair red and carrying with it fragments of whatever it struck in the range: glass, a scorched feather, a twisted nail, rattling down the steps toward the deep. Climbers keep to mid-tread, while storm elementals walk the stair. The head of the stair is the third mapped hall; below the first turn the Guild's map simply stops, and the next mark is a scratched arrow and the word 'eye'.",
-        "paths": [
+        "parentLocation": "The Storm Throne"
+      },
+      "Name": {
+        "name": "Conductor Stair"
+      },
+      "Description": {
+        "text": "The spiral stair is cut into the mountain's core, broad as a road and winding down farther than any lamp shows, its rock veined thickly with copper-red ore that carries lightning down from the peak in pulses. Every few seconds a bolt runs down the veins with a crack and a flash, lighting the stair red and carrying with it fragments of whatever it struck in the range: glass, a scorched feather, a twisted nail, rattling down the steps toward the deep. Climbers keep to mid-tread, while storm elementals walk the stair. The head of the stair is the third mapped hall; below the first turn the Guild's map simply stops, and the next mark is a scratched arrow and the word 'eye'."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbab3e3c-10c5-4e94-a555-bc1dfd65be9a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hall of Echoes",
           "Thunderbird Galleries",
           "Eye Chamber",
           "The Charged Deep"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbab3e3c-10c5-4e94-a555-bc1dfd65be9a.png"
-          }
-        },
-        "name": "Conductor Stair"
+        ]
       }
     }
   }

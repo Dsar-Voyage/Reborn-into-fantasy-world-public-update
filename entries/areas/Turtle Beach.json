@@ -3,24 +3,32 @@
     "id": "Turtle Beach",
     "components": {
       "Area": {
-        "description": "The beach forms a broad crescent of white sand below the dunes, roped off in summer with lines of hemp and painted stakes by the Saltrice villagers, where cartwheel-sized sea turtles haul themselves ashore at night to dig nests above the tide line. Each nest is marked with a little flag on a stick and a number, and the turtle wardens, villagers with lanterns and long poles, keep a log of them in a tin box on a post. A shelter of driftwood and sailcloth at the beach's north end holds their blankets and kettle. Egg poachers come by boat from the cape. In late summer, hatchlings run for the sea in a rush the whole village comes to watch. Stepping over the ropes earns a lecture from a grandmother, and nests are hard to see in the dark.",
-        "paths": [
+        "parentLocation": "Singing Dunes"
+      },
+      "Name": {
+        "name": "Turtle Beach"
+      },
+      "Description": {
+        "text": "The beach forms a broad crescent of white sand below the dunes, roped off in summer with lines of hemp and painted stakes by the Saltrice villagers, where cartwheel-sized sea turtles haul themselves ashore at night to dig nests above the tide line. Each nest is marked with a little flag on a stick and a number, and the turtle wardens, villagers with lanterns and long poles, keep a log of them in a tin box on a post. A shelter of driftwood and sailcloth at the beach's north end holds their blankets and kettle. Egg poachers come by boat from the cape. In late summer, hatchlings run for the sea in a rush the whole village comes to watch. Stepping over the ropes earns a lecture from a grandmother, and nests are hard to see in the dark."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6027fd52-79a5-49be-9bd0-a6e6877de1e0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crab Flats",
           "Dune Ridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6027fd52-79a5-49be-9bd0-a6e6877de1e0.png"
-          }
-        },
-        "name": "Turtle Beach"
+        ]
       }
     }
   }

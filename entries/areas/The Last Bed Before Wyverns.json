@@ -3,24 +3,32 @@
     "id": "The Last Bed Before Wyverns",
     "components": {
       "Area": {
-        "description": "The hamlet's one inn is a long, low house of gray moorstone with a turf roof and a chimney that has breathed peat smoke for two centuries, under a swinging sign that reads The Last Bed Before Wyverns; Tavish Peatmoor keeps it. Inside, the taproom is low-beamed and brown with smoke, with settles around a broad hearth whose chimney wall is built of old blackened milestones, one carved with faded script nobody reads. A bed and mutton stew are 3 Gold, a wheel of Wyvernbane blue cheese 4, and on Fifthday a peat-fire bath in the stone bath-house behind the inn is 2 Gold, with a wooden screen, rough towels and a kettle. A free seat by the fire goes to a tin sheep-armor salesman. The back room is let to whoever pays in advance, and its occupants come and go at dusk.",
-        "paths": [
+        "parentLocation": "Shepherd's Rest"
+      },
+      "Name": {
+        "name": "The Last Bed Before Wyverns"
+      },
+      "Description": {
+        "text": "The hamlet's one inn is a long, low house of gray moorstone with a turf roof and a chimney that has breathed peat smoke for two centuries, under a swinging sign that reads The Last Bed Before Wyverns; Tavish Peatmoor keeps it. Inside, the taproom is low-beamed and brown with smoke, with settles around a broad hearth whose chimney wall is built of old blackened milestones, one carved with faded script nobody reads. A bed and mutton stew are 3 Gold, a wheel of Wyvernbane blue cheese 4, and on Fifthday a peat-fire bath in the stone bath-house behind the inn is 2 Gold, with a wooden screen, rough towels and a kettle. A free seat by the fire goes to a tin sheep-armor salesman. The back room is let to whoever pays in advance, and its occupants come and go at dusk."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/650c285f-77d3-48fc-bf07-e45ecfbbda94.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Shearing Pens",
           "Cart-Shed Chapel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/650c285f-77d3-48fc-bf07-e45ecfbbda94.png"
-          }
-        },
-        "name": "The Last Bed Before Wyverns"
+        ]
       }
     }
   }

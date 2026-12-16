@@ -3,24 +3,32 @@
     "id": "Grain Golem's Silo",
     "components": {
       "Area": {
-        "description": "The fifth-floor boss chamber is a buried silo of curved brick fifteen meters across and twice as tall, its dome lost in darkness, its floor a bed of loose grain. In the center stands the grain golem, graded at the top of D, a giant of compacted rye and barley bound in rusted iron hoops, three men high, with a face pressed into the grain like a stamp. At its feet, a worn census stone is set in the brick floor, carved with the colony's number, and the core glows faintly beneath the stone. Ants stream in with grain to rebuild the golem as it is damaged. Hazard: the golem sheds grain as it fights, and the floor rises with the grain until the party is wading.",
-        "paths": [
+        "parentLocation": "The Counted Cellars"
+      },
+      "Name": {
+        "name": "Grain Golem's Silo"
+      },
+      "Description": {
+        "text": "The fifth-floor boss chamber is a buried silo of curved brick fifteen meters across and twice as tall, its dome lost in darkness, its floor a bed of loose grain. In the center stands the grain golem, graded at the top of D, a giant of compacted rye and barley bound in rusted iron hoops, three men high, with a face pressed into the grain like a stamp. At its feet, a worn census stone is set in the brick floor, carved with the colony's number, and the core glows faintly beneath the stone. Ants stream in with grain to rebuild the golem as it is damaged. Hazard: the golem sheds grain as it fights, and the floor rises with the grain until the party is wading."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82b6852d-5766-43ac-9b49-3ffdb23571ba.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ant Lattice",
           "Tithe Strongroom"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82b6852d-5766-43ac-9b49-3ffdb23571ba.png"
-          }
-        },
-        "name": "Grain Golem's Silo"
+        ]
       }
     }
   }

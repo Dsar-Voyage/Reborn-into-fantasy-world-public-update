@@ -3,24 +3,32 @@
     "id": "Hall of the Court",
     "components": {
       "Area": {
-        "description": "The vast hall stands high in the crown, grown from a single hollow limb, with curving walls of living wood carved with the names of every Elder Queen and a ceiling open to the sky in places. A ring of twelve tall seats of root faces a thirteenth seat of white wood, the Elder Queen's, empty for sixty years. Petitioners stand on a circle of moss in the center while scribes in pale robes record every word on long scrolls. Sessions open at dawn and close when the elders tire, usually some time next season. Beneath the hall, a closed gallery holds rows upon rows of carved wooden slats, and nobody is shown it.",
-        "paths": [
+        "parentLocation": "Sylvaran"
+      },
+      "Name": {
+        "name": "Hall of the Court"
+      },
+      "Description": {
+        "text": "The vast hall stands high in the crown, grown from a single hollow limb, with curving walls of living wood carved with the names of every Elder Queen and a ceiling open to the sky in places. A ring of twelve tall seats of root faces a thirteenth seat of white wood, the Elder Queen's, empty for sixty years. Petitioners stand on a circle of moss in the center while scribes in pale robes record every word on long scrolls. Sessions open at dawn and close when the elders tire, usually some time next season. Beneath the hall, a closed gallery holds rows upon rows of carved wooden slats, and nobody is shown it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8e8b2f2-334e-4fe9-a271-b998c8398884.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lantern Bridges",
           "Canopy Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8e8b2f2-334e-4fe9-a271-b998c8398884.png"
-          }
-        },
-        "name": "Hall of the Court"
+        ]
       }
     }
   }

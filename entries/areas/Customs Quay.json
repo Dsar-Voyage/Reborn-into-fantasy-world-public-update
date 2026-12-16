@@ -3,24 +3,32 @@
     "id": "Customs Quay",
     "components": {
       "Area": {
-        "description": "The quay forms a long, curved stretch of fitted black basalt along the harbor's inner side, lined with iron bollards, cargo cranes of black timber and a customs shed under a crimson awning. Ships from Marisol tie up two at a time; Army customs officers in black and crimson board each with an appraisal lens and a ledger, and passengers queue behind a painted line to be asked their level, then their name, then their business. A brass post by the gangway reads 'Escort required below this line', marked in strength rather than height. Lizardfolk dockhands haul nets; at night blue mana-lamps light the quay and an undead watchman counts crates aloud.",
-        "paths": [
+        "parentLocation": "Port Noctara"
+      },
+      "Name": {
+        "name": "Customs Quay"
+      },
+      "Description": {
+        "text": "The quay forms a long, curved stretch of fitted black basalt along the harbor's inner side, lined with iron bollards, cargo cranes of black timber and a customs shed under a crimson awning. Ships from Marisol tie up two at a time; Army customs officers in black and crimson board each with an appraisal lens and a ledger, and passengers queue behind a painted line to be asked their level, then their name, then their business. A brass post by the gangway reads 'Escort required below this line', marked in strength rather than height. Lizardfolk dockhands haul nets; at night blue mana-lamps light the quay and an undead watchman counts crates aloud."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74bcb22a-9849-4c74-867d-d2f9aef3a137.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lantern Steps Market",
           "The Salt Horn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74bcb22a-9849-4c74-867d-d2f9aef3a137.png"
-          }
-        },
-        "name": "Customs Quay"
+        ]
       }
     }
   }

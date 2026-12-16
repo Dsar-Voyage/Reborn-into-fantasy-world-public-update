@@ -3,24 +3,32 @@
     "id": "Troll Warren",
     "components": {
       "Area": {
-        "description": "The seventh floor is a maze of gnawed ice tunnels, round and wide as cart tunnels, warm with frost-troll breath and smelling of wet fur. Nests of straw, furs and old blankets fill side chambers, and every nest has a hoard of mining tools taken from careless crews: saws, picks, a teapot, a pair of spectacles. Frost trolls (B) live in families and are most dangerous defending their young. Troll blood and hide fetch good prices. A new shaft in the ceiling, rough-cut and dripping, lets gray daylight down for the first time in centuries, and the trolls gather under it. Hazard: the trolls regenerate unless burned and fire melts the walls around everyone.",
-        "paths": [
+        "parentLocation": "Glacierheart Vault"
+      },
+      "Name": {
+        "name": "Troll Warren"
+      },
+      "Description": {
+        "text": "The seventh floor is a maze of gnawed ice tunnels, round and wide as cart tunnels, warm with frost-troll breath and smelling of wet fur. Nests of straw, furs and old blankets fill side chambers, and every nest has a hoard of mining tools taken from careless crews: saws, picks, a teapot, a pair of spectacles. Frost trolls (B) live in families and are most dangerous defending their young. Troll blood and hide fetch good prices. A new shaft in the ceiling, rough-cut and dripping, lets gray daylight down for the first time in centuries, and the trolls gather under it. Hazard: the trolls regenerate unless burned and fire melts the walls around everyone."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8d0ee92-13d7-4471-91fb-7f10c91e7752.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ice-Fall Stair",
           "Frost Troll King's Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8d0ee92-13d7-4471-91fb-7f10c91e7752.png"
-          }
-        },
-        "name": "Troll Warren"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Cold Plunge",
     "components": {
       "Area": {
-        "description": "The Cold Plunge is a small square room of blue stone deep in the bathhouse, holding a single plunge pool of clear, icy spring water under a vaulted ceiling beaded with cold drops, the only cool place in the building. No monsters enter it; they stop at the door and look offended. Benches line the walls, a dipper hangs from a hook and a shelf holds folded towels the dungeon leaves fresh. Generations of divers have scratched their party names into the tiles above the pool, beside a rule in old Army lettering: Plunge, Rest, Then Go. Parties rest before the boss and after the Labyrinth. The water is cold enough to stop a heart if a hot body jumps straight in, which is why the rule says plunge slowly.",
-        "paths": [
+        "parentLocation": "The Boiler Bathhouse"
+      },
+      "Name": {
+        "name": "Cold Plunge"
+      },
+      "Description": {
+        "text": "The Cold Plunge is a small square room of blue stone deep in the bathhouse, holding a single plunge pool of clear, icy spring water under a vaulted ceiling beaded with cold drops, the only cool place in the building. No monsters enter it; they stop at the door and look offended. Benches line the walls, a dipper hangs from a hook and a shelf holds folded towels the dungeon leaves fresh. Generations of divers have scratched their party names into the tiles above the pool, beside a rule in old Army lettering: Plunge, Rest, Then Go. Parties rest before the boss and after the Labyrinth. The water is cold enough to stop a heart if a hot body jumps straight in, which is why the rule says plunge slowly."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c9df0ef-b4d0-49f9-8a6c-627e755a504c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lukewarm Floor",
           "Sauna Labyrinth",
           "Boiler Heart"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c9df0ef-b4d0-49f9-8a6c-627e755a504c.png"
-          }
-        },
-        "name": "Cold Plunge"
+        ]
       }
     }
   }

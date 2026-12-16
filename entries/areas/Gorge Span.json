@@ -3,24 +3,32 @@
     "id": "Gorge Span",
     "components": {
       "Area": {
-        "description": "A single arch of dressed gray stone, seventy paces long and wide enough for one cart, leaps across the gorge a hundred meters above the river, which runs white and green between black walls and roars so loudly that speech has to be shouted. Iron posts carry a rope railing polished by hands, with a painted notice every ten paces: 'Leaning, 1 copper'. A brass plate in the center marks the clan's boundary stone and the best view east down the pass. Spray rises in the morning and freezes on the stones in winter. Carters, couriers and holidaying families cross from dawn to the dusk bell; the dwarf watches from his window and counts leans. Harpies nest in the gorge walls below and come up to look at anything shiny on the span.",
-        "paths": [
+        "parentLocation": "Tollbridge Fourteen"
+      },
+      "Name": {
+        "name": "Gorge Span"
+      },
+      "Description": {
+        "text": "A single arch of dressed gray stone, seventy paces long and wide enough for one cart, leaps across the gorge a hundred meters above the river, which runs white and green between black walls and roars so loudly that speech has to be shouted. Iron posts carry a rope railing polished by hands, with a painted notice every ten paces: 'Leaning, 1 copper'. A brass plate in the center marks the clan's boundary stone and the best view east down the pass. Spray rises in the morning and freezes on the stones in winter. Carters, couriers and holidaying families cross from dawn to the dusk bell; the dwarf watches from his window and counts leans. Harpies nest in the gorge walls below and come up to look at anything shiny on the span."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3cdc0b7-4bc2-4369-93cf-16707ade2c54.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tariff Booth",
           "Underbridge Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3cdc0b7-4bc2-4369-93cf-16707ade2c54.png"
-          }
-        },
-        "name": "Gorge Span"
+        ]
       }
     }
   }

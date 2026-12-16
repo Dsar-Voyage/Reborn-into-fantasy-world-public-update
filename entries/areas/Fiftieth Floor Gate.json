@@ -3,24 +3,32 @@
     "id": "Fiftieth Floor Gate",
     "components": {
       "Area": {
-        "description": "The fiftieth floor holds a great circular hall, its floor carved with a spiral of runes and its far wall formed by two black iron doors twenty meters tall, scratched with the marks of every party that has reached them. The air is hot and heavy, the light comes from veins of red crystal, and the boss waiting in the hall changes with each visit: a crowned basilisk, a great hydra, once a mithril golem. A small safe room to one side keeps a guestbook that parties sign before trying the doors. Few parties reach the hall in a season, and fewer sign twice.",
-        "paths": [
+        "parentLocation": "The Abyss"
+      },
+      "Name": {
+        "name": "Fiftieth Floor Gate"
+      },
+      "Description": {
+        "text": "The fiftieth floor holds a great circular hall, its floor carved with a spiral of runes and its far wall formed by two black iron doors twenty meters tall, scratched with the marks of every party that has reached them. The air is hot and heavy, the light comes from veins of red crystal, and the boss waiting in the hall changes with each visit: a crowned basilisk, a great hydra, once a mithril golem. A small safe room to one side keeps a guestbook that parties sign before trying the doors. Few parties reach the hall in a season, and fewer sign twice."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b454c473-74f7-4284-aaf8-4d49d96dd699.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crystal Galleries",
           "The Unmapped Dark"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b454c473-74f7-4284-aaf8-4d49d96dd699.png"
-          }
-        },
-        "name": "Fiftieth Floor Gate"
+        ]
       }
     }
   }

@@ -3,54 +3,67 @@
     "id": "Temple of the Fortunate Pull",
     "components": {
       "Location": {
-        "name": "Temple of the Fortunate Pull",
-        "basicInfo": "The Temple of the Fortunate Pull is a gacha temple in the west of the Crown Heartland, on a low rise beside the West Royal Road, founded forty years ago by a sect of Visitors who believe the Goddess speaks through chance. It lies 40 km north-north-east of Aurelis, a day's walk or most of a day by cart; Three Bells Crossroads is 15 km south-south-west by a farm lane, the Switchback Pass Teahouse 65 km west-north-west, and Haverly on the West Royal Road about a day and a quarter's cart west. Pilgrims come from all three, mostly on foot, and go home on foot with less.\n\nIt is a bright, cheerful complex of red-lacquered timber halls with gold-capped roofs, banners in every color and a great bell tower, built in a style the founders remembered from Earth and the local carpenters improved. The high priest, a Visitor in gold-trimmed robes, runs it with priests, clerks and capsule-fillers, and the sign of his rule is the great prayer wheel in the Capsule Hall: a house-high brass drum, turned by a pilgrim with both hands, that drops a painted capsule down a chute.\n\nA pull costs 3 Gold, or 30 for ten with one guaranteed uncommon. Each capsule holds a blessing, a charm or a polite note. Common blessings offer a day's mild luck, a charm against rain or a slip reading 'The Goddess sees your effort'; uncommon ones offer a week of better luck or a charm that finds lost keys; and the rare blessing, at the altar's stated odds of one pull in two hundred, puts a bracketed title on the pilgrim's status screen for a season. Every pull is stamped on a pity card, and on the ninetieth stamp the Pity Counter hands out a rare blessing guaranteed. Duplicate charms trade at the Duplicate Exchange for tokens, five tokens to a pull. A charm resold in Aurelis fetches about a copper. A pilgrims' hostel behind the halls sells a bed with dinner for 3 Gold and a bowl of noodles for 1.\n\nThe Holy Church of the Goddess disapproves, in writing, every year. The Visitors' Lodge, the founders' own, calls the temple 'a branch' and changes the subject. The Goddess, whose own office keeps a gacha shrine for race, skill and circumstances, is said by Grand Cathedral priests to be mortified.\n\nThe running gag is the Rare Pull Bell. Whenever a rare blessing drops, the bell rings, the crowd cheers, a scribe writes the lucky name on a board and the queue doubles. Pilgrims who have pulled for weeks without it ringing for them sit under the board reading the names like scripture.\n\nThe temple draws farmers with savings, noble sons with allowances, adventurers with a strong feeling about today, clerks with stamps, capsule-fillers with inky fingers, a confessor, and the high priest, who smiles at everyone and keeps his ledger room locked. Pickpockets work the queue, and the Adventurer's Guild posts F and E requests here, 5 to 40 Gold, mostly to escort pilgrims home with what they have left.",
-        "hiddenInfo": "Happening now: a farming family from the Goldenfield Plains has arrived at the gate to collect. Their eldest son, a grown man of twenty-two, spent the household's seed money, 1,100 Gold over a winter, pulling for a rare blessing, and on his eighty-ninth stamp was told his pity card had expired at the month's end. His mother has brought a former capsule-filler who will swear to the true odds, his father has brought the plow horse, and the high priest has hired four F-rank adventurers as guards without telling them why.\n\nStructurally, the rates are rigged. The ledgers in the locked room show the true chance of a rare blessing at one pull in two thousand, not two hundred; the guaranteed rare at ninety is always the same blessing, [Sunny Disposition], which does nothing beyond displaying a title; and half the rings of the Rare Pull Bell are for staff in the crowd. The high priest also keeps a second ledger he shows nobody: once or twice a season a capsule rolls down the chute that no filler loaded, in a color the temple does not use, holding a real blessing that works. He has recorded every such capsule for forty years and does not believe the Goddess is involved. She is, and she is trying to make it up to the people he is fleecing.\n\nIn play: get the family's money back without starting a riot in the queue; break into the ledger room and decide what to do with the true odds; or be the pilgrim who pulls a capsule nobody loaded, and find out what the Goddess is apologizing for.",
-        "x": 16,
-        "y": 12,
-        "radius": 5,
-        "region": "Crown Heartland",
-        "complexityType": "complex",
+        "entryAreaId": "Capsule Hall",
+        "parentRegion": "Crown Heartland"
+      },
+      "Order": {
+        "order": 119
+      },
+      "Transform": {
+        "position": {
+          "x": 16,
+          "y": 12
+        }
+      },
+      "Name": {
+        "name": "Temple of the Fortunate Pull"
+      },
+      "Description": {
+        "text": "The Temple of the Fortunate Pull is a gacha temple in the west of the Crown Heartland, on a low rise beside the West Royal Road, founded forty years ago by a sect of Visitors who believe the Goddess speaks through chance. It lies 40 km north-north-east of Aurelis, a day's walk or most of a day by cart; Three Bells Crossroads is 15 km south-south-west by a farm lane, the Switchback Pass Teahouse 65 km west-north-west, and Haverly on the West Royal Road about a day and a quarter's cart west. Pilgrims come from all three, mostly on foot, and go home on foot with less.\n\nIt is a bright, cheerful complex of red-lacquered timber halls with gold-capped roofs, banners in every color and a great bell tower, built in a style the founders remembered from Earth and the local carpenters improved. The high priest, a Visitor in gold-trimmed robes, runs it with priests, clerks and capsule-fillers, and the sign of his rule is the great prayer wheel in the Capsule Hall: a house-high brass drum, turned by a pilgrim with both hands, that drops a painted capsule down a chute.\n\nA pull costs 3 Gold, or 30 for ten with one guaranteed uncommon. Each capsule holds a blessing, a charm or a polite note. Common blessings offer a day's mild luck, a charm against rain or a slip reading 'The Goddess sees your effort'; uncommon ones offer a week of better luck or a charm that finds lost keys; and the rare blessing, at the altar's stated odds of one pull in two hundred, puts a bracketed title on the pilgrim's status screen for a season. Every pull is stamped on a pity card, and on the ninetieth stamp the Pity Counter hands out a rare blessing guaranteed. Duplicate charms trade at the Duplicate Exchange for tokens, five tokens to a pull. A charm resold in Aurelis fetches about a copper. A pilgrims' hostel behind the halls sells a bed with dinner for 3 Gold and a bowl of noodles for 1.\n\nThe Holy Church of the Goddess disapproves, in writing, every year. The Visitors' Lodge, the founders' own, calls the temple 'a branch' and changes the subject. The Goddess, whose own office keeps a gacha shrine for race, skill and circumstances, is said by Grand Cathedral priests to be mortified.\n\nThe running gag is the Rare Pull Bell. Whenever a rare blessing drops, the bell rings, the crowd cheers, a scribe writes the lucky name on a board and the queue doubles. Pilgrims who have pulled for weeks without it ringing for them sit under the board reading the names like scripture.\n\nThe temple draws farmers with savings, noble sons with allowances, adventurers with a strong feeling about today, clerks with stamps, capsule-fillers with inky fingers, a confessor, and the high priest, who smiles at everyone and keeps his ledger room locked. Pickpockets work the queue, and the Adventurer's Guild posts F and E requests here, 5 to 40 Gold, mostly to escort pilgrims home with what they have left."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "The Visitors' Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a farming family from the Goldenfield Plains has arrived at the gate to collect. Their eldest son, a grown man of twenty-two, spent the household's seed money, 1,100 Gold over a winter, pulling for a rare blessing, and on his eighty-ninth stamp was told his pity card had expired at the month's end. His mother has brought a former capsule-filler who will swear to the true odds, his father has brought the plow horse, and the high priest has hired four F-rank adventurers as guards without telling them why.\n\nStructurally, the rates are rigged. The ledgers in the locked room show the true chance of a rare blessing at one pull in two thousand, not two hundred; the guaranteed rare at ninety is always the same blessing, [Sunny Disposition], which does nothing beyond displaying a title; and half the rings of the Rare Pull Bell are for staff in the crowd. The high priest also keeps a second ledger he shows nobody: once or twice a season a capsule rolls down the chute that no filler loaded, in a color the temple does not use, holding a real blessing that works. He has recorded every such capsule for forty years and does not believe the Goddess is involved. She is, and she is trying to make it up to the people he is fleecing.\n\nIn play: get the family's money back without starting a riot in the queue; break into the ledger room and decide what to do with the true odds; or be the pilgrim who pulls a capsule nobody loaded, and find out what the Goddess is apologizing for."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3bd00f8f-e1b2-4543-b555-4af34aaa89d3.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "red-lacquered temple halls with gold roofs",
           "giant brass prayer wheel and capsule chute",
           "pilgrims queuing with coins",
           "board of lucky names under a bell",
           "painted capsules spilling into a tray"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3bd00f8f-e1b2-4543-b555-4af34aaa89d3.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Capsule Hall": true,
-          "Rate-Up Altar": true,
-          "Pity Counter": true,
-          "Duplicate Exchange": true,
-          "Confession Booth of Regret": true,
-          "Rare Pull Bell": true,
-          "High Priest's Ledger Room": true
-        }
+        ]
       },
-      "Order": {
-        "order": 119
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Visitors' Lodge"
+        ]
       }
     }
   }

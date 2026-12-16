@@ -3,25 +3,33 @@
     "id": "Chalk Gate",
     "components": {
       "Area": {
-        "description": "A round gate of white chalk blocks, twice a man's height, stands alone in mid-hollow, joined to no wall, its blocks carved with runes nobody has read and worn soft by eighty years of hands. It always hums faintly, a note felt more than heard, and frost forms on it in the runes' shape even in summer. A ring of flat stones surrounds the gate where candles are set at midwinter. Rope barriers keep people from walking through on ordinary days, which does nothing but makes everyone feel better. A small wooden lectern holds the year's chosen petition under glass. At the Goddess's Rest the gate fills with white light for a few minutes, and anything inside it is gone.",
-        "paths": [
+        "parentLocation": "Shrine of the Way Back"
+      },
+      "Name": {
+        "name": "Chalk Gate"
+      },
+      "Description": {
+        "text": "A round gate of white chalk blocks, twice a man's height, stands alone in mid-hollow, joined to no wall, its blocks carved with runes nobody has read and worn soft by eighty years of hands. It always hums faintly, a note felt more than heard, and frost forms on it in the runes' shape even in summer. A ring of flat stones surrounds the gate where candles are set at midwinter. Rope barriers keep people from walking through on ordinary days, which does nothing but makes everyone feel better. A small wooden lectern holds the year's chosen petition under glass. At the Goddess's Rest the gate fills with white light for a few minutes, and anything inside it is gone."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/431b6c15-24e5-4dfb-a6bd-60e2ec877a91.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Returned Items Shelf",
           "Waiting Bench",
           "Keeper's Lodge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/431b6c15-24e5-4dfb-a6bd-60e2ec877a91.png"
-          }
-        },
-        "name": "Chalk Gate"
+        ]
       }
     }
   }

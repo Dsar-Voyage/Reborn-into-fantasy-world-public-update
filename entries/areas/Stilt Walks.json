@@ -3,26 +3,34 @@
     "id": "Stilt Walks",
     "components": {
       "Area": {
-        "description": "Walkways of black-tarred timber stand on stilts a few meters above the inlet, joining the village's sixty huts in a loose web over the still dark water. The planks are worn smooth and silver by bare clawed feet, the rails are hung with nets and strings of floats, and ladders drop to boats tied below. Huts of black timber with steep red-grass thatch open onto the walks, each with a carved fish over the door showing its family. Lizardfolk fishers, net-menders and children sit along the edges with lines in the water, and nobody walks fast. A bronze bell hangs at the junction by the dock; when it rings, everyone turns to face a wall. The planks are slick at dawn, and the water below holds crabs that wait for dropped fish and dropped people.",
-        "paths": [
+        "parentLocation": "Glitterinlet"
+      },
+      "Name": {
+        "name": "Stilt Walks"
+      },
+      "Description": {
+        "text": "Walkways of black-tarred timber stand on stilts a few meters above the inlet, joining the village's sixty huts in a loose web over the still dark water. The planks are worn smooth and silver by bare clawed feet, the rails are hung with nets and strings of floats, and ladders drop to boats tied below. Huts of black timber with steep red-grass thatch open onto the walks, each with a carved fish over the door showing its family. Lizardfolk fishers, net-menders and children sit along the edges with lines in the water, and nobody walks fast. A bronze bell hangs at the junction by the dock; when it rings, everyone turns to face a wall. The planks are slick at dawn, and the water below holds crabs that wait for dropped fish and dropped people."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eba05d6-b6b6-46d1-9403-da8c97b78335.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Fish-Drying Racks",
           "Basking Platform",
           "Clan Longhouse",
           "Blind Eye Dock"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eba05d6-b6b6-46d1-9403-da8c97b78335.png"
-          }
-        },
-        "name": "Stilt Walks"
+        ]
       }
     }
   }

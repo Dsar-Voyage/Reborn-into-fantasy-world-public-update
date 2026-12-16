@@ -3,24 +3,32 @@
     "id": "Ranger Hut",
     "components": {
       "Area": {
-        "description": "A small hut of round logs chinked with moss stands at the clearing's edge, with a turf roof, a stovepipe trailing smoke, a rain barrel and a notice board by the door covered in Guild rescue requests and lost-traveler notices. Inside are a black iron stove with a pot of nettle soup at 1 Gold a bowl, a bench, a map table spread with trail maps weighted by stones, a corner of the floor for travelers at 1 Gold a night, and a pile of repainted sign arms by the woodbox, some of them painted over twenty times. A shelf holds eleven years of the ranger's logbooks, with a diagram of the signposts on every page. Hand-copied trail maps sell at 5 Gold. The door sticks, the stove smokes in an east wind, and the half-elf ranger will not hear a word against either.",
-        "paths": [
+        "parentLocation": "Signpost Crossing"
+      },
+      "Name": {
+        "name": "Ranger Hut"
+      },
+      "Description": {
+        "text": "A small hut of round logs chinked with moss stands at the clearing's edge, with a turf roof, a stovepipe trailing smoke, a rain barrel and a notice board by the door covered in Guild rescue requests and lost-traveler notices. Inside are a black iron stove with a pot of nettle soup at 1 Gold a bowl, a bench, a map table spread with trail maps weighted by stones, a corner of the floor for travelers at 1 Gold a night, and a pile of repainted sign arms by the woodbox, some of them painted over twenty times. A shelf holds eleven years of the ranger's logbooks, with a diagram of the signposts on every page. Hand-copied trail maps sell at 5 Gold. The door sticks, the stove smokes in an east wind, and the half-elf ranger will not hear a word against either."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fc6fc71-55cb-43d9-8bca-edabe908bcda.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Spinning Signposts",
           "Fairy Lookout"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fc6fc71-55cb-43d9-8bca-edabe908bcda.png"
-          }
-        },
-        "name": "Ranger Hut"
+        ]
       }
     }
   }

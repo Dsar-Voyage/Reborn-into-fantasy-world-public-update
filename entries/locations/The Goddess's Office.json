@@ -3,51 +3,62 @@
     "id": "The Goddess's Office",
     "components": {
       "Location": {
-        "name": "The Goddess's Office",
-        "x": 0,
-        "y": 0,
-        "radius": 5,
-        "region": "The White Void",
-        "complexityType": "complex",
+        "entryAreaId": "The Endless White",
+        "parentRegion": "The White Void"
+      },
+      "Order": {
+        "order": 51
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "The Goddess's Office"
+      },
+      "Description": {
+        "text": "The Goddess's Office is where the dead and the summoned are received before they are sent into the Other World: a reception that has been running behind schedule for six centuries. The Goddess runs it personally, and the desk itself serves as the sign of her office, floating in the white with a nameplate she keeps forgetting to fill in, three overflowing in-trays and a mug that refills with tea whenever she apologizes, which is often. Her staff are an ancient window clerk, an angelkin intern, a lesser god who sells the cheat catalogue, a gacha machine with opinions, and the System, who speaks only in floating blue windows and treats every newcomer as a tutorial.\n\nNew arrivals wake in The Endless White, a blank expanse with a single arrow pointing toward the office. The Waiting Room of Souls holds the queue, with paper ticket numbers in the millions and a screen whose number changes once an hour. The Goddess's Desk is where an arrival is told how they died, offered an apology and asked to sign. The Cheat Skill Catalogue is a reading corner with a thick mail-order brochure of Unique Skills, each with a cheerful illustration and very small print. The Gacha Shrine holds a red-lacquered capsule machine for those who would rather leave it to luck: race, skill and starting circumstances, one pull each, rerolls not permitted, though people have tried crying. The Departure Gate is a ring of golden light that opens onto the Other World at the place where the arrival will wake.\n\nNothing costs Gold here and nothing can be bought, though everything can apparently be filled in wrong. Arrivals get one meeting with the Goddess, one Unique Skill or one gacha result, and one destination, chosen according to their past life and the choices they make. The office is for a beginning, not a home: a scene here ends when the arrival steps through the Departure Gate, and a player who dies later in the world may find themselves back in the queue with a stamped loyalty card before the Church's resurrection pulls them home."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 100
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The office is understaffed because the Goddess refuses to admit she needs help: the window clerk has not had a day off in four centuries, and the angelkin intern's contract was never filed. Right now the Goddess is behind on the files of the current Hero and of the Confederacy's consentless summonings, which pull souls through the office without stopping at the desk, so those arrivals receive no Unique Skill and no apology, and she feels terrible about it. The Cheat Skill Catalogue's small print is real and binding, and the System enforces it with enthusiasm. One gacha capsule in the machine has been stuck for three hundred years and nobody knows what is in it. The drawer marked 'Previous Worlds (Do Not Open)' holds the records of worlds the Goddess ran before this one, and she is very nervous about it.\n\nThe White Void is the inside of the Goddess's attention: where she is not looking, it is not quite finished, which is why the far reaches of the queue fade into blank paper."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a18cc0e2-47db-4c99-be6b-6169b494f01d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 100
+      },
+      "VisualTags": {
+        "tags": [
           "infinite white void",
           "floating desk piled with paperwork",
           "golden ring portal",
           "queue of glowing souls",
           "gacha machine shrine"
-        ],
-        "basicInfo": "The Goddess's Office is where the dead and the summoned are received before they are sent into the Other World: a reception that has been running behind schedule for six centuries. The Goddess runs it personally, and the desk itself serves as the sign of her office, floating in the white with a nameplate she keeps forgetting to fill in, three overflowing in-trays and a mug that refills with tea whenever she apologizes, which is often. Her staff are an ancient window clerk, an angelkin intern, a lesser god who sells the cheat catalogue, a gacha machine with opinions, and the System, who speaks only in floating blue windows and treats every newcomer as a tutorial.\n\nNew arrivals wake in The Endless White, a blank expanse with a single arrow pointing toward the office. The Waiting Room of Souls holds the queue, with paper ticket numbers in the millions and a screen whose number changes once an hour. The Goddess's Desk is where an arrival is told how they died, offered an apology and asked to sign. The Cheat Skill Catalogue is a reading corner with a thick mail-order brochure of Unique Skills, each with a cheerful illustration and very small print. The Gacha Shrine holds a red-lacquered capsule machine for those who would rather leave it to luck: race, skill and starting circumstances, one pull each, rerolls not permitted, though people have tried crying. The Departure Gate is a ring of golden light that opens onto the Other World at the place where the arrival will wake.\n\nNothing costs Gold here and nothing can be bought, though everything can apparently be filled in wrong. Arrivals get one meeting with the Goddess, one Unique Skill or one gacha result, and one destination, chosen according to their past life and the choices they make. The office is for a beginning, not a home: a scene here ends when the arrival steps through the Departure Gate, and a player who dies later in the world may find themselves back in the queue with a stamped loyalty card before the Church's resurrection pulls them home.",
-        "hiddenInfo": "The office is understaffed because the Goddess refuses to admit she needs help: the window clerk has not had a day off in four centuries, and the angelkin intern's contract was never filed. Right now the Goddess is behind on the files of the current Hero and of the Confederacy's consentless summonings, which pull souls through the office without stopping at the desk, so those arrivals receive no Unique Skill and no apology, and she feels terrible about it. The Cheat Skill Catalogue's small print is real and binding, and the System enforces it with enthusiasm. One gacha capsule in the machine has been stuck for three hundred years and nobody knows what is in it. The drawer marked 'Previous Worlds (Do Not Open)' holds the records of worlds the Goddess ran before this one, and she is very nervous about it.\n\nThe White Void is the inside of the Goddess's attention: where she is not looking, it is not quite finished, which is why the far reaches of the queue fade into blank paper.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a18cc0e2-47db-4c99-be6b-6169b494f01d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Endless White": true,
-          "Waiting Room of Souls": true,
-          "The Goddess's Desk": true,
-          "Cheat Skill Catalogue": true,
-          "Gacha Shrine": true,
-          "Departure Gate": true
-        }
+        ]
       },
-      "Order": {
-        "order": 51
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,55 +3,68 @@
     "id": "Saltpiling",
     "components": {
       "Location": {
-        "name": "Saltpiling",
-        "basicInfo": "Saltpiling is a stilt town of about two thousand people at the mouth of the Silverreed Delta, on the last mud before the eastern sea, where the great river's main channel meets the salt tide and the lizardfolk and human fisherfolk build on tarred pilings that lean seaward at low water and stand upright again at high. It lies 58 km east-south-east of Reedwater, a day and a half by the Guild barge down the main channel at 3 Gold a head, and 43 km south of the Drowned Shrine, a day and a half by punt through the outer reeds; Frogking's Mire Palace is three days north-north-west through the channels. When the channel is deep enough, delta traders sail for Halfway Isle, a day out to sea at 15 Gold a passage.\n\nA harbor council of lizardfolk elders and human boat-owners runs the town from the Basking Deck, slowly, under two clocks on a post: a tide clock, a brass dial tracking high and low water, and a midge clock, a tall sandglass that runs out at the hour the midges rise. Every council session closes when the midge clock runs out, and in thirty years no session has made it past the second item on its list. The Merchant's Guild's Shipping Office sells passage and chalks the channel depth on a board each morning; the Adventurer's Guild keeps a desk in the same room, and the two share a kettle.\n\nSaltpiling is famous for eels. The Eel Market floats on the inner harbor with tanks of live eels, strings of smoked eel at 1 Gold, jellied eel and the town's pride, eel pie, also 1 Gold, with a crust the bakers will not explain. The Midge Net Inn, wrapped from roof to waterline in netting, lets a bed for 3 Gold, and midge cream is 1 Gold a pot at the door. The Punt Yard hires punts at a copper an hour, with a boy on a pole who fishes out anyone who falls in and keeps a tally of names; one Visitor is on it fourteen times and has been offered a discount.\n\nThe town brings together lizardfolk eel-farmers and human net-fishers, smokers, punt-hands, Guild barge crews from Reedwater, delta traders waiting on the depth board, Halfway Isle sailors who find the place quaint, and parties hired for whatever the council will eventually decide. Giant eels and leech swarms work the channels at E rank, kraken spawn of D rank come in from the outer flats in winter, and this season a sea serpent of C rank, as long as six punts, has moved into the channel mouth.\n\nThe serpent and the silt are the talk of every deck. The channel is a hand shallower each week, a dredge would cost about 3,000 Gold, a serpent hunt about 800, and the town treasury holds 2,000. The council has debated which to pay for since spring, and both items remain behind item one, which concerns the midge clock.",
-        "hiddenInfo": "Happening now: a Guild cargo ship anchored off the mouth cannot cross the bar, and its captain sends a boat in each morning to ask whether the town has decided, while the Merchant's Guild factor is quietly paying council boat-owners to vote for the dredge. The lizardfolk elders want the serpent left alone, because since it arrived the kraken spawn have stopped taking their eels, and two human boat-owners have hired a party on their own account to kill it before the vote.\n\nStructural: the two problems are one. The serpent is a mother, pushing silt into the channel mouth with her body every night to build a warm shallow bank where nine barrel-sized eggs lie a hand under the mud. The silting stops when the eggs hatch in about thirty days, and the brood will follow her out to sea. A dredge would tear the nest open and bring her into the harbor; a hunt would leave nine hatchlings starving in the channel and eating everything that floats. The cheapest answer is patience, which the lizardfolk have in abundance and the ship's captain does not. Only the boy at the Punt Yard knows about the eggs; he found them while rescuing a Visitor and has told nobody, because nobody asked. The oldest pilings of the town are the masts of a fleet that ran aground on the same bar three centuries ago, and they lean because they still point the way their ships were sailing.\n\nIn play: get the council to hear item three before the midge clock runs out; stop the private serpent hunt without being blamed by either side; or escort a desperate cargo ship over the bar at the top of a spring tide, past a nervous mother serpent, in the dark.",
-        "x": 12,
-        "y": -42,
-        "radius": 5,
-        "region": "Silverreed Delta",
-        "complexityType": "complex",
+        "entryAreaId": "Tide Pilings",
+        "parentRegion": "Silverreed Delta"
+      },
+      "Order": {
+        "order": 137
+      },
+      "Transform": {
+        "position": {
+          "x": 12,
+          "y": -42
+        }
+      },
+      "Name": {
+        "name": "Saltpiling"
+      },
+      "Description": {
+        "text": "Saltpiling is a stilt town of about two thousand people at the mouth of the Silverreed Delta, on the last mud before the eastern sea, where the great river's main channel meets the salt tide and the lizardfolk and human fisherfolk build on tarred pilings that lean seaward at low water and stand upright again at high. It lies 58 km east-south-east of Reedwater, a day and a half by the Guild barge down the main channel at 3 Gold a head, and 43 km south of the Drowned Shrine, a day and a half by punt through the outer reeds; Frogking's Mire Palace is three days north-north-west through the channels. When the channel is deep enough, delta traders sail for Halfway Isle, a day out to sea at 15 Gold a passage.\n\nA harbor council of lizardfolk elders and human boat-owners runs the town from the Basking Deck, slowly, under two clocks on a post: a tide clock, a brass dial tracking high and low water, and a midge clock, a tall sandglass that runs out at the hour the midges rise. Every council session closes when the midge clock runs out, and in thirty years no session has made it past the second item on its list. The Merchant's Guild's Shipping Office sells passage and chalks the channel depth on a board each morning; the Adventurer's Guild keeps a desk in the same room, and the two share a kettle.\n\nSaltpiling is famous for eels. The Eel Market floats on the inner harbor with tanks of live eels, strings of smoked eel at 1 Gold, jellied eel and the town's pride, eel pie, also 1 Gold, with a crust the bakers will not explain. The Midge Net Inn, wrapped from roof to waterline in netting, lets a bed for 3 Gold, and midge cream is 1 Gold a pot at the door. The Punt Yard hires punts at a copper an hour, with a boy on a pole who fishes out anyone who falls in and keeps a tally of names; one Visitor is on it fourteen times and has been offered a discount.\n\nThe town brings together lizardfolk eel-farmers and human net-fishers, smokers, punt-hands, Guild barge crews from Reedwater, delta traders waiting on the depth board, Halfway Isle sailors who find the place quaint, and parties hired for whatever the council will eventually decide. Giant eels and leech swarms work the channels at E rank, kraken spawn of D rank come in from the outer flats in winter, and this season a sea serpent of C rank, as long as six punts, has moved into the channel mouth.\n\nThe serpent and the silt are the talk of every deck. The channel is a hand shallower each week, a dredge would cost about 3,000 Gold, a serpent hunt about 800, and the town treasury holds 2,000. The council has debated which to pay for since spring, and both items remain behind item one, which concerns the midge clock."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 28
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a Guild cargo ship anchored off the mouth cannot cross the bar, and its captain sends a boat in each morning to ask whether the town has decided, while the Merchant's Guild factor is quietly paying council boat-owners to vote for the dredge. The lizardfolk elders want the serpent left alone, because since it arrived the kraken spawn have stopped taking their eels, and two human boat-owners have hired a party on their own account to kill it before the vote.\n\nStructural: the two problems are one. The serpent is a mother, pushing silt into the channel mouth with her body every night to build a warm shallow bank where nine barrel-sized eggs lie a hand under the mud. The silting stops when the eggs hatch in about thirty days, and the brood will follow her out to sea. A dredge would tear the nest open and bring her into the harbor; a hunt would leave nine hatchlings starving in the channel and eating everything that floats. The cheapest answer is patience, which the lizardfolk have in abundance and the ship's captain does not. Only the boy at the Punt Yard knows about the eggs; he found them while rescuing a Visitor and has told nobody, because nobody asked. The oldest pilings of the town are the masts of a fleet that ran aground on the same bar three centuries ago, and they lean because they still point the way their ships were sailing.\n\nIn play: get the council to hear item three before the midge clock runs out; stop the private serpent hunt without being blamed by either side; or escort a desperate cargo ship over the bar at the top of a spring tide, past a nervous mother serpent, in the dark."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08f381ef-f810-465d-aeff-9662420ae71b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 28
+      },
+      "VisualTags": {
+        "tags": [
           "stilt town leaning over brown water",
           "floating eel market with steaming pies",
           "lizardfolk council basking on a deck",
           "inn wrapped in midge nets",
           "tall wooden beacon at a channel mouth"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08f381ef-f810-465d-aeff-9662420ae71b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Tide Pilings": true,
-          "Eel Market": true,
-          "Basking Deck": true,
-          "Punt Yard": true,
-          "Midge Net Inn": true,
-          "Mouth Beacon": true,
-          "Shipping Office": true
-        }
+        ]
       },
-      "Order": {
-        "order": 137
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

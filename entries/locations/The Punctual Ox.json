@@ -3,51 +3,67 @@
     "id": "The Punctual Ox",
     "components": {
       "Location": {
-        "name": "The Punctual Ox",
-        "basicInfo": "The Punctual Ox is an Imperial posting inn on the western legion road, half a day's coach ride west of Valcastra, where the paved road leaves the irrigated plain and runs on, straight as a ruled line, toward the uncharted west. It is a whitewashed square of two stories around a cobbled courtyard, with red tile roofs, a stable arcade, a bathhouse, a dormitory wing and, at the center, a great bronze water clock synchronized each dawn by a legion messenger who rides out from the capital for no other purpose. The western coach from Valcastra costs 4 Gold, and its arrival is timed and recorded at the desk. Corvenna is under a day's walk north by the canal lane, the Nine Locks a day's walk south, and the Tower of One More Floor about a day and a half southwest, visible on clear mornings as a gray needle on the horizon.\n\nThe innkeeper is a stout, cheerful woman, the third generation of her family to keep the Ox, who believes punctuality is a form of love. Guests are fined for lateness by the minute, a copper for every minute late to dinner, breakfast or departure, and rewarded for earliness on the same scale: a bed and dinner cost 3 Gold, less a copper for every minute early, and the record is held by a legion courier who arrived forty minutes early and was paid. Everyone is woken at dawn by a bugle played from the dormitory window. Baths are 2 Gold, posting horses change in under a minute, and a meal in the courtyard is 1.\n\nThe Ox is famous across the Heartland for three things: its clock, which sets the time for every coach on the western road; its fines ledger, a century of recorded lateness bound in thirty volumes and consulted by historians; and its dumplings. It is also the last inn before the edge of the known world, and the road beyond, which runs to legion forts on the western frontier, is closed by legion order more often than it is open.\n\nMonsters are trouble on the road: giant insects in the ditches (E), the odd wolf pack in winter (E), highwaymen in hard years and, once in a generation, something that comes out of the west. Travelers meet coachmen and couriers, legion officers changing horses, merchants bound for the western forts, Corvenna students on their way to the exam, retired legionaries who come to sit in the courtyard and watch the clock, and the innkeeper, who knows everyone's arrival time by heart. Play here centers on courier work, guarding the coaches, catching highwaymen, and investigating whatever arrives on the western road. The running gag is the bugle: it has never once failed to sound at dawn, including the night the dormitory caught fire, when it sounded the alarm in perfect time.",
-        "hiddenInfo": "Happening now: the western road beyond the Ox was closed a week ago, when a bank of gray fog rolled in from the uncharted west and stopped a kilometer past the last milestone. Yesterday a coach came out of the fog and drew up in the courtyard at exactly the time printed for it on the timetable. Its four passengers, a merchant, a Church sister, a legion courier and an elderly coachman, have taken rooms and will not say how they came through. The legion has sent a centurion to ask, and he is late.\n\nStructurally, the coach is not on time; it is precisely forty years late. It is the old Western Mail, lost in fog four decades ago with every soul aboard, now arriving at the minute of its original timetable, its passengers no older than the morning they set out. They know something is wrong: the clock is the same, the prices are not, and the innkeeper is a stranger with their grandmother's laugh. They have said nothing because the courier carries a sealed dispatch and legion code forbids him to speak until that dispatch is delivered, while the others have decided to protect him. The fines ledger shows the Western Mail's lateness recorded forty years ago, with a dinner reservation still marked 'held'. The fog is the edge of the known world, and things that wander into it come out when they were expected.\n\nIn play: win the passengers' trust and learn what is in the dispatch before the centurion arrives; escort the courier to Valcastra, where a forty-year-old order is about to become someone's current problem; walk into the fog with a lantern and see who else is expected.",
-        "x": -7,
-        "y": 18,
-        "radius": 2,
-        "region": "Imperial Heartland",
-        "complexityType": "simple",
+        "entryAreaId": "Water Clock Courtyard",
+        "parentRegion": "Imperial Heartland"
+      },
+      "Order": {
+        "order": 70
+      },
+      "Transform": {
+        "position": {
+          "x": -7,
+          "y": 18
+        }
+      },
+      "Name": {
+        "name": "The Punctual Ox"
+      },
+      "Description": {
+        "text": "The Punctual Ox is an Imperial posting inn on the western legion road, half a day's coach ride west of Valcastra, where the paved road leaves the irrigated plain and runs on, straight as a ruled line, toward the uncharted west. It is a whitewashed square of two stories around a cobbled courtyard, with red tile roofs, a stable arcade, a bathhouse, a dormitory wing and, at the center, a great bronze water clock synchronized each dawn by a legion messenger who rides out from the capital for no other purpose. The western coach from Valcastra costs 4 Gold, and its arrival is timed and recorded at the desk. Corvenna is under a day's walk north by the canal lane, the Nine Locks a day's walk south, and the Tower of One More Floor about a day and a half southwest, visible on clear mornings as a gray needle on the horizon.\n\nThe innkeeper is a stout, cheerful woman, the third generation of her family to keep the Ox, who believes punctuality is a form of love. Guests are fined for lateness by the minute, a copper for every minute late to dinner, breakfast or departure, and rewarded for earliness on the same scale: a bed and dinner cost 3 Gold, less a copper for every minute early, and the record is held by a legion courier who arrived forty minutes early and was paid. Everyone is woken at dawn by a bugle played from the dormitory window. Baths are 2 Gold, posting horses change in under a minute, and a meal in the courtyard is 1.\n\nThe Ox is famous across the Heartland for three things: its clock, which sets the time for every coach on the western road; its fines ledger, a century of recorded lateness bound in thirty volumes and consulted by historians; and its dumplings. It is also the last inn before the edge of the known world, and the road beyond, which runs to legion forts on the western frontier, is closed by legion order more often than it is open.\n\nMonsters are trouble on the road: giant insects in the ditches (E), the odd wolf pack in winter (E), highwaymen in hard years and, once in a generation, something that comes out of the west. Travelers meet coachmen and couriers, legion officers changing horses, merchants bound for the western forts, Corvenna students on their way to the exam, retired legionaries who come to sit in the courtyard and watch the clock, and the innkeeper, who knows everyone's arrival time by heart. Play here centers on courier work, guarding the coaches, catching highwaymen, and investigating whatever arrives on the western road. The running gag is the bugle: it has never once failed to sound at dawn, including the night the dormitory caught fire, when it sounded the alarm in perfect time."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the western road beyond the Ox was closed a week ago, when a bank of gray fog rolled in from the uncharted west and stopped a kilometer past the last milestone. Yesterday a coach came out of the fog and drew up in the courtyard at exactly the time printed for it on the timetable. Its four passengers, a merchant, a Church sister, a legion courier and an elderly coachman, have taken rooms and will not say how they came through. The legion has sent a centurion to ask, and he is late.\n\nStructurally, the coach is not on time; it is precisely forty years late. It is the old Western Mail, lost in fog four decades ago with every soul aboard, now arriving at the minute of its original timetable, its passengers no older than the morning they set out. They know something is wrong: the clock is the same, the prices are not, and the innkeeper is a stranger with their grandmother's laugh. They have said nothing because the courier carries a sealed dispatch and legion code forbids him to speak until that dispatch is delivered, while the others have decided to protect him. The fines ledger shows the Western Mail's lateness recorded forty years ago, with a dinner reservation still marked 'held'. The fog is the edge of the known world, and things that wander into it come out when they were expected.\n\nIn play: win the passengers' trust and learn what is in the dispatch before the centurion arrives; escort the courier to Valcastra, where a forty-year-old order is about to become someone's current problem; walk into the fog with a lantern and see who else is expected."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efcf99bc-43fe-4082-b134-23ba3de4523d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "whitewashed posting inn on a straight road",
           "great bronze water clock in a cobbled yard",
           "bugler at a dormitory window at dawn",
           "coach horses changing in an arcade",
           "grey fog bank on a road at the world's edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efcf99bc-43fe-4082-b134-23ba3de4523d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Water Clock Courtyard": true,
-          "Bugle Dormitory": true,
-          "Stable Arcade": true,
-          "Fines Ledger Desk": true
-        }
+        ]
       },
-      "Order": {
-        "order": 70
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy"
+        ]
       }
     }
   }

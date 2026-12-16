@@ -3,26 +3,34 @@
     "id": "Village Shrine",
     "components": {
       "Area": {
-        "description": "The small wooden shrine to the Goddess stands on a grassy rise west of the square, reached by mossy stone steps and a path from the chief's back door. A white-painted circle hangs over its door, a bell stands on a post, and a tiny priestess's cottage sits behind. Inside: there are candles, offering bowls of bread and wildflowers, and a prayer book open at a page about guests. A healing spring trickles from the rock into a stone basin by the steps. The priestess sweeps the steps at dawn, where she has found Visitors waking more than once, and rings the bell at dusk. Villagers bring small prayers, the sick larger ones, and the hill behind is the best fireworks spot.",
-        "paths": [
+        "parentLocation": "Hajimari Village"
+      },
+      "Name": {
+        "name": "Village Shrine"
+      },
+      "Description": {
+        "text": "The small wooden shrine to the Goddess stands on a grassy rise west of the square, reached by mossy stone steps and a path from the chief's back door. A white-painted circle hangs over its door, a bell stands on a post, and a tiny priestess's cottage sits behind. Inside: there are candles, offering bowls of bread and wildflowers, and a prayer book open at a page about guests. A healing spring trickles from the rock into a stone basin by the steps. The priestess sweeps the steps at dawn, where she has found Visitors waking more than once, and rings the bell at dusk. Villagers bring small prayers, the sick larger ones, and the hill behind is the best fireworks spot."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c74b1eae-3888-4eda-af0e-d069fd4a7104.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Village Square",
           "Chief's House",
           "Forest Edge",
           "Summer Festival Grounds"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c74b1eae-3888-4eda-af0e-d069fd4a7104.png"
-          }
-        },
-        "name": "Village Shrine"
+        ]
       }
     }
   }

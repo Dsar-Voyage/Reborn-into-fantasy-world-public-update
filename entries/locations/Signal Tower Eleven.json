@@ -3,50 +3,67 @@
     "id": "Signal Tower Eleven",
     "components": {
       "Location": {
-        "name": "Signal Tower Eleven",
-        "basicInfo": "Signal Tower Eleven is a legion signal tower of dressed gray stone, four stories high, on a bare ridge of heather and granite in the southwest of the Stormcrown Highlands, where the uplands roll on toward the uncharted west. By day it flashes polished bronze mirrors down the chain of towers toward Valcastra; by night it sends signals by shuttering brass lamps. It is two days' walk west-southwest of Cairnmoot, whose piper it can see and whose alarms it translates without being asked, a little over two days' walk west-southwest of Mossbrae Bog, and about three and a half days on foot north of Colony Fourteen. A goat track runs up from the legion road; the last kilometer is a stair of turf steps the crew cut themselves and take pride in.\n\nA signals centurion commands six signalers and a cook, most of whom have extended their three-year posting twice. Officially the tower handles weather, census returns and legion orders. Its real fame is the chess game: for eleven years its commander has played the commander of Tower Twelve, on the next ridge south, one move at a time, relayed in signal code, and every tower, waystation and colony in the north has money on it. Move four thousand and something is currently in transmission. The whole province can quote the position, and colony taverns argue the variations over beer as other towns argue about kings.\n\nThe running gag is the queue. A chess move takes priority under the towers' own standing order, written by the two commanders and approved by nobody, so every real message waits behind it: harvest reports, wolf sightings, a request for reinforcements, the Emperor's birthday greetings. Couriers who climb up with urgent news get tea, a chair and an estimated time; a message jumps the queue only by a written priority slip the commander signs, and only between moves.\n\nTravelers are welcome as long as they sign the visitors' book. A bunk and a bowl of mutton stew cost 2 Gold, the legion waystation rate, and a wager on the game costs a copper and is always wrong. The crew sells the chess position chalked on slate for half a Gold to the colonies, who hang it in their taverns. Play here is carrying messages and getting them sent, guarding the tower from wolves and goblins pushed down from the hills (E to D), fixing a cracked mirror before the next move, and settling bets. On a clear night the lamps of three towers can be seen at once, blinking like a slow conversation. In a winter whiteout the mirrors are useless, so the crew relays moves by lamp at noon; a rule older than the chess game says that a tower dark for three days is presumed taken and must be relieved, which has happened twice, both times because of fog and to great embarrassment.",
-        "hiddenInfo": "Happening now: a courier from Arcanum Foundry arrived yesterday with a sealed packet and a strict order that it must go down the chain 'embedded in the next move'. The centurion signed for it unread. His prepared move sends a knight to the edge of the board and is unusually bad, as the crew has noticed. Inside the move, letter by letter, sits a legion order to march a cohort into Cairnmoot at dawn on the day of the clans' succession trial. Tower Twelve will receive it, read it as a blunder and relay it south as a chess move unless someone asks why the commander is suddenly losing.\n\nStructurally, the clans have read legion signal code perfectly for forty years, which is why the Foundry's officers hide real orders in the chess game: the clans never study the moves, only bet on them. And the commander of Tower Twelve died two winters ago of a fever. His crew, terrified of the betting market and fond of him, have played his side by committee ever since, drawing on his notebook of openings and losing slowly on purpose to stretch the game. Eleven's commander suspects and says nothing, because he would rather keep playing and the committee plays noticeably better than his late opponent ever did.\n\nIn play: decode the Foundry's order hidden in the knight move and decide whether to warn Cairnmoot, the prefect or nobody; carry an urgent wolf warning that must jump the queue, getting the commander to sign a priority slip mid-move; or climb to Tower Twelve and discover who has been playing the dead man's side.\n\nRegion secret: the chess game is also a code; one commander relays legion troop counts down it to a Black Market Syndicate buyer, and the other knows and loses on purpose to keep the line open. The Syndicate wants the tower line kept open whoever wins the moot.",
-        "x": -43,
-        "y": -46,
-        "radius": 2,
-        "region": "Stormcrown Highlands",
-        "complexityType": "simple",
+        "entryAreaId": "Mirror Gallery",
+        "parentRegion": "Stormcrown Highlands"
+      },
+      "Order": {
+        "order": 53
+      },
+      "Transform": {
+        "position": {
+          "x": -43,
+          "y": -46
+        }
+      },
+      "Name": {
+        "name": "Signal Tower Eleven"
+      },
+      "Description": {
+        "text": "Signal Tower Eleven is a legion signal tower of dressed gray stone, four stories high, on a bare ridge of heather and granite in the southwest of the Stormcrown Highlands, where the uplands roll on toward the uncharted west. By day it flashes polished bronze mirrors down the chain of towers toward Valcastra; by night it sends signals by shuttering brass lamps. It is two days' walk west-southwest of Cairnmoot, whose piper it can see and whose alarms it translates without being asked, a little over two days' walk west-southwest of Mossbrae Bog, and about three and a half days on foot north of Colony Fourteen. A goat track runs up from the legion road; the last kilometer is a stair of turf steps the crew cut themselves and take pride in.\n\nA signals centurion commands six signalers and a cook, most of whom have extended their three-year posting twice. Officially the tower handles weather, census returns and legion orders. Its real fame is the chess game: for eleven years its commander has played the commander of Tower Twelve, on the next ridge south, one move at a time, relayed in signal code, and every tower, waystation and colony in the north has money on it. Move four thousand and something is currently in transmission. The whole province can quote the position, and colony taverns argue the variations over beer as other towns argue about kings.\n\nThe running gag is the queue. A chess move takes priority under the towers' own standing order, written by the two commanders and approved by nobody, so every real message waits behind it: harvest reports, wolf sightings, a request for reinforcements, the Emperor's birthday greetings. Couriers who climb up with urgent news get tea, a chair and an estimated time; a message jumps the queue only by a written priority slip the commander signs, and only between moves.\n\nTravelers are welcome as long as they sign the visitors' book. A bunk and a bowl of mutton stew cost 2 Gold, the legion waystation rate, and a wager on the game costs a copper and is always wrong. The crew sells the chess position chalked on slate for half a Gold to the colonies, who hang it in their taverns. Play here is carrying messages and getting them sent, guarding the tower from wolves and goblins pushed down from the hills (E to D), fixing a cracked mirror before the next move, and settling bets. On a clear night the lamps of three towers can be seen at once, blinking like a slow conversation. In a winter whiteout the mirrors are useless, so the crew relays moves by lamp at noon; a rule older than the chess game says that a tower dark for three days is presumed taken and must be relieved, which has happened twice, both times because of fog and to great embarrassment."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: a courier from Arcanum Foundry arrived yesterday with a sealed packet and a strict order that it must go down the chain 'embedded in the next move'. The centurion signed for it unread. His prepared move sends a knight to the edge of the board and is unusually bad, as the crew has noticed. Inside the move, letter by letter, sits a legion order to march a cohort into Cairnmoot at dawn on the day of the clans' succession trial. Tower Twelve will receive it, read it as a blunder and relay it south as a chess move unless someone asks why the commander is suddenly losing.\n\nStructurally, the clans have read legion signal code perfectly for forty years, which is why the Foundry's officers hide real orders in the chess game: the clans never study the moves, only bet on them. And the commander of Tower Twelve died two winters ago of a fever. His crew, terrified of the betting market and fond of him, have played his side by committee ever since, drawing on his notebook of openings and losing slowly on purpose to stretch the game. Eleven's commander suspects and says nothing, because he would rather keep playing and the committee plays noticeably better than his late opponent ever did.\n\nIn play: decode the Foundry's order hidden in the knight move and decide whether to warn Cairnmoot, the prefect or nobody; carry an urgent wolf warning that must jump the queue, getting the commander to sign a priority slip mid-move; or climb to Tower Twelve and discover who has been playing the dead man's side.\n\nRegion secret: the chess game is also a code; one commander relays legion troop counts down it to a Black Market Syndicate buyer, and the other knows and loses on purpose to keep the line open. The Syndicate wants the tower line kept open whoever wins the moot."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0aa88389-8e59-4b6c-82c3-3b4232bf1f8d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "grey stone signal tower on a heather ridge",
           "bronze mirrors flashing in sunlight",
           "brass signal lamps at night",
           "chess position chalked on slate",
           "turf steps up a bare hillside"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0aa88389-8e59-4b6c-82c3-3b4232bf1f8d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Mirror Gallery": true,
-          "Lamp Room": true,
-          "Bunk Cellar": true
-        }
+        ]
       },
-      "Order": {
-        "order": 53
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy"
+        ]
       }
     }
   }

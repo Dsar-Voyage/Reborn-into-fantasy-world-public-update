@@ -3,25 +3,33 @@
     "id": "Bone Choir Chamber",
     "components": {
       "Area": {
-        "description": "A round corbeled chamber stands at the passage's end, eighteen paces across, its roof stepping inward in rings of flat stones to a single capstone. Skeletons stand in three curved rows facing the middle, jaws open, singing one low, unending note felt in the teeth before it is heard. They are barrow wights of D rank and the note is their weapon: standing in it for long makes limbs heavy and courage thin, and its pitch drops before they attack. Between the rows a stone basin holds the dregs of old offerings. On windy nights the note quiets to a hum. A party that matches the note with its own voice is ignored for as long as it can hold it, which is never long enough.",
-        "paths": [
+        "parentLocation": "The King Barrow"
+      },
+      "Name": {
+        "name": "Bone Choir Chamber"
+      },
+      "Description": {
+        "text": "A round corbeled chamber stands at the passage's end, eighteen paces across, its roof stepping inward in rings of flat stones to a single capstone. Skeletons stand in three curved rows facing the middle, jaws open, singing one low, unending note felt in the teeth before it is heard. They are barrow wights of D rank and the note is their weapon: standing in it for long makes limbs heavy and courage thin, and its pitch drops before they attack. Between the rows a stone basin holds the dregs of old offerings. On windy nights the note quiets to a hum. A party that matches the note with its own voice is ignored for as long as it can hold it, which is never long enough."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fddcb90f-29a2-47ba-94b6-86d9723c0029.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grave Goods Passage",
           "Drowned Barrow",
           "Barrow King's Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fddcb90f-29a2-47ba-94b6-86d9723c0029.png"
-          }
-        },
-        "name": "Bone Choir Chamber"
+        ]
       }
     }
   }

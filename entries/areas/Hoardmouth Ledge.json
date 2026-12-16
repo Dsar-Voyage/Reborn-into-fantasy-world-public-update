@@ -3,23 +3,31 @@
     "id": "Hoardmouth Ledge",
     "components": {
       "Area": {
-        "description": "A broad shelf of black rock lies atop the stair, half buried in never-melted snow, facing the mouth of a cavern tall enough to sail a ship into. A line of iron stakes driven across the ledge, hung with frost-stiff clan banners, marks where courtesy ends. Beyond the stakes the cavern floor glitters faintly with coin, gems and old armor, and a red glow pulses in the dark at the pace of a sleeper's breathing. The tip of a crimson tail, cart-long, lies out in the snow at the cavern's edge. Visitors stand at the stakes for an hour; nobody speaks above a whisper and the dwarves have a hand-sign that means 'do not'.",
-        "paths": [
-          "Snore Flue"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f43cadf2-a0e9-41c1-a06a-e46cc4d36e6b.png"
-          }
-        },
+        "parentLocation": "Skyfang Peak"
+      },
+      "Name": {
         "name": "Hoardmouth Ledge"
+      },
+      "Description": {
+        "text": "A broad shelf of black rock lies atop the stair, half buried in never-melted snow, facing the mouth of a cavern tall enough to sail a ship into. A line of iron stakes driven across the ledge, hung with frost-stiff clan banners, marks where courtesy ends. Beyond the stakes the cavern floor glitters faintly with coin, gems and old armor, and a red glow pulses in the dark at the pace of a sleeper's breathing. The tip of a crimson tail, cart-long, lies out in the snow at the cavern's edge. Visitors stand at the stakes for an hour; nobody speaks above a whisper and the dwarves have a hand-sign that means 'do not'."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f43cadf2-a0e9-41c1-a06a-e46cc4d36e6b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Snore Flue"
+        ]
       }
     }
   }

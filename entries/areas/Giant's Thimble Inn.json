@@ -3,24 +3,32 @@
     "id": "Giant's Thimble Inn",
     "components": {
       "Area": {
-        "description": "A human-sized guesthouse occupies a huge hollow oak at the mushroom grove's edge, with a door three times a fairy's height that a single fairy porter holds open with huge effort and loud complaint. Inside the trunk, four round rooms rise one above the other along a spiral stair, each with a real bed, a washstand, a window in the bark and a lamp of glowing spores. Supper is mushroom stew and nut bread. A night's stay costs 3 Gold with supper, or one good story told in the common room. Elven traders and human merchants take every bed at the market's height. The beds are comfortable, the ceilings low, and the knots in the walls have eyes, which the landlady, a fairy, insists are ornamental.",
-        "paths": [
+        "parentLocation": "The Toadstool Bazaar"
+      },
+      "Name": {
+        "name": "Giant's Thimble Inn"
+      },
+      "Description": {
+        "text": "A human-sized guesthouse occupies a huge hollow oak at the mushroom grove's edge, with a door three times a fairy's height that a single fairy porter holds open with huge effort and loud complaint. Inside the trunk, four round rooms rise one above the other along a spiral stair, each with a real bed, a washstand, a window in the bark and a lamp of glowing spores. Supper is mushroom stew and nut bread. A night's stay costs 3 Gold with supper, or one good story told in the common room. Elven traders and human merchants take every bed at the market's height. The beds are comfortable, the ceilings low, and the knots in the walls have eyes, which the landlady, a fairy, insists are ornamental."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c4aec7c-a592-4257-bcaa-62d47f1ecfbb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spore Lantern Lane",
           "Honey Wine Cap"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c4aec7c-a592-4257-bcaa-62d47f1ecfbb.png"
-          }
-        },
-        "name": "Giant's Thimble Inn"
+        ]
       }
     }
   }

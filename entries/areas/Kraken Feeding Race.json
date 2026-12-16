@@ -3,24 +3,32 @@
     "id": "Kraken Feeding Race",
     "components": {
       "Area": {
-        "description": "The fastest stretch of the race along its western edge is a river within the sea where the current runs at a gallop over a ridge of rock, throwing up standing waves, foam and shoals of stunned fish that boil at the surface. Kraken spawn, D rank, feed in dozens, their pale tentacles flashing in the white water, and harpies dive from above for the same fish. Guild culling parties hunt the spawn from steady boats with harpoons, paid 25 Gold a spawn. Cape fishermen work the edges with dip nets, and the water is cold and loud. A boat that loses its oars here is carried a kilometer in minutes and the spawn follow anything the current carries, which is how most culling parties discover the spawn have been culling them.",
-        "paths": [
+        "parentLocation": "The Numbered Whirlpools"
+      },
+      "Name": {
+        "name": "Kraken Feeding Race"
+      },
+      "Description": {
+        "text": "The fastest stretch of the race along its western edge is a river within the sea where the current runs at a gallop over a ridge of rock, throwing up standing waves, foam and shoals of stunned fish that boil at the surface. Kraken spawn, D rank, feed in dozens, their pale tentacles flashing in the white water, and harpies dive from above for the same fish. Guild culling parties hunt the spawn from steady boats with harpoons, paid 25 Gold a spawn. Cape fishermen work the edges with dip nets, and the water is cold and loud. A boat that loses its oars here is carried a kilometer in minutes and the spawn follow anything the current carries, which is how most culling parties discover the spawn have been culling them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f274f62d-2467-4d5e-858e-c065c13d1406.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Whirlpool Seven",
           "The Calm Between"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f274f62d-2467-4d5e-858e-c065c13d1406.png"
-          }
-        },
-        "name": "Kraken Feeding Race"
+        ]
       }
     }
   }

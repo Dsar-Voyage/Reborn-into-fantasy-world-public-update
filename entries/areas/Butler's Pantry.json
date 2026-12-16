@@ -3,26 +3,34 @@
     "id": "Butler's Pantry",
     "components": {
       "Area": {
-        "description": "The busy heart of the house lies below stairs: a long stone-flagged room of silver cabinets, glass-fronted dressers, polishing benches and a great table where butlers in black tailcoats sit in strict order of seniority. A wall board of bells rings for every room in the manor. Tea is always brewing, the silver always being polished, and the talk is the house's real news service, carried on in low voices and code words. Racks of wine-red livery hang by the door, and the junior butlers' corner has one more chair than usual. The head butler keeps a book of every guest's preferences going back two centuries. Nobody above stairs comes down here; when anyone does, every butler stands at once, and the conversation stops mid-word.",
-        "paths": [
+        "parentLocation": "Crimsonroot Manor"
+      },
+      "Name": {
+        "name": "Butler's Pantry"
+      },
+      "Description": {
+        "text": "The busy heart of the house lies below stairs: a long stone-flagged room of silver cabinets, glass-fronted dressers, polishing benches and a great table where butlers in black tailcoats sit in strict order of seniority. A wall board of bells rings for every room in the manor. Tea is always brewing, the silver always being polished, and the talk is the house's real news service, carried on in low voices and code words. Racks of wine-red livery hang by the door, and the junior butlers' corner has one more chair than usual. The head butler keeps a book of every guest's preferences going back two centuries. Nobody above stairs comes down here; when anyone does, every butler stands at once, and the conversation stops mid-word."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3bcd3e8-a1d8-4d0a-8100-91357a3ea609.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blood Bank Salon",
           "Moonlit Ballroom",
           "Rose Maze",
           "Dowager's Study"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3bcd3e8-a1d8-4d0a-8100-91357a3ea609.png"
-          }
-        },
-        "name": "Butler's Pantry"
+        ]
       }
     }
   }

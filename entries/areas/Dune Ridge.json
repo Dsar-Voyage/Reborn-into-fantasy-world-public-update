@@ -3,25 +3,33 @@
     "id": "Dune Ridge",
     "components": {
       "Area": {
-        "description": "The highest dunes form a chain of white sand ridges three times a man's height, crested with marram grass bent flat by the wind and streaming fine sand off their tops like smoke. The sand hums underfoot and all around in a deep, steady note that rises to a roar in a gale and drowns speech; on calm mornings it falls silent. The ridge overlooks all of Sunward Bay to Marisol's masts and the dark hump of Old Shell Island. Couples walk the ridge at sunset, shouting, and a few carved posts mark proposals that worked. Sand blows into eyes and ears, the slopes give way underfoot, and on windy afternoons the ridge now speaks back in borrowed voices.",
-        "paths": [
+        "parentLocation": "Singing Dunes"
+      },
+      "Name": {
+        "name": "Dune Ridge"
+      },
+      "Description": {
+        "text": "The highest dunes form a chain of white sand ridges three times a man's height, crested with marram grass bent flat by the wind and streaming fine sand off their tops like smoke. The sand hums underfoot and all around in a deep, steady note that rises to a roar in a gale and drowns speech; on calm mornings it falls silent. The ridge overlooks all of Sunward Bay to Marisol's masts and the dark hump of Old Shell Island. Couples walk the ridge at sunset, shouting, and a few carved posts mark proposals that worked. Sand blows into eyes and ears, the slopes give way underfoot, and on windy afternoons the ridge now speaks back in borrowed voices."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53857985-686e-4dd7-bf6f-2b646e5248fc.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crab Flats",
           "Turtle Beach",
           "Old Salt Pans"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/53857985-686e-4dd7-bf6f-2b646e5248fc.png"
-          }
-        },
-        "name": "Dune Ridge"
+        ]
       }
     }
   }

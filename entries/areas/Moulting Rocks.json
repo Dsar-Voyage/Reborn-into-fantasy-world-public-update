@@ -3,24 +3,32 @@
     "id": "Moulting Rocks",
     "components": {
       "Area": {
-        "description": "On the trench's eastern side, a cluster of flat black rocks breaks the surface, worn smooth and furred with green weed, where serpents haul out after the breeding to rub off their old scales. The rocks are littered with shed scales: hand-sized gray-green plates, worth 30 Gold each, and now and then a shield-sized blue-black plate, the brood mother's, worth 300. Gleaners from Stiltwreck work at low tide with sacks and gaff hooks, tied to their boats by a line in case a serpent comes up to molt mid-job. The lee behind the rocks is the only place to moor. The weed is slippery, the scales have edges like knives and a molting serpent is irritable.",
-        "paths": [
+        "parentLocation": "The Brood Mother's Trench"
+      },
+      "Name": {
+        "name": "Moulting Rocks"
+      },
+      "Description": {
+        "text": "On the trench's eastern side, a cluster of flat black rocks breaks the surface, worn smooth and furred with green weed, where serpents haul out after the breeding to rub off their old scales. The rocks are littered with shed scales: hand-sized gray-green plates, worth 30 Gold each, and now and then a shield-sized blue-black plate, the brood mother's, worth 300. Gleaners from Stiltwreck work at low tide with sacks and gaff hooks, tied to their boats by a line in case a serpent comes up to molt mid-job. The lee behind the rocks is the only place to moor. The weed is slippery, the scales have edges like knives and a molting serpent is irritable."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3511c8f-43fe-4e0e-87da-05f6c2e8e299.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Shell Fields",
           "Hatchling Shallows"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3511c8f-43fe-4e0e-87da-05f6c2e8e299.png"
-          }
-        },
-        "name": "Moulting Rocks"
+        ]
       }
     }
   }

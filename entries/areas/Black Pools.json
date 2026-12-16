@@ -3,24 +3,32 @@
     "id": "Black Pools",
     "components": {
       "Area": {
-        "description": "A chain of old cuttings fills the bowl's lowest ground, each flooded centuries ago and now a perfectly still black mirror with cut edges, reflecting the gray sky and the maze walls around it. No weed grows in them and no fish swims; the water is brown-black, cold and so stained that a hand vanishes a finger's depth under. The deepest pool has a new raw cutting on its north side, turfed over and pegged, with a bronze edge just showing. Moor wolves come down to drink at dusk. The cutters say the pools have no bottom and the scholar's measuring rod, which went in to its full length and was not felt to touch bottom, has not been seen since.",
-        "paths": [
+        "parentLocation": "Blackpool Peat Cuttings"
+      },
+      "Name": {
+        "name": "Black Pools"
+      },
+      "Description": {
+        "text": "A chain of old cuttings fills the bowl's lowest ground, each flooded centuries ago and now a perfectly still black mirror with cut edges, reflecting the gray sky and the maze walls around it. No weed grows in them and no fish swims; the water is brown-black, cold and so stained that a hand vanishes a finger's depth under. The deepest pool has a new raw cutting on its north side, turfed over and pegged, with a bronze edge just showing. Moor wolves come down to drink at dusk. The cutters say the pools have no bottom and the scholar's measuring rod, which went in to its full length and was not felt to touch bottom, has not been seen since."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b0e80e3-19d7-4b00-b264-6745f0fe957e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Peat Banks",
           "Drystone Maze"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b0e80e3-19d7-4b00-b264-6745f0fe957e.png"
-          }
-        },
-        "name": "Black Pools"
+        ]
       }
     }
   }

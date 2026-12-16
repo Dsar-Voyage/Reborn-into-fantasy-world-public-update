@@ -3,27 +3,35 @@
     "id": "Ford Market",
     "components": {
       "Area": {
-        "description": "The market stretches along the gravel banks on either side of the ford, where the river runs wide and shallow over pale stones while carts and land dragons wade across all day. Felt stalls and handcarts sell felt at 2 Gold a bolt, furs, horses, salt at 1 Gold a sack, dried meat, horn, oni sake by the cup and barrel, and charms. A Merchant's Guild factor sits at a scale under a striped awning at the center. Traders shout prices across the water, and foxkin moneychangers walk among them with purses on cords. This season, a new stall at the eastern end sells pale bone charms cheaply. The river rises fast after rain upstream, and the gravel banks have swallowed more than one unwatched handcart.",
-        "paths": [
+        "parentLocation": "Drakeford"
+      },
+      "Name": {
+        "name": "Ford Market"
+      },
+      "Description": {
+        "text": "The market stretches along the gravel banks on either side of the ford, where the river runs wide and shallow over pale stones while carts and land dragons wade across all day. Felt stalls and handcarts sell felt at 2 Gold a bolt, furs, horses, salt at 1 Gold a sack, dried meat, horn, oni sake by the cup and barrel, and charms. A Merchant's Guild factor sits at a scale under a striped awning at the center. Traders shout prices across the water, and foxkin moneychangers walk among them with purses on cords. This season, a new stall at the eastern end sells pale bone charms cheaply. The river rises fast after rain upstream, and the gravel banks have swallowed more than one unwatched handcart."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/debb4412-ab52-4843-9a62-158b508af135.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drake Pens",
           "Saddlewrights' Row",
           "Caravan Master's Tent",
           "Skin Boat Landing",
           "Story Fire"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/debb4412-ab52-4843-9a62-158b508af135.png"
-          }
-        },
-        "name": "Ford Market"
+        ]
       }
     }
   }

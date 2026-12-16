@@ -3,24 +3,32 @@
     "id": "Ruined Lighthouse",
     "components": {
       "Area": {
-        "description": "The ruined lighthouse is a roofless round tower of white limestone on the headland's tip, with its lantern glass long gone and its iron lamp cage bent outward like a flower. A spiral stair climbs the inside wall with half its treads missing; the lamp room above is packed with harpy nests of rope and ribbon, and the matriarch broods on the old lamp's bowl, glittering with stolen rings. A legion notice nailed to the door declares the tower Imperial property and forbids entry; harpies have pecked it to lace. Pepper dust settles brown on every sill. Gulls, harpies and the occasional League ladder team share it. The stair sways in a strong wind, the steps are slick with droppings, and anything shiny brought up it will not come down with its owner.",
-        "paths": [
+        "parentLocation": "Pepperwind Headland"
+      },
+      "Name": {
+        "name": "Ruined Lighthouse"
+      },
+      "Description": {
+        "text": "The ruined lighthouse is a roofless round tower of white limestone on the headland's tip, with its lantern glass long gone and its iron lamp cage bent outward like a flower. A spiral stair climbs the inside wall with half its treads missing; the lamp room above is packed with harpy nests of rope and ribbon, and the matriarch broods on the old lamp's bowl, glittering with stolen rings. A legion notice nailed to the door declares the tower Imperial property and forbids entry; harpies have pecked it to lace. Pepper dust settles brown on every sill. Gulls, harpies and the occasional League ladder team share it. The stair sways in a strong wind, the steps are slick with droppings, and anything shiny brought up it will not come down with its owner."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b18b036f-b5b8-43df-9a80-da77a9fee97c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Olive Terraces",
           "Harpy Ledges"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b18b036f-b5b8-43df-9a80-da77a9fee97c.png"
-          }
-        },
-        "name": "Ruined Lighthouse"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Red Gate Steps",
     "components": {
       "Area": {
-        "description": "A flight of 108 worn gray stone steps climbs the ridge through tall pines to the shrine beneath a weathered red gate of two pillars and a double crossbeam, its lacquer flaking to bare wood. Moss fills the cracks, and stone lanterns stand every twenty steps. At the gate, the troop's collectors wait: half a dozen mountain monkeys sitting in a row on the crossbeam and the top steps, hands outstretched, staring. A fruit per visitor buys passage; nothing else does, and those who try are pelted with pine cones, mobbed and relieved of their hats. A wooden sign by the gate, carved by the keeper, lists the current toll in pictures of fruit, with a note that bananas, being foreign, count double. The steps are steep and treacherous when wet.",
-        "paths": [
+        "parentLocation": "Monkeybath Shrine"
+      },
+      "Name": {
+        "name": "Red Gate Steps"
+      },
+      "Description": {
+        "text": "A flight of 108 worn gray stone steps climbs the ridge through tall pines to the shrine beneath a weathered red gate of two pillars and a double crossbeam, its lacquer flaking to bare wood. Moss fills the cracks, and stone lanterns stand every twenty steps. At the gate, the troop's collectors wait: half a dozen mountain monkeys sitting in a row on the crossbeam and the top steps, hands outstretched, staring. A fruit per visitor buys passage; nothing else does, and those who try are pelted with pine cones, mobbed and relieved of their hats. A wooden sign by the gate, carved by the keeper, lists the current toll in pictures of fruit, with a note that bananas, being foreign, count double. The steps are steep and treacherous when wet."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b2039a0-5734-4a26-93b8-417880bf5b5d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Offering Box",
           "Monkey Bath"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b2039a0-5734-4a26-93b8-417880bf5b5d.png"
-          }
-        },
-        "name": "Red Gate Steps"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Ford Steps",
     "components": {
       "Area": {
-        "description": "A line of flat gray stepping stones crosses the Marchwater where it runs wide, green and knee-deep over a gravel bar, each stone worn hollow in the middle by forty years of feet from both banks. A flat rock in the middle, bigger than a table, is where the town council meets and couples from opposite banks sit with their feet in the water. Goats cross by themselves. The Verdanian bank has a little stone landing and a pole with a blue flag; the Confederate bank has a matching landing and a pole with a red one, and both flags are lowered and raised with every patrol. Washerwomen work the shallows in the morning. In spring floods the stones go under and the ford is closed, and the water is always faster than it looks.",
-        "paths": [
+        "parentLocation": "Marchford"
+      },
+      "Name": {
+        "name": "Ford Steps"
+      },
+      "Description": {
+        "text": "A line of flat gray stepping stones crosses the Marchwater where it runs wide, green and knee-deep over a gravel bar, each stone worn hollow in the middle by forty years of feet from both banks. A flat rock in the middle, bigger than a table, is where the town council meets and couples from opposite banks sit with their feet in the water. Goats cross by themselves. The Verdanian bank has a little stone landing and a pole with a blue flag; the Confederate bank has a matching landing and a pole with a red one, and both flags are lowered and raised with every patrol. Washerwomen work the shallows in the morning. In spring floods the stones go under and the ford is closed, and the water is always faster than it looks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db4e9b6b-71a8-430e-8d49-b0b9a6e9afb9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ferryman's Rope",
           "Goatherds' Market",
           "Border Chapel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db4e9b6b-71a8-430e-8d49-b0b9a6e9afb9.png"
-          }
-        },
-        "name": "Ford Steps"
+        ]
       }
     }
   }

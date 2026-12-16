@@ -3,24 +3,32 @@
     "id": "Monster Declaration Booth",
     "components": {
       "Area": {
-        "description": "A narrow booth of red-leaf timber stands against the hulk's stern, with a half-door, a slanted writing shelf, a lamp in a cage and a rack of declaration forms, one per monster, each with boxes for name, kind, temperament and 'does it bite'. A gentle dragonkin officer sits inside and takes the 1 Gold fee. A wall chart of silhouettes helps travelers identify what they have: horned rabbit, slime, mimic, 'other'. Awakened slimes, tamers and nervous Visitors use the queue here. The register of past declarations lies open on a stand for anyone to read. A brass grille in the floor lets the officer listen to the hold below, and lately the grille carries a faint, polite knocking that matches no ship in the queue.",
-        "paths": [
+        "parentLocation": "Customs Hulk Nine"
+      },
+      "Name": {
+        "name": "Monster Declaration Booth"
+      },
+      "Description": {
+        "text": "A narrow booth of red-leaf timber stands against the hulk's stern, with a half-door, a slanted writing shelf, a lamp in a cage and a rack of declaration forms, one per monster, each with boxes for name, kind, temperament and 'does it bite'. A gentle dragonkin officer sits inside and takes the 1 Gold fee. A wall chart of silhouettes helps travelers identify what they have: horned rabbit, slime, mimic, 'other'. Awakened slimes, tamers and nervous Visitors use the queue here. The register of past declarations lies open on a stand for anyone to read. A brass grille in the floor lets the officer listen to the hold below, and lately the grille carries a faint, polite knocking that matches no ship in the queue."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/954e18bb-8419-4ab7-9f8f-fdcca277e2ee.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Boarding Ladder",
           "Form Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/954e18bb-8419-4ab7-9f8f-fdcca277e2ee.png"
-          }
-        },
-        "name": "Monster Declaration Booth"
+        ]
       }
     }
   }

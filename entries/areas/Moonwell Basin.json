@@ -3,24 +3,32 @@
     "id": "Moonwell Basin",
     "components": {
       "Area": {
-        "description": "A round basin of pale gray stone three paces across sits level with the moss at the standing stones' center, its rim worn smooth and dipped in one place where six centuries of hands have rested. Spring water rises into it without a ripple, so clear that the white sand and dropped coppers on its floor show plainly by day; on clear nights moonlight seems to pool in it and stay after the moon has moved on, a soft silver disk unmoved by clouds. A carved wooden ladle hangs on a peg for drinking. The elven well-keeper and her two acolytes in white keep it swept of leaves. Oaths are sworn with one hand in the water. Breaking the surface with a dropped stone is considered very rude, and the basin has been known to show the rude person a cat.",
-        "paths": [
+        "parentLocation": "Moonwell Shrine"
+      },
+      "Name": {
+        "name": "Moonwell Basin"
+      },
+      "Description": {
+        "text": "A round basin of pale gray stone three paces across sits level with the moss at the standing stones' center, its rim worn smooth and dipped in one place where six centuries of hands have rested. Spring water rises into it without a ripple, so clear that the white sand and dropped coppers on its floor show plainly by day; on clear nights moonlight seems to pool in it and stay after the moon has moved on, a soft silver disk unmoved by clouds. A carved wooden ladle hangs on a peg for drinking. The elven well-keeper and her two acolytes in white keep it swept of leaves. Oaths are sworn with one hand in the water. Breaking the surface with a dropped stone is considered very rude, and the basin has been known to show the rude person a cat."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1949c158-54bf-4282-a85c-3b156c6dac5c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Oath Stones",
           "Lantern Ticket Clearing"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1949c158-54bf-4282-a85c-3b156c6dac5c.png"
-          }
-        },
-        "name": "Moonwell Basin"
+        ]
       }
     }
   }

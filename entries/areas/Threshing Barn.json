@@ -3,24 +3,32 @@
     "id": "Threshing Barn",
     "components": {
       "Area": {
-        "description": "The vast barn should not fit inside a maze, yet its rafters are lost in dusty shadow above a threshing floor of beaten clay. Flails hang on the walls, a winnowing basket spins slowly on its own, and chaff drifts down through shafts of light like snow. Grain sacks are stacked to the beams, and some breathe. The doors at the far end are painted with a scarecrow's grinning face.",
-        "paths": [
+        "parentLocation": "The Scarecrow's Hay Bale Maze"
+      },
+      "Name": {
+        "name": "Threshing Barn"
+      },
+      "Description": {
+        "text": "The vast barn should not fit inside a maze, yet its rafters are lost in dusty shadow above a threshing floor of beaten clay. Flails hang on the walls, a winnowing basket spins slowly on its own, and chaff drifts down through shafts of light like snow. Grain sacks are stacked to the beams, and some breathe. The doors at the far end are painted with a scarecrow's grinning face."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc0139d5-0440-4677-b6b7-a83af29369f6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pitchfork Rows",
           "Scarecrow's Perch"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc0139d5-0440-4677-b6b7-a83af29369f6.png"
-          }
-        },
-        "name": "Threshing Barn"
+        ]
       }
     }
   }

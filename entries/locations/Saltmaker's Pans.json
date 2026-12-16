@@ -3,50 +3,67 @@
     "id": "Saltmaker's Pans",
     "components": {
       "Location": {
-        "name": "Saltmaker's Pans",
-        "basicInfo": "Saltmaker's Pans consist of a run of shallow evaporation pans and a salt barn on the coastal flats south-south-west of Saltrice Village, where the land is too salty for paddies and too flat for anything but sky. Saltrice is 34 km north-north-east, a day's walk along the dike road; the Singing Dunes begin 20 km east; Port Town Marisol is 36 km north, most of a day by cart; and Wreckers' Rise is two days' cart east along the coast road into the Lantern Cape. The coast road coach does not stop here, but its drivers will, for a copper and a pinch.\n\nOne family has made salt here for six generations: a grandmother, her two grown daughters and their husbands, four grandchildren old enough to rake, and a dog who guards the barn from gulls. They let the sea into a chain of clay pans through wooden sluices at spring tide, let the summer sun take the water, and rake the white crust into heaps under wide straw hats. The salt is carted to Marisol and sold to the Merchant's Guild, as it has been for sixty years, at a price fixed in a contract signed before any of the present family was born: 2 Gold a hundredweight sack, delivered.\n\nThe grandmother runs the pans from the tasting table in the salt barn, tasting every batch on a fingertip, eyes closed, and grading it by its mood: cheerful, steady, sulky, homesick, bereaved and, once in her life, triumphant. The family writes the grade on the sack. Chefs in Marisol have learned the grades and pay extra for cheerful under the counter, and a fishmonger swears homesick salt keeps herring longer. Nobody can explain it, and the grandmother does not try.\n\nA visitor can buy a small bag of salt for a copper, a jar of the grandmother's salted lemons for 1 Gold, a seat at the family's table for 1 Gold and a story, and a bed in the barn loft for 2. The Adventurer's Guild posts the occasional F and E request here, 5 to 30 Gold, for giant crabs that wander up from the old pans in the dunes, for gulls in the nesting season and for escort on the salt carts, which the Syndicate sometimes stops for the sacks.\n\nA small shrine of white stones stands at the end of the pans, where the family leaves a pinch from every batch for the Goddess, and some mornings finds the pinch gone and a single perfect crystal in its place. The pans glitter so brightly in summer that the family works in smoked-glass visors a Visitor brought, which they call 'the coolness'.\n\nThose met here include the family at work, the grandmother at her table, salt carters, a Guild factor once a month with a ledger and an escort, chefs from Marisol buying under the counter, and travelers who have stopped to ask why everything is so white.",
-        "hiddenInfo": "Happening now: the grandmother's youngest grandson, a grown man of twenty, drove the last load to Marisol himself and saw the price on the Merchant's Guild branch's chalkboard: salt at 9 Gold a sack, wholesale. He came home furious, and the family has stopped delivering, so the pans have, in effect, gone on strike. The Guild's factor arrives in three days with two guards and the contract. The Tuskhand Union, representing the coast's carters, has offered to stop every salt cart between here and Marisol in sympathy, which would make the strike the talk of the Kingdom and the Guild's six trading houses very unhappy.\n\nStructurally, the contract is renegotiable, but nobody has read it. The Guild factor who signed it sixty years ago was in love with the grandmother, then a young woman of twenty-five who turned him down, and he wrote into it a clause in her favor: the price may be renegotiated at any time 'should the salt-maker's eldest declare that the salt has changed'. The grandmother has graded every batch by its mood for sixty years and has never once called the salt changed. The factor's copy is in the Merchant's Guild vault in Marisol; the family's copy lies under the tasting table in oilcloth, unread because the family has assumed it said what the Guild told them.\n\nIn play: find the clause before the factor arrives, and get the grandmother to say the words; keep the Tuskhand Union's sympathy from becoming a riot on the coast road; or find out who is taking the pinch from the brine shrine and leaving a crystal.",
-        "x": 8,
-        "y": -14,
-        "radius": 2,
-        "region": "Sunward Coast",
-        "complexityType": "simple",
+        "entryAreaId": "Evaporation Pans",
+        "parentRegion": "Sunward Coast"
+      },
+      "Order": {
+        "order": 124
+      },
+      "Transform": {
+        "position": {
+          "x": 8,
+          "y": -14
+        }
+      },
+      "Name": {
+        "name": "Saltmaker's Pans"
+      },
+      "Description": {
+        "text": "Saltmaker's Pans consist of a run of shallow evaporation pans and a salt barn on the coastal flats south-south-west of Saltrice Village, where the land is too salty for paddies and too flat for anything but sky. Saltrice is 34 km north-north-east, a day's walk along the dike road; the Singing Dunes begin 20 km east; Port Town Marisol is 36 km north, most of a day by cart; and Wreckers' Rise is two days' cart east along the coast road into the Lantern Cape. The coast road coach does not stop here, but its drivers will, for a copper and a pinch.\n\nOne family has made salt here for six generations: a grandmother, her two grown daughters and their husbands, four grandchildren old enough to rake, and a dog who guards the barn from gulls. They let the sea into a chain of clay pans through wooden sluices at spring tide, let the summer sun take the water, and rake the white crust into heaps under wide straw hats. The salt is carted to Marisol and sold to the Merchant's Guild, as it has been for sixty years, at a price fixed in a contract signed before any of the present family was born: 2 Gold a hundredweight sack, delivered.\n\nThe grandmother runs the pans from the tasting table in the salt barn, tasting every batch on a fingertip, eyes closed, and grading it by its mood: cheerful, steady, sulky, homesick, bereaved and, once in her life, triumphant. The family writes the grade on the sack. Chefs in Marisol have learned the grades and pay extra for cheerful under the counter, and a fishmonger swears homesick salt keeps herring longer. Nobody can explain it, and the grandmother does not try.\n\nA visitor can buy a small bag of salt for a copper, a jar of the grandmother's salted lemons for 1 Gold, a seat at the family's table for 1 Gold and a story, and a bed in the barn loft for 2. The Adventurer's Guild posts the occasional F and E request here, 5 to 30 Gold, for giant crabs that wander up from the old pans in the dunes, for gulls in the nesting season and for escort on the salt carts, which the Syndicate sometimes stops for the sacks.\n\nA small shrine of white stones stands at the end of the pans, where the family leaves a pinch from every batch for the Goddess, and some mornings finds the pinch gone and a single perfect crystal in its place. The pans glitter so brightly in summer that the family works in smoked-glass visors a Visitor brought, which they call 'the coolness'.\n\nThose met here include the family at work, the grandmother at her table, salt carters, a Guild factor once a month with a ledger and an escort, chefs from Marisol buying under the counter, and travelers who have stopped to ask why everything is so white."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 12
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the grandmother's youngest grandson, a grown man of twenty, drove the last load to Marisol himself and saw the price on the Merchant's Guild branch's chalkboard: salt at 9 Gold a sack, wholesale. He came home furious, and the family has stopped delivering, so the pans have, in effect, gone on strike. The Guild's factor arrives in three days with two guards and the contract. The Tuskhand Union, representing the coast's carters, has offered to stop every salt cart between here and Marisol in sympathy, which would make the strike the talk of the Kingdom and the Guild's six trading houses very unhappy.\n\nStructurally, the contract is renegotiable, but nobody has read it. The Guild factor who signed it sixty years ago was in love with the grandmother, then a young woman of twenty-five who turned him down, and he wrote into it a clause in her favor: the price may be renegotiated at any time 'should the salt-maker's eldest declare that the salt has changed'. The grandmother has graded every batch by its mood for sixty years and has never once called the salt changed. The factor's copy is in the Merchant's Guild vault in Marisol; the family's copy lies under the tasting table in oilcloth, unread because the family has assumed it said what the Guild told them.\n\nIn play: find the clause before the factor arrives, and get the grandmother to say the words; keep the Tuskhand Union's sympathy from becoming a riot on the coast road; or find out who is taking the pinch from the brine shrine and leaving a crystal."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/314e0908-c587-4006-8ce2-a7f048f18ec1.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 12
+      },
+      "VisualTags": {
+        "tags": [
           "shallow clay pans of glittering white brine",
           "salt-makers in wide straw hats raking crust",
           "whitewashed salt barn stacked with sacks",
           "small shrine of white stones by the sea",
           "grandmother tasting salt at a table"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/314e0908-c587-4006-8ce2-a7f048f18ec1.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Evaporation Pans": true,
-          "Salt Barn": true,
-          "Brine Shrine": true
-        }
+        ]
       },
-      "Order": {
-        "order": 124
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild"
+        ]
       }
     }
   }

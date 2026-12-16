@@ -3,24 +3,32 @@
     "id": "Punt Yard",
     "components": {
       "Area": {
-        "description": "A wide pontoon on the town's western edge carries flat-bottomed punts stacked on racks, poles leaning in bundles, and a hut with a painted board showing a punt and one copper coin. Punts rent at a copper an hour. A boy in a patched smock sits at the pontoon's end with a long hooked pole and a slate of names: whoever falls in is fished out free and their name is added, with tally marks for repeat visits, and one name has fourteen. Lizardfolk punt-hands teach poling at the side channel for a Gold an afternoon. The water off the yard is shallow, brown and soft-bottomed, and a pole pushed down too hard stays where it is while the punt moves on without it.",
-        "paths": [
+        "parentLocation": "Saltpiling"
+      },
+      "Name": {
+        "name": "Punt Yard"
+      },
+      "Description": {
+        "text": "A wide pontoon on the town's western edge carries flat-bottomed punts stacked on racks, poles leaning in bundles, and a hut with a painted board showing a punt and one copper coin. Punts rent at a copper an hour. A boy in a patched smock sits at the pontoon's end with a long hooked pole and a slate of names: whoever falls in is fished out free and their name is added, with tally marks for repeat visits, and one name has fourteen. Lizardfolk punt-hands teach poling at the side channel for a Gold an afternoon. The water off the yard is shallow, brown and soft-bottomed, and a pole pushed down too hard stays where it is while the punt moves on without it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7421d8a9-1bc4-4565-b861-1c80f7c72902.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tide Pilings",
           "Mouth Beacon"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7421d8a9-1bc4-4565-b861-1c80f7c72902.png"
-          }
-        },
-        "name": "Punt Yard"
+        ]
       }
     }
   }

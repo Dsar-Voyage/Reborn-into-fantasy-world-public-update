@@ -3,25 +3,33 @@
     "id": "Scalding Floor",
     "components": {
       "Area": {
-        "description": "The second floor is a hall of red tiles and black stone where the pools steam so thickly that the far wall vanishes, and the water is close to boiling. Fire spirits (C) rise from the water as figures of flame and steam with blank bright faces, rinse themselves with hissing ladles at the taps and then attack with gouts of fire and scalding spray. Copper pipes along the walls knock and groan, and every pressure gauge on them points into the red. Fire Salt crusts the pool edges at 10 Gold a pouch. The tiles are hot through boots, the steam scalds exposed skin and the water in the central pool now boils outright. A side passage opens into the Sauna Labyrinth, while stairs lead down toward the roar.",
-        "paths": [
+        "parentLocation": "The Boiler Bathhouse"
+      },
+      "Name": {
+        "name": "Scalding Floor"
+      },
+      "Description": {
+        "text": "The second floor is a hall of red tiles and black stone where the pools steam so thickly that the far wall vanishes, and the water is close to boiling. Fire spirits (C) rise from the water as figures of flame and steam with blank bright faces, rinse themselves with hissing ladles at the taps and then attack with gouts of fire and scalding spray. Copper pipes along the walls knock and groan, and every pressure gauge on them points into the red. Fire Salt crusts the pool edges at 10 Gold a pouch. The tiles are hot through boots, the steam scalds exposed skin and the water in the central pool now boils outright. A side passage opens into the Sauna Labyrinth, while stairs lead down toward the roar."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f26b9d4-0807-4234-95f8-4afcca0b81bf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lukewarm Floor",
           "Sauna Labyrinth",
           "Boiler Heart"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f26b9d4-0807-4234-95f8-4afcca0b81bf.png"
-          }
-        },
-        "name": "Scalding Floor"
+        ]
       }
     }
   }

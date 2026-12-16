@@ -3,25 +3,33 @@
     "id": "Lecture Crypt",
     "components": {
       "Area": {
-        "description": "The vaulted hall is cut into the plateau under the quad and reached by a wide stair of worn black steps. Rows of curved stone benches descend toward a carved basalt lectern, lit by braziers of steady blue mana-flame that throw no heat. The walls are slate boards covered in chalk diagrams of curse structures, return addresses circled in red. The upper rows accommodate first-years; the Dean lectures at dawn, vampire and dark elf lecturers through the day, and an auditing guest pays 2 Gold at the stair for a bench at the back. Note-takers sell copies at a copper a page. The lectern is cold to the touch even beside the braziers, and anyone who lies at the lectern hears their own voice come back from the vault a beat late.",
-        "paths": [
+        "parentLocation": "Basalt Academy of the Dark Arts"
+      },
+      "Name": {
+        "name": "Lecture Crypt"
+      },
+      "Description": {
+        "text": "The vaulted hall is cut into the plateau under the quad and reached by a wide stair of worn black steps. Rows of curved stone benches descend toward a carved basalt lectern, lit by braziers of steady blue mana-flame that throw no heat. The walls are slate boards covered in chalk diagrams of curse structures, return addresses circled in red. The upper rows accommodate first-years; the Dean lectures at dawn, vampire and dark elf lecturers through the day, and an auditing guest pays 2 Gold at the stair for a bench at the back. Note-takers sell copies at a copper a page. The lectern is cold to the touch even beside the braziers, and anyone who lies at the lectern hears their own voice come back from the vault a beat late."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1f6de91-cbd3-4540-bedb-4b585c01f4d5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Black Gate Quad",
           "Curse Laboratory",
           "Detention Dungeon"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1f6de91-cbd3-4540-bedb-4b585c01f4d5.png"
-          }
-        },
-        "name": "Lecture Crypt"
+        ]
       }
     }
   }

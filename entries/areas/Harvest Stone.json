@@ -3,24 +3,32 @@
     "id": "Harvest Stone",
     "components": {
       "Area": {
-        "description": "A gray granite standing stone rises to twice a man's height amid the farmer's best field, reached by a narrow mown path through the barley, with a ring of flattened stubble around its foot where the scarecrows gather at dusk. Its face is carved in a tight spiral of small marks, notches, dots, lines and little pictures of a sun, a cloud, a sickle and a sleeping figure, which nobody can read and which the Academy pronounced 'agricultural'. Faint green light runs along the grooves at dawn. The stone bench at its foot, worn smooth, was the farmer's. Iron tools left here are found next morning sharpened. Damaging the stone brings the whole farm, and the Guild has not graded what three hundred scarecrows can do.",
-        "paths": [
+        "parentLocation": "Scarecrow Fields"
+      },
+      "Name": {
+        "name": "Harvest Stone"
+      },
+      "Description": {
+        "text": "A gray granite standing stone rises to twice a man's height amid the farmer's best field, reached by a narrow mown path through the barley, with a ring of flattened stubble around its foot where the scarecrows gather at dusk. Its face is carved in a tight spiral of small marks, notches, dots, lines and little pictures of a sun, a cloud, a sickle and a sleeping figure, which nobody can read and which the Academy pronounced 'agricultural'. Faint green light runs along the grooves at dawn. The stone bench at its foot, worn smooth, was the farmer's. Iron tools left here are found next morning sharpened. Damaging the stone brings the whole farm, and the Guild has not graded what three hundred scarecrows can do."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/125f8352-7324-424d-ba46-9e8710d154ff.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crow Rows",
           "The Leaning Scarecrow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/125f8352-7324-424d-ba46-9e8710d154ff.png"
-          }
-        },
-        "name": "Harvest Stone"
+        ]
       }
     }
   }

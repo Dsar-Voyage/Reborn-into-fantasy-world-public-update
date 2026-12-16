@@ -3,54 +3,67 @@
     "id": "Temple of the Two Currents",
     "components": {
       "Location": {
-        "name": "Temple of the Two Currents",
-        "basicInfo": "The Temple of the Two Currents is a C-rank dungeon in a sunken temple on the floor of the Cape Waters' tide race, twelve fathoms down at the race's southeastern end. The Numbered Whirlpools lie under a day's sail west-northwest, Bell Rock a little over half a day north-northeast, Deepwatch Pearl Station three-quarters of a day northeast, and Cape Lantern Lighthouse two days north. On the surface its position is marked only by a ring of tarred floats and a Court of the Pearl Throne buoy carved with two spirals turning opposite ways.\n\nLong ago, merfolk built two shrines here, one to the western current and one to the eastern, back to back on the same rock, and the two congregations quarreled for so long about which way the sea should go that the quarrel itself became a core. The temple's halls now run with water in two directions at once: the western wing pours west and the eastern wing pours east, and between them the Flooded Altar is where the currents clash. The core keeps the tide race running above, and the race keeps the whirlpools turning and the sea serpents off the cape. A Tide-Sovereign spirit, the temple's guardian, holds both currents at the central altar.\n\nThe Court of the Pearl Throne holds rights to the temple and the Adventurer's Guild grades it C. Entry requires a Guild Card, a Court diving permit costing 10 Gold, sung over by a warden at Deepwatch Pearl Station or at Coralline, and a breathing charm costing 5 Gold a day. Divers go down only at slack water, two windows a day of about an hour; a party below when the race starts running shelters in the Still Water Room. Parties are capped at six. Inside, the current spirits of the west and east, C rank, drift through their own halls and attack those who swim against their flow; kraken spawn and shock eels, D rank, nest in the cracks; coral guardians, C, stand at the altar. The Tide-Sovereign is graded at the low edge of B. Spirits re-form each tide, and the reliquary restocks at each spring tide.\n\nThe Court's rule, posted on the buoy and sung at every permit, is balance: what is taken from one current must be taken equally from the other, offerings and relics alike. Tide Coral from the reliquary sells to enchanters at 60 Gold a branch, temple pearls at 30 to 80, a C core at 80. Divers who keep the rule come up rich; divers who break it come up somewhere else, usually in a whirlpool.\n\nThe running gag is the arguing. The current spirits of each wing still hold the old quarrel and will stop a fight mid-blow to tell an intruder their side of it at length, and a party that agrees with both sides is attacked by both for hypocrisy.",
-        "hiddenInfo": "Happening now: four weeks ago a salvage diver took the eastern current's oldest offering from the Flooded Altar, a shell inlaid with pearl and older than the Court, and sold it in Port Tallyhook's market for 120 Gold. The western current has been winning ever since. The western hall's flow is twice as strong, the eastern spirits have retreated to their inner shrine, the Tide-Sovereign is holding the altar with one hand, and above the temple a new whirlpool, Number Ten, has opened in the race. The Court has sent wardens to Deepwatch Pearl Station and posted a reward of 400 Gold for the shell's return.\n\nThe quarrel is older and sadder than a doctrine. The western and eastern currents were two sea spirits, sisters, who argued about which way the sea should run, and their merfolk built them shrines back to back so that each could hear the other. The Tide-Sovereign is both sisters in one body, has been for eight centuries, and is very tired. It would make peace tomorrow if anyone asked it to. If it makes peace, the quarrel ends, the core sleeps, the race goes slack and the whirlpools close, and the serpents that the race keeps off the cape will come inshore within a season. The Court knows this and has never asked.\n\nIn play: recover the stolen shell from Port Tallyhook and carry it back down at slack water; decide, with the Tide-Sovereign, whether the quarrel should end, and who should be told first; escort a Court warden through the western hall against a current twice its usual strength.",
-        "x": 20,
-        "y": -28,
-        "radius": 5,
-        "region": "Cape Waters",
-        "complexityType": "complex",
+        "entryAreaId": "Current Gate",
+        "parentRegion": "Cape Waters"
+      },
+      "Order": {
+        "order": 187
+      },
+      "Transform": {
+        "position": {
+          "x": 20,
+          "y": -28
+        }
+      },
+      "Name": {
+        "name": "Temple of the Two Currents"
+      },
+      "Description": {
+        "text": "The Temple of the Two Currents is a C-rank dungeon in a sunken temple on the floor of the Cape Waters' tide race, twelve fathoms down at the race's southeastern end. The Numbered Whirlpools lie under a day's sail west-northwest, Bell Rock a little over half a day north-northeast, Deepwatch Pearl Station three-quarters of a day northeast, and Cape Lantern Lighthouse two days north. On the surface its position is marked only by a ring of tarred floats and a Court of the Pearl Throne buoy carved with two spirals turning opposite ways.\n\nLong ago, merfolk built two shrines here, one to the western current and one to the eastern, back to back on the same rock, and the two congregations quarreled for so long about which way the sea should go that the quarrel itself became a core. The temple's halls now run with water in two directions at once: the western wing pours west and the eastern wing pours east, and between them the Flooded Altar is where the currents clash. The core keeps the tide race running above, and the race keeps the whirlpools turning and the sea serpents off the cape. A Tide-Sovereign spirit, the temple's guardian, holds both currents at the central altar.\n\nThe Court of the Pearl Throne holds rights to the temple and the Adventurer's Guild grades it C. Entry requires a Guild Card, a Court diving permit costing 10 Gold, sung over by a warden at Deepwatch Pearl Station or at Coralline, and a breathing charm costing 5 Gold a day. Divers go down only at slack water, two windows a day of about an hour; a party below when the race starts running shelters in the Still Water Room. Parties are capped at six. Inside, the current spirits of the west and east, C rank, drift through their own halls and attack those who swim against their flow; kraken spawn and shock eels, D rank, nest in the cracks; coral guardians, C, stand at the altar. The Tide-Sovereign is graded at the low edge of B. Spirits re-form each tide, and the reliquary restocks at each spring tide.\n\nThe Court's rule, posted on the buoy and sung at every permit, is balance: what is taken from one current must be taken equally from the other, offerings and relics alike. Tide Coral from the reliquary sells to enchanters at 60 Gold a branch, temple pearls at 30 to 80, a C core at 80. Divers who keep the rule come up rich; divers who break it come up somewhere else, usually in a whirlpool.\n\nThe running gag is the arguing. The current spirits of each wing still hold the old quarrel and will stop a fight mid-blow to tell an intruder their side of it at length, and a party that agrees with both sides is attacked by both for hypocrisy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Pearl Throne"
-        ],
-        "npcLevelRange": {
-          "min": 30,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: four weeks ago a salvage diver took the eastern current's oldest offering from the Flooded Altar, a shell inlaid with pearl and older than the Court, and sold it in Port Tallyhook's market for 120 Gold. The western current has been winning ever since. The western hall's flow is twice as strong, the eastern spirits have retreated to their inner shrine, the Tide-Sovereign is holding the altar with one hand, and above the temple a new whirlpool, Number Ten, has opened in the race. The Court has sent wardens to Deepwatch Pearl Station and posted a reward of 400 Gold for the shell's return.\n\nThe quarrel is older and sadder than a doctrine. The western and eastern currents were two sea spirits, sisters, who argued about which way the sea should run, and their merfolk built them shrines back to back so that each could hear the other. The Tide-Sovereign is both sisters in one body, has been for eight centuries, and is very tired. It would make peace tomorrow if anyone asked it to. If it makes peace, the quarrel ends, the core sleeps, the race goes slack and the whirlpools close, and the serpents that the race keeps off the cape will come inshore within a season. The Court knows this and has never asked.\n\nIn play: recover the stolen shell from Port Tallyhook and carry it back down at slack water; decide, with the Tide-Sovereign, whether the quarrel should end, and who should be told first; escort a Court warden through the western hall against a current twice its usual strength."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/180a03e9-2224-4a26-9437-a4cf8c5d4b49.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 30,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "sunken temple on the sea floor",
           "two currents carving opposite spirals",
           "flooded altar heaped with offerings",
           "divers in silver breathing bubbles",
           "glowing tide spirit holding two streams"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/180a03e9-2224-4a26-9437-a4cf8c5d4b49.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Current Gate": true,
-          "Hall of the West Tide": true,
-          "Hall of the East Tide": true,
-          "Flooded Altar": true,
-          "Still Water Room": true,
-          "Tide-Sovereign's Chamber": true,
-          "Coral Reliquary": true
-        }
+        ]
       },
-      "Order": {
-        "order": 187
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Pearl Throne"
+        ]
       }
     }
   }

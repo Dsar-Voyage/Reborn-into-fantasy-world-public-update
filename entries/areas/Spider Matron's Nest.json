@@ -3,25 +3,33 @@
     "id": "Spider Matron's Nest",
     "components": {
       "Area": {
-        "description": "The boss chamber lies at the gully's floor, a vast funnel of web narrowing to a dark throat, its walls layered so thick they bounce underfoot like a drum skin. Barrel-sized egg sacs hang around the rim, pale gold and pulsing faintly. The Spider Matron, a cottage-sized giant spider, black with a gold band across her back, waits in the throat and comes up the funnel when the web shivers. She is graded at the low edge of B, spits silk that sets like rope, and calls the weavers if the fight goes long. The web carries every footstep straight to her. Parties who cut an egg sac find the whole funnel tightening, and the exit strands close behind anyone who runs.",
-        "paths": [
+        "parentLocation": "Silkdeep Gully"
+      },
+      "Name": {
+        "name": "Spider Matron's Nest"
+      },
+      "Description": {
+        "text": "The boss chamber lies at the gully's floor, a vast funnel of web narrowing to a dark throat, its walls layered so thick they bounce underfoot like a drum skin. Barrel-sized egg sacs hang around the rim, pale gold and pulsing faintly. The Spider Matron, a cottage-sized giant spider, black with a gold band across her back, waits in the throat and comes up the funnel when the web shivers. She is graded at the low edge of B, spits silk that sets like rope, and calls the weavers if the fight goes long. The web carries every footstep straight to her. Parties who cut an egg sac find the whole funnel tightening, and the exit strands close behind anyone who runs."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0629c35c-daa3-4464-bad3-d4be67cff9eb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blade Mantis Run",
           "Silk Larder",
           "Silk Treasury"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0629c35c-daa3-4464-bad3-d4be67cff9eb.png"
-          }
-        },
-        "name": "Spider Matron's Nest"
+        ]
       }
     }
   }

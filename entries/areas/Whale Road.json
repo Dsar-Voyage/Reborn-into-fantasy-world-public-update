@@ -3,25 +3,33 @@
     "id": "Whale Road",
     "components": {
       "Area": {
-        "description": "The deep channel at the Narrows' heart is dark gray-green and cold, a league wide between the shoals, with a current that runs north in spring as the whale pods pass through in long lines, spouting and rolling, their song heard through a boat's hull before the whales are seen. The surface is smooth and heavy with a short, steep swell. Skin boats lie well off the line with paddles raised, their crews calling out the whales' clan names as they pass. Young sea serpents of E rank weave behind the pods, and the harpooners wait for them. A whale that surfaces under a boat is nobody's fault. Gulls follow the pods in clouds, and their circling marks the road from far away.",
-        "paths": [
+        "parentLocation": "Serpent Narrows"
+      },
+      "Name": {
+        "name": "Whale Road"
+      },
+      "Description": {
+        "text": "The deep channel at the Narrows' heart is dark gray-green and cold, a league wide between the shoals, with a current that runs north in spring as the whale pods pass through in long lines, spouting and rolling, their song heard through a boat's hull before the whales are seen. The surface is smooth and heavy with a short, steep swell. Skin boats lie well off the line with paddles raised, their crews calling out the whales' clan names as they pass. Young sea serpents of E rank weave behind the pods, and the harpooners wait for them. A whale that surfaces under a boat is nobody's fault. Gulls follow the pods in clouds, and their circling marks the road from far away."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/89ca17bf-331b-4da2-a9a0-3238fc22ffec.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Narrows Rip",
           "Floe Graveyard",
           "Fog Bank"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/89ca17bf-331b-4da2-a9a0-3238fc22ffec.png"
-          }
-        },
-        "name": "Whale Road"
+        ]
       }
     }
   }

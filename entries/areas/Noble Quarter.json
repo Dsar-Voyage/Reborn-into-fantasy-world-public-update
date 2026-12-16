@@ -3,25 +3,33 @@
     "id": "Noble Quarter",
     "components": {
       "Area": {
-        "description": "Gated streets of white townhouses with blue slate roofs and walled gardens climb toward the castle, reached through one gate where a wall guard checks beastkin sponsors' seals and makes demons sign a book. The Season unfolds along a lime-tree promenade, a plane-tree avenue and a tea terrace above a bandstand. Lamps burn on Monster Cores, footmen stand at every door, and carriage wheels hiss on clean cobbles. Mornings are given to correspondence and calls; afternoons bring matrons gossiping behind fans and heirs promenading. The Imperial embassy keeps a quiet townhouse here. At the dusk bell the gates shut, and every window seems to watch who is still inside.",
-        "paths": [
+        "parentLocation": "Aurelis"
+      },
+      "Name": {
+        "name": "Noble Quarter"
+      },
+      "Description": {
+        "text": "Gated streets of white townhouses with blue slate roofs and walled gardens climb toward the castle, reached through one gate where a wall guard checks beastkin sponsors' seals and makes demons sign a book. The Season unfolds along a lime-tree promenade, a plane-tree avenue and a tea terrace above a bandstand. Lamps burn on Monster Cores, footmen stand at every door, and carriage wheels hiss on clean cobbles. Mornings are given to correspondence and calls; afternoons bring matrons gossiping behind fans and heirs promenading. The Imperial embassy keeps a quiet townhouse here. At the dusk bell the gates shut, and every window seems to watch who is still inside."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/075f79e0-a3b8-43eb-8baf-2c01120dfaef.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Central Market",
           "Castle Summoning Chamber",
           "Royal Ballroom"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/075f79e0-a3b8-43eb-8baf-2c01120dfaef.png"
-          }
-        },
-        "name": "Noble Quarter"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Singing Amphitheatre",
     "components": {
       "Area": {
-        "description": "The amphitheatre is a great bowl of coral terraces set into the ridge's southern face, looking out over the drop into the indigo deep, where the whole city gathers to sing and where each Pearl Monarch is chosen for life by song. Terraces of pink and white coral climb in rings, a stage of polished shell stands at the bottom, and the sound carries out over the drop and comes back from somewhere far below. Choirs practice every evening; on choosing nights all Coralline attends. Landfolk may watch from a bubble balcony at the top for 1 Gold. The echo from the deep answers a moment late and in a slightly different key, and the choirmasters have learned to sing around it.",
-        "paths": [
+        "parentLocation": "Coralline"
+      },
+      "Name": {
+        "name": "Singing Amphitheatre"
+      },
+      "Description": {
+        "text": "The amphitheatre is a great bowl of coral terraces set into the ridge's southern face, looking out over the drop into the indigo deep, where the whole city gathers to sing and where each Pearl Monarch is chosen for life by song. Terraces of pink and white coral climb in rings, a stage of polished shell stands at the bottom, and the sound carries out over the drop and comes back from somewhere far below. Choirs practice every evening; on choosing nights all Coralline attends. Landfolk may watch from a bubble balcony at the top for 1 Gold. The echo from the deep answers a moment late and in a slightly different key, and the choirmasters have learned to sing around it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2690c4c5-f0ff-46a8-b7d4-24a55e9852b0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelp Market",
           "Pearl Throne Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2690c4c5-f0ff-46a8-b7d4-24a55e9852b0.png"
-          }
-        },
-        "name": "Singing Amphitheatre"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Healer's Porch",
     "components": {
       "Area": {
-        "description": "A deep wooden porch on a rose-covered cottage at the lane's end has three cane chairs, a padded treatment bench, a rack of jars and a basin of water steaming on a brazier. A retired healer, once B rank and the best in her old party, treats bad backs, old wounds, stiff knees and grudges at 2 Gold a visit, holding out her hands, which glow pale green while she tells the patient exactly what they did wrong forty years ago. A Low Healing Potion from her rack is 10 Gold. Pensioners line up in the mornings with their complaints and their dogs. A slate lists who is banned this week. Lying to her about how an injury happened earns a slap on the back of the hand and a double fee.",
-        "paths": [
+        "parentLocation": "Greyblade Hamlet"
+      },
+      "Name": {
+        "name": "Healer's Porch"
+      },
+      "Description": {
+        "text": "A deep wooden porch on a rose-covered cottage at the lane's end has three cane chairs, a padded treatment bench, a rack of jars and a basin of water steaming on a brazier. A retired healer, once B rank and the best in her old party, treats bad backs, old wounds, stiff knees and grudges at 2 Gold a visit, holding out her hands, which glow pale green while she tells the patient exactly what they did wrong forty years ago. A Low Healing Potion from her rack is 10 Gold. Pensioners line up in the mornings with their complaints and their dogs. A slate lists who is banned this week. Lying to her about how an injury happened earns a slap on the back of the hand and a double fee."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab018327-91e7-4fa1-9fb5-d1dd7896a06e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Duelling Croquet Lawn",
           "Memorial Oak"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab018327-91e7-4fa1-9fb5-d1dd7896a06e.png"
-          }
-        },
-        "name": "Healer's Porch"
+        ]
       }
     }
   }

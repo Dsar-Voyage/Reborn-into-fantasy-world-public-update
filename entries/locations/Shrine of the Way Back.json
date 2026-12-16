@@ -3,52 +3,68 @@
     "id": "Shrine of the Way Back",
     "components": {
       "Location": {
-        "name": "Shrine of the Way Back",
-        "basicInfo": "The Shrine of the Way Back is a small chalk-walled shrine in a grassy hollow among the southwestern hills of the Hajimari Downs, two days' walk southwest of Hajimari Village along flint lanes and sheep tracks. Chalk Giant Hill is a day's walk east, the Thumper Warren Hills are half a day's walk northwest, and Starterbrook lies a day north. A ring of hawthorn shelters the hollow; inside it stand a round gate of chalk blocks carved with runes, a long bench, a flint keeper's house and a lean-to with shelves. Once a year, at the Goddess's Rest at midwinter, the gate fills with white light for exactly as long as it takes to say a short prayer, and whatever is placed in it goes to the world Visitors came from.\n\nThat is the theory. In the eighty years since the gate was found, it has sent letters by the hundred, a cat, a sword, a set of house keys, a wedding ring and a grandmother's recipe book, and most of them have come back through the gate the following midwinter stamped in red ink 'not known at this address'. Nobody knows who stamps them. The returned items sit tagged on the Returned Items Shelf, some awaiting their senders for years. The cat did not come back, and the Visitors who sent her consider this a triumph.\n\nA keeper of the Holy Church of the Goddess and a clerk of the Visitors' Lodge run the shrine together, in a joint arrangement both sides describe as cordial and both privately describe as the other one's fault. One item may be sent each year, chosen by lot from petitions lodged at the Keeper's Lodge before the autumn equinox; a petition costs nothing, but the Church asks a 5 Gold offering for the blessing and the Lodge asks that letters be kept under ten pages. Tea is free on the Waiting Bench and a cot in the Keeper's Lodge is 2 Gold a night. At the Goddess's Rest the hollow fills with homesick Visitors in their best coats holding candles, and the gate's five minutes of light is the quietest moment in the Kingdom.\n\nThe people here include the keeper, the clerk, a handful of Visitors who live on the bench and have stopped pretending they are only visiting, shepherds from the downs, and pilgrims who walk from Aurelis with a letter in an oilcloth packet. Monsters are rare: horned rabbits from the warrens and, on winter nights, wolves. The running gag is the returns: every midwinter the gate brings back the year's letters in a neat string-tied bundle, the keeper reads the stamp aloud, and somebody faints. Play here centers on petitions, the lot, escorting pilgrims across the downs, recovering items stolen off the shelf, and this year's arrival.",
-        "hiddenInfo": "Happening now: last midwinter the lot fell to a person instead of a letter for the first time, a Visitor carpenter who had petitioned for twenty years and simply stepped into the light. This midwinter, he came back. He left at forty and returned at fifty-two, gray and steady, wearing a clerk's sleeve-guards and carrying a satchel of letters, and he has a message he will give only to the Lodge and the keeper together, which means the two have to sit at the same table. He has told the bench Visitors one sentence of it: 'They do arrive.' The Church has sent word for him to be brought to Aurelis; the Lodge has refused; a Black Market Syndicate buyer has offered 2,000 Gold for the satchel.\n\nStructurally, the gate does not reach Earth. It reaches a forgotten sorting room between the worlds, a dusty office of pigeonholes run by one tired clerk, which was once a department of the Goddess's own office and was lost in a reorganization centuries ago. Things sent to places are returned because a Visitor's old address no longer exists for them; things sent to people can be delivered, slowly, by whoever works in the room. The carpenter worked in that sorting room for twelve years to deliver his own letter, and the clerk wants a replacement so she can retire. The cat is her assistant.\n\nIn play: get the carpenter, his satchel and his message safely to one table; rewrite this year's petitions to people, not places, before the equinox; decide who goes through the gate next midwinter to take the old clerk's job.",
-        "x": -28,
-        "y": -4,
-        "radius": 2,
-        "region": "Hajimari Downs",
-        "complexityType": "simple",
+        "entryAreaId": "Chalk Gate",
+        "parentRegion": "Hajimari Downs"
+      },
+      "Order": {
+        "order": 99
+      },
+      "Transform": {
+        "position": {
+          "x": -28,
+          "y": -4
+        }
+      },
+      "Name": {
+        "name": "Shrine of the Way Back"
+      },
+      "Description": {
+        "text": "The Shrine of the Way Back is a small chalk-walled shrine in a grassy hollow among the southwestern hills of the Hajimari Downs, two days' walk southwest of Hajimari Village along flint lanes and sheep tracks. Chalk Giant Hill is a day's walk east, the Thumper Warren Hills are half a day's walk northwest, and Starterbrook lies a day north. A ring of hawthorn shelters the hollow; inside it stand a round gate of chalk blocks carved with runes, a long bench, a flint keeper's house and a lean-to with shelves. Once a year, at the Goddess's Rest at midwinter, the gate fills with white light for exactly as long as it takes to say a short prayer, and whatever is placed in it goes to the world Visitors came from.\n\nThat is the theory. In the eighty years since the gate was found, it has sent letters by the hundred, a cat, a sword, a set of house keys, a wedding ring and a grandmother's recipe book, and most of them have come back through the gate the following midwinter stamped in red ink 'not known at this address'. Nobody knows who stamps them. The returned items sit tagged on the Returned Items Shelf, some awaiting their senders for years. The cat did not come back, and the Visitors who sent her consider this a triumph.\n\nA keeper of the Holy Church of the Goddess and a clerk of the Visitors' Lodge run the shrine together, in a joint arrangement both sides describe as cordial and both privately describe as the other one's fault. One item may be sent each year, chosen by lot from petitions lodged at the Keeper's Lodge before the autumn equinox; a petition costs nothing, but the Church asks a 5 Gold offering for the blessing and the Lodge asks that letters be kept under ten pages. Tea is free on the Waiting Bench and a cot in the Keeper's Lodge is 2 Gold a night. At the Goddess's Rest the hollow fills with homesick Visitors in their best coats holding candles, and the gate's five minutes of light is the quietest moment in the Kingdom.\n\nThe people here include the keeper, the clerk, a handful of Visitors who live on the bench and have stopped pretending they are only visiting, shepherds from the downs, and pilgrims who walk from Aurelis with a letter in an oilcloth packet. Monsters are rare: horned rabbits from the warrens and, on winter nights, wolves. The running gag is the returns: every midwinter the gate brings back the year's letters in a neat string-tied bundle, the keeper reads the stamp aloud, and somebody faints. Play here centers on petitions, the lot, escorting pilgrims across the downs, recovering items stolen off the shelf, and this year's arrival."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Holy Church of the Goddess",
-          "The Visitors' Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 22
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: last midwinter the lot fell to a person instead of a letter for the first time, a Visitor carpenter who had petitioned for twenty years and simply stepped into the light. This midwinter, he came back. He left at forty and returned at fifty-two, gray and steady, wearing a clerk's sleeve-guards and carrying a satchel of letters, and he has a message he will give only to the Lodge and the keeper together, which means the two have to sit at the same table. He has told the bench Visitors one sentence of it: 'They do arrive.' The Church has sent word for him to be brought to Aurelis; the Lodge has refused; a Black Market Syndicate buyer has offered 2,000 Gold for the satchel.\n\nStructurally, the gate does not reach Earth. It reaches a forgotten sorting room between the worlds, a dusty office of pigeonholes run by one tired clerk, which was once a department of the Goddess's own office and was lost in a reorganization centuries ago. Things sent to places are returned because a Visitor's old address no longer exists for them; things sent to people can be delivered, slowly, by whoever works in the room. The carpenter worked in that sorting room for twelve years to deliver his own letter, and the clerk wants a replacement so she can retire. The cat is her assistant.\n\nIn play: get the carpenter, his satchel and his message safely to one table; rewrite this year's petitions to people, not places, before the equinox; decide who goes through the gate next midwinter to take the old clerk's job."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/720bcac1-2bba-4705-8a8c-b6e33d710028.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 22
+      },
+      "VisualTags": {
+        "tags": [
           "round chalk gate humming in a hollow",
           "shelves of tagged returned letters",
           "long bench of waiting Visitors",
           "candles at midwinter",
           "flint keeper's house"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/720bcac1-2bba-4705-8a8c-b6e33d710028.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Chalk Gate": true,
-          "Returned Items Shelf": true,
-          "Waiting Bench": true,
-          "Keeper's Lodge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 99
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Holy Church of the Goddess",
+          "The Visitors' Lodge"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Roster Board Hut",
     "components": {
       "Area": {
-        "description": "In the gray ash dunes, a basalt sentry box has grown into a squat hut with a roster board on its wall, and the party's names are already on the roster, in neat Army script, under NIGHT SHIFT. A brass bell hangs by the door, while the Guild's sign-up sheet is pinned beside the roster and the countdown burns orange above the roof.",
-        "paths": [
-          "Ash Dune Patrol Route"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12e1eb2a-7d3e-4d21-9352-5a8439b61fab.png"
-          }
-        },
+        "parentLocation": "The Ash Plains Duty Roster"
+      },
+      "Name": {
         "name": "Roster Board Hut"
+      },
+      "Description": {
+        "text": "In the gray ash dunes, a basalt sentry box has grown into a squat hut with a roster board on its wall, and the party's names are already on the roster, in neat Army script, under NIGHT SHIFT. A brass bell hangs by the door, while the Guild's sign-up sheet is pinned beside the roster and the countdown burns orange above the roof."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12e1eb2a-7d3e-4d21-9352-5a8439b61fab.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Ash Dune Patrol Route"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Reed Reception Desk",
     "components": {
       "Area": {
-        "description": "In a reed pool, a reception desk stands in the shallows, built from a flat-bottomed punt turned on end and stacked with paper forms. A brass bell says RING FOR SERVICE, and nobody answers it. A rope line of Guild stakes marks the queue, the Guild's sign-up sheet floats on a lily pad, and the countdown window hovers over a door of woven reeds marked COMPLAINTS.",
-        "paths": [
-          "Eel Trap Filing Channels"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/467b5d63-02fc-4378-b45c-26e362f44e65.png"
-          }
-        },
+        "parentLocation": "The Heron's Complaints Office"
+      },
+      "Name": {
         "name": "Reed Reception Desk"
+      },
+      "Description": {
+        "text": "In a reed pool, a reception desk stands in the shallows, built from a flat-bottomed punt turned on end and stacked with paper forms. A brass bell says RING FOR SERVICE, and nobody answers it. A rope line of Guild stakes marks the queue, the Guild's sign-up sheet floats on a lily pad, and the countdown window hovers over a door of woven reeds marked COMPLAINTS."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/467b5d63-02fc-4378-b45c-26e362f44e65.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Eel Trap Filing Channels"
+        ]
       }
     }
   }

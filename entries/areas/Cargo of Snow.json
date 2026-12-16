@@ -3,24 +3,32 @@
     "id": "Cargo of Snow",
     "components": {
       "Area": {
-        "description": "The hold is deep and dark, its timbers creaking as the ice presses against the hull. Pale wooden crates are stacked in rows from the bilge to the deck beams, each packed with fine white snow that never melts, even held over a fire; a Drakeford Visitor pays 20 Gold a crate for it. A few crates hold something other than snow: harpoons, coils of tarred line, bundles of serpent scales gone gray with age, and the ship's spare flag folded under ice. The Dungeon Core's glow comes up faintly from somewhere aft, blue through the planks. Frozen sailors rise from between the crates. Water now seeps into the bilge, and the lowest crates sit in slush.",
-        "paths": [
+        "parentLocation": "The Frozen Galleon"
+      },
+      "Name": {
+        "name": "Cargo of Snow"
+      },
+      "Description": {
+        "text": "The hold is deep and dark, its timbers creaking as the ice presses against the hull. Pale wooden crates are stacked in rows from the bilge to the deck beams, each packed with fine white snow that never melts, even held over a fire; a Drakeford Visitor pays 20 Gold a crate for it. A few crates hold something other than snow: harpoons, coils of tarred line, bundles of serpent scales gone gray with age, and the ship's spare flag folded under ice. The Dungeon Core's glow comes up faintly from somewhere aft, blue through the planks. Frozen sailors rise from between the crates. Water now seeps into the bilge, and the lowest crates sit in slush."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32aeb5d5-dbfd-466d-9f49-8188666faedd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Frost Gun Deck",
           "Frozen Galley"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32aeb5d5-dbfd-466d-9f49-8188666faedd.png"
-          }
-        },
-        "name": "Cargo of Snow"
+        ]
       }
     }
   }

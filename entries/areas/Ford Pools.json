@@ -3,24 +3,32 @@
     "id": "Ford Pools",
     "components": {
       "Area": {
-        "description": "The Ford Pools are wide gravel shallows below the river ford south of the camp, where the water runs clear and cold over pale stones into deeper green pools under a line of willows. In summer the camp swims in loose linen bathing shifts and shorts, children race across the ford, washing hangs between the willows, and herds are watered at the upstream end at dawn. Bathing hours are painted on a board by clan tradition, with separate mornings and shared afternoons. On the nights of the Moon Run the shallows fill with floating lanterns and the riders come back to cool their horses in the water.",
-        "paths": [
+        "parentLocation": "Thousand Tents"
+      },
+      "Name": {
+        "name": "Ford Pools"
+      },
+      "Description": {
+        "text": "The Ford Pools are wide gravel shallows below the river ford south of the camp, where the water runs clear and cold over pale stones into deeper green pools under a line of willows. In summer the camp swims in loose linen bathing shifts and shorts, children race across the ford, washing hangs between the willows, and herds are watered at the upstream end at dawn. Bathing hours are painted on a board by clan tradition, with separate mornings and shared afternoons. On the nights of the Moon Run the shallows fill with floating lanterns and the riders come back to cool their horses in the water."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0e7cd30-b29f-439d-be7e-2513e592eaaa.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Felt Bazaar",
           "Horse Fair"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0e7cd30-b29f-439d-be7e-2513e592eaaa.png"
-          }
-        },
-        "name": "Ford Pools"
+        ]
       }
     }
   }

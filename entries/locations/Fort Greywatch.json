@@ -3,52 +3,67 @@
     "id": "Fort Greywatch",
     "components": {
       "Location": {
-        "name": "Fort Greywatch",
-        "basicInfo": "Fort Greywatch is a Verdanian border fort of gray limestone on a hill in the east of the Western Marches, looking west across the Marchwater toward the Confederacy's watchtowers. It holds a company of the Knight Order, about forty knights and a hundred soldiers, squires and battlemages, under a fort commander from a noble house, and serves as the Order's eyes on Treaty Bridge and the fords. Three months ago it stopped sending reports. The garrison is present, healthy, polite and very strange about the silence: the walls are freshly whitewashed, the soldiers say 'nothing to report' in unison, everyone is punctual to the minute, and the whole fort smells of Imperial pepper. Inside the curtain wall, the Gatehouse admits visitors; the Parade Yard is the drill and stable court; the Mess Hall is home to the kitchen and the gossip; the Commander's Tower holds the commander, the maps and the missing reports; and the River Wall is the western rampart above the slope to the water.\n\nFort Greywatch is two days on foot west of Hajimari Village, or a day and a half by cart; Gatehold is about two and a half days by cart to the north, and Aurelis is four days on horseback or five to six by cart. Treaty Bridge is under three days' walk west. The fort sells nothing officially, but soldiers will sell a hot meal for 1 Gold and a barracks bunk for 2, and the Order pays bounties on bandits brought in from the empty towers, 10 to 60 Gold a head by rank.\n\nPlay here centers on mystery and border intrigue: finding out why the reports stopped, escorting the Order's inspector or beating the inspector there, bandit hunts in the hills, patrols on the river, and deciding what loyalty means when a whole garrison has quietly changed its menu. The comedy hook is that the garrison is not hiding anything badly: it is hiding everything very well and with tremendous courtesy, and offers every visitor a guided tour that visits the same four rooms in a different order.",
-        "hiddenInfo": "The fort commander is taking Imperial pepper money, and nearly everyone else is taking a share: the garrison is paid to log the Confederacy's weekly scouting crossings at the fords below the River Wall as 'fishermen', and has stopped writing reports because a blank report cannot be wrong. Right now the Order's inspector is three days out on the Hajimari road, and the commander has ordered the fort scrubbed and a false patrol log written by a scribe who cannot spell 'Confederacy'; the soldiers are rehearsing their surprise. Structurally, a tunnel from the second border war runs from the cellar of the Commander's Tower under the River Wall to a reed bank on the Marchwater, and pepper sacks come in through it at dusk every Fifthday. One beastkin sergeant has refused the money, keeps an honest log in her boot, and is waiting for someone to ask.",
-        "x": 45,
-        "y": 18,
-        "radius": 5,
-        "region": "Western Marches",
-        "complexityType": "complex",
+        "entryAreaId": "Gatehouse",
+        "parentRegion": "Western Marches"
+      },
+      "Order": {
+        "order": 29
+      },
+      "Transform": {
+        "position": {
+          "x": 45,
+          "y": 18
+        }
+      },
+      "Name": {
+        "name": "Fort Greywatch"
+      },
+      "Description": {
+        "text": "Fort Greywatch is a Verdanian border fort of gray limestone on a hill in the east of the Western Marches, looking west across the Marchwater toward the Confederacy's watchtowers. It holds a company of the Knight Order, about forty knights and a hundred soldiers, squires and battlemages, under a fort commander from a noble house, and serves as the Order's eyes on Treaty Bridge and the fords. Three months ago it stopped sending reports. The garrison is present, healthy, polite and very strange about the silence: the walls are freshly whitewashed, the soldiers say 'nothing to report' in unison, everyone is punctual to the minute, and the whole fort smells of Imperial pepper. Inside the curtain wall, the Gatehouse admits visitors; the Parade Yard is the drill and stable court; the Mess Hall is home to the kitchen and the gossip; the Commander's Tower holds the commander, the maps and the missing reports; and the River Wall is the western rampart above the slope to the water.\n\nFort Greywatch is two days on foot west of Hajimari Village, or a day and a half by cart; Gatehold is about two and a half days by cart to the north, and Aurelis is four days on horseback or five to six by cart. Treaty Bridge is under three days' walk west. The fort sells nothing officially, but soldiers will sell a hot meal for 1 Gold and a barracks bunk for 2, and the Order pays bounties on bandits brought in from the empty towers, 10 to 60 Gold a head by rank.\n\nPlay here centers on mystery and border intrigue: finding out why the reports stopped, escorting the Order's inspector or beating the inspector there, bandit hunts in the hills, patrols on the river, and deciding what loyalty means when a whole garrison has quietly changed its menu. The comedy hook is that the garrison is not hiding anything badly: it is hiding everything very well and with tremendous courtesy, and offers every visitor a guided tour that visits the same four rooms in a different order."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Knight Order of Verdania"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The fort commander is taking Imperial pepper money, and nearly everyone else is taking a share: the garrison is paid to log the Confederacy's weekly scouting crossings at the fords below the River Wall as 'fishermen', and has stopped writing reports because a blank report cannot be wrong. Right now the Order's inspector is three days out on the Hajimari road, and the commander has ordered the fort scrubbed and a false patrol log written by a scribe who cannot spell 'Confederacy'; the soldiers are rehearsing their surprise. Structurally, a tunnel from the second border war runs from the cellar of the Commander's Tower under the River Wall to a reed bank on the Marchwater, and pepper sacks come in through it at dusk every Fifthday. One beastkin sergeant has refused the money, keeps an honest log in her boot, and is waiting for someone to ask."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa524eab-6f67-4b7f-8753-eeb77e59efe3.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "grey limestone fort on a hill",
           "freshly whitewashed walls",
           "white tabards with a silver stag",
           "red peppers in window boxes",
           "green border river below ramparts"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa524eab-6f67-4b7f-8753-eeb77e59efe3.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Gatehouse": true,
-          "Parade Yard": true,
-          "Mess Hall": true,
-          "Commander's Tower": true,
-          "River Wall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 29
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Knight Order of Verdania"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Bunkhouse",
     "components": {
       "Area": {
-        "description": "The long, low bunkhouse of unbarked logs chinked with moss stretches forty paces, with a sod roof that grows daisies in summer and a stone hearth at each end. Two rows of plank bunks carry straw ticks, a sea chest at every foot, and an axe under every bunk, blade wrapped in sacking, because camp rule says everyone keeps their own edge. A trestle table, scarred with knife-carved card scores, runs down the middle under one swinging lantern. The foreman's corner holds a desk, the tin box of papers and a calendar marked in three colors of chalk for Kingdom, Court and Courtesy days. Evenings bring cards, wet socks on strings and arguments about the stone. Guests rent a bunk for 1 Gold. The roof leaks on bunk eleven and nobody will swap.",
-        "paths": [
+        "parentLocation": "Fellmark Logging Camp"
+      },
+      "Name": {
+        "name": "Fellmark Bunkhouse"
+      },
+      "Description": {
+        "text": "The long, low bunkhouse of unbarked logs chinked with moss stretches forty paces, with a sod roof that grows daisies in summer and a stone hearth at each end. Two rows of plank bunks carry straw ticks, a sea chest at every foot, and an axe under every bunk, blade wrapped in sacking, because camp rule says everyone keeps their own edge. A trestle table, scarred with knife-carved card scores, runs down the middle under one swinging lantern. The foreman's corner holds a desk, the tin box of papers and a calendar marked in three colors of chalk for Kingdom, Court and Courtesy days. Evenings bring cards, wet socks on strings and arguments about the stone. Guests rent a bunk for 1 Gold. The roof leaks on bunk eleven and nobody will swap."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b24f6e3d-e1f9-4989-83ca-b1e13deb1d4b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sawpit Yard",
           "The Last Stump"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b24f6e3d-e1f9-4989-83ca-b1e13deb1d4b.png"
-          }
-        },
-        "name": "Fellmark Bunkhouse"
+        ]
       }
     }
   }

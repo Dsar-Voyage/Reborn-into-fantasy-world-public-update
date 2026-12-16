@@ -3,25 +3,33 @@
     "id": "Strike Bell",
     "components": {
       "Area": {
-        "description": "A great bronze bell, green with age and taller than an orc, hangs from a heavy timber frame in the hall yard by the gate, with a thick braided-hemp rope and a stone step worn hollow by generations of ringers. Old border-war runes run around its lip, mostly hidden under verdigris. One ring starts a break, two end it, and a long peal begins a strike, which has happened four times in sixty years. The yard around it is trodden earth with a well, a cart smithy and a hitching rail, where mule carts gather at dawn. When the bell rings, everyone in the yard sits down, and so, oddly, does any animal within hearing. Ringing it without a committee vote is the only offense the Union punishes by expulsion.",
-        "paths": [
+        "parentLocation": "Tuskhand Union Hall"
+      },
+      "Name": {
+        "name": "Strike Bell"
+      },
+      "Description": {
+        "text": "A great bronze bell, green with age and taller than an orc, hangs from a heavy timber frame in the hall yard by the gate, with a thick braided-hemp rope and a stone step worn hollow by generations of ringers. Old border-war runes run around its lip, mostly hidden under verdigris. One ring starts a break, two end it, and a long peal begins a strike, which has happened four times in sixty years. The yard around it is trodden earth with a well, a cart smithy and a hitching rail, where mule carts gather at dawn. When the bell rings, everyone in the yard sits down, and so, oddly, does any animal within hearing. Ringing it without a committee vote is the only offense the Union punishes by expulsion."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/404957b5-1107-49bc-8609-7a5c2bb89518.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tuskhand Grievance Hall",
           "Contract Board",
           "Break Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/404957b5-1107-49bc-8609-7a5c2bb89518.png"
-          }
-        },
-        "name": "Strike Bell"
+        ]
       }
     }
   }

@@ -3,26 +3,34 @@
     "id": "Ogre Ford",
     "components": {
       "Area": {
-        "description": "A shallow ford lies at the gorge's bottom where the white river spreads over round gray boulders between shingle banks, below the rail's bend. An ogre family (C), parents, grandmother and two large youngsters, keeps a camp with hides stretched over driftwood, a fire pit and a growing heap of fallen goods: crates, a barrel, three left boots, a lantern, a chair. The ogres collect whatever falls off the carts and examine it gravely. Guests who bring beer are welcome at the fire. A rope ladder of hide climbs from the shingle to the maintenance ledge. Hazard: the river rises a meter within an hour when snowmelt or rain comes down from the peaks.",
-        "paths": [
+        "parentLocation": "Stonejaw Gorge"
+      },
+      "Name": {
+        "name": "Ogre Ford"
+      },
+      "Description": {
+        "text": "A shallow ford lies at the gorge's bottom where the white river spreads over round gray boulders between shingle banks, below the rail's bend. An ogre family (C), parents, grandmother and two large youngsters, keeps a camp with hides stretched over driftwood, a fire pit and a growing heap of fallen goods: crates, a barrel, three left boots, a lantern, a chair. The ogres collect whatever falls off the carts and examine it gravely. Guests who bring beer are welcome at the fire. A rope ladder of hide climbs from the shingle to the maintenance ledge. Hazard: the river rises a meter within an hour when snowmelt or rain comes down from the peaks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/896fa30f-4ff6-43dc-b616-e9266d11109f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rail Brackets",
           "Weir Pool",
           "Troll Caves",
           "Old Waystation"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/896fa30f-4ff6-43dc-b616-e9266d11109f.png"
-          }
-        },
-        "name": "Ogre Ford"
+        ]
       }
     }
   }

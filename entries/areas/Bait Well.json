@@ -3,24 +3,32 @@
     "id": "Bait Well",
     "components": {
       "Area": {
-        "description": "A square well is cut through the raft's deck near the bow, lined with planks and open to the sea, where a net basket of fish heads and guts hangs on a chain to bring serpents close enough to measure. The merfolk come and go through it, sliding up onto the deck to report and down again to swim. A measuring line knotted at every meter hangs beside the well and a wooden scale painted on the raft's edge marks lengths up to forty meters, which is not long enough. The bait costs 1 Gold a bucket from Glitterinlet and smells worse than it costs. The planks around the well are slick, kraken spawn come up through it at night, and a serpent that takes the bait sometimes takes the chain and a corner of the raft.",
-        "paths": [
+        "parentLocation": "Serpent Watchers' Raft"
+      },
+      "Name": {
+        "name": "Bait Well"
+      },
+      "Description": {
+        "text": "A square well is cut through the raft's deck near the bow, lined with planks and open to the sea, where a net basket of fish heads and guts hangs on a chain to bring serpents close enough to measure. The merfolk come and go through it, sliding up onto the deck to report and down again to swim. A measuring line knotted at every meter hangs beside the well and a wooden scale painted on the raft's edge marks lengths up to forty meters, which is not long enough. The bait costs 1 Gold a bucket from Glitterinlet and smells worse than it costs. The planks around the well are slick, kraken spawn come up through it at night, and a serpent that takes the bait sometimes takes the chain and a corner of the raft."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4216e356-ee8b-44a5-9990-da69d644aad5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Counting Mast",
           "Lab Cabin"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4216e356-ee8b-44a5-9990-da69d644aad5.png"
-          }
-        },
-        "name": "Bait Well"
+        ]
       }
     }
   }

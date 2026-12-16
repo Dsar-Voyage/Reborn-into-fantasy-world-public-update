@@ -3,24 +3,32 @@
     "id": "Vine Courtyard",
     "components": {
       "Area": {
-        "description": "A shaded courtyard of packed earth and terracotta pots lies under an old vine trellis so thick the light comes through green and the grapes hang within reach at harvest. Long tables of scrubbed pine carry wine jugs, bowls of olives, bread and goat cheese, and a spit turns over a charcoal pit by the kitchen door. The farmhouse's blue door opens on one side, the bell wall stands on another, and the open south side looks down the rows of vines to the olive hills and, on a clear evening, a line of sea. Coach passengers, pickers, couriers and retired diplomats share the tables, with a cat sleeping on the end of each. Wasps come for the grapes in late summer and the trellis drops ripe fruit on anyone who sits too long.",
-        "paths": [
+        "parentLocation": "Dusk Bell Vineyard"
+      },
+      "Name": {
+        "name": "Vine Courtyard"
+      },
+      "Description": {
+        "text": "A shaded courtyard of packed earth and terracotta pots lies under an old vine trellis so thick the light comes through green and the grapes hang within reach at harvest. Long tables of scrubbed pine carry wine jugs, bowls of olives, bread and goat cheese, and a spit turns over a charcoal pit by the kitchen door. The farmhouse's blue door opens on one side, the bell wall stands on another, and the open south side looks down the rows of vines to the olive hills and, on a clear evening, a line of sea. Coach passengers, pickers, couriers and retired diplomats share the tables, with a cat sleeping on the end of each. Wasps come for the grapes in late summer and the trellis drops ripe fruit on anyone who sits too long."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c47b0ed-0426-4282-8304-1e59ab80b4b2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bell Wall",
           "Press Cellar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c47b0ed-0426-4282-8304-1e59ab80b4b2.png"
-          }
-        },
-        "name": "Vine Courtyard"
+        ]
       }
     }
   }

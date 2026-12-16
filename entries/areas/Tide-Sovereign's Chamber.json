@@ -3,24 +3,32 @@
     "id": "Tide-Sovereign's Chamber",
     "components": {
       "Area": {
-        "description": "The boss chamber is a tall hall beyond the safe room whose two halves are carved, one with spirals and one with waves, meeting in a seam down the middle of the floor, walls and ceiling. In the center stands the Tide-Sovereign, graded at the low edge of B, a towering spirit of water and light crowned with coral, holding the western current in one hand and the eastern in the other, two streams of moving water that it swings like whips and hurls as walls. It fights with one hand at a time and speaks in two voices. The door seals while it stands. A party that beats it is allowed past; a party that talks to it between rounds sometimes passes without beating it. This month its eastern hand is weaker, and it knows.",
-        "paths": [
+        "parentLocation": "Temple of the Two Currents"
+      },
+      "Name": {
+        "name": "Tide-Sovereign's Chamber"
+      },
+      "Description": {
+        "text": "The boss chamber is a tall hall beyond the safe room whose two halves are carved, one with spirals and one with waves, meeting in a seam down the middle of the floor, walls and ceiling. In the center stands the Tide-Sovereign, graded at the low edge of B, a towering spirit of water and light crowned with coral, holding the western current in one hand and the eastern in the other, two streams of moving water that it swings like whips and hurls as walls. It fights with one hand at a time and speaks in two voices. The door seals while it stands. A party that beats it is allowed past; a party that talks to it between rounds sometimes passes without beating it. This month its eastern hand is weaker, and it knows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5f87fe8-e264-41d6-a70d-1f1a6b1daffe.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Still Water Room",
           "Coral Reliquary"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5f87fe8-e264-41d6-a70d-1f1a6b1daffe.png"
-          }
-        },
-        "name": "Tide-Sovereign's Chamber"
+        ]
       }
     }
   }

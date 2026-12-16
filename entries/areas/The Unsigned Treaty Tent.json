@@ -3,23 +3,31 @@
     "id": "The Unsigned Treaty Tent",
     "components": {
       "Area": {
-        "description": "A tattered command tent of gray canvas stands mid-meadow on a small rise by the ford that both charges flow around without touching, its guy ropes rotted and its flaps tied back. Inside are two camp stools and a folding camp table holding a treaty on yellowed parchment, held flat by a lamp and an inkwell, with two quills crossed above it. On the stools sit two dead officers, C rank, one in Verdanian blue with a stag on his breastplate and one in Imperial red with a crest of horsehair, staring at the paper and at each other. They have sat a hundred years; lately they speak. A trapdoor under the table is sealed with both armies' wax. The officers are courteous to visitors and do not let anyone touch the quills.",
-        "paths": [
-          "No-One's Meadow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41a6961f-1d76-4db2-8ccc-33c242c4a1f9.png"
-          }
-        },
+        "parentLocation": "Field of the Unending Muster"
+      },
+      "Name": {
         "name": "The Unsigned Treaty Tent"
+      },
+      "Description": {
+        "text": "A tattered command tent of gray canvas stands mid-meadow on a small rise by the ford that both charges flow around without touching, its guy ropes rotted and its flaps tied back. Inside are two camp stools and a folding camp table holding a treaty on yellowed parchment, held flat by a lamp and an inkwell, with two quills crossed above it. On the stools sit two dead officers, C rank, one in Verdanian blue with a stag on his breastplate and one in Imperial red with a crest of horsehair, staring at the paper and at each other. They have sat a hundred years; lately they speak. A trapdoor under the table is sealed with both armies' wax. The officers are courteous to visitors and do not let anyone touch the quills."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41a6961f-1d76-4db2-8ccc-33c242c4a1f9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "No-One's Meadow"
+        ]
       }
     }
   }

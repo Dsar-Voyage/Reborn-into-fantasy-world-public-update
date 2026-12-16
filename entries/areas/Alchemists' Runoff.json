@@ -3,24 +3,32 @@
     "id": "Alchemists' Runoff",
     "components": {
       "Area": {
-        "description": "In this side channel, the Alchemists' Circle's drains join the sewer, and the water glows a sickly, beautiful green that lights the brick for fifty paces and stains everything it touches. The walls are crusted with colored salts, yellow, violet and white, and the air tastes of metal and vinegar. Here the sewer slimes have mutated into acid slimes that glow green and orange and dissolve boots, graded at the top of E, and some have learned to split when struck. A sealed iron hatch in the ceiling bears the Circle's mark and a padlock. Circle apprentices come down in leather masks to take samples and pay parties to guard them. The water burns skin, the fumes make eyes stream and a lantern dropped here burns blue.",
-        "paths": [
+        "parentLocation": "Aurelis Undersewers"
+      },
+      "Name": {
+        "name": "Alchemists' Runoff"
+      },
+      "Description": {
+        "text": "In this side channel, the Alchemists' Circle's drains join the sewer, and the water glows a sickly, beautiful green that lights the brick for fifty paces and stains everything it touches. The walls are crusted with colored salts, yellow, violet and white, and the air tastes of metal and vinegar. Here the sewer slimes have mutated into acid slimes that glow green and orange and dissolve boots, graded at the top of E, and some have learned to split when struck. A sealed iron hatch in the ceiling bears the Circle's mark and a padlock. Circle apprentices come down in leather masks to take samples and pay parties to guard them. The water burns skin, the fumes make eyes stream and a lantern dropped here burns blue."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3d638f5-2b68-4085-851f-dd30815c2dba.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rat King's Channels",
           "The Rat Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3d638f5-2b68-4085-851f-dd30815c2dba.png"
-          }
-        },
-        "name": "Alchemists' Runoff"
+        ]
       }
     }
   }

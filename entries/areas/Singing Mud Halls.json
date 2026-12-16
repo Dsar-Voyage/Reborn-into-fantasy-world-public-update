@@ -3,25 +3,33 @@
     "id": "Singing Mud Halls",
     "components": {
       "Area": {
-        "description": "The halls form a cluster of great mud domes, each barn-wide, with low arched doorways and holes in the roof where the light falls in green shafts through reed screens. Inside, the floor steps up in rings like a theater, and frog-men sit on the steps in rows by the dozen, throats swelling. When they sing in unison the sound is a physical weight: without earplugs it stuns, deafens and throws people off their feet, while even with plugs it rattles teeth and loosens grips. The chorus starts without warning several times a day and always at dusk. Between songs the frog-men are drowsy. The walls are smeared with mud handprints in spiraling patterns, which the clerk says are the music written down.",
-        "paths": [
+        "parentLocation": "Frogking's Mire Palace"
+      },
+      "Name": {
+        "name": "Singing Mud Halls"
+      },
+      "Description": {
+        "text": "The halls form a cluster of great mud domes, each barn-wide, with low arched doorways and holes in the roof where the light falls in green shafts through reed screens. Inside, the floor steps up in rings like a theater, and frog-men sit on the steps in rows by the dozen, throats swelling. When they sing in unison the sound is a physical weight: without earplugs it stuns, deafens and throws people off their feet, while even with plugs it rattles teeth and loosens grips. The chorus starts without warning several times a day and always at dusk. Between songs the frog-men are drowsy. The walls are smeared with mud handprints in spiraling patterns, which the clerk says are the music written down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77a345bd-014a-4e41-8a3f-fb9796d6f1f8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lily Gate",
           "Leech Pools",
           "Mud Moat"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77a345bd-014a-4e41-8a3f-fb9796d6f1f8.png"
-          }
-        },
-        "name": "Singing Mud Halls"
+        ]
       }
     }
   }

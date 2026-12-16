@@ -3,24 +3,32 @@
     "id": "Healers' Tent",
     "components": {
       "Area": {
-        "description": "The white canvas tent stands near the pavilion, marked with the Holy Church's golden circle, and holds a row of six cots, a table of bandages, salves and potion racks, and a copper basin of steaming water. Church healers in white aprons patch up both duelists at 10 Gold a wound, payable by the loser by custom, and keep a Low Healing Potion at 10 Gold for spectators who stood too close. A ledger records every wound treated for two centuries. A cart stands ready to take serious cases to the capital. Hazard: healers are bound by the Code to treat anyone carried in, and duelists have started their second quarrel on adjacent cots.",
-        "paths": [
+        "parentLocation": "Craterfield Commons"
+      },
+      "Name": {
+        "name": "Healers' Tent"
+      },
+      "Description": {
+        "text": "The white canvas tent stands near the pavilion, marked with the Holy Church's golden circle, and holds a row of six cots, a table of bandages, salves and potion racks, and a copper basin of steaming water. Church healers in white aprons patch up both duelists at 10 Gold a wound, payable by the loser by custom, and keep a Low Healing Potion at 10 Gold for spectators who stood too close. A ledger records every wound treated for two centuries. A cart stands ready to take serious cases to the capital. Hazard: healers are bound by the Code to treat anyone carried in, and duelists have started their second quarrel on adjacent cots."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37433101-b4e1-4c04-b821-5cb522984fbf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Seconds' Pavilion",
           "Crater Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37433101-b4e1-4c04-b821-5cb522984fbf.png"
-          }
-        },
-        "name": "Healers' Tent"
+        ]
       }
     }
   }

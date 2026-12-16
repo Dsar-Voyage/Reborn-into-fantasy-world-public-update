@@ -3,24 +3,32 @@
     "id": "Powder Store",
     "components": {
       "Area": {
-        "description": "The store is a low square chamber cut deep in the clay and lined with planks, where old powder kegs are stacked in tiers to the roof, their hoops rusted and their staves swollen, half still dry. In the middle, among the barrels, the dungeon's core shines from inside a split keg, a fist-sized crystal glowing dull orange, so the room looks lit by a fire that is not there. Side niches cut into the walls hold re-forming chests of tools, old coin and blasting charms. Dead sappers carry kegs out toward the new tunnel face. The air is dry and smells of sulfur. Any spark here means the end of the room and everyone in it, and the core's light flickers when someone thinks about fire.",
-        "paths": [
+        "parentLocation": "Earthwork Catacombs"
+      },
+      "Name": {
+        "name": "Powder Store"
+      },
+      "Description": {
+        "text": "The store is a low square chamber cut deep in the clay and lined with planks, where old powder kegs are stacked in tiers to the roof, their hoops rusted and their staves swollen, half still dry. In the middle, among the barrels, the dungeon's core shines from inside a split keg, a fist-sized crystal glowing dull orange, so the room looks lit by a fire that is not there. Side niches cut into the walls hold re-forming chests of tools, old coin and blasting charms. Dead sappers carry kegs out toward the new tunnel face. The air is dry and smells of sulfur. Any spark here means the end of the room and everyone in it, and the core's light flickers when someone thinks about fire."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5833dfa7-b098-421f-90b7-1ad014e41a78.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Collapsed Gallery",
           "Siege Engineer's Tomb"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5833dfa7-b098-421f-90b7-1ad014e41a78.png"
-          }
-        },
-        "name": "Powder Store"
+        ]
       }
     }
   }

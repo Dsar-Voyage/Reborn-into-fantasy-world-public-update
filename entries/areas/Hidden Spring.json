@@ -3,24 +3,32 @@
     "id": "Hidden Spring",
     "components": {
       "Area": {
-        "description": "A mossy grotto lies north of the meadow and is reached by a hidden track and a rope bridge over the stream. A clear spring wells from under a split boulder and falls in a thin waterfall into a pool ringed with mossy stones and blue flowers, where giant bees drowse and dragonflies hover. Cold mana prickles the skin near the water; coins and ribbons on the boulder are offerings to whatever keeps the spring. Light filters green through the canopy, gold in late afternoon, with fireflies in the ferns at dusk. Herb pickers work the patches around it, and each summer the Beast Tamer's Lodge pitches tents along the bank. The water stands lower than the moss-line says it should.",
-        "paths": [
+        "parentLocation": "Beginner's Forest"
+      },
+      "Name": {
+        "name": "Hidden Spring"
+      },
+      "Description": {
+        "text": "A mossy grotto lies north of the meadow and is reached by a hidden track and a rope bridge over the stream. A clear spring wells from under a split boulder and falls in a thin waterfall into a pool ringed with mossy stones and blue flowers, where giant bees drowse and dragonflies hover. Cold mana prickles the skin near the water; coins and ribbons on the boulder are offerings to whatever keeps the spring. Light filters green through the canopy, gold in late afternoon, with fireflies in the ferns at dusk. Herb pickers work the patches around it, and each summer the Beast Tamer's Lodge pitches tents along the bank. The water stands lower than the moss-line says it should."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ec64d5d-f5f7-4d19-82f6-c24aab90484d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Forest Path",
           "Slime Meadow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ec64d5d-f5f7-4d19-82f6-c24aab90484d.png"
-          }
-        },
-        "name": "Hidden Spring"
+        ]
       }
     }
   }

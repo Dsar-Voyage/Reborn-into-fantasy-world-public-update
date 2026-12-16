@@ -3,23 +3,31 @@
     "id": "Sneezing Cove",
     "components": {
       "Area": {
-        "description": "A small cove of gray pebbles lies at the cliff foot, enclosed by two arms of rock, where the water lies flat and green and a brown scum of pepper dust floats in a ring after every afternoon wind. Fish here taste faintly of pepper. Driftwood, an oarless beached rowing boat and a stack of lobster pots that hold no lobsters line the back of the beach; under the pots are oilcloth bundles. Shore crabs (E) work the waterline at dusk. At night a lantern shows twice from a boat offshore and smugglers row in to land sacks. By day a few Portamarra families picnic on the pebbles and watch the harpies. The cove floods to the cliff at spring tides and the pebbles roll underfoot like marbles.",
-        "paths": [
-          "Smugglers' Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94d8001f-1fef-4d5b-a102-2fcc7fb2c3fa.png"
-          }
-        },
+        "parentLocation": "Pepperwind Headland"
+      },
+      "Name": {
         "name": "Sneezing Cove"
+      },
+      "Description": {
+        "text": "A small cove of gray pebbles lies at the cliff foot, enclosed by two arms of rock, where the water lies flat and green and a brown scum of pepper dust floats in a ring after every afternoon wind. Fish here taste faintly of pepper. Driftwood, an oarless beached rowing boat and a stack of lobster pots that hold no lobsters line the back of the beach; under the pots are oilcloth bundles. Shore crabs (E) work the waterline at dusk. At night a lantern shows twice from a boat offshore and smugglers row in to land sacks. By day a few Portamarra families picnic on the pebbles and watch the harpies. The cove floods to the cliff at spring tides and the pebbles roll underfoot like marbles."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/94d8001f-1fef-4d5b-a102-2fcc7fb2c3fa.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Smugglers' Steps"
+        ]
       }
     }
   }

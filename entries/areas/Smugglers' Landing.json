@@ -3,24 +3,32 @@
     "id": "Smugglers' Landing",
     "components": {
       "Area": {
-        "description": "The largest cove is a crescent of black sand fifty meters wide under cliffs that lean outward overhead, with the inlet's water dark blue and still. Boats lie beached on rollers of driftwood, crates sit stacked under tarpaulins, and a lantern on a pole signals green for clear and red for raid. A plank shack sells grilled fish and cheap spirits. Smugglers, lizardfolk boatmen and hooded buyers work by night; by day the landing is quiet and sunny, the sand too hot to cross barefoot, and off-duty crews swim in the shallows.",
-        "paths": [
+        "parentLocation": "Black Sand Coves"
+      },
+      "Name": {
+        "name": "Smugglers' Landing"
+      },
+      "Description": {
+        "text": "The largest cove is a crescent of black sand fifty meters wide under cliffs that lean outward overhead, with the inlet's water dark blue and still. Boats lie beached on rollers of driftwood, crates sit stacked under tarpaulins, and a lantern on a pole signals green for clear and red for raid. A plank shack sells grilled fish and cheap spirits. Smugglers, lizardfolk boatmen and hooded buyers work by night; by day the landing is quiet and sunny, the sand too hot to cross barefoot, and off-duty crews swim in the shallows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b7f26273-8402-4345-aae7-1d62cc406103.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tide Caves",
           "Watchers' Cliff"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b7f26273-8402-4345-aae7-1d62cc406103.png"
-          }
-        },
-        "name": "Smugglers' Landing"
+        ]
       }
     }
   }

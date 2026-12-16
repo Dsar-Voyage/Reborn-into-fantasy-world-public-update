@@ -3,25 +3,33 @@
     "id": "The Mossy Stone",
     "components": {
       "Area": {
-        "description": "A plain gray stone stands a little taller than a kneeling person on the hilltop under the spread of a great copper beech whose roots grip the ground around it like hands. Moss covers its left half and its back; on its face, an inscription in old letters, worn shallow by three centuries of rain, gives a Hero's name spelled wrong and the words 'who stopped'. A circle of small white pebbles marks the grave's edge, laid by children, and a jam jar of wildflowers stands at its foot. Beech mast crunches underfoot, light falls green and gold through the leaves, and the hill is quiet. A spade-mark has been cut into the turf this week and filled back in by someone else. The stone is cold on the hottest day, and anyone who draws a blade beside it feels very tired.",
-        "paths": [
+        "parentLocation": "Grave of the Third Hero"
+      },
+      "Name": {
+        "name": "The Mossy Stone"
+      },
+      "Description": {
+        "text": "A plain gray stone stands a little taller than a kneeling person on the hilltop under the spread of a great copper beech whose roots grip the ground around it like hands. Moss covers its left half and its back; on its face, an inscription in old letters, worn shallow by three centuries of rain, gives a Hero's name spelled wrong and the words 'who stopped'. A circle of small white pebbles marks the grave's edge, laid by children, and a jam jar of wildflowers stands at its foot. Beech mast crunches underfoot, light falls green and gold through the leaves, and the hill is quiet. A spade-mark has been cut into the turf this week and filled back in by someone else. The stone is cold on the hottest day, and anyone who draws a blade beside it feels very tired."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9afc4cfb-bb48-4d2b-beb0-a3e8d4dfcc0b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Caretaker's Bench",
           "Overgrown Path",
           "The Unread Guestbook"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9afc4cfb-bb48-4d2b-beb0-a3e8d4dfcc0b.png"
-          }
-        },
-        "name": "The Mossy Stone"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Sea Wall Cloister",
     "components": {
       "Area": {
-        "description": "The square cloister has gray stone arches built along the island's sea wall, so its southern walk looks straight out over the gulf, glittering blue to the horizon, through open arches with cushioned stone seats. An herb garden fills the garth, with rosemary, lavender, a fig tree and a teapot-shaped fountain. The cloister hosts afternoon walks in pairs for exiles plotting, reminiscing and drinking tea from a trolley that a novice wheels round at four; at eight, folding tables serve the card games. A chair under the fig is where the Mother Superior holds court. Visitors may walk the north side by day. Gulls steal biscuits, the spray reaches the south seats in a westerly, and every conversation here is overheard by someone who will write it down.",
-        "paths": [
+        "parentLocation": "Brineholt Convent"
+      },
+      "Name": {
+        "name": "Sea Wall Cloister"
+      },
+      "Description": {
+        "text": "The square cloister has gray stone arches built along the island's sea wall, so its southern walk looks straight out over the gulf, glittering blue to the horizon, through open arches with cushioned stone seats. An herb garden fills the garth, with rosemary, lavender, a fig tree and a teapot-shaped fountain. The cloister hosts afternoon walks in pairs for exiles plotting, reminiscing and drinking tea from a trolley that a novice wheels round at four; at eight, folding tables serve the card games. A chair under the fig is where the Mother Superior holds court. Visitors may walk the north side by day. Gulls steal biscuits, the spray reaches the south seats in a westerly, and every conversation here is overheard by someone who will write it down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f31cc0d3-6d35-4ed7-98f2-6e0fc3390843.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Landing Stair",
           "Penitents' Bakery",
           "Letter Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f31cc0d3-6d35-4ed7-98f2-6e0fc3390843.png"
-          }
-        },
-        "name": "Sea Wall Cloister"
+        ]
       }
     }
   }

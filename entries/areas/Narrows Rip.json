@@ -3,25 +3,33 @@
     "id": "Narrows Rip",
     "components": {
       "Area": {
-        "description": "At the channel's narrowest point, two rocky shoals squeeze the tide into a race of white water a quarter of a league long, churning in standing waves and sucking down into whirlpools that open and close without warning. Black rocks show at low tide, crusted with barnacles and wrecked timber. Skin boats shoot it at slack water in single file with every paddler digging; barges wait for slack water or go around, taking a day longer. The roar carries to shore. Kraken spawn of D rank lurk in the eddies on the rip's edge and grab at whatever turns over. A cairn on the eastern shoal marks every barge the rip has taken, and there are a great many stones in it.",
-        "paths": [
+        "parentLocation": "Serpent Narrows"
+      },
+      "Name": {
+        "name": "Narrows Rip"
+      },
+      "Description": {
+        "text": "At the channel's narrowest point, two rocky shoals squeeze the tide into a race of white water a quarter of a league long, churning in standing waves and sucking down into whirlpools that open and close without warning. Black rocks show at low tide, crusted with barnacles and wrecked timber. Skin boats shoot it at slack water in single file with every paddler digging; barges wait for slack water or go around, taking a day longer. The roar carries to shore. Kraken spawn of D rank lurk in the eddies on the rip's edge and grab at whatever turns over. A cairn on the eastern shoal marks every barge the rip has taken, and there are a great many stones in it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6b2c09e-aa81-4730-a54c-f9583e8dabb9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Whale Road",
           "Floe Graveyard",
           "Fog Bank"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6b2c09e-aa81-4730-a54c-f9583e8dabb9.png"
-          }
-        },
-        "name": "Narrows Rip"
+        ]
       }
     }
   }

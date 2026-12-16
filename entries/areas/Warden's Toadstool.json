@@ -3,24 +3,32 @@
     "id": "Warden's Toadstool",
     "components": {
       "Area": {
-        "description": "The grove's tallest mushroom is a red-capped toadstool four stories high with a cottage-broad stem, with a spiral stair carved around it for those without wings. On its flat cap, edged with a little rail of twigs, sits the fairy market-warden on a curled-leaf throne under a foxglove-bell parasol, with a committee of clever fairies around her and a box of riddles. Disputes are brought up the stair and settled with a riddle: a wrong answer loses, a clever one wins and gains a seat. The cap overlooks the whole Bazaar. The reward notice for the story forger hangs from the stem. The stair is slippery with spores, and the riddles get harder the more the warden likes a visitor.",
-        "paths": [
+        "parentLocation": "The Toadstool Bazaar"
+      },
+      "Name": {
+        "name": "Warden's Toadstool"
+      },
+      "Description": {
+        "text": "The grove's tallest mushroom is a red-capped toadstool four stories high with a cottage-broad stem, with a spiral stair carved around it for those without wings. On its flat cap, edged with a little rail of twigs, sits the fairy market-warden on a curled-leaf throne under a foxglove-bell parasol, with a committee of clever fairies around her and a box of riddles. Disputes are brought up the stair and settled with a riddle: a wrong answer loses, a clever one wins and gains a seat. The cap overlooks the whole Bazaar. The reward notice for the story forger hangs from the stem. The stair is slippery with spores, and the riddles get harder the more the warden likes a visitor."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/107818df-cec0-4d25-8fbc-e86914c915f9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spore Lantern Lane",
           "Lost Hours Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/107818df-cec0-4d25-8fbc-e86914c915f9.png"
-          }
-        },
-        "name": "Warden's Toadstool"
+        ]
       }
     }
   }

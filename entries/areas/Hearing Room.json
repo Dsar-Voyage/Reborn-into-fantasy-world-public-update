@@ -3,24 +3,32 @@
     "id": "Hearing Room",
     "components": {
       "Area": {
-        "description": "A small square white room holds a white table, two straight white chairs facing each other across it and one brass bell, and appeals are heard here when their number finally comes up. The walls carry nothing but a clock with no hands and a framed list of the Department's rules, 31 of them, the last of which reads Rule 31: See Rule 1. A water jug on the table refills itself. At a hearing, the appellant sits on one side; the other chair is for the supervisor and is always empty, so the clerk spirit hovers beside it and takes notes for the record. Hearings last as long as they need to, which in the void can be a very long time, and a soul who leaves before the bell rings forfeits its place.",
-        "paths": [
+        "parentLocation": "Department of Reincarnation Appeals"
+      },
+      "Name": {
+        "name": "Hearing Room"
+      },
+      "Description": {
+        "text": "A small square white room holds a white table, two straight white chairs facing each other across it and one brass bell, and appeals are heard here when their number finally comes up. The walls carry nothing but a clock with no hands and a framed list of the Department's rules, 31 of them, the last of which reads Rule 31: See Rule 1. A water jug on the table refills itself. At a hearing, the appellant sits on one side; the other chair is for the supervisor and is always empty, so the clerk spirit hovers beside it and takes notes for the record. Hearings last as long as they need to, which in the void can be a very long time, and a soul who leaves before the bell rings forfeits its place."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/315fcd50-5f5e-445e-98a5-fb34f294c2d5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Appeals Counter",
           "Supervisor's Door"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/315fcd50-5f5e-445e-98a5-fb34f294c2d5.png"
-          }
-        },
-        "name": "Hearing Room"
+        ]
       }
     }
   }

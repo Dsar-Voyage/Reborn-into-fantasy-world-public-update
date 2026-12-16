@@ -3,26 +3,34 @@
     "id": "Seaside Tavern",
     "components": {
       "Area": {
-        "description": "The low timber tavern stands on the quay between the Fish Market and the harbor square, entered from the waterfront under a hanging lantern. A shipwright's bow serves as the bar, nets and foreign flags hang from the beams, and long tables carry fried fish and black bread at 1 Gold a plate. A narrow outside stair leads to a noodle shop above with a Visitors' Lodge room behind it, while a back booth belongs to a broker who never gives his name. Lamps and the hearth keep it dimly lit at all hours. Dockhands eat at noon, sailors of three realms sing badly through the evening, and every ship's gossip arrives here first. Fights start at the bar and are settled on the quay.",
-        "paths": [
+        "parentLocation": "Port Town Marisol"
+      },
+      "Name": {
+        "name": "Seaside Tavern"
+      },
+      "Description": {
+        "text": "The low timber tavern stands on the quay between the Fish Market and the harbor square, entered from the waterfront under a hanging lantern. A shipwright's bow serves as the bar, nets and foreign flags hang from the beams, and long tables carry fried fish and black bread at 1 Gold a plate. A narrow outside stair leads to a noodle shop above with a Visitors' Lodge room behind it, while a back booth belongs to a broker who never gives his name. Lamps and the hearth keep it dimly lit at all hours. Dockhands eat at noon, sailors of three realms sing badly through the evening, and every ship's gossip arrives here first. Fights start at the bar and are settled on the quay."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da0b8069-32ac-4423-b2f9-fb7273cb8f59.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Harbor Docks",
           "Fish Market",
           "Merchant's Guild Branch",
           "Warehouse Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da0b8069-32ac-4423-b2f9-fb7273cb8f59.png"
-          }
-        },
-        "name": "Seaside Tavern"
+        ]
       }
     }
   }

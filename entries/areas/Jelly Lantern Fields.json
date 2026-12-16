@@ -3,25 +3,33 @@
     "id": "Jelly Lantern Fields",
     "components": {
       "Area": {
-        "description": "The main body of the drift spans kilometers of water thick with jellyfish from fist-sized to cartwheel-wide, clear by day and glowing blue and green by night, so the sea looks lit from below. Their trailing threads sting, lightly from the small jellies and badly from the large. Catchers work the fields from small boats with long nets and gloves, scooping jellies into barrels of salt water; scholars collect samples in glass jars. Passing ships slow to let passengers look. The light is bright enough to read by and to throw shadows upward. Fish swim among the jellies unharmed. The fields pulse slowly as a whole, and this month the pulse is dim, as if the light were tired.",
-        "paths": [
+        "parentLocation": "Glowjelly Drift"
+      },
+      "Name": {
+        "name": "Jelly Lantern Fields"
+      },
+      "Description": {
+        "text": "The main body of the drift spans kilometers of water thick with jellyfish from fist-sized to cartwheel-wide, clear by day and glowing blue and green by night, so the sea looks lit from below. Their trailing threads sting, lightly from the small jellies and badly from the large. Catchers work the fields from small boats with long nets and gloves, scooping jellies into barrels of salt water; scholars collect samples in glass jars. Passing ships slow to let passengers look. The light is bright enough to read by and to throw shadows upward. Fish swim among the jellies unharmed. The fields pulse slowly as a whole, and this month the pulse is dim, as if the light were tired."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9baded75-d70b-43ec-a8bb-ca7aea68374a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Squid Rise",
           "Starlit Raft Camp",
           "Drift Current"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9baded75-d70b-43ec-a8bb-ca7aea68374a.png"
-          }
-        },
-        "name": "Jelly Lantern Fields"
+        ]
       }
     }
   }

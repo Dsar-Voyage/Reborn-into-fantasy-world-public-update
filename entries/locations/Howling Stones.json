@@ -3,48 +3,62 @@
     "id": "Howling Stones",
     "components": {
       "Location": {
-        "name": "Howling Stones",
-        "basicInfo": "Howling Stones is a ring of thirteen gray standing stones, each twice a tall person's height and pierced so the wind passes through it, on a bare hill in the southwest of the Beastkin Steppe, a little over a day's walk south of Thousand Tents and about two and a half days on foot east-southeast of Sylvaran; Wyvern Crag lies some three days southwest across the moors. When the wind blows, which is always, the stones howl, each on its own note, and on stormy nights the chord carries to the camp. Wolfkin come here to be named: a family brings its pup at its first full moon, or a young wolfkin comes alone at coming of age, and the name is called into the wind from the center of the ring. The stones remember every name and howl it back at random for years afterward, which wolfkin consider a blessing. They also remember everything else shouted near them, so a merchant who lost his temper here a decade ago still hears his opinion of his mule on windy evenings. An old wolfkin stone-keeper lives in a felt tent at the foot of the hill, takes no money, and asks visitors only to bring firewood and not to shout 'echo'. Play here centers on naming ceremonies and pack oaths, finding a pup who ran off to be named early, and listening through a storm for a name that should not be there.",
-        "hiddenInfo": "Three nights ago, the stones howled a name that belongs to no living wolfkin, the name of the last chief of the clan lost three generations ago, and they have howled it every night since, louder each time. The stone-keeper has told nobody but the Moot, and a lone wolfkin whom nobody recognizes has been seen watching the hill from the long grass at dusk. Structurally, the stones are not carved but grown: they are the teeth of a great wind spirit that lay down on this hill before the Kingdom existed, and every name called into the ring is a name the spirit has agreed to keep. To be exiled from a pack is to have the spirit forget your name; the spirit has never yet been asked to do so, and the Moot has never dared.",
-        "x": -36,
-        "y": -32,
-        "radius": 2,
-        "region": "Beastkin Steppe",
-        "complexityType": "simple",
+        "entryAreaId": "Naming Circle",
+        "parentRegion": "Beastkin Steppe"
+      },
+      "Order": {
+        "order": 38
+      },
+      "Transform": {
+        "position": {
+          "x": -36,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Howling Stones"
+      },
+      "Description": {
+        "text": "Howling Stones is a ring of thirteen gray standing stones, each twice a tall person's height and pierced so the wind passes through it, on a bare hill in the southwest of the Beastkin Steppe, a little over a day's walk south of Thousand Tents and about two and a half days on foot east-southeast of Sylvaran; Wyvern Crag lies some three days southwest across the moors. When the wind blows, which is always, the stones howl, each on its own note, and on stormy nights the chord carries to the camp. Wolfkin come here to be named: a family brings its pup at its first full moon, or a young wolfkin comes alone at coming of age, and the name is called into the wind from the center of the ring. The stones remember every name and howl it back at random for years afterward, which wolfkin consider a blessing. They also remember everything else shouted near them, so a merchant who lost his temper here a decade ago still hears his opinion of his mule on windy evenings. An old wolfkin stone-keeper lives in a felt tent at the foot of the hill, takes no money, and asks visitors only to bring firewood and not to shout 'echo'. Play here centers on naming ceremonies and pack oaths, finding a pup who ran off to be named early, and listening through a storm for a name that should not be there."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 35
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Three nights ago, the stones howled a name that belongs to no living wolfkin, the name of the last chief of the clan lost three generations ago, and they have howled it every night since, louder each time. The stone-keeper has told nobody but the Moot, and a lone wolfkin whom nobody recognizes has been seen watching the hill from the long grass at dusk. Structurally, the stones are not carved but grown: they are the teeth of a great wind spirit that lay down on this hill before the Kingdom existed, and every name called into the ring is a name the spirit has agreed to keep. To be exiled from a pack is to have the spirit forget your name; the spirit has never yet been asked to do so, and the Moot has never dared."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62d57e2c-cffc-43b5-a763-237f8e132517.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "ring of wind-holed standing stones",
           "bare hill above the grass",
           "storm sky over the steppe",
           "wolfkin naming ceremony",
           "lone felt tent below"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/62d57e2c-cffc-43b5-a763-237f8e132517.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Naming Circle": true,
-          "Stone-Keeper's Tent": true,
-          "Firewood Slope": true
-        }
+        ]
       },
-      "Order": {
-        "order": 38
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

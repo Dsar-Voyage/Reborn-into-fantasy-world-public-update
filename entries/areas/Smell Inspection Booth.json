@@ -3,24 +3,32 @@
     "id": "Smell Inspection Booth",
     "components": {
       "Area": {
-        "description": "A small square booth of dressed stone stands on the path between the Air Post Office and the ledge, with a wooden half-door and a large carved nose painted above the lintel. Inside, a stern dwarf inspector in a gray uniform coat sits on a high stool and slowly sniffs every passenger from boots to hair, then stamps their ticket 'Acceptable', 'Wash', or 'Mule'. A basin of snowmelt and a bar of plain soap stand by, 1 Gold a wash. A board lists today's refusals and reasons: 'onion', 'kippers', 'cheese', 'visible nerves'. Queues form before every flight. Oddity: the inspector never blinks during a sniff, and the riders say she can smell a lie.",
-        "paths": [
+        "parentLocation": "Eyrie of the Ninth Wing"
+      },
+      "Name": {
+        "name": "Smell Inspection Booth"
+      },
+      "Description": {
+        "text": "A small square booth of dressed stone stands on the path between the Air Post Office and the ledge, with a wooden half-door and a large carved nose painted above the lintel. Inside, a stern dwarf inspector in a gray uniform coat sits on a high stool and slowly sniffs every passenger from boots to hair, then stamps their ticket 'Acceptable', 'Wash', or 'Mule'. A basin of snowmelt and a bar of plain soap stand by, 1 Gold a wash. A board lists today's refusals and reasons: 'onion', 'kippers', 'cheese', 'visible nerves'. Queues form before every flight. Oddity: the inspector never blinks during a sniff, and the riders say she can smell a lie."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b98cc3af-d214-4a11-9d74-291e2180b722.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Landing Ledge",
           "Air Post Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b98cc3af-d214-4a11-9d74-291e2180b722.png"
-          }
-        },
-        "name": "Smell Inspection Booth"
+        ]
       }
     }
   }

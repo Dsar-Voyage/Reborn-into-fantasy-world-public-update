@@ -3,24 +3,32 @@
     "id": "Rail Brackets",
     "components": {
       "Area": {
-        "description": "Black riveted iron brackets are bolted into the northern cliff every four paces and carry the twin rails of the cart-rail road along the gorge wall eighty meters above the river. Beside the rails runs a maintenance ledge a hand wide with an iron rope rail, used by bracket-wardens in harness who tap each bolt with a hammer and listen. Painted marks show the last inspection date on every tenth bracket. On the bend above the weir, the river noise is deafening and spray soaks everything. Carts rattle past at speed with a crate lashed loosely outside. Hazard: the ledge is slick with spray and moss, and two bolts on the bend turn by hand.",
-        "paths": [
+        "parentLocation": "Stonejaw Gorge"
+      },
+      "Name": {
+        "name": "Rail Brackets"
+      },
+      "Description": {
+        "text": "Black riveted iron brackets are bolted into the northern cliff every four paces and carry the twin rails of the cart-rail road along the gorge wall eighty meters above the river. Beside the rails runs a maintenance ledge a hand wide with an iron rope rail, used by bracket-wardens in harness who tap each bolt with a hammer and listen. Painted marks show the last inspection date on every tenth bracket. On the bend above the weir, the river noise is deafening and spray soaks everything. Carts rattle past at speed with a crate lashed loosely outside. Hazard: the ledge is slick with spray and moss, and two bolts on the bend turn by hand."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b92427e-1f64-4e47-a035-b60f6a95dd62.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Old Waystation",
           "Ogre Ford"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b92427e-1f64-4e47-a035-b60f6a95dd62.png"
-          }
-        },
-        "name": "Rail Brackets"
+        ]
       }
     }
   }

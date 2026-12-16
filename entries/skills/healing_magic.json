@@ -3,15 +3,18 @@
     "id": "healing_magic",
     "components": {
       "Skill": {
-        "name": "healing_magic",
         "attribute": "willpower",
-        "type": "magic",
-        "description": "Used to cast healing and restoration spells: closing wounds, curing poison and disease, restoring stamina, and the resurrection rites the Church charges so dearly for. Covers life and holy healing, the Healer's and Priest's Job spells.\nNot: bandages and herbs with no magic (medicine, herbalism); blessing a weapon or warding a room (enchanting, barrier_magic); diagnosing without casting (medicine).\nSimple: closing a cut from a slime's acid, curing a party member's mild poison, soothing a child's fever in Hajimari Village.\nModerate: healing a Swordsman mid-fight while goblins press in, curing the plague in one patient, regrowing a finger lost to a trap.\nHard: reviving an ally who died this turn, purging a Demon Lord's curse from a knight, healing a whole village in one casting.",
-        "startingItems": []
+        "type": "magic"
       },
       "Template": {},
       "Order": {
         "order": 16
+      },
+      "Name": {
+        "name": "healing_magic"
+      },
+      "Description": {
+        "text": "Used to cast healing and restoration spells: closing wounds, curing poison and disease, restoring stamina, and the resurrection rites the Church charges so dearly for. Covers life and holy healing, the Healer's and Priest's Job spells.\nNot: bandages and herbs with no magic (medicine, herbalism); blessing a weapon or warding a room (enchanting, barrier_magic); diagnosing without casting (medicine).\nSimple: closing a cut from a slime's acid, curing a party member's mild poison, soothing a child's fever in Hajimari Village.\nModerate: healing a Swordsman mid-fight while goblins press in, curing the plague in one patient, regrowing a finger lost to a trap.\nHard: reviving an ally who died this turn, purging a Demon Lord's curse from a knight, healing a whole village in one casting."
       }
     }
   }

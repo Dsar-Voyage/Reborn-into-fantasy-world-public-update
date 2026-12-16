@@ -3,24 +3,32 @@
     "id": "Refectory",
     "components": {
       "Area": {
-        "description": "The long vaulted hall has scrubbed oak tables, benches, a serving hatch and a wall water clock that rings the start and end of every meal. Cooks in white aprons serve barley porridge, bread, sausage and boiled greens; contractors pay 1 Gold a meal, and staff and Heroes eat free. A noticeboard posts duty rosters, the next summoning date and a lost-property list. It is the only room in the Foundry where people talk: clerks swap gossip, legionaries play dice under the tables, and the summoned sit together at the end nearest the kitchen, describing food from home to the cooks. The cooks have attempted curry four times.",
-        "paths": [
+        "parentLocation": "Arcanum Foundry"
+      },
+      "Name": {
+        "name": "Refectory"
+      },
+      "Description": {
+        "text": "The long vaulted hall has scrubbed oak tables, benches, a serving hatch and a wall water clock that rings the start and end of every meal. Cooks in white aprons serve barley porridge, bread, sausage and boiled greens; contractors pay 1 Gold a meal, and staff and Heroes eat free. A noticeboard posts duty rosters, the next summoning date and a lost-property list. It is the only room in the Foundry where people talk: clerks swap gossip, legionaries play dice under the tables, and the summoned sit together at the end nearest the kitchen, describing food from home to the cooks. The cooks have attempted curry four times."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/150c04ee-58d7-44ec-84da-e7de08d65e9c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Gate Bastion",
           "Heroes' Barracks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/150c04ee-58d7-44ec-84da-e7de08d65e9c.png"
-          }
-        },
-        "name": "Refectory"
+        ]
       }
     }
   }

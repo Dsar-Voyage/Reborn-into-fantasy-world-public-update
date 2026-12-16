@@ -3,25 +3,33 @@
     "id": "Bubble Gate",
     "components": {
       "Area": {
-        "description": "The Bubble Gate is a great dome of trapped air on the white sand at the city's northern edge, thirty paces across, held in place by a ring of carved shell pillars that hum with old song-magic. Inside, the floor is dry sand and stone flags, the light is green-blue and wavering, and the air smells of salt and wet stone. The bubble ferry from Mermaid Lagoon surfaces into it through a ring of bubbles. Merfolk gate wardens in shell collars check papers, issue breathing charms from a locked coral chest at 5 Gold a day and give each visitor a slate of rules. Envoys wait for their guides. The bubble's skin can be walked through into the open sea; walking through it without a charm is Coralline's oldest mistake.",
-        "paths": [
+        "parentLocation": "Coralline"
+      },
+      "Name": {
+        "name": "Bubble Gate"
+      },
+      "Description": {
+        "text": "The Bubble Gate is a great dome of trapped air on the white sand at the city's northern edge, thirty paces across, held in place by a ring of carved shell pillars that hum with old song-magic. Inside, the floor is dry sand and stone flags, the light is green-blue and wavering, and the air smells of salt and wet stone. The bubble ferry from Mermaid Lagoon surfaces into it through a ring of bubbles. Merfolk gate wardens in shell collars check papers, issue breathing charms from a locked coral chest at 5 Gold a day and give each visitor a slate of rules. Envoys wait for their guides. The bubble's skin can be walked through into the open sea; walking through it without a charm is Coralline's oldest mistake."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f17cb860-ce3b-46d7-bd85-0f358b6a4897.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelp Market",
           "Air Pocket Inn",
           "Seahorse Stables"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f17cb860-ce3b-46d7-bd85-0f358b6a4897.png"
-          }
-        },
-        "name": "Bubble Gate"
+        ]
       }
     }
   }

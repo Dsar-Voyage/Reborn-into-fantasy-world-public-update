@@ -3,55 +3,68 @@
     "id": "Cairnmoot",
     "components": {
       "Location": {
-        "name": "Cairnmoot",
-        "basicInfo": "Cairnmoot is the gray stone market town of the Hill Clans of Stormcrown, with about two thousand people in turf-roofed houses packed around a cairn the height of a house, astride the legion road in the southeast of the uplands. The eleven clans have met at the cairn to argue every autumn for eight hundred years, and the town grew up around the arguing. The Moot of chiefs runs it in practice; a Confederacy census prefect with two clerks runs it on paper, from a whitewashed office the clans treat as a guest who has stayed too long.\n\nThe legion road runs straight through the market and on: Signal Tower Eleven stands on its ridge two days' walk west-southwest, Mossbrae Bog lies under a day east where the road crosses it on a causeway, and the Eyrie of the Ninth Wing is about three days east on foot, over the bog and up the miners' ice-stairs, for anyone who wants to be sniffed by a griffin. South, the legion coach runs to Arcanum Foundry in a day and a half for 12 Gold and turns back in heavy rain, which is often; a cart reaches Colony Fourteen in three and a half days. The whole road across the uplands takes about four days on foot.\n\nThe town is famous for three things. Its wool, oiled against the rain and woven in clan tartans, is the warmest in the west: a good cloak is 12 Gold, and a worse one is sold to Imperial officers at 20. Its sheepdog trials settle every boundary, inheritance and insult in the uplands, at 1 Gold to enter, with judges paid in mutton. And its Declaration of Independence, signed by all eleven chiefs two centuries ago, has set out to be delivered to Valcastra every spring since and turned back each time because of the weather. Its satchel is packed, and its keeper checks the sky every morning.\n\nA bed with mutton broth at the Sideways Rain Inn is 3 Gold, a mutton pie 1, a dram of peat whisky half a Gold. Visitors meet shepherds in oiled wool with census tags clipped to their sheep's ears, chiefs in plaid with too many brooches, wool factors down from the south, legion couriers waiting out the rain, dog handlers, a piper on the wall, and the census clerks, who are polite to everyone and invited to nothing. Play here is clan politics, wolf and troll work on the folds, judging or running a dog trial, and the long autumn quarrel over whether the clans sign the census or send the letter. Wolves (E to D) take lambs at the edges, and a hill troll (C) comes down off the moor in a bad winter.",
-        "hiddenInfo": "Happening now: the high chief died at midsummer, and the succession trial is set for the first dry morning of autumn. Two chiefs stand: the chief of the eastern clans, who will sign the census in exchange for a seat in Valcastra, and the chief of the western clans, who will carry the Declaration south in person. The eastern chief's champion dog went lame three days ago with a thorn nobody can find a source for, and both camps are hiring outsiders to handle, guard or nobble dogs. The census prefect has a sealed legion order to garrison the town, kept unopened in his desk because the seal reads 'to be opened after the census is complete'.\n\nStructurally, the Declaration was written two hundred years ago on the back of the only paper in town at the time, the original census return the legion left for the clans to fill in. Delivering it to Valcastra would also deliver a completed census, exactly what the clans have refused for two centuries, as every keeper of the Declaration has known. The weather has never been wrong; the keepers have. Under the cairn's turf lies the first legion milestone of the Stormcrown road, its distance to Valcastra carved to the pace, which the clans buried stone by stone eight centuries ago and still add to.\n\nIn play: handle a lame champion's understudy dog through the succession trial and find who planted the thorn; escort the Declaration satchel south through the rain and decide at the Census Hall door which side of the paper to hand in; recover the garrison order before the census clerks finish counting the sheep and the seal can lawfully be broken.",
-        "x": 15,
-        "y": -27,
-        "radius": 5,
-        "region": "Stormcrown Highlands",
-        "complexityType": "complex",
+        "entryAreaId": "Moot Cairn",
+        "parentRegion": "Stormcrown Highlands"
+      },
+      "Order": {
+        "order": 52
+      },
+      "Transform": {
+        "position": {
+          "x": 15,
+          "y": -27
+        }
+      },
+      "Name": {
+        "name": "Cairnmoot"
+      },
+      "Description": {
+        "text": "Cairnmoot is the gray stone market town of the Hill Clans of Stormcrown, with about two thousand people in turf-roofed houses packed around a cairn the height of a house, astride the legion road in the southeast of the uplands. The eleven clans have met at the cairn to argue every autumn for eight hundred years, and the town grew up around the arguing. The Moot of chiefs runs it in practice; a Confederacy census prefect with two clerks runs it on paper, from a whitewashed office the clans treat as a guest who has stayed too long.\n\nThe legion road runs straight through the market and on: Signal Tower Eleven stands on its ridge two days' walk west-southwest, Mossbrae Bog lies under a day east where the road crosses it on a causeway, and the Eyrie of the Ninth Wing is about three days east on foot, over the bog and up the miners' ice-stairs, for anyone who wants to be sniffed by a griffin. South, the legion coach runs to Arcanum Foundry in a day and a half for 12 Gold and turns back in heavy rain, which is often; a cart reaches Colony Fourteen in three and a half days. The whole road across the uplands takes about four days on foot.\n\nThe town is famous for three things. Its wool, oiled against the rain and woven in clan tartans, is the warmest in the west: a good cloak is 12 Gold, and a worse one is sold to Imperial officers at 20. Its sheepdog trials settle every boundary, inheritance and insult in the uplands, at 1 Gold to enter, with judges paid in mutton. And its Declaration of Independence, signed by all eleven chiefs two centuries ago, has set out to be delivered to Valcastra every spring since and turned back each time because of the weather. Its satchel is packed, and its keeper checks the sky every morning.\n\nA bed with mutton broth at the Sideways Rain Inn is 3 Gold, a mutton pie 1, a dram of peat whisky half a Gold. Visitors meet shepherds in oiled wool with census tags clipped to their sheep's ears, chiefs in plaid with too many brooches, wool factors down from the south, legion couriers waiting out the rain, dog handlers, a piper on the wall, and the census clerks, who are polite to everyone and invited to nothing. Play here is clan politics, wolf and troll work on the folds, judging or running a dog trial, and the long autumn quarrel over whether the clans sign the census or send the letter. Wolves (E to D) take lambs at the edges, and a hill troll (C) comes down off the moor in a bad winter."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Hill Clans of Stormcrown",
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 35
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the high chief died at midsummer, and the succession trial is set for the first dry morning of autumn. Two chiefs stand: the chief of the eastern clans, who will sign the census in exchange for a seat in Valcastra, and the chief of the western clans, who will carry the Declaration south in person. The eastern chief's champion dog went lame three days ago with a thorn nobody can find a source for, and both camps are hiring outsiders to handle, guard or nobble dogs. The census prefect has a sealed legion order to garrison the town, kept unopened in his desk because the seal reads 'to be opened after the census is complete'.\n\nStructurally, the Declaration was written two hundred years ago on the back of the only paper in town at the time, the original census return the legion left for the clans to fill in. Delivering it to Valcastra would also deliver a completed census, exactly what the clans have refused for two centuries, as every keeper of the Declaration has known. The weather has never been wrong; the keepers have. Under the cairn's turf lies the first legion milestone of the Stormcrown road, its distance to Valcastra carved to the pace, which the clans buried stone by stone eight centuries ago and still add to.\n\nIn play: handle a lame champion's understudy dog through the succession trial and find who planted the thorn; escort the Declaration satchel south through the rain and decide at the Census Hall door which side of the paper to hand in; recover the garrison order before the census clerks finish counting the sheep and the seal can lawfully be broken."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dcf18626-34bb-47b8-9bda-30c2f9b5ea95.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "grey stone town round a great cairn",
           "sideways rain over heather",
           "shepherds in oiled tartan wool",
           "sheepdogs working a walled green",
           "lone piper on a stone wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dcf18626-34bb-47b8-9bda-30c2f9b5ea95.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Moot Cairn": true,
-          "Sheepdog Trial Field": true,
-          "Census Hall": true,
-          "The Sideways Rain Inn": true,
-          "Wool Market": true,
-          "Declaration House": true,
-          "Piper's Wall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 52
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy",
+          "Hill Clans of Stormcrown"
+        ]
       }
     }
   }

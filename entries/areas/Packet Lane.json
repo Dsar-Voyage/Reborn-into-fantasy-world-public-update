@@ -3,24 +3,32 @@
     "id": "Packet Lane",
     "components": {
       "Area": {
-        "description": "The deep-water lane south of the bar, where the Saltpiling delta trader runs to Halfway Isle, is marked by a line of red-painted buoys with bells that ring in the swell. The water is deep blue here and runs fast on the ebb. The bar's southern tip has grown out toward the buoys and the 'Muddy Promise' sits heeled over on it in the mud with her mast at a slant, passengers on deck beneath sailcloth awnings, and her factor writing letters at a table on the slope. Delta pilots charge 2 Gold to guide boats past the new shallows. At low tide the gap between the bar and the buoys is narrower than a ship's length, and on the bar's edge an old buoy lies stranded in the mud, still ringing when the wind blows.",
-        "paths": [
+        "parentLocation": "Silt Plume Bar"
+      },
+      "Name": {
+        "name": "Packet Lane"
+      },
+      "Description": {
+        "text": "The deep-water lane south of the bar, where the Saltpiling delta trader runs to Halfway Isle, is marked by a line of red-painted buoys with bells that ring in the swell. The water is deep blue here and runs fast on the ebb. The bar's southern tip has grown out toward the buoys and the 'Muddy Promise' sits heeled over on it in the mud with her mast at a slant, passengers on deck beneath sailcloth awnings, and her factor writing letters at a table on the slope. Delta pilots charge 2 Gold to guide boats past the new shallows. At low tide the gap between the bar and the buoys is narrower than a ship's length, and on the bar's edge an old buoy lies stranded in the mud, still ringing when the wind blows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8818b75-d7e2-4897-bc83-78bc56d4ff96.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brown Water Line",
           "Fishing Stakes"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8818b75-d7e2-4897-bc83-78bc56d4ff96.png"
-          }
-        },
-        "name": "Packet Lane"
+        ]
       }
     }
   }

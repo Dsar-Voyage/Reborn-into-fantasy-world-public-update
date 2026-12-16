@@ -3,26 +3,34 @@
     "id": "Guild Beginner Office",
     "components": {
       "Area": {
-        "description": "The cheerful brick office of the Adventurer's Guild stands on the market square, painted yellow, with flower boxes, a sign reading 'Register Here (It's Easy!)' and a crossed-sword plaque. Inside are three clerks at three counters, no queue at all, a Status Crystal on a velvet cushion, a rack of F-rank quest notices for horned rabbits, slimes and lost cats, and a stack of unused registration forms tied with string and reaching halfway to the ceiling. Registration is free, and the Guild Card costs 1 Gold. A framed letter from the Guild's head office confirms the town's designation. The clerks compete politely for each customer. A ledger behind the counter records arrivals, and some of its entries are in the mayor's hand.",
-        "paths": [
+        "parentLocation": "Starterbrook"
+      },
+      "Name": {
+        "name": "Guild Beginner Office"
+      },
+      "Description": {
+        "text": "The cheerful brick office of the Adventurer's Guild stands on the market square, painted yellow, with flower boxes, a sign reading 'Register Here (It's Easy!)' and a crossed-sword plaque. Inside are three clerks at three counters, no queue at all, a Status Crystal on a velvet cushion, a rack of F-rank quest notices for horned rabbits, slimes and lost cats, and a stack of unused registration forms tied with string and reaching halfway to the ceiling. Registration is free, and the Guild Card costs 1 Gold. A framed letter from the Guild's head office confirms the town's designation. The clerks compete politely for each customer. A ledger behind the counter records arrivals, and some of its entries are in the mayor's hand."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/25abf09c-425f-4dee-9b55-f043219b6eec.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Starter Gear Arcade",
           "Practice Dummy Yard",
           "Newcomer Inn",
           "Town Crier's Stand"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/25abf09c-425f-4dee-9b55-f043219b6eec.png"
-          }
-        },
-        "name": "Guild Beginner Office"
+        ]
       }
     }
   }

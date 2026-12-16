@@ -3,55 +3,68 @@
     "id": "Silkdeep Gully",
     "components": {
       "Location": {
-        "name": "Silkdeep Gully",
-        "basicInfo": "Silkdeep Gully is a C-rank dungeon set in a ravine forty meters deep in the southeast of the Heartwood, where giant spiders have roofed the whole gully in web so thick that the floor lies in permanent dusk and noon looks like a lamp behind a sheet. It lies 42 km southeast of Sylvaran, a day and a half on the ranger paths; Howling Stones is about the same distance east, just over the edge of the trees on the steppe, and Wyvern Crag lies two days' walk south-southwest across the moors. The Court of the Deep Wood owns the gully and the Adventurer's Guild registers it, and the two have agreed that the Court decides who goes in while the Guild decides who is to blame afterward.\n\nFrom the Webbed Bridge at the gully mouth, the dungeon runs downhill in three wings: the Cocoon Gallery, a tunnel of web hung with wrapped prey; the Blade Mantis Run of fallen trunks below it; and the Silk Larder, where the weaver spiders store their work. Weavers' Hollow, a hollow tree on the gully wall, is the Safe Room. At the bottom, the Spider Matron's Nest opens into a funnel of web, and the Silk Treasury lies behind it. Giant spiders range from D to C, weaver spiders are C and will not fight unless their silk is cut in front of them, blade mantises are C and the reason most parties turn back, and the Matron, a giant spider the size of a cottage, is graded at the low edge of B. Monsters re-form within four days, the webs regrow within a week, and the Matron re-forms at each new moon.\n\nThe gully is famous for its silk. The Guild pays 8 Gold a skein for ordinary Spider Silk, but the weavers of Sylvaran pay 40 Gold a spool for the fine pale silk of the Larder, and the golden silk of the Treasury has no posted price at all. A C-rank core sells for 80 Gold, a Mantis Blade for 60, and the Matron's core for about 250. Entry requires a Guild Card of C rank in the party, a Court permit stamped at the bridge (free, but it takes an afternoon of questions), a party of no more than six, and an oath to carry out everything carried in.\n\nThe Court bans fire in the Heartwood, and inside the gully a single spark would take the roof down on everyone. At the bridge, arrivals meet the Court ranger who checks permits, a Guild runner with the dive ledger, silk buyers from Sylvaran with folding scales, and parties of every race sitting in the moss sharpening blades. The ranger keeps a confiscated-fire jar of scrolls, oil flasks and flint by the post, and a slate on which she chalks the days since someone suggested burning it. Every Visitor's first plan is fire, the slate has never passed three, and the jar has had to be replaced twice because it was full.",
-        "hiddenInfo": "Happening now: the webs have reached the lowest platforms of a canopy hamlet of forty elves a morning's walk north, and a Court ranger patrol that went to cut them back has not returned; one ranger is wrapped alive in the Cocoon Gallery and can still hum. In Sylvaran, the Court is debating, for the first time in nine centuries, whether to permit a controlled burn, and a delegation of elders argues the question at the Webbed Bridge while a party of Visitors waits behind them with oil hidden in a soup pot.\n\nStructural: the spread is the Court's own doing. The dungeon treats cut silk as a wound and regrows it upward toward the light, and since the Sylvaran weavers raised their price to 40 Gold a spool, the harvest has tripled and so has the growth. The weavers' guild knows this and says nothing, because silk money pays for half the capital's moonlamps. Weavers' Hollow is an old elven grave-tree with a moonlamp sealed inside its heartwood, and the spiders avoid it because the Matron remembers the elf buried there: a weaver who once sang at the gully mouth every evening; while she sang, the Matron spun gold and never climbed. The golden silk in the Treasury is all from that century. Fire would not stop the spread, only make the core grow a new roof and harder spiders; a voice at the mouth might.\n\nIn play: rescue the cocooned ranger before the Matron's new moon; find out what the hamlet's oldest weaver used to sing, and find someone willing to sing it to a spider the size of a cottage; or catch the Visitors with the soup pot before they light it under the Court's elders.",
-        "x": 14,
-        "y": -35,
-        "radius": 5,
-        "region": "Heartwood",
-        "complexityType": "complex",
+        "entryAreaId": "Webbed Bridge",
+        "parentRegion": "Heartwood"
+      },
+      "Order": {
+        "order": 132
+      },
+      "Transform": {
+        "position": {
+          "x": 14,
+          "y": -35
+        }
+      },
+      "Name": {
+        "name": "Silkdeep Gully"
+      },
+      "Description": {
+        "text": "Silkdeep Gully is a C-rank dungeon set in a ravine forty meters deep in the southeast of the Heartwood, where giant spiders have roofed the whole gully in web so thick that the floor lies in permanent dusk and noon looks like a lamp behind a sheet. It lies 42 km southeast of Sylvaran, a day and a half on the ranger paths; Howling Stones is about the same distance east, just over the edge of the trees on the steppe, and Wyvern Crag lies two days' walk south-southwest across the moors. The Court of the Deep Wood owns the gully and the Adventurer's Guild registers it, and the two have agreed that the Court decides who goes in while the Guild decides who is to blame afterward.\n\nFrom the Webbed Bridge at the gully mouth, the dungeon runs downhill in three wings: the Cocoon Gallery, a tunnel of web hung with wrapped prey; the Blade Mantis Run of fallen trunks below it; and the Silk Larder, where the weaver spiders store their work. Weavers' Hollow, a hollow tree on the gully wall, is the Safe Room. At the bottom, the Spider Matron's Nest opens into a funnel of web, and the Silk Treasury lies behind it. Giant spiders range from D to C, weaver spiders are C and will not fight unless their silk is cut in front of them, blade mantises are C and the reason most parties turn back, and the Matron, a giant spider the size of a cottage, is graded at the low edge of B. Monsters re-form within four days, the webs regrow within a week, and the Matron re-forms at each new moon.\n\nThe gully is famous for its silk. The Guild pays 8 Gold a skein for ordinary Spider Silk, but the weavers of Sylvaran pay 40 Gold a spool for the fine pale silk of the Larder, and the golden silk of the Treasury has no posted price at all. A C-rank core sells for 80 Gold, a Mantis Blade for 60, and the Matron's core for about 250. Entry requires a Guild Card of C rank in the party, a Court permit stamped at the bridge (free, but it takes an afternoon of questions), a party of no more than six, and an oath to carry out everything carried in.\n\nThe Court bans fire in the Heartwood, and inside the gully a single spark would take the roof down on everyone. At the bridge, arrivals meet the Court ranger who checks permits, a Guild runner with the dive ledger, silk buyers from Sylvaran with folding scales, and parties of every race sitting in the moss sharpening blades. The ranger keeps a confiscated-fire jar of scrolls, oil flasks and flint by the post, and a slate on which she chalks the days since someone suggested burning it. Every Visitor's first plan is fire, the slate has never passed three, and the jar has had to be replaced twice because it was full."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 30,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the webs have reached the lowest platforms of a canopy hamlet of forty elves a morning's walk north, and a Court ranger patrol that went to cut them back has not returned; one ranger is wrapped alive in the Cocoon Gallery and can still hum. In Sylvaran, the Court is debating, for the first time in nine centuries, whether to permit a controlled burn, and a delegation of elders argues the question at the Webbed Bridge while a party of Visitors waits behind them with oil hidden in a soup pot.\n\nStructural: the spread is the Court's own doing. The dungeon treats cut silk as a wound and regrows it upward toward the light, and since the Sylvaran weavers raised their price to 40 Gold a spool, the harvest has tripled and so has the growth. The weavers' guild knows this and says nothing, because silk money pays for half the capital's moonlamps. Weavers' Hollow is an old elven grave-tree with a moonlamp sealed inside its heartwood, and the spiders avoid it because the Matron remembers the elf buried there: a weaver who once sang at the gully mouth every evening; while she sang, the Matron spun gold and never climbed. The golden silk in the Treasury is all from that century. Fire would not stop the spread, only make the core grow a new roof and harder spiders; a voice at the mouth might.\n\nIn play: rescue the cocooned ranger before the Matron's new moon; find out what the hamlet's oldest weaver used to sing, and find someone willing to sing it to a spider the size of a cottage; or catch the Visitors with the soup pot before they light it under the Court's elders."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b0a539c-cf80-4be7-b8dc-63c33fe27a4b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 30,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "web-roofed ravine in green dusk",
           "giant spider on a silk funnel",
           "rope-and-root bridge wrapped in web",
           "elf ranger with a jar of confiscated scrolls",
           "spools of pale and golden silk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b0a539c-cf80-4be7-b8dc-63c33fe27a4b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Webbed Bridge": true,
-          "Cocoon Gallery": true,
-          "Blade Mantis Run": true,
-          "Silk Larder": true,
-          "Weavers' Hollow": true,
-          "Spider Matron's Nest": true,
-          "Silk Treasury": true
-        }
+        ]
       },
-      "Order": {
-        "order": 132
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Air Pocket Inn",
     "components": {
       "Area": {
-        "description": "The inn is a sealed dome of pink coral on the ridge's northern slope, full of breathable air and warmed by heated stones, with a double shell door that lets swimmers out and keeps air in. Inside are a dozen sleeping alcoves with sea-silk hammocks at 4 Gold a night, a common room with a coral table, and a kitchen that serves grilled fish and kelp rolls to landfolk at 1 Gold. Round windows of clear shell look out at the city's lights. The innkeeper is an elderly merfolk who has never been ashore and asks every guest what rain is like. Envoys, couriers and land traders stay here. The air goes stale by the third night, so every guest is woken at dawn by a cheerful knock and a fresh bubble pumped in through a reed.",
-        "paths": [
+        "parentLocation": "Coralline"
+      },
+      "Name": {
+        "name": "Air Pocket Inn"
+      },
+      "Description": {
+        "text": "The inn is a sealed dome of pink coral on the ridge's northern slope, full of breathable air and warmed by heated stones, with a double shell door that lets swimmers out and keeps air in. Inside are a dozen sleeping alcoves with sea-silk hammocks at 4 Gold a night, a common room with a coral table, and a kitchen that serves grilled fish and kelp rolls to landfolk at 1 Gold. Round windows of clear shell look out at the city's lights. The innkeeper is an elderly merfolk who has never been ashore and asks every guest what rain is like. Envoys, couriers and land traders stay here. The air goes stale by the third night, so every guest is woken at dawn by a cheerful knock and a fresh bubble pumped in through a reed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d2b651f-a3ea-4828-9b68-97973d9f8157.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bubble Gate",
           "Kelp Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d2b651f-a3ea-4828-9b68-97973d9f8157.png"
-          }
-        },
-        "name": "Air Pocket Inn"
+        ]
       }
     }
   }

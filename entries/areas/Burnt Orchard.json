@@ -3,25 +3,33 @@
     "id": "Burnt Orchard",
     "components": {
       "Area": {
-        "description": "In a sheltered hollow at the hills' center stand six rows of old fruit trees, their trunks burnt black and split, behind a tumbled wall of basalt and a gray timber gate hanging from one hinge. A roofless black stone farmhouse stands at the top end with a cold hearth and a child's carved horse on the sill. Ash has drifted knee-deep against the wall. This month the blackened branches have put out new red-green leaves and hard little red fruit, and their sweet scent carries over the ash. At dusk, horned fiends gather to eat fallen fruit with great delicacy, and fight whatever comes between them and the trees. The yard well still holds clean water and the gate is found open every morning, though the patrol shuts it every night.",
-        "paths": [
+        "parentLocation": "Horned Fiend Hills"
+      },
+      "Name": {
+        "name": "Burnt Orchard"
+      },
+      "Description": {
+        "text": "In a sheltered hollow at the hills' center stand six rows of old fruit trees, their trunks burnt black and split, behind a tumbled wall of basalt and a gray timber gate hanging from one hinge. A roofless black stone farmhouse stands at the top end with a cold hearth and a child's carved horse on the sill. Ash has drifted knee-deep against the wall. This month the blackened branches have put out new red-green leaves and hard little red fruit, and their sweet scent carries over the ash. At dusk, horned fiends gather to eat fallen fruit with great delicacy, and fight whatever comes between them and the trees. The yard well still holds clean water and the gate is found open every morning, though the patrol shuts it every night."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ef0f223-2b29-40f3-85d2-83bc21c16191.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Fiend Cairns",
           "Hellhound Kennels",
           "Army Firebreak"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ef0f223-2b29-40f3-85d2-83bc21c16191.png"
-          }
-        },
-        "name": "Burnt Orchard"
+        ]
       }
     }
   }

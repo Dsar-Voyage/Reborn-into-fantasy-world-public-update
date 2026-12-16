@@ -3,24 +3,32 @@
     "id": "Cliff Path",
     "components": {
       "Area": {
-        "description": "A narrow zigzag cuts into the white chalk face, with rope handrails pinned to iron spikes and steps worn into hollows by centuries of boots. Painted warnings on the rock read 'IT IS A BIRD' wherever a voice is likely to call from the edge. Halfway down, the path opens onto the cove, a crescent of white shingle and clear green water where Marisol trainees swim and picnic under parasols on summer rest days. Giant crabs sun on the lower rocks, cave bats hang in the chalk caves by day, and harpies drop past at eye level. Chalk dust whitens every boot, and the path is treacherous after rain.",
-        "paths": [
+        "parentLocation": "Harpy Cliffs"
+      },
+      "Name": {
+        "name": "Cliff Path"
+      },
+      "Description": {
+        "text": "A narrow zigzag cuts into the white chalk face, with rope handrails pinned to iron spikes and steps worn into hollows by centuries of boots. Painted warnings on the rock read 'IT IS A BIRD' wherever a voice is likely to call from the edge. Halfway down, the path opens onto the cove, a crescent of white shingle and clear green water where Marisol trainees swim and picnic under parasols on summer rest days. Giant crabs sun on the lower rocks, cave bats hang in the chalk caves by day, and harpies drop past at eye level. Chalk dust whitens every boot, and the path is treacherous after rain."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdb4a318-72a2-4694-8a1b-ec6381eea218.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Trailhead",
           "Hoard Ledges"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdb4a318-72a2-4694-8a1b-ec6381eea218.png"
-          }
-        },
-        "name": "Cliff Path"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Whirlpool Seven",
     "components": {
       "Area": {
-        "description": "A deep whirlpool in the race's southern half, eighty paces across, whose funnel drops away into a roaring, spray-filled centre that goes down to the sea floor, deep enough to show dark rock at its bottom on the lowest spring tides. The sound carries a kilometre. Its outer ring turns fast and its inner ring faster, and whatever crosses the line of foam halfway in does not come out. Pilots give it a wide berth and the lighthouse chart marks it in red. Kraken spawn hunt its outer ring. On calm days old wrecks' remains show turning in the funnel. Beyond it, to the south, a pencilled Number Ten now turns the other way, and the water between the two is a chop of crossing waves.",
-        "paths": [
+        "parentLocation": "The Numbered Whirlpools"
+      },
+      "Name": {
+        "name": "Whirlpool Seven"
+      },
+      "Description": {
+        "text": "A deep whirlpool in the race's southern half, eighty paces across, whose funnel drops away into a roaring, spray-filled centre that goes down to the sea floor, deep enough to show dark rock at its bottom on the lowest spring tides. The sound carries a kilometre. Its outer ring turns fast and its inner ring faster, and whatever crosses the line of foam halfway in does not come out. Pilots give it a wide berth and the lighthouse chart marks it in red. Kraken spawn hunt its outer ring. On calm days old wrecks' remains show turning in the funnel. Beyond it, to the south, a pencilled Number Ten now turns the other way, and the water between the two is a chop of crossing waves."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17d82c92-23af-4b19-a14e-3042d141adcf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Calm Between",
           "Kraken Feeding Race"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/17d82c92-23af-4b19-a14e-3042d141adcf.png"
-          }
-        },
-        "name": "Whirlpool Seven"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "The Mushroom Ring",
     "components": {
       "Area": {
-        "description": "The perfect ring of white mushrooms at the glade's heart is about twenty paces across, with each teacup-sized mushroom set so evenly that the circle looks drawn with compasses. Inside, the ground is carpeted in bluebells so thick and blue they seem lit from below, with no path worn through them. On full-moon nights several hundred fairies dance in a slow spiral of colored lights and visitors in their best clothes stand at the edge, careful of their toes. By day the ring is silent, and bees will not cross it. The wooden sign at the edge says DO NOT STEP INSIDE THE RING in five languages. A careless foot over the mushrooms can lose an hour or a day, and the fairies call it a loan.",
-        "paths": [
+        "parentLocation": "Fairy Ring Glade"
+      },
+      "Name": {
+        "name": "The Mushroom Ring"
+      },
+      "Description": {
+        "text": "The perfect ring of white mushrooms at the glade's heart is about twenty paces across, with each teacup-sized mushroom set so evenly that the circle looks drawn with compasses. Inside, the ground is carpeted in bluebells so thick and blue they seem lit from below, with no path worn through them. On full-moon nights several hundred fairies dance in a slow spiral of colored lights and visitors in their best clothes stand at the edge, careful of their toes. By day the ring is silent, and bees will not cross it. The wooden sign at the edge says DO NOT STEP INSIDE THE RING in five languages. A careless foot over the mushrooms can lose an hour or a day, and the fairies call it a loan."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad49fa09-0e15-439d-931a-354e5641f3e3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bargaining Stump",
           "The Waiting Clover"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad49fa09-0e15-439d-931a-354e5641f3e3.png"
-          }
-        },
-        "name": "The Mushroom Ring"
+        ]
       }
     }
   }

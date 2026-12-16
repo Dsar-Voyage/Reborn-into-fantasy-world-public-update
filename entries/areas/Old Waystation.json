@@ -3,24 +3,32 @@
     "id": "Old Waystation",
     "components": {
       "Area": {
-        "description": "A roofless stone hut stands at the gorge mouth where the rail road leaves the cliff, with four gray stone walls, a stone hearth, benches around the walls and a thick plank door that still hangs. A rota is painted on the door in two hands, dwarven runes and troll scratches: carters on odd nights, trolls on even nights. Inside the door, nailed at troll eye height, hangs an old plank scrawled in charcoal with marks and a signature. Carters sleep on straw for free on their nights; trolls leave it swept. Humans with diving gear have lately camped here on carters' nights. Hazard: both sides enforce the rota without exceptions.",
-        "paths": [
+        "parentLocation": "Stonejaw Gorge"
+      },
+      "Name": {
+        "name": "Old Waystation"
+      },
+      "Description": {
+        "text": "A roofless stone hut stands at the gorge mouth where the rail road leaves the cliff, with four gray stone walls, a stone hearth, benches around the walls and a thick plank door that still hangs. A rota is painted on the door in two hands, dwarven runes and troll scratches: carters on odd nights, trolls on even nights. Inside the door, nailed at troll eye height, hangs an old plank scrawled in charcoal with marks and a signature. Carters sleep on straw for free on their nights; trolls leave it swept. Humans with diving gear have lately camped here on carters' nights. Hazard: both sides enforce the rota without exceptions."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3e5afee-f1e2-4f5e-8bbf-3bc74119aaae.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rail Brackets",
           "Ogre Ford"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3e5afee-f1e2-4f5e-8bbf-3bc74119aaae.png"
-          }
-        },
-        "name": "Old Waystation"
+        ]
       }
     }
   }

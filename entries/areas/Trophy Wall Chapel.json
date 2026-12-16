@@ -3,24 +3,32 @@
     "id": "Trophy Wall Chapel",
     "components": {
       "Area": {
-        "description": "A small flint chapel of the Holy Church stands across the green, its squat tower capped with a griffin weathervane. Inside, every wall from floor to rafters is covered with residents' trophies: horns, claws, fangs and scales on oak plaques, each with a brass plate giving the monster, the rank, the year and an exaggeration. A wyvern skull hangs above the altar. A country priest, once a D-rank healer, tends the chapel and holds a service on rest days that ends with notices about croquet. Candles are a copper. The trophies rattle in the wind, and one plaque, a black claw from the pass forty years ago, is kept turned to the wall, and nobody will say why.",
-        "paths": [
+        "parentLocation": "Greyblade Hamlet"
+      },
+      "Name": {
+        "name": "Trophy Wall Chapel"
+      },
+      "Description": {
+        "text": "A small flint chapel of the Holy Church stands across the green, its squat tower capped with a griffin weathervane. Inside, every wall from floor to rafters is covered with residents' trophies: horns, claws, fangs and scales on oak plaques, each with a brass plate giving the monster, the rank, the year and an exaggeration. A wyvern skull hangs above the altar. A country priest, once a D-rank healer, tends the chapel and holds a service on rest days that ends with notices about croquet. Candles are a copper. The trophies rattle in the wind, and one plaque, a black claw from the pass forty years ago, is kept turned to the wall, and nobody will say why."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d322e685-c2fb-42f4-9641-5e7c28b42a20.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Duelling Croquet Lawn",
           "Memorial Oak"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d322e685-c2fb-42f4-9641-5e7c28b42a20.png"
-          }
-        },
-        "name": "Trophy Wall Chapel"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Smokehouse Row",
     "components": {
       "Area": {
-        "description": "A line of tall tarred smokehouses stands on the eastern pilings, black with age, with slatted roofs and hundreds of eels hanging from racks inside like gray ribbons. Alder smoke rolls low over the water all day and gives the east side its sweet, choking smell. Human smokers in leather aprons tend the fires; lizardfolk divers bring in willow eel traps at dawn and dusk. Barrels of salt crowd every landing, and over the oldest door hangs the town's record eel, the length of a punt, smoked fifty years ago and still marked for sale. After dark, only the fire-watchers and the boats that do not stop at the Ferry Steps are here.",
-        "paths": [
+        "parentLocation": "Reedwater"
+      },
+      "Name": {
+        "name": "Smokehouse Row"
+      },
+      "Description": {
+        "text": "A line of tall tarred smokehouses stands on the eastern pilings, black with age, with slatted roofs and hundreds of eels hanging from racks inside like gray ribbons. Alder smoke rolls low over the water all day and gives the east side its sweet, choking smell. Human smokers in leather aprons tend the fires; lizardfolk divers bring in willow eel traps at dawn and dusk. Barrels of salt crowd every landing, and over the oldest door hangs the town's record eel, the length of a punt, smoked fifty years ago and still marked for sale. After dark, only the fire-watchers and the boats that do not stop at the Ferry Steps are here."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8c18127-6e74-4b1c-82a8-bdd5f3fd2568.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ferry Steps",
           "Floating Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8c18127-6e74-4b1c-82a8-bdd5f3fd2568.png"
-          }
-        },
-        "name": "Smokehouse Row"
+        ]
       }
     }
   }

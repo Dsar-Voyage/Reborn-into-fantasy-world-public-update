@@ -3,25 +3,33 @@
     "id": "Ice Captain's Cabin",
     "components": {
       "Area": {
-        "description": "The boss chamber is a wide cabin across the stern under a row of tall windows filled with ice that turn the light blue. Charts lie across a great table under a skin of frost, weighted with brass instruments. The captain stands at its head, frozen solid in a long blue coat and tricorn hat, his face hidden under rime, one hand on the chart; at a party's entrance he gives the order beat to quarters in a voice like ice cracking, and every spirit on the ship answers. He is graded at the low edge of C and fights with a frozen cutlass and a pistol that fires hail. A shelf behind him holds a logbook sealed in ice. When the fight ends he says dismissed and stands still again.",
-        "paths": [
+        "parentLocation": "The Frozen Galleon"
+      },
+      "Name": {
+        "name": "Ice Captain's Cabin"
+      },
+      "Description": {
+        "text": "The boss chamber is a wide cabin across the stern under a row of tall windows filled with ice that turn the light blue. Charts lie across a great table under a skin of frost, weighted with brass instruments. The captain stands at its head, frozen solid in a long blue coat and tricorn hat, his face hidden under rime, one hand on the chart; at a party's entrance he gives the order beat to quarters in a voice like ice cracking, and every spirit on the ship answers. He is graded at the low edge of C and fights with a frozen cutlass and a pistol that fires hail. A shelf behind him holds a logbook sealed in ice. When the fight ends he says dismissed and stands still again."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d1debb5-1b7b-4b9b-b991-8be6e3e58499.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ice-Locked Deck",
           "Frost Gun Deck",
           "Strongbox of Winter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d1debb5-1b7b-4b9b-b991-8be6e3e58499.png"
-          }
-        },
-        "name": "Ice Captain's Cabin"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Warning Bell Landing",
     "components": {
       "Area": {
-        "description": "A shelf of black rock lies at the tower's foot by its iron-bound door, where boats land at slack water against a stone quay with mooring rings and a ladder, and a great bronze warning bell, green with salt, hangs on an oak-beam frame with a rope that takes two hands. Through serpent season the bell is rung whenever a wake runs against the wind. Driftwood is stacked neatly against the tower wall, the spirit's treat, bought at 10 Gold a load. Giant crabs climb out of the surf onto the landing at every low tide, and the keepers pay 20 Gold to have them cleared. Foam bursts over the rock where the two seas meet. The landing is slick with weed and spray, and a wave sometimes comes over it from nowhere.",
-        "paths": [
+        "parentLocation": "Cape Lantern Lighthouse"
+      },
+      "Name": {
+        "name": "Warning Bell Landing"
+      },
+      "Description": {
+        "text": "A shelf of black rock lies at the tower's foot by its iron-bound door, where boats land at slack water against a stone quay with mooring rings and a ladder, and a great bronze warning bell, green with salt, hangs on an oak-beam frame with a rope that takes two hands. Through serpent season the bell is rung whenever a wake runs against the wind. Driftwood is stacked neatly against the tower wall, the spirit's treat, bought at 10 Gold a load. Giant crabs climb out of the surf onto the landing at every low tide, and the keepers pay 20 Gold to have them cleared. Foam bursts over the rock where the two seas meet. The landing is slick with weed and spray, and a wave sometimes comes over it from nowhere."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/445c0576-2646-4d45-86a1-d0be5091094d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lantern Room",
           "Gull Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/445c0576-2646-4d45-86a1-d0be5091094d.png"
-          }
-        },
-        "name": "Warning Bell Landing"
+        ]
       }
     }
   }

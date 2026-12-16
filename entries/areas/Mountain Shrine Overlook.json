@@ -3,23 +3,31 @@
     "id": "Mountain Shrine Overlook",
     "components": {
       "Area": {
-        "description": "At the top of three hundred moss-edged stone steps above Souvenir Street, a red-pillared shrine to the Goddess and the mountain's fire spirit stands among cedars. A rope-hung bell, rows of wooden wish plaques, a fortune box and a stone hand-washing basin fill the courtyard, and a teleport circle is inlaid in its paving. The shrine priestess reads the steam here each morning. Beyond the rail, the steaming valley spreads below, with roofs, lanterns and the river beneath Old Grandmother's gray peak. Pilgrims and couples climb through the day, and the bell rings at dusk. The steps are steep and slick, the drop beyond the rail is long, and lately something large has been circling overhead.",
-        "paths": [
-          "Souvenir Street"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8e2c571-ae3b-4f80-a8f7-fb5e478d4898.png"
-          }
-        },
+        "parentLocation": "Yuhana Hot Spring Town"
+      },
+      "Name": {
         "name": "Mountain Shrine Overlook"
+      },
+      "Description": {
+        "text": "At the top of three hundred moss-edged stone steps above Souvenir Street, a red-pillared shrine to the Goddess and the mountain's fire spirit stands among cedars. A rope-hung bell, rows of wooden wish plaques, a fortune box and a stone hand-washing basin fill the courtyard, and a teleport circle is inlaid in its paving. The shrine priestess reads the steam here each morning. Beyond the rail, the steaming valley spreads below, with roofs, lanterns and the river beneath Old Grandmother's gray peak. Pilgrims and couples climb through the day, and the bell rings at dusk. The steps are steep and slick, the drop beyond the rail is long, and lately something large has been circling overhead."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c8e2c571-ae3b-4f80-a8f7-fb5e478d4898.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Souvenir Street"
+        ]
       }
     }
   }

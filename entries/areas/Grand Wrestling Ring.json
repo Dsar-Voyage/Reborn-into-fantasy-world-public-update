@@ -3,26 +3,34 @@
     "id": "Grand Wrestling Ring",
     "components": {
       "Area": {
-        "description": "At the village's heart is a ring of packed red clay under a red-tiled roof on four tasseled black pillars. A rope of plaited straw thick as an oni's arm marks its edge, and round it rise tiers of stone benches where the whole village sits for a bout. The nine houses' banners hang from the eaves. Salt is thrown before each bout; the Grand Champion's raised wooden seat stands at the north side under the biggest banner. Bouts run from noon to dusk: lawsuits, sales, betrothals, honor matches and the occasional human who misunderstood a greeting. A betting board stands by the entrance, chalked in odds, and the clay is soft enough to land on and hard enough to remember it.",
-        "paths": [
+        "parentLocation": "Thunderdrum Terraces"
+      },
+      "Name": {
+        "name": "Grand Wrestling Ring"
+      },
+      "Description": {
+        "text": "At the village's heart is a ring of packed red clay under a red-tiled roof on four tasseled black pillars. A rope of plaited straw thick as an oni's arm marks its edge, and round it rise tiers of stone benches where the whole village sits for a bout. The nine houses' banners hang from the eaves. Salt is thrown before each bout; the Grand Champion's raised wooden seat stands at the north side under the biggest banner. Bouts run from noon to dusk: lawsuits, sales, betrothals, honor matches and the occasional human who misunderstood a greeting. A betting board stands by the entrance, chalked in odds, and the clay is soft enough to land on and hard enough to remember it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a1e79b4-c507-46b0-8bd1-ec7a26ebd497.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Banner Hall",
           "Drum Tower",
           "Levy Office",
           "Guest Longhouse"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a1e79b4-c507-46b0-8bd1-ec7a26ebd497.png"
-          }
-        },
-        "name": "Grand Wrestling Ring"
+        ]
       }
     }
   }

@@ -3,26 +3,34 @@
     "id": "Floating Market",
     "components": {
       "Area": {
-        "description": "A raft of moored boats, barges and plank pontoons is lashed together across the widest channel, rocking beneath striped awnings and strings of dried peppers. Stalls sell reed baskets, smoked eel, crayfish, delta pearls, frog legs and Saltrice rice by the cup. A Merchant's Guild factor keeps a brass scale on a barge at the center, and a Visitor's eel-over-rice stall with an apology for the sauce has the longest queue. Trading opens at first light with shouting across the water and stops at noon, when the lizardfolk stallholders bask on the awnings. The market drifts a little east each week and is towed back every Tenthday by two patient punts.",
-        "paths": [
+        "parentLocation": "Reedwater"
+      },
+      "Name": {
+        "name": "Floating Market"
+      },
+      "Description": {
+        "text": "A raft of moored boats, barges and plank pontoons is lashed together across the widest channel, rocking beneath striped awnings and strings of dried peppers. Stalls sell reed baskets, smoked eel, crayfish, delta pearls, frog legs and Saltrice rice by the cup. A Merchant's Guild factor keeps a brass scale on a barge at the center, and a Visitor's eel-over-rice stall with an apology for the sauce has the longest queue. Trading opens at first light with shouting across the water and stops at noon, when the lizardfolk stallholders bask on the awnings. The market drifts a little east each week and is towed back every Tenthday by two patient punts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0ebea68-5b94-4cb4-8708-ae12f81ceb20.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ferry Steps",
           "Smokehouse Row",
           "The Sunning Stone",
           "Lily Pontoons"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0ebea68-5b94-4cb4-8708-ae12f81ceb20.png"
-          }
-        },
-        "name": "Floating Market"
+        ]
       }
     }
   }

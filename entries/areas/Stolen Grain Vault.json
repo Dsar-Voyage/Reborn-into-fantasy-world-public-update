@@ -3,24 +3,32 @@
     "id": "Stolen Grain Vault",
     "components": {
       "Area": {
-        "description": "The treasure chamber is a long, low granary carved by the ants behind the queen's chamber, with walls lined with niches packed to the ceiling with sacks of wheat and barley. Everything the colony has ever carried home is filed here by size: tools in one niche, boots in another, a row of lost swords, coins in a glittering heap, a chapel plate, three scarecrows standing upright, and F-rank cores from fallen ants. A narrow back passage, half collapsed, runs up to the Tunnel Lattice and gives the farmer's haulers a route to bring the grain out. The Guild lets parties take coin and cores and asks that tools and named items be handed in at the post for their owners. Pulling the wrong sack brings a slide of grain.",
-        "paths": [
+        "parentLocation": "Ant Queen's Granary"
+      },
+      "Name": {
+        "name": "Stolen Grain Vault"
+      },
+      "Description": {
+        "text": "The treasure chamber is a long, low granary carved by the ants behind the queen's chamber, with walls lined with niches packed to the ceiling with sacks of wheat and barley. Everything the colony has ever carried home is filed here by size: tools in one niche, boots in another, a row of lost swords, coins in a glittering heap, a chapel plate, three scarecrows standing upright, and F-rank cores from fallen ants. A narrow back passage, half collapsed, runs up to the Tunnel Lattice and gives the farmer's haulers a route to bring the grain out. The Guild lets parties take coin and cores and asks that tools and named items be handed in at the post for their owners. Pulling the wrong sack brings a slide of grain."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d66baff9-051e-4102-add0-bdd3012ae454.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tunnel Lattice",
           "Queen's Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d66baff9-051e-4102-add0-bdd3012ae454.png"
-          }
-        },
-        "name": "Stolen Grain Vault"
+        ]
       }
     }
   }

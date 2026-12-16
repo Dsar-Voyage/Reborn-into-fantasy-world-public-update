@@ -3,24 +3,32 @@
     "id": "Seal Shingle",
     "components": {
       "Area": {
-        "description": "A crescent of gray and white shingle lies at the stack's foot between two arms of chalk reef, where the sea runs milky green and seals haul out by the dozen to bask, grunt and watch visitors with wet eyes. One rowboat-sized seal at the far end lies on the best flat rock. A narrow chalk ledge climbs from the beach up the cliff to where the hermit's rope ladder hangs, or does not. Driftwood the seals have fetched is stacked by a fish bucket. A canvas tent and a cold fire mark the Knight Order envoy's camp. Boats pull up at high tide. Chalk falls from the cliff after rain without warning, and the big seal rolls onto anyone who sits in its spot, then looks at the sea as if nothing happened.",
-        "paths": [
+        "parentLocation": "Sealkeeper's Stack"
+      },
+      "Name": {
+        "name": "Seal Shingle"
+      },
+      "Description": {
+        "text": "A crescent of gray and white shingle lies at the stack's foot between two arms of chalk reef, where the sea runs milky green and seals haul out by the dozen to bask, grunt and watch visitors with wet eyes. One rowboat-sized seal at the far end lies on the best flat rock. A narrow chalk ledge climbs from the beach up the cliff to where the hermit's rope ladder hangs, or does not. Driftwood the seals have fetched is stacked by a fish bucket. A canvas tent and a cold fire mark the Knight Order envoy's camp. Boats pull up at high tide. Chalk falls from the cliff after rain without warning, and the big seal rolls onto anyone who sits in its spot, then looks at the sea as if nothing happened."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b28964f1-5501-4e57-bdfa-6541a8ada3e9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Puffin Terraces",
           "Hermit's Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b28964f1-5501-4e57-bdfa-6541a8ada3e9.png"
-          }
-        },
-        "name": "Seal Shingle"
+        ]
       }
     }
   }

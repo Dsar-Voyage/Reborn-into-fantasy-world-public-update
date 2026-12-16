@@ -3,49 +3,62 @@
     "id": "Glowjelly Drift",
     "components": {
       "Location": {
-        "name": "Glowjelly Drift",
-        "basicInfo": "Glowjelly Drift is a vast field of glowing jellyfish carried on a warm current across the north of the Southern Deep, a slick of soft light some thirty kilometers long that ships can see from a day away at night. At its usual position in late summer it lies a third of a day's sail east of Deepwatch Pearl Station, under half a day south of Coralline and a day and a quarter southeast of Turtle Rest Islet, with the Isle of Probably's fog banks two-thirds of a day to the south, when the isle is there. The drift moves a few kilometers a day, circling the north of the deep over the year, and its position is posted weekly at the Air Pocket Inn in Coralline and on the Marisol fish quay.\n\nBy day the drift is a pale shimmer in indigo water, millions of jellies ranging from the size of a fist to a cartwheel, clear as glass. By night it lights the sea from below in blue and green, so brightly that sailors read letters on deck by it and a swimmer's shadow falls on the water's surface from beneath. The jellies' touch stings, mildly in the small ones and badly in the large. Giant squid, C rank, rise from the deep at night to feed on them, their eyes as big as shields, and kraken spawn and sea serpents hunt the squid in turn. A ship crossing the drift by night sails through a field of light with something enormous turning below it.\n\nA raft camp of jelly-catchers follows the drift all year, families who have lived on its edge for generations, netting the glowing jellies and sealing them in jars of salt water as lamp jelly, which glows for a month and sells in Marisol at 2 Gold a jar, in Coralline for 1, and to the Royal Academy by the crate. A squid's beak fetches 60 Gold, its ink 20 a flask, and a giant squid carcass towed to Marisol 150. The catchers sell passing ships fresh water, dried fish and a hammock on the rafts for 2 Gold. The Guild posts squid culls when the squid harry the rafts, and escort work for ships that must cross by night.\n\nThe people encountered here include jelly-catchers in long gloves and oiled smocks, their children learning to net, merfolk wardens of the Court come to read the drift's course, scholars with notebooks and jars, Guild squid hunters with heavy harpoons, and passengers on passing ships leaning over the rail, entranced. The running gag is the gloves. Every catcher wears long gloves, and every newcomer, told not to touch the pretty jellies, touches the pretty jellies, so the camp keeps a pot of vinegar by every ladder and a tally board titled 'Visitors who touched it', which has never had a quiet week.",
-        "hiddenInfo": "Happening now: the drift has turned. For three weeks it has slid north instead of west, toward the Mermaid Shallows, and will reach the Wandering Sandbars and Mermaid Lagoon in a month, at the height of the pleasure season, bringing its stinging jellies and the giant squid that follow it into water too shallow for the squid to turn. The Court of the Pearl Throne has sent wardens to Deepwatch Pearl Station to watch the edge. The raft camp is following, because it always follows, and its families are frightened.\n\nThe drift rides a branch of the eastern sea's southward current, and that current has weakened: in the Cape Waters, the eastern current's oldest offering has been stolen from the Temple of the Two Currents, the western current is winning the old quarrel, and the eastern branch that carries the drift has bent north. The camp's eldest catcher knows how to read the drift's lights: when squid rise the jellies above them flash white in a ring, when the current turns they pulse slow and dim, and for three weeks they have pulsed slow and dim every night. She told the Court's wardens, who filed her warning under 'seasonal'. If the shell is returned and the eastern current recovers, the drift will swing back west within a fortnight; if not, the camp must choose between following it into the shallows or leaving it for the first time in their history.\n\nIn play: carry the catchers' warning to Coralline and the Lagoon before the jellies reach the swimming line; hunt a giant squid that has started following the rafts rather than the jellies; take a scholar to the drift's heart on a dark night to read the current, past the Squid Rise.",
-        "x": 20,
-        "y": 34,
-        "radius": 5,
-        "region": "Southern Deep",
-        "complexityType": "wilderness",
+        "entryAreaId": "Jelly Lantern Fields",
+        "parentRegion": "Southern Deep"
+      },
+      "Order": {
+        "order": 189
+      },
+      "Transform": {
+        "position": {
+          "x": 20,
+          "y": 34
+        }
+      },
+      "Name": {
+        "name": "Glowjelly Drift"
+      },
+      "Description": {
+        "text": "Glowjelly Drift is a vast field of glowing jellyfish carried on a warm current across the north of the Southern Deep, a slick of soft light some thirty kilometers long that ships can see from a day away at night. At its usual position in late summer it lies a third of a day's sail east of Deepwatch Pearl Station, under half a day south of Coralline and a day and a quarter southeast of Turtle Rest Islet, with the Isle of Probably's fog banks two-thirds of a day to the south, when the isle is there. The drift moves a few kilometers a day, circling the north of the deep over the year, and its position is posted weekly at the Air Pocket Inn in Coralline and on the Marisol fish quay.\n\nBy day the drift is a pale shimmer in indigo water, millions of jellies ranging from the size of a fist to a cartwheel, clear as glass. By night it lights the sea from below in blue and green, so brightly that sailors read letters on deck by it and a swimmer's shadow falls on the water's surface from beneath. The jellies' touch stings, mildly in the small ones and badly in the large. Giant squid, C rank, rise from the deep at night to feed on them, their eyes as big as shields, and kraken spawn and sea serpents hunt the squid in turn. A ship crossing the drift by night sails through a field of light with something enormous turning below it.\n\nA raft camp of jelly-catchers follows the drift all year, families who have lived on its edge for generations, netting the glowing jellies and sealing them in jars of salt water as lamp jelly, which glows for a month and sells in Marisol at 2 Gold a jar, in Coralline for 1, and to the Royal Academy by the crate. A squid's beak fetches 60 Gold, its ink 20 a flask, and a giant squid carcass towed to Marisol 150. The catchers sell passing ships fresh water, dried fish and a hammock on the rafts for 2 Gold. The Guild posts squid culls when the squid harry the rafts, and escort work for ships that must cross by night.\n\nThe people encountered here include jelly-catchers in long gloves and oiled smocks, their children learning to net, merfolk wardens of the Court come to read the drift's course, scholars with notebooks and jars, Guild squid hunters with heavy harpoons, and passengers on passing ships leaning over the rail, entranced. The running gag is the gloves. Every catcher wears long gloves, and every newcomer, told not to touch the pretty jellies, touches the pretty jellies, so the camp keeps a pot of vinegar by every ladder and a tally board titled 'Visitors who touched it', which has never had a quiet week."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 15,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the drift has turned. For three weeks it has slid north instead of west, toward the Mermaid Shallows, and will reach the Wandering Sandbars and Mermaid Lagoon in a month, at the height of the pleasure season, bringing its stinging jellies and the giant squid that follow it into water too shallow for the squid to turn. The Court of the Pearl Throne has sent wardens to Deepwatch Pearl Station to watch the edge. The raft camp is following, because it always follows, and its families are frightened.\n\nThe drift rides a branch of the eastern sea's southward current, and that current has weakened: in the Cape Waters, the eastern current's oldest offering has been stolen from the Temple of the Two Currents, the western current is winning the old quarrel, and the eastern branch that carries the drift has bent north. The camp's eldest catcher knows how to read the drift's lights: when squid rise the jellies above them flash white in a ring, when the current turns they pulse slow and dim, and for three weeks they have pulsed slow and dim every night. She told the Court's wardens, who filed her warning under 'seasonal'. If the shell is returned and the eastern current recovers, the drift will swing back west within a fortnight; if not, the camp must choose between following it into the shallows or leaving it for the first time in their history.\n\nIn play: carry the catchers' warning to Coralline and the Lagoon before the jellies reach the swimming line; hunt a giant squid that has started following the rafts rather than the jellies; take a scholar to the drift's heart on a dark night to read the current, past the Squid Rise."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b923882e-c31a-4845-b0f4-053f48177b70.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "sea glowing blue and green at night",
           "giant squid eyes in dark water",
           "raft camp with jars of light",
           "ship sailing through a field of light",
           "translucent jellyfish in indigo water"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b923882e-c31a-4845-b0f4-053f48177b70.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Jelly Lantern Fields": true,
-          "Squid Rise": true,
-          "Starlit Raft Camp": true,
-          "Drift Current": true
-        }
+        ]
       },
-      "Order": {
-        "order": 189
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

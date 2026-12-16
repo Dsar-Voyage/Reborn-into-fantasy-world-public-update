@@ -3,23 +3,31 @@
     "id": "Kingdom Customs Booth",
     "components": {
       "Area": {
-        "description": "On a gorse hillside beside a much-moved boundary stone, a striped customs booth flying the Kingdom's flag has appeared overnight, with a barrier pole, an ink pad, and a clerk's window. A painted line runs from the stone straight through the booth and into the hill. The Guild's sign-up sheet is pinned to the barrier pole, while the countdown floats over the stone at an angle both countries dispute.",
-        "paths": [
-          "Confederacy Customs Booth"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f0b4e8d-9bd6-4b6f-99c1-a79a244c2d71.png"
-          }
-        },
+        "parentLocation": "The Goat's Customs Maze"
+      },
+      "Name": {
         "name": "Kingdom Customs Booth"
+      },
+      "Description": {
+        "text": "On a gorse hillside beside a much-moved boundary stone, a striped customs booth flying the Kingdom's flag has appeared overnight, with a barrier pole, an ink pad, and a clerk's window. A painted line runs from the stone straight through the booth and into the hill. The Guild's sign-up sheet is pinned to the barrier pole, while the countdown floats over the stone at an angle both countries dispute."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f0b4e8d-9bd6-4b6f-99c1-a79a244c2d71.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Confederacy Customs Booth"
+        ]
       }
     }
   }

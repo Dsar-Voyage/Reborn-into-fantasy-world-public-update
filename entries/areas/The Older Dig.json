@@ -3,24 +3,32 @@
     "id": "The Older Dig",
     "components": {
       "Area": {
-        "description": "Trenches and timber scaffolds lie two stories down under the museum, lit by hanging lamps and reached by ladders and a sealed stair. Earth walls show layers of old floors like a cake. At the bottom stands a buried gate of gray stone, plainer and older than anything above, its lintel cut with the name Portamarra in an old hand; beyond it a half-cleared street of buried houses runs off into the dark. Picks, baskets, measuring rods and a scholar's desk lie where the diggers dropped them when they were sworn to silence. Stone guardians of an unknown make, D rank and slow, now walk the buried street at night. A side tunnel from the Thieves' Steps' cellar breaks in near the gate, and the dust on the ladder is freshly marked.",
-        "paths": [
+        "parentLocation": "Old Vessaro"
+      },
+      "Name": {
+        "name": "The Older Dig"
+      },
+      "Description": {
+        "text": "Trenches and timber scaffolds lie two stories down under the museum, lit by hanging lamps and reached by ladders and a sealed stair. Earth walls show layers of old floors like a cake. At the bottom stands a buried gate of gray stone, plainer and older than anything above, its lintel cut with the name Portamarra in an old hand; beyond it a half-cleared street of buried houses runs off into the dark. Picks, baskets, measuring rods and a scholar's desk lie where the diggers dropped them when they were sworn to silence. Stone guardians of an unknown make, D rank and slow, now walk the buried street at night. A side tunnel from the Thieves' Steps' cellar breaks in near the gate, and the dust on the ladder is freshly marked."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae4e0df4-f6df-4c44-8e8b-1c7b6092e899.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Museum of Being First",
           "Thieves' Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae4e0df4-f6df-4c44-8e8b-1c7b6092e899.png"
-          }
-        },
-        "name": "The Older Dig"
+        ]
       }
     }
   }

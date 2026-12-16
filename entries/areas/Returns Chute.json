@@ -3,24 +3,32 @@
     "id": "Returns Chute",
     "components": {
       "Area": {
-        "description": "A wide chute of polished white brass opens in the floor beside the counter, ringed with a rail and labeled Returns, Other World, Please Wrap Securely, where lost things are sent back to their owners in the world below. Parcels wrapped in brown paper and string slide down it with a whoosh and a distant thump; some reach their owners, some reach someone else and a few come back up the next day. A table beside it holds string, paper and a stamp reading Sorry For The Delay. Looking down the chute reveals only a soft gold light, while the sounds of a market rise very faintly from below. The chute is the only way out of the Archive that does not lead back through the Office and it is a long way down.",
-        "paths": [
+        "parentLocation": "Lost Souls Archive"
+      },
+      "Name": {
+        "name": "Returns Chute"
+      },
+      "Description": {
+        "text": "A wide chute of polished white brass opens in the floor beside the counter, ringed with a rail and labeled Returns, Other World, Please Wrap Securely, where lost things are sent back to their owners in the world below. Parcels wrapped in brown paper and string slide down it with a whoosh and a distant thump; some reach their owners, some reach someone else and a few come back up the next day. A table beside it holds string, paper and a stamp reading Sorry For The Delay. Looking down the chute reveals only a soft gold light, while the sounds of a market rise very faintly from below. The chute is the only way out of the Archive that does not lead back through the Office and it is a long way down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee4ede3a-967d-491e-931d-83201c082ff1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lost Property Counter",
           "Unclaimed Fates Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee4ede3a-967d-491e-931d-83201c082ff1.png"
-          }
-        },
-        "name": "Returns Chute"
+        ]
       }
     }
   }

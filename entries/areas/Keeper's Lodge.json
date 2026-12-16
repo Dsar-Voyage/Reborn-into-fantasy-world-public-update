@@ -3,25 +3,33 @@
     "id": "Keeper's Lodge",
     "components": {
       "Area": {
-        "description": "A small flint house with a mossy slate roof and a blue door stands at the hollow's edge, with a garden of herbs and a beehive. Inside, a front room serves as the shrine office: a desk for the Church keeper with a candle, a holy symbol and an offerings box, and across the room a desk for the Lodge clerk with an abacus and a pot of chopsticks, the two desks angled slightly away from each other. Between them stands a heavy ledger on a lectern listing everything that goes through and everything that comes back, kept in two handwritings. Petitions go in a locked oak chest. A back room holds two cots at 2 Gold a night. The keeper and the clerk share one teapot and argue about it daily.",
-        "paths": [
+        "parentLocation": "Shrine of the Way Back"
+      },
+      "Name": {
+        "name": "Keeper's Lodge"
+      },
+      "Description": {
+        "text": "A small flint house with a mossy slate roof and a blue door stands at the hollow's edge, with a garden of herbs and a beehive. Inside, a front room serves as the shrine office: a desk for the Church keeper with a candle, a holy symbol and an offerings box, and across the room a desk for the Lodge clerk with an abacus and a pot of chopsticks, the two desks angled slightly away from each other. Between them stands a heavy ledger on a lectern listing everything that goes through and everything that comes back, kept in two handwritings. Petitions go in a locked oak chest. A back room holds two cots at 2 Gold a night. The keeper and the clerk share one teapot and argue about it daily."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5781dbb-2f15-43f7-9ccd-c3a2edc44a8e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Chalk Gate",
           "Returned Items Shelf",
           "Waiting Bench"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5781dbb-2f15-43f7-9ccd-c3a2edc44a8e.png"
-          }
-        },
-        "name": "Keeper's Lodge"
+        ]
       }
     }
   }

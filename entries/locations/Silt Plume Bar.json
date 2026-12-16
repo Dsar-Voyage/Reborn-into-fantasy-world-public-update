@@ -3,49 +3,62 @@
     "id": "Silt Plume Bar",
     "components": {
       "Location": {
-        "name": "Silt Plume Bar",
-        "basicInfo": "The Silt Plume Bar is a long, low, shifting bank of delta silt in the west of the Halfway Isle Waters, where the great river's brown plume pushes out into the sea and fades into blue. It lies 67 km east-north-east of Saltpiling at the delta's mouth, most of a day by boat; Halfway Isle is a few hours south-east, the Free Buoy Tavern two-thirds of a day east, and the Drowned Shrine about a day west by boat and punt through the outer channels. The bar is about eight kilometers long, curved like a fishhook, and never in quite the same place two seasons running; at low tide its back shows as a ridge of gray-brown mud a hand above the water, crossed by birds, and at high tide it is a line of standing waves.\n\nThe water changes color along a line visible from a day out: brown river water on the delta side, clear blue-green on the other, meeting in a seam of foam and drift that the fisherfolk call the Brown Water Line. Kraken spawn lurk along it, D rank, small tentacled things the size of a cart that hide in the silt and grab at oars, and young sea serpents follow the boats for scraps. Rows of fishing stakes march across the bar, and the ribs of a hundred barges and small ships stick out of the mud along its length. The packets keep well offshore, and the delta trader from Saltpiling to Halfway Isle steers by the stakes.\n\nNobody governs the bar. Saltpiling's fisherfolk set nets along it; the Merchant's Guild charter claims the free sea starts at the Brown Water Line; and the lizardfolk elders of Reedwater consider the whole matter under review. Delta pilots guide boats past it for 2 Gold, and a pilot who knows the bar this month is worth more than one who knew it last year. The Guild posts kraken-spawn culls at 25 Gold a spawn with the core, and Saltpiling's council pays 5 Gold a day to anyone guarding the stakes. Salvage from the barge wrecks is free to the first hand on it; most of it is mud.\n\nThe bar draws lizardfolk and human fisherfolk poling flat boats along the stakes, delta pilots with sounding lines, Guild culling parties in waders, salvagers, eel smokers who come out at dawn, and the passengers of the delta trader looking nervously over the side. The running gag is the chart: the bar moves so often that the Saltpiling harbor office issues a new chart every week, dated, and sells the old ones as wrapping paper for smoked eel, so most of the fish in the delta is wrapped in last month's map of where not to go.",
-        "hiddenInfo": "Happening now: 'Muddy Promise', the delta trader from Saltpiling to Halfway Isle, ran onto the bar's southern tip last week and sits there heeled over in the mud with forty passengers, a cargo of smoked eel and a Merchant's Guild factor who has started writing letters. Every tide the kraken spawn come closer to her hull, and the next spring tide is the one chance to float her off. The factor wants the Guild to sue Saltpiling, Saltpiling wants the Guild to dredge, and the passengers want lunch.\n\nThe bar is growing on purpose. The free-sea charter says delta law ends where the brown water ends, and for twenty years a few of Saltpiling's fishing families have been planting more stakes every spring, angled to trap silt, to push the brown water and their fishing rights further out to sea. The stakes have worked: the Brown Water Line has moved eight kilometers east, and the bar has grown with it, reaching south toward the trader's lane. The kraken spawn love the new silt and are breeding in it in numbers the Guild has yet to notice. One of the families' grandmothers has kept a ledger of every stake planted, and she would very much like to stop before someone dies.\n\nIn play: float the 'Muddy Promise' off the bar on the spring tide while kraken spawn grab at the hull; find the stake ledger and decide whether to give it to the factor, the council or the grandmother's own family; clear a kraken-spawn nest from the Spawn Beds before the delta's next brood hatches into the trader's lane.",
-        "x": -29,
-        "y": -10,
-        "radius": 5,
-        "region": "Halfway Isle Waters",
-        "complexityType": "wilderness",
+        "entryAreaId": "Brown Water Line",
+        "parentRegion": "Halfway Isle Waters"
+      },
+      "Order": {
+        "order": 180
+      },
+      "Transform": {
+        "position": {
+          "x": -29,
+          "y": -10
+        }
+      },
+      "Name": {
+        "name": "Silt Plume Bar"
+      },
+      "Description": {
+        "text": "The Silt Plume Bar is a long, low, shifting bank of delta silt in the west of the Halfway Isle Waters, where the great river's brown plume pushes out into the sea and fades into blue. It lies 67 km east-north-east of Saltpiling at the delta's mouth, most of a day by boat; Halfway Isle is a few hours south-east, the Free Buoy Tavern two-thirds of a day east, and the Drowned Shrine about a day west by boat and punt through the outer channels. The bar is about eight kilometers long, curved like a fishhook, and never in quite the same place two seasons running; at low tide its back shows as a ridge of gray-brown mud a hand above the water, crossed by birds, and at high tide it is a line of standing waves.\n\nThe water changes color along a line visible from a day out: brown river water on the delta side, clear blue-green on the other, meeting in a seam of foam and drift that the fisherfolk call the Brown Water Line. Kraken spawn lurk along it, D rank, small tentacled things the size of a cart that hide in the silt and grab at oars, and young sea serpents follow the boats for scraps. Rows of fishing stakes march across the bar, and the ribs of a hundred barges and small ships stick out of the mud along its length. The packets keep well offshore, and the delta trader from Saltpiling to Halfway Isle steers by the stakes.\n\nNobody governs the bar. Saltpiling's fisherfolk set nets along it; the Merchant's Guild charter claims the free sea starts at the Brown Water Line; and the lizardfolk elders of Reedwater consider the whole matter under review. Delta pilots guide boats past it for 2 Gold, and a pilot who knows the bar this month is worth more than one who knew it last year. The Guild posts kraken-spawn culls at 25 Gold a spawn with the core, and Saltpiling's council pays 5 Gold a day to anyone guarding the stakes. Salvage from the barge wrecks is free to the first hand on it; most of it is mud.\n\nThe bar draws lizardfolk and human fisherfolk poling flat boats along the stakes, delta pilots with sounding lines, Guild culling parties in waders, salvagers, eel smokers who come out at dawn, and the passengers of the delta trader looking nervously over the side. The running gag is the chart: the bar moves so often that the Saltpiling harbor office issues a new chart every week, dated, and sells the old ones as wrapping paper for smoked eel, so most of the fish in the delta is wrapped in last month's map of where not to go."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: 'Muddy Promise', the delta trader from Saltpiling to Halfway Isle, ran onto the bar's southern tip last week and sits there heeled over in the mud with forty passengers, a cargo of smoked eel and a Merchant's Guild factor who has started writing letters. Every tide the kraken spawn come closer to her hull, and the next spring tide is the one chance to float her off. The factor wants the Guild to sue Saltpiling, Saltpiling wants the Guild to dredge, and the passengers want lunch.\n\nThe bar is growing on purpose. The free-sea charter says delta law ends where the brown water ends, and for twenty years a few of Saltpiling's fishing families have been planting more stakes every spring, angled to trap silt, to push the brown water and their fishing rights further out to sea. The stakes have worked: the Brown Water Line has moved eight kilometers east, and the bar has grown with it, reaching south toward the trader's lane. The kraken spawn love the new silt and are breeding in it in numbers the Guild has yet to notice. One of the families' grandmothers has kept a ledger of every stake planted, and she would very much like to stop before someone dies.\n\nIn play: float the 'Muddy Promise' off the bar on the spring tide while kraken spawn grab at the hull; find the stake ledger and decide whether to give it to the factor, the council or the grandmother's own family; clear a kraken-spawn nest from the Spawn Beds before the delta's next brood hatches into the trader's lane."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/faa44f29-54c4-40fd-87fc-58646816afdc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "brown river water meeting blue sea",
           "long grey mud bank at low tide",
           "rows of wooden fishing stakes",
           "barge ribs sticking out of silt",
           "flat boats poled through shallows"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/faa44f29-54c4-40fd-87fc-58646816afdc.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Brown Water Line": true,
-          "Spawn Beds": true,
-          "Fishing Stakes": true,
-          "Packet Lane": true
-        }
+        ]
       },
-      "Order": {
-        "order": 180
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

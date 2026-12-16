@@ -3,24 +3,32 @@
     "id": "Form Desk",
     "components": {
       "Area": {
-        "description": "The old gun deck lies under the crimson canvas, its cannon long gone and their ports glazed with green glass that turns the light seawater-green. A long desk of black timber runs the length of it, piled with forms in triplicate in labeled trays, quills, sand-shakers and a heavy brass stamp shaped like a coiled serpent. The captain's chair stands at the head under a framed notice: 'No form has ever been lost here.' Dark elf clerks process passengers at numbered stations; the undead tally-keeper counts cargo aloud; a kettle of fish soup at 1 Gold simmers by the mast stump. Hammocks for waiting crews hang at the far end at 2 Gold a night. Every form here is stamped twice, once large and once very small in a corner.",
-        "paths": [
+        "parentLocation": "Customs Hulk Nine"
+      },
+      "Name": {
+        "name": "Form Desk"
+      },
+      "Description": {
+        "text": "The old gun deck lies under the crimson canvas, its cannon long gone and their ports glazed with green glass that turns the light seawater-green. A long desk of black timber runs the length of it, piled with forms in triplicate in labeled trays, quills, sand-shakers and a heavy brass stamp shaped like a coiled serpent. The captain's chair stands at the head under a framed notice: 'No form has ever been lost here.' Dark elf clerks process passengers at numbered stations; the undead tally-keeper counts cargo aloud; a kettle of fish soup at 1 Gold simmers by the mast stump. Hammocks for waiting crews hang at the far end at 2 Gold a night. Every form here is stamped twice, once large and once very small in a corner."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8fb80dc9-b181-4a68-967d-9cb5e9762d55.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Boarding Ladder",
           "Monster Declaration Booth"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8fb80dc9-b181-4a68-967d-9cb5e9762d55.png"
-          }
-        },
-        "name": "Form Desk"
+        ]
       }
     }
   }

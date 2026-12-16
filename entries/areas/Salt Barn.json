@@ -3,24 +3,32 @@
     "id": "Salt Barn",
     "components": {
       "Area": {
-        "description": "A long whitewashed barn stands on a low rise above the pans, with a stone-weighted reed thatch against the wind and wide doors at both ends to let the sea breeze through. Inside, salt sacks are stacked to the rafters, each stenciled with the family's mark and a word for the batch's mood, and drying racks hold salted fish and lemons. At the center stands the grandmother's tasting table, a scrubbed board on trestles with a water pitcher, a cloth, a ledger of grades going back sixty years and a bundle in oilcloth tucked under its legs. The loft above holds bunks rented for 2 Gold. The long table is where the family eats every evening. Salt dust gets into every cut and the dog does not like strangers near the table.",
-        "paths": [
+        "parentLocation": "Saltmaker's Pans"
+      },
+      "Name": {
+        "name": "Salt Barn"
+      },
+      "Description": {
+        "text": "A long whitewashed barn stands on a low rise above the pans, with a stone-weighted reed thatch against the wind and wide doors at both ends to let the sea breeze through. Inside, salt sacks are stacked to the rafters, each stenciled with the family's mark and a word for the batch's mood, and drying racks hold salted fish and lemons. At the center stands the grandmother's tasting table, a scrubbed board on trestles with a water pitcher, a cloth, a ledger of grades going back sixty years and a bundle in oilcloth tucked under its legs. The loft above holds bunks rented for 2 Gold. The long table is where the family eats every evening. Salt dust gets into every cut and the dog does not like strangers near the table."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/78fa1915-a8a4-4274-9f4f-4f6b6a617212.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Evaporation Pans",
           "Brine Shrine"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/78fa1915-a8a4-4274-9f4f-4f6b6a617212.png"
-          }
-        },
-        "name": "Salt Barn"
+        ]
       }
     }
   }

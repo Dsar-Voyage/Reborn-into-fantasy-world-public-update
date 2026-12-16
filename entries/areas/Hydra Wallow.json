@@ -3,24 +3,32 @@
     "id": "Hydra Wallow",
     "components": {
       "Area": {
-        "description": "The deepest hollow at the floodwood's heart: a wide lake of brown mud and black water where the trees have been knocked flat and lie in broken heaps, their red leaves rotting into the mud. Steam rises from the hydra's breath. The hydra, graded S at the band's bottom, lies half sunk in the middle like a hill of marsh-green scales, its ten heads resting on fallen trunks around it. Nine heads are animal, their eyes slitted and patient. The tenth is smaller, paler and more careful, and watches visitors with an expression. Bones and a barge's wreck lie on the edge. The venom it spits eats through iron, and cut heads grow back doubled unless the stump is burned, which in this hollow wakes the treants.",
-        "paths": [
+        "parentLocation": "Hydra Floodwood"
+      },
+      "Name": {
+        "name": "Hydra Wallow"
+      },
+      "Description": {
+        "text": "The deepest hollow at the floodwood's heart: a wide lake of brown mud and black water where the trees have been knocked flat and lie in broken heaps, their red leaves rotting into the mud. Steam rises from the hydra's breath. The hydra, graded S at the band's bottom, lies half sunk in the middle like a hill of marsh-green scales, its ten heads resting on fallen trunks around it. Nine heads are animal, their eyes slitted and patient. The tenth is smaller, paler and more careful, and watches visitors with an expression. Bones and a barge's wreck lie on the edge. The venom it spits eats through iron, and cut heads grow back doubled unless the stump is burned, which in this hollow wakes the treants."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4a9cf041-9af8-4d35-8a18-ddf5f5f8fa2e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Flooded Hollows",
           "Sunken Shrine"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4a9cf041-9af8-4d35-8a18-ddf5f5f8fa2e.png"
-          }
-        },
-        "name": "Hydra Wallow"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Water Cart",
     "components": {
       "Area": {
-        "description": "A great six-wheeled cart of black timber stands at the camp's sheltered heart, carrying forty barrels of water under felt covers, drawn by eight lizards when the camp moves and guarded day and night by Kin riders with spears. It is the camp's true wealth. Water is drawn through a guarded tap into skins at 2 Gold and barrels at 20, and every family's ration is chalked on a board. A smaller cart beside it carries the water caravan's barrels for Crystal Rush Camp. The wheels are wrapped in felt against the ash. Guards play dice on the tailboard. A leaking barrel is everyone's business, and someone who spills water is fed first and then given a very long talking-to.",
-        "paths": [
+        "parentLocation": "Pumicefall Camp"
+      },
+      "Name": {
+        "name": "Water Cart"
+      },
+      "Description": {
+        "text": "A great six-wheeled cart of black timber stands at the camp's sheltered heart, carrying forty barrels of water under felt covers, drawn by eight lizards when the camp moves and guarded day and night by Kin riders with spears. It is the camp's true wealth. Water is drawn through a guarded tap into skins at 2 Gold and barrels at 20, and every family's ration is chalked on a board. A smaller cart beside it carries the water caravan's barrels for Crystal Rush Camp. The wheels are wrapped in felt against the ash. Guards play dice on the tailboard. A leaking barrel is everyone's business, and someone who spills water is fed first and then given a very long talking-to."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ca415a4-5747-4be0-bde6-3f7556653419.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lizard Lines",
           "Glass Tent Bazaar",
           "Storm Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ca415a4-5747-4be0-bde6-3f7556653419.png"
-          }
-        },
-        "name": "Water Cart"
+        ]
       }
     }
   }

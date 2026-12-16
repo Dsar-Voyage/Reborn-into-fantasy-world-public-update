@@ -3,24 +3,32 @@
     "id": "Cart-Shed Chapel",
     "components": {
       "Area": {
-        "description": "The cart-shed-sized chapel stands at the end of the hamlet's one lane, built of the same gray moorstone with a slate roof, a wooden bell-cote and a door low enough that tall pilgrims bow on the way in whether they mean to or not. Inside are four benches, a stone altar with the Goddess's circle cut into it, and walls hung with crooks in thanks for flocks that came home. A slate by the door lists the sheep lost to wyverns each autumn by family. A circuit priest comes from Aurelis once a month; in between, the oldest shepherd reads the prayers. Before the autumn wyvern season, every shepherd on the moor crowds in at once to pray, and the chapel is so full that half the service is held through the window.",
-        "paths": [
+        "parentLocation": "Shepherd's Rest"
+      },
+      "Name": {
+        "name": "Cart-Shed Chapel"
+      },
+      "Description": {
+        "text": "The cart-shed-sized chapel stands at the end of the hamlet's one lane, built of the same gray moorstone with a slate roof, a wooden bell-cote and a door low enough that tall pilgrims bow on the way in whether they mean to or not. Inside are four benches, a stone altar with the Goddess's circle cut into it, and walls hung with crooks in thanks for flocks that came home. A slate by the door lists the sheep lost to wyverns each autumn by family. A circuit priest comes from Aurelis once a month; in between, the oldest shepherd reads the prayers. Before the autumn wyvern season, every shepherd on the moor crowds in at once to pray, and the chapel is so full that half the service is held through the window."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09dcdd0c-9a17-44e9-b557-ed5ec7681476.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Last Bed Before Wyverns",
           "Shearing Pens"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09dcdd0c-9a17-44e9-b557-ed5ec7681476.png"
-          }
-        },
-        "name": "Cart-Shed Chapel"
+        ]
       }
     }
   }

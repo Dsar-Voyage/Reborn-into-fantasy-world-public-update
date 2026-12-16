@@ -3,24 +3,32 @@
     "id": "The Uncharted Peak",
     "components": {
       "Area": {
-        "description": "A rocky peak rises above the forest at the island's center, a dome of gray stone patterned with great plates and ridges, bare of soil at the top and warm to the touch, warmer every night this month. A path climbs to it through the grove, and on a clear day the whole island is visible from the summit, with the fog ring around it and open sea beyond. Castaways come up to look for ships and to sit on the warm rock at dusk. A cairn on the top holds a flag made from a shirt. Around the peak's base, among the trees, a great, rounded opening like a cave mouth is half filled with soil and fern, and something deep inside breathes out a slow warm wind every few minutes.",
-        "paths": [
+        "parentLocation": "The Isle of Probably"
+      },
+      "Name": {
+        "name": "The Uncharted Peak"
+      },
+      "Description": {
+        "text": "A rocky peak rises above the forest at the island's center, a dome of gray stone patterned with great plates and ridges, bare of soil at the top and warm to the touch, warmer every night this month. A path climbs to it through the grove, and on a clear day the whole island is visible from the summit, with the fog ring around it and open sea beyond. Castaways come up to look for ships and to sit on the warm rock at dusk. A cairn on the top holds a flag made from a shirt. Around the peak's base, among the trees, a great, rounded opening like a cave mouth is half filled with soil and fern, and something deep inside breathes out a slow warm wind every few minutes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82ae4e12-7017-4706-b8ca-b188cad55178.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Coconut Grove",
           "Fog Shore"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82ae4e12-7017-4706-b8ca-b188cad55178.png"
-          }
-        },
-        "name": "The Uncharted Peak"
+        ]
       }
     }
   }

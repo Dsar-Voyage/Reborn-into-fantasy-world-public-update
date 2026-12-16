@@ -3,24 +3,32 @@
     "id": "Tea Cart Lay-By",
     "components": {
       "Area": {
-        "description": "A neat little lay-by is cut into the tunnel wall, with a hawthorn hedge in full flower growing from the stone and a tea cart parked under it, its kettle on the boil. Benches, a horse trough of clean water and a board of lost property make it feel like a coaching stop. Nothing from the lanes will turn off the road into it; the dungeon seems to respect a tea break.",
-        "paths": [
+        "parentLocation": "Rut's Grand Detour"
+      },
+      "Name": {
+        "name": "Tea Cart Lay-By"
+      },
+      "Description": {
+        "text": "A neat little lay-by is cut into the tunnel wall, with a hawthorn hedge in full flower growing from the stone and a tea cart parked under it, its kettle on the boil. Benches, a horse trough of clean water and a board of lost property make it feel like a coaching stop. Nothing from the lanes will turn off the road into it; the dungeon seems to respect a tea break."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58857b44-005b-43e1-b1b1-b300608b30f7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Contraflow Lanes",
           "The Great Pothole"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58857b44-005b-43e1-b1b1-b300608b30f7.png"
-          }
-        },
-        "name": "Tea Cart Lay-By"
+        ]
       }
     }
   }

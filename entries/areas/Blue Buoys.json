@@ -3,24 +3,32 @@
     "id": "Blue Buoys",
     "components": {
       "Area": {
-        "description": "A line of hogshead-sized barrel buoys painted Verdanian blue runs south, each chained to stone sinkers on the sandy floor and marked with a white stag, with a hundred paces between buoys until they fade into the haze. Verdanian fishing boats from the river villages, broad-beamed and tarred black, work beside them with stag pennants at the masthead and nets stacked on the stern. A guard boat with a Knight Order officer in a blue cloak rides at the line's head, spyglass trained east. Sea slimes ride the buoys and drop off when touched. The fleet works from before dawn to midday and goes home on the river tide. Fresh scrape marks from each buoy's chain mark the sand, and the stone sinkers have been dragged.",
-        "paths": [
+        "parentLocation": "The Buoy Line"
+      },
+      "Name": {
+        "name": "Blue Buoys"
+      },
+      "Description": {
+        "text": "A line of hogshead-sized barrel buoys painted Verdanian blue runs south, each chained to stone sinkers on the sandy floor and marked with a white stag, with a hundred paces between buoys until they fade into the haze. Verdanian fishing boats from the river villages, broad-beamed and tarred black, work beside them with stag pennants at the masthead and nets stacked on the stern. A guard boat with a Knight Order officer in a blue cloak rides at the line's head, spyglass trained east. Sea slimes ride the buoys and drop off when touched. The fleet works from before dawn to midday and goes home on the river tide. Fresh scrape marks from each buoy's chain mark the sand, and the stone sinkers have been dragged."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f4d5b0b-2710-4c12-aed0-78eb48ab1e34.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Neutral Buoy",
           "Sardine Shoals"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f4d5b0b-2710-4c12-aed0-78eb48ab1e34.png"
-          }
-        },
-        "name": "Blue Buoys"
+        ]
       }
     }
   }

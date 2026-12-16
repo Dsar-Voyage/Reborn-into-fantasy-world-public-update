@@ -3,23 +3,31 @@
     "id": "Crown Apple Perch",
     "components": {
       "Area": {
-        "description": "The very top of the tree forms a platform of woven branches open to a sky the color of cider. A single golden apple hangs from the highest twig, glowing like a lamp, and the whole crown sways gently around it. On a throne of comb beside the apple sits the pony-sized queen of the hive, with her guards in a ring and her wings humming like a held chord.",
-        "paths": [
-          "Beehive Loft"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e5226ed-15b1-4c23-b80c-327ce10bea4b.png"
-          }
-        },
+        "parentLocation": "The Picking Ladder to Nowhere"
+      },
+      "Name": {
         "name": "Crown Apple Perch"
+      },
+      "Description": {
+        "text": "The very top of the tree forms a platform of woven branches open to a sky the color of cider. A single golden apple hangs from the highest twig, glowing like a lamp, and the whole crown sways gently around it. On a throne of comb beside the apple sits the pony-sized queen of the hive, with her guards in a ring and her wings humming like a held chord."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e5226ed-15b1-4c23-b80c-327ce10bea4b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Beehive Loft"
+        ]
       }
     }
   }

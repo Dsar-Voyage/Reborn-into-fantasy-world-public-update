@@ -3,23 +3,31 @@
     "id": "Tear Gauge Tower",
     "components": {
       "Area": {
-        "description": "The Tear Gauge Tower is a thin tower of red brick at the Exchange's back, five stories high with a balcony at the top, where a demon scholar measures the tears of every chili. Each floor holds shelves of glass vials of tears, labeled by grade, grower and date, and a brass instrument like spectacles on a stand, through which a volunteer eats a sliver of chili while the scholar counts drops. Ledgers of grades going back a century line the walls. Volunteers are paid 1 Gold a session and a loaf. The scholar, horned, spectacled and patient, works at the top under the balcony. The stairs are steep, the air is spiced enough to sting and a dropped Nine-Tear vial clears the whole tower for an hour.",
-        "paths": [
-          "Chilli Exchange"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77cb3e4a-f7f7-4818-b7b9-5232ae47f575.png"
-          }
-        },
+        "parentLocation": "Redpod"
+      },
+      "Name": {
         "name": "Tear Gauge Tower"
+      },
+      "Description": {
+        "text": "The Tear Gauge Tower is a thin tower of red brick at the Exchange's back, five stories high with a balcony at the top, where a demon scholar measures the tears of every chili. Each floor holds shelves of glass vials of tears, labeled by grade, grower and date, and a brass instrument like spectacles on a stand, through which a volunteer eats a sliver of chili while the scholar counts drops. Ledgers of grades going back a century line the walls. Volunteers are paid 1 Gold a session and a loaf. The scholar, horned, spectacled and patient, works at the top under the balcony. The stairs are steep, the air is spiced enough to sting and a dropped Nine-Tear vial clears the whole tower for an hour."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77cb3e4a-f7f7-4818-b7b9-5232ae47f575.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Chilli Exchange"
+        ]
       }
     }
   }

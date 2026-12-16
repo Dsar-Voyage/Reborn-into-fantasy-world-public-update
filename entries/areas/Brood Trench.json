@@ -3,23 +3,31 @@
     "id": "Brood Trench",
     "components": {
       "Area": {
-        "description": "The deep cut is a cleft in the reef perhaps forty meters wide, its walls dropping sheer from bright green into blue and then black. On the ledges below the light, the clutch lies in rows: barrel-sized leathery eggs, mottled gray and green, nested in warm silt that steams faintly where the black rock shows through. The water here is warm as a bath and the rock walls are smooth and ribbed like bone. Elder serpents patrol the rim in slow loops, and the brood mother, when present, lies coiled along the cleft's whole length. A diver needs a water-breathing charm, steady nerves and a lookout; whatever touches an egg is noticed within a minute. A chain of old dive weights rusts on the first ledge.",
-        "paths": [
-          "Shell Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0901b9b-c34f-40cb-a28f-a1510af5e6a1.png"
-          }
-        },
+        "parentLocation": "The Brood Mother's Trench"
+      },
+      "Name": {
         "name": "Brood Trench"
+      },
+      "Description": {
+        "text": "The deep cut is a cleft in the reef perhaps forty meters wide, its walls dropping sheer from bright green into blue and then black. On the ledges below the light, the clutch lies in rows: barrel-sized leathery eggs, mottled gray and green, nested in warm silt that steams faintly where the black rock shows through. The water here is warm as a bath and the rock walls are smooth and ribbed like bone. Elder serpents patrol the rim in slow loops, and the brood mother, when present, lies coiled along the cleft's whole length. A diver needs a water-breathing charm, steady nerves and a lookout; whatever touches an egg is noticed within a minute. A chain of old dive weights rusts on the first ledge."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0901b9b-c34f-40cb-a28f-a1510af5e6a1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Shell Fields"
+        ]
       }
     }
   }

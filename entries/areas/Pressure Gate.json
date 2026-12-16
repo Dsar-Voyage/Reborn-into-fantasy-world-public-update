@@ -3,26 +3,34 @@
     "id": "Pressure Gate",
     "components": {
       "Area": {
-        "description": "A gate of black rock stands atop the deepest shaft, two pillars of fused stone with a lintel across them, where the shaft drops away into the dark and the water's pressure grows crushing within a few strokes. Pressure-shaped stone guardians (A), squat and dense as anvils, stand in alcoves on either side and move only to stop a diver who passes without a ward. Charms crack and hiss here, ears ache and lights dim. Below the gate, behind a rockfall of fallen pillars, an old chimney mouth lies sealed, crusted with eighty years of growth. The shaft beyond leads down to the Hollow. Divers rope together at the gate, and the Guild's rule is to turn back at the first crack in a charm.",
-        "paths": [
+        "parentLocation": "Black Smoker Spires"
+      },
+      "Name": {
+        "name": "Pressure Gate"
+      },
+      "Description": {
+        "text": "A gate of black rock stands atop the deepest shaft, two pillars of fused stone with a lintel across them, where the shaft drops away into the dark and the water's pressure grows crushing within a few strokes. Pressure-shaped stone guardians (A), squat and dense as anvils, stand in alcoves on either side and move only to stop a diver who passes without a ward. Charms crack and hiss here, ears ache and lights dim. Below the gate, behind a rockfall of fallen pillars, an old chimney mouth lies sealed, crusted with eighty years of growth. The shaft beyond leads down to the Hollow. Divers rope together at the gate, and the Guild's rule is to turn back at the first crack in a charm."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cfb0bdaa-e49b-4700-8c64-6d2dcfe001e7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sulphur Halls",
           "Tube Worm Gardens",
           "Cool Pocket",
           "Vent Leviathan's Hollow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cfb0bdaa-e49b-4700-8c64-6d2dcfe001e7.png"
-          }
-        },
-        "name": "Pressure Gate"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Naming Circle",
     "components": {
       "Area": {
-        "description": "The flat, grassy center lies within the ring of thirteen gray standing stones on the hilltop, each stone twice a tall person's height and pierced by wind-worn holes, so the ring is full of moving air and sound even on a calm day. The grass inside is cropped short, and a single flat stone lies dead center, worn hollow by the feet of everyone who has stood on it to call a name. When the wind blows, which is always, each stone howls on its own note, and names called from the center stone come back on the wind, now and for years afterward, at random. Families gather at a pup's first full moon. Anything shouted inside the ring is remembered, and on windy evenings the stones still repeat a merchant's opinion of his mule.",
-        "paths": [
+        "parentLocation": "Howling Stones"
+      },
+      "Name": {
+        "name": "Naming Circle"
+      },
+      "Description": {
+        "text": "The flat, grassy center lies within the ring of thirteen gray standing stones on the hilltop, each stone twice a tall person's height and pierced by wind-worn holes, so the ring is full of moving air and sound even on a calm day. The grass inside is cropped short, and a single flat stone lies dead center, worn hollow by the feet of everyone who has stood on it to call a name. When the wind blows, which is always, each stone howls on its own note, and names called from the center stone come back on the wind, now and for years afterward, at random. Families gather at a pup's first full moon. Anything shouted inside the ring is remembered, and on windy evenings the stones still repeat a merchant's opinion of his mule."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fd146d9-395f-489d-a2f2-d2764c69acb0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Stone-Keeper's Tent",
           "Firewood Slope"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fd146d9-395f-489d-a2f2-d2764c69acb0.png"
-          }
-        },
-        "name": "Naming Circle"
+        ]
       }
     }
   }

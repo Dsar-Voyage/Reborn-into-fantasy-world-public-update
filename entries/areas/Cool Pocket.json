@@ -3,25 +3,33 @@
     "id": "Cool Pocket",
     "components": {
       "Area": {
-        "description": "A pocket of cool water fills a side chamber off the gardens, where a cold spring seeps from the rock and pools in a gray stone hollow, cool enough to touch and clear enough to see across. No monster enters it; vent crabs stop at its edge and click. Parties rest before the Hollow, renew their wards and charms and share the last of the air bladders. Generations of divers have scratched names and tallies into the soft stone, and someone thoughtful has netted up a lantern of glowing tube-worm plume. A Guild slate lists the turn-back rules. The water is cold enough to shock a diver who comes in too hot, and the pocket shrinks a little each year as the vents warm.",
-        "paths": [
+        "parentLocation": "Black Smoker Spires"
+      },
+      "Name": {
+        "name": "Cool Pocket"
+      },
+      "Description": {
+        "text": "A pocket of cool water fills a side chamber off the gardens, where a cold spring seeps from the rock and pools in a gray stone hollow, cool enough to touch and clear enough to see across. No monster enters it; vent crabs stop at its edge and click. Parties rest before the Hollow, renew their wards and charms and share the last of the air bladders. Generations of divers have scratched names and tallies into the soft stone, and someone thoughtful has netted up a lantern of glowing tube-worm plume. A Guild slate lists the turn-back rules. The water is cold enough to shock a diver who comes in too hot, and the pocket shrinks a little each year as the vents warm."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69daba4c-0d38-42e4-baf9-af332340a831.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tube Worm Gardens",
           "Pressure Gate",
           "Vent Leviathan's Hollow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69daba4c-0d38-42e4-baf9-af332340a831.png"
-          }
-        },
-        "name": "Cool Pocket"
+        ]
       }
     }
   }

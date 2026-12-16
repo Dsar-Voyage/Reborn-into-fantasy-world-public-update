@@ -3,25 +3,33 @@
     "id": "Elder Treant Circle",
     "components": {
       "Area": {
-        "description": "In a clearing of black soil, eleven elder treants stand asleep on their feet in a circle, each watchtower-high, with bark gray as old stone and beards of lichen reaching the ground. Their roots run on the surface in a woven floor and shift when strangers pass, closing gaps and opening others, so the way across is never the same twice. Ordinary treants of C rank tend them like gardeners. At the center lies a low mound under one moonlamp tree smaller and older-looking than the rest, with a stone at its foot carved in a script no elf reads. The treants are B rank and slow to wake, and nobody who has woken one has enjoyed it.",
-        "paths": [
+        "parentLocation": "The Eldest Grove"
+      },
+      "Name": {
+        "name": "Elder Treant Circle"
+      },
+      "Description": {
+        "text": "In a clearing of black soil, eleven elder treants stand asleep on their feet in a circle, each watchtower-high, with bark gray as old stone and beards of lichen reaching the ground. Their roots run on the surface in a woven floor and shift when strangers pass, closing gaps and opening others, so the way across is never the same twice. Ordinary treants of C rank tend them like gardeners. At the center lies a low mound under one moonlamp tree smaller and older-looking than the rest, with a stone at its foot carved in a script no elf reads. The treants are B rank and slow to wake, and nobody who has woken one has enjoyed it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7bb81ab-fcf5-4f72-abb0-40cfb0db1c78.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Warden's Ring",
           "Root Bridge Gully",
           "Forbidden Spring"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d7bb81ab-fcf5-4f72-abb0-40cfb0db1c78.png"
-          }
-        },
-        "name": "Elder Treant Circle"
+        ]
       }
     }
   }

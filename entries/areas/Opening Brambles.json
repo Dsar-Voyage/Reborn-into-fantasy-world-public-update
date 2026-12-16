@@ -3,23 +3,31 @@
     "id": "Opening Brambles",
     "components": {
       "Area": {
-        "description": "The only way to the cottage is a winding path through a thicket of black-stemmed brambles twice a tall person's height, studded with finger-long thorns and fat purple berries nobody local will eat. For a customer the brambles part with a dry rustle, a stride at a time, and lean politely out of the way; behind anyone the proprietor dislikes, they close again without a sound, while the path ahead quietly becomes a circle. Scraps of cloth, a lost glove and a clipboard hang on the thorns. A hand-painted board at the outer edge shows a bottle, a coin and a cat. Somewhere inside the thicket this week a second Alchemists' Circle inspector is wandering in circles, calling for help at intervals, and getting hungry.",
-        "paths": [
-          "The Cat's Counter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11b648cb-8ff5-474f-a01e-22cd46ad373e.png"
-          }
-        },
+        "parentLocation": "Thornwitch Cottage"
+      },
+      "Name": {
         "name": "Opening Brambles"
+      },
+      "Description": {
+        "text": "The only way to the cottage is a winding path through a thicket of black-stemmed brambles twice a tall person's height, studded with finger-long thorns and fat purple berries nobody local will eat. For a customer the brambles part with a dry rustle, a stride at a time, and lean politely out of the way; behind anyone the proprietor dislikes, they close again without a sound, while the path ahead quietly becomes a circle. Scraps of cloth, a lost glove and a clipboard hang on the thorns. A hand-painted board at the outer edge shows a bottle, a coin and a cat. Somewhere inside the thicket this week a second Alchemists' Circle inspector is wandering in circles, calling for help at intervals, and getting hungry."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11b648cb-8ff5-474f-a01e-22cd46ad373e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "The Cat's Counter"
+        ]
       }
     }
   }

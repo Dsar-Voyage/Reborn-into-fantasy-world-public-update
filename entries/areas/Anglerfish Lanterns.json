@@ -3,24 +3,32 @@
     "id": "Anglerfish Lanterns",
     "components": {
       "Area": {
-        "description": "A great round hall occupies the tenth floor, its dome lost in blackness, lit only by the lures of a dozen giant anglerfish (B) that hang motionless, glowing stalks held out, blue, green and gold, like a ceiling of lanterns. It is the most beautiful room in the dungeon and the one with the most bones on the floor. The fish do not move until something swims under a lure, when they open mouths wider than a doorway. Pearls and silver offerings litter the floor where pilgrims once knelt. Experienced divers cross along the wall in the dark with their own lamps covered; beginners look up. A carved shrine-gate on the far side leads down toward the organ, and the music is loud here.",
-        "paths": [
+        "parentLocation": "Seamount Bell"
+      },
+      "Name": {
+        "name": "Anglerfish Lanterns"
+      },
+      "Description": {
+        "text": "A great round hall occupies the tenth floor, its dome lost in blackness, lit only by the lures of a dozen giant anglerfish (B) that hang motionless, glowing stalks held out, blue, green and gold, like a ceiling of lanterns. It is the most beautiful room in the dungeon and the one with the most bones on the floor. The fish do not move until something swims under a lure, when they open mouths wider than a doorway. Pearls and silver offerings litter the floor where pilgrims once knelt. Experienced divers cross along the wall in the dark with their own lamps covered; beginners look up. A carved shrine-gate on the far side leads down toward the organ, and the music is loud here."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d57868e-7759-424e-bef2-b9266848ff1b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pressure Galleries",
           "Abyssal Organ"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d57868e-7759-424e-bef2-b9266848ff1b.png"
-          }
-        },
-        "name": "Anglerfish Lanterns"
+        ]
       }
     }
   }

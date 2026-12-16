@@ -3,25 +3,33 @@
     "id": "Bear Bathing Pool",
     "components": {
       "Area": {
-        "description": "A deep round pool of green water lies below a waterfall that drops three times a man's height over a mossy stone lip, its spray hanging in rainbows when the sun gets into the hollow at noon. Flat boulders ring the pool like seats, polished smooth by generations of bears, and in autumn the bears sit on them, wade into the shallows and slap salmon out of the falls onto the bank. The water is cold enough to stop breath and, past the boulders, deep enough to hide a bear. Moss-hung beeches lean over it and the ferns along the bank are trampled into paths. Rangers watch from across the stream at a respectful distance; adventurers come for the salmon, the view or a dare. The rocks are slick with fish scales and a bear surfacing beside a visitor is quieter than seems possible.",
-        "paths": [
+        "parentLocation": "Ironfur Hollow"
+      },
+      "Name": {
+        "name": "Bear Bathing Pool"
+      },
+      "Description": {
+        "text": "A deep round pool of green water lies below a waterfall that drops three times a man's height over a mossy stone lip, its spray hanging in rainbows when the sun gets into the hollow at noon. Flat boulders ring the pool like seats, polished smooth by generations of bears, and in autumn the bears sit on them, wade into the shallows and slap salmon out of the falls onto the bank. The water is cold enough to stop breath and, past the boulders, deep enough to hide a bear. Moss-hung beeches lean over it and the ferns along the bank are trampled into paths. Rangers watch from across the stream at a respectful distance; adventurers come for the salmon, the view or a dare. The rocks are slick with fish scales and a bear surfacing beside a visitor is quieter than seems possible."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a37560c3-8302-46d5-b348-704c4a929932.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Honey Oak",
           "Root Cave",
           "Lost Ranger Camp"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a37560c3-8302-46d5-b348-704c4a929932.png"
-          }
-        },
-        "name": "Bear Bathing Pool"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Slime Dairy",
     "components": {
       "Area": {
-        "description": "The dairy is a cool, low building of whitewashed stone half sunk into the hillside, with slate shelves, wide shallow copper pans and a stream channel running through the floor to keep it cold. Slimes are led in one at a time to shed a layer of jelly into a pan, which they do happily for a clover cake. The jelly is skimmed, strained through muslin and potted in clay jars sealed with green wax, 1 Gold a jar at the dairy door, 8 for a crate of ten. Shed spring cores sit in a locked box, 2 Gold each to the Circle buyer. The rancher's son and his husband run the dairy in oilcloth aprons and clogs. The floor is permanently slippery and an unsealed pan of jelly will try to leave.",
-        "paths": [
+        "parentLocation": "Wobbleworth Slime Ranch"
+      },
+      "Name": {
+        "name": "Slime Dairy"
+      },
+      "Description": {
+        "text": "The dairy is a cool, low building of whitewashed stone half sunk into the hillside, with slate shelves, wide shallow copper pans and a stream channel running through the floor to keep it cold. Slimes are led in one at a time to shed a layer of jelly into a pan, which they do happily for a clover cake. The jelly is skimmed, strained through muslin and potted in clay jars sealed with green wax, 1 Gold a jar at the dairy door, 8 for a crate of ten. Shed spring cores sit in a locked box, 2 Gold each to the Circle buyer. The rancher's son and his husband run the dairy in oilcloth aprons and clogs. The floor is permanently slippery and an unsealed pan of jelly will try to leave."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ebfa41c-bea7-4e23-8b35-78533fd8a22f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Jelly Paddocks",
           "Ranch House"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ebfa41c-bea7-4e23-8b35-78533fd8a22f.png"
-          }
-        },
-        "name": "Slime Dairy"
+        ]
       }
     }
   }

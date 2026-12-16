@@ -3,25 +3,33 @@
     "id": "Fifth Floor Boss Room",
     "components": {
       "Area": {
-        "description": "The pillared hall stands at the foot of the fifth-floor stair, behind iron double doors scarred by a thousand fights. Braziers along the pillars light themselves when a party enters, throwing hard orange light on a raised dais at the far end where the guardian re-forms from mana every few days, in whatever shape the core prefers this season. Bones are swept into the corners by something tidy. The doors close when a party enters and open only when the fight ends, by victory or a retreat the guardian permits. Behind the dais, a sealed stone door now glows faintly. Parties arrive here mid-dive, usually after resting next door in the Safe Room; between fights, the hall is silent.",
-        "paths": [
+        "parentLocation": "The First Dungeon"
+      },
+      "Name": {
+        "name": "Fifth Floor Boss Room"
+      },
+      "Description": {
+        "text": "The pillared hall stands at the foot of the fifth-floor stair, behind iron double doors scarred by a thousand fights. Braziers along the pillars light themselves when a party enters, throwing hard orange light on a raised dais at the far end where the guardian re-forms from mana every few days, in whatever shape the core prefers this season. Bones are swept into the corners by something tidy. The doors close when a party enters and open only when the fight ends, by victory or a retreat the guardian permits. Behind the dais, a sealed stone door now glows faintly. Parties arrive here mid-dive, usually after resting next door in the Safe Room; between fights, the hall is silent."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0d9c411-5177-4eaa-b7f5-389392e5af43.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "First Floor Corridors",
           "Safe Room",
           "Hidden Treasury"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0d9c411-5177-4eaa-b7f5-389392e5af43.png"
-          }
-        },
-        "name": "Fifth Floor Boss Room"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Rabbit King's Mound",
     "components": {
       "Area": {
-        "description": "A grassy mound lies in a hollow at the warren's center, reached by a tunnel or by climbing over the hilltop and down a steep bowl of turf. At the top sits the Rabbit King: a sheep-sized horned rabbit, brown with a white blaze, his horn a spear's length, ears scarred, stamping slowly. His guards, horned bucks, ring the slope. When he stamps three times, every rabbit in the hills charges. The mound is lumpy and hard, and where the turf is scraped, something metal shows gray through it. Bones of foxes and one wolf skull lie at the foot. The Guild posts a standing 40 Gold bounty for the King's horn and nobody has collected it in nine years.",
-        "paths": [
-          "The Great Warren"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afd5718e-e31a-4796-9768-b3c6ec7be80f.png"
-          }
-        },
+        "parentLocation": "Thumper Warren Hills"
+      },
+      "Name": {
         "name": "Rabbit King's Mound"
+      },
+      "Description": {
+        "text": "A grassy mound lies in a hollow at the warren's center, reached by a tunnel or by climbing over the hilltop and down a steep bowl of turf. At the top sits the Rabbit King: a sheep-sized horned rabbit, brown with a white blaze, his horn a spear's length, ears scarred, stamping slowly. His guards, horned bucks, ring the slope. When he stamps three times, every rabbit in the hills charges. The mound is lumpy and hard, and where the turf is scraped, something metal shows gray through it. Bones of foxes and one wolf skull lie at the foot. The Guild posts a standing 40 Gold bounty for the King's horn and nobody has collected it in nine years."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/afd5718e-e31a-4796-9768-b3c6ec7be80f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "The Great Warren"
+        ]
       }
     }
   }

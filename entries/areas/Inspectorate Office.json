@@ -3,24 +3,32 @@
     "id": "Inspectorate Office",
     "components": {
       "Area": {
-        "description": "The Inspectorate Office is a square, two-story black basalt building with the Army's black-and-crimson banner over the door, the only stone building in a town of timber, its windows barred and its doorstep scrubbed. Inside, Army inspectors at desks inspect samples: jars of chili in rows, bath water in flasks, contest bowls under glass, all labeled and dated. A noticeboard posts the season's contest rules, the bath hours and the Army raid schedule for the coast, a month ahead as always. A sergeant runs it with a thermometer worn like a badge. The back room holds a cot, a medicine cabinet and, at present, a furious champion who cannot feel his hands. Visitors are asked their level at the door and their opinion of chili at the desk.",
-        "paths": [
+        "parentLocation": "Redpod"
+      },
+      "Name": {
+        "name": "Inspectorate Office"
+      },
+      "Description": {
+        "text": "The Inspectorate Office is a square, two-story black basalt building with the Army's black-and-crimson banner over the door, the only stone building in a town of timber, its windows barred and its doorstep scrubbed. Inside, Army inspectors at desks inspect samples: jars of chili in rows, bath water in flasks, contest bowls under glass, all labeled and dated. A noticeboard posts the season's contest rules, the bath hours and the Army raid schedule for the coast, a month ahead as always. A sergeant runs it with a thermometer worn like a badge. The back room holds a cot, a medicine cabinet and, at present, a furious champion who cannot feel his hands. Visitors are asked their level at the door and their opinion of chili at the desk."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59dbadb8-3779-4d93-bcc2-c079ddadf366.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Chilli Exchange",
           "Fieldworkers' Bath"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59dbadb8-3779-4d93-bcc2-c079ddadf366.png"
-          }
-        },
-        "name": "Inspectorate Office"
+        ]
       }
     }
   }

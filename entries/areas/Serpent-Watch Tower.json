@@ -3,23 +3,31 @@
     "id": "Serpent-Watch Tower",
     "components": {
       "Area": {
-        "description": "The five-story round tower of fitted basalt stands on the island's northern headland, with a slit-windowed stair and a bronze horn three paces long on a swivel at the top. The keeper and two watchers take shifts around the clock with brass telescopes, a slate of tide times and a logbook of every serpent seen for ninety years. Three horn calls are painted on a board by the door: one long for a serpent sighted, two short for ships to stay in harbor and one very long that only the oldest watcher has ever heard. At the tower's foot, an iron door in the rock is chained shut and warm to the touch. The wind never stops up here.",
-        "paths": [
-          "Free Harbour"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04dc4e97-0408-4125-911d-cae366a7ddfd.png"
-          }
-        },
+        "parentLocation": "Halfway Isle"
+      },
+      "Name": {
         "name": "Serpent-Watch Tower"
+      },
+      "Description": {
+        "text": "The five-story round tower of fitted basalt stands on the island's northern headland, with a slit-windowed stair and a bronze horn three paces long on a swivel at the top. The keeper and two watchers take shifts around the clock with brass telescopes, a slate of tide times and a logbook of every serpent seen for ninety years. Three horn calls are painted on a board by the door: one long for a serpent sighted, two short for ships to stay in harbor and one very long that only the oldest watcher has ever heard. At the tower's foot, an iron door in the rock is chained shut and warm to the touch. The wind never stops up here."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/04dc4e97-0408-4125-911d-cae366a7ddfd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Free Harbour"
+        ]
       }
     }
   }

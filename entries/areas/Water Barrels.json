@@ -3,25 +3,33 @@
     "id": "Water Barrels",
     "components": {
       "Area": {
-        "description": "The water barrels form a ring of great iron-hooped barrels mid-camp, around the brass strike bell on its tripod, filled by the Ashwalker water caravan from the Ash Plains and guarded by the water-seller: a broad demon woman of the Ashwalker Kin in a dust-veiled hat, with a riding lizard asleep at her feet and a ladle on a chain. Water is 1 Gold a cup, 10 a skin, paid before the ladle moves; this week it is 2. A shaded awning provides the only shade in camp, and prospectors sit under it drinking slowly. She tastes the ash on the wind every morning and announces the weather, and is usually right. The barrels are locked at night and the bell has been rung at midnight once this week.",
-        "paths": [
+        "parentLocation": "Crystal Rush Camp"
+      },
+      "Name": {
+        "name": "Water Barrels"
+      },
+      "Description": {
+        "text": "The water barrels form a ring of great iron-hooped barrels mid-camp, around the brass strike bell on its tripod, filled by the Ashwalker water caravan from the Ash Plains and guarded by the water-seller: a broad demon woman of the Ashwalker Kin in a dust-veiled hat, with a riding lizard asleep at her feet and a ladle on a chain. Water is 1 Gold a cup, 10 a skin, paid before the ladle moves; this week it is 2. A shaded awning provides the only shade in camp, and prospectors sit under it drinking slowly. She tastes the ash on the wind every morning and announces the weather, and is usually right. The barrels are locked at night and the bell has been rung at midnight once this week."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2227d64a-8517-4cfc-9113-0c8f33b2e2e6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Claim Office",
           "Assay Tent",
           "Heatproof Bunkhouse"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2227d64a-8517-4cfc-9113-0c8f33b2e2e6.png"
-          }
-        },
-        "name": "Water Barrels"
+        ]
       }
     }
   }

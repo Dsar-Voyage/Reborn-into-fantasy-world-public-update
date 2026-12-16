@@ -3,24 +3,32 @@
     "id": "Bamboo Switchbacks",
     "components": {
       "Area": {
-        "description": "The queue winds uphill through the grove along a rope barrier that never ends, switchback after switchback between creaking green stems as thick as pillars. Stone lanterns light the turns, and other queuers stand in line ahead and behind, some of them monsters, all politely furious. A wooden sign at every bend promises that the wait from this point is only a little longer.",
-        "paths": [
+        "parentLocation": "The Bottomless Teacup Queue"
+      },
+      "Name": {
+        "name": "Bamboo Switchbacks"
+      },
+      "Description": {
+        "text": "The queue winds uphill through the grove along a rope barrier that never ends, switchback after switchback between creaking green stems as thick as pillars. Stone lanterns light the turns, and other queuers stand in line ahead and behind, some of them monsters, all politely furious. A wooden sign at every bend promises that the wait from this point is only a little longer."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e338e611-1407-4e19-b2a2-85592738495f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Queue Ticket Lantern",
           "Patient Bench Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e338e611-1407-4e19-b2a2-85592738495f.png"
-          }
-        },
-        "name": "Bamboo Switchbacks"
+        ]
       }
     }
   }

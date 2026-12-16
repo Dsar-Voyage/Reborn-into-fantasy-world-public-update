@@ -3,25 +3,33 @@
     "id": "The Neutral Buoy",
     "components": {
       "Area": {
-        "description": "A single unpainted buoy of gray, weathered oak floats midway across the hundred-pace gap, older than either line and chained to a millstone half sunk in the sand. On it, in the sun, basks a bathtub-sized sea slime, pale green and clear enough to show the shells and fish bones inside it. A ring of offerings floats around the buoy and lies on its rim: bread heels, fish heads, an apple, a whole cheese still in its cloth. Both fleets row past to leave something, raising a cap to it, and neither will admit it. The slime is F rank and harmless unless handled. At night its chain shows fresh scrapes. Anyone who takes an offering is followed, very slowly, all the way home.",
-        "paths": [
+        "parentLocation": "The Buoy Line"
+      },
+      "Name": {
+        "name": "The Neutral Buoy"
+      },
+      "Description": {
+        "text": "A single unpainted buoy of gray, weathered oak floats midway across the hundred-pace gap, older than either line and chained to a millstone half sunk in the sand. On it, in the sun, basks a bathtub-sized sea slime, pale green and clear enough to show the shells and fish bones inside it. A ring of offerings floats around the buoy and lies on its rim: bread heels, fish heads, an apple, a whole cheese still in its cloth. Both fleets row past to leave something, raising a cap to it, and neither will admit it. The slime is F rank and harmless unless handled. At night its chain shows fresh scrapes. Anyone who takes an offering is followed, very slowly, all the way home."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a97ca450-caf3-4d37-8ef0-65a446390206.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blue Buoys",
           "Red Buoys",
           "Sardine Shoals"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a97ca450-caf3-4d37-8ef0-65a446390206.png"
-          }
-        },
-        "name": "The Neutral Buoy"
+        ]
       }
     }
   }

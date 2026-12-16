@@ -3,35 +3,45 @@
     "id": "Heartwood",
     "components": {
       "Region": {
-        "name": "Heartwood",
-        "x": 1,
-        "y": 2,
-        "realm": "The Other World",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 12,
-          "max": 65
-        },
-        "basicInfo": "[Old Forest · High] Heartwood lies deep within the Deep Wood, where the trees are the size of towers and the forest floor lies in green dusk at noon. Trunks thirty paces round rise to a canopy a hundred meters up, living root bridges cross the gullies, moonlamps hang like fallen stars, and west of the center the Elder Tree stands a third taller than the rest, visible from the Wyvern Moors on a clear day. Spring blossom falls white for a month, summer is cool and humid, autumn turns the high leaves copper, and winter snow seldom reaches the ground. Elves live in villages grown into the trees, with fairies, forest spirits and the treants that guard the old places. Outsiders enter by invitation, with a message the Court wants, or by proving themselves to a ranger; anyone else is escorted out, politely, then less so, and a guest who loses the escort may walk in circles for a week. Ranger paths cross the region in about four days on foot, and the Wyvern Moors lie three days south of the center.\n\nSylvaran, the elven capital in the branches of the Elder Tree, stands west of the center, about a day and a half east of Lindmere on foot, and Thornwitch Cottage, where a forest witch and her talking cat sell potions and curses, sits in a bramble clearing in the southwest, two days east of Lindmere. The Eldest Grove, the oldest stand in the forest, lies in the northwest a day's walk from Sylvaran; moonlamps hang in branches older than the Kingdom, an A-rank grove warden walks among elder treants, and a forbidden spring at its heart is said to show the forest's memory. Rangers walk around it; the Court admits no outsider without a reason it likes. Silkdeep Gully, a C-rank dungeon under a day and a half southeast of Sylvaran, is a ravine roofed in spider web so thick its floor lies in permanent dusk; the Court permits adventurers in for silk, which Sylvaran's weavers buy at 40 Gold a spool.\n\nRanger escorts are the only transport, free if the ranger likes the party. From Silkdeep Gully the steppe edge and Howling Stones lie under a day and a half east; from Thornwitch Cottage The King Barrow on the Wyvern Moors is under two days south-southeast and Fellmark Logging Camp four and a half days west. Fire is a crime under the canopy, so cooking is done on elven heat-stones, 2 Gold to borrow, and paths close behind a party that annoys a treant.\n\nMonsters range from E to A and grow bolder away from the elven paths, with E and D near the villages: snap-vines, killer bees and walking saplings; C in the gullies: giant spiders, blade mantises and the Gully's web-galleries, with a Spider Matron at the top of C in its bottom nest; B in the deep thickets: dire alphas and elder treants roused by trespass; and A in the oldest groves: the grove warden that rangers walk around rather than past. Mist pools in the gullies at dawn, summer storms arrive as an hour of dripping, and the blossom month makes every path slippery and every elf poetic.\n\nHappening now: this spring the treants have turned their crowns toward the Elder Tree like sunflowers, and more are awake than in living memory. The Eldest Grove's warden has stopped walking, standing still for the first time anyone remembers, and the elder treants around it are uneasy; the Court has forbidden entry and is quietly seeking ranger volunteers. The Silkdeep webs are climbing toward the canopy villages, and weavers who pay 40 Gold a spool now pay the same to have silk cut back. In the eastern groves a treant was felled, carefully, with a dwarf-forged axe, and its heartwood is on no market in the west; the elders argue whether it is a crime or a declaration.\n\nThe Court of the Deep Wood governs the Heartwood directly, slowly and in full; it is proud, short of rangers, and every one of these troubles needs outsiders it does not trust.\n\nNeighboring regions: the uncharted north beyond the map's northern edge, Beastkin Steppe to the east, Wyvern Moors to the south and Deep Wood Border to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/140d502a-9acf-4850-b72f-2bbaa2c42a4d.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 1,
+          "y": 2
+        }
       },
       "Order": {
         "order": 4
+      },
+      "Name": {
+        "name": "Heartwood"
+      },
+      "Description": {
+        "text": "[Old Forest · High] Heartwood lies deep within the Deep Wood, where the trees are the size of towers and the forest floor lies in green dusk at noon. Trunks thirty paces round rise to a canopy a hundred meters up, living root bridges cross the gullies, moonlamps hang like fallen stars, and west of the center the Elder Tree stands a third taller than the rest, visible from the Wyvern Moors on a clear day. Spring blossom falls white for a month, summer is cool and humid, autumn turns the high leaves copper, and winter snow seldom reaches the ground. Elves live in villages grown into the trees, with fairies, forest spirits and the treants that guard the old places. Outsiders enter by invitation, with a message the Court wants, or by proving themselves to a ranger; anyone else is escorted out, politely, then less so, and a guest who loses the escort may walk in circles for a week. Ranger paths cross the region in about four days on foot, and the Wyvern Moors lie three days south of the center.\n\nSylvaran, the elven capital in the branches of the Elder Tree, stands west of the center, about a day and a half east of Lindmere on foot, and Thornwitch Cottage, where a forest witch and her talking cat sell potions and curses, sits in a bramble clearing in the southwest, two days east of Lindmere. The Eldest Grove, the oldest stand in the forest, lies in the northwest a day's walk from Sylvaran; moonlamps hang in branches older than the Kingdom, an A-rank grove warden walks among elder treants, and a forbidden spring at its heart is said to show the forest's memory. Rangers walk around it; the Court admits no outsider without a reason it likes. Silkdeep Gully, a C-rank dungeon under a day and a half southeast of Sylvaran, is a ravine roofed in spider web so thick its floor lies in permanent dusk; the Court permits adventurers in for silk, which Sylvaran's weavers buy at 40 Gold a spool.\n\nRanger escorts are the only transport, free if the ranger likes the party. From Silkdeep Gully the steppe edge and Howling Stones lie under a day and a half east; from Thornwitch Cottage The King Barrow on the Wyvern Moors is under two days south-southeast and Fellmark Logging Camp four and a half days west. Fire is a crime under the canopy, so cooking is done on elven heat-stones, 2 Gold to borrow, and paths close behind a party that annoys a treant.\n\nMonsters range from E to A and grow bolder away from the elven paths, with E and D near the villages: snap-vines, killer bees and walking saplings; C in the gullies: giant spiders, blade mantises and the Gully's web-galleries, with a Spider Matron at the top of C in its bottom nest; B in the deep thickets: dire alphas and elder treants roused by trespass; and A in the oldest groves: the grove warden that rangers walk around rather than past. Mist pools in the gullies at dawn, summer storms arrive as an hour of dripping, and the blossom month makes every path slippery and every elf poetic.\n\nHappening now: this spring the treants have turned their crowns toward the Elder Tree like sunflowers, and more are awake than in living memory. The Eldest Grove's warden has stopped walking, standing still for the first time anyone remembers, and the elder treants around it are uneasy; the Court has forbidden entry and is quietly seeking ranger volunteers. The Silkdeep webs are climbing toward the canopy villages, and weavers who pay 40 Gold a spool now pay the same to have silk cut back. In the eastern groves a treant was felled, carefully, with a dwarf-forged axe, and its heartwood is on no market in the west; the elders argue whether it is a crime or a declaration.\n\nThe Court of the Deep Wood governs the Heartwood directly, slowly and in full; it is proud, short of rangers, and every one of these troubles needs outsiders it does not trust.\n\nNeighboring regions: the uncharted north beyond the map's northern edge, Beastkin Steppe to the east, Wyvern Moors to the south and Deep Wood Border to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/140d502a-9acf-4850-b72f-2bbaa2c42a4d.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 12,
+        "max": 65
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

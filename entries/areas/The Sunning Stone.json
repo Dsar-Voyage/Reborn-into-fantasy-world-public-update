@@ -3,25 +3,33 @@
     "id": "The Sunning Stone",
     "components": {
       "Area": {
-        "description": "Reedwater's tavern is a round hall on the highest platform, built around a cart-sized granite boulder, which a Fire Affinity mage heats every morning for a fee. Lizardfolk lie along the warm stone in rows; humans sit at tables around it. Hammocks hang in the gallery above at 3 Gold, with a bowl of eel stew included. Reed screens let in light from the water, paper lanterns hang from the rafters, and one wall is a board of debts counted in fish. The council meets on the stone, basking, beside a pigeonhole marked 'pending' under eleven years of dust. Evenings bring fishermen, parties back from the Drowned Shrine and very literal lizardfolk stories.",
-        "paths": [
+        "parentLocation": "Reedwater"
+      },
+      "Name": {
+        "name": "The Sunning Stone"
+      },
+      "Description": {
+        "text": "Reedwater's tavern is a round hall on the highest platform, built around a cart-sized granite boulder, which a Fire Affinity mage heats every morning for a fee. Lizardfolk lie along the warm stone in rows; humans sit at tables around it. Hammocks hang in the gallery above at 3 Gold, with a bowl of eel stew included. Reed screens let in light from the water, paper lanterns hang from the rafters, and one wall is a board of debts counted in fish. The council meets on the stone, basking, beside a pigeonhole marked 'pending' under eleven years of dust. Evenings bring fishermen, parties back from the Drowned Shrine and very literal lizardfolk stories."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3d55a35-df89-4601-80a5-434f5e7334ea.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ferry Steps",
           "Floating Market",
           "Lily Pontoons"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3d55a35-df89-4601-80a5-434f5e7334ea.png"
-          }
-        },
-        "name": "The Sunning Stone"
+        ]
       }
     }
   }

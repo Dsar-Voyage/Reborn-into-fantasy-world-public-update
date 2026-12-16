@@ -3,26 +3,34 @@
     "id": "Reed Banks",
     "components": {
       "Area": {
-        "description": "Head-high, gray-green reeds line the towpath on both sides of the flight, rustling with giant insects (E) that hum like a struck string: hawk-sized dragonflies, water striders and hand-long mosquitoes. Crocodile nests of mud and rotting reed lie hidden in the reed beds, each guarded by a mother. Bounty hunters wade through them in waders with long poles and nets; the Valcastra board pays 5 Gold a basket of stingers and 15 a crocodile tail. A worn towpath of packed earth runs between the reeds and the water. Hazard: the reeds conceal the precise edge of the water, and a step from the path can put a foot into a nest.",
-        "paths": [
+        "parentLocation": "The Nine Locks"
+      },
+      "Name": {
+        "name": "Reed Banks"
+      },
+      "Description": {
+        "text": "Head-high, gray-green reeds line the towpath on both sides of the flight, rustling with giant insects (E) that hum like a struck string: hawk-sized dragonflies, water striders and hand-long mosquitoes. Crocodile nests of mud and rotting reed lie hidden in the reed beds, each guarded by a mother. Bounty hunters wade through them in waders with long poles and nets; the Valcastra board pays 5 Gold a basket of stingers and 15 a crocodile tail. A worn towpath of packed earth runs between the reeds and the water. Hazard: the reeds conceal the precise edge of the water, and a step from the path can put a foot into a nest."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61ea8edb-64e4-4987-9f67-1153451ad409.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lock-Keeper's Bridge",
           "The Drowned Barge",
           "Crocodile Basin",
           "Timetable Post"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/61ea8edb-64e4-4987-9f67-1153451ad409.png"
-          }
-        },
-        "name": "Reed Banks"
+        ]
       }
     }
   }

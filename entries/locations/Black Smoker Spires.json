@@ -3,52 +3,62 @@
     "id": "Black Smoker Spires",
     "components": {
       "Location": {
-        "name": "Black Smoker Spires",
-        "basicInfo": "The Black Smoker Spires are an A-rank underwater dungeon of the Advanced grade around the great vents in the southwest of the Boiling Shallows, where chimneys of black rock as tall as towers rise from the sea floor and pour out smoke-dark water hot enough to melt lead. A core grew in the deepest chimney long ago and shaped the vent field around it into halls, gardens and gates. Its only marker on the surface is a ring of boiling water a hundred meters across and a Guild buoy painted black and red. The Steam Walls are about 38 km east-northeast, and every dive boat must pass through them; the Boiling Sea Egg Station lies about 60 km north-northeast, a day's sail away; and the Serpent Sunning Sands lie about 54 km north-northwest, under a day's sail away.\n\nThe Adventurer's Guild registers dives at its eastern Hall in Port Noctara, and its rules are the strictest on the continent: parties of up to six, a party leader of B rank or better, a fire-ward and a water-breathing charm on every diver, 35 Gold the pair at Port Noctara, and a registered dive boat waiting at the buoy. Dive boats run from the Black Sand Coves at 40 Gold a day. The Chimney Mouth leads down to the Sulphur Halls and the Tube Worm Gardens, then to the Pressure Gate, the Cool Pocket safe room, the Vent Leviathan's Hollow and the Fire Pearl Hoard.\n\nThe spawns run B to A, and the Guild ranks the worst of the vent-dwellers up to S: vent crabs the size of carts (B), steam elementals that burn underwater (B), giant tube worms (B), vent eels (A) and pressure-shaped stone guardians (A). The boss is the vent leviathan, a sinuous black creature longer than three ships with a glowing throat, graded at the very top of A. Monsters re-form within a week, the leviathan within a month, and the pearls over a season. The treasure is fire pearls, which form in the vents and glow with trapped heat: 500 Gold for a small one, 3,000 for a large one at Port Noctara, plus an A core at 1,500. Contracts here pay 1,000 to 5,000.\n\nBelow, the water is black, lit red by the vents and green by the worms, roaring with the chimneys and crushing as it deepens. The running gag is the royalty. The Court of the Pearl Throne claims every pearl in the eastern seas, and its legal department keeps a merfolk clerk with a slate and a borrowed parasol on a raft at the buoy, where the clerk asks every party that surfaces for a tenth of its fire pearls. Parties argue that a pearl formed in fire is not a pearl. The question has been before the courts of Coralline for forty years, and the clerk takes notes on every argument for the file.",
-        "hiddenInfo": "Happening now: the vents are building a new chimney toward the coast. A line of young black pillars has risen north from the Spires through the Steam Walls in a straight line, advancing a few hundred meters a month; the inshore water off the Black Sand Coast has risen several degrees in a season, and the dungeon's lower halls have gone quiet: the vent eels and crabs have moved up the new line. The Guild has noticed only that dive yields are down, and has lowered nothing but its estimate.\n\nThe structural secrets: the chimney is the leviathan's work, not the core's. Every eighty years the vent leviathan spawns and builds a nursery chimney toward warm shallows for its brood; last time the chimney broke through under the coast and boiled an inlet of the Black Sand Coast dry, and the Guild's eastern Hall has the report in an unopened box. The first of the new brood has already hatched and swum north; it is the young leviathan stealing baskets at the Boiling Sea Egg Station. If the brood is led back down to the deep chimney, or the old nursery chimney below the Pressure Gate is reopened, the building stops. If the leviathan is killed while the brood is out, the core will keep building alone.\n\nIn play: dive to the Vent Leviathan's Hollow and learn what the leviathan is building before the Guild decides to kill it; reopen the old nursery chimney below the Pressure Gate, which means getting a party through the crush; or argue a fire pearl's legal status before the Court's clerk at the buoy, for a client who needs the pearls and cannot spare a tenth.",
-        "x": -34,
-        "y": -26,
-        "radius": 5,
-        "region": "Boiling Shallows",
-        "complexityType": "complex",
+        "entryAreaId": "Chimney Mouth",
+        "parentRegion": "Boiling Shallows"
+      },
+      "Order": {
+        "order": 211
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": -26
+        }
+      },
+      "Name": {
+        "name": "Black Smoker Spires"
+      },
+      "Description": {
+        "text": "The Black Smoker Spires are an A-rank underwater dungeon of the Advanced grade around the great vents in the southwest of the Boiling Shallows, where chimneys of black rock as tall as towers rise from the sea floor and pour out smoke-dark water hot enough to melt lead. A core grew in the deepest chimney long ago and shaped the vent field around it into halls, gardens and gates. Its only marker on the surface is a ring of boiling water a hundred meters across and a Guild buoy painted black and red. The Steam Walls are about 38 km east-northeast, and every dive boat must pass through them; the Boiling Sea Egg Station lies about 60 km north-northeast, a day's sail away; and the Serpent Sunning Sands lie about 54 km north-northwest, under a day's sail away.\n\nThe Adventurer's Guild registers dives at its eastern Hall in Port Noctara, and its rules are the strictest on the continent: parties of up to six, a party leader of B rank or better, a fire-ward and a water-breathing charm on every diver, 35 Gold the pair at Port Noctara, and a registered dive boat waiting at the buoy. Dive boats run from the Black Sand Coves at 40 Gold a day. The Chimney Mouth leads down to the Sulphur Halls and the Tube Worm Gardens, then to the Pressure Gate, the Cool Pocket safe room, the Vent Leviathan's Hollow and the Fire Pearl Hoard.\n\nThe spawns run B to A, and the Guild ranks the worst of the vent-dwellers up to S: vent crabs the size of carts (B), steam elementals that burn underwater (B), giant tube worms (B), vent eels (A) and pressure-shaped stone guardians (A). The boss is the vent leviathan, a sinuous black creature longer than three ships with a glowing throat, graded at the very top of A. Monsters re-form within a week, the leviathan within a month, and the pearls over a season. The treasure is fire pearls, which form in the vents and glow with trapped heat: 500 Gold for a small one, 3,000 for a large one at Port Noctara, plus an A core at 1,500. Contracts here pay 1,000 to 5,000.\n\nBelow, the water is black, lit red by the vents and green by the worms, roaring with the chimneys and crushing as it deepens. The running gag is the royalty. The Court of the Pearl Throne claims every pearl in the eastern seas, and its legal department keeps a merfolk clerk with a slate and a borrowed parasol on a raft at the buoy, where the clerk asks every party that surfaces for a tenth of its fire pearls. Parties argue that a pearl formed in fire is not a pearl. The question has been before the courts of Coralline for forty years, and the clerk takes notes on every argument for the file."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 55,
-          "max": 69
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the vents are building a new chimney toward the coast. A line of young black pillars has risen north from the Spires through the Steam Walls in a straight line, advancing a few hundred meters a month; the inshore water off the Black Sand Coast has risen several degrees in a season, and the dungeon's lower halls have gone quiet: the vent eels and crabs have moved up the new line. The Guild has noticed only that dive yields are down, and has lowered nothing but its estimate.\n\nThe structural secrets: the chimney is the leviathan's work, not the core's. Every eighty years the vent leviathan spawns and builds a nursery chimney toward warm shallows for its brood; last time the chimney broke through under the coast and boiled an inlet of the Black Sand Coast dry, and the Guild's eastern Hall has the report in an unopened box. The first of the new brood has already hatched and swum north; it is the young leviathan stealing baskets at the Boiling Sea Egg Station. If the brood is led back down to the deep chimney, or the old nursery chimney below the Pressure Gate is reopened, the building stops. If the leviathan is killed while the brood is out, the core will keep building alone.\n\nIn play: dive to the Vent Leviathan's Hollow and learn what the leviathan is building before the Guild decides to kill it; reopen the old nursery chimney below the Pressure Gate, which means getting a party through the crush; or argue a fire pearl's legal status before the Court's clerk at the buoy, for a client who needs the pearls and cannot spare a tenth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cad66550-eb37-4356-939a-181d877a666e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 55,
+        "max": 69
+      },
+      "VisualTags": {
+        "tags": [
           "black chimneys pouring dark water",
           "yellow sulphur halls with underwater flame",
           "giant tube worms with glowing red plumes",
           "black leviathan coiled round a white glow",
           "heap of glowing fire pearls"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cad66550-eb37-4356-939a-181d877a666e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Chimney Mouth": true,
-          "Sulphur Halls": true,
-          "Tube Worm Gardens": true,
-          "Pressure Gate": true,
-          "Cool Pocket": true,
-          "Vent Leviathan's Hollow": true,
-          "Fire Pearl Hoard": true
-        }
+        ]
       },
-      "Order": {
-        "order": 211
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

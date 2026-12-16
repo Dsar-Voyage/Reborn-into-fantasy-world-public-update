@@ -3,25 +3,33 @@
     "id": "Tube Worm Gardens",
     "components": {
       "Area": {
-        "description": "The lower field opens into a wide cavern where giant tube worms grow in thickets from the rock: tree-tall white tubes, each crowned with a plume of blood-red gills that glow softly and retract with a snap at any touch, so the garden lights and darkens in waves as divers pass. The light is green-white and red, the only soft light in the dungeon. The worms (B) are rooted, but their plumes grab and hold. Small fire pearls lie among the roots, worth 500 Gold apiece, glowing in the silt. Vent eels (A) hunt between the tubes. Silt rises at every kick and hides everything for a minute. The garden is quiet now, and fewer eels hunt it than the Guild's last map shows.",
-        "paths": [
+        "parentLocation": "Black Smoker Spires"
+      },
+      "Name": {
+        "name": "Tube Worm Gardens"
+      },
+      "Description": {
+        "text": "The lower field opens into a wide cavern where giant tube worms grow in thickets from the rock: tree-tall white tubes, each crowned with a plume of blood-red gills that glow softly and retract with a snap at any touch, so the garden lights and darkens in waves as divers pass. The light is green-white and red, the only soft light in the dungeon. The worms (B) are rooted, but their plumes grab and hold. Small fire pearls lie among the roots, worth 500 Gold apiece, glowing in the silt. Vent eels (A) hunt between the tubes. Silt rises at every kick and hides everything for a minute. The garden is quiet now, and fewer eels hunt it than the Guild's last map shows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d37ce799-88c2-424c-9da7-a79f22eeb506.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sulphur Halls",
           "Pressure Gate",
           "Cool Pocket"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d37ce799-88c2-424c-9da7-a79f22eeb506.png"
-          }
-        },
-        "name": "Tube Worm Gardens"
+        ]
       }
     }
   }

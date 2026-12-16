@@ -3,51 +3,67 @@
     "id": "Moon Run Plain",
     "components": {
       "Location": {
-        "name": "Moon Run Plain",
-        "basicInfo": "Moon Run Plain is the long open grassland in the northeast of the Beastkin Steppe, sixty kilometers of rolling grass from the Starting Cairns in the southwest to the Finishing Hill in the northeast, where the clans race the Moon Run every autumn at the Harvest Moon: three days on foot, hoof and paw, from dawn to dusk, on a winding course of about a hundred kilometers, with the nights spent wherever the racers drop. The heart of the plain lies 53 km northeast of Thousand Tents, less than two days' walk away, and the Cairns lie under a day's walk from the camp; Griffin Ridge rises a short day northwest, Drakeford is a day south-southeast, and The Hill Nobody Builds On a day and a half west.\n\nThe Clan Moot owns the race and the elders set its route each year, by argument. The rest of the year the plain belongs to the stormhorn aurochs, cart-sized cattle with horns like plowshares that graze in village-sized herds, entirely calm until the first roll of thunder stampedes them. The Beast Tamer's Lodge keeps a summer station at Aurochs Crossing, counts the herds, gentles the occasional calf for its pens and pays 200 Gold for one brought in unhurt. Racers from every clan train here all summer, their family camps moving with them.\n\nThe Moon Run is famous across the Kingdom. Anyone may enter: a clan token for beastkin, a 10 Gold entry fee for anyone else, paid at the Starting Cairns. Foxkin bookmakers take wagers from midsummer, a felt pavilion on the Finishing Hill waits for the winner, and the prize is a crown of silver grass and a year of every clan's hospitality, which is worth more than Gold. Stormhorn hides sell at 40 Gold, horned rabbit horns at 3, and a meal at any racers' camp costs a story about the last run.\n\nThe rules are carved on the Rules Pole at the Starting Cairns, one for each thing that went wrong the year before, and the pole is now taller than a bearkin. No flying. No riding the aurochs. No riding another racer, even if asked. No teleport skills, and no Unique Skills that are teleport skills under another name. No being carried by a griffin, again. No wheels. That last rule was for a Visitor whose contraption of two wheels and a chain was winning by a day when the elders ruled; the Visitor now runs on foot every year and has never finished below fifth.\n\nThe plain draws racers of every line, from wolfkin who run on two legs to wolfkin who run on four, catkin sprinters who are finished by noon, bearkin who never stop, rabbitkin who win more often than anyone expects, and horse clans whose riders argue with the hoof rule. There are trainers, bookmakers, Lodge tamers, aurochs herders, Guild runners posting wolf culls, and every autumn spectators from Aurelis. Monsters are mostly mild: horned rabbits by the thousand, forest wolves and dire wolves following the herds at E and D rank, and griffins from the ridge stooping on calves in summer.",
-        "hiddenInfo": "Happening now: this year the aurochs have moved their calving ground into the dip at the heart of the plain, squarely across the line of the run, and the elders cannot agree on a route. Half say move the route around the herd and lose a day; half say the route is the route and the herd will move. Each foxkin bookmaker has bribed an elder for the route that favors their runners, and a young rabbitkin racer who trains alone on the calving ground at dawn has been adopted by the herd's matriarch, who now follows her everywhere and will not be left.\n\nStructural: the Moon Run was never a race. On the first run, before anyone counted years, the clans ran beside the aurochs on their autumn migration northeast to the Finishing Hill, guarding the calves from wolves and griffins, wherever the herd went. The calving dip is the old route; the matriarch is going home. If the run goes through, the herd will stampede and someone will die; if it goes around, the clans lose the oldest meaning of their festival. If the racers run with the herd, at the herd's pace, guarding it, the old run comes back, and the elders will spend a decade arguing about who won. Thunder Ford holds the second secret: its afternoon storms are a C rank thunder spirit that walks the plain every summer, and the aurochs follow the thunder rather than flee it, which is why their stampedes always go the same way.\n\nIn play: guard the rabbitkin and her matriarch from a bookmaker who wants her out of the race; find the carving on the Starting Cairns that shows the first run, with the herd; or run the Moon Run as a racer, three days, by every rule on the pole and some that will be added afterward.",
-        "x": 8,
-        "y": 33,
-        "radius": 5,
-        "region": "Beastkin Steppe",
-        "complexityType": "wilderness",
+        "entryAreaId": "Starting Cairns",
+        "parentRegion": "Beastkin Steppe"
+      },
+      "Order": {
+        "order": 142
+      },
+      "Transform": {
+        "position": {
+          "x": 8,
+          "y": 33
+        }
+      },
+      "Name": {
+        "name": "Moon Run Plain"
+      },
+      "Description": {
+        "text": "Moon Run Plain is the long open grassland in the northeast of the Beastkin Steppe, sixty kilometers of rolling grass from the Starting Cairns in the southwest to the Finishing Hill in the northeast, where the clans race the Moon Run every autumn at the Harvest Moon: three days on foot, hoof and paw, from dawn to dusk, on a winding course of about a hundred kilometers, with the nights spent wherever the racers drop. The heart of the plain lies 53 km northeast of Thousand Tents, less than two days' walk away, and the Cairns lie under a day's walk from the camp; Griffin Ridge rises a short day northwest, Drakeford is a day south-southeast, and The Hill Nobody Builds On a day and a half west.\n\nThe Clan Moot owns the race and the elders set its route each year, by argument. The rest of the year the plain belongs to the stormhorn aurochs, cart-sized cattle with horns like plowshares that graze in village-sized herds, entirely calm until the first roll of thunder stampedes them. The Beast Tamer's Lodge keeps a summer station at Aurochs Crossing, counts the herds, gentles the occasional calf for its pens and pays 200 Gold for one brought in unhurt. Racers from every clan train here all summer, their family camps moving with them.\n\nThe Moon Run is famous across the Kingdom. Anyone may enter: a clan token for beastkin, a 10 Gold entry fee for anyone else, paid at the Starting Cairns. Foxkin bookmakers take wagers from midsummer, a felt pavilion on the Finishing Hill waits for the winner, and the prize is a crown of silver grass and a year of every clan's hospitality, which is worth more than Gold. Stormhorn hides sell at 40 Gold, horned rabbit horns at 3, and a meal at any racers' camp costs a story about the last run.\n\nThe rules are carved on the Rules Pole at the Starting Cairns, one for each thing that went wrong the year before, and the pole is now taller than a bearkin. No flying. No riding the aurochs. No riding another racer, even if asked. No teleport skills, and no Unique Skills that are teleport skills under another name. No being carried by a griffin, again. No wheels. That last rule was for a Visitor whose contraption of two wheels and a chain was winning by a day when the elders ruled; the Visitor now runs on foot every year and has never finished below fifth.\n\nThe plain draws racers of every line, from wolfkin who run on two legs to wolfkin who run on four, catkin sprinters who are finished by noon, bearkin who never stop, rabbitkin who win more often than anyone expects, and horse clans whose riders argue with the hoof rule. There are trainers, bookmakers, Lodge tamers, aurochs herders, Guild runners posting wolf culls, and every autumn spectators from Aurelis. Monsters are mostly mild: horned rabbits by the thousand, forest wolves and dire wolves following the herds at E and D rank, and griffins from the ridge stooping on calves in summer."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Beast Tamer's Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: this year the aurochs have moved their calving ground into the dip at the heart of the plain, squarely across the line of the run, and the elders cannot agree on a route. Half say move the route around the herd and lose a day; half say the route is the route and the herd will move. Each foxkin bookmaker has bribed an elder for the route that favors their runners, and a young rabbitkin racer who trains alone on the calving ground at dawn has been adopted by the herd's matriarch, who now follows her everywhere and will not be left.\n\nStructural: the Moon Run was never a race. On the first run, before anyone counted years, the clans ran beside the aurochs on their autumn migration northeast to the Finishing Hill, guarding the calves from wolves and griffins, wherever the herd went. The calving dip is the old route; the matriarch is going home. If the run goes through, the herd will stampede and someone will die; if it goes around, the clans lose the oldest meaning of their festival. If the racers run with the herd, at the herd's pace, guarding it, the old run comes back, and the elders will spend a decade arguing about who won. Thunder Ford holds the second secret: its afternoon storms are a C rank thunder spirit that walks the plain every summer, and the aurochs follow the thunder rather than flee it, which is why their stampedes always go the same way.\n\nIn play: guard the rabbitkin and her matriarch from a bookmaker who wants her out of the race; find the carving on the Starting Cairns that shows the first run, with the herd; or run the Moon Run as a racer, three days, by every rule on the pole and some that will be added afterward."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90c13068-44d6-4835-941e-1ada87a477e5.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "endless silver-gold grass under a vast sky",
           "racers under clan banners at painted cairns",
           "herds of huge horned aurochs",
           "storm crossing a river ford",
           "felt pavilion on a round hill"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90c13068-44d6-4835-941e-1ada87a477e5.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Starting Cairns": true,
-          "Aurochs Crossing": true,
-          "Thunder Ford": true,
-          "Finishing Hill": true
-        }
+        ]
       },
-      "Order": {
-        "order": 142
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Beast Tamer's Lodge"
+        ]
       }
     }
   }

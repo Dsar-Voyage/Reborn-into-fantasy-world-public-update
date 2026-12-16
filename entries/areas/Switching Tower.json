@@ -3,24 +3,32 @@
     "id": "Switching Tower",
     "components": {
       "Area": {
-        "description": "A timber tower bolted to the brackets at the junction's center rises three stories above the rail and sways gently in the wind over the gorge. The tower's top cabin holds a bank of iron levers taller than the switch-dwarf, painted in four colors for four lines, which she throws by swinging from each in turn with her full weight. Signal flags, a brass speaking-tube to the platform and the Union's brass break bell hang by the window. A chalk board records carts due and carts overdue. Beneath the floor, a fifth lever painted black is chained and padlocked. Hazard: the cabin's ladder runs down the outside of the tower, over the drop, wet with spray most mornings; the apprentice climbs it one-handed holding tea.",
-        "paths": [
+        "parentLocation": "Rattlecart Junction"
+      },
+      "Name": {
+        "name": "Switching Tower"
+      },
+      "Description": {
+        "text": "A timber tower bolted to the brackets at the junction's center rises three stories above the rail and sways gently in the wind over the gorge. The tower's top cabin holds a bank of iron levers taller than the switch-dwarf, painted in four colors for four lines, which she throws by swinging from each in turn with her full weight. Signal flags, a brass speaking-tube to the platform and the Union's brass break bell hang by the window. A chalk board records carts due and carts overdue. Beneath the floor, a fifth lever painted black is chained and padlocked. Hazard: the cabin's ladder runs down the outside of the tower, over the drop, wet with spray most mornings; the apprentice climbs it one-handed holding tea."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b061ab77-4213-48e4-b127-c2e2294cb287.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Dare Board",
           "Cart Shed"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b061ab77-4213-48e4-b127-c2e2294cb287.png"
-          }
-        },
-        "name": "Switching Tower"
+        ]
       }
     }
   }

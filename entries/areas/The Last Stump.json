@@ -3,24 +3,32 @@
     "id": "The Last Stump",
     "components": {
       "Area": {
-        "description": "The cart-wide stump at the camp's northern edge was cut forty years ago and is now a low table of weather-split gray wood, ringed with moss and young ferns. A knee-high gray boundary stone, carved on one face with the silver stag and on the other with a leaf, sits on or beside it, in a different place every morning: on the stump, at its foot, or once inside the cookhouse. Beyond it the cut-over ground runs fifty paces to the mown edge of the Courtesy and the wall of the Deep Wood, forty meters of trunk and shadow. A ranger usually stands at the tree line at dawn, counting the stumps aloud. A tall, thin sapling grows beside the stump some days and not others. The ground here is riddled with old roots that catch boots and the trees are watching.",
-        "paths": [
+        "parentLocation": "Fellmark Logging Camp"
+      },
+      "Name": {
+        "name": "The Last Stump"
+      },
+      "Description": {
+        "text": "The cart-wide stump at the camp's northern edge was cut forty years ago and is now a low table of weather-split gray wood, ringed with moss and young ferns. A knee-high gray boundary stone, carved on one face with the silver stag and on the other with a leaf, sits on or beside it, in a different place every morning: on the stump, at its foot, or once inside the cookhouse. Beyond it the cut-over ground runs fifty paces to the mown edge of the Courtesy and the wall of the Deep Wood, forty meters of trunk and shadow. A ranger usually stands at the tree line at dawn, counting the stumps aloud. A tall, thin sapling grows beside the stump some days and not others. The ground here is riddled with old roots that catch boots and the trees are watching."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8e61103-31cf-412a-be94-0101e0b60db5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sawpit Yard",
           "Bunkhouse"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8e61103-31cf-412a-be94-0101e0b60db5.png"
-          }
-        },
-        "name": "The Last Stump"
+        ]
       }
     }
   }

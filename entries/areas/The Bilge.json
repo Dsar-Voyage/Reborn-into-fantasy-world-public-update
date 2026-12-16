@@ -3,25 +3,33 @@
     "id": "The Bilge",
     "components": {
       "Area": {
-        "description": "The den's drinking cave is a low chamber shored up with a wrecked ship's ribs, hung with hammocks between the timbers and lit by lanterns in old bottles. A bar of upturned rum barrels runs along one side, its tin cups chained down, while a chalkboard lists the boats due and prices for things sold nowhere else. A warm flat stone by the fire is where the lizardfolk bouncer basks and watches the room without blinking. The drinking runs from dockhands at dawn after a night run to card players and brokers through the afternoon, then every crew at once in the evening. A barred door at the back is never discussed.",
-        "paths": [
+        "parentLocation": "Smugglers' Grotto"
+      },
+      "Name": {
+        "name": "The Bilge"
+      },
+      "Description": {
+        "text": "The den's drinking cave is a low chamber shored up with a wrecked ship's ribs, hung with hammocks between the timbers and lit by lanterns in old bottles. A bar of upturned rum barrels runs along one side, its tin cups chained down, while a chalkboard lists the boats due and prices for things sold nowhere else. A warm flat stone by the fire is where the lizardfolk bouncer basks and watches the room without blinking. The drinking runs from dockhands at dawn after a night run to card players and brokers through the afternoon, then every crew at once in the evening. A barred door at the back is never discussed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c89ea5e-e2bb-4275-b5a3-296c22a1cf4a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hidden Dock",
           "The Lucky Claw",
           "Glowworm Pool"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c89ea5e-e2bb-4275-b5a3-296c22a1cf4a.png"
-          }
-        },
-        "name": "The Bilge"
+        ]
       }
     }
   }

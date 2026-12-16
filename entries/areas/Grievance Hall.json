@@ -3,25 +3,33 @@
     "id": "Grievance Hall",
     "components": {
       "Area": {
-        "description": "The Hall is a long timber building on the hill above the quay, built from three ships' hulls with their keels serving as a roof beam, where crews file grievances against their captains and captains against the Admiral. The charter, three meters of parchment amended in every hand on the island, is nailed to the door. Inside, benches face a raised platform with the Admiral's chair, a carved figurehead of a mermaid holding a ledger, and a bell for order; pigeonholes along the walls hold grievances in triplicate. Votes are by show of hands, or of hats in elections. The Admiral sits most days in a long blue coat, in a meeting. Hearings are loud, procedural and endless. Drawing a weapon in the Hall is a grievance in itself, and the paperwork alone has broken hardened pirates.",
-        "paths": [
+        "parentLocation": "Port Tallyhook"
+      },
+      "Name": {
+        "name": "Grievance Hall"
+      },
+      "Description": {
+        "text": "The Hall is a long timber building on the hill above the quay, built from three ships' hulls with their keels serving as a roof beam, where crews file grievances against their captains and captains against the Admiral. The charter, three meters of parchment amended in every hand on the island, is nailed to the door. Inside, benches face a raised platform with the Admiral's chair, a carved figurehead of a mermaid holding a ledger, and a bell for order; pigeonholes along the walls hold grievances in triplicate. Votes are by show of hands, or of hats in elections. The Admiral sits most days in a long blue coat, in a meeting. Hearings are loud, procedural and endless. Drawing a weapon in the Hall is a grievance in itself, and the paperwork alone has broken hardened pirates."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/96780c5e-68d1-4333-91d2-4b919877681a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Plunder Tariff Office",
           "Pension Chest",
           "Retired Captains' Veranda"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/96780c5e-68d1-4333-91d2-4b919877681a.png"
-          }
-        },
-        "name": "Grievance Hall"
+        ]
       }
     }
   }

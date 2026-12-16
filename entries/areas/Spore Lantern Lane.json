@@ -3,28 +3,36 @@
     "id": "Spore Lantern Lane",
     "components": {
       "Area": {
-        "description": "The Bazaar's main lane is a winding path of soft green moss and trodden earth under giant red-capped, house-tall toadstools, their white-spotted caps meeting overhead in a ceiling of red. From their gills hang glowing spore lanterns: puffballs of soft gold and green light on threads that brighten at dusk. Fairy stalls cling to the stems at every height, reached by fairy wings or by little ladders for humans, with signs of painted petals. Traffic includes fairies streaming overhead, elven traders walking with baskets, and blinking lost travelers. Glowing spores drift down and cling to clothes and hair, making visitors faintly luminous for a day. Snap-vines lurk at the damp edges and the lane is never the same length twice.",
-        "paths": [
+        "parentLocation": "The Toadstool Bazaar"
+      },
+      "Name": {
+        "name": "Spore Lantern Lane"
+      },
+      "Description": {
+        "text": "The Bazaar's main lane is a winding path of soft green moss and trodden earth under giant red-capped, house-tall toadstools, their white-spotted caps meeting overhead in a ceiling of red. From their gills hang glowing spore lanterns: puffballs of soft gold and green light on threads that brighten at dusk. Fairy stalls cling to the stems at every height, reached by fairy wings or by little ladders for humans, with signs of painted petals. Traffic includes fairies streaming overhead, elven traders walking with baskets, and blinking lost travelers. Glowing spores drift down and cling to clothes and hair, making visitors faintly luminous for a day. Snap-vines lurk at the damp edges and the lane is never the same length twice."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11f62da5-69c8-4ee2-a680-434ab92da8b0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Story Exchange",
           "Glass Bead Stalls",
           "Honey Wine Cap",
           "Lost Hours Office",
           "Giant's Thimble Inn",
           "Warden's Toadstool"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11f62da5-69c8-4ee2-a680-434ab92da8b0.png"
-          }
-        },
-        "name": "Spore Lantern Lane"
+        ]
       }
     }
   }

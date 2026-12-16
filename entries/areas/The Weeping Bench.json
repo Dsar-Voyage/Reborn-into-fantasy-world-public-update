@@ -3,24 +3,32 @@
     "id": "The Weeping Bench",
     "components": {
       "Area": {
-        "description": "A long bench of weathered gray timber stands at the first paddy's edge beside the coast road, facing the green rice under the wide coastal sky, with a back carved with rice stalks and a little thatch roof against the sun. Beside it stands a stall with a basket of handkerchiefs at a copper each and the Pilgrim's Set, a bowl of rice with a pickled plum, at 1 Gold, served on a tray by the headwoman herself in the afternoons. Visitors on pilgrimage come to sit here, see the paddies and cry, reliably and often for an hour; villagers walk past without comment and occasionally hand over a fresh handkerchief. A sign in two scripts reads 'Take your time'. Egrets can be seen in the water. The bench's edge is worn smooth by elbows and the plums are much sourer than Visitors remember.",
-        "paths": [
+        "parentLocation": "Saltrice Village"
+      },
+      "Name": {
+        "name": "The Weeping Bench"
+      },
+      "Description": {
+        "text": "A long bench of weathered gray timber stands at the first paddy's edge beside the coast road, facing the green rice under the wide coastal sky, with a back carved with rice stalks and a little thatch roof against the sun. Beside it stands a stall with a basket of handkerchiefs at a copper each and the Pilgrim's Set, a bowl of rice with a pickled plum, at 1 Gold, served on a tray by the headwoman herself in the afternoons. Visitors on pilgrimage come to sit here, see the paddies and cry, reliably and often for an hour; villagers walk past without comment and occasionally hand over a fresh handkerchief. A sign in two scripts reads 'Take your time'. Egrets can be seen in the water. The bench's edge is worn smooth by elbows and the plums are much sourer than Visitors remember."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d19481e5-36d8-4902-8323-93427efdc0f0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spring Shrine",
           "Stilt Granary"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d19481e5-36d8-4902-8323-93427efdc0f0.png"
-          }
-        },
-        "name": "The Weeping Bench"
+        ]
       }
     }
   }

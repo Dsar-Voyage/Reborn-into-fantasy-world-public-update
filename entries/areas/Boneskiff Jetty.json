@@ -3,25 +3,33 @@
     "id": "Boneskiff Jetty",
     "components": {
       "Area": {
-        "description": "A jetty of whitened bone and gray timber stands on the southern shore, with five long narrow skiffs tied along it, their hulls of great curved ribs lashed with sinew and lacquered pale, and a hut of stone and bone at its root, with a slate by the door. The silent undead ferryman, tall, gray-skinned and hooded, poles the skiffs across for 3 Gold a crossing, writes the rules and his opinions on the slate, and never speaks. A row of hooks holds the hats of passengers who trailed their hands, while a bowl of fresh fish scraps sits on the jetty's end at night. Green weed has begun growing on the piles, and the ferryman has drawn a small fish beside it on the slate.",
-        "paths": [
+        "parentLocation": "The Steaming Dead Lakes"
+      },
+      "Name": {
+        "name": "Boneskiff Jetty"
+      },
+      "Description": {
+        "text": "A jetty of whitened bone and gray timber stands on the southern shore, with five long narrow skiffs tied along it, their hulls of great curved ribs lashed with sinew and lacquered pale, and a hut of stone and bone at its root, with a slate by the door. The silent undead ferryman, tall, gray-skinned and hooded, poles the skiffs across for 3 Gold a crossing, writes the rules and his opinions on the slate, and never speaks. A row of hooks holds the hats of passengers who trailed their hands, while a bowl of fresh fish scraps sits on the jetty's end at night. Green weed has begun growing on the piles, and the ferryman has drawn a small fish beside it on the slate."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d71d297-eee1-4305-b84c-ebc946dc9aba.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Copper Hail Shore",
           "Steam Lake",
           "Wraith Marsh"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d71d297-eee1-4305-b84c-ebc946dc9aba.png"
-          }
-        },
-        "name": "Boneskiff Jetty"
+        ]
       }
     }
   }

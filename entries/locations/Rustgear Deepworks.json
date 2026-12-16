@@ -3,55 +3,68 @@
     "id": "Rustgear Deepworks",
     "components": {
       "Location": {
-        "name": "Rustgear Deepworks",
-        "basicInfo": "Rustgear Deepworks is a C-rank dungeon set in an abandoned dwarven engineering workshop in the southwest of the Ironhold Mountains, with a terraced facade of soot-black granite and rusted iron shutters cut into a valley wall, its chimneys still smoking. Three centuries ago the workshop's clan lost its funding in a Moot vote, downed tools mid-shift and walked out; a dungeon core drifted in and settled in the great boiler, and the golems still standing on the line woke up and carried on. They follow their last work order to the letter, building something nobody can identify, and they ask every visitor to clock in.\n\nThe Deepworks lies a day by cart southwest of Hammerdeep Hall on a disused works road, a day and a half's walk south of Kettleforge Hall, two days on foot east of Arcanum Foundry over the ridges, and under three days by cart north of Deepforge Mine and the Gatehold road. The Ironhold Clans hold the deed and pay a bounty on salvaged parts; the Adventurer's Guild grades it C and keeps a clerk at the Gate Office who stamps cards beside the golem time clerk. Entry is free with a Guild Card of D rank or better for parties of up to six, and the Guild closes the gate on the rare occasions the boiler overpressures. Bounties are posted: a clean golem gear 5 Gold, a command plate 50 to 150, rune-iron by weight, and a full foreman's hammer 600.\n\nThe dungeon has seven levels of work. The Gate Office takes visitors' cards; the Assembly Line fills floors one and two; the Boiler Floor surrounds the core; the Pattern Library holds the blueprints; the Unfinished Thing occupies the deep cavern; the Foreman Golem's Platform is the boss chamber; and the Back-Wages Vault lies behind it. Brass worker golems and iron hammer golems (C) staff the line, drafting golems with sharpened compasses guard the library (C), rust slimes (D) eat dropped gear, crates on the conveyors are sometimes mimics (D), and the boss is the Foreman Golem, an iron golem graded at the top of C, with a hammer the size of a door. Destroyed golems are rebuilt on the line from scrap within a week, and the boiler restocks the vault's coin every month from nobody knows where.\n\nVisitors who clock in are treated as workers: the golems ignore them until they idle, then remind them, then escalate. Visitors who do not clock in are treated as parts. The running gag is the time card: punch in and the line is safe, but every minute is recorded, breaks are timed, and anyone who leaves without clocking out has their wages docked by a golem who follows them home to collect.",
-        "hiddenInfo": "Happening now: the line finished part eight of nine last month, and the Pattern Library's drafting golems have sent a procurement party of three iron golems with a requisition slip down an old service tunnel toward Hammerdeep Hall. The slip asks for the 'governor wheel, removed for repair', which went to Hammerdeep three centuries ago and is now the hub of the great water wheel driving the Hundred Forges' trip-hammers. Hammerdeep does not know they are coming. Separately, a Guild party clocked in three weeks ago and has never come out; they are on the line, healthy, and two of them have been promoted.\n\nStructurally, the Unfinished Thing is a Grudge Engine, commissioned by the Moot three centuries ago to settle every grudge in Ironhold at once by impartial mechanical judgment, then defunded by the clans with the most grudges outstanding. Once completed, it will try every grudge in every archive in the range within one week, including the hundreds the Merchant's Guild has quietly bought at Kettleforge. Second, under Ironhold labor law, the golems are owed three hundred years of wages, and whoever pays them off becomes their employer of record. The coin in the Back-Wages Vault is the dungeon's own attempt to pay them, which the golems refuse because it did not come from management.\n\nIn play: stop the procurement party before it dismantles Hammerdeep's forge wheel, or escort it there and argue the requisition in the Moot; rescue or recruit the promoted Guild party; settle the golems' back wages and become their employer, then decide whether to finish the Grudge Engine.",
-        "x": -28,
-        "y": -22,
-        "radius": 5,
-        "region": "Ironhold Mountains",
-        "complexityType": "complex",
+        "entryAreaId": "Gate Office",
+        "parentRegion": "Ironhold Mountains"
+      },
+      "Order": {
+        "order": 59
+      },
+      "Transform": {
+        "position": {
+          "x": -28,
+          "y": -22
+        }
+      },
+      "Name": {
+        "name": "Rustgear Deepworks"
+      },
+      "Description": {
+        "text": "Rustgear Deepworks is a C-rank dungeon set in an abandoned dwarven engineering workshop in the southwest of the Ironhold Mountains, with a terraced facade of soot-black granite and rusted iron shutters cut into a valley wall, its chimneys still smoking. Three centuries ago the workshop's clan lost its funding in a Moot vote, downed tools mid-shift and walked out; a dungeon core drifted in and settled in the great boiler, and the golems still standing on the line woke up and carried on. They follow their last work order to the letter, building something nobody can identify, and they ask every visitor to clock in.\n\nThe Deepworks lies a day by cart southwest of Hammerdeep Hall on a disused works road, a day and a half's walk south of Kettleforge Hall, two days on foot east of Arcanum Foundry over the ridges, and under three days by cart north of Deepforge Mine and the Gatehold road. The Ironhold Clans hold the deed and pay a bounty on salvaged parts; the Adventurer's Guild grades it C and keeps a clerk at the Gate Office who stamps cards beside the golem time clerk. Entry is free with a Guild Card of D rank or better for parties of up to six, and the Guild closes the gate on the rare occasions the boiler overpressures. Bounties are posted: a clean golem gear 5 Gold, a command plate 50 to 150, rune-iron by weight, and a full foreman's hammer 600.\n\nThe dungeon has seven levels of work. The Gate Office takes visitors' cards; the Assembly Line fills floors one and two; the Boiler Floor surrounds the core; the Pattern Library holds the blueprints; the Unfinished Thing occupies the deep cavern; the Foreman Golem's Platform is the boss chamber; and the Back-Wages Vault lies behind it. Brass worker golems and iron hammer golems (C) staff the line, drafting golems with sharpened compasses guard the library (C), rust slimes (D) eat dropped gear, crates on the conveyors are sometimes mimics (D), and the boss is the Foreman Golem, an iron golem graded at the top of C, with a hammer the size of a door. Destroyed golems are rebuilt on the line from scrap within a week, and the boiler restocks the vault's coin every month from nobody knows where.\n\nVisitors who clock in are treated as workers: the golems ignore them until they idle, then remind them, then escalate. Visitors who do not clock in are treated as parts. The running gag is the time card: punch in and the line is safe, but every minute is recorded, breaks are timed, and anyone who leaves without clocking out has their wages docked by a golem who follows them home to collect."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Ironhold Clans",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 30,
-          "max": 39
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the line finished part eight of nine last month, and the Pattern Library's drafting golems have sent a procurement party of three iron golems with a requisition slip down an old service tunnel toward Hammerdeep Hall. The slip asks for the 'governor wheel, removed for repair', which went to Hammerdeep three centuries ago and is now the hub of the great water wheel driving the Hundred Forges' trip-hammers. Hammerdeep does not know they are coming. Separately, a Guild party clocked in three weeks ago and has never come out; they are on the line, healthy, and two of them have been promoted.\n\nStructurally, the Unfinished Thing is a Grudge Engine, commissioned by the Moot three centuries ago to settle every grudge in Ironhold at once by impartial mechanical judgment, then defunded by the clans with the most grudges outstanding. Once completed, it will try every grudge in every archive in the range within one week, including the hundreds the Merchant's Guild has quietly bought at Kettleforge. Second, under Ironhold labor law, the golems are owed three hundred years of wages, and whoever pays them off becomes their employer of record. The coin in the Back-Wages Vault is the dungeon's own attempt to pay them, which the golems refuse because it did not come from management.\n\nIn play: stop the procurement party before it dismantles Hammerdeep's forge wheel, or escort it there and argue the requisition in the Moot; rescue or recruit the promoted Guild party; settle the golems' back wages and become their employer, then decide whether to finish the Grudge Engine."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87607bf4-5d9a-4cc5-8581-f839cefac5a7.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 30,
+        "max": 39
+      },
+      "VisualTags": {
+        "tags": [
           "soot-black workshop facade in a valley wall",
           "brass golems on a conveyor line",
           "glowing core behind a boiler door",
           "half-built brass machine in a cavern",
           "punch-card time clocks on a wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/87607bf4-5d9a-4cc5-8581-f839cefac5a7.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Gate Office": true,
-          "Assembly Line": true,
-          "Boiler Floor": true,
-          "Pattern Library": true,
-          "The Unfinished Thing": true,
-          "Foreman Golem's Platform": true,
-          "Back-Wages Vault": true
-        }
+        ]
       },
-      "Order": {
-        "order": 59
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Ironhold Clans",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

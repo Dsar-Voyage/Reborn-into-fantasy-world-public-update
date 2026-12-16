@@ -3,25 +3,33 @@
     "id": "Halfway Hut",
     "components": {
       "Area": {
-        "description": "A stone hut stands buried to its eaves in snow at the ridge's midpoint, reached by a trench dug down to a low wooden door with a fish-shaped brass knocker. Inside are four bunks, a cast-iron stove, a woodpile, a shelf of emergency oatcakes and salt mutton, and, on a lectern, the logbook, a century of crossings and wyvern sightings in many hands and languages. The dwarven rules painted on the beam ask visitors to replace what they use and sign the book. Signal mirrors hang by the door for flashing the Ice-Stair Head on a clear day. Hazard: the snow above the hut slides in a thaw and the logbook records it burying the door three times.",
-        "paths": [
+        "parentLocation": "Sawtooth Traverse"
+      },
+      "Name": {
+        "name": "Halfway Hut"
+      },
+      "Description": {
+        "text": "A stone hut stands buried to its eaves in snow at the ridge's midpoint, reached by a trench dug down to a low wooden door with a fish-shaped brass knocker. Inside are four bunks, a cast-iron stove, a woodpile, a shelf of emergency oatcakes and salt mutton, and, on a lectern, the logbook, a century of crossings and wyvern sightings in many hands and languages. The dwarven rules painted on the beam ask visitors to replace what they use and sign the book. Signal mirrors hang by the door for flashing the Ice-Stair Head on a clear day. Hazard: the snow above the hut slides in a thaw and the logbook records it burying the door three times."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e00768c-72d2-4865-87f9-b2869293d0ca.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Knife Edge",
           "Wyvern Roost Crags",
           "Storm Griffin Pasture"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e00768c-72d2-4865-87f9-b2869293d0ca.png"
-          }
-        },
-        "name": "Halfway Hut"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Water Wheel Mill",
     "components": {
       "Area": {
-        "description": "A tall cavern holds a great wooden water wheel that turns with no river to turn it, driving a row of rice pounders that thump in rhythm like a heartbeat. Husks drift in the air. Gears, belts and chutes fill the walls, and the floor is gritty with rice flour. A farmer's straw raincoat hangs on a peg by the door, dripping, and sometimes the whole mill chimes.",
-        "paths": [
+        "parentLocation": "The Rice Cooker Terraces"
+      },
+      "Name": {
+        "name": "Water Wheel Mill"
+      },
+      "Description": {
+        "text": "A tall cavern holds a great wooden water wheel that turns with no river to turn it, driving a row of rice pounders that thump in rhythm like a heartbeat. Husks drift in the air. Gears, belts and chutes fill the walls, and the floor is gritty with rice flour. A farmer's straw raincoat hangs on a peg by the door, dripping, and sometimes the whole mill chimes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/306b26a2-b1d6-464e-9da6-ae8e82d811ed.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Boiling Paddy Steps",
           "Lid of the Great Pot"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/306b26a2-b1d6-464e-9da6-ae8e82d811ed.png"
-          }
-        },
-        "name": "Water Wheel Mill"
+        ]
       }
     }
   }

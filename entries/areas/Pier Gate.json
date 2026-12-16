@@ -3,24 +3,32 @@
     "id": "Pier Gate",
     "components": {
       "Area": {
-        "description": "A painted arch stands at the pier's landward end, in sea blue and white with gold stars, carrying a sign of the Troupe's crest and the season's dates, above two ticket booths with brass grilles and a clicking turnstile. Queues of fans in matching coats, blue, rose, gold, green and white for each idol, snake along rope lines across the beach from early afternoon, with folding stools, picnic baskets and banners. Standing tickets cost 2 Gold, benches 5 and front-row cushions 20. Guild guards in borrowed Troupe sashes check tickets; a fan coach unloads from Marisol every hour. Shore crabs scuttle under the boardwalk. A board displays the current night's set list and the fan club's rank notices. Sand gets into everything, and the queue's rules are older than most fans.",
-        "paths": [
+        "parentLocation": "Seafoam Stage"
+      },
+      "Name": {
+        "name": "Pier Gate"
+      },
+      "Description": {
+        "text": "A painted arch stands at the pier's landward end, in sea blue and white with gold stars, carrying a sign of the Troupe's crest and the season's dates, above two ticket booths with brass grilles and a clicking turnstile. Queues of fans in matching coats, blue, rose, gold, green and white for each idol, snake along rope lines across the beach from early afternoon, with folding stools, picnic baskets and banners. Standing tickets cost 2 Gold, benches 5 and front-row cushions 20. Guild guards in borrowed Troupe sashes check tickets; a fan coach unloads from Marisol every hour. Shore crabs scuttle under the boardwalk. A board displays the current night's set list and the fan club's rank notices. Sand gets into everything, and the queue's rules are older than most fans."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9a8cc14-caaf-40ea-8100-b957d69868c1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Glow-Wand Stalls",
           "Fan Club Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9a8cc14-caaf-40ea-8100-b957d69868c1.png"
-          }
-        },
-        "name": "Pier Gate"
+        ]
       }
     }
   }

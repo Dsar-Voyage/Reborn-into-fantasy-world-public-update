@@ -3,25 +3,33 @@
     "id": "Footbath Square",
     "components": {
       "Area": {
-        "description": "This open square of warm black flagstones lies before the Great Public Baths, with a stone channel of steaming water running around three sides and benches along it under crimson awnings. Everyone sits fully robed or in yukata with only their feet in the water: off-shift soldiers, farmers, oni porters, blushing Visitor couples, vampire nobles under parasols. A fruit-milk stand sells bottles cooled in a box sunk in the river. The Curtain Incident Board hangs on a post between the bath doors, updated in chalk. The square is busiest at dusk, when the lanterns are lit and the steam turns gold.",
-        "paths": [
+        "parentLocation": "Ember Springs"
+      },
+      "Name": {
+        "name": "Footbath Square"
+      },
+      "Description": {
+        "text": "This open square of warm black flagstones lies before the Great Public Baths, with a stone channel of steaming water running around three sides and benches along it under crimson awnings. Everyone sits fully robed or in yukata with only their feet in the water: off-shift soldiers, farmers, oni porters, blushing Visitor couples, vampire nobles under parasols. A fruit-milk stand sells bottles cooled in a box sunk in the river. The Curtain Incident Board hangs on a post between the bath doors, updated in chalk. The square is busiest at dusk, when the lanterns are lit and the steam turns gold."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5c3b993-f885-4342-bada-cecb7b6ce57c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Great Public Baths",
           "Spice Alley",
           "Lantern Bridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5c3b993-f885-4342-bada-cecb7b6ce57c.png"
-          }
-        },
-        "name": "Footbath Square"
+        ]
       }
     }
   }

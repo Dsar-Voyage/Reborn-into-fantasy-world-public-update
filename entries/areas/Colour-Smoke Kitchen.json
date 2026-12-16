@@ -3,23 +3,31 @@
     "id": "Colour-Smoke Kitchen",
     "components": {
       "Area": {
-        "description": "The back half of the cottage is a crooked kitchen under the leaning chimney, with its soot-black ceiling hung with bundles of herbs, roots and things with legs. A great iron range takes up one wall, with five pots bubbling at once, and the smoke from each goes up the chimney in its own color: green for healing, violet for curses, a cheerful orange for the tea, and a gray nobody likes to see. Bettany Crook works in a stained apron among scales, mortars and a shelf of bottles with their labels facing the wall. In a basket by the hearth, on a folded shawl, sleeps a hedgehog wearing very small spectacles. Nobody tastes anything in this room without asking first, and asking does not always help.",
-        "paths": [
-          "The Cat's Counter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b768f4bc-5399-450f-8fc6-174c06c8d410.png"
-          }
-        },
+        "parentLocation": "Thornwitch Cottage"
+      },
+      "Name": {
         "name": "Colour-Smoke Kitchen"
+      },
+      "Description": {
+        "text": "The back half of the cottage is a crooked kitchen under the leaning chimney, with its soot-black ceiling hung with bundles of herbs, roots and things with legs. A great iron range takes up one wall, with five pots bubbling at once, and the smoke from each goes up the chimney in its own color: green for healing, violet for curses, a cheerful orange for the tea, and a gray nobody likes to see. Bettany Crook works in a stained apron among scales, mortars and a shelf of bottles with their labels facing the wall. In a basket by the hearth, on a folded shawl, sleeps a hedgehog wearing very small spectacles. Nobody tastes anything in this room without asking first, and asking does not always help."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b768f4bc-5399-450f-8fc6-174c06c8d410.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "The Cat's Counter"
+        ]
       }
     }
   }

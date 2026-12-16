@@ -3,24 +3,32 @@
     "id": "Assay Tent",
     "components": {
       "Area": {
-        "description": "The Assay Tent is a long, low tent beside the Claim Office, open on one side, where the Guild assayer works at a bench of black stone under a hanging lamp: brass scales with nested weights, a lens on a stand, tongs, a crucible, and a rack of fire crystals graded by size and clarity, each glowing red-gold in its slot. She is a sharp-eyed human in a leather apron and smoked spectacles, and she weighs, grades and buys on the spot at 2 Gold an assay, paying in Gold or a Guild letter of credit. Prospectors stand in line with crystals wrapped in wet salt. The tent is hot from the crystals, the scales always look a little bright and polished, and a crystal dropped on stone can crack and spit flame.",
-        "paths": [
+        "parentLocation": "Crystal Rush Camp"
+      },
+      "Name": {
+        "name": "Assay Tent"
+      },
+      "Description": {
+        "text": "The Assay Tent is a long, low tent beside the Claim Office, open on one side, where the Guild assayer works at a bench of black stone under a hanging lamp: brass scales with nested weights, a lens on a stand, tongs, a crucible, and a rack of fire crystals graded by size and clarity, each glowing red-gold in its slot. She is a sharp-eyed human in a leather apron and smoked spectacles, and she weighs, grades and buys on the spot at 2 Gold an assay, paying in Gold or a Guild letter of credit. Prospectors stand in line with crystals wrapped in wet salt. The tent is hot from the crystals, the scales always look a little bright and polished, and a crystal dropped on stone can crack and spit flame."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29952592-9b20-4d19-85af-3cc3941764c7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Claim Office",
           "Water Barrels"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29952592-9b20-4d19-85af-3cc3941764c7.png"
-          }
-        },
-        "name": "Assay Tent"
+        ]
       }
     }
   }

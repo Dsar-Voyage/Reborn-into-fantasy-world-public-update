@@ -3,25 +3,33 @@
     "id": "Mud Moat",
     "components": {
       "Area": {
-        "description": "The moat forms a ring of deep sucking mud thirty paces wide around the inner palace, black and glistening, with a skin of green duckweed that looks exactly like solid ground. Stepping stones cross it, flat gray boulders that sink and rise as they are trodden and drift slowly when nobody is on them, so the route changes every hour. Giant frogs of E rank lie buried in the mud to the eyes and come up under the stones. A boot that goes in stays in, and so does the leg, for a while. On the inner bank stand the palace's last walls of reed and mud, painted with crowns. Parties lay planks and ropes across it, and the frog-men steal them every night and stack them neatly by the gate.",
-        "paths": [
+        "parentLocation": "Frogking's Mire Palace"
+      },
+      "Name": {
+        "name": "Mud Moat"
+      },
+      "Description": {
+        "text": "The moat forms a ring of deep sucking mud thirty paces wide around the inner palace, black and glistening, with a skin of green duckweed that looks exactly like solid ground. Stepping stones cross it, flat gray boulders that sink and rise as they are trodden and drift slowly when nobody is on them, so the route changes every hour. Giant frogs of E rank lie buried in the mud to the eyes and come up under the stones. A boot that goes in stays in, and so does the leg, for a while. On the inner bank stand the palace's last walls of reed and mud, painted with crowns. Parties lay planks and ropes across it, and the frog-men steal them every night and stack them neatly by the gate."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb7433c6-8e72-4830-8b11-089426649ffb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Leech Pools",
           "Singing Mud Halls",
           "Frog King's Throne Pad"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb7433c6-8e72-4830-8b11-089426649ffb.png"
-          }
-        },
-        "name": "Mud Moat"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Crow's Nest",
     "components": {
       "Area": {
-        "description": "The broken mainmast's top is a round wooden platform with a rail, still standing above the water at high tide and reached by a ladder from the gun deck and a climb up the mast's iron rungs. The dungeon keeps it as the safe room: no crab, slime or ghost climbs past the top rung, and the ghostly lookout who sits on the rail by day nods to visitors and moves aside. A tarpaulin roof rigged by parties, a box of dry blankets, a lantern, a water skin and a tin of ship's biscuits are kept here, and names are carved all over the rail. The view runs north to the white cliffs and the chalk giant on the hill. Parties trapped by the tide sit here for twelve hours. The platform sways in the wind, and in winter spray freezes on the rail.",
-        "paths": [
-          "Gun Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c127a10-1bbf-45da-b118-e899572ab218.png"
-          }
-        },
+        "parentLocation": "Wreck of the Persistent Gull"
+      },
+      "Name": {
         "name": "Crow's Nest"
+      },
+      "Description": {
+        "text": "The broken mainmast's top is a round wooden platform with a rail, still standing above the water at high tide and reached by a ladder from the gun deck and a climb up the mast's iron rungs. The dungeon keeps it as the safe room: no crab, slime or ghost climbs past the top rung, and the ghostly lookout who sits on the rail by day nods to visitors and moves aside. A tarpaulin roof rigged by parties, a box of dry blankets, a lantern, a water skin and a tin of ship's biscuits are kept here, and names are carved all over the rail. The view runs north to the white cliffs and the chalk giant on the hill. Parties trapped by the tide sit here for twelve hours. The platform sways in the wind, and in winter spray freezes on the rail."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c127a10-1bbf-45da-b118-e899572ab218.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Gun Deck"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Letter Room",
     "components": {
       "Area": {
-        "description": "The high, quiet room above the cloister's east walk is lined floor to ceiling with oak pigeonholes labeled by court, house and name in a careful hand, with a long table down the middle holding sealing wax in twenty colors, quills, ink pots, seals of several noble houses and a brazier for melting wax. Tall windows look out over the sea. The table seats exiles as they write and read letters from half the courts of two realms, and the pigeonholes hold incoming post sorted by a novice. A locked cabinet holds the quarterly summaries. A shelf of boxes labeled 'Recipes', 'Unpaid' and 'Interesting' fills one corner. Visitors are not allowed in, and the wax brazier has set three sleeves on fire this year alone.",
-        "paths": [
-          "Sea Wall Cloister"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fbaabe6-28ce-4a92-9093-be8738afabff.png"
-          }
-        },
+        "parentLocation": "Brineholt Convent"
+      },
+      "Name": {
         "name": "Letter Room"
+      },
+      "Description": {
+        "text": "The high, quiet room above the cloister's east walk is lined floor to ceiling with oak pigeonholes labeled by court, house and name in a careful hand, with a long table down the middle holding sealing wax in twenty colors, quills, ink pots, seals of several noble houses and a brazier for melting wax. Tall windows look out over the sea. The table seats exiles as they write and read letters from half the courts of two realms, and the pigeonholes hold incoming post sorted by a novice. A locked cabinet holds the quarterly summaries. A shelf of boxes labeled 'Recipes', 'Unpaid' and 'Interesting' fills one corner. Visitors are not allowed in, and the wax brazier has set three sleeves on fire this year alone."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fbaabe6-28ce-4a92-9093-be8738afabff.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Sea Wall Cloister"
+        ]
       }
     }
   }

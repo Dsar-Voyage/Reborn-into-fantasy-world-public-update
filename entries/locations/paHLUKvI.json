@@ -3,28 +3,38 @@
     "id": "paHLUKvI",
     "components": {
       "Location": {
-        "name": "Gate to the Other World",
-        "x": 9,
-        "y": 0,
-        "radius": 2,
-        "region": "The White Void",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 100
-        },
-        "basicInfo": "A waypoint on the Divine Realm map: the golden ring of the Departure Gate, seen from outside the Goddess's Office. Travelling here sends the party down into the Other World at once, waking at the Village Shrine of Hajimari Village. From the Goddess's desk, naming a destination at the Departure Gate (Hajimari, the capital Aurelis, the Beginner's Forest, Port Town Marisol, the Royal Academy or Yuhana) sends the party there instead.",
-        "hiddenInfo": "",
-        "visualTags": [],
-        "initialKnown": true,
-        "areas": {
-          "nI6cVa7H": true
-        }
+        "entryAreaId": "nI6cVa7H",
+        "parentRegion": "The White Void"
       },
       "Order": {
         "order": 226
+      },
+      "Transform": {
+        "position": {
+          "x": 9,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Gate to the Other World"
+      },
+      "Description": {
+        "text": "A waypoint on the Divine Realm map: the golden ring of the Departure Gate, seen from outside the Goddess's Office. Travelling here sends the party down into the Other World at once, waking at the Village Shrine of Hajimari Village. From the Goddess's desk, naming a destination at the Departure Gate (Hajimari, the capital Aurelis, the Beginner's Forest, Port Town Marisol, the Royal Academy or Yuhana) sends the party there instead."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 100
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Storm Shelter",
     "components": {
       "Area": {
-        "description": "A squat stone bunker stands half sunk into the ground at the town's center, with a heavy timber door, a roof of turf over slabs and no windows, where everyone goes when the warning bell rings for a mana storm. Inside are long benches, oil lamps rather than mana lamps, water barrels, card tables and a notice board of rules, chief among them: no spellcasting, because spells misfire in a storm and for hours after. The walls are scorched where someone ignored the rule. Storms last two to six hours, and parties play cards, swap maps and tell lies by lamplight. In storms, copper hail rattles on the turf overhead. The air smells of sweat and ozone, and one corner has a heap of blankets for those who sleep.",
-        "paths": [
+        "parentLocation": "Haze Market"
+      },
+      "Name": {
+        "name": "Storm Shelter"
+      },
+      "Description": {
+        "text": "A squat stone bunker stands half sunk into the ground at the town's center, with a heavy timber door, a roof of turf over slabs and no windows, where everyone goes when the warning bell rings for a mana storm. Inside are long benches, oil lamps rather than mana lamps, water barrels, card tables and a notice board of rules, chief among them: no spellcasting, because spells misfire in a storm and for hours after. The walls are scorched where someone ignored the rule. Storms last two to six hours, and parties play cards, swap maps and tell lies by lamplight. In storms, copper hail rattles on the turf overhead. The air smells of sweat and ozone, and one corner has a heap of blankets for those who sleep."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbbd70f4-21e4-4d31-81d3-3815fdecbfe1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drop Exchange",
           "Potion Row",
           "Bunk Tents"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbbd70f4-21e4-4d31-81d3-3815fdecbfe1.png"
-          }
-        },
-        "name": "Storm Shelter"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Kraken Pool",
     "components": {
       "Area": {
-        "description": "A deep tidal pool occupies a side chamber off the Boom Hall, round and still, with clear, blue-black water so deep its bottom cannot be seen and a fringe of weed, mussels and white anemones. Kraken spawn, D rank and dog-sized, coil in the depths in dozens and rise to grab at whatever leans over the edge, their arms flicking out like whips; their eyes shine in lantern light. Old ink stains the rock in dark fans. Spawn hunters work the edge with nets on poles and gaffs, never alone. The rim is slick and slopes toward the water, and a spawn that gets an arm around an ankle pulls hard. Kraken ink fetches 20 Gold a flask. A narrow passage at the back breathes warm air out at every boom.",
-        "paths": [
-          "Boom Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ce60e9e-202e-44d7-90ce-21e6bc1f0c45.png"
-          }
-        },
+        "parentLocation": "Booming Caves"
+      },
+      "Name": {
         "name": "Kraken Pool"
+      },
+      "Description": {
+        "text": "A deep tidal pool occupies a side chamber off the Boom Hall, round and still, with clear, blue-black water so deep its bottom cannot be seen and a fringe of weed, mussels and white anemones. Kraken spawn, D rank and dog-sized, coil in the depths in dozens and rise to grab at whatever leans over the edge, their arms flicking out like whips; their eyes shine in lantern light. Old ink stains the rock in dark fans. Spawn hunters work the edge with nets on poles and gaffs, never alone. The rim is slick and slopes toward the water, and a spawn that gets an arm around an ankle pulls hard. Kraken ink fetches 20 Gold a flask. A narrow passage at the back breathes warm air out at every boom."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ce60e9e-202e-44d7-90ce-21e6bc1f0c45.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Boom Hall"
+        ]
       }
     }
   }

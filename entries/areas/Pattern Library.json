@@ -3,24 +3,32 @@
     "id": "Pattern Library",
     "components": {
       "Area": {
-        "description": "A long gallery holds tall iron cabinets and drafting tables under hanging lamps, while iron templates hang from rails and great blueprints on oiled linen are pinned to the walls, showing parts of a machine that never quite add up. Drafting golems (C), thin and many-armed, work at the tables with rulers, set squares, and sharpened brass compasses, which they also use as weapons. A pigeonhole wall holds requisition slips, including one ticked and dated last month. Rune-iron templates fetch good bounties. Hazard: the golems attack whoever smudges a drawing, and fresh pencil shavings on the floor hide plates linked to an alarm whistle.",
-        "paths": [
+        "parentLocation": "Rustgear Deepworks"
+      },
+      "Name": {
+        "name": "Pattern Library"
+      },
+      "Description": {
+        "text": "A long gallery holds tall iron cabinets and drafting tables under hanging lamps, while iron templates hang from rails and great blueprints on oiled linen are pinned to the walls, showing parts of a machine that never quite add up. Drafting golems (C), thin and many-armed, work at the tables with rulers, set squares, and sharpened brass compasses, which they also use as weapons. A pigeonhole wall holds requisition slips, including one ticked and dated last month. Rune-iron templates fetch good bounties. Hazard: the golems attack whoever smudges a drawing, and fresh pencil shavings on the floor hide plates linked to an alarm whistle."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e848248c-1c40-423c-9dcd-e7161b38c973.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Assembly Line",
           "The Unfinished Thing"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e848248c-1c40-423c-9dcd-e7161b38c973.png"
-          }
-        },
-        "name": "Pattern Library"
+        ]
       }
     }
   }

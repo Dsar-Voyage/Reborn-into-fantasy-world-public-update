@@ -3,15 +3,18 @@
     "id": "barrier_magic",
     "components": {
       "Skill": {
-        "name": "barrier_magic",
         "attribute": "willpower",
-        "type": "magic",
-        "description": "Used to raise and hold magical barriers: shields, wards, domes over a village, sealed doors, anti-magic fields. Covers structure, anchoring, holding under attack and dispelling from outside.\nNot: a physical shield (shield_defense); sustaining the mana that feeds the barrier (mana_control); holy blessings on a person (healing_magic).\nSimple: raising a mana shield against a slime's acid spit, warding a tent against night insects, sealing a dungeon door behind the party.\nModerate: holding a dome over a wagon as harpies dive, dispelling a goblin shaman's ward, anchoring a barrier that lets arrows out but not in.\nHard: shielding a village from a dragon's breath, holding a Demon General's grand spell for three heartbeats, breaking the Demon Lord's Castle wards from outside.",
-        "startingItems": []
+        "type": "magic"
       },
       "Template": {},
       "Order": {
         "order": 20
+      },
+      "Name": {
+        "name": "barrier_magic"
+      },
+      "Description": {
+        "text": "Used to raise and hold magical barriers: shields, wards, domes over a village, sealed doors, anti-magic fields. Covers structure, anchoring, holding under attack and dispelling from outside.\nNot: a physical shield (shield_defense); sustaining the mana that feeds the barrier (mana_control); holy blessings on a person (healing_magic).\nSimple: raising a mana shield against a slime's acid spit, warding a tent against night insects, sealing a dungeon door behind the party.\nModerate: holding a dome over a wagon as harpies dive, dispelling a goblin shaman's ward, anchoring a barrier that lets arrows out but not in.\nHard: shielding a village from a dragon's breath, holding a Demon General's grand spell for three heartbeats, breaking the Demon Lord's Castle wards from outside."
       }
     }
   }

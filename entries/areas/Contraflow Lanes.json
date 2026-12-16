@@ -3,24 +3,32 @@
     "id": "Contraflow Lanes",
     "components": {
       "Area": {
-        "description": "Two lanes of cobbled road run side by side through a long tunnel, one going down and one coming up, divided by a line of painted cones. Signposts stand every few paces and every one of them is wrong, some violently so. Milestones give distances in negative numbers, while things trundle along the up lane at speed and the lanterns on chains overhead swing in a wind that blows only one way.",
-        "paths": [
+        "parentLocation": "Rut's Grand Detour"
+      },
+      "Name": {
+        "name": "Contraflow Lanes"
+      },
+      "Description": {
+        "text": "Two lanes of cobbled road run side by side through a long tunnel, one going down and one coming up, divided by a line of painted cones. Signposts stand every few paces and every one of them is wrong, some violently so. Milestones give distances in negative numbers, while things trundle along the up lane at speed and the lanterns on chains overhead swing in a wind that blows only one way."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10bcde57-7cdc-43db-b0f9-d7737839320a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pothole Shafts",
           "Tea Cart Lay-By"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10bcde57-7cdc-43db-b0f9-d7737839320a.png"
-          }
-        },
-        "name": "Contraflow Lanes"
+        ]
       }
     }
   }

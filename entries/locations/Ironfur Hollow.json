@@ -3,51 +3,67 @@
     "id": "Ironfur Hollow",
     "components": {
       "Location": {
-        "name": "Ironfur Hollow",
-        "basicInfo": "Ironfur Hollow is a deep, mossy hollow among the great trees in the north of the Deep Wood Border, well inside the forest and well beyond any field. It lies a day and a half's walk west-north-west of Lindmere (44 km) on the rangers' northern path; Fellmark Logging Camp is 53 km south-west, nearly two days by a loggers' track that stops well short; Moonwell Shrine is 34 km south-west by a fainter path, and Sylvaran in the Heartwood is about two and three-quarter days east. Nobody may walk this far into the trees without a Court forest pass from the Ranger Lodge at Lindmere or a ranger post on the Courtesy, and the rangers who issue one for the hollow add, without being asked, a leaflet.\n\nThe Court of the Deep Wood owns the hollow the way it owns the weather. A stream enters the hollow as a waterfall over a mossy lip, dropping into a deep green pool, while oaks and beeches older than the Kingdom lean over its sides and the floor is covered in ferns, boulders and a thick carpet of moss that swallows footsteps. Each autumn the ironfur bears of the northern Border gather here to fish the salmon run, a dozen or more of them, each D rank and the size of an ox cart, with coats that turn a sword like mail and an opinion about everything. Each spring they come back to the root caves to sleep off the winter's honey. Between those seasons the hollow is quiet, and a single bear is still a D-rank problem for any party.\n\nRangers count the bears every morning from a hide on the rim and enter the tally in a ledger; the bears sit up every morning and look at the hide, and the rangers swear they are counting back. The leaflet's advice is short: do not run, do not climb, do not stand between a bear and honey, and if a bear sits down in front of you, sit down too. A giant oak in the hollow is a bee tree of killer bees, E rank, whose honey sells at 6 Gold a jar in Lindmere and twice that in Aurelis, and the bears and bees have warred over it longer than the Court has kept records.\n\nThere is no inn, no shop and no toll. The Adventurer's Guild posts occasional requests through the Ranger Lodge: escort a Court naturalist, recover a hunter's lost bow, take honey for a Lindmere wedding cake without starting a bear war, 40 to 150 Gold. Forest wolves skirt the hollow in winter and dire wolves in a hard one. Poaching an ironfur bear is a crime under elven law, and an ironfur pelt, which fetches 150 Gold on a noble's floor in Aurelis, is evidence.\n\nVisitors meet rangers on the hide's rota, a Court naturalist with a sketchbook, honey-hunters who should not be here and know it, and bears, who look at them as if they were trying to remember the name.",
-        "hiddenInfo": "Happening now: an old she-bear, the largest in the hollow, has come to the autumn run wearing a collar of elven silver, worked with a ranger's oath-knot and polished. Nobody at the Ranger Lodge put it there, and under elven law a collared bear is a ranger's sworn companion, so harming one is a crime against the Court; the Court wants to know which ranger swore it. Meanwhile a noble from Aurelis with a hunting party and a bad nose for law has paid a Lindmere guide to take him to the hollow for an ironfur pelt, and the collared bear is the biggest pelt in the north.\n\nStructurally, the ranger is alive. Thirty years ago the ranger who kept the hide resigned by letter and walked down into the hollow, and the Court, which filed the letter under 'seasonal', declared him lost after the customary thirty years this summer. He has spent those years living beside the bears, sleeping in the Root Cave each spring and keeping his own count in the journal he left at the Lost Ranger Camp. He collared the she-bear with his own oath-band this year because Fellmark's line is creeping north and a ranger's companion cannot be cut out of the forest by a timber license. He cannot file the claim himself: in law, he is dead.\n\nIn play: find the ranger by following the journal and the bears' tracks, and argue his case before the Court declares the collar void; stop the noble's hunt without a fight in a bear's living room; or carry honey out of the Honey Oak for a wedding while a bear war starts behind you.",
-        "x": -4,
-        "y": 24,
-        "radius": 5,
-        "region": "Deep Wood Border",
-        "complexityType": "wilderness",
+        "entryAreaId": "Bear Bathing Pool",
+        "parentRegion": "Deep Wood Border"
+      },
+      "Order": {
+        "order": 114
+      },
+      "Transform": {
+        "position": {
+          "x": -4,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "Ironfur Hollow"
+      },
+      "Description": {
+        "text": "Ironfur Hollow is a deep, mossy hollow among the great trees in the north of the Deep Wood Border, well inside the forest and well beyond any field. It lies a day and a half's walk west-north-west of Lindmere (44 km) on the rangers' northern path; Fellmark Logging Camp is 53 km south-west, nearly two days by a loggers' track that stops well short; Moonwell Shrine is 34 km south-west by a fainter path, and Sylvaran in the Heartwood is about two and three-quarter days east. Nobody may walk this far into the trees without a Court forest pass from the Ranger Lodge at Lindmere or a ranger post on the Courtesy, and the rangers who issue one for the hollow add, without being asked, a leaflet.\n\nThe Court of the Deep Wood owns the hollow the way it owns the weather. A stream enters the hollow as a waterfall over a mossy lip, dropping into a deep green pool, while oaks and beeches older than the Kingdom lean over its sides and the floor is covered in ferns, boulders and a thick carpet of moss that swallows footsteps. Each autumn the ironfur bears of the northern Border gather here to fish the salmon run, a dozen or more of them, each D rank and the size of an ox cart, with coats that turn a sword like mail and an opinion about everything. Each spring they come back to the root caves to sleep off the winter's honey. Between those seasons the hollow is quiet, and a single bear is still a D-rank problem for any party.\n\nRangers count the bears every morning from a hide on the rim and enter the tally in a ledger; the bears sit up every morning and look at the hide, and the rangers swear they are counting back. The leaflet's advice is short: do not run, do not climb, do not stand between a bear and honey, and if a bear sits down in front of you, sit down too. A giant oak in the hollow is a bee tree of killer bees, E rank, whose honey sells at 6 Gold a jar in Lindmere and twice that in Aurelis, and the bears and bees have warred over it longer than the Court has kept records.\n\nThere is no inn, no shop and no toll. The Adventurer's Guild posts occasional requests through the Ranger Lodge: escort a Court naturalist, recover a hunter's lost bow, take honey for a Lindmere wedding cake without starting a bear war, 40 to 150 Gold. Forest wolves skirt the hollow in winter and dire wolves in a hard one. Poaching an ironfur bear is a crime under elven law, and an ironfur pelt, which fetches 150 Gold on a noble's floor in Aurelis, is evidence.\n\nVisitors meet rangers on the hide's rota, a Court naturalist with a sketchbook, honey-hunters who should not be here and know it, and bears, who look at them as if they were trying to remember the name."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: an old she-bear, the largest in the hollow, has come to the autumn run wearing a collar of elven silver, worked with a ranger's oath-knot and polished. Nobody at the Ranger Lodge put it there, and under elven law a collared bear is a ranger's sworn companion, so harming one is a crime against the Court; the Court wants to know which ranger swore it. Meanwhile a noble from Aurelis with a hunting party and a bad nose for law has paid a Lindmere guide to take him to the hollow for an ironfur pelt, and the collared bear is the biggest pelt in the north.\n\nStructurally, the ranger is alive. Thirty years ago the ranger who kept the hide resigned by letter and walked down into the hollow, and the Court, which filed the letter under 'seasonal', declared him lost after the customary thirty years this summer. He has spent those years living beside the bears, sleeping in the Root Cave each spring and keeping his own count in the journal he left at the Lost Ranger Camp. He collared the she-bear with his own oath-band this year because Fellmark's line is creeping north and a ranger's companion cannot be cut out of the forest by a timber license. He cannot file the claim himself: in law, he is dead.\n\nIn play: find the ranger by following the journal and the bears' tracks, and argue his case before the Court declares the collar void; stop the noble's hunt without a fight in a bear's living room; or carry honey out of the Honey Oak for a wedding while a bear war starts behind you."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67cdbdb9-8d1c-4c08-b5d4-cb60faa6fca6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "mossy hollow under ancient oaks",
           "ironfur bears fishing below a waterfall",
           "giant oak dripping with honey",
           "ranger hide on stilts",
           "bear wearing a silver collar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67cdbdb9-8d1c-4c08-b5d4-cb60faa6fca6.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Bear Bathing Pool": true,
-          "Honey Oak": true,
-          "Root Cave": true,
-          "Lost Ranger Camp": true
-        }
+        ]
       },
-      "Order": {
-        "order": 114
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

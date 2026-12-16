@@ -3,24 +3,32 @@
     "id": "Ferry Landing",
     "components": {
       "Area": {
-        "description": "A long jetty of grey weathered planks on stilts at the floodwood's dry southern edge, with a thatched shelter, a row of tied punts, nets drying on poles and a slate board on a post reading 'Heads today' and a chalked number. Lizardfolk ferrymen sit on the jetty's end in the shade with their poles across their knees, patient, unblinking and literal, and charge 2 Gold a crossing, 10 for a guided day. A rack of hire-boots hangs by the shelter. Hunters, herbalists and travellers to Duskhollow wait and ask questions they regret. A small altar of river stones with a dish of fish heads stands at the jetty's root, newly tended. The planks are slick and the water beside them deeper than it looks.",
-        "paths": [
+        "parentLocation": "Hydra Floodwood"
+      },
+      "Name": {
+        "name": "Ferry Landing"
+      },
+      "Description": {
+        "text": "A long jetty of grey weathered planks on stilts at the floodwood's dry southern edge, with a thatched shelter, a row of tied punts, nets drying on poles and a slate board on a post reading 'Heads today' and a chalked number. Lizardfolk ferrymen sit on the jetty's end in the shade with their poles across their knees, patient, unblinking and literal, and charge 2 Gold a crossing, 10 for a guided day. A rack of hire-boots hangs by the shelter. Hunters, herbalists and travellers to Duskhollow wait and ask questions they regret. A small altar of river stones with a dish of fish heads stands at the jetty's root, newly tended. The planks are slick and the water beside them deeper than it looks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/86097662-ad34-4200-aea3-bb25c8ae6e2d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Flooded Hollows",
           "Glowmoss Isles"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/86097662-ad34-4200-aea3-bb25c8ae6e2d.png"
-          }
-        },
-        "name": "Ferry Landing"
+        ]
       }
     }
   }

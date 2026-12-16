@@ -3,37 +3,47 @@
     "id": "Imperial Heartland",
     "components": {
       "Region": {
-        "name": "Imperial Heartland",
-        "x": -3,
-        "y": 0,
-        "realm": "The Other World",
-        "factions": [
-          "Imperial Confederacy",
-          "Merchant's Guild",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 55
-        },
-        "basicInfo": "[Imperial Plains · Moderate] The core of the Imperial Confederacy: a broad irrigated plain of wheat, vines and orchards squared off by canals, with stone aqueducts marching in arches to the horizon and paved roads so straight that a traveler can see tomorrow's inn. Milestones every kilometer give the distance to the Imperial City to the nearest pace. Every aqueduct rises in the Ironhold mountains, which citizens prefer not to consider, and crocodiles now nest under the arches. Summers are hot and golden, winters mild and foggy; two dry summers have emptied the southern canals, and Verdanian grain is now essential. The people are farmers, carters, clerks, legion veterans and city-folk of every race, beastkin and demons among them, all punctual.\n\nValcastra, the Imperial City, stands at the center where the aqueducts converge, with its forum, palace, parade ground and exam halls. Smaller cities and villa estates lie a day apart along the roads. Corvenna, the canal city of thirty thousand in the north, is the cram-school town: every second house is a tutoring academy, some candidates have retaken the Imperial exams for forty years and formed a guild with a pension, and this year's papers are sold in its lanes. The Imperial Collegium of War, a square fortress-campus for legion officers and battle-mages a day and a half south of Valcastra, grades to the minute and runs an exchange with the Royal Academy of Magic; a Verdanian cadet is missing from roll-call, and both governments use it as leverage. Craterfield Commons, a day east, is land where battle-mages may duel at dawn, a field of rainwater craters, frogs and breakfast spectators; last week's winning spell was one nobody knew, and its crater is still warm. Villa Marcelline, a vineyard estate in the southeast, belongs to a retired general who commands grapes; a bed and a bottle cost 4 Gold; he has received a sealed recall order and will not open it. The Tower of One More Floor rises two and a half days southwest of Valcastra, a dungeon tower growing a floor every dawn, graded F at the bottom and S past the thousandth, with gate tickets and an official Floor Counter; its shadow now falls on the Emperor's sundial, and the palace demands to know who allowed it. The Nine Locks step down toward the coast in the southwest, a waterway by day and crocodile country by night; a crocodile far past D rank in the bottom basin has halted the barges. The Punctual Ox, a posting inn on the western legion road under a day south of Corvenna and half a day west of the capital, fines late guests by the minute; a coach drew up there exactly on time on a road closed a week ago.\n\nValcastra is about eight days by cart or carriage from Aurelis, five on a good horse, and legion roads run three days north to the frontier provinces and south to the coastal cities. Legion coaches leave to the minute: Gatehold to Valcastra through the pass in three days for 12 Gold; from Valcastra, the Collegium takes a day and a half or the Ox half a day for 4, Arcanum Foundry two and a half days for 10, Portamarra and Treaty Bridge two and a half each, for 14 and 16, tolls extra. The canal barge runs to Corvenna in a day for 3 Gold, and Imperial posting inns charge the same for bed and dinner.\n\nLegion patrols keep the roads clear of anything above E-rank, leaving giant insects in ditches, crocodiles in canals and the Nine Locks (E to D) and the odd ogre or wyvern (C); the Tower runs the whole ladder. The real danger is people: legion veterans and battle-mages who outrank most adventurers. The Confederacy rules the heartland directly from Valcastra; forum talk is of grain, the Western Marches and a war nobody names. The Merchant's Guild lives on the drying canals, the Adventurer's Guild on a Tower the palace would like to tax.\n\nNeighboring regions: Confederacy Northern Provinces to the north, Gatehold Pass to the east, Confederacy Southern Cities to the south and the uncharted west beyond the map's western edge.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90310bcc-95f1-46d7-b16b-0f600661b436.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": -3,
+          "y": 0
+        }
       },
       "Order": {
         "order": 18
+      },
+      "Name": {
+        "name": "Imperial Heartland"
+      },
+      "Description": {
+        "text": "[Imperial Plains · Moderate] The core of the Imperial Confederacy: a broad irrigated plain of wheat, vines and orchards squared off by canals, with stone aqueducts marching in arches to the horizon and paved roads so straight that a traveler can see tomorrow's inn. Milestones every kilometer give the distance to the Imperial City to the nearest pace. Every aqueduct rises in the Ironhold mountains, which citizens prefer not to consider, and crocodiles now nest under the arches. Summers are hot and golden, winters mild and foggy; two dry summers have emptied the southern canals, and Verdanian grain is now essential. The people are farmers, carters, clerks, legion veterans and city-folk of every race, beastkin and demons among them, all punctual.\n\nValcastra, the Imperial City, stands at the center where the aqueducts converge, with its forum, palace, parade ground and exam halls. Smaller cities and villa estates lie a day apart along the roads. Corvenna, the canal city of thirty thousand in the north, is the cram-school town: every second house is a tutoring academy, some candidates have retaken the Imperial exams for forty years and formed a guild with a pension, and this year's papers are sold in its lanes. The Imperial Collegium of War, a square fortress-campus for legion officers and battle-mages a day and a half south of Valcastra, grades to the minute and runs an exchange with the Royal Academy of Magic; a Verdanian cadet is missing from roll-call, and both governments use it as leverage. Craterfield Commons, a day east, is land where battle-mages may duel at dawn, a field of rainwater craters, frogs and breakfast spectators; last week's winning spell was one nobody knew, and its crater is still warm. Villa Marcelline, a vineyard estate in the southeast, belongs to a retired general who commands grapes; a bed and a bottle cost 4 Gold; he has received a sealed recall order and will not open it. The Tower of One More Floor rises two and a half days southwest of Valcastra, a dungeon tower growing a floor every dawn, graded F at the bottom and S past the thousandth, with gate tickets and an official Floor Counter; its shadow now falls on the Emperor's sundial, and the palace demands to know who allowed it. The Nine Locks step down toward the coast in the southwest, a waterway by day and crocodile country by night; a crocodile far past D rank in the bottom basin has halted the barges. The Punctual Ox, a posting inn on the western legion road under a day south of Corvenna and half a day west of the capital, fines late guests by the minute; a coach drew up there exactly on time on a road closed a week ago.\n\nValcastra is about eight days by cart or carriage from Aurelis, five on a good horse, and legion roads run three days north to the frontier provinces and south to the coastal cities. Legion coaches leave to the minute: Gatehold to Valcastra through the pass in three days for 12 Gold; from Valcastra, the Collegium takes a day and a half or the Ox half a day for 4, Arcanum Foundry two and a half days for 10, Portamarra and Treaty Bridge two and a half each, for 14 and 16, tolls extra. The canal barge runs to Corvenna in a day for 3 Gold, and Imperial posting inns charge the same for bed and dinner.\n\nLegion patrols keep the roads clear of anything above E-rank, leaving giant insects in ditches, crocodiles in canals and the Nine Locks (E to D) and the odd ogre or wyvern (C); the Tower runs the whole ladder. The real danger is people: legion veterans and battle-mages who outrank most adventurers. The Confederacy rules the heartland directly from Valcastra; forum talk is of grain, the Western Marches and a war nobody names. The Merchant's Guild lives on the drying canals, the Adventurer's Guild on a Tower the palace would like to tax.\n\nNeighboring regions: Confederacy Northern Provinces to the north, Gatehold Pass to the east, Confederacy Southern Cities to the south and the uncharted west beyond the map's western edge."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/90310bcc-95f1-46d7-b16b-0f600661b436.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 55
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy",
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

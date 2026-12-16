@@ -3,24 +3,32 @@
     "id": "Saddlewrights' Row",
     "components": {
       "Area": {
-        "description": "A row of a dozen square felt tents runs along the market's western edge, each with its front rolled up to reveal a workshop: racks of leather, stitching horses, saddle trees of bent ash, and saddles for land dragons hanging from the ridge poles like strange furniture. A land dragon saddle costs 150 Gold and takes ten days to make; harness for a running drake 40. The saddlewrights are mostly bearkin and rabbitkin, and the smell of leather, oil and tar fills the row. Measurements are taken from the dragon itself, which must be persuaded to stand still. Offcuts are sold to Visitors as souvenirs. A test saddle stands on a wooden frame at the end, and anyone may sit in it for a copper, which the wolfkin children do all day.",
-        "paths": [
+        "parentLocation": "Drakeford"
+      },
+      "Name": {
+        "name": "Saddlewrights' Row"
+      },
+      "Description": {
+        "text": "A row of a dozen square felt tents runs along the market's western edge, each with its front rolled up to reveal a workshop: racks of leather, stitching horses, saddle trees of bent ash, and saddles for land dragons hanging from the ridge poles like strange furniture. A land dragon saddle costs 150 Gold and takes ten days to make; harness for a running drake 40. The saddlewrights are mostly bearkin and rabbitkin, and the smell of leather, oil and tar fills the row. Measurements are taken from the dragon itself, which must be persuaded to stand still. Offcuts are sold to Visitors as souvenirs. A test saddle stands on a wooden frame at the end, and anyone may sit in it for a copper, which the wolfkin children do all day."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3349af4c-3e5c-49ea-86ec-7411d6b81567.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drake Pens",
           "Ford Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3349af4c-3e5c-49ea-86ec-7411d6b81567.png"
-          }
-        },
-        "name": "Saddlewrights' Row"
+        ]
       }
     }
   }

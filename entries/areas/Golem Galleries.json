@@ -3,24 +3,32 @@
     "id": "Golem Galleries",
     "components": {
       "Area": {
-        "description": "The Golem Galleries form a chain of tall blue-stone halls lined with alcoves, each holding a golem of clay or stone that stands still until a rule is broken, then repeats one slow pattern against the rule-breaker and never chases past its hall. An iron golem foreman twice a man's height walks the central hall with a lantern and a slate. Command crystals glow in the golems' chests. Rules are painted above each doorway: 'Walk', 'Helmets', 'No Flames', 'Report To Foreman'. The floor is spotless. Parties who read the signs pass through; parties who do not learn.",
-        "paths": [
+        "parentLocation": "Deepforge Mine"
+      },
+      "Name": {
+        "name": "Golem Galleries"
+      },
+      "Description": {
+        "text": "The Golem Galleries form a chain of tall blue-stone halls lined with alcoves, each holding a golem of clay or stone that stands still until a rule is broken, then repeats one slow pattern against the rule-breaker and never chases past its hall. An iron golem foreman twice a man's height walks the central hall with a lantern and a slate. Command crystals glow in the golems' chests. Rules are painted above each doorway: 'Walk', 'Helmets', 'No Flames', 'Report To Foreman'. The floor is spotless. Parties who read the signs pass through; parties who do not learn."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/674e48e4-501e-4dd4-ac86-1b9cec04def4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Breach Cavern",
           "Sealed Lower Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/674e48e4-501e-4dd4-ac86-1b9cec04def4.png"
-          }
-        },
-        "name": "Golem Galleries"
+        ]
       }
     }
   }

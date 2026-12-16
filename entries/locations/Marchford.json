@@ -3,55 +3,68 @@
     "id": "Marchford",
     "components": {
       "Location": {
-        "name": "Marchford",
-        "basicInfo": "Marchford is a border town of goatherds and charcoal burners at the last ford of the Marchwater before the sea, on the Verdanian bank in the southeast of the Western Marches, with a hamlet of the same name on the Confederate bank opposite. Some twelve hundred people live on the two banks. Fort Greywatch is a day and a half east-northeast by the border road coach (4 Gold), the Field of the Unending Muster a day's walk north upriver, Treaty Bridge a day and a half northwest, and the Buoy Line a day downstream by fishing boat into the gulf. To the east, the green Hajimari Downs begin two days' walk away, and Thumper Warren Hills are a day and a half northeast.\n\nA mayor elected by both banks runs the town from a table in the Two-Menu Tavern, and the town council meets in the middle of the ford on a flat rock, so that nobody has to cross. Every family keeps two flags in the cupboard, and the Flag Shop rents them by the hour to travelers who did not bring the right one: 10 coppers an hour, 1 Gold a week, or 20 Gold for the duration of a war, deposit refunded at peace. Coins of both mints are accepted everywhere with a sigh. Goat cheese is 1 Gold a wheel, a fleece 2, a sack of charcoal half a Gold, a bed with dinner at the tavern 3, and a crossing on the ferry rope at high water whatever the ferryman thinks a passenger can pay.\n\nThe tavern is famous for its two menus, blue and red, which list the same food at different prices. Each morning the landlord reads the news from both banks and adjusts the prices: when the Kingdom has said something rude about the Confederacy the red menu goes up, and the reverse. Stew was 1 Gold blue and 2 red last week, after a speech. Guild work is posted on the chapel door by the Hajimari clerk on his rounds: wolves and boars in the gorse (E), goblin bands from the hills (D), escort to the Grotto of the Sardine King by boat, and lately a great deal of interest in the Earthwork Catacombs upriver.\n\nVisitors meet goatherds, charcoal burners black to the eyebrows, Knight Order soldiers on leave and legion soldiers on leave who drink at opposite ends of the tavern, fishermen, smugglers, deserters from both sides, and sweethearts from the two banks meeting at the chapel. The ford is the town's road, market and gossip: deserters, smugglers and lovers all cross at it, and the town takes no sides and keeps no records. The running gag is the flags: when a patrol of either realm comes down the road the whole town changes flags in the time it takes to say so, and a visitor who stops to watch is handed one and told to hold it up.",
-        "hiddenInfo": "Happening now: three months ago a patrol of six from Fort Greywatch came down to Marchford and was last seen in the town, and the town has decided, collectively and with great firmness, not to remember it. Two of the fort commander's men are in the tavern in plain clothes, buying drinks and asking about six faces, and getting the same answer from everyone: what patrol. The Order's inspector is on the Hajimari road three days east, and the six deserters know it.\n\nStructural: the patrol found the tunnel from the cellar of the Commander's Tower at Fort Greywatch and the pepper sacks that come through it, refused the money, and deserted rather than take it or be silenced. They are hiding in the Charcoal Yard as charcoal burners, black to the eyebrows, sleeping in the burners' huts, and every family in Marchford knows. One of them keeps a copy of the fort's real patrol log. They will go to the inspector if someone can get them across three days of open downs and past the commander's riders. The Border Chapel's churchyard holds a row of small graves with no bodies, each marked with a fishing hook returned from the crown of the Sardine King, and the priest buries a new one whenever a party brings one back. The ferryman is a retired legion paymaster and knows every smuggler on the river by their coins.\n\nIn play: smuggle the six deserters to the inspector on the Hajimari road; out-forget the commander's men; or stand on the flat rock in the ford and get elected to something by both banks at once.",
-        "x": -4,
-        "y": 2,
-        "radius": 5,
-        "region": "Western Marches",
-        "complexityType": "complex",
+        "entryAreaId": "Ford Steps",
+        "parentRegion": "Western Marches"
+      },
+      "Order": {
+        "order": 87
+      },
+      "Transform": {
+        "position": {
+          "x": -4,
+          "y": 2
+        }
+      },
+      "Name": {
+        "name": "Marchford"
+      },
+      "Description": {
+        "text": "Marchford is a border town of goatherds and charcoal burners at the last ford of the Marchwater before the sea, on the Verdanian bank in the southeast of the Western Marches, with a hamlet of the same name on the Confederate bank opposite. Some twelve hundred people live on the two banks. Fort Greywatch is a day and a half east-northeast by the border road coach (4 Gold), the Field of the Unending Muster a day's walk north upriver, Treaty Bridge a day and a half northwest, and the Buoy Line a day downstream by fishing boat into the gulf. To the east, the green Hajimari Downs begin two days' walk away, and Thumper Warren Hills are a day and a half northeast.\n\nA mayor elected by both banks runs the town from a table in the Two-Menu Tavern, and the town council meets in the middle of the ford on a flat rock, so that nobody has to cross. Every family keeps two flags in the cupboard, and the Flag Shop rents them by the hour to travelers who did not bring the right one: 10 coppers an hour, 1 Gold a week, or 20 Gold for the duration of a war, deposit refunded at peace. Coins of both mints are accepted everywhere with a sigh. Goat cheese is 1 Gold a wheel, a fleece 2, a sack of charcoal half a Gold, a bed with dinner at the tavern 3, and a crossing on the ferry rope at high water whatever the ferryman thinks a passenger can pay.\n\nThe tavern is famous for its two menus, blue and red, which list the same food at different prices. Each morning the landlord reads the news from both banks and adjusts the prices: when the Kingdom has said something rude about the Confederacy the red menu goes up, and the reverse. Stew was 1 Gold blue and 2 red last week, after a speech. Guild work is posted on the chapel door by the Hajimari clerk on his rounds: wolves and boars in the gorse (E), goblin bands from the hills (D), escort to the Grotto of the Sardine King by boat, and lately a great deal of interest in the Earthwork Catacombs upriver.\n\nVisitors meet goatherds, charcoal burners black to the eyebrows, Knight Order soldiers on leave and legion soldiers on leave who drink at opposite ends of the tavern, fishermen, smugglers, deserters from both sides, and sweethearts from the two banks meeting at the chapel. The ford is the town's road, market and gossip: deserters, smugglers and lovers all cross at it, and the town takes no sides and keeps no records. The running gag is the flags: when a patrol of either realm comes down the road the whole town changes flags in the time it takes to say so, and a visitor who stops to watch is handed one and told to hold it up."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Knight Order of Verdania",
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: three months ago a patrol of six from Fort Greywatch came down to Marchford and was last seen in the town, and the town has decided, collectively and with great firmness, not to remember it. Two of the fort commander's men are in the tavern in plain clothes, buying drinks and asking about six faces, and getting the same answer from everyone: what patrol. The Order's inspector is on the Hajimari road three days east, and the six deserters know it.\n\nStructural: the patrol found the tunnel from the cellar of the Commander's Tower at Fort Greywatch and the pepper sacks that come through it, refused the money, and deserted rather than take it or be silenced. They are hiding in the Charcoal Yard as charcoal burners, black to the eyebrows, sleeping in the burners' huts, and every family in Marchford knows. One of them keeps a copy of the fort's real patrol log. They will go to the inspector if someone can get them across three days of open downs and past the commander's riders. The Border Chapel's churchyard holds a row of small graves with no bodies, each marked with a fishing hook returned from the crown of the Sardine King, and the priest buries a new one whenever a party brings one back. The ferryman is a retired legion paymaster and knows every smuggler on the river by their coins.\n\nIn play: smuggle the six deserters to the inspector on the Hajimari road; out-forget the commander's men; or stand on the flat rock in the ford and get elected to something by both banks at once."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/113fa2e4-102f-4b69-ad89-aec1972b2a59.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "stepping stones across a green river",
           "village of two flags on two banks",
           "smoky tavern with blue and red menus",
           "charcoal clamps smoking on a hillside",
           "chapel with doors on both sides"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/113fa2e4-102f-4b69-ad89-aec1972b2a59.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Ford Steps": true,
-          "Flag Shop": true,
-          "Two-Menu Tavern": true,
-          "Goatherds' Market": true,
-          "Charcoal Yard": true,
-          "Border Chapel": true,
-          "Ferryman's Rope": true
-        }
+        ]
       },
-      "Order": {
-        "order": 87
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Knight Order of Verdania",
+          "Imperial Confederacy"
+        ]
       }
     }
   }

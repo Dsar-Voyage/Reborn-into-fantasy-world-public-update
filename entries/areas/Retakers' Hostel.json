@@ -3,24 +3,32 @@
     "id": "Retakers' Hostel",
     "components": {
       "Area": {
-        "description": "A long boarding house of gray stone stands on a quiet canal, three stories high with a courtyard, run by the Retakers' Guild for its perpetual candidates. Rooms are allotted by seniority: newcomers in the attic, members of twenty attempts on the first floor and the eldest member, on his 41st attempt, in a ground-floor suite with a garden door. Residents wear gray robes with a stripe for each decade and dine together at a long table, quizzing each other through every course. Room and board for non-members is 3 Gold, tutoring extra. Oddity: the hostel's notice board lists members by attempts, and the competition to fail most gracefully is fierce.",
-        "paths": [
+        "parentLocation": "Corvenna"
+      },
+      "Name": {
+        "name": "Retakers' Hostel"
+      },
+      "Description": {
+        "text": "A long boarding house of gray stone stands on a quiet canal, three stories high with a courtyard, run by the Retakers' Guild for its perpetual candidates. Rooms are allotted by seniority: newcomers in the attic, members of twenty attempts on the first floor and the eldest member, on his 41st attempt, in a ground-floor suite with a garden door. Residents wear gray robes with a stripe for each decade and dine together at a long table, quizzing each other through every course. Room and board for non-members is 3 Gold, tutoring extra. Oddity: the hostel's notice board lists members by attempts, and the competition to fail most gracefully is fierce."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/432fb52d-901e-4c4b-8968-412cb5384e5c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cram Lanes",
           "Lamplit Libraries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/432fb52d-901e-4c4b-8968-412cb5384e5c.png"
-          }
-        },
-        "name": "Retakers' Hostel"
+        ]
       }
     }
   }

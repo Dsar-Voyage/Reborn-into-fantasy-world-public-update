@@ -3,23 +3,31 @@
     "id": "Ambassadors' Fine Court",
     "components": {
       "Area": {
-        "description": "The small courtroom off the main square is paneled in olive wood, with eleven carved chairs for the coast's ambassadors set in a horseshoe and a high desk for the fine clerk. Behind the clerk, on a lectern of its own, stands the great ledger of fines owed, now in its 206th volume, with older volumes shelved to the ceiling. Insults are delivered from a brass circle in the floor; the clerk rules on the grade, from 'remark' at 5 Gold to 'historic' at 50, and enters it in red ink. Ambassadors' scribes sit on a bench taking notes for replies. The public may watch free from a gallery and is fined 1 Gold for applauding. Nobody has ever paid a fine, and an ambassador caught paying would be recalled for weakness.",
-        "paths": [
-          "Doge's Balcony"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d51197cb-8ad8-44e5-9db5-563936c2d73d.png"
-          }
-        },
+        "parentLocation": "Portamarra"
+      },
+      "Name": {
         "name": "Ambassadors' Fine Court"
+      },
+      "Description": {
+        "text": "The small courtroom off the main square is paneled in olive wood, with eleven carved chairs for the coast's ambassadors set in a horseshoe and a high desk for the fine clerk. Behind the clerk, on a lectern of its own, stands the great ledger of fines owed, now in its 206th volume, with older volumes shelved to the ceiling. Insults are delivered from a brass circle in the floor; the clerk rules on the grade, from 'remark' at 5 Gold to 'historic' at 50, and enters it in red ink. Ambassadors' scribes sit on a bench taking notes for replies. The public may watch free from a gallery and is fined 1 Gold for applauding. Nobody has ever paid a fine, and an ambassador caught paying would be recalled for weakness."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d51197cb-8ad8-44e5-9db5-563936c2d73d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Doge's Balcony"
+        ]
       }
     }
   }

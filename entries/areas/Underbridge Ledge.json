@@ -3,24 +3,32 @@
     "id": "Underbridge Ledge",
     "components": {
       "Area": {
-        "description": "A damp shelf of black rock lies under the arch's eastern springing, reached by a goat path that drops from behind the tariff booth and is not on any map, while river spray keeps everything wet and green with moss. Iron rings are hammered into the rock, a rope runs across under the arch to a matching ledge on the far side, and goods pass hand to hand along it in oiled bundles. A wooden crate serves as a table and a lantern hangs from a spike. Smugglers work it at night and sometimes at noon, when the coach is at the booth and making noise. The dwarf pretends not to know and charges them by the noise through a hole in his floor. The rock is slick, the drop is a hundred meters and the river eats anything dropped.",
-        "paths": [
+        "parentLocation": "Tollbridge Fourteen"
+      },
+      "Name": {
+        "name": "Underbridge Ledge"
+      },
+      "Description": {
+        "text": "A damp shelf of black rock lies under the arch's eastern springing, reached by a goat path that drops from behind the tariff booth and is not on any map, while river spray keeps everything wet and green with moss. Iron rings are hammered into the rock, a rope runs across under the arch to a matching ledge on the far side, and goods pass hand to hand along it in oiled bundles. A wooden crate serves as a table and a lantern hangs from a spike. Smugglers work it at night and sometimes at noon, when the coach is at the booth and making noise. The dwarf pretends not to know and charges them by the noise through a hole in his floor. The rock is slick, the drop is a hundred meters and the river eats anything dropped."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a405349-d061-4746-a13e-748deb0eb646.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tariff Booth",
           "Gorge Span"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a405349-d061-4746-a13e-748deb0eb646.png"
-          }
-        },
-        "name": "Underbridge Ledge"
+        ]
       }
     }
   }

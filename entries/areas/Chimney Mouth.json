@@ -3,23 +3,31 @@
     "id": "Chimney Mouth",
     "components": {
       "Area": {
-        "description": "The dungeon entrance lies thirty fathoms below the Guild buoy, where the first great chimney rises from the sea floor as a black tower of crusted rock, pouring dark water from its top in a roaring plume that rises toward the boiling ring at the surface. An opening in its side, wide as a barn door and fringed with white crust, leads in. Dive ropes from the boats above are tied off on iron rings the Guild has driven into the rock, each with a party's tag. Vent crabs (B), red and cart-sized, clatter around the base. The water is black, warm and loud; the plume's heat can burn through a weak ward, and the current at the opening pulls divers in faster than they mean to go.",
-        "paths": [
-          "Sulphur Halls"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a27f3f0-0da8-4ef0-8cc4-d8103ecd0e42.png"
-          }
-        },
+        "parentLocation": "Black Smoker Spires"
+      },
+      "Name": {
         "name": "Chimney Mouth"
+      },
+      "Description": {
+        "text": "The dungeon entrance lies thirty fathoms below the Guild buoy, where the first great chimney rises from the sea floor as a black tower of crusted rock, pouring dark water from its top in a roaring plume that rises toward the boiling ring at the surface. An opening in its side, wide as a barn door and fringed with white crust, leads in. Dive ropes from the boats above are tied off on iron rings the Guild has driven into the rock, each with a party's tag. Vent crabs (B), red and cart-sized, clatter around the base. The water is black, warm and loud; the plume's heat can burn through a weak ward, and the current at the opening pulls divers in faster than they mean to go."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a27f3f0-0da8-4ef0-8cc4-d8103ecd0e42.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Sulphur Halls"
+        ]
       }
     }
   }

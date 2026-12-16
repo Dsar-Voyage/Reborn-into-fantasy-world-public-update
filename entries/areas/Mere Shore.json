@@ -3,24 +3,32 @@
     "id": "Mere Shore",
     "components": {
       "Area": {
-        "description": "The mere is a wide, still pool in the river bend east of town, clear and cold, with a sand-and-pebble beach on the human side and willow-fringed roots on the elven side, where a gray boundary stone shows through the water on still days. In summer swimmers in bathing costumes crowd the shallows, children race out to the boundary stone and back, striped canvas changing huts stand in a row, and a stall sells cold cider and fried river fish. On Midsummer night the mere fills with floating lanterns and swimming races while elves watch from the far bank in long robes. In winter it freezes hard, and the whole town skates on it.",
-        "paths": [
+        "parentLocation": "Lindmere"
+      },
+      "Name": {
+        "name": "Mere Shore"
+      },
+      "Description": {
+        "text": "The mere is a wide, still pool in the river bend east of town, clear and cold, with a sand-and-pebble beach on the human side and willow-fringed roots on the elven side, where a gray boundary stone shows through the water on still days. In summer swimmers in bathing costumes crowd the shallows, children race out to the boundary stone and back, striped canvas changing huts stand in a row, and a stall sells cold cider and fried river fish. On Midsummer night the mere fills with floating lanterns and swimming races while elves watch from the far bank in long robes. In winter it freezes hard, and the whole town skates on it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20860ac1-6dbc-4aef-8e18-a4b526953b04.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Dappled Stag Inn",
           "Ranger Lodge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/20860ac1-6dbc-4aef-8e18-a4b526953b04.png"
-          }
-        },
-        "name": "Mere Shore"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Felt Wall Rings",
     "components": {
       "Area": {
-        "description": "Inside, the tent unfolds in ring after ring of felt corridors, each wall hung with rugs, saddles and drying herbs, the floor laid with sheepskins that muffle every step. Horn lanterns glow orange. Every ring is warmer and steamier than the last, and now and then a flap lifts by itself to show a glimpse of a great black pot, which is never there when anyone gets close.",
-        "paths": [
+        "parentLocation": "The Second-Day Stew Tent"
+      },
+      "Name": {
+        "name": "Felt Wall Rings"
+      },
+      "Description": {
+        "text": "Inside, the tent unfolds in ring after ring of felt corridors, each wall hung with rugs, saddles and drying herbs, the floor laid with sheepskins that muffle every step. Horn lanterns glow orange. Every ring is warmer and steamier than the last, and now and then a flap lifts by itself to show a glimpse of a great black pot, which is never there when anyone gets close."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e3a3b35-e54c-47e6-bb97-52e8c502f39e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tent Flap Porch",
           "Larder Wagon Circle"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e3a3b35-e54c-47e6-bb97-52e8c502f39e.png"
-          }
-        },
-        "name": "Felt Wall Rings"
+        ]
       }
     }
   }

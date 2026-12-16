@@ -3,25 +3,33 @@
     "id": "Yam Bakeries",
     "components": {
       "Area": {
-        "description": "A lane of small bakeries runs from the Exchange to the river, each bakery with a wide black stone oven fired over a vent and a counter open to the street, selling round loaves of sweet orange yam bread at a copper a loaf to soothe burned mouths. The smell of warm bread and caramelized yam fights the chili all day. Contest fans queue on market days, champions each have their favorite stall, and bakers bake through the night. Painted shop signs show loaves, suns and crying faces. A tall jug of cold milk stands on every counter at half a copper a cup. The lane is crowded and the ovens hot, and one stall has a new assistant who does not look anyone in the eye.",
-        "paths": [
+        "parentLocation": "Redpod"
+      },
+      "Name": {
+        "name": "Yam Bakeries"
+      },
+      "Description": {
+        "text": "A lane of small bakeries runs from the Exchange to the river, each bakery with a wide black stone oven fired over a vent and a counter open to the street, selling round loaves of sweet orange yam bread at a copper a loaf to soothe burned mouths. The smell of warm bread and caramelized yam fights the chili all day. Contest fans queue on market days, champions each have their favorite stall, and bakers bake through the night. Painted shop signs show loaves, suns and crying faces. A tall jug of cold milk stands on every counter at half a copper a cup. The lane is crowded and the ovens hot, and one stall has a new assistant who does not look anyone in the eye."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05bddcf5-4e78-474d-a4e8-fd989ddad690.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Chilli Exchange",
           "Spice Tolerance Arena",
           "Ferry Pier"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05bddcf5-4e78-474d-a4e8-fd989ddad690.png"
-          }
-        },
-        "name": "Yam Bakeries"
+        ]
       }
     }
   }

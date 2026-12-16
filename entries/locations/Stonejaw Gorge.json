@@ -3,50 +3,62 @@
     "id": "Stonejaw Gorge",
     "components": {
       "Location": {
-        "name": "Stonejaw Gorge",
-        "basicInfo": "Stonejaw Gorge is a granite gorge in the southeast of the Ironhold Mountains, two hundred meters deep and some eight kilometers long, where a white river roars between walls of pale gray rock streaked with rust and fern. The cart-rail road to the Yuhana side runs along the northern cliff on iron brackets bolted into the stone, with carts above and carters on the maintenance ledge beside them, and at the far end the mule tracks drop east toward the maples. The gorge mouth lies a day's walk south of Hammerdeep Hall, two and a half days southeast of Rattlecart Junction along the rail, and two days west of Slowbrook Valley in the Yuhana Foothills; Yuhana Hot Spring Town is about four days by rail and mule track, and Windmill Hill in the Goldenfield Plains is two days southeast on foot through the hills.\n\nNobody owns the gorge, but two families live in it. Cave trolls (C) sleep by day in caves on the southern wall and watch the rails by night, and an ogre family (C) keeps the ford at the bottom, where the river runs shallow over round boulders. Both families have learned that carts pass at regular hours and things fall off carts. The dwarves call the arrangement 'the toll' and pretend it is not one: every loaded cart carries a loosely lashed crate outside that falls off at the bend, and nobody attacks the line. The crate is usually turnips, sometimes salt, and on feast days beer. The ogres have opinions about the beer.\n\nBelow the brackets, an old dwarven weir holds back a deep green pool full of three centuries of lost cargo, and one very large eel. At the gorge mouth, carters and trolls use a roofless stone waystation on alternate nights, following a rota painted on the door that both keep. Monsters range from D to C: cave bats in the cliff cracks (E), rock-eaters in the old bracket holes (E to D), the trolls and ogres (C) and the giant eel in the pool (C). Guides cost 3 Gold a day, a bracket inspection 10 Gold a section on the Clans' bounty, and a bed of straw at the waystation is free on carters' nights.\n\nVisitors meet bracket-wardens of the carters' clan on ropes, Tuskhand Union carters in long coats, salvage divers working the pool, mule drivers bound for the hot springs, and, at dusk, the troll elders sitting in their cave mouths counting carts. Play here centers on bracket repair over a sheer drop, escorting loaded carts, retrieving cargo from the pool, settling disputes over the toll, and keeping the peace when a cart arrives off schedule. The running gag is the timetable: the trolls and ogres keep it better than the dwarves, and a late cart is met by a deputation politely asking whether everything is all right.",
-        "hiddenInfo": "Happening now: on the bend above the Weir Pool, two bolts on a bracket have been deliberately loosened with a dwarven spanner, and the next loaded cart is a Tuskhand Union payroll run carrying wages for three hundred miners in a strongbox, due at dusk tomorrow. A human salvage crew posing as weir surveyors has camped at the waystation on carters' nights with diving gear and a winch, planning to let the cart fall and fish the strongbox from the pool before anyone can climb down. The ogres have noticed the crew and assume the dwarves sent them.\n\nStructurally, the toll is a treaty. Sixty years ago a carters' chief and the ogre matriarch signed the treaty in charcoal on a plank, now nailed inside the waystation door, and filed a copy as a grudge in the Kettleforge Archive, the only place in Ironhold that would record an agreement with ogres. The trolls are not merely watching the rails at night: they have been tightening the brackets for decades, by hand, because the crates stop if the carts stop. The dwarves' bracket-wardens have taken credit for the gorge's perfect safety record for forty years. The eel in the Weir Pool is the original treaty's witness and is very old.\n\nIn play: find the loosened bracket and stop the payroll cart, or be underneath when it falls and race the salvage crew to the strongbox; prove to the ogres and trolls that the dwarves did not send the crew before the toll collapses into a war; recover the original treaty plank and get the Clans to acknowledge the trolls' forty years of unpaid maintenance.",
-        "x": 11,
-        "y": -20,
-        "radius": 5,
-        "region": "Ironhold Mountains",
-        "complexityType": "wilderness",
+        "entryAreaId": "Rail Brackets",
+        "parentRegion": "Ironhold Mountains"
+      },
+      "Order": {
+        "order": 61
+      },
+      "Transform": {
+        "position": {
+          "x": 11,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Stonejaw Gorge"
+      },
+      "Description": {
+        "text": "Stonejaw Gorge is a granite gorge in the southeast of the Ironhold Mountains, two hundred meters deep and some eight kilometers long, where a white river roars between walls of pale gray rock streaked with rust and fern. The cart-rail road to the Yuhana side runs along the northern cliff on iron brackets bolted into the stone, with carts above and carters on the maintenance ledge beside them, and at the far end the mule tracks drop east toward the maples. The gorge mouth lies a day's walk south of Hammerdeep Hall, two and a half days southeast of Rattlecart Junction along the rail, and two days west of Slowbrook Valley in the Yuhana Foothills; Yuhana Hot Spring Town is about four days by rail and mule track, and Windmill Hill in the Goldenfield Plains is two days southeast on foot through the hills.\n\nNobody owns the gorge, but two families live in it. Cave trolls (C) sleep by day in caves on the southern wall and watch the rails by night, and an ogre family (C) keeps the ford at the bottom, where the river runs shallow over round boulders. Both families have learned that carts pass at regular hours and things fall off carts. The dwarves call the arrangement 'the toll' and pretend it is not one: every loaded cart carries a loosely lashed crate outside that falls off at the bend, and nobody attacks the line. The crate is usually turnips, sometimes salt, and on feast days beer. The ogres have opinions about the beer.\n\nBelow the brackets, an old dwarven weir holds back a deep green pool full of three centuries of lost cargo, and one very large eel. At the gorge mouth, carters and trolls use a roofless stone waystation on alternate nights, following a rota painted on the door that both keep. Monsters range from D to C: cave bats in the cliff cracks (E), rock-eaters in the old bracket holes (E to D), the trolls and ogres (C) and the giant eel in the pool (C). Guides cost 3 Gold a day, a bracket inspection 10 Gold a section on the Clans' bounty, and a bed of straw at the waystation is free on carters' nights.\n\nVisitors meet bracket-wardens of the carters' clan on ropes, Tuskhand Union carters in long coats, salvage divers working the pool, mule drivers bound for the hot springs, and, at dusk, the troll elders sitting in their cave mouths counting carts. Play here centers on bracket repair over a sheer drop, escorting loaded carts, retrieving cargo from the pool, settling disputes over the toll, and keeping the peace when a cart arrives off schedule. The running gag is the timetable: the trolls and ogres keep it better than the dwarves, and a late cart is met by a deputation politely asking whether everything is all right."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: on the bend above the Weir Pool, two bolts on a bracket have been deliberately loosened with a dwarven spanner, and the next loaded cart is a Tuskhand Union payroll run carrying wages for three hundred miners in a strongbox, due at dusk tomorrow. A human salvage crew posing as weir surveyors has camped at the waystation on carters' nights with diving gear and a winch, planning to let the cart fall and fish the strongbox from the pool before anyone can climb down. The ogres have noticed the crew and assume the dwarves sent them.\n\nStructurally, the toll is a treaty. Sixty years ago a carters' chief and the ogre matriarch signed the treaty in charcoal on a plank, now nailed inside the waystation door, and filed a copy as a grudge in the Kettleforge Archive, the only place in Ironhold that would record an agreement with ogres. The trolls are not merely watching the rails at night: they have been tightening the brackets for decades, by hand, because the crates stop if the carts stop. The dwarves' bracket-wardens have taken credit for the gorge's perfect safety record for forty years. The eel in the Weir Pool is the original treaty's witness and is very old.\n\nIn play: find the loosened bracket and stop the payroll cart, or be underneath when it falls and race the salvage crew to the strongbox; prove to the ogres and trolls that the dwarves did not send the crew before the toll collapses into a war; recover the original treaty plank and get the Clans to acknowledge the trolls' forty years of unpaid maintenance."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd077d44-bfc4-446e-974e-c02ac45a7c48.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "iron rail brackets on a sheer granite cliff",
           "white river through a deep gorge",
           "ogres at a boulder ford",
           "cave mouths on the far gorge wall",
           "deep green pool behind a stone weir"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd077d44-bfc4-446e-974e-c02ac45a7c48.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rail Brackets": true,
-          "Troll Caves": true,
-          "Ogre Ford": true,
-          "Weir Pool": true,
-          "Old Waystation": true
-        }
+        ]
       },
-      "Order": {
-        "order": 61
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

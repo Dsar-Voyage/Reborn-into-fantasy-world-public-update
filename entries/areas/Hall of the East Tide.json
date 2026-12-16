@@ -3,24 +3,32 @@
     "id": "Hall of the East Tide",
     "components": {
       "Area": {
-        "description": "A long colonnaded hall of gray stone runs east from the gate, a mirror of its western twin, with its pillars carved with the eastern current's waves and its floor scoured by water rushing east. The light here is dimmer and bluer. East-current spirits, C rank, drift with the flow, though this month they have pulled back to their inner shrine at the hall's far end and the flow is weak, slack in places. Offerings to the east line the niches, fewer than in the west and some missing. Kraken spawn have moved into the hall's weakened corners. Divers find it easier than ever to swim, and that ease is the most worrying thing about it, and the spirits watch from their shrine with eyes like holes in the water.",
-        "paths": [
+        "parentLocation": "Temple of the Two Currents"
+      },
+      "Name": {
+        "name": "Hall of the East Tide"
+      },
+      "Description": {
+        "text": "A long colonnaded hall of gray stone runs east from the gate, a mirror of its western twin, with its pillars carved with the eastern current's waves and its floor scoured by water rushing east. The light here is dimmer and bluer. East-current spirits, C rank, drift with the flow, though this month they have pulled back to their inner shrine at the hall's far end and the flow is weak, slack in places. Offerings to the east line the niches, fewer than in the west and some missing. Kraken spawn have moved into the hall's weakened corners. Divers find it easier than ever to swim, and that ease is the most worrying thing about it, and the spirits watch from their shrine with eyes like holes in the water."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa072f27-6771-46da-98ad-de11dcec5cde.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Current Gate",
           "Flooded Altar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa072f27-6771-46da-98ad-de11dcec5cde.png"
-          }
-        },
-        "name": "Hall of the East Tide"
+        ]
       }
     }
   }

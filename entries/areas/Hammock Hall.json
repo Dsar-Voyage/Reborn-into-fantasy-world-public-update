@@ -3,24 +3,32 @@
     "id": "Hammock Hall",
     "components": {
       "Area": {
-        "description": "The hall is a wide platform of black planks built around the tree's crown, walled only by railings and roofed by branches, with forty hammocks of netted cord strung between the boughs in rows. Glowing moss covers the bark in thick blue cushions that light the hall all night like a lamp turned low. Each hammock has a blanket, a pack hook and a knotted cord to ring for tea. The hall sways gently in the wind and creaks like a ship. Travelers come here to sleep, snore and talk in whispers; dark elf guests sleep through the day and get up at dusk. The last hammock on the east side hangs a little apart, over the forest's dark side, and the moss on its branch is dimmer than the rest.",
-        "paths": [
+        "parentLocation": "Glowmoss Canopy Inn"
+      },
+      "Name": {
+        "name": "Hammock Hall"
+      },
+      "Description": {
+        "text": "The hall is a wide platform of black planks built around the tree's crown, walled only by railings and roofed by branches, with forty hammocks of netted cord strung between the boughs in rows. Glowing moss covers the bark in thick blue cushions that light the hall all night like a lamp turned low. Each hammock has a blanket, a pack hook and a knotted cord to ring for tea. The hall sways gently in the wind and creaks like a ship. Travelers come here to sleep, snore and talk in whispers; dark elf guests sleep through the day and get up at dusk. The last hammock on the east side hangs a little apart, over the forest's dark side, and the moss on its branch is dimmer than the rest."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ed1e207-ed47-4644-8893-1a44ba187f24.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rope Lift",
           "Glow Garden Terrace"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ed1e207-ed47-4644-8893-1a44ba187f24.png"
-          }
-        },
-        "name": "Hammock Hall"
+        ]
       }
     }
   }

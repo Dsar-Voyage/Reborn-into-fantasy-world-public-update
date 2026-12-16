@@ -9,6 +9,32 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.16 — Rules You Can Feel (published 2026-12-16, publish 13)
+
+⚔️ Nine of the most-picked traits now have real rules you can play against, monster characters get real monster portraits, and the world moved to Voyage engine v39.
+
+### 🧬 1. Traits with real rules
+Human, Reincarnated as a Monster, Swordsman, Mage, Appraisal Eye, Item Box, Dragon Hatchling, Fire Affinity and Mana Allergy now spell out how they work in play: what they cost (Minor, Moderate, Heavy or Extreme stamina, mana or health), what they can't do, how they grow (skill ladders with techniques at fixed values), how they fail, what counters them and how the world reacts to them. At 0 stamina you're winded; at 0 mana you're dizzy and can't cast.
+- 🧑 **Human:** Human Adaptability, once per scene: shake off poison, fear or charm, or retry a non-combat check you just failed (not a missed attack).
+- 👾 **Reincarnated as a Monster:** your status screen shows your monster race; the world treats a talking monster as a monster first; evolution runs at levels 10, 20 (you name the path) and 30.
+- ⚔️ **Swordsman:** Blade Flash and Iron Stance cost stamina, and a winded swordsman has no techniques until rested. Iron Stance turns melee blows, not arrows, thrown weapons or spells.
+- 🔮 **Mage:** spells are chanted aloud until Silent Incantation (20) and cost mana; a spell below 0 mana fizzles. Mana Potions restore 30.
+- 👁️ **Appraisal Eye:** an item glance is free; reading a person costs a little mana and the turn, and they feel it. Nobles take an unasked reading as a grave insult.
+- 📦 **Item Box:** costs nothing, holds a cart's worth, nothing alive, can't be reached into mid-dodge; Anti-Magic Field locks it.
+- 🐉 **Dragon Hatchling:** no hands and no real flight yet; the breath is a warm puff (real fire comes with evolution); Hatchling Roar sends small creatures running. Furnace path or hoard path at level 20.
+- 🔥 **Fire Affinity:** Fireball and Flame Wall (needs spellcasting 10); fire spreads indoors; weak to ice.
+- 🤧 **Mana Allergy:** -10 spellcasting and wrong-colored spells, but curses slide off you.
+- 🔧 The Appraise ability text matches the new costs.
+
+### 🖼️ 2. Monster portraits stay monsters
+- 🐉 A dragon, slime or living armor is drawn as that creature: whole, on all fours, with no human torso, arms, hands or clothing, whatever the build, age, job or outfit picks. Accessories sit on a horn, the neck or the tail. Applies when you press Generate on the Backstory step of the character creator. 🙏 Thanks to Luma_Shadeweaver for reporting it.
+
+### ⚙️ 3. Voyage engine v39
+- 🔧 The world moved to Voyage's v39 format with every map position, path, faction and lore entry intact.
+- 📝 **For anyone diffing by hand:** the format change marks every place, faction, lore, skill, resource and narrative-event entry as modified in this release. Only their storage layout changed; their text didn't. The real content changes are in `traits` (35 entries), `abilities` (Appraise) and `aiInstructions` (character portrait instructions).
+
+---
+
 ## 12.11 — The Big Polish (published 2026-12-11, publish 12)
 
 📬 Our first update since October, built from your /feedback reports and comments. 🛠️ **This world is now part of our maintenance program:** comments, requests and feedback are read and fixed much faster. The world now runs on Voyage's new engine, every NPC, town and region got a writing pass, NPCs feel more like people, and two new map pins make getting around easier.

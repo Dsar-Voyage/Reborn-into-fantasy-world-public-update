@@ -3,24 +3,32 @@
     "id": "Flag Shop",
     "components": {
       "Area": {
-        "description": "A narrow shop is wedged between two houses off the market square, its front hung floor to ceiling with flags of both realms in every size from handkerchief to bedsheet, and a few from places nobody has heard of. A counter holds a rental ledger, a box of pins and a chart of fees: 10 coppers an hour, 1 Gold a week, 20 Gold for the duration of a war, deposit refunded at peace. The shopkeeper, an old seamstress with pins in her collar, mends torn flags while she waits and keeps a flag for every occasion, including surrender in four styles. Travelers, smugglers and soldiers on leave are her customers. A bell on the door rings whenever a patrol is sighted, and the shop empties of flags in a minute.",
-        "paths": [
+        "parentLocation": "Marchford"
+      },
+      "Name": {
+        "name": "Flag Shop"
+      },
+      "Description": {
+        "text": "A narrow shop is wedged between two houses off the market square, its front hung floor to ceiling with flags of both realms in every size from handkerchief to bedsheet, and a few from places nobody has heard of. A counter holds a rental ledger, a box of pins and a chart of fees: 10 coppers an hour, 1 Gold a week, 20 Gold for the duration of a war, deposit refunded at peace. The shopkeeper, an old seamstress with pins in her collar, mends torn flags while she waits and keeps a flag for every occasion, including surrender in four styles. Travelers, smugglers and soldiers on leave are her customers. A bell on the door rings whenever a patrol is sighted, and the shop empties of flags in a minute."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a711d3b5-04fd-4d59-b163-b3b6493d7fb6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Goatherds' Market",
           "Two-Menu Tavern"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a711d3b5-04fd-4d59-b163-b3b6493d7fb6.png"
-          }
-        },
-        "name": "Flag Shop"
+        ]
       }
     }
   }

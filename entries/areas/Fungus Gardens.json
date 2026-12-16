@@ -3,24 +3,32 @@
     "id": "Fungus Gardens",
     "components": {
       "Area": {
-        "description": "Floor four: a warm, damp, chapel-sized chamber, its floor arranged in neat raised beds of chewed leaf and straw where the ants farm a pale fungus that glows faintly blue, so the whole room is lit like moonlight underwater. Gardener ants (F) tend the beds and ignore parties who keep to the paths between them; trampling a bed brings soldiers. Clouds of spores rise at a touch, making the throat itch and the eyes stream; a cloth over the face helps. Alchemists pay 3 Gold a jar for the spores and the Guild buyer takes the glowing caps at a copper each. The seeping water in a side pool is safe to drink. The air is thick and sweet, and lanterns burn low here.",
-        "paths": [
+        "parentLocation": "Ant Queen's Granary"
+      },
+      "Name": {
+        "name": "Fungus Gardens"
+      },
+      "Description": {
+        "text": "Floor four: a warm, damp, chapel-sized chamber, its floor arranged in neat raised beds of chewed leaf and straw where the ants farm a pale fungus that glows faintly blue, so the whole room is lit like moonlight underwater. Gardener ants (F) tend the beds and ignore parties who keep to the paths between them; trampling a bed brings soldiers. Clouds of spores rise at a touch, making the throat itch and the eyes stream; a cloth over the face helps. Alchemists pay 3 Gold a jar for the spores and the Guild buyer takes the glowing caps at a copper each. The seeping water in a side pool is safe to drink. The air is thick and sweet, and lanterns burn low here."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d79ffef8-105c-4f98-8eb7-7ae328d9b62d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tunnel Lattice",
           "Nursery Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d79ffef8-105c-4f98-8eb7-7ae328d9b62d.png"
-          }
-        },
-        "name": "Fungus Gardens"
+        ]
       }
     }
   }

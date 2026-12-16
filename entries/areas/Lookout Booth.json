@@ -3,24 +3,32 @@
     "id": "Lookout Booth",
     "components": {
       "Area": {
-        "description": "A small timber booth stands on the cliff's very edge beside the cottage like a sentry box roped down with three guy lines, with a bench, a shelf, a blanket, a lantern and a brass spyglass on a hook, and a view south and east over the sea and the shipping lane. Diners use it to watch the eastern ships pass the point and to sleep off a bowl of Lantern; the owner sits in it every evening with the spyglass, watching the cove below for a particular boat. A chalk tally of serpent sightings is scratched on the inside wall and records very few, while below the cliff drops sheer to the surf. The booth creaks and sways in the gale, and the guy lines are the only reason it is still there.",
-        "paths": [
+        "parentLocation": "Cliffside Curry House"
+      },
+      "Name": {
+        "name": "Lookout Booth"
+      },
+      "Description": {
+        "text": "A small timber booth stands on the cliff's very edge beside the cottage like a sentry box roped down with three guy lines, with a bench, a shelf, a blanket, a lantern and a brass spyglass on a hook, and a view south and east over the sea and the shipping lane. Diners use it to watch the eastern ships pass the point and to sleep off a bowl of Lantern; the owner sits in it every evening with the spyglass, watching the cove below for a particular boat. A chalk tally of serpent sightings is scratched on the inside wall and records very few, while below the cliff drops sheer to the surf. The booth creaks and sways in the gale, and the guy lines are the only reason it is still there."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1bd12420-78e4-41e1-a03b-2985460b9a9a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wind-Battered Terrace",
           "Spice Kitchen"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1bd12420-78e4-41e1-a03b-2985460b9a9a.png"
-          }
-        },
-        "name": "Lookout Booth"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Fish Market",
     "components": {
       "Area": {
-        "description": "The roofed market, with its wet stone slabs, stands at the docks' west end, open to the quay on one side and the Festival Pier on the other. At the dawn bell the night's catch is laid out on ice from the Alchemists' Circle, fishwives shout prices, cats negotiate, and buyers from every inn push through. A scale-and-knife stall, a merfolk selling tide-charts and a counter of sea serpent steak in season, at a price only nobles pay, line the back wall. Light is gray and cool under the roof. By noon the slabs are hosed down and the floor is treacherous with brine and scales. It smells of brine, blood and lemon, and a Visitor is always asking, again, about soy sauce.",
-        "paths": [
+        "parentLocation": "Port Town Marisol"
+      },
+      "Name": {
+        "name": "Fish Market"
+      },
+      "Description": {
+        "text": "The roofed market, with its wet stone slabs, stands at the docks' west end, open to the quay on one side and the Festival Pier on the other. At the dawn bell the night's catch is laid out on ice from the Alchemists' Circle, fishwives shout prices, cats negotiate, and buyers from every inn push through. A scale-and-knife stall, a merfolk selling tide-charts and a counter of sea serpent steak in season, at a price only nobles pay, line the back wall. Light is gray and cool under the roof. By noon the slabs are hosed down and the floor is treacherous with brine and scales. It smells of brine, blood and lemon, and a Visitor is always asking, again, about soy sauce."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff8531e7-8b5c-42e4-8180-0d921583bc99.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Harbor Docks",
           "Seaside Tavern",
           "Festival Pier"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ff8531e7-8b5c-42e4-8180-0d921583bc99.png"
-          }
-        },
-        "name": "Fish Market"
+        ]
       }
     }
   }

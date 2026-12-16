@@ -3,23 +3,31 @@
     "id": "Peat Diggings",
     "components": {
       "Area": {
-        "description": "The long cut banks of dark peat step down into the bog's southern edge, with peat sods stacked in ridged drying heaps like brown loaves and wooden barrows tipped on their sides. In summer, clan families camp in turf shelters, cutting fuel with long-bladed peat spades, and the smell of the first peat fires hangs over everything. A rack beside the shelters holds what the spades turned up this year: three legion helmets green with age, a bronze buckle, a boot with a foot-shaped absence. Families here sell a cart of peat for 2 Gold. Oddity: every helmet found here faces east when dug out, toward the end of the troll's bridge.",
-        "paths": [
-          "Bog Cotton Flats"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5885271c-00f5-4d43-b630-9f5ed14e750e.png"
-          }
-        },
+        "parentLocation": "Mossbrae Bog"
+      },
+      "Name": {
         "name": "Peat Diggings"
+      },
+      "Description": {
+        "text": "The long cut banks of dark peat step down into the bog's southern edge, with peat sods stacked in ridged drying heaps like brown loaves and wooden barrows tipped on their sides. In summer, clan families camp in turf shelters, cutting fuel with long-bladed peat spades, and the smell of the first peat fires hangs over everything. A rack beside the shelters holds what the spades turned up this year: three legion helmets green with age, a bronze buckle, a boot with a foot-shaped absence. Families here sell a cart of peat for 2 Gold. Oddity: every helmet found here faces east when dug out, toward the end of the troll's bridge."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5885271c-00f5-4d43-b630-9f5ed14e750e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Bog Cotton Flats"
+        ]
       }
     }
   }

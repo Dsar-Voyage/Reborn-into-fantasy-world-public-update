@@ -3,25 +3,33 @@
     "id": "Butlers' Pantry",
     "components": {
       "Area": {
-        "description": "The villa's busy service heart is a long whitewashed room behind the terrace with copper pans on hooks, a scrubbed oak table, dumbwaiters, a board of brass bells for every room and a silver safe. Demon butlers in shirtsleeves and black aprons polish silver in rows, plan menus on a slate, iron the newspapers and gossip about the Kingdom's nobility in low, precise voices, keeping a ledger of which houses are feuding and which heirs are engaged that is better than the Crown's. A head butler presides from a high stool. Tea for a visiting servant is free, and the gossip is exchanged, not sold. A stair at the back goes down to the Wine Cellar. Interrupting the silver-counting is the one unforgivable act in the house.",
-        "paths": [
+        "parentLocation": "Villa Duskwater"
+      },
+      "Name": {
+        "name": "Butlers' Pantry"
+      },
+      "Description": {
+        "text": "The villa's busy service heart is a long whitewashed room behind the terrace with copper pans on hooks, a scrubbed oak table, dumbwaiters, a board of brass bells for every room and a silver safe. Demon butlers in shirtsleeves and black aprons polish silver in rows, plan menus on a slate, iron the newspapers and gossip about the Kingdom's nobility in low, precise voices, keeping a ledger of which houses are feuding and which heirs are engaged that is better than the Crown's. A head butler presides from a high stool. Tea for a visiting servant is free, and the gossip is exchanged, not sold. A stair at the back goes down to the Wine Cellar. Interrupting the silver-counting is the one unforgivable act in the house."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82727b29-86ec-4deb-98b8-3fa05e5b1214.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lake Terrace",
           "Guest Wing",
           "Wine Cellar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82727b29-86ec-4deb-98b8-3fa05e5b1214.png"
-          }
-        },
-        "name": "Butlers' Pantry"
+        ]
       }
     }
   }

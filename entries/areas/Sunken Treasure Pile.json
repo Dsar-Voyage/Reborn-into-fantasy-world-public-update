@@ -3,23 +3,31 @@
     "id": "Sunken Treasure Pile",
     "components": {
       "Area": {
-        "description": "A low cave of dark coral lies behind the Clam Throne, its floor heaped with coins from a dozen mints, gone green and black, pearls, silver plate, broken jewelry, ship's lanterns, sealed bottles and wreck goods that drift in from nowhere and settle here each new moon. A dim gold light comes from somewhere in the pile. Small crabs and a lone sea-chest mimic guard it. Treasure is free to the party that reaches it, less the Court's tithe on pearls. The pile has given up a noble's signet, a three-century-old bottle of wine and a silver tea service. Digging too deep in the pile disturbs a sharp-edged layer of broken shell that cuts hands, and something beneath that layer is warm.",
-        "paths": [
-          "Giant Clam Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a58e5037-5bcc-4314-976b-65603bcf42a2.png"
-          }
-        },
+        "parentLocation": "The Coral Maze"
+      },
+      "Name": {
         "name": "Sunken Treasure Pile"
+      },
+      "Description": {
+        "text": "A low cave of dark coral lies behind the Clam Throne, its floor heaped with coins from a dozen mints, gone green and black, pearls, silver plate, broken jewelry, ship's lanterns, sealed bottles and wreck goods that drift in from nowhere and settle here each new moon. A dim gold light comes from somewhere in the pile. Small crabs and a lone sea-chest mimic guard it. Treasure is free to the party that reaches it, less the Court's tithe on pearls. The pile has given up a noble's signet, a three-century-old bottle of wine and a silver tea service. Digging too deep in the pile disturbs a sharp-edged layer of broken shell that cuts hands, and something beneath that layer is warm."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a58e5037-5bcc-4314-976b-65603bcf42a2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Giant Clam Throne"
+        ]
       }
     }
   }

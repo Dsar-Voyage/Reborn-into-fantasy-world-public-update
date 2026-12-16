@@ -3,49 +3,66 @@
     "id": "Lit Buoy Nineteen",
     "components": {
       "Location": {
-        "name": "Lit Buoy Nineteen",
-        "basicInfo": "Lit Buoy Nineteen is a floating buoy-hut in the southwest of the Eastern Sea Deep, a broad iron-banded raft of tarred timber moored to a chain that descends farther than anyone has followed it. The Adventurer's Guild keeps it lit every night for ships storm-driven off the Halfway Isle route, and a lone sea-warden has tended it for twelve years, lighting the lamp at dusk, logging every sail and pulling the wrecked from the water. The Please Do Not lies about 39 km northeast, half a day's sail; Skua Rocks, in the Eastern Sea Approaches, are 76 km south-southeast, most of a day; Port Noctara is about 134 km southeast, a day and a half under sail, and Halfway Isle lies much the same distance to the southwest. A Guild supply boat comes from Port Noctara every thirty days with lamp oil, water, biscuits and post.\n\nFrom a distance, it looks like a lit tower standing on the sea: a squat hut of black tarred planks, a timber tower with a brass lamp cage on top, a second raft of casks tied alongside under a red flag, and washing on a line between them. Up close, everything is salt-white, roped down and slightly crooked, and the whole buoy rises and falls on the long swell like a slow breath. It is famous for its light, a great oil lamp in a brass cage that shows for a day's sail in clear weather, and for its warden, who is very lonely and talks to passing sea serpents. The serpents of the deep water, C rank and usually in pairs, have learned that the buoy throws fish heads, and a few now circle it at dusk to be talked at; young serpents (E) come closest, and an elder serpent (B) has twice surfaced alongside, looked at the lamp for an hour and gone. The warden logs them all as visitors, with their apparent opinions.\n\nThere is no charge for shelter. Shipwrecked sailors are put on the Rescue Raft with blankets and water and taken off by the next ship that answers the flag; the Guild pays the warden 20 Gold for every crew logged alive, and a ship that takes castaways to port is paid 10 Gold a head by the Guild there. A cup of the warden's tea costs nothing and comes with a long conversation; a dry hammock in her hut is offered to anyone who has been in the sea and refused by anyone who has seen the hut. Play here is rescue at sea, lamp-oil deliveries, serpent trouble and keeping a lonely person company long enough to hear what she has noticed. The running gag is the conversation: the warden talks to the serpents, the lamp, a carved wooden serpent on her shelf she calls the Admiral, and every rescued sailor, all of whom leave knowing far more about the serpents' family lives than they wanted.",
-        "hiddenInfo": "Happening now: the supply boat is eleven days overdue and the warden has three nights of lamp oil left. She is eking it out with cooking fat and the hut's spare shelf, and has twice written to the Guild by message bottle; the Guild in Port Noctara filed one under 'Correspondence, Personal' and the other under 'Serpents'. Tonight, if the lamp fails, a storm-blown fishing smack now drifting north of the route will miss the buoy entirely. The supply boat is in fact becalmed in the Slow Whirl at The Please Do Not, with her oil and her herring barrel aboard.\n\nThe structural secrets: for twelve years the warden has had the supply crew drop a barrel of herring at The Please Do Not every run, because she once saw the great shape there and thought it looked hungry; she has never told the Guild, and has paid for the herring from her wages. She is also less alone than she believes. The buoy's chain is moored to the top of a sea-stack belonging to the merfolk city on the deep floor, whose people have quietly topped up her water cask and left fish on the raft at night for years, because they like the lamp. One of the serpent voices that answers her at dusk is a merfolk scout who learned the serpents' hiss to keep her company, and who is now too embarrassed to stop.\n\nIn play: carry oil to the buoy before the lamp fails, for 40 Gold from the Guild office in Port Noctara; light the lamp by some other means for one night and save the fishing smack; or sit up with the warden at dusk and work out which of her visitors is answering in words.",
-        "x": -41,
-        "y": -8,
-        "radius": 2,
-        "region": "Eastern Sea Deep",
-        "complexityType": "simple",
+        "entryAreaId": "Lamp Cage",
+        "parentRegion": "Eastern Sea Deep"
+      },
+      "Order": {
+        "order": 153
+      },
+      "Transform": {
+        "position": {
+          "x": -41,
+          "y": -8
+        }
+      },
+      "Name": {
+        "name": "Lit Buoy Nineteen"
+      },
+      "Description": {
+        "text": "Lit Buoy Nineteen is a floating buoy-hut in the southwest of the Eastern Sea Deep, a broad iron-banded raft of tarred timber moored to a chain that descends farther than anyone has followed it. The Adventurer's Guild keeps it lit every night for ships storm-driven off the Halfway Isle route, and a lone sea-warden has tended it for twelve years, lighting the lamp at dusk, logging every sail and pulling the wrecked from the water. The Please Do Not lies about 39 km northeast, half a day's sail; Skua Rocks, in the Eastern Sea Approaches, are 76 km south-southeast, most of a day; Port Noctara is about 134 km southeast, a day and a half under sail, and Halfway Isle lies much the same distance to the southwest. A Guild supply boat comes from Port Noctara every thirty days with lamp oil, water, biscuits and post.\n\nFrom a distance, it looks like a lit tower standing on the sea: a squat hut of black tarred planks, a timber tower with a brass lamp cage on top, a second raft of casks tied alongside under a red flag, and washing on a line between them. Up close, everything is salt-white, roped down and slightly crooked, and the whole buoy rises and falls on the long swell like a slow breath. It is famous for its light, a great oil lamp in a brass cage that shows for a day's sail in clear weather, and for its warden, who is very lonely and talks to passing sea serpents. The serpents of the deep water, C rank and usually in pairs, have learned that the buoy throws fish heads, and a few now circle it at dusk to be talked at; young serpents (E) come closest, and an elder serpent (B) has twice surfaced alongside, looked at the lamp for an hour and gone. The warden logs them all as visitors, with their apparent opinions.\n\nThere is no charge for shelter. Shipwrecked sailors are put on the Rescue Raft with blankets and water and taken off by the next ship that answers the flag; the Guild pays the warden 20 Gold for every crew logged alive, and a ship that takes castaways to port is paid 10 Gold a head by the Guild there. A cup of the warden's tea costs nothing and comes with a long conversation; a dry hammock in her hut is offered to anyone who has been in the sea and refused by anyone who has seen the hut. Play here is rescue at sea, lamp-oil deliveries, serpent trouble and keeping a lonely person company long enough to hear what she has noticed. The running gag is the conversation: the warden talks to the serpents, the lamp, a carved wooden serpent on her shelf she calls the Admiral, and every rescued sailor, all of whom leave knowing far more about the serpents' family lives than they wanted."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 15,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the supply boat is eleven days overdue and the warden has three nights of lamp oil left. She is eking it out with cooking fat and the hut's spare shelf, and has twice written to the Guild by message bottle; the Guild in Port Noctara filed one under 'Correspondence, Personal' and the other under 'Serpents'. Tonight, if the lamp fails, a storm-blown fishing smack now drifting north of the route will miss the buoy entirely. The supply boat is in fact becalmed in the Slow Whirl at The Please Do Not, with her oil and her herring barrel aboard.\n\nThe structural secrets: for twelve years the warden has had the supply crew drop a barrel of herring at The Please Do Not every run, because she once saw the great shape there and thought it looked hungry; she has never told the Guild, and has paid for the herring from her wages. She is also less alone than she believes. The buoy's chain is moored to the top of a sea-stack belonging to the merfolk city on the deep floor, whose people have quietly topped up her water cask and left fish on the raft at night for years, because they like the lamp. One of the serpent voices that answers her at dusk is a merfolk scout who learned the serpents' hiss to keep her company, and who is now too embarrassed to stop.\n\nIn play: carry oil to the buoy before the lamp fails, for 40 Gold from the Guild office in Port Noctara; light the lamp by some other means for one night and save the fishing smack; or sit up with the warden at dusk and work out which of her visitors is answering in words."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb75ca2d-3b1c-4f0b-801a-9709929bce80.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "brass lamp cage on a floating hut",
           "tarred raft on a dark swell",
           "sea serpent heads circling at dusk",
           "rescue raft with a red flag"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb75ca2d-3b1c-4f0b-801a-9709929bce80.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lamp Cage": true,
-          "Warden's Hut": true,
-          "Rescue Raft": true
-        }
+        ]
       },
-      "Order": {
-        "order": 153
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

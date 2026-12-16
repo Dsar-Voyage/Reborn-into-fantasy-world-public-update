@@ -3,24 +3,32 @@
     "id": "Shell Library",
     "components": {
       "Area": {
-        "description": "The library is a round tower of white spiral shells on the ridge, its inner walls lined from sand to summit with shelves of carved shells, each a record cut in ridges that merfolk read by running their fingers over them. A spiral ramp climbs inside for swimmers; landfolk read only the lowest shelves, with a librarian guiding their hands. Glowing anemones light the alcoves, and silence is kept by a large grouper that glares. The history of the sea, its storms, wrecks, serpent years and every Pearl Monarch, is kept here, and a few shells record the mountains of the land, worn smooth by one reader. Royal Academy scholars have petitioned for access for forty years. Reading a shell too fast cuts the fingers.",
-        "paths": [
+        "parentLocation": "Coralline"
+      },
+      "Name": {
+        "name": "Shell Library"
+      },
+      "Description": {
+        "text": "The library is a round tower of white spiral shells on the ridge, its inner walls lined from sand to summit with shelves of carved shells, each a record cut in ridges that merfolk read by running their fingers over them. A spiral ramp climbs inside for swimmers; landfolk read only the lowest shelves, with a librarian guiding their hands. Glowing anemones light the alcoves, and silence is kept by a large grouper that glares. The history of the sea, its storms, wrecks, serpent years and every Pearl Monarch, is kept here, and a few shells record the mountains of the land, worn smooth by one reader. Royal Academy scholars have petitioned for access for forty years. Reading a shell too fast cuts the fingers."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ada09c91-843b-4b35-8ef0-883582f217e6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelp Market",
           "Treaty Clam Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ada09c91-843b-4b35-8ef0-883582f217e6.png"
-          }
-        },
-        "name": "Shell Library"
+        ]
       }
     }
   }

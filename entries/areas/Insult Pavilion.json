@@ -3,24 +3,32 @@
     "id": "Insult Pavilion",
     "components": {
       "Area": {
-        "description": "A painted wooden pavilion stands on a raft of its own at the fleet's east edge, open on four sides under a striped roof, with eleven chairs for the coast's ambassadors and a lectern in the middle. Because the fleet lies beyond every city's courts, insults delivered here cannot be fined, and ambassadors come out by ferry to say everything they have been saving. Scribes sit at a long table and take notes for use in the Fine Court later, which is technically allowed. A slate keeps a running score agreed by nobody. Fleet children sell lemonade to spectators for a copper. On busy days the pavilion is louder than the gulls. The raft is moored by one rope, and twice an ambassador has cut it mid-speech.",
-        "paths": [
+        "parentLocation": "The Lashed Fleet"
+      },
+      "Name": {
+        "name": "Insult Pavilion"
+      },
+      "Description": {
+        "text": "A painted wooden pavilion stands on a raft of its own at the fleet's east edge, open on four sides under a striped roof, with eleven chairs for the coast's ambassadors and a lectern in the middle. Because the fleet lies beyond every city's courts, insults delivered here cannot be fined, and ambassadors come out by ferry to say everything they have been saving. Scribes sit at a long table and take notes for use in the Fine Court later, which is technically allowed. A slate keeps a running score agreed by nobody. Fleet children sell lemonade to spectators for a copper. On busy days the pavilion is louder than the gulls. The raft is moored by one rope, and twice an ambassador has cut it mid-speech."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbc7e2ff-b5b3-4bf0-881b-d5d053790e5d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Plank Bridges",
           "Captain's Raft"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbc7e2ff-b5b3-4bf0-881b-d5d053790e5d.png"
-          }
-        },
-        "name": "Insult Pavilion"
+        ]
       }
     }
   }

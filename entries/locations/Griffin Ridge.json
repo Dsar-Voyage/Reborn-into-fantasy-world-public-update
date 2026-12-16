@@ -3,49 +3,62 @@
     "id": "Griffin Ridge",
     "components": {
       "Location": {
-        "name": "Griffin Ridge",
-        "basicInfo": "Griffin Ridge is the long rocky ridge that runs across the north of the Beastkin Steppe for some forty kilometers, a spine of gray crags and scree rising three hundred meters out of the grass, beyond which the steppe carries on north to the edge of the known world. Griffins nest along its top every summer and hunt the herds on the pastures below. The ridge's southern foot lies 35 km north of Thousand Tents, a little over a day's walk or half a day on a good horse; Moon Run Plain begins under a day southeast, and The Hill Nobody Builds On lies under a day south.\n\nNobody runs the ridge, and the griffins would not notice if anyone tried. The clans graze the Summer Pastures below from late spring and keep the Watch Cairn on its eastern end, a stone tower whose horn warns the camps when griffins come down to hunt. The griffins are C rank, lion-bodied and eagle-headed, the size of a draft horse with a wingspan of three; the oldest are B. They take sheep, goats, aurochs calves and the occasional unwary horse, and anything that shines.\n\nThe ridge is famous for the Feather Fall, a long scree slope below the eyries where molted griffin feathers collect in autumn. Each autumn, in a ceremony older than the Moot, the clans send their bravest up the scree to gather them, and such a feather is a lifelong mark of courage. A Griffin Feather sells for 30 Gold apiece in Aurelis, where fletchers and enchanters prize them, and 20 at Thousand Tents. The clans sell only feathers that have fallen. Taking one from a living griffin, or an egg from a nest, is a crime under Moot law and also, in practice, suicide.\n\nThe griffins hoard. Their nests on the Eyrie Rocks are lined with stolen trinkets: rings, buckles, spoons, mirrors, belt knives, a brass bell, a Guild Card. A griffin will trade if approached slowly with something shinier than what it took, and every herder knows the rate: a polished spoon for a ring, a mirror for a knife, a whole tin plate for almost anything. Clan guides who know the ridge charge 3 Gold a day, and a few will take a trade up to the eyries for a fee and a share.\n\nVisitors meet herders and their dogs on the pastures, the Watch Cairn's keepers, feather gatherers in autumn, fletchers' agents from Aurelis buying at the foot, Beast Tamer's Lodge riders hoping for a molted chick, Guild parties on cull quests when a griffin takes too many horses, and dire wolves following the herds. This week a griffin pair stooped on a wolfkin camp below the ridge and took one thing: a clan's naming token, a carved disc belonging to a young wolfkin who has just come of age and is due at Howling Stones at the full moon to be named, and who has gone up after it alone.",
-        "hiddenInfo": "Happening now: the young wolfkin is on the Eyrie Rocks, stuck on a ledge below the pair's nest with a tin plate and no way down, while two griffins circle and the family at the foot of the ridge shouts up conflicting advice. The full moon is four days away, and the clan's elders say a wolfkin named without the token is named badly.\n\nStructural: the token is carved from a griffin's talon. The clans carve naming tokens only from talons found on the Feather Fall, the old right of gift, but the family's carver bought this one cheaply from a Thousand Tents trader, cut from a griffin shot on the ridge last spring. The pair smelled their kin on the token and took it back, and will trade for nothing, since to them it is no trinket. The poacher is a Black Market Syndicate hunter camped in a gully on the ridge's western end, with three more talons and a griffin egg he is waiting to move. The second secret is the Feather Fall itself. The Feather Fall is no natural molt: every autumn the griffins drop their feathers on that slope on purpose, as they have since an old clan chief and an old griffin agreed the clans would never hunt them, in return for courage they could wear. The poacher has broken the oldest promise on the steppe, and the griffins are deciding what the promise is still worth.\n\nIn play: get the wolfkin off the ledge alive and talk the griffins out of hunting the herds; find the poacher's camp, the talons and the egg before the griffins do; or bring a token carved from a gifted feather to the eyrie and ask the griffins to witness a naming in the old way.",
-        "x": -27,
-        "y": 44,
-        "radius": 5,
-        "region": "Beastkin Steppe",
-        "complexityType": "wilderness",
+        "entryAreaId": "Eyrie Rocks",
+        "parentRegion": "Beastkin Steppe"
+      },
+      "Order": {
+        "order": 145
+      },
+      "Transform": {
+        "position": {
+          "x": -27,
+          "y": 44
+        }
+      },
+      "Name": {
+        "name": "Griffin Ridge"
+      },
+      "Description": {
+        "text": "Griffin Ridge is the long rocky ridge that runs across the north of the Beastkin Steppe for some forty kilometers, a spine of gray crags and scree rising three hundred meters out of the grass, beyond which the steppe carries on north to the edge of the known world. Griffins nest along its top every summer and hunt the herds on the pastures below. The ridge's southern foot lies 35 km north of Thousand Tents, a little over a day's walk or half a day on a good horse; Moon Run Plain begins under a day southeast, and The Hill Nobody Builds On lies under a day south.\n\nNobody runs the ridge, and the griffins would not notice if anyone tried. The clans graze the Summer Pastures below from late spring and keep the Watch Cairn on its eastern end, a stone tower whose horn warns the camps when griffins come down to hunt. The griffins are C rank, lion-bodied and eagle-headed, the size of a draft horse with a wingspan of three; the oldest are B. They take sheep, goats, aurochs calves and the occasional unwary horse, and anything that shines.\n\nThe ridge is famous for the Feather Fall, a long scree slope below the eyries where molted griffin feathers collect in autumn. Each autumn, in a ceremony older than the Moot, the clans send their bravest up the scree to gather them, and such a feather is a lifelong mark of courage. A Griffin Feather sells for 30 Gold apiece in Aurelis, where fletchers and enchanters prize them, and 20 at Thousand Tents. The clans sell only feathers that have fallen. Taking one from a living griffin, or an egg from a nest, is a crime under Moot law and also, in practice, suicide.\n\nThe griffins hoard. Their nests on the Eyrie Rocks are lined with stolen trinkets: rings, buckles, spoons, mirrors, belt knives, a brass bell, a Guild Card. A griffin will trade if approached slowly with something shinier than what it took, and every herder knows the rate: a polished spoon for a ring, a mirror for a knife, a whole tin plate for almost anything. Clan guides who know the ridge charge 3 Gold a day, and a few will take a trade up to the eyries for a fee and a share.\n\nVisitors meet herders and their dogs on the pastures, the Watch Cairn's keepers, feather gatherers in autumn, fletchers' agents from Aurelis buying at the foot, Beast Tamer's Lodge riders hoping for a molted chick, Guild parties on cull quests when a griffin takes too many horses, and dire wolves following the herds. This week a griffin pair stooped on a wolfkin camp below the ridge and took one thing: a clan's naming token, a carved disc belonging to a young wolfkin who has just come of age and is due at Howling Stones at the full moon to be named, and who has gone up after it alone."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 25,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the young wolfkin is on the Eyrie Rocks, stuck on a ledge below the pair's nest with a tin plate and no way down, while two griffins circle and the family at the foot of the ridge shouts up conflicting advice. The full moon is four days away, and the clan's elders say a wolfkin named without the token is named badly.\n\nStructural: the token is carved from a griffin's talon. The clans carve naming tokens only from talons found on the Feather Fall, the old right of gift, but the family's carver bought this one cheaply from a Thousand Tents trader, cut from a griffin shot on the ridge last spring. The pair smelled their kin on the token and took it back, and will trade for nothing, since to them it is no trinket. The poacher is a Black Market Syndicate hunter camped in a gully on the ridge's western end, with three more talons and a griffin egg he is waiting to move. The second secret is the Feather Fall itself. The Feather Fall is no natural molt: every autumn the griffins drop their feathers on that slope on purpose, as they have since an old clan chief and an old griffin agreed the clans would never hunt them, in return for courage they could wear. The poacher has broken the oldest promise on the steppe, and the griffins are deciding what the promise is still worth.\n\nIn play: get the wolfkin off the ledge alive and talk the griffins out of hunting the herds; find the poacher's camp, the talons and the egg before the griffins do; or bring a token carved from a gifted feather to the eyrie and ask the griffins to witness a naming in the old way."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52c46a1f-280a-4b29-81f7-61d0f1375a35.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 25,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "long grey ridge above the grass",
           "griffins circling rocky eyries",
           "scree slope scattered with great feathers",
           "stone watch cairn with a horn",
           "herds grazing under winged shadows"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52c46a1f-280a-4b29-81f7-61d0f1375a35.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Eyrie Rocks": true,
-          "Summer Pastures": true,
-          "Watch Cairn": true,
-          "Q1oYkaNy": true
-        }
+        ]
       },
-      "Order": {
-        "order": 145
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

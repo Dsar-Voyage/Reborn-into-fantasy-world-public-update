@@ -3,25 +3,33 @@
     "id": "Lukewarm Floor",
     "components": {
       "Area": {
-        "description": "The first dungeon floor is a long bathing hall of cracked white and green tiles with a row of big lukewarm pools under a high timber ceiling, faintly steamy and smelling of old soap. Bath slimes (D) lounge in the water, pale green and translucent, bobbing like sleepy bathers, and attack slowly and politely after rinsing themselves at the taps. Rinse stations line the walls with stools and buckets; a party that rinses is fought fairly, while one that skips the rinse is mobbed. Wooden bath buckets drift on the water and Slime Jelly collects in the drains at half a Gold a jar. The floor is slick, the water drags at legs and a careless step means a drop into a pool deeper than it looks. Stairs lead down to heat.",
-        "paths": [
+        "parentLocation": "The Boiler Bathhouse"
+      },
+      "Name": {
+        "name": "Lukewarm Floor"
+      },
+      "Description": {
+        "text": "The first dungeon floor is a long bathing hall of cracked white and green tiles with a row of big lukewarm pools under a high timber ceiling, faintly steamy and smelling of old soap. Bath slimes (D) lounge in the water, pale green and translucent, bobbing like sleepy bathers, and attack slowly and politely after rinsing themselves at the taps. Rinse stations line the walls with stools and buckets; a party that rinses is fought fairly, while one that skips the rinse is mobbed. Wooden bath buckets drift on the water and Slime Jelly collects in the drains at half a Gold a jar. The floor is slick, the water drags at legs and a careless step means a drop into a pool deeper than it looks. Stairs lead down to heat."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43014e1c-be40-42d7-a87c-f499859d5254.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Changing Halls",
           "Scalding Floor",
           "Cold Plunge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43014e1c-be40-42d7-a87c-f499859d5254.png"
-          }
-        },
-        "name": "Lukewarm Floor"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Undervault Library",
     "components": {
       "Area": {
-        "description": "The library is in Duskhollow's deepest cavern, reached by a narrow stair behind the Oathstone Court and sealed by a black iron door with a punctuality lock that opens only on the exact minute of an appointment. Shelves of dark wood climb thirty meters into the gloom under floating violet lamps that follow readers. The forbidden stacks sit behind silver grilles labeled by category: necromancy, soul-binding, curses, and 'Spells That Are Merely Rude'. The chief librarian and her undead assistants fine late returns by the minute. Scholars read at long tables, and the only sounds are pages turning and a muffled complaint from the sealed shelf.",
-        "paths": [
-          "Oathstone Court"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67c26b49-a71e-4d70-be58-8cc409428009.png"
-          }
-        },
+        "parentLocation": "Duskhollow"
+      },
+      "Name": {
         "name": "Undervault Library"
+      },
+      "Description": {
+        "text": "The library is in Duskhollow's deepest cavern, reached by a narrow stair behind the Oathstone Court and sealed by a black iron door with a punctuality lock that opens only on the exact minute of an appointment. Shelves of dark wood climb thirty meters into the gloom under floating violet lamps that follow readers. The forbidden stacks sit behind silver grilles labeled by category: necromancy, soul-binding, curses, and 'Spells That Are Merely Rude'. The chief librarian and her undead assistants fine late returns by the minute. Scholars read at long tables, and the only sounds are pages turning and a muffled complaint from the sealed shelf."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/67c26b49-a71e-4d70-be58-8cc409428009.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Oathstone Court"
+        ]
       }
     }
   }

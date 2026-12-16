@@ -3,24 +3,32 @@
     "id": "Old Workings",
     "components": {
       "Area": {
-        "description": "The dwarves' abandoned galleries consist of square-cut tunnels shored with blackened timber, lined with rusted rail and branching into side-shafts marked with chalk numbers and faded clan signs. Lamps must be shuttered, and a sign nailed every fifty paces forbids open flames. Rock-eaters, pig-sized, gray, lumpy burrowers, chew through the walls and burst out of fresh holes, and cave bats roost in the roof. Dust hangs in the lamplight and water drips into old buckets. Most parties spend their first visit here, learning to walk and to keep their helmets on.",
-        "paths": [
+        "parentLocation": "Deepforge Mine"
+      },
+      "Name": {
+        "name": "Old Workings"
+      },
+      "Description": {
+        "text": "The dwarves' abandoned galleries consist of square-cut tunnels shored with blackened timber, lined with rusted rail and branching into side-shafts marked with chalk numbers and faded clan signs. Lamps must be shuttered, and a sign nailed every fifty paces forbids open flames. Rock-eaters, pig-sized, gray, lumpy burrowers, chew through the walls and burst out of fresh holes, and cave bats roost in the roof. Dust hangs in the lamplight and water drips into old buckets. Most parties spend their first visit here, learning to walk and to keep their helmets on."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37f63ce2-fbb0-4443-aed6-b8f3ee922969.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pithead Yard",
           "Cart Tunnel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/37f63ce2-fbb0-4443-aed6-b8f3ee922969.png"
-          }
-        },
-        "name": "Old Workings"
+        ]
       }
     }
   }

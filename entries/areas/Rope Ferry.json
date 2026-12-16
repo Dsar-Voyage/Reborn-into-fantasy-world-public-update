@@ -3,24 +3,32 @@
     "id": "Rope Ferry",
     "components": {
       "Area": {
-        "description": "A cart-sized flat timber ferry is hauled hand over hand along a thick rope strung across the jade-green river between two stone landings by the ferryman, a thin, nervous lizardfolk in an oilskin hat who counts his passengers twice. Fares are 1 Gold a head and 2 with a riding lizard, posted on a board with a drawing of a troll crossed out. The river runs fast and warm here, with steam rising in the mornings. On the east landing, a shallow warm pool lies under the timber stage, half hidden by ferns. Caravan crews and lizards wait their turn on the west bank under a timber shelter. The rope groans in high water, and anything that falls in is carried a long way downstream.",
-        "paths": [
+        "parentLocation": "Troll Gorge Springs"
+      },
+      "Name": {
+        "name": "Rope Ferry"
+      },
+      "Description": {
+        "text": "A cart-sized flat timber ferry is hauled hand over hand along a thick rope strung across the jade-green river between two stone landings by the ferryman, a thin, nervous lizardfolk in an oilskin hat who counts his passengers twice. Fares are 1 Gold a head and 2 with a riding lizard, posted on a board with a drawing of a troll crossed out. The river runs fast and warm here, with steam rising in the mornings. On the east landing, a shallow warm pool lies under the timber stage, half hidden by ferns. Caravan crews and lizards wait their turn on the west bank under a timber shelter. The rope groans in high water, and anything that falls in is carried a long way downstream."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b2c8a4c-3de4-467e-bc41-3fde98b3efc1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wet Gorge",
           "Vent Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3b2c8a4c-3de4-467e-bc41-3fde98b3efc1.png"
-          }
-        },
-        "name": "Rope Ferry"
+        ]
       }
     }
   }

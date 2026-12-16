@@ -3,24 +3,32 @@
     "id": "Oathstone Court",
     "components": {
       "Area": {
-        "description": "The court is a round, high cavern off the Night Bazaar's northern end, its floor a single slab of polished black stone and its walls ringed with tiers of carved seats for the house elders. At its center stands the Oathstone, a waist-high block of gray stone worn smooth on top by ten thousand palms, under a shaft of daylight that falls through a crack reaching up to the canopy. Contracts are sworn with a hand on the stone while a clerk records every word exactly, and the council sits on the first night of each week. At other times the court is empty but for an old guard who corrects visitors' pronunciation of their oaths.",
-        "paths": [
+        "parentLocation": "Duskhollow"
+      },
+      "Name": {
+        "name": "Oathstone Court"
+      },
+      "Description": {
+        "text": "The court is a round, high cavern off the Night Bazaar's northern end, its floor a single slab of polished black stone and its walls ringed with tiers of carved seats for the house elders. At its center stands the Oathstone, a waist-high block of gray stone worn smooth on top by ten thousand palms, under a shaft of daylight that falls through a crack reaching up to the canopy. Contracts are sworn with a hand on the stone while a clerk records every word exactly, and the council sits on the first night of each week. At other times the court is empty but for an old guard who corrects visitors' pronunciation of their oaths."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1f1ddcc-f612-4ce6-887c-8b15adfe2d30.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Night Bazaar",
           "Undervault Library"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1f1ddcc-f612-4ce6-887c-8b15adfe2d30.png"
-          }
-        },
-        "name": "Oathstone Court"
+        ]
       }
     }
   }

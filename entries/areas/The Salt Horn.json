@@ -3,24 +3,32 @@
     "id": "The Salt Horn",
     "components": {
       "Area": {
-        "description": "The Salt Horn is a tavern cut into the cliff above the Customs Quay, its front a row of round, thick green-glass windows overlooking every arriving ship. Inside, the ceiling is bare basalt hung with fishing floats and a huge sea-serpent horn, the tables are old ship's planking, and the long bar is kept by an oni proprietor who stoops under her own doorway. Rooms upstairs are 3 Gold with dinner, the house dish is black-pepper eel noodles and a chalkboard ranks the week's arriving Visitors by how far through the spice they got. Sailors, smugglers who pretend not to be, Army clerks off shift and westerners waiting on a Writ fill it from dusk.",
-        "paths": [
+        "parentLocation": "Port Noctara"
+      },
+      "Name": {
+        "name": "The Salt Horn"
+      },
+      "Description": {
+        "text": "The Salt Horn is a tavern cut into the cliff above the Customs Quay, its front a row of round, thick green-glass windows overlooking every arriving ship. Inside, the ceiling is bare basalt hung with fishing floats and a huge sea-serpent horn, the tables are old ship's planking, and the long bar is kept by an oni proprietor who stoops under her own doorway. Rooms upstairs are 3 Gold with dinner, the house dish is black-pepper eel noodles and a chalkboard ranks the week's arriving Visitors by how far through the spice they got. Sailors, smugglers who pretend not to be, Army clerks off shift and westerners waiting on a Writ fill it from dusk."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa04ff81-1c06-4f3d-9289-c10ea8c4b656.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Customs Quay",
           "Lantern Steps Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa04ff81-1c06-4f3d-9289-c10ea8c4b656.png"
-          }
-        },
-        "name": "The Salt Horn"
+        ]
       }
     }
   }

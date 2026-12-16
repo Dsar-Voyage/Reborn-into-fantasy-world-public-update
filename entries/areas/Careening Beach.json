@@ -3,25 +3,33 @@
     "id": "Careening Beach",
     "components": {
       "Area": {
-        "description": "The sloping beach of shingle and sand on the cove's far side is where ships are hauled over on their sides at low tide by ropes and tackles to scrape the weed and barnacles from their hulls, with crews working in the sun, singing as they use long scrapers and buckets of tar. Tar pots smoke, sailmakers sit on overturned boats, and a driftwood shipwright's shed keeps the tools. Careening is 10 Gold a hull, and the yard keeps a ledger of every ship hauled and its number. Town children collect barnacles for the soup. A ship hauled over without a number on its bow this spring was entered in the ledger in a different hand. Crabs swarm the scraped weed and a hull rolls fast if a rope parts.",
-        "paths": [
+        "parentLocation": "Port Tallyhook"
+      },
+      "Name": {
+        "name": "Careening Beach"
+      },
+      "Description": {
+        "text": "The sloping beach of shingle and sand on the cove's far side is where ships are hauled over on their sides at low tide by ropes and tackles to scrape the weed and barnacles from their hulls, with crews working in the sun, singing as they use long scrapers and buckets of tar. Tar pots smoke, sailmakers sit on overturned boats, and a driftwood shipwright's shed keeps the tools. Careening is 10 Gold a hull, and the yard keeps a ledger of every ship hauled and its number. Town children collect barnacles for the soup. A ship hauled over without a number on its bow this spring was entered in the ledger in a different hand. Crabs swarm the scraped weed and a hull rolls fast if a rope parts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8584fcce-a4b2-4f4c-a414-f6cc2822e279.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Union Quay",
           "The Peg and Patch",
           "Retired Captains' Veranda"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8584fcce-a4b2-4f4c-a414-f6cc2822e279.png"
-          }
-        },
-        "name": "Careening Beach"
+        ]
       }
     }
   }

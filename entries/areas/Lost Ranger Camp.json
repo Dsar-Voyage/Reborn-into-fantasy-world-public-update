@@ -3,24 +3,32 @@
     "id": "Lost Ranger Camp",
     "components": {
       "Area": {
-        "description": "An abandoned rangers' camp occupies a shelf at the hollow's western rim, where three canvas tents have rotted to gray rags on their frames and a hide on four stilts stands over the drop with its shutters open, overlooking the pool. The hide's ladder is sound; the floor holds a stool, a shelf of jars, a spyglass and a ledger of bear counts that ends thirty years ago, and beside the ledger lies a newer journal in a waxed cover, written in a ranger's neat hand and continuing through this autumn. Ferns grow through a cold cooking pit. Rangers on the hide's rota use the newer hide across the hollow and treat this one as a memorial. The stilts creak in wind and the journal's last entry says 'they are counting us properly now'.",
-        "paths": [
+        "parentLocation": "Ironfur Hollow"
+      },
+      "Name": {
+        "name": "Lost Ranger Camp"
+      },
+      "Description": {
+        "text": "An abandoned rangers' camp occupies a shelf at the hollow's western rim, where three canvas tents have rotted to gray rags on their frames and a hide on four stilts stands over the drop with its shutters open, overlooking the pool. The hide's ladder is sound; the floor holds a stool, a shelf of jars, a spyglass and a ledger of bear counts that ends thirty years ago, and beside the ledger lies a newer journal in a waxed cover, written in a ranger's neat hand and continuing through this autumn. Ferns grow through a cold cooking pit. Rangers on the hide's rota use the newer hide across the hollow and treat this one as a memorial. The stilts creak in wind and the journal's last entry says 'they are counting us properly now'."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8704c90-381a-4ed3-8288-04185b328a1c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bear Bathing Pool",
           "Root Cave"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8704c90-381a-4ed3-8288-04185b328a1c.png"
-          }
-        },
-        "name": "Lost Ranger Camp"
+        ]
       }
     }
   }

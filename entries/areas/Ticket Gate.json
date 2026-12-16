@@ -3,24 +3,32 @@
     "id": "Ticket Gate",
     "components": {
       "Area": {
-        "description": "A legion tollbooth of red brick and white stone stands at the tower's foot, with a striped barrier, a ticket window and a bench for the queue beneath a bronze eagle. The clerk sells day tickets at 2 Gold a head, stamps and attunes them on a brass plate set into the counter, and records each party's name. Beside it, the ranking board, a wall of slate boards three stories high on scaffolding, lists every party and its highest floor, with famous names at the top and a long tail of first-timers below. A return circle of white stone is set in the paving inside the arch. Potion sellers, core buyers and Guild clerks keep stalls along the wall. Hazard: arrivals appear in the return circle without warning.",
-        "paths": [
+        "parentLocation": "The Tower of One More Floor"
+      },
+      "Name": {
+        "name": "Ticket Gate"
+      },
+      "Description": {
+        "text": "A legion tollbooth of red brick and white stone stands at the tower's foot, with a striped barrier, a ticket window and a bench for the queue beneath a bronze eagle. The clerk sells day tickets at 2 Gold a head, stamps and attunes them on a brass plate set into the counter, and records each party's name. Beside it, the ranking board, a wall of slate boards three stories high on scaffolding, lists every party and its highest floor, with famous names at the top and a long tail of first-timers below. A return circle of white stone is set in the paving inside the arch. Potion sellers, core buyers and Guild clerks keep stalls along the wall. Hazard: arrivals appear in the return circle without warning."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b52cfc0e-683c-4301-a202-166e9a1dcc16.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Hundred Floors",
           "Rest Landing"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b52cfc0e-683c-4301-a202-166e9a1dcc16.png"
-          }
-        },
-        "name": "Ticket Gate"
+        ]
       }
     }
   }

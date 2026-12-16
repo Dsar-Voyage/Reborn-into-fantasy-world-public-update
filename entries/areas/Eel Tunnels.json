@@ -3,24 +3,32 @@
     "id": "Eel Tunnels",
     "components": {
       "Area": {
-        "description": "Narrow, twisting tunnels of dark red coral are only a single swimmer wide, and the blue glow dims to a dull ember where the water is cold. Holes pock the walls at every height, and moray eels, E rank, arm-thick and longer than a man is tall, strike from them at anything passing, biting and pulling back in a flash of teeth. Parties move single file with a shield or a lantern pole at the front. Old knotted guide strings hang in tatters, and a broken spear is wedged in one hole with an eel still living behind it. Some tunnels end in blank coral that was open last week. The tunnels lead to the Clam Throne by the shortest route, and the eels are thickest just before it.",
-        "paths": [
+        "parentLocation": "The Coral Maze"
+      },
+      "Name": {
+        "name": "Eel Tunnels"
+      },
+      "Description": {
+        "text": "Narrow, twisting tunnels of dark red coral are only a single swimmer wide, and the blue glow dims to a dull ember where the water is cold. Holes pock the walls at every height, and moray eels, E rank, arm-thick and longer than a man is tall, strike from them at anything passing, biting and pulling back in a flash of teeth. Parties move single file with a shield or a lantern pole at the front. Old knotted guide strings hang in tatters, and a broken spear is wedged in one hole with an eel still living behind it. Some tunnels end in blank coral that was open last week. The tunnels lead to the Clam Throne by the shortest route, and the eels are thickest just before it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b1564ed-91a5-46b5-a110-8adb11482fb6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brain Coral Halls",
           "Giant Clam Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b1564ed-91a5-46b5-a110-8adb11482fb6.png"
-          }
-        },
-        "name": "Eel Tunnels"
+        ]
       }
     }
   }

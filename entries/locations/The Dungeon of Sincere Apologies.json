@@ -3,54 +3,67 @@
     "id": "The Dungeon of Sincere Apologies",
     "components": {
       "Location": {
-        "name": "The Dungeon of Sincere Apologies",
-        "basicInfo": "The Dungeon of Sincere Apologies is a D-rank dungeon of five floors in a narrow basalt gully on the plateau's western rim, 22 km south of the Demon Lord's Castle: most of a day's walk up the Army's gully track or most of a morning by horse. Port Noctara is under a day west-south-west on foot, Basalt Organ Shore two days west down the cliff path, and the Basalt Academy of the Dark Arts a little over a day east. Its core is ashamed of itself. Every trap springs with a chime and a written apology, every monster bows before it attacks, and a party that is hurt finds compensation waiting on the next floor.\n\nThe Adventurer's Guild's eastern Hall registers it and keeps a clerk at a stone post outside the gate, where the clerk stamps cards, sells the floor map for 1 Gold and records who went in. Entry is free with a Guild Card; westerners also need a Writ or their escort, who must enter with them. Parties are capped at six. The Guild grades it D with the continent's extra rank already counted, and its registry entry carries a rare note, 'suitable for nervous parties', which has made it the Visitors' favorite dungeon on the continent.\n\nThe floors run straight down: the Apology Gate, the Regrettable Trap Corridor on the first and second floors, the Sorry Note Gallery on the third, the Compensation Fountain on the fourth, and, on the fifth, the Tea Room, the boss chamber and the gift vault behind it. Monsters include imps and bowing kobolds at the top of E, stone golems and hellhounds at D, and dungeon-born living armor at the top of D on the lower floors. The boss is a basalt gargoyle guardian graded at the edge of C, which bows before every blow and weeps between rounds. Monsters re-form in three days, the fountain refills each dawn, the vault restocks each fortnight and the notes are rewritten every night.\n\nThe fountain pays 2 to 5 Gold to anyone carrying a fresh wound, which the Guild has ruled taxable at a tenth. The vault gives gifts rather than chests: hand-knitted scarves with minor protective enchantments that sell for 40 Gold, tins of biscuits, D cores at 25, and once a silver tea service that fetched 600 in Port Noctara. The clerk buys apology cards from collectors at a copper each.\n\nThe running gag is the bowing. Visitors bow back, the monster bows again, and the Guild has posted a rule at the gate: do not return a bow more than twice, because one party and a golem bowed at each other from noon until the dungeon reset.",
-        "hiddenInfo": "Happening now: the Sorry Note Gallery has changed. For two hundred years its notes apologized for small things, such as a stubbed toe or a ruined cloak; since the last Red Moon the newest notes carry names, forty-one of them, in a careful old Verdanian hand, and each note ends with the same line: 'I was not asked. I am asking now.' A Guild survey party copied them, and the Hall sent the list to the Writ Office, which forwarded it to the Castle archives; the archives have not replied. An Army historian has arrived with a sealed order to close the dungeon before anyone else reads them, and the Guild clerk is stalling her with forms.\n\nThe forty-one names are a Verdanian peace delegation. Two centuries ago a Demon General bound a Dungeon Master to this core and turned the gully into a killing ground for the delegation coming east to sign a truce; the corridor that now chimes and apologizes is the corridor where they died, and the war that followed lasted eleven years. The Dungeon Master died long ago, and the core has never forgiven itself. The delegation's unsigned treaty still lies in the Apology Gift Vault, the one gift the core has never given, because it has never met anyone it thought could deliver the treaty.\n\nIn play: carry the forty-one names to the Visitors' Lodge or the Church before the Army closes the gate; win the gargoyle's trust and receive the treaty, then decide whether to take it to the Castle or to Aurelis; stop a Syndicate crew stripping the vault of scarves to sell in Marisol as 'genuine demon apologies'.",
-        "x": -24,
-        "y": 14,
-        "radius": 5,
-        "region": "Basalt Coast",
-        "complexityType": "complex",
+        "entryAreaId": "Apology Gate",
+        "parentRegion": "Basalt Coast"
+      },
+      "Order": {
+        "order": 173
+      },
+      "Transform": {
+        "position": {
+          "x": -24,
+          "y": 14
+        }
+      },
+      "Name": {
+        "name": "The Dungeon of Sincere Apologies"
+      },
+      "Description": {
+        "text": "The Dungeon of Sincere Apologies is a D-rank dungeon of five floors in a narrow basalt gully on the plateau's western rim, 22 km south of the Demon Lord's Castle: most of a day's walk up the Army's gully track or most of a morning by horse. Port Noctara is under a day west-south-west on foot, Basalt Organ Shore two days west down the cliff path, and the Basalt Academy of the Dark Arts a little over a day east. Its core is ashamed of itself. Every trap springs with a chime and a written apology, every monster bows before it attacks, and a party that is hurt finds compensation waiting on the next floor.\n\nThe Adventurer's Guild's eastern Hall registers it and keeps a clerk at a stone post outside the gate, where the clerk stamps cards, sells the floor map for 1 Gold and records who went in. Entry is free with a Guild Card; westerners also need a Writ or their escort, who must enter with them. Parties are capped at six. The Guild grades it D with the continent's extra rank already counted, and its registry entry carries a rare note, 'suitable for nervous parties', which has made it the Visitors' favorite dungeon on the continent.\n\nThe floors run straight down: the Apology Gate, the Regrettable Trap Corridor on the first and second floors, the Sorry Note Gallery on the third, the Compensation Fountain on the fourth, and, on the fifth, the Tea Room, the boss chamber and the gift vault behind it. Monsters include imps and bowing kobolds at the top of E, stone golems and hellhounds at D, and dungeon-born living armor at the top of D on the lower floors. The boss is a basalt gargoyle guardian graded at the edge of C, which bows before every blow and weeps between rounds. Monsters re-form in three days, the fountain refills each dawn, the vault restocks each fortnight and the notes are rewritten every night.\n\nThe fountain pays 2 to 5 Gold to anyone carrying a fresh wound, which the Guild has ruled taxable at a tenth. The vault gives gifts rather than chests: hand-knitted scarves with minor protective enchantments that sell for 40 Gold, tins of biscuits, D cores at 25, and once a silver tea service that fetched 600 in Port Noctara. The clerk buys apology cards from collectors at a copper each.\n\nThe running gag is the bowing. Visitors bow back, the monster bows again, and the Guild has posted a rule at the gate: do not return a bow more than twice, because one party and a golem bowed at each other from noon until the dungeon reset."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the Sorry Note Gallery has changed. For two hundred years its notes apologized for small things, such as a stubbed toe or a ruined cloak; since the last Red Moon the newest notes carry names, forty-one of them, in a careful old Verdanian hand, and each note ends with the same line: 'I was not asked. I am asking now.' A Guild survey party copied them, and the Hall sent the list to the Writ Office, which forwarded it to the Castle archives; the archives have not replied. An Army historian has arrived with a sealed order to close the dungeon before anyone else reads them, and the Guild clerk is stalling her with forms.\n\nThe forty-one names are a Verdanian peace delegation. Two centuries ago a Demon General bound a Dungeon Master to this core and turned the gully into a killing ground for the delegation coming east to sign a truce; the corridor that now chimes and apologizes is the corridor where they died, and the war that followed lasted eleven years. The Dungeon Master died long ago, and the core has never forgiven itself. The delegation's unsigned treaty still lies in the Apology Gift Vault, the one gift the core has never given, because it has never met anyone it thought could deliver the treaty.\n\nIn play: carry the forty-one names to the Visitors' Lodge or the Church before the Army closes the gate; win the gargoyle's trust and receive the treaty, then decide whether to take it to the Castle or to Aurelis; stop a Syndicate crew stripping the vault of scarves to sell in Marisol as 'genuine demon apologies'."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d71cf22-1318-4264-b055-55e202912a3d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "narrow basalt gully at dusk",
           "doorway carved with an apology",
           "bowing stone gargoyle",
           "walls papered with handwritten notes",
           "glowing healing fountain"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d71cf22-1318-4264-b055-55e202912a3d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Apology Gate": true,
-          "Regrettable Trap Corridor": true,
-          "Sorry Note Gallery": true,
-          "Compensation Fountain": true,
-          "Tea Room": true,
-          "Remorseful Core Chamber": true,
-          "Apology Gift Vault": true
-        }
+        ]
       },
-      "Order": {
-        "order": 173
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

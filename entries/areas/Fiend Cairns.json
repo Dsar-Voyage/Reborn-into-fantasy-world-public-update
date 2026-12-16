@@ -3,25 +3,33 @@
     "id": "Fiend Cairns",
     "components": {
       "Area": {
-        "description": "High on the central ridges, the horned fiends mark their ground with cairns of black basalt, some taller than a rider, built of slabs no person could lift and stacked with real care, each topped with a single bleached horn. Gray scrub grows thick between them and ash lies in the hollows. Horned fiends, B rank and a rank harder here, sit beside the cairns at dawn and dusk, rumbling to one another, and charge whoever touches a stone. Bounty hunters with long spears stalk the ridgeline, while Academy students sketch the cairns from a safe distance. Several cairns have been abandoned this month and lean, half-fallen. The ground near them is churned by heavy hooves, and fresh tracks lead down toward the orchard, every one pointing the same way.",
-        "paths": [
+        "parentLocation": "Horned Fiend Hills"
+      },
+      "Name": {
+        "name": "Fiend Cairns"
+      },
+      "Description": {
+        "text": "High on the central ridges, the horned fiends mark their ground with cairns of black basalt, some taller than a rider, built of slabs no person could lift and stacked with real care, each topped with a single bleached horn. Gray scrub grows thick between them and ash lies in the hollows. Horned fiends, B rank and a rank harder here, sit beside the cairns at dawn and dusk, rumbling to one another, and charge whoever touches a stone. Bounty hunters with long spears stalk the ridgeline, while Academy students sketch the cairns from a safe distance. Several cairns have been abandoned this month and lean, half-fallen. The ground near them is churned by heavy hooves, and fresh tracks lead down toward the orchard, every one pointing the same way."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d90c3af-193c-4bf9-bc2f-d0a4734e415f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hellhound Kennels",
           "Army Firebreak",
           "Burnt Orchard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d90c3af-193c-4bf9-bc2f-d0a4734e415f.png"
-          }
-        },
-        "name": "Fiend Cairns"
+        ]
       }
     }
   }

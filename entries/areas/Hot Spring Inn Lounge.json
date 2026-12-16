@@ -3,25 +3,33 @@
     "id": "Hot Spring Inn Lounge",
     "components": {
       "Area": {
-        "description": "The wide lounge of the Moon Pavilion lies halfway up Souvenir Street, with wooden floors, low tables on woven mats, floor cushions and paper lanterns. A sliding wall stands open on the steam and the red maples, a sunken hearth keeps a kettle warm, and stacks of robes and towels wait by the corridor to the baths. A cold box holds fruit-milk bottles, a battered paddle table hosts table-ball, and a notice board posts the separate men's and women's bath hours. The reception counter features a landlady in a dark robe with two copies of the same room key and a very calm smile. Guests in house robes play cards, doze and argue through the afternoon. The polished floor is slippery in socks.",
-        "paths": [
+        "parentLocation": "Yuhana Hot Spring Town"
+      },
+      "Name": {
+        "name": "Hot Spring Inn Lounge"
+      },
+      "Description": {
+        "text": "The wide lounge of the Moon Pavilion lies halfway up Souvenir Street, with wooden floors, low tables on woven mats, floor cushions and paper lanterns. A sliding wall stands open on the steam and the red maples, a sunken hearth keeps a kettle warm, and stacks of robes and towels wait by the corridor to the baths. A cold box holds fruit-milk bottles, a battered paddle table hosts table-ball, and a notice board posts the separate men's and women's bath hours. The reception counter features a landlady in a dark robe with two copies of the same room key and a very calm smile. Guests in house robes play cards, doze and argue through the afternoon. The polished floor is slippery in socks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43e04d8e-81a9-43a6-afb6-b1f74bf13292.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Open-Air Baths",
           "Souvenir Street",
           "Footbath Promenade"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/43e04d8e-81a9-43a6-afb6-b1f74bf13292.png"
-          }
-        },
-        "name": "Hot Spring Inn Lounge"
+        ]
       }
     }
   }

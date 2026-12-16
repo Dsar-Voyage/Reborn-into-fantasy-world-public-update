@@ -3,25 +3,33 @@
     "id": "Tasting Gallery",
     "components": {
       "Area": {
-        "description": "The long gallery has carved stone benches and oak tables beside a window cut through the cliff, overlooking the terraces and the valley. Rows of tankards hang from hooks and taps of every Kettleforge brew stand along a granite bar under chalked tasting notes: 'nutty', 'autumnal', 'better than Hammerdeep'. A tasting flight of five small cups costs 1 Gold, and visitors are expected to have and state opinions; a tasting clerk writes them down. Guild buyers and foreign merchants use the corner tables. Oddity: a brass plaque by the door lists every guest who has said 'it's fine' about a Kettleforge beer, with dates.",
-        "paths": [
+        "parentLocation": "Kettleforge Hall"
+      },
+      "Name": {
+        "name": "Tasting Gallery"
+      },
+      "Description": {
+        "text": "The long gallery has carved stone benches and oak tables beside a window cut through the cliff, overlooking the terraces and the valley. Rows of tankards hang from hooks and taps of every Kettleforge brew stand along a granite bar under chalked tasting notes: 'nutty', 'autumnal', 'better than Hammerdeep'. A tasting flight of five small cups costs 1 Gold, and visitors are expected to have and state opinions; a tasting clerk writes them down. Guild buyers and foreign merchants use the corner tables. Oddity: a brass plaque by the door lists every guest who has said 'it's fine' about a Kettleforge beer, with dates."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d340f93-eab9-4bb2-ba0b-a337879a6299.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brass Door",
           "Clan Hearth",
           "Mash Tun Cavern"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d340f93-eab9-4bb2-ba0b-a337879a6299.png"
-          }
-        },
-        "name": "Tasting Gallery"
+        ]
       }
     }
   }

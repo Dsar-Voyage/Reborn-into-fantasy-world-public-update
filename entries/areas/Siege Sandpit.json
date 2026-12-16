@@ -3,24 +3,32 @@
     "id": "Siege Sandpit",
     "components": {
       "Area": {
-        "description": "A parade-ground-sized pit of yellow sand lies sunk between two bastions, with model walls of brick and timber, siege towers, earthworks and a scale castle in its center. Cadets dig mines and countermines with spades and props in timed exercises, while the instructors defend, and win. Hired adventurers play the enemy at 20 Gold a day. Sand collapses, buried props and lost spades make it treacherous. At the north end, under a timber hatch half buried in sand, an old brick tunnel mouth leads into the real countermines of the old wars. Hazard: a collapsing mine buries cadets every season and the dig-out drill is the Collegium's most practiced exercise.",
-        "paths": [
+        "parentLocation": "Imperial Collegium of War"
+      },
+      "Name": {
+        "name": "Siege Sandpit"
+      },
+      "Description": {
+        "text": "A parade-ground-sized pit of yellow sand lies sunk between two bastions, with model walls of brick and timber, siege towers, earthworks and a scale castle in its center. Cadets dig mines and countermines with spades and props in timed exercises, while the instructors defend, and win. Hired adventurers play the enemy at 20 Gold a day. Sand collapses, buried props and lost spades make it treacherous. At the north end, under a timber hatch half buried in sand, an old brick tunnel mouth leads into the real countermines of the old wars. Hazard: a collapsing mine buries cadets every season and the dig-out drill is the Collegium's most practiced exercise."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b03231be-3c8c-4f0d-beea-cbbd7075d245.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lecture Amphitheatre",
           "Battle-Mage Range"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b03231be-3c8c-4f0d-beea-cbbd7075d245.png"
-          }
-        },
-        "name": "Siege Sandpit"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "The Polite Sign",
     "components": {
       "Area": {
-        "description": "The man-tall carved oak sign stands on a post at the field path's head, painted cream with green letters reading 'Please do not start anything' in Verdanian above and in flowing elven script below, with a small carved acorn and a small carved stag at the corners. Both peoples repaint it every spring on the same day, and the elven line has been corrected so often that the wood is grooved. A bench faces it, and the grass around it is the most carefully mown on the Border, cut into a circle like a rug. Travelers stop to read it; couples picnic beside it because it is the one place no family can object to. Anyone who raises a weapon within sight of it is escorted off the strip by rangers and hedgers together.",
-        "paths": [
+        "parentLocation": "The Courtesy Strip"
+      },
+      "Name": {
+        "name": "The Polite Sign"
+      },
+      "Description": {
+        "text": "The man-tall carved oak sign stands on a post at the field path's head, painted cream with green letters reading 'Please do not start anything' in Verdanian above and in flowing elven script below, with a small carved acorn and a small carved stag at the corners. Both peoples repaint it every spring on the same day, and the elven line has been corrected so often that the wood is grooved. A bench faces it, and the grass around it is the most carefully mown on the Border, cut into a circle like a rug. Travelers stop to read it; couples picnic beside it because it is the one place no family can object to. Anyone who raises a weapon within sight of it is escorted off the strip by rangers and hedgers together."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7204e904-5537-40e4-a2b1-c3acda52cef6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bell Post",
           "Hedge Line",
           "Mowers' Shed"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7204e904-5537-40e4-a2b1-c3acda52cef6.png"
-          }
-        },
-        "name": "The Polite Sign"
+        ]
       }
     }
   }

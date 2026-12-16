@@ -3,25 +3,33 @@
     "id": "Divers' Pocket",
     "components": {
       "Area": {
-        "description": "A sealed stone chamber lies off the fifth floor, its door fitted by the Guild with a bronze hatch and a rubber seal, and it is the only room below the bell the dungeon keeps monster-free. The hulk's second air hose ends here in a hissing brass rose and a lamp burns all day. The Guild stocks it with blankets in oilcloth, hard biscuits, fresh water in kegs, spare breathing charms at hulk prices, a medicine chest and a slate for messages to the surface, which a porter swims up twice a day. Damp socks hang from every hook. The walls are painted with the dive-master's safety rules in large letters and a staff of music that corrects the most common wrong note. Above the hatch a crack in the stone weeps, slowly, and someone has drawn a face around it.",
-        "paths": [
+        "parentLocation": "Seamount Bell"
+      },
+      "Name": {
+        "name": "Divers' Pocket"
+      },
+      "Description": {
+        "text": "A sealed stone chamber lies off the fifth floor, its door fitted by the Guild with a bronze hatch and a rubber seal, and it is the only room below the bell the dungeon keeps monster-free. The hulk's second air hose ends here in a hissing brass rose and a lamp burns all day. The Guild stocks it with blankets in oilcloth, hard biscuits, fresh water in kegs, spare breathing charms at hulk prices, a medicine chest and a slate for messages to the surface, which a porter swims up twice a day. Damp socks hang from every hook. The walls are painted with the dive-master's safety rules in large letters and a staff of music that corrects the most common wrong note. Above the hatch a crack in the stone weeps, slowly, and someone has drawn a face around it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a06255fd-d513-47af-a322-8d93bef0ed01.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bell Mouth",
           "Air Pocket Halls",
           "Pressure Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a06255fd-d513-47af-a322-8d93bef0ed01.png"
-          }
-        },
-        "name": "Divers' Pocket"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Break Room",
     "components": {
       "Area": {
-        "description": "Off the Grievance Hall is a warm, low room with whitewashed walls, a black iron stove, a great dented copper kettle that never quite stops steaming, a long bench and a scrubbed table with mugs hung on pegs by name. Over the door hangs a carved oak sign: The break is sacred. Tea is free to members and a copper to anyone else, oat cakes the same, and crew stew is 1 Gold a bowl at noon. Orc reapers sit with their boots off and goblins nap on the bench, while a rule forbids all business talk. A clock with a painted bell face counts the quarter-hour. Interrupting a member on break is a finable grievance and the fine is double for a farmer.",
-        "paths": [
+        "parentLocation": "Tuskhand Union Hall"
+      },
+      "Name": {
+        "name": "Break Room"
+      },
+      "Description": {
+        "text": "Off the Grievance Hall is a warm, low room with whitewashed walls, a black iron stove, a great dented copper kettle that never quite stops steaming, a long bench and a scrubbed table with mugs hung on pegs by name. Over the door hangs a carved oak sign: The break is sacred. Tea is free to members and a copper to anyone else, oat cakes the same, and crew stew is 1 Gold a bowl at noon. Orc reapers sit with their boots off and goblins nap on the bench, while a rule forbids all business talk. A clock with a painted bell face counts the quarter-hour. Interrupting a member on break is a finable grievance and the fine is double for a farmer."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8a027db-3dbd-48bf-8e09-d767ad5b1962.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tuskhand Grievance Hall",
           "Strike Bell"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e8a027db-3dbd-48bf-8e09-d767ad5b1962.png"
-          }
-        },
-        "name": "Break Room"
+        ]
       }
     }
   }

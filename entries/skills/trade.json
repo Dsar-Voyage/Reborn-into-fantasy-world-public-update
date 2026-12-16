@@ -3,15 +3,18 @@
     "id": "trade",
     "components": {
       "Skill": {
-        "name": "trade",
         "attribute": "charisma",
-        "type": "utility",
-        "description": "Used to buy, sell and haggle: pricing goods, reading a market, running a shop, negotiating a merchant contract and judging what a dungeon haul will fetch. Covers money sense and the Quill and Ledger.\nNot: reading the item's stats (appraisal); persuasion not about money (persuasion); stealing it instead (thievery); making the stock (crafting, farming).\nSimple: haggling a potion down two Gold, selling goblin ears to the Guild at fair rate, buying rations unswindled.\nModerate: selling a dungeon haul to the right buyer for double, winning exclusive supply with the Alchemists' Circle, pricing mayonnaise for a market that has never seen it.\nHard: cornering the Capital's grain market before a famine, out-trading the Merchant's Guild chairman, selling the Demon Lord's Army its own supplies.",
-        "startingItems": []
+        "type": "utility"
       },
       "Template": {},
       "Order": {
         "order": 40
+      },
+      "Name": {
+        "name": "trade"
+      },
+      "Description": {
+        "text": "Used to buy, sell and haggle: pricing goods, reading a market, running a shop, negotiating a merchant contract and judging what a dungeon haul will fetch. Covers money sense and the Quill and Ledger.\nNot: reading the item's stats (appraisal); persuasion not about money (persuasion); stealing it instead (thievery); making the stock (crafting, farming).\nSimple: haggling a potion down two Gold, selling goblin ears to the Guild at fair rate, buying rations unswindled.\nModerate: selling a dungeon haul to the right buyer for double, winning exclusive supply with the Alchemists' Circle, pricing mayonnaise for a market that has never seen it.\nHard: cornering the Capital's grain market before a famine, out-trading the Merchant's Guild chairman, selling the Demon Lord's Army its own supplies."
       }
     }
   }

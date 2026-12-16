@@ -3,25 +3,33 @@
     "id": "Pressure Galleries",
     "components": {
       "Area": {
-        "description": "Floors six to ten form long galleries descending the seamount's flank, fully flooded and darker with every stair, where the sea's weight presses on the ears and squeezes plate armor until it creaks. The walls are carved with processions of merfolk carrying pearls toward the deep. Shock eels (C) nest in the cracks and ghost jellyfish (C) hang in the stairwells like lanterns, their stinging threads hard to see. Anglerfish (B) hunt the lower galleries by dangling their lures in dead ends where parties look for treasure. Divers wear breathing charms, weighted boots and a cord linking them to their partners, and hum to clear their ears. A diver who drops below the tenth-floor marker without a pressure ward feels their charm go cold and has about a minute.",
-        "paths": [
+        "parentLocation": "Seamount Bell"
+      },
+      "Name": {
+        "name": "Pressure Galleries"
+      },
+      "Description": {
+        "text": "Floors six to ten form long galleries descending the seamount's flank, fully flooded and darker with every stair, where the sea's weight presses on the ears and squeezes plate armor until it creaks. The walls are carved with processions of merfolk carrying pearls toward the deep. Shock eels (C) nest in the cracks and ghost jellyfish (C) hang in the stairwells like lanterns, their stinging threads hard to see. Anglerfish (B) hunt the lower galleries by dangling their lures in dead ends where parties look for treasure. Divers wear breathing charms, weighted boots and a cord linking them to their partners, and hum to clear their ears. A diver who drops below the tenth-floor marker without a pressure ward feels their charm go cold and has about a minute."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ecd5c90c-27a6-4a19-a1ca-2e72b9dfbcf5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Air Pocket Halls",
           "Anglerfish Lanterns",
           "Divers' Pocket"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ecd5c90c-27a6-4a19-a1ca-2e72b9dfbcf5.png"
-          }
-        },
-        "name": "Pressure Galleries"
+        ]
       }
     }
   }

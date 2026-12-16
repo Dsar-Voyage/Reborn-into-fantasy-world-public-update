@@ -3,55 +3,68 @@
     "id": "Kettleforge Hall",
     "components": {
       "Location": {
-        "name": "Kettleforge Hall",
-        "basicInfo": "Kettleforge Hall is the brewing hall of the Ironhold Clans, second of the nine halls by age and, by its own reckoning, first by flavor: a town of about five thousand dwarves cut into a granite massif in the northwest of the Ironhold Mountains, above terraces of barley and hops that step down the sunny slopes in green and gold. Steam rises from vents in the cliff all year, and the whole valley smells of malt. The Brewmaster-Thane of the brewing clan rules the hall from the Clan Hearth, and a Merchant's Guild factor keeps an office by the cart-rail platform and buys barrels by the hundred.\n\nHammerdeep Hall is two and a half days southeast by the carters' mule wagon along the cart-rail road, at 3 Gold a seat, with passengers riding in the wagon and never in the rail carts; the mine-cart post carries letters to Rattlecart Junction, under a day south on foot, in a few hours for a copper. Rustgear Deepworks lies a day and a half's walk south, the miners' ice-stairs to the Eyrie of the Ninth Wing climb two days north, and Arcanum Foundry is two days west on foot over the ridges. Glacier ice from the high peaks arrives by sledge and rail every week, because Kettleforge chills everything.\n\nIts beer is ranked second only to Ironhold Black in the Moot's annual tasting register, a ranking Kettleforge has contested in writing every year for six hundred years, in letters now bound in forty volumes. Its own brews are Kettleforge Amber, Old Grudge Stout and a pale summer ale the Thane calls 'for visitors'. A tankard costs 1 Gold, a tasting flight 1, a barrel for a wedding 40, a bed with dinner 3. It is also famous for the Grudge Archive, four thousand grudges engraved on brass plates and indexed by clan, date and severity, where anyone may file one for 1 Gold, and a grudge once filed lasts until it is settled, apologized for or matures.\n\nVisitors meet brewers in leather aprons with oars on their shoulders, hop pickers from the terraces, cart-rail carters, Guild buyers, Imperial and Verdanian buyers pretending not to know each other, archive clerks with brass styluses, and dwarves of every clan come to file, check or read out grudges. Monsters are rare inside: rock-eaters in the old cellars (E) and a cave bat swarm in summer; outside, goblins raid the hop terraces (E) and ogres come down for barrels (C). Play here is barrel escort, terrace defense, tasting judgment, archive research and the clan politics of beer. The running gag is that everyone has opinions about beer and is expected to state them; a guest who calls a brew 'fine' is quietly filed.",
-        "hiddenInfo": "Happening now: a grudge filed against Hammerdeep Hall six hundred years ago matures at the next new moon, nine days away, and clan law requires a matured grudge to be settled by contest, combat or gift. The plate records that Hammerdeep's brewmaster called Kettleforge's feast beer 'adequate'. The Thane wants a brewing contest, because victory would put Kettleforge first by law, but a contest needs a neutral judge who has tasted neither hall's beer, and in Ironhold that means an outsider. Hammerdeep would prefer combat, and its champion is already on the road.\n\nStructurally, the humming barrel at the back of the Barrel Vaults is the original feast cask, still sealed, and the hum comes from its yeast, alive after six centuries. Nobody has dared open it, because if it is in fact merely adequate the grudge collapses and Kettleforge's six-hundred-year complaint becomes a six-hundred-year mistake. Second, the Archive is quietly the Clans' real stock market. Grudges can be sold, and the Merchant's Guild factor has been buying matured and maturing grudges from poor families at 5 to 50 Gold each for twenty years. The Guild now holds three hundred of them, enough to demand settlement from half the halls in Ironhold on the same day.\n\nIn play: the party can serve as the neutral judge of the contest, and survive both halls' attempts to influence an honest palate; open the humming barrel, taste it, and decide what to tell the Thane; trace the factor's grudge purchases through the Archive's index before the Guild calls them in.",
-        "x": -44,
-        "y": 44,
-        "radius": 5,
-        "region": "Ironhold Mountains",
-        "complexityType": "complex",
+        "entryAreaId": "Brass Door",
+        "parentRegion": "Ironhold Mountains"
+      },
+      "Order": {
+        "order": 58
+      },
+      "Transform": {
+        "position": {
+          "x": -44,
+          "y": 44
+        }
+      },
+      "Name": {
+        "name": "Kettleforge Hall"
+      },
+      "Description": {
+        "text": "Kettleforge Hall is the brewing hall of the Ironhold Clans, second of the nine halls by age and, by its own reckoning, first by flavor: a town of about five thousand dwarves cut into a granite massif in the northwest of the Ironhold Mountains, above terraces of barley and hops that step down the sunny slopes in green and gold. Steam rises from vents in the cliff all year, and the whole valley smells of malt. The Brewmaster-Thane of the brewing clan rules the hall from the Clan Hearth, and a Merchant's Guild factor keeps an office by the cart-rail platform and buys barrels by the hundred.\n\nHammerdeep Hall is two and a half days southeast by the carters' mule wagon along the cart-rail road, at 3 Gold a seat, with passengers riding in the wagon and never in the rail carts; the mine-cart post carries letters to Rattlecart Junction, under a day south on foot, in a few hours for a copper. Rustgear Deepworks lies a day and a half's walk south, the miners' ice-stairs to the Eyrie of the Ninth Wing climb two days north, and Arcanum Foundry is two days west on foot over the ridges. Glacier ice from the high peaks arrives by sledge and rail every week, because Kettleforge chills everything.\n\nIts beer is ranked second only to Ironhold Black in the Moot's annual tasting register, a ranking Kettleforge has contested in writing every year for six hundred years, in letters now bound in forty volumes. Its own brews are Kettleforge Amber, Old Grudge Stout and a pale summer ale the Thane calls 'for visitors'. A tankard costs 1 Gold, a tasting flight 1, a barrel for a wedding 40, a bed with dinner 3. It is also famous for the Grudge Archive, four thousand grudges engraved on brass plates and indexed by clan, date and severity, where anyone may file one for 1 Gold, and a grudge once filed lasts until it is settled, apologized for or matures.\n\nVisitors meet brewers in leather aprons with oars on their shoulders, hop pickers from the terraces, cart-rail carters, Guild buyers, Imperial and Verdanian buyers pretending not to know each other, archive clerks with brass styluses, and dwarves of every clan come to file, check or read out grudges. Monsters are rare inside: rock-eaters in the old cellars (E) and a cave bat swarm in summer; outside, goblins raid the hop terraces (E) and ogres come down for barrels (C). Play here is barrel escort, terrace defense, tasting judgment, archive research and the clan politics of beer. The running gag is that everyone has opinions about beer and is expected to state them; a guest who calls a brew 'fine' is quietly filed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Ironhold Clans",
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a grudge filed against Hammerdeep Hall six hundred years ago matures at the next new moon, nine days away, and clan law requires a matured grudge to be settled by contest, combat or gift. The plate records that Hammerdeep's brewmaster called Kettleforge's feast beer 'adequate'. The Thane wants a brewing contest, because victory would put Kettleforge first by law, but a contest needs a neutral judge who has tasted neither hall's beer, and in Ironhold that means an outsider. Hammerdeep would prefer combat, and its champion is already on the road.\n\nStructurally, the humming barrel at the back of the Barrel Vaults is the original feast cask, still sealed, and the hum comes from its yeast, alive after six centuries. Nobody has dared open it, because if it is in fact merely adequate the grudge collapses and Kettleforge's six-hundred-year complaint becomes a six-hundred-year mistake. Second, the Archive is quietly the Clans' real stock market. Grudges can be sold, and the Merchant's Guild factor has been buying matured and maturing grudges from poor families at 5 to 50 Gold each for twenty years. The Guild now holds three hundred of them, enough to demand settlement from half the halls in Ironhold on the same day.\n\nIn play: the party can serve as the neutral judge of the contest, and survive both halls' attempts to influence an honest palate; open the humming barrel, taste it, and decide what to tell the Thane; trace the factor's grudge purchases through the Archive's index before the Guild calls them in."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a4b44ebe-f976-47f1-99e0-831b10296f0c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "round brass door in a granite cliff",
           "hop terraces stepping down a valley",
           "steam over copper brewing vats",
           "brass grudge plates on endless shelves",
           "dwarves with oars stirring mash"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a4b44ebe-f976-47f1-99e0-831b10296f0c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Brass Door": true,
-          "Mash Tun Cavern": true,
-          "Tasting Gallery": true,
-          "Grudge Archive": true,
-          "Cart-Rail Platform": true,
-          "Clan Hearth": true,
-          "Barrel Vaults": true
-        }
+        ]
       },
-      "Order": {
-        "order": 58
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Ironhold Clans",
+          "Merchant's Guild"
+        ]
       }
     }
   }

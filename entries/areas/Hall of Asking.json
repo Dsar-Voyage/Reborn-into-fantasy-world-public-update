@@ -3,25 +3,33 @@
     "id": "Hall of Asking",
     "components": {
       "Area": {
-        "description": "The great gatehouse of rust-red stone stands at the Hold's foot where the southern road ends, roofed in black tile and guarded by two oni with iron-studded clubs who mostly give directions. Inside, a long low register desk stands so high the kneeling clerk still looks down on a standing human; beside it are a row of lifting stones from pebble to boulder, a drinking table and a wall of wooden name-plaques reading Throws An Ox, Carries Own Pack and One Cup. The painted Red Iron Club hangs above the desk. Visitors arriving by day are asked their strength and written in, and lift the stones before cheering crowds.",
-        "paths": [
+        "parentLocation": "Red Iron Hold"
+      },
+      "Name": {
+        "name": "Hall of Asking"
+      },
+      "Description": {
+        "text": "The great gatehouse of rust-red stone stands at the Hold's foot where the southern road ends, roofed in black tile and guarded by two oni with iron-studded clubs who mostly give directions. Inside, a long low register desk stands so high the kneeling clerk still looks down on a standing human; beside it are a row of lifting stones from pebble to boulder, a drinking table and a wall of wooden name-plaques reading Throws An Ox, Carries Own Pack and One Cup. The painted Red Iron Club hangs above the desk. Visitors arriving by day are asked their strength and written in, and lift the stones before cheering crowds."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2fe2db64-a55c-4b2e-a2fa-b15e365c6b15.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Thunder Ring",
           "Brewery Terraces",
           "Ironsmoke Forges"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2fe2db64-a55c-4b2e-a2fa-b15e365c6b15.png"
-          }
-        },
-        "name": "Hall of Asking"
+        ]
       }
     }
   }

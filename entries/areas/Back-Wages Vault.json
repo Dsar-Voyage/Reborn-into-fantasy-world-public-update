@@ -3,23 +3,31 @@
     "id": "Back-Wages Vault",
     "components": {
       "Area": {
-        "description": "The treasure vault lies behind the platform, a squat strongroom of riveted iron with a door like a ship's hatch and shelves of iron lockboxes, each stenciled with a golem's work number. Inside the lockboxes lie three centuries of unpaid golem wages in old coin, stacked by year, beside bars of rune-iron, coils of brass wire, spare gears, and a stack of blank pay slips. The coin is real, old Ironhold silver and gold, and the dungeon restocks it monthly. A brass ledger on a lectern records every payment the golems have refused. Hazard: golems arrive within minutes of the door opening to check that nobody is stealing their pay.",
-        "paths": [
-          "Foreman Golem's Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ca6943d-a1ca-4f5e-880f-37e31c2e960e.png"
-          }
-        },
+        "parentLocation": "Rustgear Deepworks"
+      },
+      "Name": {
         "name": "Back-Wages Vault"
+      },
+      "Description": {
+        "text": "The treasure vault lies behind the platform, a squat strongroom of riveted iron with a door like a ship's hatch and shelves of iron lockboxes, each stenciled with a golem's work number. Inside the lockboxes lie three centuries of unpaid golem wages in old coin, stacked by year, beside bars of rune-iron, coils of brass wire, spare gears, and a stack of blank pay slips. The coin is real, old Ironhold silver and gold, and the dungeon restocks it monthly. A brass ledger on a lectern records every payment the golems have refused. Hazard: golems arrive within minutes of the door opening to check that nobody is stealing their pay."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ca6943d-a1ca-4f5e-880f-37e31c2e960e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Foreman Golem's Platform"
+        ]
       }
     }
   }

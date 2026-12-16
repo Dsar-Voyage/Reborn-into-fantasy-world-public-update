@@ -3,23 +3,31 @@
     "id": "Storm Griffin Pasture",
     "components": {
       "Area": {
-        "description": "A high meadow of short wiry grass and blue gentians lies at the ridge's eastern end, a rare flat place among the peaks, strewn with lightning-scorched black rocks and the white stumps of shattered pines. Two storm griffins (A), larger than any at the Eyrie, with slate-gray feathers that crackle with static, have built a nest of torn pine boughs in a hollow at the meadow's center, and the air smells of thunder. A goat track drops from the far edge toward the Fairy Hollows treeline. Lightning strikes whatever moves on the ridge within sight of the nest. Hazard: armor and iron pins draw the bolts, and the scorch marks on the rocks follow the old path exactly.",
-        "paths": [
-          "Halfway Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc4b1a80-546c-4ac7-89c8-4432595338c1.png"
-          }
-        },
+        "parentLocation": "Sawtooth Traverse"
+      },
+      "Name": {
         "name": "Storm Griffin Pasture"
+      },
+      "Description": {
+        "text": "A high meadow of short wiry grass and blue gentians lies at the ridge's eastern end, a rare flat place among the peaks, strewn with lightning-scorched black rocks and the white stumps of shattered pines. Two storm griffins (A), larger than any at the Eyrie, with slate-gray feathers that crackle with static, have built a nest of torn pine boughs in a hollow at the meadow's center, and the air smells of thunder. A goat track drops from the far edge toward the Fairy Hollows treeline. Lightning strikes whatever moves on the ridge within sight of the nest. Hazard: armor and iron pins draw the bolts, and the scorch marks on the rocks follow the old path exactly."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc4b1a80-546c-4ac7-89c8-4432595338c1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Halfway Hut"
+        ]
       }
     }
   }

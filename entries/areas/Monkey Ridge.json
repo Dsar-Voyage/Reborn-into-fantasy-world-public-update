@@ -3,24 +3,32 @@
     "id": "Monkey Ridge",
     "components": {
       "Area": {
-        "description": "A narrow ridge of red pine and gray rock runs out from the crater's western rim, where the pilgrim trail's last switchback passes close to the trees. A troop of about sixty mountain monkeys holds court here, gray-furred and red-faced, sitting on boulders in rank order around a flat rock where their leader, a huge old male, receives tribute. They wait above the trail and rob pilgrims of their lunches with organized precision, two to distract, three to snatch and one to keep watch, and they can open boxes, untie knots and unscrew flasks. They are not monsters and cannot be hunted under shrine law. Fruit buys passage. The ridge path is narrow and drops steeply on both sides, and the monkeys know it.",
-        "paths": [
+        "parentLocation": "Old Grandmother"
+      },
+      "Name": {
+        "name": "Monkey Ridge"
+      },
+      "Description": {
+        "text": "A narrow ridge of red pine and gray rock runs out from the crater's western rim, where the pilgrim trail's last switchback passes close to the trees. A troop of about sixty mountain monkeys holds court here, gray-furred and red-faced, sitting on boulders in rank order around a flat rock where their leader, a huge old male, receives tribute. They wait above the trail and rob pilgrims of their lunches with organized precision, two to distract, three to snatch and one to keep watch, and they can open boxes, untie knots and unscrew flasks. They are not monsters and cannot be hunted under shrine law. Fruit buys passage. The ridge path is narrow and drops steeply on both sides, and the monkeys know it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7910b71c-0e66-4146-beb4-ceb431ab9fa3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grandmother's Shrine",
           "Ash Slope Trail"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7910b71c-0e66-4146-beb4-ceb431ab9fa3.png"
-          }
-        },
-        "name": "Monkey Ridge"
+        ]
       }
     }
   }

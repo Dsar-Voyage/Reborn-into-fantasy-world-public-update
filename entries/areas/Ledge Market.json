@@ -3,25 +3,33 @@
     "id": "Ledge Market",
     "components": {
       "Area": {
-        "description": "The terrace market is cut along the cliff above the river, a long stone shelf of stalls under oiled canvas selling dwarven bread, smoked mountain goat, pepper from the west, wheat flour from the east, rope, crampons, lamp oil and maps of the pass at 3 Gold. An iron chain railing keeps customers from the drop, while the river roars white below. Mornings are busy with carters provisioning, afternoons with haggling in three accents, and in the evening lantern-sellers light the shelf for dwarven families out strolling. A Guild notice board by the stairs posts work for the pass.",
-        "paths": [
+        "parentLocation": "Gatehold"
+      },
+      "Name": {
+        "name": "Ledge Market"
+      },
+      "Description": {
+        "text": "The terrace market is cut along the cliff above the river, a long stone shelf of stalls under oiled canvas selling dwarven bread, smoked mountain goat, pepper from the west, wheat flour from the east, rope, crampons, lamp oil and maps of the pass at 3 Gold. An iron chain railing keeps customers from the drop, while the river roars white below. Mornings are busy with carters provisioning, afternoons with haggling in three accents, and in the evening lantern-sellers light the shelf for dwarven families out strolling. A Guild notice board by the stairs posts work for the pass."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74e3d604-1843-4f80-b092-5e06d263edd1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Toll Hall",
           "Smithy Row",
           "Two Flags Taproom"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74e3d604-1843-4f80-b092-5e06d263edd1.png"
-          }
-        },
-        "name": "Ledge Market"
+        ]
       }
     }
   }

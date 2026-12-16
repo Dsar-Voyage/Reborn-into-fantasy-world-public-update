@@ -3,23 +3,31 @@
     "id": "Front of the Queue",
     "components": {
       "Area": {
-        "description": "In a clearing in the grove, the queue rope ends at a wide lacquered counter under a roof of curved bamboo. Behind it stands the Tea Master, a tall spirit of green stems in an apron, with a teacup in each of its many hands. Steam rolls across the floor, and a bell on the counter reads NEXT, though it has never once been rung.",
-        "paths": [
-          "Rest Stop Stools"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7cad29e-d14c-4c5b-a517-b64fd3d7051c.png"
-          }
-        },
+        "parentLocation": "The Bottomless Teacup Queue"
+      },
+      "Name": {
         "name": "Front of the Queue"
+      },
+      "Description": {
+        "text": "In a clearing in the grove, the queue rope ends at a wide lacquered counter under a roof of curved bamboo. Behind it stands the Tea Master, a tall spirit of green stems in an apron, with a teacup in each of its many hands. Steam rolls across the floor, and a bell on the counter reads NEXT, though it has never once been rung."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7cad29e-d14c-4c5b-a517-b64fd3d7051c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Rest Stop Stools"
+        ]
       }
     }
   }

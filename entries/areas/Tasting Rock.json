@@ -3,24 +3,32 @@
     "id": "Tasting Rock",
     "components": {
       "Area": {
-        "description": "A broad, flat rock at the isle's northern tip is smooth as a table and about wrestling-ring size, standing a few meters above the water with the open strait beyond. Crews sit in a circle to taste the sake, a cup per barrel per crew member, solemnly noting each in a ledger, and settle disputes by wrestling in the middle. Grooves worn in the rock by generations of feet mark the ring's edge. Fog banks roll up to it most summer mornings and hide the barges a stone's throw away. The rock is slippery when wet and a wrestler thrown off the wrong side lands in the cold sea, where the crews fish him out and pour him a cup.",
-        "paths": [
+        "parentLocation": "Ricecask Isle"
+      },
+      "Name": {
+        "name": "Tasting Rock"
+      },
+      "Description": {
+        "text": "A broad, flat rock at the isle's northern tip is smooth as a table and about wrestling-ring size, standing a few meters above the water with the open strait beyond. Crews sit in a circle to taste the sake, a cup per barrel per crew member, solemnly noting each in a ledger, and settle disputes by wrestling in the middle. Grooves worn in the rock by generations of feet mark the ring's edge. Fog banks roll up to it most summer mornings and hide the barges a stone's throw away. The rock is slippery when wet and a wrestler thrown off the wrong side lands in the cold sea, where the crews fish him out and pour him a cup."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9728fe60-2439-4fff-b61e-3bd4f541acfd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Barrel Dock",
           "Warming Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9728fe60-2439-4fff-b61e-3bd4f541acfd.png"
-          }
-        },
-        "name": "Tasting Rock"
+        ]
       }
     }
   }

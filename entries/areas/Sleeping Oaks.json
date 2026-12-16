@@ -3,24 +3,32 @@
     "id": "Sleeping Oaks",
     "components": {
       "Area": {
-        "description": "About forty immense oaks form a wide circle around a lawn of short grass and white clover, each trunk ten paces round and coated in moss a hand thick. Their roots break the ground in humps like sleeping animals, ferns crowd the gaps, and shafts of green-gold light fall between the crowns at midday before turning to blue shadow by mid-afternoon. Some trunks have faces, visible after a long enough look, and one or two have their eyes half open. A deep, slow breathing moves the leaves when there is no wind. Elven foresters cross at dawn in silence, deer graze the clover at dusk, and wolves come through in winter and leave quickly.",
-        "paths": [
+        "parentLocation": "Mossback Grove"
+      },
+      "Name": {
+        "name": "Sleeping Oaks"
+      },
+      "Description": {
+        "text": "About forty immense oaks form a wide circle around a lawn of short grass and white clover, each trunk ten paces round and coated in moss a hand thick. Their roots break the ground in humps like sleeping animals, ferns crowd the gaps, and shafts of green-gold light fall between the crowns at midday before turning to blue shadow by mid-afternoon. Some trunks have faces, visible after a long enough look, and one or two have their eyes half open. A deep, slow breathing moves the leaves when there is no wind. Elven foresters cross at dawn in silence, deer graze the clover at dusk, and wolves come through in winter and leave quickly."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45fda694-78aa-4d79-bde7-7444c7b8a1ee.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Walking Cottage",
           "Mandrake Hollow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45fda694-78aa-4d79-bde7-7444c7b8a1ee.png"
-          }
-        },
-        "name": "Sleeping Oaks"
+        ]
       }
     }
   }

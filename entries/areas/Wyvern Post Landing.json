@@ -3,24 +3,32 @@
     "id": "Wyvern Post Landing",
     "components": {
       "Area": {
-        "description": "A broad wooden platform extends over the island's southern edge on black timber struts, with a windsock, a bell, a hut for the two wyvern handlers and two roofed perches where post wyverns rest between flights. Ropes, harnesses and mail sacks hang on pegs; a slate lists flights and cancellations, mostly cancellations. Landing wyverns bring gusts that send hats over the rail. Beside the steps stands the forecast board, with today's chalked forecast in neat Academy script and, under it in a handler's scrawl, the opposite. The Army liaison meets arrivals with a clipboard and a trowel. When the wind shifts, the whole platform hums, and the handlers count the struts.",
-        "paths": [
+        "parentLocation": "Calmeye Sky Island"
+      },
+      "Name": {
+        "name": "Wyvern Post Landing"
+      },
+      "Description": {
+        "text": "A broad wooden platform extends over the island's southern edge on black timber struts, with a windsock, a bell, a hut for the two wyvern handlers and two roofed perches where post wyverns rest between flights. Ropes, harnesses and mail sacks hang on pegs; a slate lists flights and cancellations, mostly cancellations. Landing wyverns bring gusts that send hats over the rail. Beside the steps stands the forecast board, with today's chalked forecast in neat Academy script and, under it in a handler's scrawl, the opposite. The Army liaison meets arrivals with a clipboard and a trowel. When the wind shifts, the whole platform hums, and the handlers count the struts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a2abf5d8-1569-4f2a-9ab8-ce49a31b3b1a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Eye of Calm Meadow",
           "Edge Railings"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a2abf5d8-1569-4f2a-9ab8-ce49a31b3b1a.png"
-          }
-        },
-        "name": "Wyvern Post Landing"
+        ]
       }
     }
   }

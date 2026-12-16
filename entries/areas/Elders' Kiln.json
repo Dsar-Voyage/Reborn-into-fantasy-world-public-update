@@ -3,24 +3,32 @@
     "id": "Elders' Kiln",
     "components": {
       "Area": {
-        "description": "A beehive kiln of pumice and clay stands a little apart from the tents, glowing orange at its mouth day and night, where the elders fire ash into glass beads: gray, black, smoky green and violet, each recording a season of the camp's history in its color and bubbles. The beads hang in long strings from frames around the kiln, three centuries of them, rattling in the wind. A bead-keeper can read them, slowly. The heat is fierce, and the ground around the kiln is baked hard. Visitors may commission a bead of their own visit for 10 Gold. One string, the oldest, hangs in a felt case, and one bead on it is larger than the rest and has something dark sealed inside.",
-        "paths": [
+        "parentLocation": "Pumicefall Camp"
+      },
+      "Name": {
+        "name": "Elders' Kiln"
+      },
+      "Description": {
+        "text": "A beehive kiln of pumice and clay stands a little apart from the tents, glowing orange at its mouth day and night, where the elders fire ash into glass beads: gray, black, smoky green and violet, each recording a season of the camp's history in its color and bubbles. The beads hang in long strings from frames around the kiln, three centuries of them, rattling in the wind. A bead-keeper can read them, slowly. The heat is fierce, and the ground around the kiln is baked hard. Visitors may commission a bead of their own visit for 10 Gold. One string, the oldest, hangs in a felt case, and one bead on it is larger than the rest and has something dark sealed inside."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64e0e4a3-1294-4002-8c5d-aab0d9f89a44.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ash Tasters' Circle",
           "Storm Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/64e0e4a3-1294-4002-8c5d-aab0d9f89a44.png"
-          }
-        },
-        "name": "Elders' Kiln"
+        ]
       }
     }
   }

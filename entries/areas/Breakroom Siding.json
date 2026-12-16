@@ -3,24 +3,32 @@
     "id": "Breakroom Siding",
     "components": {
       "Area": {
-        "description": "At the end of a short dead-end siding stands a little wooden hut with a burning stove, a kettle and a bench, and a notice reading MANDATORY BREAK in Late-Lamp's tidy hand. A single ore cart sits in the siding with its brake on, apparently resting, and it rolls a hand's width aside to make room. No cart on the main line will turn in here, and no monster follows.",
-        "paths": [
+        "parentLocation": "The Runaway Cart's Overtime Line"
+      },
+      "Name": {
+        "name": "Breakroom Siding"
+      },
+      "Description": {
+        "text": "At the end of a short dead-end siding stands a little wooden hut with a burning stove, a kettle and a bench, and a notice reading MANDATORY BREAK in Late-Lamp's tidy hand. A single ore cart sits in the siding with its brake on, apparently resting, and it rolls a hand's width aside to make room. No cart on the main line will turn in here, and no monster follows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57ba1f08-e327-4220-8c58-b2f57429a0ae.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Junction Box Cavern",
           "Terminus Buffer Stop"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57ba1f08-e327-4220-8c58-b2f57429a0ae.png"
-          }
-        },
-        "name": "Breakroom Siding"
+        ]
       }
     }
   }

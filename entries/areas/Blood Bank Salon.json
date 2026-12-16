@@ -3,25 +3,33 @@
     "id": "Blood Bank Salon",
     "components": {
       "Area": {
-        "description": "The pleasant salon has its own side door and is papered in rose-pink with white moldings, set with deep armchairs, little tables and a fire. Donors of every people sit with a sleeve rolled up for a nurse in a white apron to draw a small measure into a crystal vial, then receive tea, biscuits from a silver stand, a framed certificate with a red seal and 5 Gold. The certificate admits the bearer to this salon and the Hall of Portraits for the day. Rows of labeled vials rest in a chilled glass-and-brass cabinet. The rules appear on a card on every table: by consent, by appointment, never more than a cupful. A ledger records every donor by name and the biscuits are excellent, which some donors admit is why they come.",
-        "paths": [
+        "parentLocation": "Crimsonroot Manor"
+      },
+      "Name": {
+        "name": "Blood Bank Salon"
+      },
+      "Description": {
+        "text": "The pleasant salon has its own side door and is papered in rose-pink with white moldings, set with deep armchairs, little tables and a fire. Donors of every people sit with a sleeve rolled up for a nurse in a white apron to draw a small measure into a crystal vial, then receive tea, biscuits from a silver stand, a framed certificate with a red seal and 5 Gold. The certificate admits the bearer to this salon and the Hall of Portraits for the day. Rows of labeled vials rest in a chilled glass-and-brass cabinet. The rules appear on a card on every table: by consent, by appointment, never more than a cupful. A ledger records every donor by name and the biscuits are excellent, which some donors admit is why they come."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/02314bd3-3e44-4c8f-a55f-0c6f597e6e9f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Invitation Gate",
           "Hall of Portraits",
           "Butler's Pantry"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/02314bd3-3e44-4c8f-a55f-0c6f597e6e9f.png"
-          }
-        },
-        "name": "Blood Bank Salon"
+        ]
       }
     }
   }

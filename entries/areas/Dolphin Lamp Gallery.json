@@ -3,24 +3,32 @@
     "id": "Dolphin Lamp Gallery",
     "components": {
       "Area": {
-        "description": "The lighthouse's top story is a round, glass-walled gallery under a copper dome gone green, reached by a worn stone spiral stair, with a mana lamp at its center: a head-sized crystal in a brass cradle, glowing a steady white and turned by clockwork so its beam sweeps the lane. A narrow iron walkway circles the glass with a rail and a view of the whole coastal lane, the sails of the coasting traders, squalls building in the south and dolphins in the swell. A spyglass, a squall flag and a log of ships seen lie on a shelf. The keeper climbs up at dusk and dawn, and visitors pay a copper to look. The walkway is slick with spray and gull droppings, and the wind up here can pull a hat from a head and a person after it.",
-        "paths": [
+        "parentLocation": "Dolphin Light"
+      },
+      "Name": {
+        "name": "Dolphin Lamp Gallery"
+      },
+      "Description": {
+        "text": "The lighthouse's top story is a round, glass-walled gallery under a copper dome gone green, reached by a worn stone spiral stair, with a mana lamp at its center: a head-sized crystal in a brass cradle, glowing a steady white and turned by clockwork so its beam sweeps the lane. A narrow iron walkway circles the glass with a rail and a view of the whole coastal lane, the sails of the coasting traders, squalls building in the south and dolphins in the swell. A spyglass, a squall flag and a log of ships seen lie on a shelf. The keeper climbs up at dusk and dawn, and visitors pay a copper to look. The walkway is slick with spray and gull droppings, and the wind up here can pull a hat from a head and a person after it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/869e1756-4c65-4253-8596-af0146a6f5a4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Keeper's Kitchen",
           "Dolphin Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/869e1756-4c65-4253-8596-af0146a6f5a4.png"
-          }
-        },
-        "name": "Dolphin Lamp Gallery"
+        ]
       }
     }
   }

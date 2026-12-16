@@ -3,24 +3,32 @@
     "id": "Coral Gardens",
     "components": {
       "Area": {
-        "description": "The clear shallows south of Pearl Beach are waist- to head-deep over beds of orange, violet and lemon yellow coral, with seagrass lanes between them and striped fish that nibble ankles. Glass-bottomed punts are hired out from the beach at a copper a look, and snorkels and goggles are rented at the huts. Pearl oysters lie in roped-off beds marked with coral-pink buoys and tended at dawn by the Tide Council's divers. Needle urchins, sea slimes and the odd giant crab drift in from the outer bars and are cleared by whoever holds the quest. In the afternoon the light falls through the water in moving nets; at night the coral glows faint blue.",
-        "paths": [
+        "parentLocation": "Mermaid Lagoon"
+      },
+      "Name": {
+        "name": "Coral Gardens"
+      },
+      "Description": {
+        "text": "The clear shallows south of Pearl Beach are waist- to head-deep over beds of orange, violet and lemon yellow coral, with seagrass lanes between them and striped fish that nibble ankles. Glass-bottomed punts are hired out from the beach at a copper a look, and snorkels and goggles are rented at the huts. Pearl oysters lie in roped-off beds marked with coral-pink buoys and tended at dawn by the Tide Council's divers. Needle urchins, sea slimes and the odd giant crab drift in from the outer bars and are cleared by whoever holds the quest. In the afternoon the light falls through the water in moving nets; at night the coral glows faint blue."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f426f53d-f8da-4c2b-9dee-11fa418cb940.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pearl Beach",
           "Shellspire Village"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f426f53d-f8da-4c2b-9dee-11fa418cb940.png"
-          }
-        },
-        "name": "Coral Gardens"
+        ]
       }
     }
   }

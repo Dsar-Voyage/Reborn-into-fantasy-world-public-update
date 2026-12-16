@@ -3,23 +3,31 @@
     "id": "Carrot Thief's Garden",
     "components": {
       "Area": {
-        "description": "A walled vegetable garden stands on the hills' eastern edge, its flint-and-chalk walls a man's height, topped with broken pots and lined with tin plates that rattle in the wind. Inside the walls are neat raised beds of carrots, cabbages, onions and beans, a rain butt, a stone cottage with a green door and a carrot cellar under a heavy wooden hatch. An old woman in a flowered apron keeps it and defends it nightly with a cast-iron frying pan, which she swings with alarming precision. She sells vegetables and pan-fried rabbit at 1 Gold a plate. Burrow holes are stopped with stones all along the foot of the wall. Her lockpicks hang on a nail by the door with the garden keys and she says they are for the cellar.",
-        "paths": [
-          "Burrow Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26a12963-4dfd-405f-8357-cdf5002a2967.png"
-          }
-        },
+        "parentLocation": "Thumper Warren Hills"
+      },
+      "Name": {
         "name": "Carrot Thief's Garden"
+      },
+      "Description": {
+        "text": "A walled vegetable garden stands on the hills' eastern edge, its flint-and-chalk walls a man's height, topped with broken pots and lined with tin plates that rattle in the wind. Inside the walls are neat raised beds of carrots, cabbages, onions and beans, a rain butt, a stone cottage with a green door and a carrot cellar under a heavy wooden hatch. An old woman in a flowered apron keeps it and defends it nightly with a cast-iron frying pan, which she swings with alarming precision. She sells vegetables and pan-fried rabbit at 1 Gold a plate. Burrow holes are stopped with stones all along the foot of the wall. Her lockpicks hang on a nail by the door with the garden keys and she says they are for the cellar."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26a12963-4dfd-405f-8357-cdf5002a2967.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Burrow Fields"
+        ]
       }
     }
   }

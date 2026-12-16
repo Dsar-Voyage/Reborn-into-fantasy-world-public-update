@@ -3,25 +3,33 @@
     "id": "Drop Exchange",
     "components": {
       "Area": {
-        "description": "The long building's south half, under the Guild's blue banner, is a hall of trestle tables, brass scales, weights, magnifying lenses and locked chests, where Guild assessors weigh drops and pay at the rates on a great slate by the door, half again western prices. A rope down the middle of the floor marks the Army's half, and documents pass across it through a hatch in a wooden screen with a little bell. Parties queue with sacks of cores, horns, hides and crystals and argue over grades. A barred window lets in the purple light of the haze. The stove on the rope line is always warm, though both halves deny lighting it. Anyone who steps over the rope is asked by both halves to step back.",
-        "paths": [
+        "parentLocation": "Haze Market"
+      },
+      "Name": {
+        "name": "Drop Exchange"
+      },
+      "Description": {
+        "text": "The long building's south half, under the Guild's blue banner, is a hall of trestle tables, brass scales, weights, magnifying lenses and locked chests, where Guild assessors weigh drops and pay at the rates on a great slate by the door, half again western prices. A rope down the middle of the floor marks the Army's half, and documents pass across it through a hatch in a wooden screen with a little bell. Parties queue with sacks of cores, horns, hides and crystals and argue over grades. A barred window lets in the purple light of the haze. The stove on the rope line is always warm, though both halves deny lighting it. Anyone who steps over the rope is asked by both halves to step back."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74c2fe9e-bdb4-4f29-a2bb-040c8fcde704.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Permit Queue",
           "Potion Row",
           "Storm Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74c2fe9e-bdb4-4f29-a2bb-040c8fcde704.png"
-          }
-        },
-        "name": "Drop Exchange"
+        ]
       }
     }
   }

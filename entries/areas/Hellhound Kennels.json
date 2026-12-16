@@ -3,24 +3,32 @@
     "id": "Hellhound Kennels",
     "components": {
       "Area": {
-        "description": "A line of low caves runs along a basalt bluff on the hills' northern side, their mouths blackened by smoke and littered with gnawed bones and ash. Inside, the caves run back into warm dark chambers where hellhound packs den, five to nine to a pack, black-furred and red-eyed, with ember breath that lights the straw they drag in. They are graded D in the west and fight at C here, with the pack leader fighting a step higher. Scorched patches mark where hunters tried smoke and regretted it. Bounty hunters and Academy familiar-handlers come for pups, which the Familiar Stables buy; the Army pays 40 Gold a head for adults. The caves are hot enough to sweat in and at night their mouths glow faintly red, so the whole bluff looks awake.",
-        "paths": [
+        "parentLocation": "Horned Fiend Hills"
+      },
+      "Name": {
+        "name": "Hellhound Kennels"
+      },
+      "Description": {
+        "text": "A line of low caves runs along a basalt bluff on the hills' northern side, their mouths blackened by smoke and littered with gnawed bones and ash. Inside, the caves run back into warm dark chambers where hellhound packs den, five to nine to a pack, black-furred and red-eyed, with ember breath that lights the straw they drag in. They are graded D in the west and fight at C here, with the pack leader fighting a step higher. Scorched patches mark where hunters tried smoke and regretted it. Bounty hunters and Academy familiar-handlers come for pups, which the Familiar Stables buy; the Army pays 40 Gold a head for adults. The caves are hot enough to sweat in and at night their mouths glow faintly red, so the whole bluff looks awake."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b2ff764-6712-4642-a44e-0b3b3f5f7f62.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Fiend Cairns",
           "Burnt Orchard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b2ff764-6712-4642-a44e-0b3b3f5f7f62.png"
-          }
-        },
-        "name": "Hellhound Kennels"
+        ]
       }
     }
   }

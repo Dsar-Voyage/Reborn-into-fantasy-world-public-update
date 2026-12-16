@@ -3,54 +3,69 @@
     "id": "Kestrel Lake",
     "components": {
       "Location": {
-        "name": "Kestrel Lake",
-        "basicInfo": "Kestrel Lake is a long, clear lake in the west of the Northroad Vale, running some fifty kilometers northwest between wooded hills, and the resort town of the same name at its southeast end is where the Kingdom's nobility spends the summer. It lies on the North Royal Road two and a half days' ride or three and a half by carriage north of Aurelis, with Lindmere three days further by cart. A lake warden appointed by the Crown keeps the leases and the peace, the Merchant's Guild licenses the boats, and the noble houses whose villas ring the shore believe they run it. The town is built of whitewashed timber, with green shutters, window boxes and a bandstand. The Lakeside Promenade runs along the water through the middle of town; the Swan Boat Jetty and its boat hire jut out from its west end; Kestrel Beach, the swimming beach, curves away to the east; the Villa Shore climbs the wooded slope to the west, gated villa after gated villa; and Heron Islet sits a short row offshore with its little shrine.\n\nRooms at the town's inns cost 3 to 8 Gold, a villa for the season costs about 200, a rowing boat costs 1 Gold an hour and a swan-shaped pedal boat, introduced by a Visitor and now the town's emblem, costs 2. The summer regatta on the last Tenthday of the seventh month brings rowing eights, sailing skiffs, a swan-boat race nobody takes seriously except the nobles, and a fireworks finale over the water. The regatta rulebook has been amended by so many noble houses that it runs to ninety pages and permits, among other things, a 'ceremonial ram'. The swan-boat race has been won eleven years running by an actual swan, E rank, who enters every year and has never been formally disqualified. Swimming is the great summer pastime: swimsuits rented at the bathing huts for half a Gold, sand volleyball, parasols, nobles pretending not to look at commoners and commoners pretending not to notice. Adventurers find work escorting guests, chasing poachers and burglars off villa grounds, hunting the giant pike of the deep water, and finding lost boats and lost heirs. The lake spirit has not been seen in a century, and the town sells spirit charms anyway.",
-        "hiddenInfo": "Happening now: a noble house that wants this summer's regatta canceled, so that its own ball can have the night, has hired Academy students, equipped with a water golem and a dredging barge from its Villa Shore boathouse, to search the deep water off Heron Islet after dark for the royal barge that sank there a century ago with a summer crown aboard. The lake drops a finger's width every night they dig, fish are dying at the north end, and the champion swan has started biting nobles. Structurally, the swan is the lake spirit, and the first villa leases were granted on its terms: the regatta is held every summer in its honor, or the leases lapse and the lake takes its shore back. The bargain sits in the lake warden's strongbox, but the current warden has never read it.",
-        "x": -43,
-        "y": 12,
-        "radius": 5,
-        "region": "Northroad Vale",
-        "complexityType": "complex",
+        "entryAreaId": "Lakeside Promenade",
+        "parentRegion": "Northroad Vale"
+      },
+      "Order": {
+        "order": 11
+      },
+      "Transform": {
+        "position": {
+          "x": -43,
+          "y": 12
+        }
+      },
+      "Name": {
+        "name": "Kestrel Lake"
+      },
+      "Description": {
+        "text": "Kestrel Lake is a long, clear lake in the west of the Northroad Vale, running some fifty kilometers northwest between wooded hills, and the resort town of the same name at its southeast end is where the Kingdom's nobility spends the summer. It lies on the North Royal Road two and a half days' ride or three and a half by carriage north of Aurelis, with Lindmere three days further by cart. A lake warden appointed by the Crown keeps the leases and the peace, the Merchant's Guild licenses the boats, and the noble houses whose villas ring the shore believe they run it. The town is built of whitewashed timber, with green shutters, window boxes and a bandstand. The Lakeside Promenade runs along the water through the middle of town; the Swan Boat Jetty and its boat hire jut out from its west end; Kestrel Beach, the swimming beach, curves away to the east; the Villa Shore climbs the wooded slope to the west, gated villa after gated villa; and Heron Islet sits a short row offshore with its little shrine.\n\nRooms at the town's inns cost 3 to 8 Gold, a villa for the season costs about 200, a rowing boat costs 1 Gold an hour and a swan-shaped pedal boat, introduced by a Visitor and now the town's emblem, costs 2. The summer regatta on the last Tenthday of the seventh month brings rowing eights, sailing skiffs, a swan-boat race nobody takes seriously except the nobles, and a fireworks finale over the water. The regatta rulebook has been amended by so many noble houses that it runs to ninety pages and permits, among other things, a 'ceremonial ram'. The swan-boat race has been won eleven years running by an actual swan, E rank, who enters every year and has never been formally disqualified. Swimming is the great summer pastime: swimsuits rented at the bathing huts for half a Gold, sand volleyball, parasols, nobles pretending not to look at commoners and commoners pretending not to notice. Adventurers find work escorting guests, chasing poachers and burglars off villa grounds, hunting the giant pike of the deep water, and finding lost boats and lost heirs. The lake spirit has not been seen in a century, and the town sells spirit charms anyway."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Verdanian Crown",
-          "Merchant's Guild",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a noble house that wants this summer's regatta canceled, so that its own ball can have the night, has hired Academy students, equipped with a water golem and a dredging barge from its Villa Shore boathouse, to search the deep water off Heron Islet after dark for the royal barge that sank there a century ago with a summer crown aboard. The lake drops a finger's width every night they dig, fish are dying at the north end, and the champion swan has started biting nobles. Structurally, the swan is the lake spirit, and the first villa leases were granted on its terms: the regatta is held every summer in its honor, or the leases lapse and the lake takes its shore back. The bargain sits in the lake warden's strongbox, but the current warden has never read it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2cf54563-48e4-404b-9149-5726f2ed5aeb.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "long clear lake",
           "swan pedal boats",
           "white bandstand promenade",
           "striped bathing huts",
           "noble villas on wooded shore"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2cf54563-48e4-404b-9149-5726f2ed5aeb.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lakeside Promenade": true,
-          "Swan Boat Jetty": true,
-          "Kestrel Beach": true,
-          "Villa Shore": true,
-          "Heron Islet": true
-        }
+        ]
       },
-      "Order": {
-        "order": 11
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Verdanian Crown",
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Shed Scute Hoard",
     "components": {
       "Area": {
-        "description": "The treasure chamber is a dry cave beyond the Dream Chamber, where the dungeon gathers the turtle's shed scutes: door-sized shell plates, stacked against the walls like giant playing cards, amber and brown and gold with the growth rings of centuries showing in the light. Marisol armorers pay 80 Gold a plate, but a plate weighs as much as two people and must be carried out through the caverns between breaths. Small chests re-form among the stacks with pearls, coins and old sailors' rings. The newest scutes are still faintly warm. Scratch marks on the floor show where earlier parties dragged plates out. A stack falls if the wrong plate is pulled, and the cave is quiet, as if listening to the heart.",
-        "paths": [
-          "Dream Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a96aba24-9fe5-4eec-a8e0-2b7e17f28b34.png"
-          }
-        },
+        "parentLocation": "Old Shell Island"
+      },
+      "Name": {
         "name": "Shed Scute Hoard"
+      },
+      "Description": {
+        "text": "The treasure chamber is a dry cave beyond the Dream Chamber, where the dungeon gathers the turtle's shed scutes: door-sized shell plates, stacked against the walls like giant playing cards, amber and brown and gold with the growth rings of centuries showing in the light. Marisol armorers pay 80 Gold a plate, but a plate weighs as much as two people and must be carried out through the caverns between breaths. Small chests re-form among the stacks with pearls, coins and old sailors' rings. The newest scutes are still faintly warm. Scratch marks on the floor show where earlier parties dragged plates out. A stack falls if the wrong plate is pulled, and the cave is quiet, as if listening to the heart."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a96aba24-9fe5-4eec-a8e0-2b7e17f28b34.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Dream Chamber"
+        ]
       }
     }
   }

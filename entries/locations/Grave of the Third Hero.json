@@ -3,51 +3,67 @@
     "id": "Grave of the Third Hero",
     "components": {
       "Location": {
-        "name": "Grave of the Third Hero",
-        "basicInfo": "The Grave of the Third Hero is a mossy stone on a beech-wood hill in the southeast of the Crown Heartland, where the Hero who ended the war three centuries ago is buried and where almost nobody comes. It lies 23 km northeast of Aurelis, half a day by cart on the South Royal Road and then an hour up a lane and a footpath; The Soft Paw and Feather cafe is 36 km west-northwest, Port Town Marisol about 66 km south-southwest, a long day by cart, and Saltrice Village the same distance south-southeast across the farmland. The nearest village is a hamlet of eleven houses at the foot of the hill, with a well, a chapel bell and no sign pointing up.\n\nThe grave is a plain gray stone under a great beech at the hilltop, half covered in moss, with an inscription that misspells the Hero's name, as every scholar who has visited has noted, all four of them. A guestbook in a box on a post receives about one entry a decade; three centuries fill eleven pages. The Grand Cathedral holds the Hero's feast day every year with a choir and a procession in Aurelis, and has, on the evidence, forgotten where the Hero is.\n\nAn elderly caretaker, the latest of a line who have kept the grave since the burial, tends it from a bench beside the stone with a flask of tea, a bag of sweets and the authority of being the only person who turns up. The caretaker pays the hamlet's children in boiled sweets to walk up the hill on Tenthdays and say good morning to the Hero, and clears the brambles from the path once a year, alone, with a billhook. The upkeep fund the Hero left pays the caretaker 3 Gold a year, a sum that was generous three centuries ago. There is nothing to buy. A visitor who signs the guestbook is given a sweet; one who helps clear the path is given two and a cup of tea from the flask.\n\nThe woods around the hill are gentle F-rank country, with horned rabbits in the clearings, slimes in the wet hollows after rain and a forest wolf or two in winter, and the Adventurer's Guild has never posted a request here. The Church, however, has just sent a priest with a spade.\n\nThe running gag is the misspelling. Every few decades a learned visitor offers to have the stone properly recut at their own expense, and the caretaker of the day always refuses, politely and without explanation, and offers a sweet. Pilgrims who know the Hero's true name sometimes leave it written on paper at the foot of the stone; the caretaker gathers the papers up each evening and burns them in the hamlet's bread oven, very respectfully.\n\nVisitors meet the caretaker, the hamlet's children with sticky hands, a beech-wood charcoal burner, the rare scholar, and this month a Church priest, two Knight Order escorts and a cart with a pick in it.",
-        "hiddenInfo": "Happening now: the Grand Cathedral has sent a priest with a writ, a spade, a cart and two knights to dig up the Hero's sword, which the Church records say lies in the grave and which a noble house funding a second Hero Summoning wants ready for a Hero it has not yet summoned. The caretaker has sat down on the grave with the flask and will not move, the knights are embarrassed, and the priest has three days before his superiors ask why the cart is still empty.\n\nStructurally, the Hero did not end the war by winning it. The sword is a holy blade that compels its bearer to keep fighting until its enemy is gone, and halfway through the war the Hero understood that the enemy the blade meant was every demon on the far shore. The Hero walked off the field, buried the sword in this hill with their own hands, and sat down beside it; without its Hero the war stopped, and both sides signed a peace and called it a victory. The name on the stone is misspelled on the Hero's own instruction, so that no one looking for the sword would find the grave. The caretakers have kept that promise, and the reason for it, for three hundred years, and the oldest page of the guestbook is the Hero's own, explaining it.\n\nIn play: persuade the priest, or the caretaker, or both, before the sword comes up; read the first page of the guestbook and decide who else should read it; or follow the cart to Aurelis if it leaves full, and learn who wants a sword that will not let its Hero stop.",
-        "x": 24,
-        "y": -13,
-        "radius": 2,
-        "region": "Crown Heartland",
-        "complexityType": "simple",
+        "entryAreaId": "The Mossy Stone",
+        "parentRegion": "Crown Heartland"
+      },
+      "Order": {
+        "order": 118
+      },
+      "Transform": {
+        "position": {
+          "x": 24,
+          "y": -13
+        }
+      },
+      "Name": {
+        "name": "Grave of the Third Hero"
+      },
+      "Description": {
+        "text": "The Grave of the Third Hero is a mossy stone on a beech-wood hill in the southeast of the Crown Heartland, where the Hero who ended the war three centuries ago is buried and where almost nobody comes. It lies 23 km northeast of Aurelis, half a day by cart on the South Royal Road and then an hour up a lane and a footpath; The Soft Paw and Feather cafe is 36 km west-northwest, Port Town Marisol about 66 km south-southwest, a long day by cart, and Saltrice Village the same distance south-southeast across the farmland. The nearest village is a hamlet of eleven houses at the foot of the hill, with a well, a chapel bell and no sign pointing up.\n\nThe grave is a plain gray stone under a great beech at the hilltop, half covered in moss, with an inscription that misspells the Hero's name, as every scholar who has visited has noted, all four of them. A guestbook in a box on a post receives about one entry a decade; three centuries fill eleven pages. The Grand Cathedral holds the Hero's feast day every year with a choir and a procession in Aurelis, and has, on the evidence, forgotten where the Hero is.\n\nAn elderly caretaker, the latest of a line who have kept the grave since the burial, tends it from a bench beside the stone with a flask of tea, a bag of sweets and the authority of being the only person who turns up. The caretaker pays the hamlet's children in boiled sweets to walk up the hill on Tenthdays and say good morning to the Hero, and clears the brambles from the path once a year, alone, with a billhook. The upkeep fund the Hero left pays the caretaker 3 Gold a year, a sum that was generous three centuries ago. There is nothing to buy. A visitor who signs the guestbook is given a sweet; one who helps clear the path is given two and a cup of tea from the flask.\n\nThe woods around the hill are gentle F-rank country, with horned rabbits in the clearings, slimes in the wet hollows after rain and a forest wolf or two in winter, and the Adventurer's Guild has never posted a request here. The Church, however, has just sent a priest with a spade.\n\nThe running gag is the misspelling. Every few decades a learned visitor offers to have the stone properly recut at their own expense, and the caretaker of the day always refuses, politely and without explanation, and offers a sweet. Pilgrims who know the Hero's true name sometimes leave it written on paper at the foot of the stone; the caretaker gathers the papers up each evening and burns them in the hamlet's bread oven, very respectfully.\n\nVisitors meet the caretaker, the hamlet's children with sticky hands, a beech-wood charcoal burner, the rare scholar, and this month a Church priest, two Knight Order escorts and a cart with a pick in it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Holy Church of the Goddess"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the Grand Cathedral has sent a priest with a writ, a spade, a cart and two knights to dig up the Hero's sword, which the Church records say lies in the grave and which a noble house funding a second Hero Summoning wants ready for a Hero it has not yet summoned. The caretaker has sat down on the grave with the flask and will not move, the knights are embarrassed, and the priest has three days before his superiors ask why the cart is still empty.\n\nStructurally, the Hero did not end the war by winning it. The sword is a holy blade that compels its bearer to keep fighting until its enemy is gone, and halfway through the war the Hero understood that the enemy the blade meant was every demon on the far shore. The Hero walked off the field, buried the sword in this hill with their own hands, and sat down beside it; without its Hero the war stopped, and both sides signed a peace and called it a victory. The name on the stone is misspelled on the Hero's own instruction, so that no one looking for the sword would find the grave. The caretakers have kept that promise, and the reason for it, for three hundred years, and the oldest page of the guestbook is the Hero's own, explaining it.\n\nIn play: persuade the priest, or the caretaker, or both, before the sword comes up; read the first page of the guestbook and decide who else should read it; or follow the cart to Aurelis if it leaves full, and learn who wants a sword that will not let its Hero stop."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b29e47b-3d82-45b6-89b3-f35a669170ce.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "mossy grey grave stone under a beech tree",
           "elderly caretaker on a bench with a flask",
           "bramble-choked hillside path",
           "guestbook in a box on a post",
           "priest with a spade and two embarrassed knights"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b29e47b-3d82-45b6-89b3-f35a669170ce.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Mossy Stone": true,
-          "Caretaker's Bench": true,
-          "Overgrown Path": true,
-          "The Unread Guestbook": true
-        }
+        ]
       },
-      "Order": {
-        "order": 118
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Holy Church of the Goddess"
+        ]
       }
     }
   }

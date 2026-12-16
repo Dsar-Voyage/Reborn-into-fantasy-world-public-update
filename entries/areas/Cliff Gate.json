@@ -3,23 +3,31 @@
     "id": "Cliff Gate",
     "components": {
       "Area": {
-        "description": "At the eastern mouth of the town, the pass walls lean in and a sixty-foot iron gate, studded with head-sized bolts and painted with the gate clan's mark, stands open across the road on a mill-sized hinge-wheel. Guard galleries are cut into the rock on both sides, manned by dwarven crossbowmen in iron caps, and a brass horn sounds whenever a caravan is sighted. At the dawn bell the dwarves make a show of hauling on chains; at dusk a great roll of canvas is lowered from the galleries across the gap and the gate is declared closed. Carters queue from first light and trade road news.",
-        "paths": [
-          "Toll Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5640cc20-73a4-44a3-8da1-8ee3b31b3b69.png"
-          }
-        },
+        "parentLocation": "Gatehold"
+      },
+      "Name": {
         "name": "Cliff Gate"
+      },
+      "Description": {
+        "text": "At the eastern mouth of the town, the pass walls lean in and a sixty-foot iron gate, studded with head-sized bolts and painted with the gate clan's mark, stands open across the road on a mill-sized hinge-wheel. Guard galleries are cut into the rock on both sides, manned by dwarven crossbowmen in iron caps, and a brass horn sounds whenever a caravan is sighted. At the dawn bell the dwarves make a show of hauling on chains; at dusk a great roll of canvas is lowered from the galleries across the gap and the gate is declared closed. Carters queue from first light and trade road news."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5640cc20-73a4-44a3-8da1-8ee3b31b3b69.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Toll Hall"
+        ]
       }
     }
   }

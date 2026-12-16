@@ -3,56 +3,68 @@
     "id": "Port Tallyhook",
     "components": {
       "Location": {
-        "name": "Port Tallyhook",
-        "basicInfo": "Port Tallyhook is a pirate haven on a rocky island in the northwest of the Southern Sea, a crooked harbor town of tarred timber and whitewashed stone climbing a hill above a deep, sheltered cove. It lies 94 km south of Port Town Marisol, about a day by ship: no licensed vessel sails there, but an unlicensed schooner leaves Marisol's outer moorings every few days for 24 Gold a passenger, and the Union waives its tenth for passengers. The Kelpwood is half a day's sail east, Dolphin Light a few hours southeast, and beyond that the charts go quiet.\n\nIt is the headquarters of the Saltwind Captains' Union, some sixty crews who practice piracy under a written charter: a fair tenth taken from any cargo, receipts issued in triplicate, no ship sunk and no sailor harmed who strikes their colors. The Union's Elected Admiral, chosen every three years by a show of hats, runs the haven from the Grievance Hall, and the sign of her rule is the charter nailed to its door, three meters of parchment amended in every hand on the island. Union crews fly a blue pennant with a hook and a tally mark, and every ship carries its membership number painted on the bow.\n\nMerchant captains who strike their colors, pay the tenth and take their receipt sail on with a pennant telling every other Union crew they have paid this voyage; many coasting traders find it cheaper than escorts, and some pay before leaving port. Those who fight are boarded, fined double and lectured. Whenever the Admiral cuts the rum ration, the whole Union goes on strike and stops pirating, and Marisol merchants have been known to send rum.\n\nThe town sells everything a crew needs: a cup of rum for 1 Gold at the Peg and Patch, a bunk 2, a meal 1, a talking parrot 30 in the Parrot Market, a ship careened and scraped on the beach for 10 Gold a hull, Union membership 5 Gold a year with overtime guaranteed, and crew work at Union rates, 2 Gold a day and a share. Work for adventurers runs from C rank down: crewing on a Union boarding, guarding a merchantman that wants to see whether the Union is as polite as it says, hunting kraken spawn (D) off the cove mouth, chasing the young sea serpents (E) that follow the fishing boats, and, this season, finding out who is sinking ships.\n\nThe island is all rock, gulls and wind, with a fort of black stones on the headland that has never loosed its ballistae at anyone who paid.\n\nVisitors meet pirates of every race and rank with Union cards in their hats, quartermasters with ledgers, parrot sellers, retired captains with advice, merchant captains collecting receipts, a Black Market Syndicate broker in a booth at the tavern, and the Admiral, who is always in a meeting.",
-        "hiddenInfo": "Happening now: a breakaway crew has been sinking ships in the Southern Sea under the Union's pennant, setting the crews adrift in boats and sending the cargo to the bottom, while the merchant houses of Marisol blame the Union. A squadron of the Knight Order's ships is fitting out in Marisol to come south. The Admiral holds a sealed, unsigned letter from Marisol's harbor office offering the Union recognition as a lawful toll authority in the southern lanes if it hands over the sinkers within a month, the closest the Union has ever come to its dream, and she cannot find the sinkers.\n\nStructurally, the breakaway crew is no breakaway: it was hired, and its ship was refitted on the Union's own careening beach under a false number, with Gold from a Pepper Coast League doge who wants the Union discredited and the Merchant's Guild's free-sea charter broken in one stroke, so the League's seal can replace both. The sinkings all happen at the edge of the Kelpwood, where the weed hides the wrecks and the kraken spawn eat the provisions in the holds, which is why this year's spawn is the largest on record. One of the retired captains on the veranda sold the crew its charts, and the Pension Chest is short by exactly the sum he was paid.\n\nIn play: find the sinkers before the Knight Order's ships arrive and win the Union its recognition, or decide it should not have it; follow the false hull number from the careening beach to the Pepper Coast League's Gold; or settle a rum strike that has stopped every Union ship in port on the eve of a battle.\n\nOne Marisol trading house sends a ship south past the charts every year and reports it lost; it always comes back, quietly, with goods nobody else has.",
-        "x": -42,
-        "y": 43,
-        "radius": 5,
-        "region": "Southern Sea",
-        "complexityType": "complex",
+        "entryAreaId": "Union Quay",
+        "parentRegion": "Southern Sea"
+      },
+      "Order": {
+        "order": 126
+      },
+      "Transform": {
+        "position": {
+          "x": -42,
+          "y": 43
+        }
+      },
+      "Name": {
+        "name": "Port Tallyhook"
+      },
+      "Description": {
+        "text": "Port Tallyhook is a pirate haven on a rocky island in the northwest of the Southern Sea, a crooked harbor town of tarred timber and whitewashed stone climbing a hill above a deep, sheltered cove. It lies 94 km south of Port Town Marisol, about a day by ship: no licensed vessel sails there, but an unlicensed schooner leaves Marisol's outer moorings every few days for 24 Gold a passenger, and the Union waives its tenth for passengers. The Kelpwood is half a day's sail east, Dolphin Light a few hours southeast, and beyond that the charts go quiet.\n\nIt is the headquarters of the Saltwind Captains' Union, some sixty crews who practice piracy under a written charter: a fair tenth taken from any cargo, receipts issued in triplicate, no ship sunk and no sailor harmed who strikes their colors. The Union's Elected Admiral, chosen every three years by a show of hats, runs the haven from the Grievance Hall, and the sign of her rule is the charter nailed to its door, three meters of parchment amended in every hand on the island. Union crews fly a blue pennant with a hook and a tally mark, and every ship carries its membership number painted on the bow.\n\nMerchant captains who strike their colors, pay the tenth and take their receipt sail on with a pennant telling every other Union crew they have paid this voyage; many coasting traders find it cheaper than escorts, and some pay before leaving port. Those who fight are boarded, fined double and lectured. Whenever the Admiral cuts the rum ration, the whole Union goes on strike and stops pirating, and Marisol merchants have been known to send rum.\n\nThe town sells everything a crew needs: a cup of rum for 1 Gold at the Peg and Patch, a bunk 2, a meal 1, a talking parrot 30 in the Parrot Market, a ship careened and scraped on the beach for 10 Gold a hull, Union membership 5 Gold a year with overtime guaranteed, and crew work at Union rates, 2 Gold a day and a share. Work for adventurers runs from C rank down: crewing on a Union boarding, guarding a merchantman that wants to see whether the Union is as polite as it says, hunting kraken spawn (D) off the cove mouth, chasing the young sea serpents (E) that follow the fishing boats, and, this season, finding out who is sinking ships.\n\nThe island is all rock, gulls and wind, with a fort of black stones on the headland that has never loosed its ballistae at anyone who paid.\n\nVisitors meet pirates of every race and rank with Union cards in their hats, quartermasters with ledgers, parrot sellers, retired captains with advice, merchant captains collecting receipts, a Black Market Syndicate broker in a booth at the tavern, and the Admiral, who is always in a meeting."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Saltwind Captains' Union",
-          "Black Market Syndicate"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a breakaway crew has been sinking ships in the Southern Sea under the Union's pennant, setting the crews adrift in boats and sending the cargo to the bottom, while the merchant houses of Marisol blame the Union. A squadron of the Knight Order's ships is fitting out in Marisol to come south. The Admiral holds a sealed, unsigned letter from Marisol's harbor office offering the Union recognition as a lawful toll authority in the southern lanes if it hands over the sinkers within a month, the closest the Union has ever come to its dream, and she cannot find the sinkers.\n\nStructurally, the breakaway crew is no breakaway: it was hired, and its ship was refitted on the Union's own careening beach under a false number, with Gold from a Pepper Coast League doge who wants the Union discredited and the Merchant's Guild's free-sea charter broken in one stroke, so the League's seal can replace both. The sinkings all happen at the edge of the Kelpwood, where the weed hides the wrecks and the kraken spawn eat the provisions in the holds, which is why this year's spawn is the largest on record. One of the retired captains on the veranda sold the crew its charts, and the Pension Chest is short by exactly the sum he was paid.\n\nIn play: find the sinkers before the Knight Order's ships arrive and win the Union its recognition, or decide it should not have it; follow the false hull number from the careening beach to the Pepper Coast League's Gold; or settle a rum strike that has stopped every Union ship in port on the eve of a battle.\n\nOne Marisol trading house sends a ship south past the charts every year and reports it lost; it always comes back, quietly, with goods nobody else has."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26032fb1-3578-459d-ad1a-73e4847c79e6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "crooked pirate harbour town on a rocky island",
           "ships flying blue union pennants",
           "three-metre charter nailed to a hall door",
           "noisy parrot market under awnings",
           "ships hauled over on a careening beach"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/26032fb1-3578-459d-ad1a-73e4847c79e6.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Union Quay": true,
-          "Grievance Hall": true,
-          "Plunder Tariff Office": true,
-          "Pension Chest": true,
-          "Parrot Market": true,
-          "The Peg and Patch": true,
-          "Careening Beach": true,
-          "Retired Captains' Veranda": true
-        }
+        ]
       },
-      "Order": {
-        "order": 126
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Black Market Syndicate",
+          "Saltwind Captains' Union"
+        ]
       }
     }
   }

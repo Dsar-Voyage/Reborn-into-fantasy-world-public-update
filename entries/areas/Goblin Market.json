@@ -3,24 +3,32 @@
     "id": "Goblin Market",
     "components": {
       "Area": {
-        "description": "A broad cavern where the mine's ore chutes once emptied now holds a market of stalls built from crates, cart beds and dwarven doors, lit by mushroom lamps and a hanging brazier. Goblin traders sell stolen goods back to their owners at a discount, labeled with the owner's name where known: boots, pots, Guild Cards, a carter's hat, a set of dwarven tools. Prices are chalked in coppers and paid in anything. Gatehold merchants come in pairs to buy back their own losses and grumble, and adventurers trade cores for supplies. A goblin with a scale weighs everything twice, while Goblin guards (E) watch the stalls. Haggling is allowed, but shoplifting from goblins is punished by a fine on a scale nobody understands, and the guards are not sporting about it.",
-        "paths": [
+        "parentLocation": "Goblin Toll Warren"
+      },
+      "Name": {
+        "name": "Goblin Market"
+      },
+      "Description": {
+        "text": "A broad cavern where the mine's ore chutes once emptied now holds a market of stalls built from crates, cart beds and dwarven doors, lit by mushroom lamps and a hanging brazier. Goblin traders sell stolen goods back to their owners at a discount, labeled with the owner's name where known: boots, pots, Guild Cards, a carter's hat, a set of dwarven tools. Prices are chalked in coppers and paid in anything. Gatehold merchants come in pairs to buy back their own losses and grumble, and adventurers trade cores for supplies. A goblin with a scale weighs everything twice, while Goblin guards (E) watch the stalls. Haggling is allowed, but shoplifting from goblins is punished by a fine on a scale nobody understands, and the guards are not sporting about it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab04817d-95db-404a-9318-88f23c3e760f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Mushroom Galleries",
           "Toll-King's Throne Pit"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab04817d-95db-404a-9318-88f23c3e760f.png"
-          }
-        },
-        "name": "Goblin Market"
+        ]
       }
     }
   }

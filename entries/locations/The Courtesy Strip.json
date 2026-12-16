@@ -3,51 +3,67 @@
     "id": "The Courtesy Strip",
     "components": {
       "Location": {
-        "name": "The Courtesy Strip",
-        "basicInfo": "The Courtesy Strip is the band of grass between the last fields of the Kingdom and the wall of the Deep Wood, a stone's throw wide and running the full hundred kilometers of the Deep Wood Border from the Fairy Hollows to the Heartwood. Both peoples call it the Courtesy, and under the treaty that made it, it belongs to nobody, an arrangement both sides find restful. This stretch, the best kept and most visited part of the Courtesy, lies 61 km southwest of Lindmere, two days' walk by the ranger path; Moonwell Shrine is 37 km northwest along the same path, Fellmark Logging Camp 42 km west-northwest along the strip, and Lakeshore Convent two days' walk south through the orchards.\n\nThe Court of the Deep Wood keeps the rangers and the Crown keeps the hedges, while the mowers keep the grass. By treaty the strip as a whole is mown in alternate years, and this year both sides are sure it is the other's turn, so most of its length is waist-high and full of slimes. Here, by the Bell Post, it is a show lawn: a human mowing family and an elven one take alternate days, and the line of their strokes is so straight that travelers from Aurelis come to look at it. Every half kilometer, a polite sign asks, in Verdanian and in elven script, 'Please do not start anything'. Both peoples repaint the signs every spring and argue about the elven grammar.\n\nTo the south the last hedged barley fields stop at a hawthorn hedge; to the north the trees rise forty meters in a single wall. A grown-wood ranger post with a bell watches this stretch, and a shared shed with two doors holds both families' scythes. Nothing is sold here officially. The mowers sell cups of cold tea for a copper, a ranger will issue a forest pass at the post for a letter, a reason or 5 Gold in silver, and the Adventurer's Guild pays F and E rates, 5 to 40 Gold, to clear slimes and horned rabbits out of the long grass and to see goblin bands back across without letting them reach the orchards.\n\nGoblins and slimes cross the Courtesy all the time. Humans and elves mostly do not, and when one does, both sides stop work to watch. Forest wolves cross it after dark, and every so often a walking sapling stands in the middle of it, apparently lost. The rule of the strip is the sign's: anyone who starts something here is escorted off it by both sides at once, very politely, in two languages.\n\nVisitors meet elven rangers in gray-green, human hedgers, the two mowing families, couriers waiting at the bell, and lovers on picnic blankets who have chosen the one place in the Kingdom where neither family can object to the ground.",
-        "hiddenInfo": "Happening now: the two mowers who keep this stretch, a woman of twenty-four from the hedger family and an elf of a hundred and nine from the ranger family, both grown and both entirely serious, have fallen in love across the grass, passing each other at the halfway line every other day for three years. Their families have noticed, and over the last week both families have started mowing on the same day, which has never happened. Under the treaty, two peoples mowing the Courtesy at once is either a declaration of friendship or an act of war, depending on which clause is read first, and the clerks at Lindmere still have not agreed which comes first after six days of trying. A noble's steward who wants the strip plowed is watching for the moment someone draws a blade.\n\nStructurally, the Courtesy was not drawn to separate the two peoples. The treaty's lost first page, kept in a box in the Bell Post's floor that the rangers have not opened in four centuries, says the strip was made as common ground for a wedding between a human and an elven house that never took place, and that the strip lapses into whichever side holds the first wedding on it. The mowing families are descended from the two would-be spouses' gardeners. The polite signs were the wedding's place cards, reworded.\n\nIn play: carry messages for the mowers without starting anything; find the treaty's first page before the noble's steward does; or stop the two families' scythe line from becoming an act of war on the next shared mowing day.",
-        "x": -6,
-        "y": -32,
-        "radius": 5,
-        "region": "Deep Wood Border",
-        "complexityType": "wilderness",
+        "entryAreaId": "Bell Post",
+        "parentRegion": "Deep Wood Border"
+      },
+      "Order": {
+        "order": 113
+      },
+      "Transform": {
+        "position": {
+          "x": -6,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "The Courtesy Strip"
+      },
+      "Description": {
+        "text": "The Courtesy Strip is the band of grass between the last fields of the Kingdom and the wall of the Deep Wood, a stone's throw wide and running the full hundred kilometers of the Deep Wood Border from the Fairy Hollows to the Heartwood. Both peoples call it the Courtesy, and under the treaty that made it, it belongs to nobody, an arrangement both sides find restful. This stretch, the best kept and most visited part of the Courtesy, lies 61 km southwest of Lindmere, two days' walk by the ranger path; Moonwell Shrine is 37 km northwest along the same path, Fellmark Logging Camp 42 km west-northwest along the strip, and Lakeshore Convent two days' walk south through the orchards.\n\nThe Court of the Deep Wood keeps the rangers and the Crown keeps the hedges, while the mowers keep the grass. By treaty the strip as a whole is mown in alternate years, and this year both sides are sure it is the other's turn, so most of its length is waist-high and full of slimes. Here, by the Bell Post, it is a show lawn: a human mowing family and an elven one take alternate days, and the line of their strokes is so straight that travelers from Aurelis come to look at it. Every half kilometer, a polite sign asks, in Verdanian and in elven script, 'Please do not start anything'. Both peoples repaint the signs every spring and argue about the elven grammar.\n\nTo the south the last hedged barley fields stop at a hawthorn hedge; to the north the trees rise forty meters in a single wall. A grown-wood ranger post with a bell watches this stretch, and a shared shed with two doors holds both families' scythes. Nothing is sold here officially. The mowers sell cups of cold tea for a copper, a ranger will issue a forest pass at the post for a letter, a reason or 5 Gold in silver, and the Adventurer's Guild pays F and E rates, 5 to 40 Gold, to clear slimes and horned rabbits out of the long grass and to see goblin bands back across without letting them reach the orchards.\n\nGoblins and slimes cross the Courtesy all the time. Humans and elves mostly do not, and when one does, both sides stop work to watch. Forest wolves cross it after dark, and every so often a walking sapling stands in the middle of it, apparently lost. The rule of the strip is the sign's: anyone who starts something here is escorted off it by both sides at once, very politely, in two languages.\n\nVisitors meet elven rangers in gray-green, human hedgers, the two mowing families, couriers waiting at the bell, and lovers on picnic blankets who have chosen the one place in the Kingdom where neither family can object to the ground."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the two mowers who keep this stretch, a woman of twenty-four from the hedger family and an elf of a hundred and nine from the ranger family, both grown and both entirely serious, have fallen in love across the grass, passing each other at the halfway line every other day for three years. Their families have noticed, and over the last week both families have started mowing on the same day, which has never happened. Under the treaty, two peoples mowing the Courtesy at once is either a declaration of friendship or an act of war, depending on which clause is read first, and the clerks at Lindmere still have not agreed which comes first after six days of trying. A noble's steward who wants the strip plowed is watching for the moment someone draws a blade.\n\nStructurally, the Courtesy was not drawn to separate the two peoples. The treaty's lost first page, kept in a box in the Bell Post's floor that the rangers have not opened in four centuries, says the strip was made as common ground for a wedding between a human and an elven house that never took place, and that the strip lapses into whichever side holds the first wedding on it. The mowing families are descended from the two would-be spouses' gardeners. The polite signs were the wedding's place cards, reworded.\n\nIn play: carry messages for the mowers without starting anything; find the treaty's first page before the noble's steward does; or stop the two families' scythe line from becoming an act of war on the next shared mowing day."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91bbccba-4374-4a3a-8339-25476fe76aad.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "mown grass strip between farmland and forest",
           "wall of ancient trees forty metres high",
           "carved bilingual sign on a post",
           "grown-wood ranger post with a bell",
           "mowers with scythes in a straight line"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91bbccba-4374-4a3a-8339-25476fe76aad.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Bell Post": true,
-          "Hedge Line": true,
-          "Mowers' Shed": true,
-          "The Polite Sign": true
-        }
+        ]
       },
-      "Order": {
-        "order": 113
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

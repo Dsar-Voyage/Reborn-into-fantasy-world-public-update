@@ -3,23 +3,31 @@
     "id": "Rim Camp",
     "components": {
       "Area": {
-        "description": "The camp sprawls along the pit's southern edge, with canvas tents, timber halls with turf roofs, the Guild's rim office flying a blue banner beside an Army forms booth flying a crimson one, smiths, potion stalls and a noticeboard of contracts and overdue lists. A timber fence keeps the drunk from the edge, and a warm wind rises out of the dark all day, smelling of iron and rain. At the east end, a black stone bathhouse over a warm seep has separate curtained baths and a terrace of benches. Parties come up blinking at dawn, go down at noon and drink at dusk, and the auction bell rings every Tenthday.",
-        "paths": [
-          "Spiral Descent"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d727b49-b992-4443-bda3-2cd1e455782e.png"
-          }
-        },
+        "parentLocation": "The Abyss"
+      },
+      "Name": {
         "name": "Rim Camp"
+      },
+      "Description": {
+        "text": "The camp sprawls along the pit's southern edge, with canvas tents, timber halls with turf roofs, the Guild's rim office flying a blue banner beside an Army forms booth flying a crimson one, smiths, potion stalls and a noticeboard of contracts and overdue lists. A timber fence keeps the drunk from the edge, and a warm wind rises out of the dark all day, smelling of iron and rain. At the east end, a black stone bathhouse over a warm seep has separate curtained baths and a terrace of benches. Parties come up blinking at dawn, go down at noon and drink at dusk, and the auction bell rings every Tenthday."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d727b49-b992-4443-bda3-2cd1e455782e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Spiral Descent"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Eyrie Rocks",
     "components": {
       "Area": {
-        "description": "The crags along the ridge top are gray granite split into towers and ledges, streaked white and littered with bones. Griffin nests sit on the broadest ledges, wide platforms of sticks, heather and wool, each lined with a glittering hoard of stolen trinkets: rings, buckles, spoons, mirrors, belt knives, a brass bell, a Guild Card from a party that went home without it. Griffins of C rank and older B-rank birds occupy the nests, watching the pastures, and drop off the ledges to hunt in a rush of wings. The climb is a scramble and then real rock, and the wind here is fierce. Every ledge is overlooked by another, and anyone climbing toward a nest is watched by every griffin on the ridge.",
-        "paths": [
+        "parentLocation": "Griffin Ridge"
+      },
+      "Name": {
+        "name": "Eyrie Rocks"
+      },
+      "Description": {
+        "text": "The crags along the ridge top are gray granite split into towers and ledges, streaked white and littered with bones. Griffin nests sit on the broadest ledges, wide platforms of sticks, heather and wool, each lined with a glittering hoard of stolen trinkets: rings, buckles, spoons, mirrors, belt knives, a brass bell, a Guild Card from a party that went home without it. Griffins of C rank and older B-rank birds occupy the nests, watching the pastures, and drop off the ledges to hunt in a rush of wings. The climb is a scramble and then real rock, and the wind here is fierce. Every ledge is overlooked by another, and anyone climbing toward a nest is watched by every griffin on the ridge."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10c2cc6b-3955-40d9-bfeb-65170520e8b9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Summer Pastures",
           "Q1oYkaNy",
           "Watch Cairn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10c2cc6b-3955-40d9-bfeb-65170520e8b9.png"
-          }
-        },
-        "name": "Eyrie Rocks"
+        ]
       }
     }
   }

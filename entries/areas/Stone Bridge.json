@@ -3,25 +3,33 @@
     "id": "Stone Bridge",
     "components": {
       "Area": {
-        "description": "On the fifth floor, a natural bridge of red stone forms a single arch three paces wide spanning a chasm whose bottom nobody has seen, with a cold wind blowing up through it. At its far end, on a seat of piled boulders, sits a troll sentry graded B, larger than the others, with a club in each hand, the fifth floor's guardian. It demands a toll in meat from anyone crossing and fights if offered none; it can be bargained with but not tricked, because it does not understand tricks. Broken railings of oni rope trail into the dark. A party fighting on the bridge has nowhere to go but forward, back or down. Beyond the far end, a passage descends toward the smell of earth and mushrooms.",
-        "paths": [
+        "parentLocation": "Troll King's Larder"
+      },
+      "Name": {
+        "name": "Stone Bridge"
+      },
+      "Description": {
+        "text": "On the fifth floor, a natural bridge of red stone forms a single arch three paces wide spanning a chasm whose bottom nobody has seen, with a cold wind blowing up through it. At its far end, on a seat of piled boulders, sits a troll sentry graded B, larger than the others, with a club in each hand, the fifth floor's guardian. It demands a toll in meat from anyone crossing and fights if offered none; it can be bargained with but not tricked, because it does not understand tricks. Broken railings of oni rope trail into the dark. A party fighting on the bridge has nowhere to go but forward, back or down. Beyond the far end, a passage descends toward the smell of earth and mushrooms."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36ab32c8-7938-4d52-a4e3-d1abd27cec48.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Gnawed Galleries",
           "Mushroom Farm",
           "Warm Niche"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36ab32c8-7938-4d52-a4e3-d1abd27cec48.png"
-          }
-        },
-        "name": "Stone Bridge"
+        ]
       }
     }
   }

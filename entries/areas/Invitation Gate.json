@@ -3,25 +3,33 @@
     "id": "Invitation Gate",
     "components": {
       "Area": {
-        "description": "The black iron gates are twice a person's height, wrought into climbing roses and bats and set in a wall of dark stone at the red avenue's end. A gatehouse lamp burns blue. A footman in wine-red livery stands inside with a ledger of invitations and long silver tongs, and checks every card against the ledger before the gates open a hand's width. Rain falls everywhere around the gate and not on the path behind it, which stays dry as a floor. Letters and parcels are taken through the bars with the tongs; the post-carrier waits outside and is given tea through the bars too. A gray cat sits on the outer step, as it has for thirty years. Those without an invitation are directed to the side door of the Blood Bank Salon.",
-        "paths": [
+        "parentLocation": "Crimsonroot Manor"
+      },
+      "Name": {
+        "name": "Invitation Gate"
+      },
+      "Description": {
+        "text": "The black iron gates are twice a person's height, wrought into climbing roses and bats and set in a wall of dark stone at the red avenue's end. A gatehouse lamp burns blue. A footman in wine-red livery stands inside with a ledger of invitations and long silver tongs, and checks every card against the ledger before the gates open a hand's width. Rain falls everywhere around the gate and not on the path behind it, which stays dry as a floor. Letters and parcels are taken through the bars with the tongs; the post-carrier waits outside and is given tea through the bars too. A gray cat sits on the outer step, as it has for thirty years. Those without an invitation are directed to the side door of the Blood Bank Salon."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/038ddb1d-7e85-4598-9984-28e513b9c87c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hall of Portraits",
           "Blood Bank Salon",
           "Rose Maze"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/038ddb1d-7e85-4598-9984-28e513b9c87c.png"
-          }
-        },
-        "name": "Invitation Gate"
+        ]
       }
     }
   }

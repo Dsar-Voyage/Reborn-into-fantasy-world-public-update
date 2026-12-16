@@ -3,24 +3,32 @@
     "id": "Cart-Rail Platform",
     "components": {
       "Area": {
-        "description": "An iron platform is bolted to the cliff face beside the Brass Door, where the cart-rail line arrives from the other halls on brackets over a sheer drop. Mine carts clatter in carrying ore, glacier ice and mail and leave stacked with barrels lashed under oilcloth. A crane with a brass winch swings barrels on and off. The Merchant's Guild factor keeps a small stone office at the platform's end with a scale, a counting board and a sign, 'Barrels Bought, All Grudges Considered'. The carters' mule wagons wait in a cut beside the track for passengers, 3 Gold to Hammerdeep. Hazard: carts come in fast and stop only because the last rail is a ramp, and the wise stand behind the yellow line.",
-        "paths": [
+        "parentLocation": "Kettleforge Hall"
+      },
+      "Name": {
+        "name": "Cart-Rail Platform"
+      },
+      "Description": {
+        "text": "An iron platform is bolted to the cliff face beside the Brass Door, where the cart-rail line arrives from the other halls on brackets over a sheer drop. Mine carts clatter in carrying ore, glacier ice and mail and leave stacked with barrels lashed under oilcloth. A crane with a brass winch swings barrels on and off. The Merchant's Guild factor keeps a small stone office at the platform's end with a scale, a counting board and a sign, 'Barrels Bought, All Grudges Considered'. The carters' mule wagons wait in a cut beside the track for passengers, 3 Gold to Hammerdeep. Hazard: carts come in fast and stop only because the last rail is a ramp, and the wise stand behind the yellow line."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82ad2971-277f-4091-9517-7589ea2231bd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brass Door",
           "Barrel Vaults"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82ad2971-277f-4091-9517-7589ea2231bd.png"
-          }
-        },
-        "name": "Cart-Rail Platform"
+        ]
       }
     }
   }

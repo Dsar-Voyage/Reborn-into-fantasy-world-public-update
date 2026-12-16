@@ -3,52 +3,66 @@
     "id": "Grotto of the Sardine King",
     "components": {
       "Location": {
-        "name": "Grotto of the Sardine King",
-        "basicInfo": "The Grotto of the Sardine King is an E-rank dungeon in a sea cave on a bare limestone islet in the east of the Western Gulf, half a day's sail east-southeast of the Buoy Line, half a day east of Brineholt Convent, and about a day and a half by boat from Marchford down the Marchwater and across the gulf. Its mouth stays dry for about three hours at each low tide and floods to the roof at high tide, and a tide table is nailed to a post on the rocks outside. The core lies somewhere under the throne pool, and the cave breathes out cold, fishy air when the tide turns.\n\nThe Adventurer's Guild registers it at E rank and administers it from a fishing smack moored off the islet, where a boatman-clerk with a tide table, card-stamp and potion box stamps parties in and out. The rules are posted on his mast: E-rank Guild Cards, or an F-rank party with an E-rank member; parties of no more than six; enter only on the falling tide and be out by the turn; no diving at spring tides, when the dry window shrinks to an hour. The boatman ferries parties from the Buoy Line fleets for 2 Gold a head and from Marchford for 5, and sells Low Healing Potions at 12 Gold, a little over country price, on account of the boat.\n\nThe grotto spans three levels. From the Tidal Mouth the Shoal Corridors wind inward knee-deep, full of armored sardines (F alone, E as a swarm) that swim in silver walls and bite boots; the Crab Gallery beyond holds giant crabs (E) in rock pools, and sea slimes (F) are everywhere. The Dry Ledge above the high-water mark is the dungeon's safe room, where monsters do not climb. At the heart lies the Throne Pool, where the Sardine King circles: a sardine the size of a rowing boat, graded at the top of E, armored in plate-like scales and wearing a crown woven from fishing hooks. Behind it the Pearl Cache holds the treasure: pearls, lost lures, coins and whatever the sea has brought in. Sardines re-form every day, crabs every week, and the King at each new moon; the cache refills over a month.\n\nFishermen of both flags hire adventurers to thin it, since the swarms leave at night and strip their nets. The pooled bounty is 40 Gold for a King killed, 5 for each E core, and more for each hook returned from the crown than for the King himself, which surprises newcomers. A sardine scale plate sells for 1 Gold to armorers, a pearl from the cache for 10 to 100. The grotto draws the boatman-clerk, fishermen from the Buoy Line, E-rank parties counting minutes, and, this season, two quiet men in fishermen's smocks who ask every returning party about hooks. The running gag is the tide table: everyone checks it three times and someone is still late.",
-        "hiddenInfo": "Happening now: it is spring-tide week, the boatman has closed the mouth, and a party of four went in yesterday on a forged entry stamp and has not come out. The four are on the Dry Ledge, safe and very hungry, and the next dry window long enough to reach them comes in two days. Their families are on the boatman's smack offering everything they have.\n\nStructural: the crown is woven from the hooks of boats that never came home. The core draws lost iron from the gulf floor and the King wears that iron, so every hook on the crown came off a wreck, and the fishermen pay for returned hooks because they bury them in the churchyard at Marchford as the only thing they have of their dead. One hook is stamped with a bronze eagle and a number: it came from the gig of the Confederacy survey ship that sank in the deep channel last winter with soundings of every Verdanian harbor. The gig's name board lies in the Pearl Cache. With the hook and the name board, a diver could find the wreck. The two men in smocks are a Knight Order agent and a legion agent, each pretending to be a fisherman and each certain the other is one. The King is not hostile to parties who bring it food; it is hostile to nets, because the core counts nets as hooks.\n\nIn play: get the trapped party off the Dry Ledge in a short window; bring back the eagle hook and decide which agent, or which grieving fisherman, gets it; or feed the King and learn what else the core has pulled off the gulf floor.",
-        "x": 39,
-        "y": -4,
-        "radius": 5,
-        "region": "Western Gulf",
-        "complexityType": "complex",
+        "entryAreaId": "Tidal Mouth",
+        "parentRegion": "Western Gulf"
+      },
+      "Order": {
+        "order": 81
+      },
+      "Transform": {
+        "position": {
+          "x": 39,
+          "y": -4
+        }
+      },
+      "Name": {
+        "name": "Grotto of the Sardine King"
+      },
+      "Description": {
+        "text": "The Grotto of the Sardine King is an E-rank dungeon in a sea cave on a bare limestone islet in the east of the Western Gulf, half a day's sail east-southeast of the Buoy Line, half a day east of Brineholt Convent, and about a day and a half by boat from Marchford down the Marchwater and across the gulf. Its mouth stays dry for about three hours at each low tide and floods to the roof at high tide, and a tide table is nailed to a post on the rocks outside. The core lies somewhere under the throne pool, and the cave breathes out cold, fishy air when the tide turns.\n\nThe Adventurer's Guild registers it at E rank and administers it from a fishing smack moored off the islet, where a boatman-clerk with a tide table, card-stamp and potion box stamps parties in and out. The rules are posted on his mast: E-rank Guild Cards, or an F-rank party with an E-rank member; parties of no more than six; enter only on the falling tide and be out by the turn; no diving at spring tides, when the dry window shrinks to an hour. The boatman ferries parties from the Buoy Line fleets for 2 Gold a head and from Marchford for 5, and sells Low Healing Potions at 12 Gold, a little over country price, on account of the boat.\n\nThe grotto spans three levels. From the Tidal Mouth the Shoal Corridors wind inward knee-deep, full of armored sardines (F alone, E as a swarm) that swim in silver walls and bite boots; the Crab Gallery beyond holds giant crabs (E) in rock pools, and sea slimes (F) are everywhere. The Dry Ledge above the high-water mark is the dungeon's safe room, where monsters do not climb. At the heart lies the Throne Pool, where the Sardine King circles: a sardine the size of a rowing boat, graded at the top of E, armored in plate-like scales and wearing a crown woven from fishing hooks. Behind it the Pearl Cache holds the treasure: pearls, lost lures, coins and whatever the sea has brought in. Sardines re-form every day, crabs every week, and the King at each new moon; the cache refills over a month.\n\nFishermen of both flags hire adventurers to thin it, since the swarms leave at night and strip their nets. The pooled bounty is 40 Gold for a King killed, 5 for each E core, and more for each hook returned from the crown than for the King himself, which surprises newcomers. A sardine scale plate sells for 1 Gold to armorers, a pearl from the cache for 10 to 100. The grotto draws the boatman-clerk, fishermen from the Buoy Line, E-rank parties counting minutes, and, this season, two quiet men in fishermen's smocks who ask every returning party about hooks. The running gag is the tide table: everyone checks it three times and someone is still late."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 19
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: it is spring-tide week, the boatman has closed the mouth, and a party of four went in yesterday on a forged entry stamp and has not come out. The four are on the Dry Ledge, safe and very hungry, and the next dry window long enough to reach them comes in two days. Their families are on the boatman's smack offering everything they have.\n\nStructural: the crown is woven from the hooks of boats that never came home. The core draws lost iron from the gulf floor and the King wears that iron, so every hook on the crown came off a wreck, and the fishermen pay for returned hooks because they bury them in the churchyard at Marchford as the only thing they have of their dead. One hook is stamped with a bronze eagle and a number: it came from the gig of the Confederacy survey ship that sank in the deep channel last winter with soundings of every Verdanian harbor. The gig's name board lies in the Pearl Cache. With the hook and the name board, a diver could find the wreck. The two men in smocks are a Knight Order agent and a legion agent, each pretending to be a fisherman and each certain the other is one. The King is not hostile to parties who bring it food; it is hostile to nets, because the core counts nets as hooks.\n\nIn play: get the trapped party off the Dry Ledge in a short window; bring back the eagle hook and decide which agent, or which grieving fisherman, gets it; or feed the King and learn what else the core has pulled off the gulf floor."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c0a29c2-4f3a-49e4-9ecd-f2ee7786ca8c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 19
+      },
+      "VisualTags": {
+        "tags": [
           "sea cave mouth on a bare islet at low tide",
           "silver walls of armoured sardines",
           "giant crabs in glittering rock pools",
           "giant sardine wearing a crown of hooks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c0a29c2-4f3a-49e4-9ecd-f2ee7786ca8c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Tidal Mouth": true,
-          "Shoal Corridors": true,
-          "Crab Gallery": true,
-          "Dry Ledge": true,
-          "Throne Pool": true,
-          "Pearl Cache": true
-        }
+        ]
       },
-      "Order": {
-        "order": 81
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

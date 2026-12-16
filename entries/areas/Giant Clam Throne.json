@@ -3,25 +3,33 @@
     "id": "Giant Clam Throne",
     "components": {
       "Area": {
-        "description": "The boss chamber at the maze's heart is a round, domed hall of white and rose coral glowing brightest blue, its floor of pure white sand raked into rings around a coral dais. On the dais sits the cart-sized Giant Clam, graded at the top of E, its ridged shell open and its mantle a shimmering purple, and in the open shell rests a head-sized pearl that glows the same blue as the maze. The clam snaps shut on whatever reaches into it, hard enough to break a spear, and shoots jets of sand that blind divers. Moray eels lurk in the walls. The entrance coral closes behind a party and opens when the fight ends. The pearl hums when the clam is open, and its hum carries a tune.",
-        "paths": [
+        "parentLocation": "The Coral Maze"
+      },
+      "Name": {
+        "name": "Giant Clam Throne"
+      },
+      "Description": {
+        "text": "The boss chamber at the maze's heart is a round, domed hall of white and rose coral glowing brightest blue, its floor of pure white sand raked into rings around a coral dais. On the dais sits the cart-sized Giant Clam, graded at the top of E, its ridged shell open and its mantle a shimmering purple, and in the open shell rests a head-sized pearl that glows the same blue as the maze. The clam snaps shut on whatever reaches into it, hard enough to break a spear, and shoots jets of sand that blind divers. Moray eels lurk in the walls. The entrance coral closes behind a party and opens when the fight ends. The pearl hums when the clam is open, and its hum carries a tune."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10888fe3-41cf-45f4-a9f6-1bcc9b3cbcbc.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Eel Tunnels",
           "Oyster Beds",
           "Sunken Treasure Pile"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10888fe3-41cf-45f4-a9f6-1bcc9b3cbcbc.png"
-          }
-        },
-        "name": "Giant Clam Throne"
+        ]
       }
     }
   }

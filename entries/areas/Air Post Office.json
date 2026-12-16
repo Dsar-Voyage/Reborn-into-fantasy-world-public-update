@@ -3,24 +3,32 @@
     "id": "Air Post Office",
     "components": {
       "Area": {
-        "description": "The office is a low vaulted room just inside the cliff, with a long oak counter, a brass beam scale for letters, parcels and passengers alike, and a wall of pigeonholes labeled for every hall in Ironhold and both ends of the Skyfang route. A clerk in sleeve-guards weighs everything, writes the fee in a ledger and issues a ticket: letters 1 Gold, parcels by weight, a seat to the halls 60 Gold and a seat to the Offering Stair 60, subject to the griffin's opinion. A board shows departures in chalk, most now struck through. Mail sacks are piled up behind the counter. Oddity: passengers are weighed with their luggage and a few have been charged as parcels.",
-        "paths": [
+        "parentLocation": "Eyrie of the Ninth Wing"
+      },
+      "Name": {
+        "name": "Air Post Office"
+      },
+      "Description": {
+        "text": "The office is a low vaulted room just inside the cliff, with a long oak counter, a brass beam scale for letters, parcels and passengers alike, and a wall of pigeonholes labeled for every hall in Ironhold and both ends of the Skyfang route. A clerk in sleeve-guards weighs everything, writes the fee in a ledger and issues a ticket: letters 1 Gold, parcels by weight, a seat to the halls 60 Gold and a seat to the Offering Stair 60, subject to the griffin's opinion. A board shows departures in chalk, most now struck through. Mail sacks are piled up behind the counter. Oddity: passengers are weighed with their luggage and a few have been charged as parcels."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/99e33518-e9f1-4149-ad28-216f13434fdb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Smell Inspection Booth",
           "Riders' Mess"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/99e33518-e9f1-4149-ad28-216f13434fdb.png"
-          }
-        },
-        "name": "Air Post Office"
+        ]
       }
     }
   }

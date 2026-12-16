@@ -3,24 +3,32 @@
     "id": "Tea Room",
     "components": {
       "Area": {
-        "description": "The dungeon's Safe Room is a small square room on the fifth floor beside the boss chamber, behind a curtain of gray cloth that no monster crosses. Low tables of black wood stand on woven mats, a kettle simmers on an always-warm stone hearth, and a cabinet holds cups, a tin of biscuits and a jar of red-leaf tea that refills itself. A small notice asks guests to rinse their cups. Parties rest here before facing the guardian, write in the guest book and eat the biscuits, which are good. The guest book goes back two hundred years. Its first page bears a single line in old Verdanian, 'Please forgive me', and every party that has signed since has written something under it.",
-        "paths": [
+        "parentLocation": "The Dungeon of Sincere Apologies"
+      },
+      "Name": {
+        "name": "Tea Room"
+      },
+      "Description": {
+        "text": "The dungeon's Safe Room is a small square room on the fifth floor beside the boss chamber, behind a curtain of gray cloth that no monster crosses. Low tables of black wood stand on woven mats, a kettle simmers on an always-warm stone hearth, and a cabinet holds cups, a tin of biscuits and a jar of red-leaf tea that refills itself. A small notice asks guests to rinse their cups. Parties rest here before facing the guardian, write in the guest book and eat the biscuits, which are good. The guest book goes back two hundred years. Its first page bears a single line in old Verdanian, 'Please forgive me', and every party that has signed since has written something under it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41c43a7e-4008-40ab-abff-79589c702785.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Compensation Fountain",
           "Remorseful Core Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41c43a7e-4008-40ab-abff-79589c702785.png"
-          }
-        },
-        "name": "Tea Room"
+        ]
       }
     }
   }

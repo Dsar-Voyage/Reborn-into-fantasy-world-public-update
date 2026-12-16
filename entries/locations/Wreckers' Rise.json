@@ -3,52 +3,68 @@
     "id": "Wreckers' Rise",
     "components": {
       "Location": {
-        "name": "Wreckers' Rise",
-        "basicInfo": "Wreckers' Rise is a whitewashed clifftop village of about two hundred in the northwest of the Lantern Cape, strung along the top of gray cliffs on the first island of the cape, the one boats from Port Town Marisol reach first. Marisol is 66 km west, a day by boat for 8 Gold; Saltmaker's Pans are most of a day west by boat, Smugglers' Grotto 22 km north across the channel, a few hours by boat, the Cliffside Curry House is 31 km north on the same island as the Grotto, and the Booming Caves lie under a day's walk south on this island.\n\nThe people fish, keep lookouts, salvage wrecks and pray, very politely, for storms. Wrecking, the old trade of luring ships onto the rocks, is illegal and remembered; salvage, the trade of getting to a wreck first, is legal, licensed and the village's pride. An elected salvage-reeve runs every wreck and its auction, splitting the proceeds by a formula older than the Kingdom: a third to the finders, a third to the village, a third to the Chapel of Bells for the drowned, and a tenth of what is left thrown back into the sea at the next high tide, for luck. The reeve recites it at every auction, and the whole village says the last line with him.\n\nThe cottages are built of whitewashed stone, with blue doors, slate roofs roped down against the gales and lobster pots stacked against every wall. A cliff-edge lookout post is manned in shifts day and night, a salvage yard of timbers and figureheads stands behind the chapel, and the chapel holds the coast's finest collection of ships' bells, one from every wreck in three centuries. A bed in a cottage with supper is 2 Gold, a pie 1, a lobster the same, and a salvaged figurehead at auction anywhere from 10 to 200 Gold. The Merchant's Guild buys most of the salvage and pretends not to know about the rest, which goes to the Black Market Syndicate by rowing boat at night.\n\nWork for adventurers runs at E and D rates, 20 to 150 Gold: rope work on the cliffs to reach a wreck before the tide, clearing giant crabs and urchins from the coves, keeping harpies and cave bats off the salvage, and standing watch at the lookout in serpent season, when a serpent off the point means a wreck and a busy week.\n\nThe running gag is the prayer. The chapel's prayer for storms politely asks for 'a strong wind, should it be convenient, on a ship that is insured', and the village recites it every Tenthday in complete sincerity. Visitors from the Lodge find it alarming; the villagers find the Visitors alarming.\n\nVisitors meet fishermen, lookouts with spyglasses, the salvage-reeve with his ledger, Guild buyers, a Syndicate broker who calls himself a cousin, the chapel's bell-keeper, and, after a storm, everybody running for the ropes.",
-        "hiddenInfo": "Happening now: someone has been showing false lights on stormy nights, a lantern moving along the cliff edge where none should be, and the last wreck, a Marisol coaster that broke up on the rocks below the lookout ten days ago, left survivors who told Marisol's harbor watch of a lamp carried by no hand and a young villager running after it. The watch is coming to ask the village questions, and the village has decided, by long instinct, to say nothing at all.\n\nStructurally, the light belongs to no villager. Before Cape Lantern Lighthouse was built, the wreckers showed false lights with a fire spirit bound in a lamp on the same rock, sister to the spirit now burning in the lighthouse; when the lighthouse went up, the sister was shut in that lamp and hung, unlit, in the chapel's crypt. Now that the lighthouse spirit's three-hundred-year contract is near its end at midwinter, the sister has woken and slips out on stormy nights, looking for her sister, and every ship that sees her steers for the rock. The young man chasing her is the salvage-reeve's grandson, who found the crypt empty and is trying to catch her before anyone dies. The reeve knows what his grandson is doing, is covering for him, and has not slept in ten days.\n\nIn play: catch the wandering light on a storm night and learn what she wants; take her to the lighthouse and her sister; or protect the reeve's grandson from the harbor watch, and the village from its own silence.\n\nThe cliff villages take money from both the Black Market Syndicate and the Thieves' Guild and warn both about the Knight Order's coast patrol; the Syndicate runs the quieter, after-dark half of the wreck auctions.",
-        "x": -23,
-        "y": 8,
-        "radius": 2,
-        "region": "Lantern Cape",
-        "complexityType": "simple",
+        "entryAreaId": "Lookout Steps",
+        "parentRegion": "Lantern Cape"
+      },
+      "Order": {
+        "order": 129
+      },
+      "Transform": {
+        "position": {
+          "x": -23,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "Wreckers' Rise"
+      },
+      "Description": {
+        "text": "Wreckers' Rise is a whitewashed clifftop village of about two hundred in the northwest of the Lantern Cape, strung along the top of gray cliffs on the first island of the cape, the one boats from Port Town Marisol reach first. Marisol is 66 km west, a day by boat for 8 Gold; Saltmaker's Pans are most of a day west by boat, Smugglers' Grotto 22 km north across the channel, a few hours by boat, the Cliffside Curry House is 31 km north on the same island as the Grotto, and the Booming Caves lie under a day's walk south on this island.\n\nThe people fish, keep lookouts, salvage wrecks and pray, very politely, for storms. Wrecking, the old trade of luring ships onto the rocks, is illegal and remembered; salvage, the trade of getting to a wreck first, is legal, licensed and the village's pride. An elected salvage-reeve runs every wreck and its auction, splitting the proceeds by a formula older than the Kingdom: a third to the finders, a third to the village, a third to the Chapel of Bells for the drowned, and a tenth of what is left thrown back into the sea at the next high tide, for luck. The reeve recites it at every auction, and the whole village says the last line with him.\n\nThe cottages are built of whitewashed stone, with blue doors, slate roofs roped down against the gales and lobster pots stacked against every wall. A cliff-edge lookout post is manned in shifts day and night, a salvage yard of timbers and figureheads stands behind the chapel, and the chapel holds the coast's finest collection of ships' bells, one from every wreck in three centuries. A bed in a cottage with supper is 2 Gold, a pie 1, a lobster the same, and a salvaged figurehead at auction anywhere from 10 to 200 Gold. The Merchant's Guild buys most of the salvage and pretends not to know about the rest, which goes to the Black Market Syndicate by rowing boat at night.\n\nWork for adventurers runs at E and D rates, 20 to 150 Gold: rope work on the cliffs to reach a wreck before the tide, clearing giant crabs and urchins from the coves, keeping harpies and cave bats off the salvage, and standing watch at the lookout in serpent season, when a serpent off the point means a wreck and a busy week.\n\nThe running gag is the prayer. The chapel's prayer for storms politely asks for 'a strong wind, should it be convenient, on a ship that is insured', and the village recites it every Tenthday in complete sincerity. Visitors from the Lodge find it alarming; the villagers find the Visitors alarming.\n\nVisitors meet fishermen, lookouts with spyglasses, the salvage-reeve with his ledger, Guild buyers, a Syndicate broker who calls himself a cousin, the chapel's bell-keeper, and, after a storm, everybody running for the ropes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Black Market Syndicate",
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: someone has been showing false lights on stormy nights, a lantern moving along the cliff edge where none should be, and the last wreck, a Marisol coaster that broke up on the rocks below the lookout ten days ago, left survivors who told Marisol's harbor watch of a lamp carried by no hand and a young villager running after it. The watch is coming to ask the village questions, and the village has decided, by long instinct, to say nothing at all.\n\nStructurally, the light belongs to no villager. Before Cape Lantern Lighthouse was built, the wreckers showed false lights with a fire spirit bound in a lamp on the same rock, sister to the spirit now burning in the lighthouse; when the lighthouse went up, the sister was shut in that lamp and hung, unlit, in the chapel's crypt. Now that the lighthouse spirit's three-hundred-year contract is near its end at midwinter, the sister has woken and slips out on stormy nights, looking for her sister, and every ship that sees her steers for the rock. The young man chasing her is the salvage-reeve's grandson, who found the crypt empty and is trying to catch her before anyone dies. The reeve knows what his grandson is doing, is covering for him, and has not slept in ten days.\n\nIn play: catch the wandering light on a storm night and learn what she wants; take her to the lighthouse and her sister; or protect the reeve's grandson from the harbor watch, and the village from its own silence.\n\nThe cliff villages take money from both the Black Market Syndicate and the Thieves' Guild and warn both about the Knight Order's coast patrol; the Syndicate runs the quieter, after-dark half of the wreck auctions."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6453d7b-4c0d-4395-8edb-a7e1ba31e2dc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "whitewashed clifftop village with blue doors",
           "lookout with a spyglass on a grey cliff",
           "salvage yard of figureheads and timbers",
           "small white chapel hung with ships' bells",
           "lantern moving on a cliff edge in a storm"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6453d7b-4c0d-4395-8edb-a7e1ba31e2dc.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lookout Steps": true,
-          "Salvage Yard": true,
-          "Wreck Auction Shed": true,
-          "Chapel of Bells": true
-        }
+        ]
       },
-      "Order": {
-        "order": 129
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Black Market Syndicate",
+          "Merchant's Guild"
+        ]
       }
     }
   }

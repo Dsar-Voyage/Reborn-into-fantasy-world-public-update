@@ -3,24 +3,32 @@
     "id": "The Spinning Signposts",
     "components": {
       "Area": {
-        "description": "At the clearing's center stands a cluster of about twenty old wooden signposts, gray and lichened, each with three or four painted arms reading Moonwell, Lindmere, Bazaar, Glade, Yuhana and smaller names, all twisted around on their posts so they point at one another, at the ground and in one case straight up at the sky. Paint pots and brushes sit in a box under the tallest post. Every morning the ranger sets them true and every night they are turned again; the ground around them is trodden flat by lost feet. Lately one new arm appears among them each dawn, carved in a small neat hand, reading 'The quickest way' and pointing true. Walking saplings sometimes stand among the posts, pretending, and a traveler who reads one aloud gets an earful of leaves.",
-        "paths": [
+        "parentLocation": "Signpost Crossing"
+      },
+      "Name": {
+        "name": "The Spinning Signposts"
+      },
+      "Description": {
+        "text": "At the clearing's center stands a cluster of about twenty old wooden signposts, gray and lichened, each with three or four painted arms reading Moonwell, Lindmere, Bazaar, Glade, Yuhana and smaller names, all twisted around on their posts so they point at one another, at the ground and in one case straight up at the sky. Paint pots and brushes sit in a box under the tallest post. Every morning the ranger sets them true and every night they are turned again; the ground around them is trodden flat by lost feet. Lately one new arm appears among them each dawn, carved in a small neat hand, reading 'The quickest way' and pointing true. Walking saplings sometimes stand among the posts, pretending, and a traveler who reads one aloud gets an earful of leaves."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77c306c8-032a-4099-b280-f9fc90a5d8e5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ranger Hut",
           "Fairy Lookout"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/77c306c8-032a-4099-b280-f9fc90a5d8e5.png"
-          }
-        },
-        "name": "The Spinning Signposts"
+        ]
       }
     }
   }

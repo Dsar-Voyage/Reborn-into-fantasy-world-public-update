@@ -3,24 +3,32 @@
     "id": "Honey Wine Cap",
     "components": {
       "Area": {
-        "description": "A tavern occupies the inside and top of a squat brown mushroom with a cap broad enough for forty fairies, its gills hollowed into booths and its top set with moss benches and petal tables, lit by glow-worms in nutshell lamps. Honey wine is served in acorn cups, three cups to a human sip, at a song a jug; fairy cakes come on leaves, a verse each, and humans who eat them after dark wake a day later. The tavern keeper, a stout fairy in a beech-leaf apron, keeps a human-sized table on the ground for elves and merchants. Fairies sing all night and dance on the tables. A drunk fairy is a hazard because a fairy blessing given carelessly at midnight lasts a year.",
-        "paths": [
+        "parentLocation": "The Toadstool Bazaar"
+      },
+      "Name": {
+        "name": "Honey Wine Cap"
+      },
+      "Description": {
+        "text": "A tavern occupies the inside and top of a squat brown mushroom with a cap broad enough for forty fairies, its gills hollowed into booths and its top set with moss benches and petal tables, lit by glow-worms in nutshell lamps. Honey wine is served in acorn cups, three cups to a human sip, at a song a jug; fairy cakes come on leaves, a verse each, and humans who eat them after dark wake a day later. The tavern keeper, a stout fairy in a beech-leaf apron, keeps a human-sized table on the ground for elves and merchants. Fairies sing all night and dance on the tables. A drunk fairy is a hazard because a fairy blessing given carelessly at midnight lasts a year."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5d2acee-5a9b-456c-aaf8-66b64eda65cc.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spore Lantern Lane",
           "Giant's Thimble Inn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f5d2acee-5a9b-456c-aaf8-66b64eda65cc.png"
-          }
-        },
-        "name": "Honey Wine Cap"
+        ]
       }
     }
   }

@@ -3,51 +3,67 @@
     "id": "Colony Fourteen",
     "components": {
       "Location": {
-        "name": "Colony Fourteen",
-        "basicInfo": "Colony Fourteen is a legion farm-colony of about four hundred people on the grid roads in the southwest of the Confederacy Northern Provinces, a square of whitewashed farmhouses with red tile roofs around a green, a drill yard and a squat fortified granary, set in flat fields of rye and flax that run to the horizon in perfect rectangles. Officially it is Colony Fourteen. To everyone who lives there, however, it is Bettermead, and every spring the colony pays the 1 Gold naming fine for calling it so with a parade, ribbons, drums and a speech.\n\nIt lies on the grid roads a day and a half by cart southwest of Arcanum Foundry, whose signposts it ignores, half a day by cart northeast of Ashring Field, under a day's walk southeast of the ruined Colony Nine over the Counted Cellars, and about three and a half days by cart south of Cairnmoot in the Stormcrown Highlands. Milestones set every kilometer give the distance to Valcastra to the pace, and the colonists tell the time by them. A legion waystation in the colony's gatehouse takes travelers at 2 Gold for a bed and a meal of rye bread, flax-oil beans and a mug of thin beer, served on the stroke of the hour.\n\nThe colony prefect is a retired centurion with a gray crop, a limp from an old war and an unbending sense of procedure. Every spring he signs the naming fine against his own colony, collects the Gold, and then puts on his parade armor and marches at the front of the parade, because the fine is the law and the parade is the colony and he sees no contradiction. Colonists are veterans, their children and grandchildren, farmers who drill with pitchfork and shield every Fifthday, which is meant to be a rest day and is therefore, by legion logic, the day with spare time in it.\n\nThe granary is counted twice each autumn, once by the prefect with a legion tally stick and once by the villagers with knotted cord, and for nine years the totals have not agreed. The disputed difference is chalked on the granary door in two hands, and both sides are polite about it in a way that makes outsiders nervous. Monsters here are goblin bands pushed down from the hills (E), highland wolves in winter (E) and giant rats (F) in the barns; legion patrols cull anything that crosses a road. Play here centers on farm defense, drilling with the colonists, rat work, harvest help at a Gold a day, and the question of the missing grain. The running gag is the fine: the colony has paid it for two hundred years, the receipts are framed in the gatehouse, and a petition to make Bettermead official has been refused on the grounds that the colony would then lose its parade.",
-        "hiddenInfo": "Happening now: this autumn the gap between the two counts has grown to forty sacks, the largest yet, and last week the granary's iron door was found barred from the inside with nobody in it. The villagers suspect the legion's tally; the prefect suspects smuggling and has asked for an auditor from Valcastra, who arrives in six days. Farmers sitting up at night have heard scratching under the floor, like many small feet keeping time.\n\nStructurally, the original gap nine years ago began with the prefect. During that year's hard winter he took sixty sacks by night to Colony Eleven, a day east, where the harvest had failed, and wrote nothing down, because a legion prefect may not give away legion grain and the paperwork would have taken until spring. He has never corrected the count because doing so means confessing. The gap has grown since because something has started eating the grain: the dungeon in the Counted Cellars, a day west-northwest, has been extending an old legion drain toward the colony, and its armored ants come up under the granary floor at night and carry grain away to feed the grain golem that guards its core. The scratching keeps time because the ants count as they carry.\n\nIn play: sit up in the granary and follow the ants down the drain toward the Counted Cellars; help the prefect find a lawful way to account for sixty sacks before the auditor arrives, or let the colony discover what he did; win the auditor over to Bettermead, or at least to the parade.",
-        "x": -15,
-        "y": -30,
-        "radius": 2,
-        "region": "Confederacy Northern Provinces",
-        "complexityType": "simple",
+        "entryAreaId": "Fortified Granary",
+        "parentRegion": "Confederacy Northern Provinces"
+      },
+      "Order": {
+        "order": 62
+      },
+      "Transform": {
+        "position": {
+          "x": -15,
+          "y": -30
+        }
+      },
+      "Name": {
+        "name": "Colony Fourteen"
+      },
+      "Description": {
+        "text": "Colony Fourteen is a legion farm-colony of about four hundred people on the grid roads in the southwest of the Confederacy Northern Provinces, a square of whitewashed farmhouses with red tile roofs around a green, a drill yard and a squat fortified granary, set in flat fields of rye and flax that run to the horizon in perfect rectangles. Officially it is Colony Fourteen. To everyone who lives there, however, it is Bettermead, and every spring the colony pays the 1 Gold naming fine for calling it so with a parade, ribbons, drums and a speech.\n\nIt lies on the grid roads a day and a half by cart southwest of Arcanum Foundry, whose signposts it ignores, half a day by cart northeast of Ashring Field, under a day's walk southeast of the ruined Colony Nine over the Counted Cellars, and about three and a half days by cart south of Cairnmoot in the Stormcrown Highlands. Milestones set every kilometer give the distance to Valcastra to the pace, and the colonists tell the time by them. A legion waystation in the colony's gatehouse takes travelers at 2 Gold for a bed and a meal of rye bread, flax-oil beans and a mug of thin beer, served on the stroke of the hour.\n\nThe colony prefect is a retired centurion with a gray crop, a limp from an old war and an unbending sense of procedure. Every spring he signs the naming fine against his own colony, collects the Gold, and then puts on his parade armor and marches at the front of the parade, because the fine is the law and the parade is the colony and he sees no contradiction. Colonists are veterans, their children and grandchildren, farmers who drill with pitchfork and shield every Fifthday, which is meant to be a rest day and is therefore, by legion logic, the day with spare time in it.\n\nThe granary is counted twice each autumn, once by the prefect with a legion tally stick and once by the villagers with knotted cord, and for nine years the totals have not agreed. The disputed difference is chalked on the granary door in two hands, and both sides are polite about it in a way that makes outsiders nervous. Monsters here are goblin bands pushed down from the hills (E), highland wolves in winter (E) and giant rats (F) in the barns; legion patrols cull anything that crosses a road. Play here centers on farm defense, drilling with the colonists, rat work, harvest help at a Gold a day, and the question of the missing grain. The running gag is the fine: the colony has paid it for two hundred years, the receipts are framed in the gatehouse, and a petition to make Bettermead official has been refused on the grounds that the colony would then lose its parade."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: this autumn the gap between the two counts has grown to forty sacks, the largest yet, and last week the granary's iron door was found barred from the inside with nobody in it. The villagers suspect the legion's tally; the prefect suspects smuggling and has asked for an auditor from Valcastra, who arrives in six days. Farmers sitting up at night have heard scratching under the floor, like many small feet keeping time.\n\nStructurally, the original gap nine years ago began with the prefect. During that year's hard winter he took sixty sacks by night to Colony Eleven, a day east, where the harvest had failed, and wrote nothing down, because a legion prefect may not give away legion grain and the paperwork would have taken until spring. He has never corrected the count because doing so means confessing. The gap has grown since because something has started eating the grain: the dungeon in the Counted Cellars, a day west-northwest, has been extending an old legion drain toward the colony, and its armored ants come up under the granary floor at night and carry grain away to feed the grain golem that guards its core. The scratching keeps time because the ants count as they carry.\n\nIn play: sit up in the granary and follow the ants down the drain toward the Counted Cellars; help the prefect find a lawful way to account for sixty sacks before the auditor arrives, or let the colony discover what he did; win the auditor over to Bettermead, or at least to the parade."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41eac0aa-c3b0-4949-83f5-3967e33a1783.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "whitewashed farm-colony on a straight road",
           "squat stone granary with arrow slits",
           "colonists drilling with pitchforks and shields",
           "census board with a carved village name",
           "ribboned parade on a village green"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41eac0aa-c3b0-4949-83f5-3967e33a1783.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Fortified Granary": true,
-          "Drill Yard": true,
-          "Census Board": true,
-          "Naming Parade Green": true
-        }
+        ]
       },
-      "Order": {
-        "order": 62
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy"
+        ]
       }
     }
   }

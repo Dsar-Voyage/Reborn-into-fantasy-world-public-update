@@ -3,24 +3,32 @@
     "id": "The Lucky Claw",
     "components": {
       "Area": {
-        "description": "A high, domed cave holds a ring of card tables around a sand racetrack laid in channels of driftwood, where giant shore crabs, each painted with a noble house's colors, race sideways toward a bucket of fish heads. A basket at the entrance holds every blade in the room, each labeled with bits of string. Thieves' Guild dealers in striped waistcoats run the tables, while a slate posts the odds. Lanterns hang on chains from the dome and coins glint everywhere. Quiet afternoon card play gives way in the evenings to races, shouting and favorites. When a house the crowd dislikes loses, the cheering carries to the dock.",
-        "paths": [
+        "parentLocation": "Smugglers' Grotto"
+      },
+      "Name": {
+        "name": "The Lucky Claw"
+      },
+      "Description": {
+        "text": "A high, domed cave holds a ring of card tables around a sand racetrack laid in channels of driftwood, where giant shore crabs, each painted with a noble house's colors, race sideways toward a bucket of fish heads. A basket at the entrance holds every blade in the room, each labeled with bits of string. Thieves' Guild dealers in striped waistcoats run the tables, while a slate posts the odds. Lanterns hang on chains from the dome and coins glint everywhere. Quiet afternoon card play gives way in the evenings to races, shouting and favorites. When a house the crowd dislikes loses, the cheering carries to the dock."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a0b373d-5aa4-48b6-b905-24c5ec4b4d68.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Bilge",
           "Glowworm Pool"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a0b373d-5aa4-48b6-b905-24c5ec4b4d68.png"
-          }
-        },
-        "name": "The Lucky Claw"
+        ]
       }
     }
   }

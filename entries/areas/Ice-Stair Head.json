@@ -3,23 +3,31 @@
     "id": "Ice-Stair Head",
     "components": {
       "Area": {
-        "description": "The western start of the traverse is where the miners' ice-stairs climb out of a blue gully onto a ledge of gray granite studded with a forest of iron pins. A rack of coiled ropes hangs under a slate roof with a sign, 'Rope 2 Gold, Return It', beside a barrel of salted trout at 1 Gold a fish and a board of chalked conditions: wind, cornices, wyverns, griffins. A pin-warden's shelter of stacked stone contains a brazier and a brass weather glass. Parties rope up at dawn, check each other's knots and count fish. Hazard: the ledge ices over at dusk, and the ridge's first twenty paces are where most people discover they are afraid of heights.",
-        "paths": [
-          "The Knife Edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ee8ae79-0d40-4474-bf50-805a4b45756d.png"
-          }
-        },
+        "parentLocation": "Sawtooth Traverse"
+      },
+      "Name": {
         "name": "Ice-Stair Head"
+      },
+      "Description": {
+        "text": "The western start of the traverse is where the miners' ice-stairs climb out of a blue gully onto a ledge of gray granite studded with a forest of iron pins. A rack of coiled ropes hangs under a slate roof with a sign, 'Rope 2 Gold, Return It', beside a barrel of salted trout at 1 Gold a fish and a board of chalked conditions: wind, cornices, wyverns, griffins. A pin-warden's shelter of stacked stone contains a brazier and a brass weather glass. Parties rope up at dawn, check each other's knots and count fish. Hazard: the ledge ices over at dusk, and the ridge's first twenty paces are where most people discover they are afraid of heights."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ee8ae79-0d40-4474-bf50-805a4b45756d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "The Knife Edge"
+        ]
       }
     }
   }

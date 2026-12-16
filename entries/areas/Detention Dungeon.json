@@ -3,23 +3,31 @@
     "id": "Detention Dungeon",
     "components": {
       "Area": {
-        "description": "The real dungeon lies under the Lecture Crypt and is reached by an iron stair behind the lectern: six cells of damp black stone round a central hall, each cell with a desk, a candle, an inkpot and a stack of blank forms to be copied out by hand. A mindful undead proctor walks the hall with a lantern and a ledger. Detention runs from dusk to midnight; the usual sentence is a hundred copies of the Consent Form. The walls are scratched with three centuries of students' tally marks and doodles, and the air smells of tallow and old paper. Copied forms vanish from the desks overnight, the candles never burn down, and students who doze off here wake strangely rested, with their sentence already finished in their own handwriting.",
-        "paths": [
-          "Lecture Crypt"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab9dc359-f8fa-4fcf-a7db-f2931ed4e733.png"
-          }
-        },
+        "parentLocation": "Basalt Academy of the Dark Arts"
+      },
+      "Name": {
         "name": "Detention Dungeon"
+      },
+      "Description": {
+        "text": "The real dungeon lies under the Lecture Crypt and is reached by an iron stair behind the lectern: six cells of damp black stone round a central hall, each cell with a desk, a candle, an inkpot and a stack of blank forms to be copied out by hand. A mindful undead proctor walks the hall with a lantern and a ledger. Detention runs from dusk to midnight; the usual sentence is a hundred copies of the Consent Form. The walls are scratched with three centuries of students' tally marks and doodles, and the air smells of tallow and old paper. Copied forms vanish from the desks overnight, the candles never burn down, and students who doze off here wake strangely rested, with their sentence already finished in their own handwriting."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab9dc359-f8fa-4fcf-a7db-f2931ed4e733.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Lecture Crypt"
+        ]
       }
     }
   }

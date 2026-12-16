@@ -3,26 +3,34 @@
     "id": "Great Library",
     "components": {
       "Area": {
-        "description": "On the quadrangle's west side rises a cathedral of books, with galleries rising five stories around a central well lit by floating globes. Ladders run on rails along the shelves, reading desks bear century-old ink stains, and an iron-gated restricted stack at the back glows faintly red with seals that answer only a professor's. The air smells of paper and beeswax, the hush kept by the librarian's cough. Students study from the morning bell to curfew, researchers keep their own hours, and a night archivist walks the galleries with a lamp. Outside the main doors stands the plinth where the Tower's stair of light touches down. Students are sometimes found asleep in the stacks.",
-        "paths": [
+        "parentLocation": "aqI3gETC"
+      },
+      "Name": {
+        "name": "Great Library"
+      },
+      "Description": {
+        "text": "On the quadrangle's west side rises a cathedral of books, with galleries rising five stories around a central well lit by floating globes. Ladders run on rails along the shelves, reading desks bear century-old ink stains, and an iron-gated restricted stack at the back glows faintly red with seals that answer only a professor's. The air smells of paper and beeswax, the hush kept by the librarian's cough. Students study from the morning bell to curfew, researchers keep their own hours, and a night archivist walks the galleries with a lamp. Outside the main doors stands the plinth where the Tower's stair of light touches down. Students are sometimes found asleep in the stacks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6b2b73a8-3b4c-4b13-89aa-327e6f36f055.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Entrance Gate",
           "Grand Lecture Hall",
           "Dormitory",
           "Headmaster's Tower"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6b2b73a8-3b4c-4b13-89aa-327e6f36f055.png"
-          }
-        },
-        "name": "Great Library"
+        ]
       }
     }
   }

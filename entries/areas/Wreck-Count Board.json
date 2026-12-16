@@ -3,24 +3,32 @@
     "id": "Wreck-Count Board",
     "components": {
       "Area": {
-        "description": "A door-high slate board is framed in polished ship's oak and hung on the stone beside the tower's iron-bound entrance, under a little roof of copper to keep off the spray. Two carefully written lines of white chalk fill it: Wrecks Within Sight Of This Light: 0, and below it Days Since: followed by a number past 1,800, renewed every morning. A velvet-lined box on a shelf holds the chalk, and a bench faces the board so visitors may sit and admire it, which the keeper considers good manners. The landing stage of black rock and timber lies below, where supply boats tie up and stranded crews are brought ashore. A worn mat reads Wipe Your Feet, It Is A Light. Gulls sometimes land on the board and are removed.",
-        "paths": [
+        "parentLocation": "Reefwarden Light"
+      },
+      "Name": {
+        "name": "Wreck-Count Board"
+      },
+      "Description": {
+        "text": "A door-high slate board is framed in polished ship's oak and hung on the stone beside the tower's iron-bound entrance, under a little roof of copper to keep off the spray. Two carefully written lines of white chalk fill it: Wrecks Within Sight Of This Light: 0, and below it Days Since: followed by a number past 1,800, renewed every morning. A velvet-lined box on a shelf holds the chalk, and a bench faces the board so visitors may sit and admire it, which the keeper considers good manners. The landing stage of black rock and timber lies below, where supply boats tie up and stranded crews are brought ashore. A worn mat reads Wipe Your Feet, It Is A Light. Gulls sometimes land on the board and are removed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3f6a1672-ab14-4815-ae00-0b3a5f95e6d2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lamp Gallery",
           "Storm Cellar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3f6a1672-ab14-4815-ae00-0b3a5f95e6d2.png"
-          }
-        },
-        "name": "Wreck-Count Board"
+        ]
       }
     }
   }

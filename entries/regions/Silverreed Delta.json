@@ -3,36 +3,46 @@
     "id": "Silverreed Delta",
     "components": {
       "Region": {
-        "name": "Silverreed Delta",
-        "x": 1,
-        "y": 0,
-        "realm": "The Other World",
-        "factions": [
-          "Merchant's Guild",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 30
-        },
-        "basicInfo": "[Wetland · Moderate] The Kingdom's great river splits into a hundred channels before the eastern sea, amid reed beds taller than a rider, silver in the wind, mudflats, willow islands, tidal creeks and pools fresh at one end and salt at the other. Mist lies on the water most mornings and the light is pearl-gray and wide. Summers are hot, wet and loud with frogs and midges; autumn tides reach far upstream; winters are raw and foggy. Channels shift with every winter flood, so a year-old map drowns people, and spring tides pull stranger things than frog-men up the creeks. Lizardfolk families and human fisherfolk share the stilt towns, eel smokers and reed cutters work the banks, and Guild barges thread the main channel. Monsters run E to D: giant frogs and frog-men, eel swarms, leech pools, midge clouds that count as weather, kraken spawn on the outer flats, and on the worst nights a bog troll at the edge of C.\n\nReedwater, the stilt town of pilings, punt ferries, smokehouses and a floating market, stands west where the river first divides; the Frog King has declared war on it over a fishing net. The Drowned Shrine, an old shrine of the Goddess half-sunk in the mud and now a flooded dungeon that opens its relic chamber only at low tide, lies east toward the sea, two days by punt beyond Reedwater. Saltpiling, a stilt town of two thousand at the delta's mouth, leans on its pilings with the tides a day and a half by barge east of Reedwater; its harbor council meets on the basking deck and keeps two clocks, one for the tide and one for the midges. Its channel is silting, a sea serpent has moved into the mouth, and the council must choose which to pay for. Frogking's Mire Palace, an E-rank dungeon of mud domes and lily-pad halls in the north, is two days' punt north-north-east of Reedwater, where the frog-men have crowned a king who swallows coins and their dusk chorus is loud enough to stop talk in town; lately its chorus marches on the town at dusk, a little further each night. The Mistwillow Islands, willow islets wrapped in mist until noon, are two days north-north-east of Reedwater; a hermit poles between them selling eels and directions, both slightly off. A punt of Guild cargo vanished there; the hermit says the mist took it. The Floating Shrine of Small Tides, a raft shrine moored in a quiet south-western channel half a day from Reedwater, is kept by a lizardfolk priestess who rings the tide bell at every turn of the water; its mooring has been cut twice this month, as if someone wants it adrift toward the Drowned Shrine. Bog Troll Fen, sinking causeways and reed beds in the north-east, lies under three days north-east of Reedwater and a day north of the Drowned Shrine; the Guild keeps a standing bounty on its troll, which has begun leaving gifts at the reed cutters' camp; nobody agrees why.\n\nThe delta road coach from Aurelis takes a day and a half for 10 Gold and the Guild barge takes a day and a half for 6. The delta barge runs Reedwater to Saltpiling in a day and a half for 3 Gold, and from Saltpiling a delta trader sails to Halfway Isle in a day for 15 when the channel is deep enough. Punts cost 1 Gold a day with a poler. Beyond Reedwater are no roads, only dikes, punts and channels: three or four days across for anyone who knows the water, and never for anyone who does not. The Mire Palace is under two days south of Blackpool Peat Cuttings on the moors.\n\nThe Merchant's Guild owns the main channel's tolls and needs it and Saltpiling's mouth open; the lizardfolk own everything else, by their reckoning, and count as neighbors the frogs, trolls and serpents the Adventurer's Guild posts bounties on. The Council is arguing a scheme to drain part of the delta for grazing, which to the lizardfolk is the same as burning a village; one tribe has started counting the surveyors.\n\nNeighboring regions: Wyvern Moors to the north, Halfway Isle Waters to the east, Lantern Cape to the south and Crown Heartland to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a2f219bd-ed6c-4a91-ba78-94925593de56.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 1,
+          "y": 0
+        }
       },
       "Order": {
         "order": 22
+      },
+      "Name": {
+        "name": "Silverreed Delta"
+      },
+      "Description": {
+        "text": "[Wetland · Moderate] The Kingdom's great river splits into a hundred channels before the eastern sea, amid reed beds taller than a rider, silver in the wind, mudflats, willow islands, tidal creeks and pools fresh at one end and salt at the other. Mist lies on the water most mornings and the light is pearl-gray and wide. Summers are hot, wet and loud with frogs and midges; autumn tides reach far upstream; winters are raw and foggy. Channels shift with every winter flood, so a year-old map drowns people, and spring tides pull stranger things than frog-men up the creeks. Lizardfolk families and human fisherfolk share the stilt towns, eel smokers and reed cutters work the banks, and Guild barges thread the main channel. Monsters run E to D: giant frogs and frog-men, eel swarms, leech pools, midge clouds that count as weather, kraken spawn on the outer flats, and on the worst nights a bog troll at the edge of C.\n\nReedwater, the stilt town of pilings, punt ferries, smokehouses and a floating market, stands west where the river first divides; the Frog King has declared war on it over a fishing net. The Drowned Shrine, an old shrine of the Goddess half-sunk in the mud and now a flooded dungeon that opens its relic chamber only at low tide, lies east toward the sea, two days by punt beyond Reedwater. Saltpiling, a stilt town of two thousand at the delta's mouth, leans on its pilings with the tides a day and a half by barge east of Reedwater; its harbor council meets on the basking deck and keeps two clocks, one for the tide and one for the midges. Its channel is silting, a sea serpent has moved into the mouth, and the council must choose which to pay for. Frogking's Mire Palace, an E-rank dungeon of mud domes and lily-pad halls in the north, is two days' punt north-north-east of Reedwater, where the frog-men have crowned a king who swallows coins and their dusk chorus is loud enough to stop talk in town; lately its chorus marches on the town at dusk, a little further each night. The Mistwillow Islands, willow islets wrapped in mist until noon, are two days north-north-east of Reedwater; a hermit poles between them selling eels and directions, both slightly off. A punt of Guild cargo vanished there; the hermit says the mist took it. The Floating Shrine of Small Tides, a raft shrine moored in a quiet south-western channel half a day from Reedwater, is kept by a lizardfolk priestess who rings the tide bell at every turn of the water; its mooring has been cut twice this month, as if someone wants it adrift toward the Drowned Shrine. Bog Troll Fen, sinking causeways and reed beds in the north-east, lies under three days north-east of Reedwater and a day north of the Drowned Shrine; the Guild keeps a standing bounty on its troll, which has begun leaving gifts at the reed cutters' camp; nobody agrees why.\n\nThe delta road coach from Aurelis takes a day and a half for 10 Gold and the Guild barge takes a day and a half for 6. The delta barge runs Reedwater to Saltpiling in a day and a half for 3 Gold, and from Saltpiling a delta trader sails to Halfway Isle in a day for 15 when the channel is deep enough. Punts cost 1 Gold a day with a poler. Beyond Reedwater are no roads, only dikes, punts and channels: three or four days across for anyone who knows the water, and never for anyone who does not. The Mire Palace is under two days south of Blackpool Peat Cuttings on the moors.\n\nThe Merchant's Guild owns the main channel's tolls and needs it and Saltpiling's mouth open; the lizardfolk own everything else, by their reckoning, and count as neighbors the frogs, trolls and serpents the Adventurer's Guild posts bounties on. The Council is arguing a scheme to drain part of the delta for grazing, which to the lizardfolk is the same as burning a village; one tribe has started counting the surveyors.\n\nNeighboring regions: Wyvern Moors to the north, Halfway Isle Waters to the east, Lantern Cape to the south and Crown Heartland to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a2f219bd-ed6c-4a91-ba78-94925593de56.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 30
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

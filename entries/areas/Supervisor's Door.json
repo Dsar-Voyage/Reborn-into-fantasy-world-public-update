@@ -3,24 +3,32 @@
     "id": "Supervisor's Door",
     "components": {
       "Area": {
-        "description": "A plain white door stands alone in the void at the counter's far end, with no wall around it, a brass handle, a brass nameplate reading Supervisor and a slot for notes at knee height. It has never opened. Souls slide notes under it, and every note comes back an hour later through the slot, stamped Received. A bench faces it where appellants who need a supervisor's signature sit and wait; some have been waiting for centuries and have made friends. A walk around the door reveals only more void on the other side. Knocking produces a polite echo. A single gold hair is caught in the hinge and the handle is warm, as if someone has only just let go of it.",
-        "paths": [
+        "parentLocation": "Department of Reincarnation Appeals"
+      },
+      "Name": {
+        "name": "Supervisor's Door"
+      },
+      "Description": {
+        "text": "A plain white door stands alone in the void at the counter's far end, with no wall around it, a brass handle, a brass nameplate reading Supervisor and a slot for notes at knee height. It has never opened. Souls slide notes under it, and every note comes back an hour later through the slot, stamped Received. A bench faces it where appellants who need a supervisor's signature sit and wait; some have been waiting for centuries and have made friends. A walk around the door reveals only more void on the other side. Knocking produces a polite echo. A single gold hair is caught in the hinge and the handle is warm, as if someone has only just let go of it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a76d576b-57f8-4c49-a69d-f84cfdccc4e8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Appeals Counter",
           "Hearing Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a76d576b-57f8-4c49-a69d-f84cfdccc4e8.png"
-          }
-        },
-        "name": "Supervisor's Door"
+        ]
       }
     }
   }

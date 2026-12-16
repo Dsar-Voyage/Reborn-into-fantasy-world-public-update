@@ -3,25 +3,33 @@
     "id": "Beach Hut Grill",
     "components": {
       "Area": {
-        "description": "The driftwood beach hut stands atop Golden Sand Beach, with a palm-thatch roof, a long counter open to the sand and benches of old hull planks under an awning. A charcoal grill that never goes out in summer turns out grilled squid in sweet sauce, corn with butter and sea salt, curry rice and shaved ice, about 1 Gold a plate. A rack by the door sells parasols, Guild-issue swimwear and Sunscreen Potions; a chalkboard posts the Guild's training schedule. Smoke and salt drift down the beach. It serves trainees from breakfast to the evening bonfire, with sand on every plank, and the queue is longest after volleyball. The cook knows everyone's party name and nobody's real one.",
-        "paths": [
+        "parentLocation": "Port Town Marisol"
+      },
+      "Name": {
+        "name": "Beach Hut Grill"
+      },
+      "Description": {
+        "text": "The driftwood beach hut stands atop Golden Sand Beach, with a palm-thatch roof, a long counter open to the sand and benches of old hull planks under an awning. A charcoal grill that never goes out in summer turns out grilled squid in sweet sauce, corn with butter and sea salt, curry rice and shaved ice, about 1 Gold a plate. A rack by the door sells parasols, Guild-issue swimwear and Sunscreen Potions; a chalkboard posts the Guild's training schedule. Smoke and salt drift down the beach. It serves trainees from breakfast to the evening bonfire, with sand on every plank, and the queue is longest after volleyball. The cook knows everyone's party name and nobody's real one."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/814b4853-13ff-4186-a5b1-b9eacdb66e71.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Golden Sand Beach",
           "Festival Pier",
           "Harbor Docks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/814b4853-13ff-4186-a5b1-b9eacdb66e71.png"
-          }
-        },
-        "name": "Beach Hut Grill"
+        ]
       }
     }
   }

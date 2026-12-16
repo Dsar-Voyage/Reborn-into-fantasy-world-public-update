@@ -3,25 +3,33 @@
     "id": "Vent Pillars",
     "components": {
       "Area": {
-        "description": "Pillars of black and ocher rock stand out of the sea over the vents, from mast-high to tower-high, each hissing steam from cracks at its foot and crusted white and yellow with Fire Salt and sulfur. Some are hollow and roar like chimneys, while fire salamanders (C) bask on their warm ledges in rows and spit fire at boats that come close. Guild parties climb the lower pillars to scrape Fire Salt at 10 Gold a pouch, keeping themselves tied on in case a pillar vents. The water around them boils outright. A new line of young pillars, still steaming black and sharp, runs off to the south in a straight line, and the oldest pillars lean as if something below has moved them.",
-        "paths": [
+        "parentLocation": "The Steam Walls"
+      },
+      "Name": {
+        "name": "Vent Pillars"
+      },
+      "Description": {
+        "text": "Pillars of black and ocher rock stand out of the sea over the vents, from mast-high to tower-high, each hissing steam from cracks at its foot and crusted white and yellow with Fire Salt and sulfur. Some are hollow and roar like chimneys, while fire salamanders (C) bask on their warm ledges in rows and spit fire at boats that come close. Guild parties climb the lower pillars to scrape Fire Salt at 10 Gold a pouch, keeping themselves tied on in case a pillar vents. The water around them boils outright. A new line of young pillars, still steaming black and sharp, runs off to the south in a straight line, and the oldest pillars lean as if something below has moved them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74c4940f-01bf-4043-a0fe-243dfc83c4f4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Steam Bank Maze",
           "Simmer Flats",
           "Rust Reef"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/74c4940f-01bf-4043-a0fe-243dfc83c4f4.png"
-          }
-        },
-        "name": "Vent Pillars"
+        ]
       }
     }
   }

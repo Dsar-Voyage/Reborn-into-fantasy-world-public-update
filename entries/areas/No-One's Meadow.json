@@ -3,25 +3,33 @@
     "id": "No-One's Meadow",
     "components": {
       "Area": {
-        "description": "The meadow between the lines stretches across five hundred paces of grass, clover, cornflowers and poppies on both sides of the shallow ford where the Marchwater runs wide and clear over pale stones. Nothing grows taller than a knee, because two armies trample it every dusk, but by noon the flowers are standing again. Butterflies, larks and Marchford's grazing goats share it by day. Rusted spearheads and buttons surface after rain, and a line of freshly trampled earth shows where the red line's charge now ends, well past the ford. At dusk a horn sounds from nowhere, both lines charge, and the meadow becomes a battlefield until full dark. Anyone still in it at the horn is in the fight, and the dead do not check colors closely once it starts.",
-        "paths": [
+        "parentLocation": "Field of the Unending Muster"
+      },
+      "Name": {
+        "name": "No-One's Meadow"
+      },
+      "Description": {
+        "text": "The meadow between the lines stretches across five hundred paces of grass, clover, cornflowers and poppies on both sides of the shallow ford where the Marchwater runs wide and clear over pale stones. Nothing grows taller than a knee, because two armies trample it every dusk, but by noon the flowers are standing again. Butterflies, larks and Marchford's grazing goats share it by day. Rusted spearheads and buttons surface after rain, and a line of freshly trampled earth shows where the red line's charge now ends, well past the ford. At dusk a horn sounds from nowhere, both lines charge, and the meadow becomes a battlefield until full dark. Anyone still in it at the horn is in the fight, and the dead do not check colors closely once it starts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5915454d-f8e5-4d2d-9d00-558f8e6f1935.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blue Line Trenches",
           "Red Line Trenches",
           "The Unsigned Treaty Tent"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5915454d-f8e5-4d2d-9d00-558f8e6f1935.png"
-          }
-        },
-        "name": "No-One's Meadow"
+        ]
       }
     }
   }

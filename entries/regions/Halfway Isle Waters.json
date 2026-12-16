@@ -3,37 +3,47 @@
     "id": "Halfway Isle Waters",
     "components": {
       "Region": {
-        "name": "Halfway Isle Waters",
-        "x": 2,
-        "y": 0,
-        "realm": "The Other World",
-        "factions": [
-          "Merchant's Guild",
-          "Court of the Pearl Throne",
-          "Saltwind Captains' Union"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 45
-        },
-        "basicInfo": "[Sea · Moderate] Mid-sea waters off the Silverreed Delta, where the river's brown silt plume fades into blue-green within half a day of the reed beds. The swell is moderate and regular, the current runs gently south, and delta mist lies on the water until noon; delta punts slip out to the island by night with untaxed goods and return with Demon Continent goods, while the harbormaster finds the mist thicker than it is. Halfway Isle stands in the southern half, its smoking volcanic cone visible a day out, and serves as the neutral free port where the four-day crossing from Marisol stops for its second night. Its serpent-watch horn has three calls, and most passengers learn only the one that means 'below decks'. Delta fishing boats keep inshore; the packets run offshore. Young sea serpents (E) follow the packets for scraps, kraken spawn (D) haunt the silt edge, and a sea serpent (C) or elder serpent (B) comes through in season. The Merchant's Guild charter keeps these waters a free sea for every flag.\n\nThe Silt Plume Bar, a shifting bank of delta silt in the west, lies where the brown plume fades into blue, under a day's sail east of Saltpiling; fishing stakes and the wrecks of a hundred barges mark it, kraken spawn lurk along the color line, and the packets keep well offshore. The bar has been creeping toward the packet lane, the stakes seem to multiply every spring, and last week a ship ran aground on its southern tip; three parties, each holding a bill of lading, are arguing over the cargo while the kraken spawn edge closer every tide. The Free Buoy Tavern, an old hulk moored in the free sea in the north-east, under a day's sail north-north-east of Halfway Isle, is run by the Saltwind Captains' Union as the one place on the eastern sea where pirates, Army officers, Guild captains and smugglers drink at the same table under a rule of no fighting aboard; rum is 1 Gold and a hammock costs 2. Someone has just started a fight aboard, each side says the other did, and under the rule both are banned and both are still drinking. The tavern is the only neutral table on the water, and the fight threatens every deal made at it, including several the harbormaster has never been told about.\n\nThe eastern packet sails Port Town Marisol to Halfway Isle in two days for 24 Gold on the first leg, and Halfway Isle to Port Noctara in two more for 24, with Army customs boarding on the last day; the delta trader from Saltpiling makes the isle in a day for 15, and a salvage boat runs from the isle to Stiltwreck on the Serpent Reef in a day and a half for 8 with a pilot to guide it over the spurs. Merfolk of the Court of the Pearl Throne surface along the southern edge toward the Mermaid Shallows, where Mermaid Lagoon lies half a day or so south-west of the isle and The Wandering Sandbars a day south-east; the Court files land politics under 'seasonal' but notices exactly who poaches its pearl beds. Union crews sail these waters too, robbing politely under their charter and issuing receipts. That charter overlaps the Guild's free-sea charter exactly, and the Union wants at least one government to recognize it as a lawful toll authority. A ship crosses the region in about a day, a flier in most of one; anything else met here is made on the voyage.\n\nWeather is mild by eastern standards: morning mist, a steady southerly current, summer squalls in the afternoon and serpent season in late summer and autumn, when the isle's horn is heard more often than the gulls. Winter brings gray seas, fewer packets and the best fishing on the silt edge. By band: E young serpents behind the packets, D kraken spawn on the Bar's color line, C to B serpents in season, and people at the Tavern who outrank all of them.\n\nNeighboring regions: Eastern Sea North to the north, Eastern Sea Approaches to the east, Mermaid Shallows to the south and Silverreed Delta to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21056069-9f0c-42c3-8606-61c509c94109.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 2,
+          "y": 0
+        }
       },
       "Order": {
         "order": 23
+      },
+      "Name": {
+        "name": "Halfway Isle Waters"
+      },
+      "Description": {
+        "text": "[Sea · Moderate] Mid-sea waters off the Silverreed Delta, where the river's brown silt plume fades into blue-green within half a day of the reed beds. The swell is moderate and regular, the current runs gently south, and delta mist lies on the water until noon; delta punts slip out to the island by night with untaxed goods and return with Demon Continent goods, while the harbormaster finds the mist thicker than it is. Halfway Isle stands in the southern half, its smoking volcanic cone visible a day out, and serves as the neutral free port where the four-day crossing from Marisol stops for its second night. Its serpent-watch horn has three calls, and most passengers learn only the one that means 'below decks'. Delta fishing boats keep inshore; the packets run offshore. Young sea serpents (E) follow the packets for scraps, kraken spawn (D) haunt the silt edge, and a sea serpent (C) or elder serpent (B) comes through in season. The Merchant's Guild charter keeps these waters a free sea for every flag.\n\nThe Silt Plume Bar, a shifting bank of delta silt in the west, lies where the brown plume fades into blue, under a day's sail east of Saltpiling; fishing stakes and the wrecks of a hundred barges mark it, kraken spawn lurk along the color line, and the packets keep well offshore. The bar has been creeping toward the packet lane, the stakes seem to multiply every spring, and last week a ship ran aground on its southern tip; three parties, each holding a bill of lading, are arguing over the cargo while the kraken spawn edge closer every tide. The Free Buoy Tavern, an old hulk moored in the free sea in the north-east, under a day's sail north-north-east of Halfway Isle, is run by the Saltwind Captains' Union as the one place on the eastern sea where pirates, Army officers, Guild captains and smugglers drink at the same table under a rule of no fighting aboard; rum is 1 Gold and a hammock costs 2. Someone has just started a fight aboard, each side says the other did, and under the rule both are banned and both are still drinking. The tavern is the only neutral table on the water, and the fight threatens every deal made at it, including several the harbormaster has never been told about.\n\nThe eastern packet sails Port Town Marisol to Halfway Isle in two days for 24 Gold on the first leg, and Halfway Isle to Port Noctara in two more for 24, with Army customs boarding on the last day; the delta trader from Saltpiling makes the isle in a day for 15, and a salvage boat runs from the isle to Stiltwreck on the Serpent Reef in a day and a half for 8 with a pilot to guide it over the spurs. Merfolk of the Court of the Pearl Throne surface along the southern edge toward the Mermaid Shallows, where Mermaid Lagoon lies half a day or so south-west of the isle and The Wandering Sandbars a day south-east; the Court files land politics under 'seasonal' but notices exactly who poaches its pearl beds. Union crews sail these waters too, robbing politely under their charter and issuing receipts. That charter overlaps the Guild's free-sea charter exactly, and the Union wants at least one government to recognize it as a lawful toll authority. A ship crosses the region in about a day, a flier in most of one; anything else met here is made on the voyage.\n\nWeather is mild by eastern standards: morning mist, a steady southerly current, summer squalls in the afternoon and serpent season in late summer and autumn, when the isle's horn is heard more often than the gulls. Winter brings gray seas, fewer packets and the best fishing on the silt edge. By band: E young serpents behind the packets, D kraken spawn on the Bar's color line, C to B serpents in season, and people at the Tavern who outrank all of them.\n\nNeighboring regions: Eastern Sea North to the north, Eastern Sea Approaches to the east, Mermaid Shallows to the south and Silverreed Delta to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/21056069-9f0c-42c3-8606-61c509c94109.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 45
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild",
+          "Court of the Pearl Throne",
+          "Saltwind Captains' Union"
+        ]
       }
     }
   }

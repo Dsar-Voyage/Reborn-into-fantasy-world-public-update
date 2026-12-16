@@ -3,24 +3,32 @@
     "id": "Grain Exchange",
     "components": {
       "Area": {
-        "description": "The Grain Exchange is a columned hall of honey-colored stone on the Market Square's north side, its doors open from the dawn bell. Inside is a long trading floor of worn oak under a hammer-beam roof; a great chalkboard runs the back wall with columns for wheat, barley, rye, oats, flour, straw and, at the far right, 'Vibes', filled in each morning in a careful hand. Brass scales big enough for a cart stand at the center. Factors in gray coats shout bids from the rail, clerks run slips, and sample sacks spill golden grain across the counters. Behind an iron door at the back, a stair goes down three stories to the Crown granary.",
-        "paths": [
+        "parentLocation": "Haverly"
+      },
+      "Name": {
+        "name": "Grain Exchange"
+      },
+      "Description": {
+        "text": "The Grain Exchange is a columned hall of honey-colored stone on the Market Square's north side, its doors open from the dawn bell. Inside is a long trading floor of worn oak under a hammer-beam roof; a great chalkboard runs the back wall with columns for wheat, barley, rye, oats, flour, straw and, at the far right, 'Vibes', filled in each morning in a careful hand. Brass scales big enough for a cart stand at the center. Factors in gray coats shout bids from the rail, clerks run slips, and sample sacks spill golden grain across the counters. Behind an iron door at the back, a stair goes down three stories to the Crown granary."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/693960a7-21e1-4869-a8d8-60691fbdc0cd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Market Square",
           "The Sheaf and Sickle"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/693960a7-21e1-4869-a8d8-60691fbdc0cd.png"
-          }
-        },
-        "name": "Grain Exchange"
+        ]
       }
     }
   }

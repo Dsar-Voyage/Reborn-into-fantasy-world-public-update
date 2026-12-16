@@ -3,24 +3,32 @@
     "id": "Bone Drift",
     "components": {
       "Area": {
-        "description": "On the trench's western slope lies a long underwater drift of white serpent bone forty to two hundred fathoms down: oar-long ribs stacked like firewood, cartwheel-sized vertebrae, skulls with empty eye sockets half buried in gray silt, all of it centuries deep. Small crabs live in the skulls, while eels live in the ribs. Bone dredgers work the drift's top from the surface with chains and iron grabs, with ribs fetching 20 Gold and vertebrae 60; divers go deeper for the good pieces. Halfway down, a great elder serpent's skull juts from the drift with a corroded sword set in the bone over one eye. The drift slides when disturbed, and a diver caught in a bone slide comes up late or not at all.",
-        "paths": [
+        "parentLocation": "Winter Serpent Trench"
+      },
+      "Name": {
+        "name": "Bone Drift"
+      },
+      "Description": {
+        "text": "On the trench's western slope lies a long underwater drift of white serpent bone forty to two hundred fathoms down: oar-long ribs stacked like firewood, cartwheel-sized vertebrae, skulls with empty eye sockets half buried in gray silt, all of it centuries deep. Small crabs live in the skulls, while eels live in the ribs. Bone dredgers work the drift's top from the surface with chains and iron grabs, with ribs fetching 20 Gold and vertebrae 60; divers go deeper for the good pieces. Halfway down, a great elder serpent's skull juts from the drift with a corroded sword set in the bone over one eye. The drift slides when disturbed, and a diver caught in a bone slide comes up late or not at all."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a370ad5-b6a3-4196-8cca-f852992d7d28.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Sleeping Coils",
           "Trench Lip"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a370ad5-b6a3-4196-8cca-f852992d7d28.png"
-          }
-        },
-        "name": "Bone Drift"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "The Wassail Oak",
     "components": {
       "Area": {
-        "description": "The orchards' oldest tree, in a grassy clearing at the orchards' heart where the rows of younger trees stop in a respectful ring, is a gnarled apple tree, broad as a small cottage, its trunk split and twisted with age and its branches propped on forked posts. Ribbons of every color from four centuries of Wassails hang from its limbs alongside tin cups, acorn charms and little painted plaques, and a worn stone at its foot holds the dregs of the last cider poured for it. In the last month a face has risen in the bark on the side facing the village, plain as a carving and clearly frowning. Children dare each other to touch it; the press-master visits at dusk. The apples on its south side have turned sour and wasps will not go near it.",
-        "paths": [
+        "parentLocation": "Cidermere"
+      },
+      "Name": {
+        "name": "The Wassail Oak"
+      },
+      "Description": {
+        "text": "The orchards' oldest tree, in a grassy clearing at the orchards' heart where the rows of younger trees stop in a respectful ring, is a gnarled apple tree, broad as a small cottage, its trunk split and twisted with age and its branches propped on forked posts. Ribbons of every color from four centuries of Wassails hang from its limbs alongside tin cups, acorn charms and little painted plaques, and a worn stone at its foot holds the dregs of the last cider poured for it. In the last month a face has risen in the bark on the side facing the village, plain as a carving and clearly frowning. Children dare each other to touch it; the press-master visits at dusk. The apples on its south side have turned sour and wasps will not go near it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2af24495-1f1f-4d40-a560-076d8d77b059.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Press House",
           "Apple Cart Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2af24495-1f1f-4d40-a560-076d8d77b059.png"
-          }
-        },
-        "name": "The Wassail Oak"
+        ]
       }
     }
   }

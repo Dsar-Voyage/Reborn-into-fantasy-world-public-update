@@ -3,25 +3,33 @@
     "id": "Copper Hail Shore",
     "components": {
       "Area": {
-        "description": "The eastern lakes have a long shore of small violet and gray pebbles, pitted with tiny craters from copper hail, which after each mana storm lies in drifts of green-brown pellets that crunch underfoot and leave a metallic taste in the air. Collectors fill bags with the hail to sell to alchemists at 5 Gold a bag and walk bent double with wet cloths over their mouths. Dead reeds stand in rows at the water's edge, bleached white, and there are no birds. The pebbles are warm in the morning and stained green near the water. Old hail gathered in sheltered spots has fused into green crusts that crack like ice. After a storm, wraith lights cross this shore on their way to the marsh, and collectors leave before dusk.",
-        "paths": [
+        "parentLocation": "The Steaming Dead Lakes"
+      },
+      "Name": {
+        "name": "Copper Hail Shore"
+      },
+      "Description": {
+        "text": "The eastern lakes have a long shore of small violet and gray pebbles, pitted with tiny craters from copper hail, which after each mana storm lies in drifts of green-brown pellets that crunch underfoot and leave a metallic taste in the air. Collectors fill bags with the hail to sell to alchemists at 5 Gold a bag and walk bent double with wet cloths over their mouths. Dead reeds stand in rows at the water's edge, bleached white, and there are no birds. The pebbles are warm in the morning and stained green near the water. Old hail gathered in sheltered spots has fused into green crusts that crack like ice. After a storm, wraith lights cross this shore on their way to the marsh, and collectors leave before dusk."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ab5099d-64cd-49ad-a671-bb82488eee58.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Steam Lake",
           "Boneskiff Jetty",
           "Wraith Marsh"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ab5099d-64cd-49ad-a671-bb82488eee58.png"
-          }
-        },
-        "name": "Copper Hail Shore"
+        ]
       }
     }
   }

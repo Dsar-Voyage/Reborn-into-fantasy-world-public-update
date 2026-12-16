@@ -3,24 +3,32 @@
     "id": "Ladder Rungs",
     "components": {
       "Area": {
-        "description": "The picking ladder climbs straight up beside the trunk, its rungs worn smooth by hands that are not there, and sprays of apple blossom brush past on every side. The wind smells of fruit, and baskets hang from the boughs on hooks, some full, some waiting. Looking down shows the orchard far below and much smaller than it should be; looking up shows more ladder, which is not encouraging.",
-        "paths": [
+        "parentLocation": "The Picking Ladder to Nowhere"
+      },
+      "Name": {
+        "name": "Ladder Rungs"
+      },
+      "Description": {
+        "text": "The picking ladder climbs straight up beside the trunk, its rungs worn smooth by hands that are not there, and sprays of apple blossom brush past on every side. The wind smells of fruit, and baskets hang from the boughs on hooks, some full, some waiting. Looking down shows the orchard far below and much smaller than it should be; looking up shows more ladder, which is not encouraging."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2812181d-f13c-490b-b105-38f9b7054f58.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Windfall Lawn",
           "Bough Walks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2812181d-f13c-490b-b105-38f9b7054f58.png"
-          }
-        },
-        "name": "Ladder Rungs"
+        ]
       }
     }
   }

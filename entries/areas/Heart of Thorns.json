@@ -3,24 +3,32 @@
     "id": "Heart of Thorns",
     "components": {
       "Area": {
-        "description": "The boss chamber at the maze's center is a round hollow walled by brambles twice a man's height, so dense that only a green twilight comes through. In the middle, the briar treant (high E) sits coiled around its core: a knotted mass of trunk and bramble taller than a house, with two dim amber eyes in the bark and a face like an old root, wrapped in loops of thorny vine. The core glows inside the coils, small and pale green, beating slowly like a heart. The treant lashes with long vines and pulls the floor's roots up under the feet of anyone who comes close. Two elven envoys are bound to the wall in vines, unhurt and very bored. The treant listens before it fights, if anyone talks first.",
-        "paths": [
+        "parentLocation": "Briarknot Labyrinth"
+      },
+      "Name": {
+        "name": "Heart of Thorns"
+      },
+      "Description": {
+        "text": "The boss chamber at the maze's center is a round hollow walled by brambles twice a man's height, so dense that only a green twilight comes through. In the middle, the briar treant (high E) sits coiled around its core: a knotted mass of trunk and bramble taller than a house, with two dim amber eyes in the bark and a face like an old root, wrapped in loops of thorny vine. The core glows inside the coils, small and pale green, beating slowly like a heart. The treant lashes with long vines and pulls the floor's roots up under the feet of anyone who comes close. Two elven envoys are bound to the wall in vines, unhurt and very bored. The treant listens before it fights, if anyone talks first."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58b759ac-36af-4a08-9c63-dacc304bf135.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Giant Bee Hall",
           "Honeycomb Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/58b759ac-36af-4a08-9c63-dacc304bf135.png"
-          }
-        },
-        "name": "Heart of Thorns"
+        ]
       }
     }
   }

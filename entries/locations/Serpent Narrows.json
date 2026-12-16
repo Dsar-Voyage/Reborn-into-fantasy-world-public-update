@@ -3,49 +3,62 @@
     "id": "Serpent Narrows",
     "components": {
       "Location": {
-        "name": "Serpent Narrows",
-        "basicInfo": "The Serpent Narrows are the narrowest stretch of the Northern Strait, where the low grass shore of the Beastkin Steppe and the red cliffs of the Oni Mountains come within a day's sail of each other and the whole cold sea between them is squeezed into one deep channel. Whale pods come through every spring on their way north, young sea serpents follow them, and behind the biggest pods there is usually something older. The Narrows lie a long day's paddle east-northeast of Drakeford by skin boat, about a third of a day's sail northwest of Ricecask Isle, and about half a day south of where the Frozen Galleon drifts on its floe; Thunderdrum Terraces, on the oni shore, is most of a day east.\n\nNobody holds the Narrows. Beastkin skin boat crews from the steppe shore and oni sake barges from the terraces both pass through, and the old rule of the water is that whales have right of way, by a treaty no whale signed. Crews give way to every pod and apologize aloud by name as they pass: every whale using the Narrows has a clan name, given by the skin boat crews and kept in a register at Drakeford, and a crew that passes a whale without a proper greeting is mocked for a season.\n\nThe Narrows are famous for the spring pods, forty or fifty whales at a time spouting and singing through the deep channel, and for the hunting behind them: young E rank sea serpents, gray and skin-boat long, follow the pods for scraps, and the crews harpoon them for their hides; a Serpent Scale sells for 5 Gold, a young serpent's E core 8, and Serpent Venom 25 a flask to the Alchemists' Circle. Kraken spawn of D rank lurk on the rocky edges, sea serpents of C come through in the bigger years, and an elder serpent of B rank follows the very largest pods. A crew with a skin boat hires out at 10 Gold a day, and Visitors pay 5 Gold a head to watch the whales and usually spend the trip being sick.\n\nThe water is as much the hazard as the monsters. In winter, floe ice drifts down from the north and grinds at night like a crowd groaning, and the crews stay ashore. In summer, fog sits on the water every morning until noon, so thick a paddler cannot see the bow. Where the channel is narrowest, the tide runs in a white rip that throws boats sideways and has thrown barges onto the rocks. The skin boat crews wait in the fog at dawn in spring, listening for the pods' song, and launch on the first spout.\n\nTraffic through the Narrows includes skin boat crews of wolfkin, sealkin and bearkin in oiled hides, oni barge crews keeping well clear, the occasional Guild party hired to escort a barge, Beast Tamer's Lodge riders who come to listen to the whales, and the whales. This spring an elder serpent has stopped following the pods. It has been seen three times in the Fog Bank, motionless, its head raised like a mast, waiting, and the pods go around it.",
-        "hiddenInfo": "Happening now: a sake barge went into the fog two days ago and has not come out; its crew is on a floe at the edge of the Floe Graveyard with half their barrels, making them the second crew this month to see the elder serpent close and live, because it ignored them. Every skin boat on the steppe shore has been told to stay out of the fog, and every bounty hunter in Drakeford has heard there is an elder serpent's core waiting in it.\n\nStructural: the elder serpent is waiting for a ship. A century ago a serpent-hunting galleon killed its mate in these waters and took the mate's fist-sized heart-pearl, which a serpent grows once in its life and never gives up; the galleon froze into the ice on its way home and became the Frozen Galleon, with the pearl still in its strongbox. Every year the floe drifts farther south, and this year it is in reach of the Narrows. The serpent is old and nearly blind, hunting by the whales' song now and unable to follow the pods, and has smelled the pearl coming for a year; it will wait in the fog until the floe arrives, then take the ship apart. The second secret is the fog, made by the Rip's warm and cold water, and at its heart lies a calm eye of still water the skin boat crews hide in when a storm comes, where the serpent is now waiting.\n\nIn play: rescue the stranded barge crew from the floes before the ice shifts; take the heart-pearl from the Frozen Galleon's strongbox and bring it to the serpent in the fog, which may be the bravest or the stupidest thing a party ever does; or stop a bounty party from attacking a half-blind elder serpent that has no quarrel with anyone alive.",
-        "x": -20,
-        "y": -8,
-        "radius": 5,
-        "region": "Northern Strait",
-        "complexityType": "wilderness",
+        "entryAreaId": "Whale Road",
+        "parentRegion": "Northern Strait"
+      },
+      "Order": {
+        "order": 147
+      },
+      "Transform": {
+        "position": {
+          "x": -20,
+          "y": -8
+        }
+      },
+      "Name": {
+        "name": "Serpent Narrows"
+      },
+      "Description": {
+        "text": "The Serpent Narrows are the narrowest stretch of the Northern Strait, where the low grass shore of the Beastkin Steppe and the red cliffs of the Oni Mountains come within a day's sail of each other and the whole cold sea between them is squeezed into one deep channel. Whale pods come through every spring on their way north, young sea serpents follow them, and behind the biggest pods there is usually something older. The Narrows lie a long day's paddle east-northeast of Drakeford by skin boat, about a third of a day's sail northwest of Ricecask Isle, and about half a day south of where the Frozen Galleon drifts on its floe; Thunderdrum Terraces, on the oni shore, is most of a day east.\n\nNobody holds the Narrows. Beastkin skin boat crews from the steppe shore and oni sake barges from the terraces both pass through, and the old rule of the water is that whales have right of way, by a treaty no whale signed. Crews give way to every pod and apologize aloud by name as they pass: every whale using the Narrows has a clan name, given by the skin boat crews and kept in a register at Drakeford, and a crew that passes a whale without a proper greeting is mocked for a season.\n\nThe Narrows are famous for the spring pods, forty or fifty whales at a time spouting and singing through the deep channel, and for the hunting behind them: young E rank sea serpents, gray and skin-boat long, follow the pods for scraps, and the crews harpoon them for their hides; a Serpent Scale sells for 5 Gold, a young serpent's E core 8, and Serpent Venom 25 a flask to the Alchemists' Circle. Kraken spawn of D rank lurk on the rocky edges, sea serpents of C come through in the bigger years, and an elder serpent of B rank follows the very largest pods. A crew with a skin boat hires out at 10 Gold a day, and Visitors pay 5 Gold a head to watch the whales and usually spend the trip being sick.\n\nThe water is as much the hazard as the monsters. In winter, floe ice drifts down from the north and grinds at night like a crowd groaning, and the crews stay ashore. In summer, fog sits on the water every morning until noon, so thick a paddler cannot see the bow. Where the channel is narrowest, the tide runs in a white rip that throws boats sideways and has thrown barges onto the rocks. The skin boat crews wait in the fog at dawn in spring, listening for the pods' song, and launch on the first spout.\n\nTraffic through the Narrows includes skin boat crews of wolfkin, sealkin and bearkin in oiled hides, oni barge crews keeping well clear, the occasional Guild party hired to escort a barge, Beast Tamer's Lodge riders who come to listen to the whales, and the whales. This spring an elder serpent has stopped following the pods. It has been seen three times in the Fog Bank, motionless, its head raised like a mast, waiting, and the pods go around it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 15,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: a sake barge went into the fog two days ago and has not come out; its crew is on a floe at the edge of the Floe Graveyard with half their barrels, making them the second crew this month to see the elder serpent close and live, because it ignored them. Every skin boat on the steppe shore has been told to stay out of the fog, and every bounty hunter in Drakeford has heard there is an elder serpent's core waiting in it.\n\nStructural: the elder serpent is waiting for a ship. A century ago a serpent-hunting galleon killed its mate in these waters and took the mate's fist-sized heart-pearl, which a serpent grows once in its life and never gives up; the galleon froze into the ice on its way home and became the Frozen Galleon, with the pearl still in its strongbox. Every year the floe drifts farther south, and this year it is in reach of the Narrows. The serpent is old and nearly blind, hunting by the whales' song now and unable to follow the pods, and has smelled the pearl coming for a year; it will wait in the fog until the floe arrives, then take the ship apart. The second secret is the fog, made by the Rip's warm and cold water, and at its heart lies a calm eye of still water the skin boat crews hide in when a storm comes, where the serpent is now waiting.\n\nIn play: rescue the stranded barge crew from the floes before the ice shifts; take the heart-pearl from the Frozen Galleon's strongbox and bring it to the serpent in the fog, which may be the bravest or the stupidest thing a party ever does; or stop a bounty party from attacking a half-blind elder serpent that has no quarrel with anyone alive."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0390259d-1e45-4574-94ac-8945bb392cbb.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "whale pod spouting in a grey strait",
           "skin boats waiting in thick fog",
           "white tidal rip between rocks",
           "blue floe ice piled in ridges",
           "serpent's head raised above the water"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0390259d-1e45-4574-94ac-8945bb392cbb.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Whale Road": true,
-          "Narrows Rip": true,
-          "Floe Graveyard": true,
-          "Fog Bank": true
-        }
+        ]
       },
-      "Order": {
-        "order": 147
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Castle Dungeons",
     "components": {
       "Area": {
-        "description": "The cells are cut into the plateau's basalt under the keep, reached by one stair from the Throne Hall's undercroft and a guarded gate to the Barracks. Dry and warm from the springs, each cell holds a cot, a lamp and a shelf of books behind iron bars humming with a barrier charm. A guard room holds a chess set and a duty roster; an alcove serves as the chaplain's chapel, kept by an undead priest. Lamplight is steady and low; guards change at dawn and dusk, and the chaplain visits every cell daily. Prisoners complain mostly about the spice, and the place is better kept than a Verdanian inn and twice as hard to leave, because touching the charm wakes the whole guard room.",
-        "paths": [
+        "parentLocation": "Demon Lord's Castle"
+      },
+      "Name": {
+        "name": "Castle Dungeons"
+      },
+      "Description": {
+        "text": "The cells are cut into the plateau's basalt under the keep, reached by one stair from the Throne Hall's undercroft and a guarded gate to the Barracks. Dry and warm from the springs, each cell holds a cot, a lamp and a shelf of books behind iron bars humming with a barrier charm. A guard room holds a chess set and a duty roster; an alcove serves as the chaplain's chapel, kept by an undead priest. Lamplight is steady and low; guards change at dawn and dusk, and the chaplain visits every cell daily. Prisoners complain mostly about the spice, and the place is better kept than a Verdanian inn and twice as hard to leave, because touching the charm wakes the whole guard room."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d87938a0-078d-430e-9920-906460b56fcf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Throne Hall",
           "Barracks",
           "Dark Gardens"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d87938a0-078d-430e-9920-906460b56fcf.png"
-          }
-        },
-        "name": "Castle Dungeons"
+        ]
       }
     }
   }

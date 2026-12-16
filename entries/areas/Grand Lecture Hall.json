@@ -3,25 +3,33 @@
     "id": "Grand Lecture Hall",
     "components": {
       "Area": {
-        "description": "Entered through a pillared porch atop the gate stair, this tiered amphitheater of dark wood and pale stone seats four hundred on the quadrangle's east side. Benches descend to a demonstration floor of scorched slate before blackboards covered in rune diagrams. High windows tinted against stray light magic cast an even, cool light while a Sound charm carries the lecturer's voice. Lectures run from the morning bell to mid-afternoon to the scratch of two hundred quills at once, and rear doors open onto the Training Grounds. Spells demonstrated on the slate occasionally miss, leaving the front rows to the brave; a Visitor in the back row is usually asking about physics.",
-        "paths": [
+        "parentLocation": "aqI3gETC"
+      },
+      "Name": {
+        "name": "Grand Lecture Hall"
+      },
+      "Description": {
+        "text": "Entered through a pillared porch atop the gate stair, this tiered amphitheater of dark wood and pale stone seats four hundred on the quadrangle's east side. Benches descend to a demonstration floor of scorched slate before blackboards covered in rune diagrams. High windows tinted against stray light magic cast an even, cool light while a Sound charm carries the lecturer's voice. Lectures run from the morning bell to mid-afternoon to the scratch of two hundred quills at once, and rear doors open onto the Training Grounds. Spells demonstrated on the slate occasionally miss, leaving the front rows to the brave; a Visitor in the back row is usually asking about physics."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b64b223-29be-4fb3-9fe6-f17ce1192b41.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Entrance Gate",
           "Training Grounds",
           "Great Library"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b64b223-29be-4fb3-9fe6-f17ce1192b41.png"
-          }
-        },
-        "name": "Grand Lecture Hall"
+        ]
       }
     }
   }

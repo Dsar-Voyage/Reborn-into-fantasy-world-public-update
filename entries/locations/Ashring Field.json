@@ -3,52 +3,67 @@
     "id": "Ashring Field",
     "components": {
       "Location": {
-        "name": "Ashring Field",
-        "basicInfo": "Ashring Field is a rye field in the southwest of the Confederacy Northern Provinces with a hole in it: a scorched summoning circle forty paces across, black and glassy, etched with runes that never quite fade, where nothing has grown for thirty years. It lies two days by cart southwest of Arcanum Foundry, a day west-northwest of Corvenna's canal country, under a day's walk south of the Counted Cellars and half a day by cart southwest of Colony Fourteen; Valcastra is two days south by carriage. The field belongs to a farm-colony on paper and to the Foundry in practice, and to the reed fen on its western edge in the opinion of anyone who has watched what walks out of it.\n\nThirty years ago, before the Foundry had its domed hall, its engineers tried an open-air summoning here, and it worked: a Hero arrived in a flash of light, in strange clothes with a bag, looked at the engineers, the rye and the legion honor guard, said one word in a foreign accent, 'no', and walked straight into the fen, never to be seen again. The Foundry moved its work indoors and has never stopped meaning to restart the circle.\n\nThe circle never quite closed. Every full moon, it drops a few objects from another world onto the black glass, with a sound like a sigh: umbrellas, a single shoe, a folding chair, a book in a script nobody can read, a lamp with no flame, a wheeled bag that rolls in a straight line until it hits the rye. The colonists collect them at dawn and sell them at an awninged lost-and-found stall, a copper to 50 Gold, with a ledger of what fell when; Visitors come from as far as Valcastra to buy back something from home, and sometimes weep there. Across the field, rows of Foundry survey stakes mark where the engineers measure the circle each month from a locked instrument hut, and at the fen's edge the colonists have built a little wooden shrine to the missing Hero, with bread, and a sign reading 'We understand'.\n\nMonsters are farm-country trouble: giant insects in the ditches (E), goblin bands (E), fen leeches and the odd crocodile coming up from the canals (D), and whatever falls (unknown, getting larger). A legion patrol rides past twice a day. Travelers meet colonists, collectors, homesick Visitors, Foundry engineers with brass instruments, legion surveyors, Church scholars who disapprove, and the stallkeeper, a colony widow who knows the value of everything except the objects. Play here involves full-moon watches, guarding the stall, escorting a buyer, investigating the circle for the Foundry or against it, and searching the fen. The running gag is the shrine's sign, repainted every spring for thirty years, the most sincere thing in the Confederacy.",
-        "hiddenInfo": "Happening now: the drops are getting bigger. Last month's included a breathing thing: a large golden-coated dog from another world, which now lives with the stallkeeper and fetches every object in the field, including survey stakes. The Foundry has noticed the size curve and has orders to restart the circle at the next full moon, eight days away, with a legion cohort to secure whatever arrives. The next drop may be a person, and if the Foundry's circle is open, that person will arrive without passing the Goddess's office: no Unique Skill, no explanation, and a legion assessor waiting.\n\nStructurally, the Hero who said no is alive. He has lived in the fen for thirty years in a reed hut on stilts, fishing, mending, learning the language from the bread offerings' wrappers and writing thank-you notes in his own script that the colonists treasure without being able to read. He has spent every full moon of those thirty years trying to reverse the circle and go home, and he is getting better at it: he cannot yet send himself out, but each attempt pulls more of his world in, which is what the drops are. He believes he is two moons from success. If the Foundry opens the circle from its side on the same night, both workings will meet in the middle.\n\nIn play: watch the circle at the full moon and meet whatever falls before the legion does; find the hermit's stilt hut in the fen and decide whether to help him home, warn him, or bring him to the Foundry; sabotage, delay or join the Foundry's restart before both workings meet.",
-        "x": -32,
-        "y": -43,
-        "radius": 5,
-        "region": "Confederacy Northern Provinces",
-        "complexityType": "wilderness",
+        "entryAreaId": "The Scorched Circle",
+        "parentRegion": "Confederacy Northern Provinces"
+      },
+      "Order": {
+        "order": 63
+      },
+      "Transform": {
+        "position": {
+          "x": -32,
+          "y": -43
+        }
+      },
+      "Name": {
+        "name": "Ashring Field"
+      },
+      "Description": {
+        "text": "Ashring Field is a rye field in the southwest of the Confederacy Northern Provinces with a hole in it: a scorched summoning circle forty paces across, black and glassy, etched with runes that never quite fade, where nothing has grown for thirty years. It lies two days by cart southwest of Arcanum Foundry, a day west-northwest of Corvenna's canal country, under a day's walk south of the Counted Cellars and half a day by cart southwest of Colony Fourteen; Valcastra is two days south by carriage. The field belongs to a farm-colony on paper and to the Foundry in practice, and to the reed fen on its western edge in the opinion of anyone who has watched what walks out of it.\n\nThirty years ago, before the Foundry had its domed hall, its engineers tried an open-air summoning here, and it worked: a Hero arrived in a flash of light, in strange clothes with a bag, looked at the engineers, the rye and the legion honor guard, said one word in a foreign accent, 'no', and walked straight into the fen, never to be seen again. The Foundry moved its work indoors and has never stopped meaning to restart the circle.\n\nThe circle never quite closed. Every full moon, it drops a few objects from another world onto the black glass, with a sound like a sigh: umbrellas, a single shoe, a folding chair, a book in a script nobody can read, a lamp with no flame, a wheeled bag that rolls in a straight line until it hits the rye. The colonists collect them at dawn and sell them at an awninged lost-and-found stall, a copper to 50 Gold, with a ledger of what fell when; Visitors come from as far as Valcastra to buy back something from home, and sometimes weep there. Across the field, rows of Foundry survey stakes mark where the engineers measure the circle each month from a locked instrument hut, and at the fen's edge the colonists have built a little wooden shrine to the missing Hero, with bread, and a sign reading 'We understand'.\n\nMonsters are farm-country trouble: giant insects in the ditches (E), goblin bands (E), fen leeches and the odd crocodile coming up from the canals (D), and whatever falls (unknown, getting larger). A legion patrol rides past twice a day. Travelers meet colonists, collectors, homesick Visitors, Foundry engineers with brass instruments, legion surveyors, Church scholars who disapprove, and the stallkeeper, a colony widow who knows the value of everything except the objects. Play here involves full-moon watches, guarding the stall, escorting a buyer, investigating the circle for the Foundry or against it, and searching the fen. The running gag is the shrine's sign, repainted every spring for thirty years, the most sincere thing in the Confederacy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the drops are getting bigger. Last month's included a breathing thing: a large golden-coated dog from another world, which now lives with the stallkeeper and fetches every object in the field, including survey stakes. The Foundry has noticed the size curve and has orders to restart the circle at the next full moon, eight days away, with a legion cohort to secure whatever arrives. The next drop may be a person, and if the Foundry's circle is open, that person will arrive without passing the Goddess's office: no Unique Skill, no explanation, and a legion assessor waiting.\n\nStructurally, the Hero who said no is alive. He has lived in the fen for thirty years in a reed hut on stilts, fishing, mending, learning the language from the bread offerings' wrappers and writing thank-you notes in his own script that the colonists treasure without being able to read. He has spent every full moon of those thirty years trying to reverse the circle and go home, and he is getting better at it: he cannot yet send himself out, but each attempt pulls more of his world in, which is what the drops are. He believes he is two moons from success. If the Foundry opens the circle from its side on the same night, both workings will meet in the middle.\n\nIn play: watch the circle at the full moon and meet whatever falls before the legion does; find the hermit's stilt hut in the fen and decide whether to help him home, warn him, or bring him to the Foundry; sabotage, delay or join the Foundry's restart before both workings meet."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7dd29a0a-10cb-4822-be99-33dd28c6c801.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "black glassy circle in a rye field",
           "objects from another world on scorched ground",
           "lost-and-found stall under an awning",
           "painted survey stakes in rows of rye",
           "little wooden shrine at a reed fen"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7dd29a0a-10cb-4822-be99-33dd28c6c801.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Scorched Circle": true,
-          "Lost-and-Found Stall": true,
-          "The Hero's Last Footprints": true,
-          "Foundry Survey Stakes": true,
-          "Bogside Shrine": true
-        }
+        ]
       },
-      "Order": {
-        "order": 63
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy"
+        ]
       }
     }
   }

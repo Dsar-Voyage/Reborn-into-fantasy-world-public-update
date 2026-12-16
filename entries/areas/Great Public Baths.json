@@ -3,23 +3,31 @@
     "id": "Great Public Baths",
     "components": {
       "Area": {
-        "description": "The baths form a terraced complex of gray and black stone at the town's center, with pools of cloudy amber water stepping down toward the river under a haze of steam. Two entrances face Footbath Square through curtained doors, blue for men and red for women, each with its own changing room of cubbies, folded robes and wooden buckets. Tall screens of lacquered bamboo and stone divide the two sides from ground to eaves, and an Army inspector checks every joint at dawn. Bathers are seen only at the edges, wrapped in robes and carrying buckets. The baths open at dawn and close at midnight, and an attendant with a full bucket stands by each curtain.",
-        "paths": [
-          "Footbath Square"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/65d5a813-1a9d-4e3c-aa58-018919ad4a3c.png"
-          }
-        },
+        "parentLocation": "Ember Springs"
+      },
+      "Name": {
         "name": "Great Public Baths"
+      },
+      "Description": {
+        "text": "The baths form a terraced complex of gray and black stone at the town's center, with pools of cloudy amber water stepping down toward the river under a haze of steam. Two entrances face Footbath Square through curtained doors, blue for men and red for women, each with its own changing room of cubbies, folded robes and wooden buckets. Tall screens of lacquered bamboo and stone divide the two sides from ground to eaves, and an Army inspector checks every joint at dawn. Bathers are seen only at the edges, wrapped in robes and carrying buckets. The baths open at dawn and close at midnight, and an attendant with a full bucket stands by each curtain."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/65d5a813-1a9d-4e3c-aa58-018919ad4a3c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Footbath Square"
+        ]
       }
     }
   }

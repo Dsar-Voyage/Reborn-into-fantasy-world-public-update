@@ -3,25 +3,33 @@
     "id": "Jelly Paddocks",
     "components": {
       "Area": {
-        "description": "Low-fenced paddocks of short green downland grass spread over a rolling slope, separated by hurdles and gates painted blue, each holding a few dozen slimes, green, blue and pink, whose gentle bouncing is a familiar sight in the sun. Water troughs, salt licks and piles of cut clover stand in every corner, and tar-roofed wooden shelters give shade at noon. For the rancher walking the rows with a crook and a hand bell, calling the slimes by name is enough to bring them. The near paddock is for Beast Tamer's Lodge trainees to practice handling in jelly-smeared aprons. A startled slime bounces head height and a herd stampede is slow but very hard to stop. The prize slime has her own paddock and a parasol.",
-        "paths": [
+        "parentLocation": "Wobbleworth Slime Ranch"
+      },
+      "Name": {
+        "name": "Jelly Paddocks"
+      },
+      "Description": {
+        "text": "Low-fenced paddocks of short green downland grass spread over a rolling slope, separated by hurdles and gates painted blue, each holding a few dozen slimes, green, blue and pink, whose gentle bouncing is a familiar sight in the sun. Water troughs, salt licks and piles of cut clover stand in every corner, and tar-roofed wooden shelters give shade at noon. For the rancher walking the rows with a crook and a hand bell, calling the slimes by name is enough to bring them. The near paddock is for Beast Tamer's Lodge trainees to practice handling in jelly-smeared aprons. A startled slime bounces head height and a herd stampede is slow but very hard to stop. The prize slime has her own paddock and a parasol."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb7ae0f2-fa26-440b-b65c-7923f0ce1b23.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Slime Dairy",
           "Ranch House",
           "Escape Fence"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cb7ae0f2-fa26-440b-b65c-7923f0ce1b23.png"
-          }
-        },
-        "name": "Jelly Paddocks"
+        ]
       }
     }
   }

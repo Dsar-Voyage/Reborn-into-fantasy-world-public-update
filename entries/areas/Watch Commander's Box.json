@@ -3,23 +3,31 @@
     "id": "Watch Commander's Box",
     "components": {
       "Area": {
-        "description": "A grand, chapel-sized sentry box stands at the corridor's end on a plinth of basalt, its open door revealing a desk piled with rosters. Behind the desk rises the Watch Commander, a suit of basalt armor taller than the doorway, with a clipboard in one gauntlet and a bell in the other. Beside it, on a hook, hangs the missing lunch.",
-        "paths": [
-          "Overtime Corridor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2f66f73-31f8-4628-ab67-a6e86af59cdd.png"
-          }
-        },
+        "parentLocation": "The Ash Plains Duty Roster"
+      },
+      "Name": {
         "name": "Watch Commander's Box"
+      },
+      "Description": {
+        "text": "A grand, chapel-sized sentry box stands at the corridor's end on a plinth of basalt, its open door revealing a desk piled with rosters. Behind the desk rises the Watch Commander, a suit of basalt armor taller than the doorway, with a clipboard in one gauntlet and a bell in the other. Beside it, on a hook, hangs the missing lunch."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2f66f73-31f8-4628-ab67-a6e86af59cdd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Overtime Corridor"
+        ]
       }
     }
   }

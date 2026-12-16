@@ -3,24 +3,32 @@
     "id": "Memorial Oak",
     "components": {
       "Area": {
-        "description": "A great old oak stands on a rise at the hamlet's edge, its lower branches hung with dozens of Guild cards on cords and chains, the cards of residents who have passed, turning and glinting in the wind with a soft clicking sound. The ground below is mown, a gray stone bench faces the wheat, and small offerings sit at the roots: a whetstone, a pipe, a cup of ale. Residents walk up in the evening to sit with old partners. From the rise the plain spreads south to Menmura's chimneys and north to the blue foothills. A brass plate on the trunk asks visitors to leave the cards untouched. On still nights the cards stop turning all at once, and nobody here finds it strange.",
-        "paths": [
+        "parentLocation": "Greyblade Hamlet"
+      },
+      "Name": {
+        "name": "Memorial Oak"
+      },
+      "Description": {
+        "text": "A great old oak stands on a rise at the hamlet's edge, its lower branches hung with dozens of Guild cards on cords and chains, the cards of residents who have passed, turning and glinting in the wind with a soft clicking sound. The ground below is mown, a gray stone bench faces the wheat, and small offerings sit at the roots: a whetstone, a pipe, a cup of ale. Residents walk up in the evening to sit with old partners. From the rise the plain spreads south to Menmura's chimneys and north to the blue foothills. A brass plate on the trunk asks visitors to leave the cards untouched. On still nights the cards stop turning all at once, and nobody here finds it strange."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8de7d852-d1ac-4134-b59f-b4df5cf6e53e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Trophy Wall Chapel",
           "Healer's Porch"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8de7d852-d1ac-4134-b59f-b4df5cf6e53e.png"
-          }
-        },
-        "name": "Memorial Oak"
+        ]
       }
     }
   }

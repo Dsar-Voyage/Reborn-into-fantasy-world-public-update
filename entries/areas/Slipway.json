@@ -3,24 +3,32 @@
     "id": "Slipway",
     "components": {
       "Area": {
-        "description": "A broad ramp of dressed black stone runs into the sheltered water, flanked by capstans, timber cradles and the shipwrights' sheds, where galleys are winched up on rollers to be scraped, tarred and refitted. Two galleys lie in the cradles under repair with their oars racked beside them by number. At the slip's head, roped off and guarded by two bored marines, sits the empty galley Fourth of the Second Squadron, red sail furled and all 48 oars still shipped and numbered in white paint. Shipwrights, caulkers and boys with tar pots work here from dawn, and the air smells of pitch and hot rope. When the gallery changes beat, the empty galley's oars twitch in their tholes and the marines step back.",
-        "paths": [
+        "parentLocation": "Drumrock Naval Station"
+      },
+      "Name": {
+        "name": "Slipway"
+      },
+      "Description": {
+        "text": "A broad ramp of dressed black stone runs into the sheltered water, flanked by capstans, timber cradles and the shipwrights' sheds, where galleys are winched up on rollers to be scraped, tarred and refitted. Two galleys lie in the cradles under repair with their oars racked beside them by number. At the slip's head, roped off and guarded by two bored marines, sits the empty galley Fourth of the Second Squadron, red sail furled and all 48 oars still shipped and numbered in white paint. Shipwrights, caulkers and boys with tar pots work here from dawn, and the air smells of pitch and hot rope. When the gallery changes beat, the empty galley's oars twitch in their tholes and the marines step back."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efcac06f-cc71-4332-b1fa-41e02b729f3d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drummers' Gallery",
           "Inspection Pier"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/efcac06f-cc71-4332-b1fa-41e02b729f3d.png"
-          }
-        },
-        "name": "Slipway"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Barrow Mouth",
     "components": {
       "Area": {
-        "description": "A stone doorway opens in the long mound's east end, with two granite uprights and a lintel, each cart-sized, flanked by two standing stones carved with spirals worn almost smooth. Turf grows over the lintel and heather grows to the door. A Guild pole stands before it with a red wind-flag that hangs limp or streams depending on the clerk's finger, and beside it a painted sign shows a pot, an arrow and a pot back in its niche. Parties camp in the stones' lee around a blackened fire ring and wait for a gale. Inside the door the air is still and cold whatever the weather. On still nights the turf around the mouth is printed with bare bony footprints leading out onto the moor and back.",
-        "paths": [
-          "Grave Goods Passage"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73cd018f-cbc5-435d-932d-2cedc3cd22a3.png"
-          }
-        },
+        "parentLocation": "The King Barrow"
+      },
+      "Name": {
         "name": "Barrow Mouth"
+      },
+      "Description": {
+        "text": "A stone doorway opens in the long mound's east end, with two granite uprights and a lintel, each cart-sized, flanked by two standing stones carved with spirals worn almost smooth. Turf grows over the lintel and heather grows to the door. A Guild pole stands before it with a red wind-flag that hangs limp or streams depending on the clerk's finger, and beside it a painted sign shows a pot, an arrow and a pot back in its niche. Parties camp in the stones' lee around a blackened fire ring and wait for a gale. Inside the door the air is still and cold whatever the weather. On still nights the turf around the mouth is printed with bare bony footprints leading out onto the moor and back."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73cd018f-cbc5-435d-932d-2cedc3cd22a3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Grave Goods Passage"
+        ]
       }
     }
   }

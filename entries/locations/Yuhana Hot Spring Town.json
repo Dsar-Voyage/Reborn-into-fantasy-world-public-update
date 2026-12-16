@@ -3,53 +3,68 @@
     "id": "Yuhana Hot Spring Town",
     "components": {
       "Location": {
-        "name": "Yuhana Hot Spring Town",
-        "basicInfo": "Yuhana Hot Spring Town is a mountain spa town of about three thousand people in the foothills northwest of Aurelis, where the Ironhold mountains bend toward the Deep Wood. The Yuhana Innkeepers' Association runs the town, and signs of its authority are everywhere: the town guard in blue happi coats on every bridge and corner, and landladies in dark kimono-style robes at the doors of the forty inns, remembering every guest's name and misbehavior. Wooden inns with deep eaves climb a narrow valley above a milky blue river warmed by Old Grandmother, the dormant volcano whose steam vents heat every bath in town. A Visitor innkeeper founded it three centuries ago and taught the town everything from separated baths to fruit milk, and nobles, adventurers and newlyweds come here to rest, recover and propose.\n\nThe journey from Aurelis takes five days by carriage up a switchback road through pine and maple at 6 Gold passage, or visitors can use the teleport circle in the shrine courtyard for 100 Gold, or come on foot if they enjoy hills. Snow closes the road for a month each deep winter. The town climbs the valley in terraces: the Footbath Promenade runs along the riverbank at the bottom, Souvenir Street climbs the middle between the inns, the Hot Spring Inn Lounge opens off the street halfway up in the Moon Pavilion, the largest inn, the Open-Air Baths sit on a stone shelf above the river behind bamboo screens, and a red-pillared shrine stands on the Mountain Shrine Overlook at the top of three hundred stone steps.\n\nA day pass to the separated public baths costs 5 Gold with a house robe, a towel and a cup of barley tea. Rooms run from 3 Gold over a noodle shop to 50 Gold a night at the Moon Pavilion. Steamed buns, carved fox charms, crane-print towels and Plush Slimes sell on Souvenir Street for a copper or two each, fruit milk comes cold from the inns' boxes, and the lounge keeps a paddle table for table-ball. Adventurers find escort work up the mountain road and monster clearing around the vents, where fire salamanders come up with the steam.\n\nMornings are porters calling room numbers, robed guests on every bridge and steam drifting through the maples; afternoons fill the street with guests in wooden sandals browsing with ice cream, and the lounge with table-ball. Evenings are lantern light through the steam, couples on the Footbath Promenade and the shrine bell at dusk. Landladies and innkeepers, maids and porters, the guard, a shrine priestess, souvenir sellers, a noodle cook, honeymooners, nobles in disguise, adventurers on leave, Visitors who crossed the Kingdom for a proper bath, and the mountain monkeys share the town. Every inn overbooks, so the wrong guests share a roof each summer, and a rival spa town is spreading rumors that the water has gone cold.",
-        "hiddenInfo": "The founder's journal, kept in the oldest inn, describes a second, hidden spring high on Old Grandmother that heals any wound and some curses; the Innkeepers' Association has guarded the path for three centuries and shows the journal to no one. The volcano is not as dormant as the town says, and the shrine priestess reads its moods in the steam each morning; the fire salamanders have been coming up the vents more often this year. A Black Market Syndicate broker now holds the debts of six small inns and intends to own the Association's vote by autumn, and an old bathhouse on Souvenir Street, shut for ten years with its spring still running, is the next property the broker wants to acquire. The Association overbooks on purpose and shuffles guests between houses. One landlady has deliberately double-booked the same suite to a crown prince and a runaway heiress, and the council has decided not to ask why.",
-        "x": -8,
-        "y": 26,
-        "radius": 5,
-        "region": "Yuhana Foothills",
-        "complexityType": "complex",
+        "entryAreaId": "Open-Air Baths",
+        "parentRegion": "Yuhana Foothills"
+      },
+      "Order": {
+        "order": 5
+      },
+      "Transform": {
+        "position": {
+          "x": -8,
+          "y": 26
+        }
+      },
+      "Name": {
+        "name": "Yuhana Hot Spring Town"
+      },
+      "Description": {
+        "text": "Yuhana Hot Spring Town is a mountain spa town of about three thousand people in the foothills northwest of Aurelis, where the Ironhold mountains bend toward the Deep Wood. The Yuhana Innkeepers' Association runs the town, and signs of its authority are everywhere: the town guard in blue happi coats on every bridge and corner, and landladies in dark kimono-style robes at the doors of the forty inns, remembering every guest's name and misbehavior. Wooden inns with deep eaves climb a narrow valley above a milky blue river warmed by Old Grandmother, the dormant volcano whose steam vents heat every bath in town. A Visitor innkeeper founded it three centuries ago and taught the town everything from separated baths to fruit milk, and nobles, adventurers and newlyweds come here to rest, recover and propose.\n\nThe journey from Aurelis takes five days by carriage up a switchback road through pine and maple at 6 Gold passage, or visitors can use the teleport circle in the shrine courtyard for 100 Gold, or come on foot if they enjoy hills. Snow closes the road for a month each deep winter. The town climbs the valley in terraces: the Footbath Promenade runs along the riverbank at the bottom, Souvenir Street climbs the middle between the inns, the Hot Spring Inn Lounge opens off the street halfway up in the Moon Pavilion, the largest inn, the Open-Air Baths sit on a stone shelf above the river behind bamboo screens, and a red-pillared shrine stands on the Mountain Shrine Overlook at the top of three hundred stone steps.\n\nA day pass to the separated public baths costs 5 Gold with a house robe, a towel and a cup of barley tea. Rooms run from 3 Gold over a noodle shop to 50 Gold a night at the Moon Pavilion. Steamed buns, carved fox charms, crane-print towels and Plush Slimes sell on Souvenir Street for a copper or two each, fruit milk comes cold from the inns' boxes, and the lounge keeps a paddle table for table-ball. Adventurers find escort work up the mountain road and monster clearing around the vents, where fire salamanders come up with the steam.\n\nMornings are porters calling room numbers, robed guests on every bridge and steam drifting through the maples; afternoons fill the street with guests in wooden sandals browsing with ice cream, and the lounge with table-ball. Evenings are lantern light through the steam, couples on the Footbath Promenade and the shrine bell at dusk. Landladies and innkeepers, maids and porters, the guard, a shrine priestess, souvenir sellers, a noodle cook, honeymooners, nobles in disguise, adventurers on leave, Visitors who crossed the Kingdom for a proper bath, and the mountain monkeys share the town. Every inn overbooks, so the wrong guests share a roof each summer, and a rival spa town is spreading rumors that the water has gone cold."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Yuhana Innkeepers' Association",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The founder's journal, kept in the oldest inn, describes a second, hidden spring high on Old Grandmother that heals any wound and some curses; the Innkeepers' Association has guarded the path for three centuries and shows the journal to no one. The volcano is not as dormant as the town says, and the shrine priestess reads its moods in the steam each morning; the fire salamanders have been coming up the vents more often this year. A Black Market Syndicate broker now holds the debts of six small inns and intends to own the Association's vote by autumn, and an old bathhouse on Souvenir Street, shut for ten years with its spring still running, is the next property the broker wants to acquire. The Association overbooks on purpose and shuffles guests between houses. One landlady has deliberately double-booked the same suite to a crown prince and a runaway heiress, and the council has decided not to ask why."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/746f3fd3-4b17-46ed-b0de-6e6f72051e6d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "mountain hot spring town",
           "steam over wooden inns",
           "red shrine pillars",
           "milky blue river",
           "paper lanterns"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/746f3fd3-4b17-46ed-b0de-6e6f72051e6d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Open-Air Baths": true,
-          "Hot Spring Inn Lounge": true,
-          "Souvenir Street": true,
-          "Footbath Promenade": true,
-          "Mountain Shrine Overlook": true
-        }
+        ]
       },
-      "Order": {
-        "order": 5
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Yuhana Innkeepers' Association",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

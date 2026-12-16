@@ -3,25 +3,33 @@
     "id": "Footbath Promenade",
     "components": {
       "Area": {
-        "description": "A long stone channel of warm spring water runs beside the river at the bottom of town under willows and lanterns, with a red footbridge crossing to the far bank. Wooden benches line both sides, where guests sit fully robed with sleeves tied back and only their feet in the water. It is the town's one shared bath: couples talk here, rivals sit two benches apart, children float paper boats, and the landladies hold footbath endurance contests when a quarrel needs settling. Lanterns light it from dusk and steam curls off the water in the cool of morning. The river murmurs below the low wall and the channel's mossy edge is slippery for anyone standing.",
-        "paths": [
+        "parentLocation": "Yuhana Hot Spring Town"
+      },
+      "Name": {
+        "name": "Footbath Promenade"
+      },
+      "Description": {
+        "text": "A long stone channel of warm spring water runs beside the river at the bottom of town under willows and lanterns, with a red footbridge crossing to the far bank. Wooden benches line both sides, where guests sit fully robed with sleeves tied back and only their feet in the water. It is the town's one shared bath: couples talk here, rivals sit two benches apart, children float paper boats, and the landladies hold footbath endurance contests when a quarrel needs settling. Lanterns light it from dusk and steam curls off the water in the cool of morning. The river murmurs below the low wall and the channel's mossy edge is slippery for anyone standing."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f0fe9c3-b39f-48e5-9a33-ae7522e5635a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Open-Air Baths",
           "Hot Spring Inn Lounge",
           "Souvenir Street"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7f0fe9c3-b39f-48e5-9a33-ae7522e5635a.png"
-          }
-        },
-        "name": "Footbath Promenade"
+        ]
       }
     }
   }

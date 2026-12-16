@@ -3,24 +3,32 @@
     "id": "Rat King's Count",
     "components": {
       "Area": {
-        "description": "This cellar chamber on the second floor was once the colony's apple store, and its barrels are stacked into a crude throne at the far end. On it squats the rat king (D): a dozen huge rats knotted together by their tails into one writhing mass with twelve heads and one temper, crowned with a tin cup. A chalk column on the wall beside it tallies every visitor, the rats adding a mark each time anyone enters. Lesser rats ring the chamber like courtiers. Its knot of tails fetches 15 Gold. Hazard: the twelve heads attack in all directions at once, and cutting one tail free releases a rat that scurries off to warn the next floor.",
-        "paths": [
+        "parentLocation": "The Counted Cellars"
+      },
+      "Name": {
+        "name": "Rat King's Count"
+      },
+      "Description": {
+        "text": "This cellar chamber on the second floor was once the colony's apple store, and its barrels are stacked into a crude throne at the far end. On it squats the rat king (D): a dozen huge rats knotted together by their tails into one writhing mass with twelve heads and one temper, crowned with a tin cup. A chalk column on the wall beside it tallies every visitor, the rats adding a mark each time anyone enters. Lesser rats ring the chamber like courtiers. Its knot of tails fetches 15 Gold. Hazard: the twelve heads attack in all directions at once, and cutting one tail free releases a rat that scurries off to warn the next floor."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eb9a459-39b9-4021-aa3c-7855421e0645.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Root Cellar Rows",
           "Ant Lattice"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eb9a459-39b9-4021-aa3c-7855421e0645.png"
-          }
-        },
-        "name": "Rat King's Count"
+        ]
       }
     }
   }

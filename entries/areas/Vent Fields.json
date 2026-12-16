@@ -3,25 +3,33 @@
     "id": "Vent Fields",
     "components": {
       "Area": {
-        "description": "The gorge floor below the bath is a wide flat of gray and yellow rock riddled with steaming vents, bubbling pools of gray mud, crusts of yellow sulfur and channels of hot water running to the river. Steam rolls across it in clouds that hide everything for a minute at a time and the smell of eggs is strong. Vent salamanders (D), person-length red lizards, bask on the warm crusts and spit fire at whoever steps on a tail. Prospectors and alchemists gather sulfur at a sack a day. Cairns painted white mark the safe ways across, and the crust between them breaks open onto boiling mud. In one corner the steam has turned sharp and the rock is pitting, and nothing grows there.",
-        "paths": [
+        "parentLocation": "Troll Gorge Springs"
+      },
+      "Name": {
+        "name": "Vent Fields"
+      },
+      "Description": {
+        "text": "The gorge floor below the bath is a wide flat of gray and yellow rock riddled with steaming vents, bubbling pools of gray mud, crusts of yellow sulfur and channels of hot water running to the river. Steam rolls across it in clouds that hide everything for a minute at a time and the smell of eggs is strong. Vent salamanders (D), person-length red lizards, bask on the warm crusts and spit fire at whoever steps on a tail. Prospectors and alchemists gather sulfur at a sack a day. Cairns painted white mark the safe ways across, and the crust between them breaks open onto boiling mud. In one corner the steam has turned sharp and the rock is pitting, and nothing grows there."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/680dcc65-186c-4087-86b9-b64ae6104073.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wet Gorge",
           "Troll Bath",
           "Rope Ferry"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/680dcc65-186c-4087-86b9-b64ae6104073.png"
-          }
-        },
-        "name": "Vent Fields"
+        ]
       }
     }
   }

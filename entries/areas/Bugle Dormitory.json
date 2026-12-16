@@ -3,24 +3,32 @@
     "id": "Bugle Dormitory",
     "components": {
       "Area": {
-        "description": "A long dormitory wing occupies the inn's upper floor, with whitewashed walls, scrubbed floorboards, rows of plain timber beds with hard straw mattresses and gray blankets folded to regulation, a washstand at each end and cloak pegs. Private rooms with doors and real pillows line the far end at the same price for early guests. A bugler's window looks over the courtyard, and at dawn without exception the innkeeper's son plays the call, loud enough to wake the stables. Breakfast follows in ten minutes. Hazard: anyone still in bed when the bugle stops is fined a copper a minute and has their blanket confiscated, and the bugler practices scales in the evening.",
-        "paths": [
+        "parentLocation": "The Punctual Ox"
+      },
+      "Name": {
+        "name": "Bugle Dormitory"
+      },
+      "Description": {
+        "text": "A long dormitory wing occupies the inn's upper floor, with whitewashed walls, scrubbed floorboards, rows of plain timber beds with hard straw mattresses and gray blankets folded to regulation, a washstand at each end and cloak pegs. Private rooms with doors and real pillows line the far end at the same price for early guests. A bugler's window looks over the courtyard, and at dawn without exception the innkeeper's son plays the call, loud enough to wake the stables. Breakfast follows in ten minutes. Hazard: anyone still in bed when the bugle stops is fined a copper a minute and has their blanket confiscated, and the bugler practices scales in the evening."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c2f309c3-edc3-4b57-9534-e2f3b528308c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Water Clock Courtyard",
           "Fines Ledger Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c2f309c3-edc3-4b57-9534-e2f3b528308c.png"
-          }
-        },
-        "name": "Bugle Dormitory"
+        ]
       }
     }
   }

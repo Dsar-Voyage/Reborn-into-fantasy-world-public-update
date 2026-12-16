@@ -3,23 +3,31 @@
     "id": "Miners' Mouth",
     "components": {
       "Area": {
-        "description": "The entrance cavern is a vault of clear blue ice forty paces high and hung with iron lanterns on chains, its walls scored with saw lines like the pages of a ledger. Cutting crews in sheepskin coats and spiked boots saw blocks with two-man saws, lever them out with iron bars and slide them down a polished chute to the sledge stair outside. A slate lists the breweries' orders. The Ice Warden's hut of stacked blocks stands by the arch with a brazier, a permit table and a brass night bell on a post. Tea costs 1 Gold. Hazard: blocks come down the chute fast and without warning, and a stamped tag on every visitor's coat is checked against the night count.",
-        "paths": [
-          "Blue Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73f72708-3f1c-48f0-b570-8237846eb871.png"
-          }
-        },
+        "parentLocation": "Glacierheart Vault"
+      },
+      "Name": {
         "name": "Miners' Mouth"
+      },
+      "Description": {
+        "text": "The entrance cavern is a vault of clear blue ice forty paces high and hung with iron lanterns on chains, its walls scored with saw lines like the pages of a ledger. Cutting crews in sheepskin coats and spiked boots saw blocks with two-man saws, lever them out with iron bars and slide them down a polished chute to the sledge stair outside. A slate lists the breweries' orders. The Ice Warden's hut of stacked blocks stands by the arch with a brazier, a permit table and a brass night bell on a post. Tea costs 1 Gold. Hazard: blocks come down the chute fast and without warning, and a stamped tag on every visitor's coat is checked against the night count."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/73f72708-3f1c-48f0-b570-8237846eb871.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Blue Galleries"
+        ]
       }
     }
   }

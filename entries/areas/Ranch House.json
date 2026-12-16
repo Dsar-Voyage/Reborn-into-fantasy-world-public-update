@@ -3,24 +3,32 @@
     "id": "Ranch House",
     "components": {
       "Area": {
-        "description": "The ranch house is a long whitewashed farmhouse with a deep porch, a slate roof and red shutters, set in a yard of geese and washing lines. The porch rail and the parlor walls are hung with four years of Best in Show ribbons, blue and gold, and beside each ribbon is a chewed hat brim mounted on a plank: a judge's straw boater, a felt tricorn, a bishop's mitre and a velvet cap. The kitchen table is where a grandmother sorts painted tags, and tea is free to visitors who will listen. Trainees sleep in the loft at 5 Gold a week with meals. A shelf of buckets by the door is for returning strays. Slimes favor the porch steps in the evening, and stepping on one in the dark is a rite of passage.",
-        "paths": [
+        "parentLocation": "Wobbleworth Slime Ranch"
+      },
+      "Name": {
+        "name": "Ranch House"
+      },
+      "Description": {
+        "text": "The ranch house is a long whitewashed farmhouse with a deep porch, a slate roof and red shutters, set in a yard of geese and washing lines. The porch rail and the parlor walls are hung with four years of Best in Show ribbons, blue and gold, and beside each ribbon is a chewed hat brim mounted on a plank: a judge's straw boater, a felt tricorn, a bishop's mitre and a velvet cap. The kitchen table is where a grandmother sorts painted tags, and tea is free to visitors who will listen. Trainees sleep in the loft at 5 Gold a week with meals. A shelf of buckets by the door is for returning strays. Slimes favor the porch steps in the evening, and stepping on one in the dark is a rite of passage."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6acd93bd-58ed-421a-90c4-cd769d6af01b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Jelly Paddocks",
           "Slime Dairy"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6acd93bd-58ed-421a-90c4-cd769d6af01b.png"
-          }
-        },
-        "name": "Ranch House"
+        ]
       }
     }
   }

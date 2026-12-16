@@ -3,25 +3,33 @@
     "id": "Assembly Line",
     "components": {
       "Area": {
-        "description": "Floors one and two: long galleries where conveyor belts of riveted iron plates clank between workstations under a ceiling of pulleys and chains. Brass worker golems turn bolts, iron hammer golems (C) beat plates on anvils, and arms on rails swing parts from one belt to the next. Crates of components ride the belts, and some are mimics (D). Workers who have clocked in are left alone unless they stand still; those who have not are picked up and fitted to something. Rust slimes (D) creep along the floors, eating dropped bolts. Clean golem gears for the Clans' bounty lie everywhere. Hazard: a gap between the belts drops to the line below.",
-        "paths": [
+        "parentLocation": "Rustgear Deepworks"
+      },
+      "Name": {
+        "name": "Assembly Line"
+      },
+      "Description": {
+        "text": "Floors one and two: long galleries where conveyor belts of riveted iron plates clank between workstations under a ceiling of pulleys and chains. Brass worker golems turn bolts, iron hammer golems (C) beat plates on anvils, and arms on rails swing parts from one belt to the next. Crates of components ride the belts, and some are mimics (D). Workers who have clocked in are left alone unless they stand still; those who have not are picked up and fitted to something. Rust slimes (D) creep along the floors, eating dropped bolts. Clean golem gears for the Clans' bounty lie everywhere. Hazard: a gap between the belts drops to the line below."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ace880d-f90c-4658-b5ef-283296e90bc7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Gate Office",
           "Boiler Floor",
           "Pattern Library"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ace880d-f90c-4658-b5ef-283296e90bc7.png"
-          }
-        },
-        "name": "Assembly Line"
+        ]
       }
     }
   }

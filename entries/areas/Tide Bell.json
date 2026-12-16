@@ -3,24 +3,32 @@
     "id": "Tide Bell",
     "components": {
       "Area": {
-        "description": "A bucket-sized bronze bell, green with age, hangs from a crossbar on a tall post at the bow of the raft, with a short rope and a worn wooden striker. Beneath it stands a tide slate chalked with the hours of the next four turns of the water and a stool where the priestess sits to wait for them. She rings it at every turn, high and low, in a slow pattern of nine strokes that carries along the channel for a league, and fisherfolk mend nets by it. A carved line in the bell's lip shows an eel. The note is pure and oddly calm. The water around the post stays flat while the bell rings, even in wind, and the herons on the bank turn toward it at every stroke.",
-        "paths": [
+        "parentLocation": "Floating Shrine of Small Tides"
+      },
+      "Name": {
+        "name": "Tide Bell"
+      },
+      "Description": {
+        "text": "A bucket-sized bronze bell, green with age, hangs from a crossbar on a tall post at the bow of the raft, with a short rope and a worn wooden striker. Beneath it stands a tide slate chalked with the hours of the next four turns of the water and a stool where the priestess sits to wait for them. She rings it at every turn, high and low, in a slow pattern of nine strokes that carries along the channel for a league, and fisherfolk mend nets by it. A carved line in the bell's lip shows an eel. The note is pure and oddly calm. The water around the post stays flat while the bell rings, even in wind, and the herons on the bank turn toward it at every stroke."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85e0d8f7-3065-472f-b355-3b48e4c53bac.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Prayer Raft",
           "Offering Net"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85e0d8f7-3065-472f-b355-3b48e4c53bac.png"
-          }
-        },
-        "name": "Tide Bell"
+        ]
       }
     }
   }

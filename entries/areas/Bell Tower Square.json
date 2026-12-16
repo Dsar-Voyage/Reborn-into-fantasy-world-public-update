@@ -3,27 +3,35 @@
     "id": "Bell Tower Square",
     "components": {
       "Area": {
-        "description": "A sloping square of worn cobbles lies under a bell tower of yellow stone that leans visibly toward the sea, braced at its foot with timber props painted with the archons' arms. Its bell rings dusk one minute before every other coastal city, and a crowd gathers each evening to count down and cheer. The archons' hall, a long colonnade with 31 carved chairs visible through its doors, fills one side; tavern tables spill across the other, with wine at 1 Gold a jug. Olive-pit jars for the current votes stand on a table by the hall doors under guard. Archons, clerks, old men playing board games and the museum's curator, drinking alone, are usually here. The tower creaks in the afternoon wind, and nobody sits on the seaward side.",
-        "paths": [
+        "parentLocation": "Old Vessaro"
+      },
+      "Name": {
+        "name": "Bell Tower Square"
+      },
+      "Description": {
+        "text": "A sloping square of worn cobbles lies under a bell tower of yellow stone that leans visibly toward the sea, braced at its foot with timber props painted with the archons' arms. Its bell rings dusk one minute before every other coastal city, and a crowd gathers each evening to count down and cheer. The archons' hall, a long colonnade with 31 carved chairs visible through its doors, fills one side; tavern tables spill across the other, with wine at 1 Gold a jug. Olive-pit jars for the current votes stand on a table by the hall doors under guard. Archons, clerks, old men playing board games and the museum's curator, drinking alone, are usually here. The tower creaks in the afternoon wind, and nobody sits on the seaward side."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8cbd5430-9138-4c4e-945f-b74c39be4b6e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Oldest Gate",
           "Museum of Being First",
           "Olive Press Quarter",
           "Thieves' Steps",
           "Harbour Wall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8cbd5430-9138-4c4e-945f-b74c39be4b6e.png"
-          }
-        },
-        "name": "Bell Tower Square"
+        ]
       }
     }
   }

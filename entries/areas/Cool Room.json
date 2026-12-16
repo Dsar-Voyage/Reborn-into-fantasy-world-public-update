@@ -3,24 +3,32 @@
     "id": "Cool Room",
     "components": {
       "Area": {
-        "description": "The dungeon's safe room, opening off the ninth floor: a round chamber of pale gray stone where a cold spring breaks through the rock and falls into a basin, so the air is suddenly cool and clean and the steam stops at the doorway as if at a wall. The sigil over the arch keeps monsters out. Stone benches ring the basin, and the Guild and the Association keep the room stocked with folded towels on a shelf, a crate of water skins and a box of salt biscuits, replaced monthly. Parties strip off soaked gear, drink, sleep and argue about the next floor. The graffiti covering the walls includes a list of egg-boiling times for every floor. The far arch leads to the den, and from it comes a deep red light and a slow sound like breathing.",
-        "paths": [
+        "parentLocation": "The Sulphur Warrens"
+      },
+      "Name": {
+        "name": "Cool Room"
+      },
+      "Description": {
+        "text": "The dungeon's safe room, opening off the ninth floor: a round chamber of pale gray stone where a cold spring breaks through the rock and falls into a basin, so the air is suddenly cool and clean and the steam stops at the doorway as if at a wall. The sigil over the arch keeps monsters out. Stone benches ring the basin, and the Guild and the Association keep the room stocked with folded towels on a shelf, a crate of water skins and a box of salt biscuits, replaced monthly. Parties strip off soaked gear, drink, sleep and argue about the next floor. The graffiti covering the walls includes a list of egg-boiling times for every floor. The far arch leads to the den, and from it comes a deep red light and a slow sound like breathing."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1db7b770-df74-42d5-a6b6-10ca7aa280d8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sauna Floor",
           "Salamander Mother's Den"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1db7b770-df74-42d5-a6b6-10ca7aa280d8.png"
-          }
-        },
-        "name": "Cool Room"
+        ]
       }
     }
   }

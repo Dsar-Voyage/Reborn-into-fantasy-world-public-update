@@ -3,23 +3,31 @@
     "id": "Rain Archive",
     "components": {
       "Area": {
-        "description": "A cool stone cellar lies under the observatory, reached by a spiral stair and lined floor to ceiling with shelves of glass jars, each holding a small sample of a storm the island has seen: gray swirling cloud, flickering rain, a sliver of trapped lightning, a jar of hail that rattles. Every jar is labeled with the date, the storm's direction and the forecast that got it wrong. A lamp of cold mana-light burns at the stair's foot. Scholars come down to listen to old storms. Three jars on the lowest shelf lie shattered, their labels scattered on a wet floor, and a puddle of rain has been moving around the cellar on its own ever since.",
-        "paths": [
-          "Weather Observatory"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/293516cc-c41a-4cd3-83ec-2572c9b029f8.png"
-          }
-        },
+        "parentLocation": "Calmeye Sky Island"
+      },
+      "Name": {
         "name": "Rain Archive"
+      },
+      "Description": {
+        "text": "A cool stone cellar lies under the observatory, reached by a spiral stair and lined floor to ceiling with shelves of glass jars, each holding a small sample of a storm the island has seen: gray swirling cloud, flickering rain, a sliver of trapped lightning, a jar of hail that rattles. Every jar is labeled with the date, the storm's direction and the forecast that got it wrong. A lamp of cold mana-light burns at the stair's foot. Scholars come down to listen to old storms. Three jars on the lowest shelf lie shattered, their labels scattered on a wet floor, and a puddle of rain has been moving around the cellar on its own ever since."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/293516cc-c41a-4cd3-83ec-2572c9b029f8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Weather Observatory"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Toll Hall",
     "components": {
       "Area": {
-        "description": "A long hall cut into the pass's north wall opens to the road through three great arches, with weighing platforms for carts, a counter of black granite and a chalkboard listing all 412 tolls in tiny writing. The toll-master sits on a high stool with a ledger, an abacus and a magnifying glass, while clerks open crates with crowbars, sniff barrels and weigh sacks of pepper. A cabinet behind the counter holds labeled confiscated items, including a stuffed owl and a Visitor's folding chair. Business runs dawn to dusk, arguments run rather longer, and every payment is receipted in two copies.",
-        "paths": [
+        "parentLocation": "Gatehold"
+      },
+      "Name": {
+        "name": "Toll Hall"
+      },
+      "Description": {
+        "text": "A long hall cut into the pass's north wall opens to the road through three great arches, with weighing platforms for carts, a counter of black granite and a chalkboard listing all 412 tolls in tiny writing. The toll-master sits on a high stool with a ledger, an abacus and a magnifying glass, while clerks open crates with crowbars, sniff barrels and weigh sacks of pepper. A cabinet behind the counter holds labeled confiscated items, including a stuffed owl and a Visitor's folding chair. Business runs dawn to dusk, arguments run rather longer, and every payment is receipted in two copies."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef059322-598f-40d2-b046-26925d4ac80b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cliff Gate",
           "Ledge Market",
           "Smithy Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef059322-598f-40d2-b046-26925d4ac80b.png"
-          }
-        },
-        "name": "Toll Hall"
+        ]
       }
     }
   }

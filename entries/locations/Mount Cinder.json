@@ -3,48 +3,62 @@
     "id": "Mount Cinder",
     "components": {
       "Location": {
-        "name": "Mount Cinder",
-        "basicInfo": "Mount Cinder is the largest active volcano in the Cinder Highlands, a black cone streaked with orange that rises from the lava fields at the region's center and smokes day and night. Nobody owns it; the Army maps it, and the fire drake on top considers the matter settled. Prospectors come for fire crystals, red-gold crystals that grow in the lava tubes and hold flame for years: a small one sells for 150 Gold, a fist-sized one for 800, a flawless one for more than a townhouse. The Salamander Slopes form the lower mountain, pumice and cooling lava crawling with vent salamanders; the Lava Tube Galleries open into its flanks, where the crystals grow; and the Drake's Caldera at the summit holds the fire drake's nest. The mountain lies about 100 km east of Ember Springs along an Army track, four days on foot or two by horse, and much the same distance south from Waystation Seven. Monsters run from B on the slopes to S in the caldera. Play here centers on prospecting, salamander and fire-elemental hunts, escorting crystal buyers, rescues in the tubes, and, for the very brave, an audience with the drake. Dragonkin pilgrims sit on the caldera rim meditating in the heat, and give directions only in temperatures: turn left where it gets unpleasant, and stop before it gets educational.",
-        "hiddenInfo": "The fire drake is guarding a clutch of three eggs, the first in a century, and has grown short-tempered: last week it burned a prospectors' camp, and the survivors are in Ember Springs telling everyone. A Black Market Syndicate broker has posted a quiet contract for one egg at 20,000 Gold. The structural secret: the creature is not a drake but an adult crimson dragon who prefers the smaller word because it draws fewer heroes, and twenty years ago it walked into the Army survey post in human form and filed the forms registering itself as a citizen of the Demon Continent, giving its address as 'the top'. Killing it is therefore murder under Army law and taking an egg is kidnapping, and only the survey clerk who stamped the form knows.",
-        "x": -6,
-        "y": 32,
-        "radius": 4,
-        "region": "Cinder Highlands",
-        "complexityType": "wilderness",
+        "entryAreaId": "Salamander Slopes",
+        "parentRegion": "Cinder Highlands"
+      },
+      "Order": {
+        "order": 47
+      },
+      "Transform": {
+        "position": {
+          "x": -6,
+          "y": 32
+        }
+      },
+      "Name": {
+        "name": "Mount Cinder"
+      },
+      "Description": {
+        "text": "Mount Cinder is the largest active volcano in the Cinder Highlands, a black cone streaked with orange that rises from the lava fields at the region's center and smokes day and night. Nobody owns it; the Army maps it, and the fire drake on top considers the matter settled. Prospectors come for fire crystals, red-gold crystals that grow in the lava tubes and hold flame for years: a small one sells for 150 Gold, a fist-sized one for 800, a flawless one for more than a townhouse. The Salamander Slopes form the lower mountain, pumice and cooling lava crawling with vent salamanders; the Lava Tube Galleries open into its flanks, where the crystals grow; and the Drake's Caldera at the summit holds the fire drake's nest. The mountain lies about 100 km east of Ember Springs along an Army track, four days on foot or two by horse, and much the same distance south from Waystation Seven. Monsters run from B on the slopes to S in the caldera. Play here centers on prospecting, salamander and fire-elemental hunts, escorting crystal buyers, rescues in the tubes, and, for the very brave, an audience with the drake. Dragonkin pilgrims sit on the caldera rim meditating in the heat, and give directions only in temperatures: turn left where it gets unpleasant, and stop before it gets educational."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 45,
-          "max": 95
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The fire drake is guarding a clutch of three eggs, the first in a century, and has grown short-tempered: last week it burned a prospectors' camp, and the survivors are in Ember Springs telling everyone. A Black Market Syndicate broker has posted a quiet contract for one egg at 20,000 Gold. The structural secret: the creature is not a drake but an adult crimson dragon who prefers the smaller word because it draws fewer heroes, and twenty years ago it walked into the Army survey post in human form and filed the forms registering itself as a citizen of the Demon Continent, giving its address as 'the top'. Killing it is therefore murder under Army law and taking an egg is kidnapping, and only the survey clerk who stamped the form knows."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f6681865-e666-46f5-b1c8-111ca8a0b121.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 45,
+        "max": 95
+      },
+      "VisualTags": {
+        "tags": [
           "black cone streaked with orange",
           "smoke column lit from below",
           "red-gold crystals in lava tubes",
           "summit lake of slow lava",
           "salamanders basking on pumice"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f6681865-e666-46f5-b1c8-111ca8a0b121.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Salamander Slopes": true,
-          "Lava Tube Galleries": true,
-          "Drake's Caldera": true
-        }
+        ]
       },
-      "Order": {
-        "order": 47
+      "CircleCollider2D": {
+        "radius": 4
       }
     }
   }

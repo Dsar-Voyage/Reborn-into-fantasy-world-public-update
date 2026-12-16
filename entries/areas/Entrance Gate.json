@@ -3,25 +3,33 @@
     "id": "Entrance Gate",
     "components": {
       "Area": {
-        "description": "A tall arch of pale stone carved with the Academy crest and four house sigils frames wrought-iron gates open by day. Beyond it, a gravel courtyard lined with dawnbloom trees, pale pink with petals in spring, leads to the long stair up to the Grand Lecture Hall and the quadrangle, where the Tower hangs over the lawn like a held breath. A porter's lodge checks seals and letters, a gate warden keeps a list, and a floating bell rings itself for the first lecture. Each morning, students in black coats and crest-clasped capes stream past carriages dropping off noble heirs, prefects with clipboards herd the day's applicants, and on exam days nervous candidates line up clutching crystals.",
-        "paths": [
+        "parentLocation": "aqI3gETC"
+      },
+      "Name": {
+        "name": "Entrance Gate"
+      },
+      "Description": {
+        "text": "A tall arch of pale stone carved with the Academy crest and four house sigils frames wrought-iron gates open by day. Beyond it, a gravel courtyard lined with dawnbloom trees, pale pink with petals in spring, leads to the long stair up to the Grand Lecture Hall and the quadrangle, where the Tower hangs over the lawn like a held breath. A porter's lodge checks seals and letters, a gate warden keeps a list, and a floating bell rings itself for the first lecture. Each morning, students in black coats and crest-clasped capes stream past carriages dropping off noble heirs, prefects with clipboards herd the day's applicants, and on exam days nervous candidates line up clutching crystals."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eb7f7bc-c1b0-4c25-9f6c-6e831a3a37a4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grand Lecture Hall",
           "Great Library",
           "Dormitory"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5eb7f7bc-c1b0-4c25-9f6c-6e831a3a37a4.png"
-          }
-        },
-        "name": "Entrance Gate"
+        ]
       }
     }
   }

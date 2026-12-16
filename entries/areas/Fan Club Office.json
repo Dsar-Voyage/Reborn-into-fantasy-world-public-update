@@ -3,24 +3,32 @@
     "id": "Fan Club Office",
     "components": {
       "Area": {
-        "description": "A small office occupies a hut by the pier's landward end, painted in all five idol colours at once, with a counter, a pigeonhole wall of members' files and a large board showing the fan club's rank ladder from F to S with every member's name on a brass tag. The club secretary, a severe fan of long standing in a badge-covered coat, registers new members, sets rank exams, including a written test on the lyrics, and hears complaints about queue-jumping with judicial gravity. A glass case displays the club's treasures: a first-season ticket, a broken glow-wand and a signed towel. Between shows, fans crowd the office. Rank disputes here have ended friendships, and the secretary's ledger is defended like a treasury.",
-        "paths": [
+        "parentLocation": "Seafoam Stage"
+      },
+      "Name": {
+        "name": "Fan Club Office"
+      },
+      "Description": {
+        "text": "A small office occupies a hut by the pier's landward end, painted in all five idol colours at once, with a counter, a pigeonhole wall of members' files and a large board showing the fan club's rank ladder from F to S with every member's name on a brass tag. The club secretary, a severe fan of long standing in a badge-covered coat, registers new members, sets rank exams, including a written test on the lyrics, and hears complaints about queue-jumping with judicial gravity. A glass case displays the club's treasures: a first-season ticket, a broken glow-wand and a signed towel. Between shows, fans crowd the office. Rank disputes here have ended friendships, and the secretary's ledger is defended like a treasury."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae6076c6-afa6-4ac5-a89e-db20d373a528.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pier Gate",
           "Glow-Wand Stalls"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae6076c6-afa6-4ac5-a89e-db20d373a528.png"
-          }
-        },
-        "name": "Fan Club Office"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Hoard of Struck Things",
     "components": {
       "Area": {
-        "description": "The cavern behind the throne is heaped with everything lightning has struck in the range for a thousand years, carried down the Conductor Stair in fragments and reassembled by the dungeon: fused swords and spears, armor welded into sculptures, branching glass trees, thunderbird bones, a scorched shepherd's crook, a melted church bell, the struck pages of a tax ledger and a tangle of horseshoes. Some objects are whole and enchanted by the strike, humming with charge. At the center, on a glass pedestal, rests a barrel-sized Calamity-Rank core, bending light around it. New fragments arrive with every bolt, clattering onto the heap, and anything touched here gives a shock.",
-        "paths": [
-          "Throne of the Storm"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e9923b8-d5d7-4bca-a1e7-497b28eaa3a8.png"
-          }
-        },
+        "parentLocation": "The Storm Throne"
+      },
+      "Name": {
         "name": "Hoard of Struck Things"
+      },
+      "Description": {
+        "text": "The cavern behind the throne is heaped with everything lightning has struck in the range for a thousand years, carried down the Conductor Stair in fragments and reassembled by the dungeon: fused swords and spears, armor welded into sculptures, branching glass trees, thunderbird bones, a scorched shepherd's crook, a melted church bell, the struck pages of a tax ledger and a tangle of horseshoes. Some objects are whole and enchanted by the strike, humming with charge. At the center, on a glass pedestal, rests a barrel-sized Calamity-Rank core, bending light around it. New fragments arrive with every bolt, clattering onto the heap, and anything touched here gives a shock."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e9923b8-d5d7-4bca-a1e7-497b28eaa3a8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Throne of the Storm"
+        ]
       }
     }
   }

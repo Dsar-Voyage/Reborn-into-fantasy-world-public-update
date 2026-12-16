@@ -3,53 +3,67 @@
     "id": "Glitterinlet",
     "components": {
       "Location": {
-        "name": "Glitterinlet",
-        "basicInfo": "Glitterinlet is a lizardfolk stilt village at the head of a deep inlet on the western Black Sand Coast, where black cliffs close around a bay of still dark water and a beach of glittering black sand. A fishing clan of about three hundred lives here in huts on stilts over the water, a demon salt-panner family works the pans at the inlet mouth, and everyone else who comes is landing something. The Black Sand Coves are about 48 km east, half a night by the smugglers' skiff at 4 Gold, or a day and a half on foot along the goat paths on the cliff tops; the Serpent Sunning Sands are about 64 km east-south-east, under a day by boat; and the Serpent Watchers' Raft's supply boat runs here every tenth day from about 65 km west-south-west. Ember Springs is two and a half days north on foot by the valley track.\n\nThe clan's elders run the village from the Basking Platform, and the Black Market Syndicate runs the Blind Eye Dock, which handles the village's other trade. For 5 Gold a boat, Glitterinlet looks the other way, quite literally: when the dock bell rings every lizardfolk in sight turns to face the nearest wall until it rings again, so that when the Demon Lord's Army asks, the clan can say with perfect honesty that nobody saw anything. The people here include fishers, net-menders and children on the walks, the salt-panner family, Syndicate runners and boat crews, the odd Army scout pretending to be a fish buyer, and Visitors who come for the beach and are startled by what lands on it.\n\nThe village is famous for dried fish, black salt and discretion. A string of dried fish costs 1 Gold, a sack of black inlet salt 2, a bunk in the Clan Longhouse 1 Gold and a share of the work, and a boat with a lizardfolk at the oar 3 Gold a day. Monsters range from D to B rank: giant crabs on the beach, kraken spawn in the inlet, harpies on the cliffs and, in late summer, a sea serpent hauling out on the sand to the east.\n\nEverything is black and glittering: tarred stilts, black-timber huts with red-grass thatch, black sand that throws the noon light back like broken glass, and the silver of fish on the racks. The running gag is the council. The clan's elders decide everything in council on the Basking Platform, and they hold council lying in the sun, so a council lasts exactly as long as the sun is out and no longer; a cloudy day means no decisions, a week of rain means the village is technically ungoverned, and a petitioner in winter may wait a month. Visitors with fire magic are much in demand to hold a small sun over the platform, and the clan has never yet decided whether this counts.",
-        "hiddenInfo": "Happening now: the Army's winter raid is due within the month, posted on every valley noticeboard as usual, and the Syndicate has asked the clan to hide something until the raid passes. The object is a clay jar the size of a barrel, warm to the touch, that hums in the night and has twice said 'please' in a small voice. The elders must decide whether to keep it, and the weather has been gray for nine days. It sits under the Clan Longhouse floor, which has begun to grow a step.\n\nThe structural secrets: the jar holds a young dungeon core, dug out of a dead dungeon in the Confederacy and sold to a Confederacy noble who wants a private dungeon on his estate; the Syndicate is only moving it. A core left in one place grows a dungeon within weeks, so if the raid comes late the clan will have a Beginner dungeon under its longhouse, making the village a dungeon town owing a registration fee under Army law, and the core a guest under clan custom. The demon salt-panner family is the Army's informant, and has been for twenty years; the clan knows and feeds them news, and the panners know that the clan knows. The elders bask so long because the eldest is blind and listens to the village through the platform's planks.\n\nIn play: decide what happens to the core before the raid, and argue with the elders on the one sunny afternoon that week; keep the Syndicate's buyer from collecting a core that has begun calling one of the clan's children 'mother'; or help the Army scout who is pretending to be a fish buyer find out why the longhouse floor now has a stair in it.",
-        "x": -23,
-        "y": 42,
-        "radius": 5,
-        "region": "Black Sand Coast",
-        "complexityType": "complex",
+        "entryAreaId": "Stilt Walks",
+        "parentRegion": "Black Sand Coast"
+      },
+      "Order": {
+        "order": 198
+      },
+      "Transform": {
+        "position": {
+          "x": -23,
+          "y": 42
+        }
+      },
+      "Name": {
+        "name": "Glitterinlet"
+      },
+      "Description": {
+        "text": "Glitterinlet is a lizardfolk stilt village at the head of a deep inlet on the western Black Sand Coast, where black cliffs close around a bay of still dark water and a beach of glittering black sand. A fishing clan of about three hundred lives here in huts on stilts over the water, a demon salt-panner family works the pans at the inlet mouth, and everyone else who comes is landing something. The Black Sand Coves are about 48 km east, half a night by the smugglers' skiff at 4 Gold, or a day and a half on foot along the goat paths on the cliff tops; the Serpent Sunning Sands are about 64 km east-south-east, under a day by boat; and the Serpent Watchers' Raft's supply boat runs here every tenth day from about 65 km west-south-west. Ember Springs is two and a half days north on foot by the valley track.\n\nThe clan's elders run the village from the Basking Platform, and the Black Market Syndicate runs the Blind Eye Dock, which handles the village's other trade. For 5 Gold a boat, Glitterinlet looks the other way, quite literally: when the dock bell rings every lizardfolk in sight turns to face the nearest wall until it rings again, so that when the Demon Lord's Army asks, the clan can say with perfect honesty that nobody saw anything. The people here include fishers, net-menders and children on the walks, the salt-panner family, Syndicate runners and boat crews, the odd Army scout pretending to be a fish buyer, and Visitors who come for the beach and are startled by what lands on it.\n\nThe village is famous for dried fish, black salt and discretion. A string of dried fish costs 1 Gold, a sack of black inlet salt 2, a bunk in the Clan Longhouse 1 Gold and a share of the work, and a boat with a lizardfolk at the oar 3 Gold a day. Monsters range from D to B rank: giant crabs on the beach, kraken spawn in the inlet, harpies on the cliffs and, in late summer, a sea serpent hauling out on the sand to the east.\n\nEverything is black and glittering: tarred stilts, black-timber huts with red-grass thatch, black sand that throws the noon light back like broken glass, and the silver of fish on the racks. The running gag is the council. The clan's elders decide everything in council on the Basking Platform, and they hold council lying in the sun, so a council lasts exactly as long as the sun is out and no longer; a cloudy day means no decisions, a week of rain means the village is technically ungoverned, and a petitioner in winter may wait a month. Visitors with fire magic are much in demand to hold a small sun over the platform, and the clan has never yet decided whether this counts."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Black Market Syndicate"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the Army's winter raid is due within the month, posted on every valley noticeboard as usual, and the Syndicate has asked the clan to hide something until the raid passes. The object is a clay jar the size of a barrel, warm to the touch, that hums in the night and has twice said 'please' in a small voice. The elders must decide whether to keep it, and the weather has been gray for nine days. It sits under the Clan Longhouse floor, which has begun to grow a step.\n\nThe structural secrets: the jar holds a young dungeon core, dug out of a dead dungeon in the Confederacy and sold to a Confederacy noble who wants a private dungeon on his estate; the Syndicate is only moving it. A core left in one place grows a dungeon within weeks, so if the raid comes late the clan will have a Beginner dungeon under its longhouse, making the village a dungeon town owing a registration fee under Army law, and the core a guest under clan custom. The demon salt-panner family is the Army's informant, and has been for twenty years; the clan knows and feeds them news, and the panners know that the clan knows. The elders bask so long because the eldest is blind and listens to the village through the platform's planks.\n\nIn play: decide what happens to the core before the raid, and argue with the elders on the one sunny afternoon that week; keep the Syndicate's buyer from collecting a core that has begun calling one of the clan's children 'mother'; or help the Army scout who is pretending to be a fish buyer find out why the longhouse floor now has a stair in it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9aa69f30-ac2e-4783-91ec-e719a762faed.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "lizardfolk stilt huts over a dark inlet",
           "silver fish drying on black sand",
           "elders basking on a sunlit platform",
           "black salt pans at the inlet mouth",
           "dock painted with a scored-out eye"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9aa69f30-ac2e-4783-91ec-e719a762faed.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Stilt Walks": true,
-          "Fish-Drying Racks": true,
-          "Basking Platform": true,
-          "Salt Pans": true,
-          "Clan Longhouse": true,
-          "Blind Eye Dock": true
-        }
+        ]
       },
-      "Order": {
-        "order": 198
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Black Market Syndicate"
+        ]
       }
     }
   }

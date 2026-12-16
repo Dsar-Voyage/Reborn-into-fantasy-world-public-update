@@ -3,24 +3,32 @@
     "id": "Egg Stall",
     "components": {
       "Area": {
-        "description": "A stall of driftwood and old ship's timber stands under a red canvas awning at the cliff stair's foot, its counter stacked with speckled brown Boiling Sea eggs in shallow trays and bowls of black salt and chili paste, priced on a board at 1 Gold each and 10 for a dozen in a basket. A kettle of egg-and-chili soup simmers on a vent at the back at 1 Gold a bowl. The cook serves here in her straw hat, horns poking through, cracking eggs for buyers and grading them by the sea's mood: calm, lively, sulking, cross. Benches of driftwood face the sea, carved with initials. Egg boat crews eat here and prospectors from the cliff top buy a dozen, while the gulls watch everything. A sign reads No Clocks.",
-        "paths": [
+        "parentLocation": "Boiling Sea Egg Station"
+      },
+      "Name": {
+        "name": "Egg Stall"
+      },
+      "Description": {
+        "text": "A stall of driftwood and old ship's timber stands under a red canvas awning at the cliff stair's foot, its counter stacked with speckled brown Boiling Sea eggs in shallow trays and bowls of black salt and chili paste, priced on a board at 1 Gold each and 10 for a dozen in a basket. A kettle of egg-and-chili soup simmers on a vent at the back at 1 Gold a bowl. The cook serves here in her straw hat, horns poking through, cracking eggs for buyers and grading them by the sea's mood: calm, lively, sulking, cross. Benches of driftwood face the sea, carved with initials. Egg boat crews eat here and prospectors from the cliff top buy a dozen, while the gulls watch everything. A sign reads No Clocks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ab3f370-1914-4212-9213-3f8487e4f1c9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Basket Cranes",
           "Steam Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ab3f370-1914-4212-9213-3f8487e4f1c9.png"
-          }
-        },
-        "name": "Egg Stall"
+        ]
       }
     }
   }

@@ -3,55 +3,68 @@
     "id": "The Horned Maze",
     "components": {
       "Location": {
-        "name": "The Horned Maze",
-        "basicInfo": "The Horned Maze is an A-rank labyrinth dungeon in the north of the Abyssal Highlands, a ring of gray stone walls some two kilometers across on a bare plateau, enclosing concentric rings of high-walled passages that shift after every mana storm, the whole maze grown around a core at its center. Minotaurs that wandered up out of the Abyss generations ago found it, settled there and bred, and now live alongside the dungeon's own monsters. The Abyss is about 40 km south-east, a little over a day on foot; the Basilisk Ravines are 84 km south-east, the Steaming Dead Lakes 54 km south-south-east and Haze Market about 65 km south-west, two days; the scree slopes of the Thunderhead Range rise 15 km north, and lightning has begun to fall on them.\n\nThe Adventurer's Guild and the Demon Lord's Army run it jointly under the Abyss treaty. Entry through the Horned Gate requires a B-rank Guild Card for the leader, an Army Maze Pass at 5 Gold a head, a party of up to six and a signature on the gate's register. Every party is then formally challenged by a minotaur herald on the gate's wall, who bellows the old challenge; refusing politely is allowed and recorded. Inside lie the Labyrinth Rings, the Arena of Echoes in the middle ring, the Minotaur Pens, the Thread-Spool Shrine that serves as the safe room, the Champion's Arena at the center and the Axe Hoard behind it.\n\nMinotaurs (B), bull-headed giants with great axes, patrol the rings; minotaur veterans (A) hold the inner rings; the dungeon's own labyrinth golems (B) and stone bulls (B) re-form in the walls within days; mimics wait in dead ends. The boss is the Minotaur Champion, graded high in A, the maze's lord, who fights every challenger in the sand of the Champion's Arena. Minotaur Horns fetch 100 Gold a pair, a Minotaur's Great Axe 150, an A-rank core 2,000, and the hoard holds the great axes, horns and cores of a century of fallen champions. The walls shift after every mana storm, the golems re-form, and the hoard restocks with each champion's fall.\n\nThe running gag is the thread. Every party carries a spool to find its way back, so the maze is laced with thousands of threads of every color, crossing, knotting and running up walls, and the thread-sellers at the gate do very well at 5 Gold a spool in eight colors. Etiquette is absolute: nobody cuts another party's thread. The minotaurs have learned to follow threads to parties, so the thread-sellers also sell decoy thread at 3 Gold and run an untangling service at the gate for parties who come back wound together.",
-        "hiddenInfo": "Happening now: the minotaurs have chosen a new champion, and he does not want a fight, so when he met the last party at the Champion's Arena with his axe on the ground, he asked, in slow and careful trade speech, for a treaty. He wants the minotaurs recognized as a people under Army law, which judges by competence rather than race, and the Minotaur Pens left alone; in return, the minotaurs will guide parties through the rings for a toll and stop killing them. The Army clerk at the gate has sent the proposal to the Castle in triplicate. The Guild wants the horns. The thread-sellers are horrified.\n\nThe structural secrets: the new champion learned to speak from the parties themselves, listening from the other side of the walls for twenty years, and learned his manners from the gate's register, which he can read. The old champion, beaten by him in the arena, did not die; he is in the Minotaur Pens gathering the old guard for a rematch, because to him a minotaur who talks is no minotaur at all. And the thread-sellers' guild has hired a party to cut the new champion's thread, the one he wears around his horn as a sign of peace, during the next mana storm, so that it looks as if the parties broke faith first.\n\nIn play: carry the new champion's terms to the gate, and through the Army's paperwork to the Castle; stop the thread-sellers' hired party before the storm, or find out who paid them; or stand as the champion's second against the old guard's rematch in the Champion's Arena.",
-        "x": -5,
-        "y": 35,
-        "radius": 5,
-        "region": "Abyssal Highlands",
-        "complexityType": "complex",
+        "entryAreaId": "Horned Gate",
+        "parentRegion": "Abyssal Highlands"
+      },
+      "Order": {
+        "order": 168
+      },
+      "Transform": {
+        "position": {
+          "x": -5,
+          "y": 35
+        }
+      },
+      "Name": {
+        "name": "The Horned Maze"
+      },
+      "Description": {
+        "text": "The Horned Maze is an A-rank labyrinth dungeon in the north of the Abyssal Highlands, a ring of gray stone walls some two kilometers across on a bare plateau, enclosing concentric rings of high-walled passages that shift after every mana storm, the whole maze grown around a core at its center. Minotaurs that wandered up out of the Abyss generations ago found it, settled there and bred, and now live alongside the dungeon's own monsters. The Abyss is about 40 km south-east, a little over a day on foot; the Basilisk Ravines are 84 km south-east, the Steaming Dead Lakes 54 km south-south-east and Haze Market about 65 km south-west, two days; the scree slopes of the Thunderhead Range rise 15 km north, and lightning has begun to fall on them.\n\nThe Adventurer's Guild and the Demon Lord's Army run it jointly under the Abyss treaty. Entry through the Horned Gate requires a B-rank Guild Card for the leader, an Army Maze Pass at 5 Gold a head, a party of up to six and a signature on the gate's register. Every party is then formally challenged by a minotaur herald on the gate's wall, who bellows the old challenge; refusing politely is allowed and recorded. Inside lie the Labyrinth Rings, the Arena of Echoes in the middle ring, the Minotaur Pens, the Thread-Spool Shrine that serves as the safe room, the Champion's Arena at the center and the Axe Hoard behind it.\n\nMinotaurs (B), bull-headed giants with great axes, patrol the rings; minotaur veterans (A) hold the inner rings; the dungeon's own labyrinth golems (B) and stone bulls (B) re-form in the walls within days; mimics wait in dead ends. The boss is the Minotaur Champion, graded high in A, the maze's lord, who fights every challenger in the sand of the Champion's Arena. Minotaur Horns fetch 100 Gold a pair, a Minotaur's Great Axe 150, an A-rank core 2,000, and the hoard holds the great axes, horns and cores of a century of fallen champions. The walls shift after every mana storm, the golems re-form, and the hoard restocks with each champion's fall.\n\nThe running gag is the thread. Every party carries a spool to find its way back, so the maze is laced with thousands of threads of every color, crossing, knotting and running up walls, and the thread-sellers at the gate do very well at 5 Gold a spool in eight colors. Etiquette is absolute: nobody cuts another party's thread. The minotaurs have learned to follow threads to parties, so the thread-sellers also sell decoy thread at 3 Gold and run an untangling service at the gate for parties who come back wound together."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild",
-          "Demon Lord's Army"
-        ],
-        "npcLevelRange": {
-          "min": 55,
-          "max": 69
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the minotaurs have chosen a new champion, and he does not want a fight, so when he met the last party at the Champion's Arena with his axe on the ground, he asked, in slow and careful trade speech, for a treaty. He wants the minotaurs recognized as a people under Army law, which judges by competence rather than race, and the Minotaur Pens left alone; in return, the minotaurs will guide parties through the rings for a toll and stop killing them. The Army clerk at the gate has sent the proposal to the Castle in triplicate. The Guild wants the horns. The thread-sellers are horrified.\n\nThe structural secrets: the new champion learned to speak from the parties themselves, listening from the other side of the walls for twenty years, and learned his manners from the gate's register, which he can read. The old champion, beaten by him in the arena, did not die; he is in the Minotaur Pens gathering the old guard for a rematch, because to him a minotaur who talks is no minotaur at all. And the thread-sellers' guild has hired a party to cut the new champion's thread, the one he wears around his horn as a sign of peace, during the next mana storm, so that it looks as if the parties broke faith first.\n\nIn play: carry the new champion's terms to the gate, and through the Army's paperwork to the Castle; stop the thread-sellers' hired party before the storm, or find out who paid them; or stand as the champion's second against the old guard's rematch in the Champion's Arena."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/756bf969-9b85-4c02-9432-62e49ae986ae.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 55,
+        "max": 69
+      },
+      "VisualTags": {
+        "tags": [
           "ring-walled stone labyrinth on a plateau",
           "thousands of coloured threads through passages",
           "bull-headed minotaurs with great axes",
           "sand arena at a maze's centre",
           "gate carved with bull horns"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/756bf969-9b85-4c02-9432-62e49ae986ae.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Horned Gate": true,
-          "Labyrinth Rings": true,
-          "Arena of Echoes": true,
-          "Minotaur Pens": true,
-          "Thread-Spool Shrine": true,
-          "Champion's Arena": true,
-          "Axe Hoard": true
-        }
+        ]
       },
-      "Order": {
-        "order": 168
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild",
+          "Demon Lord's Army"
+        ]
       }
     }
   }

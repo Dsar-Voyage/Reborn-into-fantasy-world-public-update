@@ -3,23 +3,31 @@
     "id": "Coral Reliquary",
     "components": {
       "Area": {
-        "description": "The treasure chamber behind the Tide-Sovereign is a narrow vault lined with shelves of white coral, its two halves holding the relics of the two currents: branches of rose and white Tide Coral worth 60 Gold each to enchanters, temple pearls at 30 to 80, carved shell amulets, old Court seals, a bronze bell, and two C cores glowing in a coral cup. A painted line divides the vault down the middle. The reliquary restocks at each spring tide. Taking from one side without taking equally from the other sets the coral ringing, and the currents outside rise to carry the thief somewhere else. A single empty niche on the eastern side has been waiting four weeks, and a faint glow in it fades a little more each day.",
-        "paths": [
-          "Tide-Sovereign's Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe2f4e5f-0fce-442a-a178-a729c0cf4f42.png"
-          }
-        },
+        "parentLocation": "Temple of the Two Currents"
+      },
+      "Name": {
         "name": "Coral Reliquary"
+      },
+      "Description": {
+        "text": "The treasure chamber behind the Tide-Sovereign is a narrow vault lined with shelves of white coral, its two halves holding the relics of the two currents: branches of rose and white Tide Coral worth 60 Gold each to enchanters, temple pearls at 30 to 80, carved shell amulets, old Court seals, a bronze bell, and two C cores glowing in a coral cup. A painted line divides the vault down the middle. The reliquary restocks at each spring tide. Taking from one side without taking equally from the other sets the coral ringing, and the currents outside rise to carry the thief somewhere else. A single empty niche on the eastern side has been waiting four weeks, and a faint glow in it fades a little more each day."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe2f4e5f-0fce-442a-a178-a729c0cf4f42.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Tide-Sovereign's Chamber"
+        ]
       }
     }
   }

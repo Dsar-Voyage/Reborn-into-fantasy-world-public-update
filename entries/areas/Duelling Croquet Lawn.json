@@ -3,26 +3,34 @@
     "id": "Duelling Croquet Lawn",
     "components": {
       "Area": {
-        "description": "The village green is a smooth, level lawn of close-cut grass rolled every morning by a retired D-rank tank with a stone roller, with white iron hoops, a painted striped peg and a low hedge all around. Residents settle disputes by croquet: boundary quarrels, insults, arguments over who killed the boar or whose grandchild is better. Matches are formal, with seconds and a referee, and minor spells are permitted by long tradition, so the lawn is pocked with scorch marks, small frozen patches and one crater that is now a flower bed. Spectators sit on benches with flasks of tea. A challenge costs nothing and must be accepted within a week. Hazard: the ball, which an ex-warrior can drive through a garden wall.",
-        "paths": [
+        "parentLocation": "Greyblade Hamlet"
+      },
+      "Name": {
+        "name": "Duelling Croquet Lawn"
+      },
+      "Description": {
+        "text": "The village green is a smooth, level lawn of close-cut grass rolled every morning by a retired D-rank tank with a stone roller, with white iron hoops, a painted striped peg and a low hedge all around. Residents settle disputes by croquet: boundary quarrels, insults, arguments over who killed the boar or whose grandchild is better. Matches are formal, with seconds and a referee, and minor spells are permitted by long tradition, so the lawn is pocked with scorch marks, small frozen patches and one crater that is now a flower bed. Spectators sit on benches with flasks of tea. A challenge costs nothing and must be accepted within a week. Hazard: the ball, which an ex-warrior can drive through a garden wall."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a920db87-3f4d-43c9-95cc-9f6faea839e4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Turnip Allotments",
           "The Last Round Tavern",
           "Trophy Wall Chapel",
           "Healer's Porch"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a920db87-3f4d-43c9-95cc-9f6faea839e4.png"
-          }
-        },
-        "name": "Duelling Croquet Lawn"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "River Wall",
     "components": {
       "Area": {
-        "description": "The western rampart is a long limestone wall walk with crenellations, two stone-throwers under oiled covers and a view over the gorse slope down to the green Marchwater and the Imperial watchtowers on the far bank. Treaty Bridge is visible upstream to the northwest as a thin line of red and blue. Sentries walk the wall day and night with spyglasses and record what they see in a book that says 'fishermen' on every page. At dusk on Fifthdays, the reed bank below the wall is busy with boats and the sentries look carefully at the sky.",
-        "paths": [
+        "parentLocation": "Fort Greywatch"
+      },
+      "Name": {
+        "name": "River Wall"
+      },
+      "Description": {
+        "text": "The western rampart is a long limestone wall walk with crenellations, two stone-throwers under oiled covers and a view over the gorse slope down to the green Marchwater and the Imperial watchtowers on the far bank. Treaty Bridge is visible upstream to the northwest as a thin line of red and blue. Sentries walk the wall day and night with spyglasses and record what they see in a book that says 'fishermen' on every page. At dusk on Fifthdays, the reed bank below the wall is busy with boats and the sentries look carefully at the sky."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e56f98e-754f-404f-99ae-2b23a975eb8b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Parade Yard",
           "Commander's Tower"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e56f98e-754f-404f-99ae-2b23a975eb8b.png"
-          }
-        },
-        "name": "River Wall"
+        ]
       }
     }
   }

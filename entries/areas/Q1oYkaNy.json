@@ -3,24 +3,32 @@
     "id": "Q1oYkaNy",
     "components": {
       "Area": {
-        "description": "A long, steep scree slope of gray stones lies below the highest eyries, a quarter of a league wide, loose underfoot and sliding at a touch. In autumn, molted griffin feathers collect on it in drifts, tawny, gold and arm-long, shining in the low sun; the clans' bravest climb it in a line with sacks while the griffins watch from above and, by long custom, let them. A Griffin Feather sells for 30 Gold in Aurelis. The rest of the year the slope is empty but for loose quills and the bones of things the griffins dropped. Stones rattle down it day and night, and a single misstep starts a slide that carries the climber and half the slope a long way down.",
-        "paths": [
+        "parentLocation": "Griffin Ridge"
+      },
+      "Name": {
+        "name": "Feather Fall"
+      },
+      "Description": {
+        "text": "A long, steep scree slope of gray stones lies below the highest eyries, a quarter of a league wide, loose underfoot and sliding at a touch. In autumn, molted griffin feathers collect on it in drifts, tawny, gold and arm-long, shining in the low sun; the clans' bravest climb it in a line with sacks while the griffins watch from above and, by long custom, let them. A Griffin Feather sells for 30 Gold in Aurelis. The rest of the year the slope is empty but for loose quills and the bones of things the griffins dropped. Stones rattle down it day and night, and a single misstep starts a slide that carries the climber and half the slope a long way down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b444793f-c59a-44f1-8fef-338b18efddd9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Eyrie Rocks",
           "Summer Pastures"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b444793f-c59a-44f1-8fef-338b18efddd9.png"
-          }
-        },
-        "name": "Feather Fall"
+        ]
       }
     }
   }

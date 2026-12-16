@@ -3,24 +3,32 @@
     "id": "Hall of the West Tide",
     "components": {
       "Area": {
-        "description": "The long colonnaded hall of gray stone runs west from the gate, its pillars carved with the western current's spirals and its floor scoured smooth by water rushing west at a steady run that pushes divers along like the wind. Green light filters down through a broken roof. West-current spirits, C rank, pale shapes of moving water with faces, drift with the flow and attack anyone swimming against it; shock eels flicker in the cracks. Offerings to the west—coins, carved fish, and shells—are wedged in niches along the walls. Divers move with the current or haul themselves along iron rings. This month the flow runs at twice its old strength, and it has torn several rings from the walls and carried them toward the altar.",
-        "paths": [
+        "parentLocation": "Temple of the Two Currents"
+      },
+      "Name": {
+        "name": "Hall of the West Tide"
+      },
+      "Description": {
+        "text": "The long colonnaded hall of gray stone runs west from the gate, its pillars carved with the western current's spirals and its floor scoured smooth by water rushing west at a steady run that pushes divers along like the wind. Green light filters down through a broken roof. West-current spirits, C rank, pale shapes of moving water with faces, drift with the flow and attack anyone swimming against it; shock eels flicker in the cracks. Offerings to the west—coins, carved fish, and shells—are wedged in niches along the walls. Divers move with the current or haul themselves along iron rings. This month the flow runs at twice its old strength, and it has torn several rings from the walls and carried them toward the altar."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a49a596b-93c9-4f13-a4ae-4f3dcb7ee3f4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Current Gate",
           "Flooded Altar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a49a596b-93c9-4f13-a4ae-4f3dcb7ee3f4.png"
-          }
-        },
-        "name": "Hall of the West Tide"
+        ]
       }
     }
   }

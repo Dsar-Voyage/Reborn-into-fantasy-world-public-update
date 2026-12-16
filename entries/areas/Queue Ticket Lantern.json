@@ -3,23 +3,31 @@
     "id": "Queue Ticket Lantern",
     "components": {
       "Area": {
-        "description": "In a hillside bamboo grove, a paper lantern hangs from a pole beside a roadside tea stall, dispensing numbered wooden queue tickets from a slot in its base, while a rope barrier zigzags away into the bamboo. The stall's shutters are closed beneath a sign reading BACK SOON, the Guild's sign-up sheet is pinned under it, and the countdown hovers over the lantern.",
-        "paths": [
-          "Bamboo Switchbacks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee8a81a3-b51e-44e2-8271-2e628f82558e.png"
-          }
-        },
+        "parentLocation": "The Bottomless Teacup Queue"
+      },
+      "Name": {
         "name": "Queue Ticket Lantern"
+      },
+      "Description": {
+        "text": "In a hillside bamboo grove, a paper lantern hangs from a pole beside a roadside tea stall, dispensing numbered wooden queue tickets from a slot in its base, while a rope barrier zigzags away into the bamboo. The stall's shutters are closed beneath a sign reading BACK SOON, the Guild's sign-up sheet is pinned under it, and the countdown hovers over the lantern."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee8a81a3-b51e-44e2-8271-2e628f82558e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Bamboo Switchbacks"
+        ]
       }
     }
   }

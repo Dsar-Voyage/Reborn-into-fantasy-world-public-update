@@ -3,36 +3,46 @@
     "id": "Cape Waters",
     "components": {
       "Region": {
-        "name": "Cape Waters",
-        "x": 1,
-        "y": -2,
-        "realm": "The Other World",
-        "factions": [
-          "Court of the Pearl Throne",
-          "Saltwind Captains' Union"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 45
-        },
-        "basicInfo": "[Sea · Moderate] Rough water south of the Lantern Cape, where the southern sea's westward current meets the eastern sea's southward one and neither gives way. Broken dark green water, lined with foam, rolls under a swell from two directions at once while the great lighthouse on the cape's tip stands over it day and night. At spring tides, whirlpools open in the tide race, some wide enough to spin a fishing boat in circles, each named and numbered on the lighthouse chart. Kraken spawn (D) feed in the race, sea serpents (C) and the odd elder serpent (B) pass through in season, and harpies hunt from the cliffs.\n\nThose are The Numbered Whirlpools, in the west of the race two days' sail south-southwest of Cape Lantern Lighthouse, graded from Number One (gentle, for children) to Number Nine (do not). Boats that mistime the tide turn in circles for hours, and the lighthouse sells the chart for 1 Gold. Number One never fully closes, and the keepers log everything it spits up. Under a day's sail east-southeast of the whirlpools lies the Temple of the Two Currents, a C-rank dungeon in a sunken temple on the race floor. It was built as back-to-back shrines of the western and eastern currents, and their quarrel became a core; its halls run with water in two directions at once, and a Tide-Sovereign spirit holds the central altar. Merfolk of the Court of the Pearl Throne rent breathing charms for it at 5 Gold a day. Bell Rock, a reef rock in the northeast a day's sail east-northeast of the whirlpools, carries a great iron warning bell rung by the waves and tuned by a merfolk bell-keeper who talks to the seals; ships hear it in fog before they see the cape's light.\n\nA ship crosses in about a day if it times the tide, longer if not; a flier makes it in most of a morning. From Bell Rock The Kelpwood in the Southern Sea lies a day and a half's sail west, and from the Temple Deepwatch Pearl Station on the lip of the Southern Deep lies under a day northeast. Saltwind Captains' Union crews and cape smugglers both use the race as a moat at slack water with a chart, where the Knight Order's cutters cannot follow. Fishing boats from the cape villages charge 3 Gold to take a party through the race, 5 at spring tides, and a pilot who knows the whirlpools by number is worth both. By band: D holds kraken spawn feeding in the race and the Temple's outer halls; C, sea serpents passing in season, the Temple's drowned guardians, and the harpies on the cliffs; B, the odd elder serpent and the Tide-Sovereign at the central altar. Spring tides are the dangerous ones, autumn storms make the race worse, and summer neaps are the only time a pleasure boat should come near. The Court keeps the Temple and Bell Rock and wants the race left as it is; the Union and the smugglers need their moat; the Knight Order would gladly see the race gone. Merfolk say the race is what keeps the serpents off the cape.\n\nHappening now: at the last spring tide, a Number Ten opened between Seven and Nine, wider than Seven and turning backward. It is not on the chart, a fishing boat that went to look has not come back, the lighthouse family has started a new page with nothing on it, and it opens again in nine days. At Bell Rock, the bell has sounded on flat calm nights for twelve nights, slow single strokes with no waves to ring it; ships turn back thinking the race is running, and the seals leave the ledge an hour before each stroke. In the Temple, the western hall runs at twice its strength, and the Court has posted a reward for a stolen altar offering. Number One has spat up more this month than in a year, a temple tile from the central hall among it, and the keepers wonder whether the race is pulling something up or letting something out.\n\nAnything else met here is made on the voyage.\n\nNeighboring regions: Lantern Cape to the north, Southern Deep to the east, the uncharted southern ocean beyond the map's southern edge, and Southern Sea to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7797dc87-2002-42de-a2e2-aaa82719101b.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 1,
+          "y": -2
+        }
       },
       "Order": {
         "order": 39
+      },
+      "Name": {
+        "name": "Cape Waters"
+      },
+      "Description": {
+        "text": "[Sea · Moderate] Rough water south of the Lantern Cape, where the southern sea's westward current meets the eastern sea's southward one and neither gives way. Broken dark green water, lined with foam, rolls under a swell from two directions at once while the great lighthouse on the cape's tip stands over it day and night. At spring tides, whirlpools open in the tide race, some wide enough to spin a fishing boat in circles, each named and numbered on the lighthouse chart. Kraken spawn (D) feed in the race, sea serpents (C) and the odd elder serpent (B) pass through in season, and harpies hunt from the cliffs.\n\nThose are The Numbered Whirlpools, in the west of the race two days' sail south-southwest of Cape Lantern Lighthouse, graded from Number One (gentle, for children) to Number Nine (do not). Boats that mistime the tide turn in circles for hours, and the lighthouse sells the chart for 1 Gold. Number One never fully closes, and the keepers log everything it spits up. Under a day's sail east-southeast of the whirlpools lies the Temple of the Two Currents, a C-rank dungeon in a sunken temple on the race floor. It was built as back-to-back shrines of the western and eastern currents, and their quarrel became a core; its halls run with water in two directions at once, and a Tide-Sovereign spirit holds the central altar. Merfolk of the Court of the Pearl Throne rent breathing charms for it at 5 Gold a day. Bell Rock, a reef rock in the northeast a day's sail east-northeast of the whirlpools, carries a great iron warning bell rung by the waves and tuned by a merfolk bell-keeper who talks to the seals; ships hear it in fog before they see the cape's light.\n\nA ship crosses in about a day if it times the tide, longer if not; a flier makes it in most of a morning. From Bell Rock The Kelpwood in the Southern Sea lies a day and a half's sail west, and from the Temple Deepwatch Pearl Station on the lip of the Southern Deep lies under a day northeast. Saltwind Captains' Union crews and cape smugglers both use the race as a moat at slack water with a chart, where the Knight Order's cutters cannot follow. Fishing boats from the cape villages charge 3 Gold to take a party through the race, 5 at spring tides, and a pilot who knows the whirlpools by number is worth both. By band: D holds kraken spawn feeding in the race and the Temple's outer halls; C, sea serpents passing in season, the Temple's drowned guardians, and the harpies on the cliffs; B, the odd elder serpent and the Tide-Sovereign at the central altar. Spring tides are the dangerous ones, autumn storms make the race worse, and summer neaps are the only time a pleasure boat should come near. The Court keeps the Temple and Bell Rock and wants the race left as it is; the Union and the smugglers need their moat; the Knight Order would gladly see the race gone. Merfolk say the race is what keeps the serpents off the cape.\n\nHappening now: at the last spring tide, a Number Ten opened between Seven and Nine, wider than Seven and turning backward. It is not on the chart, a fishing boat that went to look has not come back, the lighthouse family has started a new page with nothing on it, and it opens again in nine days. At Bell Rock, the bell has sounded on flat calm nights for twelve nights, slow single strokes with no waves to ring it; ships turn back thinking the race is running, and the seals leave the ledge an hour before each stroke. In the Temple, the western hall runs at twice its strength, and the Court has posted a reward for a stolen altar offering. Number One has spat up more this month than in a year, a temple tile from the central hall among it, and the keepers wonder whether the race is pulling something up or letting something out.\n\nAnything else met here is made on the voyage.\n\nNeighboring regions: Lantern Cape to the north, Southern Deep to the east, the uncharted southern ocean beyond the map's southern edge, and Southern Sea to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7797dc87-2002-42de-a2e2-aaa82719101b.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 45
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Pearl Throne",
+          "Saltwind Captains' Union"
+        ]
       }
     }
   }

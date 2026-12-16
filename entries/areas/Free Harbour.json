@@ -3,26 +3,34 @@
     "id": "Free Harbour",
     "components": {
       "Area": {
-        "description": "The crescent bay has black volcanic sand and is enclosed by a stone mole, with timber wharves on tarred pilings and two flagpoles at the harbor office, one flying the Verdanian stag and one the Army's crimson, raised and lowered together by the same clerk. The eastern packet anchors on its second evening, and lighters ferry passengers in. Chandlers sell rope, tar and serpent harpoons from wharf sheds. By day, porters of both continents unload side by side; at dusk, lanterns light the mole and the harbor watch counts hulls. The water is deep, clear and cold at the mole's end, and young serpents nose at the scraps.",
-        "paths": [
+        "parentLocation": "Halfway Isle"
+      },
+      "Name": {
+        "name": "Free Harbour"
+      },
+      "Description": {
+        "text": "The crescent bay has black volcanic sand and is enclosed by a stone mole, with timber wharves on tarred pilings and two flagpoles at the harbor office, one flying the Verdanian stag and one the Army's crimson, raised and lowered together by the same clerk. The eastern packet anchors on its second evening, and lighters ferry passengers in. Chandlers sell rope, tar and serpent harpoons from wharf sheds. By day, porters of both continents unload side by side; at dusk, lanterns light the mole and the harbor watch counts hulls. The water is deep, clear and cold at the mole's end, and young serpents nose at the scraps."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34649609-0fca-4ecf-aa4b-91ab9fff26ee.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Halfway Market",
           "The Halfway House",
           "Serpent-Watch Tower",
           "Kettle Springs"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34649609-0fca-4ecf-aa4b-91ab9fff26ee.png"
-          }
-        },
-        "name": "Free Harbour"
+        ]
       }
     }
   }

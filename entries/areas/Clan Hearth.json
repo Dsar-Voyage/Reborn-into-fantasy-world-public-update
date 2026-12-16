@@ -3,25 +3,33 @@
     "id": "Clan Hearth",
     "components": {
       "Area": {
-        "description": "The hall's great hearth chamber is a round room with granite pillars around a fire pit wide enough to roast an ox, beneath a smoke-hole climbing to the cliff top. The Brewmaster-Thane holds court here from a carved oak-and-brass chair with a tankard set into the armrest, and guests are seated at long tables according to the rank of their grudges: honored guests with old grudges nearest the fire, newcomers with none at the far end, near the draft. Clan banners hang from the pillars, each embroidered with its best beer. The Thane's table serves meals nightly. Oddity: an empty seat beside the Thane is kept for Hammerdeep's brewmaster and has been for six hundred years.",
-        "paths": [
+        "parentLocation": "Kettleforge Hall"
+      },
+      "Name": {
+        "name": "Clan Hearth"
+      },
+      "Description": {
+        "text": "The hall's great hearth chamber is a round room with granite pillars around a fire pit wide enough to roast an ox, beneath a smoke-hole climbing to the cliff top. The Brewmaster-Thane holds court here from a carved oak-and-brass chair with a tankard set into the armrest, and guests are seated at long tables according to the rank of their grudges: honored guests with old grudges nearest the fire, newcomers with none at the far end, near the draft. Clan banners hang from the pillars, each embroidered with its best beer. The Thane's table serves meals nightly. Oddity: an empty seat beside the Thane is kept for Hammerdeep's brewmaster and has been for six hundred years."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d492928-4872-479c-af48-f85dc2135a0a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brass Door",
           "Grudge Archive",
           "Tasting Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d492928-4872-479c-af48-f85dc2135a0a.png"
-          }
-        },
-        "name": "Clan Hearth"
+        ]
       }
     }
   }

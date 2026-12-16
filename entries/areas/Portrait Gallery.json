@@ -3,25 +3,33 @@
     "id": "Portrait Gallery",
     "components": {
       "Area": {
-        "description": "A long paneled gallery joins the manor's wings, lit by tall windows so dusty they turn the afternoon light brown. Forty portraits of House Vell hang in gilt frames, several with eyes that genuinely follow visitors, and the last frame hangs empty above a brass plate, its name scratched off. Suits of armor stand between the windows; two of them are only armor. A runner of moth-eaten green carpet stretches its length, marked by clean footprints no visitor made. Skeleton housemaids dust the frames at dawn. Doors at the far end open on the Grand Ballroom and the Blue Tea Parlour, and the front-door bell carries all the way down.",
-        "paths": [
+        "parentLocation": "Vell Manor"
+      },
+      "Name": {
+        "name": "Portrait Gallery"
+      },
+      "Description": {
+        "text": "A long paneled gallery joins the manor's wings, lit by tall windows so dusty they turn the afternoon light brown. Forty portraits of House Vell hang in gilt frames, several with eyes that genuinely follow visitors, and the last frame hangs empty above a brass plate, its name scratched off. Suits of armor stand between the windows; two of them are only armor. A runner of moth-eaten green carpet stretches its length, marked by clean footprints no visitor made. Skeleton housemaids dust the frames at dawn. Doors at the far end open on the Grand Ballroom and the Blue Tea Parlour, and the front-door bell carries all the way down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7529b02-e8d7-45b5-8ab8-087d3b5efdd6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Overgrown Drive",
           "Grand Ballroom",
           "Blue Tea Parlour"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7529b02-e8d7-45b5-8ab8-087d3b5efdd6.png"
-          }
-        },
-        "name": "Portrait Gallery"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Storm Ledge",
     "components": {
       "Area": {
-        "description": "The Storm Ledge is a wide shelf of black rock halfway up the largest spire, broad enough for a camp, sheltered from the worst of the gale by an overhang and scorched with old starburst marks wherever lightning has come in under it. Collectors camp in wooden lean-tos lashed to wooden pitons. A wall slate counts climbers who went down the slow way and the fast way, and a shelf holds featherfall charms for 50 Gold, left on trust. At the edge stands the metal check, a flat stone where newcomers turn out their pockets. Post wyverns from Calmeye drop off and collect by day. Frost trolls (B) climb up from the caves below at night, when the ledge is warm with sleepers.",
-        "paths": [
+        "parentLocation": "Glassneedle Spires"
+      },
+      "Name": {
+        "name": "Storm Ledge"
+      },
+      "Description": {
+        "text": "The Storm Ledge is a wide shelf of black rock halfway up the largest spire, broad enough for a camp, sheltered from the worst of the gale by an overhang and scorched with old starburst marks wherever lightning has come in under it. Collectors camp in wooden lean-tos lashed to wooden pitons. A wall slate counts climbers who went down the slow way and the fast way, and a shelf holds featherfall charms for 50 Gold, left on trust. At the edge stands the metal check, a flat stone where newcomers turn out their pockets. Post wyverns from Calmeye drop off and collect by day. Frost trolls (B) climb up from the caves below at night, when the ledge is warm with sleepers."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebad7d5a-c51a-4d95-8bb5-2615bdbf9fde.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Glass Tips",
           "Thunderbird Nests",
           "Fulgurite Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebad7d5a-c51a-4d95-8bb5-2615bdbf9fde.png"
-          }
-        },
-        "name": "Storm Ledge"
+        ]
       }
     }
   }

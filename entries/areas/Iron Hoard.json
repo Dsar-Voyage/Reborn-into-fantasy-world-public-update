@@ -3,23 +3,31 @@
     "id": "Iron Hoard",
     "components": {
       "Area": {
-        "description": "The low cave behind the throne is heaped with a century of stolen and lost iron: oni clubs studded with nails, axes, plow blades, cooking pots, horseshoes, Hero-era swords in rotted scabbards, a suit of dwarf plate with a nest in the helm, and coins from three Demon Lords' reigns spilled across the floor. The core has begun reshaping the heap, so newer weapons rise out of the old like plants: a club grown from five clubs, a blade from a pot. Cores of everything the trolls have eaten sit in a stone basin, glowing. The air is very cold, and climbing the heap brings it down in a roaring slide that every floor's trolls hear.",
-        "paths": [
-          "Troll King's Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10c32ba2-4b91-4dc9-87c0-4a49879882ae.png"
-          }
-        },
+        "parentLocation": "Troll King's Larder"
+      },
+      "Name": {
         "name": "Iron Hoard"
+      },
+      "Description": {
+        "text": "The low cave behind the throne is heaped with a century of stolen and lost iron: oni clubs studded with nails, axes, plow blades, cooking pots, horseshoes, Hero-era swords in rotted scabbards, a suit of dwarf plate with a nest in the helm, and coins from three Demon Lords' reigns spilled across the floor. The core has begun reshaping the heap, so newer weapons rise out of the old like plants: a club grown from five clubs, a blade from a pot. Cores of everything the trolls have eaten sit in a stone basin, glowing. The air is very cold, and climbing the heap brings it down in a roaring slide that every floor's trolls hear."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/10c32ba2-4b91-4dc9-87c0-4a49879882ae.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Troll King's Hall"
+        ]
       }
     }
   }

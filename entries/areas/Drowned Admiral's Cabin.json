@@ -3,24 +3,32 @@
     "id": "Drowned Admiral's Cabin",
     "components": {
       "Area": {
-        "description": "The boss chamber is the galley's stern cabin, broad and low under carved beams, its great windows of green glass cracked with the sea pressing against them. Water stands ankle-deep on black planking. The drowned admiral, a dread wraith at the low edge of B in a rotting crimson coat and a tricorne, stands at a desk where a long case of black leather glows with a soft golden light, and he answers any approach with a cold hand and a cutlass. Drowned marines come up the stair when he calls. A party carrying papers he accepts may speak before the fight; most do not have the right ones. The doors seal behind the party and open only when the admiral falls or the party withdraws by the stair.",
-        "paths": [
+        "parentLocation": "Galley of the Lost Writ"
+      },
+      "Name": {
+        "name": "Drowned Admiral's Cabin"
+      },
+      "Description": {
+        "text": "The boss chamber is the galley's stern cabin, broad and low under carved beams, its great windows of green glass cracked with the sea pressing against them. Water stands ankle-deep on black planking. The drowned admiral, a dread wraith at the low edge of B in a rotting crimson coat and a tricorne, stands at a desk where a long case of black leather glows with a soft golden light, and he answers any approach with a cold hand and a cutlass. Drowned marines come up the stair when he calls. A party carrying papers he accepts may speak before the fight; most do not have the right ones. The doors seal behind the party and open only when the admiral falls or the party withdraws by the stair."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8d08b33-d2e1-4cf7-acee-acc9b891662a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Dry Map Room",
           "Unclaimed Cargo"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8d08b33-d2e1-4cf7-acee-acc9b891662a.png"
-          }
-        },
-        "name": "Drowned Admiral's Cabin"
+        ]
       }
     }
   }

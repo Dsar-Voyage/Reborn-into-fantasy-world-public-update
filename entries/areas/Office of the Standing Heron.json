@@ -3,23 +3,31 @@
     "id": "Office of the Standing Heron",
     "components": {
       "Area": {
-        "description": "A wide, still pool lies under a dome of reeds, with silver light dripping from its center into the water. A clerk's desk stands on stilts in the middle, buried in complaint forms, and behind it, on one leg, stands a watchtower-sized gray heron, wearing an eyeshade and reading. Stamped forms drift on the water around it like lily pads. It has not blinked since the party arrived.",
-        "paths": [
-          "Eel Trap Filing Channels"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb491a16-7bdf-42c6-b5af-e003679a9635.png"
-          }
-        },
+        "parentLocation": "The Heron's Complaints Office"
+      },
+      "Name": {
         "name": "Office of the Standing Heron"
+      },
+      "Description": {
+        "text": "A wide, still pool lies under a dome of reeds, with silver light dripping from its center into the water. A clerk's desk stands on stilts in the middle, buried in complaint forms, and behind it, on one leg, stands a watchtower-sized gray heron, wearing an eyeshade and reading. Stamped forms drift on the water around it like lily pads. It has not blinked since the party arrived."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb491a16-7bdf-42c6-b5af-e003679a9635.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Eel Trap Filing Channels"
+        ]
       }
     }
   }

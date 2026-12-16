@@ -3,25 +3,33 @@
     "id": "Sake Cellar Caves",
     "components": {
       "Area": {
-        "description": "The caves cut deep into the red rock behind the village are cool and dim and smell of rice and cedar, with sake aging in barrels taller than a human, bound in bamboo hoops and stamped with house crests. Lamps hang from iron hooks. Brewers in white headcloths tend the rows by tapping barrels and listening, then arguing about what they heard. Smaller export casks stand by the mouth ready for the goat track to the Strait cove. A tasting table by the entrance sells jars of house sake for 2 Gold and the reserve barrel at the back for one bout. A side cave holds barrels from before the last Demon Lord, which no one has opened. A loose barrel is heavy enough to crush a horse, and does, once a decade.",
-        "paths": [
+        "parentLocation": "Thunderdrum Terraces"
+      },
+      "Name": {
+        "name": "Sake Cellar Caves"
+      },
+      "Description": {
+        "text": "The caves cut deep into the red rock behind the village are cool and dim and smell of rice and cedar, with sake aging in barrels taller than a human, bound in bamboo hoops and stamped with house crests. Lamps hang from iron hooks. Brewers in white headcloths tend the rows by tapping barrels and listening, then arguing about what they heard. Smaller export casks stand by the mouth ready for the goat track to the Strait cove. A tasting table by the entrance sells jars of house sake for 2 Gold and the reserve barrel at the back for one bout. A side cave holds barrels from before the last Demon Lord, which no one has opened. A loose barrel is heavy enough to crush a horse, and does, once a decade."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8294af31-01f7-4b09-8ff9-36b4eb174300.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Banner Hall",
           "Chilli Racks",
           "Giant-Size Bathhouse"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8294af31-01f7-4b09-8ff9-36b4eb174300.png"
-          }
-        },
-        "name": "Sake Cellar Caves"
+        ]
       }
     }
   }

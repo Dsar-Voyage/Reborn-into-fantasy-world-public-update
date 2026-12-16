@@ -3,24 +3,32 @@
     "id": "Caravan Master's Tent",
     "components": {
       "Area": {
-        "description": "A great round felt tent stands on a rise above the ford, white with clan colors on the door flaps, its roof held up by a center pole thick as a tree. Inside, on felt rugs around a low brazier, lies a floor-sized hide map that covers the steppe and is covered in turn with charcoal notes about what the dragons dislike, and one small unexplained circle in the west. The bearkin caravan master sits behind it on a creaking stool, assigning routes, guards and fees in a slow voice. Crews wait outside for their orders. Brawlers are brought here to be sat on. Nobody steps on the map, ever, and whoever does is told the story of the last person who did.",
-        "paths": [
+        "parentLocation": "Drakeford"
+      },
+      "Name": {
+        "name": "Caravan Master's Tent"
+      },
+      "Description": {
+        "text": "A great round felt tent stands on a rise above the ford, white with clan colors on the door flaps, its roof held up by a center pole thick as a tree. Inside, on felt rugs around a low brazier, lies a floor-sized hide map that covers the steppe and is covered in turn with charcoal notes about what the dragons dislike, and one small unexplained circle in the west. The bearkin caravan master sits behind it on a creaking stool, assigning routes, guards and fees in a slow voice. Crews wait outside for their orders. Brawlers are brought here to be sat on. Nobody steps on the map, ever, and whoever does is told the story of the last person who did."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf5bc36b-aaf7-49ee-a1c8-d53e5d2e1856.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ford Market",
           "Story Fire"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf5bc36b-aaf7-49ee-a1c8-d53e5d2e1856.png"
-          }
-        },
-        "name": "Caravan Master's Tent"
+        ]
       }
     }
   }

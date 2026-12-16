@@ -3,24 +3,32 @@
     "id": "Ferry Bell",
     "components": {
       "Area": {
-        "description": "A tall post stands at the wharf's downstream end with a bronze bell on an iron arm and a pull-rope, rung to call the cross-river ferry, a broad raft of logs with a rail, hauled across on a rope stretched between two posts. A painted board on the post gives the fare, one copper, and the ferryman's hours: simply 'when ready'. The ferryman, a lizardfolk who basks on the raft's warm planks, comes when the sun has warmed him through, whatever the bell says. Below the post the bank is a reach of old willows with roots in the water, mud, reeds and a deep slow pool where river pike lie. Travelers have a bench beside it for the wait. A trail of odd square tracks leads from the mud and away upstream every morning.",
-        "paths": [
+        "parentLocation": "Willowbank Wharf"
+      },
+      "Name": {
+        "name": "Ferry Bell"
+      },
+      "Description": {
+        "text": "A tall post stands at the wharf's downstream end with a bronze bell on an iron arm and a pull-rope, rung to call the cross-river ferry, a broad raft of logs with a rail, hauled across on a rope stretched between two posts. A painted board on the post gives the fare, one copper, and the ferryman's hours: simply 'when ready'. The ferryman, a lizardfolk who basks on the raft's warm planks, comes when the sun has warmed him through, whatever the bell says. Below the post the bank is a reach of old willows with roots in the water, mud, reeds and a deep slow pool where river pike lie. Travelers have a bench beside it for the wait. A trail of odd square tracks leads from the mud and away upstream every morning."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e264359-abda-44ba-ab6b-72ed1b5d5617.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Timber Quay",
           "Bargemen's Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e264359-abda-44ba-ab6b-72ed1b5d5617.png"
-          }
-        },
-        "name": "Ferry Bell"
+        ]
       }
     }
   }

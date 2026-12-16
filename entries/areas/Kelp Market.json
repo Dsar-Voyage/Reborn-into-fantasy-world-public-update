@@ -3,26 +3,34 @@
     "id": "Kelp Market",
     "components": {
       "Area": {
-        "description": "The market is a long avenue of tall kelp on the ridge's sheltered side, its fronds tied back to make stalls of living green, each stall a shelf of coral or a hanging net. Traders sell lagoon pearls at 10 to 50 Gold, raw fish and kelp noodles at 1 Gold a bowl, coral charms, sea-silk at 50 a bolt, tide-charts and glass globes of jellyfish light. Shell tokens mark the prices. Merfolk shoppers swim along the avenue at every height; landfolk on charms walk the sand at the bottom and are served last, politely. A Court weigher checks pearls at the avenue's end. Eels live in the kelp roots and snap at dangling feet, and a pickpocket wrasse, an actual fish trained by someone, has been stealing earrings.",
-        "paths": [
+        "parentLocation": "Coralline"
+      },
+      "Name": {
+        "name": "Kelp Market"
+      },
+      "Description": {
+        "text": "The market is a long avenue of tall kelp on the ridge's sheltered side, its fronds tied back to make stalls of living green, each stall a shelf of coral or a hanging net. Traders sell lagoon pearls at 10 to 50 Gold, raw fish and kelp noodles at 1 Gold a bowl, coral charms, sea-silk at 50 a bolt, tide-charts and glass globes of jellyfish light. Shell tokens mark the prices. Merfolk shoppers swim along the avenue at every height; landfolk on charms walk the sand at the bottom and are served last, politely. A Court weigher checks pearls at the avenue's end. Eels live in the kelp roots and snap at dangling feet, and a pickpocket wrasse, an actual fish trained by someone, has been stealing earrings."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aff6117c-5a55-4a1a-bd70-e688cf23ad23.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bubble Gate",
           "Shell Library",
           "Air Pocket Inn",
           "Singing Amphitheatre"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/aff6117c-5a55-4a1a-bd70-e688cf23ad23.png"
-          }
-        },
-        "name": "Kelp Market"
+        ]
       }
     }
   }

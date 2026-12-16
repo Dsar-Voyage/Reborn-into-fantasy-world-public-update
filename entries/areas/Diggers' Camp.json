@@ -3,24 +3,32 @@
     "id": "Diggers' Camp",
     "components": {
       "Area": {
-        "description": "The camp is a cluster of canvas tents, lean-tos of black glass slabs and a long timber shed on the fields' western edge, where the side track from the basalt road arrives. Picks, pry-bars, and sledges lean everywhere, carts wait half-loaded with obsidian under oilcloth, and a noticeboard holds claim forms weighted with stones. A demon quartermaster sells rope, wet-cloth masks, and water at a copper a cup. Diggers of every people sit around a brazier at night, trading stories and accusing one another of moving claim forms. When the signal mirror flashes a storm warning, the whole camp packs up and runs for the shed.",
-        "paths": [
+        "parentLocation": "Obsidian Fields"
+      },
+      "Name": {
+        "name": "Diggers' Camp"
+      },
+      "Description": {
+        "text": "The camp is a cluster of canvas tents, lean-tos of black glass slabs and a long timber shed on the fields' western edge, where the side track from the basalt road arrives. Picks, pry-bars, and sledges lean everywhere, carts wait half-loaded with obsidian under oilcloth, and a noticeboard holds claim forms weighted with stones. A demon quartermaster sells rope, wet-cloth masks, and water at a copper a cup. Diggers of every people sit around a brazier at night, trading stories and accusing one another of moving claim forms. When the signal mirror flashes a storm warning, the whole camp packs up and runs for the shed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66024804-25e4-4ee9-83fe-f08598ce28dd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Glass Flats",
           "Wraith Hollow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66024804-25e4-4ee9-83fe-f08598ce28dd.png"
-          }
-        },
-        "name": "Diggers' Camp"
+        ]
       }
     }
   }

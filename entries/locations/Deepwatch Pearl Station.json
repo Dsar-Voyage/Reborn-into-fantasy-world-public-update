@@ -3,49 +3,66 @@
     "id": "Deepwatch Pearl Station",
     "components": {
       "Location": {
-        "name": "Deepwatch Pearl Station",
-        "basicInfo": "Deepwatch Pearl Station is an outpost of the Court of the Pearl Throne under a dome of air on the lip of the Southern Deep, eight fathoms down on the last ledge of white sand before the sea floor drops away into indigo. Glowjelly Drift's lights are a third of a day's sail east in late summer, Coralline two-thirds of a day northeast, Turtle Rest Islet a day north, and Cape Lantern Lighthouse a day and a half northwest. On the surface, it is marked by a white float carved with a pearl and a ladder of knotted kelp rope that runs straight down to the dome. The water is so clear that from the ladder's top, the dome shows as a silver bubble on a white shelf, pens laid around it like a garden, and beyond the last pen there is nothing: the sand stops and the blue goes black.\n\nThe Court keeps its finest pearl pens here, where the cold water welling up from the deep grows pearls with a blue light in them that fetch twice the price of lagoon pearls, and maintains a watch window on the drop, through which it has studied the deep for two centuries. Two merfolk wardens, a broad old pair in shell armor with coral spears, guard the pens and keep the dome, and a scholar from Coralline's Shell Library, a dry-born human who has spent six years down here, keeps the watch log and the window. The station is also where the Court's wardens sing diving permits for the Temple of the Two Currents, 10 Gold a permit, for parties heading southwest into the race.\n\nLand visitors climb down the kelp ladder with a breathing charm rented from the float's lockbox, 5 Gold a day dropped through a slot, and breathe freely inside the dome. A hammock in the dome is 2 Gold a night with a meal of raw fish and kelp; there is no other trade. A blue pearl from the pens is never sold here, only at the Court in Coralline, where one fetches 60 to 150 Gold. The wardens pay 10 Gold a night to anyone who will sit watch over the pens, and 20 to clear kraken spawn, D rank, and shock eels from the ledge. Sea serpents and giant squid rise from the drop at night, and what the Guild lists as A-rank passes far below.\n\nVisitors meet the two wardens, the scholar, Court divers bringing supplies every tenth day, parties on their way to the Temple with permits to be sung, pearl buyers who are not allowed to buy anything, and now and then a Royal Academy researcher who has talked their way down and cannot stop looking out of the window. The running gag is the wardens' singing. They sing every permit, log entry, complaint and meal in two-part harmony, and a land visitor's simple question is answered with a four-verse ballad, the last verse being the actual answer.",
-        "hiddenInfo": "Happening now: something has been eating the pearl oysters. A third of the pens have been emptied at night over a month, the shells cracked as neatly as if cut with a knife, and the wardens, keeping watch nightly, have seen only a shadow at the edge of the light. The Court has threatened to close the station. The scholar, meanwhile, has not climbed the ladder in five weeks, sleeping at the watch window and answering the wardens through the curtain, and the wardens have begun singing a ballad about it, which is how the Court heard. A Court diving party with harpoons is due on the next tenth day to hunt whatever is eating the pens.\n\nThe oyster-eater is a young kraken, already the size of a barn, that came up out of the deep two months ago and found the window. The Guild would grade it B, and in a century it will be S. It is clever, it is lonely and it is learning to read: every night the scholar holds slates of letters to the window, and it copies the shapes in ink on the glass. It eats the oysters because it is hungry and the pens are the only food it can reach without leaving the scholar. She knows what it will become, and that the first kraken ever taught to read may be the only one that chooses not to sink ships.\n\nIn play: find out what the scholar is hiding behind the curtain before the Court's divers come with harpoons; feed the young kraken something other than the Court's pearls, which is a quest in itself; sing a diving permit for the Temple of the Two Currents in two-part harmony with the wardens, who will not do it alone.",
-        "x": -12,
-        "y": 28,
-        "radius": 2,
-        "region": "Southern Deep",
-        "complexityType": "simple",
+        "entryAreaId": "Air Dome",
+        "parentRegion": "Southern Deep"
+      },
+      "Order": {
+        "order": 191
+      },
+      "Transform": {
+        "position": {
+          "x": -12,
+          "y": 28
+        }
+      },
+      "Name": {
+        "name": "Deepwatch Pearl Station"
+      },
+      "Description": {
+        "text": "Deepwatch Pearl Station is an outpost of the Court of the Pearl Throne under a dome of air on the lip of the Southern Deep, eight fathoms down on the last ledge of white sand before the sea floor drops away into indigo. Glowjelly Drift's lights are a third of a day's sail east in late summer, Coralline two-thirds of a day northeast, Turtle Rest Islet a day north, and Cape Lantern Lighthouse a day and a half northwest. On the surface, it is marked by a white float carved with a pearl and a ladder of knotted kelp rope that runs straight down to the dome. The water is so clear that from the ladder's top, the dome shows as a silver bubble on a white shelf, pens laid around it like a garden, and beyond the last pen there is nothing: the sand stops and the blue goes black.\n\nThe Court keeps its finest pearl pens here, where the cold water welling up from the deep grows pearls with a blue light in them that fetch twice the price of lagoon pearls, and maintains a watch window on the drop, through which it has studied the deep for two centuries. Two merfolk wardens, a broad old pair in shell armor with coral spears, guard the pens and keep the dome, and a scholar from Coralline's Shell Library, a dry-born human who has spent six years down here, keeps the watch log and the window. The station is also where the Court's wardens sing diving permits for the Temple of the Two Currents, 10 Gold a permit, for parties heading southwest into the race.\n\nLand visitors climb down the kelp ladder with a breathing charm rented from the float's lockbox, 5 Gold a day dropped through a slot, and breathe freely inside the dome. A hammock in the dome is 2 Gold a night with a meal of raw fish and kelp; there is no other trade. A blue pearl from the pens is never sold here, only at the Court in Coralline, where one fetches 60 to 150 Gold. The wardens pay 10 Gold a night to anyone who will sit watch over the pens, and 20 to clear kraken spawn, D rank, and shock eels from the ledge. Sea serpents and giant squid rise from the drop at night, and what the Guild lists as A-rank passes far below.\n\nVisitors meet the two wardens, the scholar, Court divers bringing supplies every tenth day, parties on their way to the Temple with permits to be sung, pearl buyers who are not allowed to buy anything, and now and then a Royal Academy researcher who has talked their way down and cannot stop looking out of the window. The running gag is the wardens' singing. They sing every permit, log entry, complaint and meal in two-part harmony, and a land visitor's simple question is answered with a four-verse ballad, the last verse being the actual answer."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Pearl Throne"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: something has been eating the pearl oysters. A third of the pens have been emptied at night over a month, the shells cracked as neatly as if cut with a knife, and the wardens, keeping watch nightly, have seen only a shadow at the edge of the light. The Court has threatened to close the station. The scholar, meanwhile, has not climbed the ladder in five weeks, sleeping at the watch window and answering the wardens through the curtain, and the wardens have begun singing a ballad about it, which is how the Court heard. A Court diving party with harpoons is due on the next tenth day to hunt whatever is eating the pens.\n\nThe oyster-eater is a young kraken, already the size of a barn, that came up out of the deep two months ago and found the window. The Guild would grade it B, and in a century it will be S. It is clever, it is lonely and it is learning to read: every night the scholar holds slates of letters to the window, and it copies the shapes in ink on the glass. It eats the oysters because it is hungry and the pens are the only food it can reach without leaving the scholar. She knows what it will become, and that the first kraken ever taught to read may be the only one that chooses not to sink ships.\n\nIn play: find out what the scholar is hiding behind the curtain before the Court's divers come with harpoons; feed the young kraken something other than the Court's pearls, which is a quest in itself; sing a diving permit for the Temple of the Two Currents in two-part harmony with the wardens, who will not do it alone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b542d4f6-494a-4c8b-86dc-e78608545b6f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "air dome on the edge of an undersea drop",
           "pearl pens glowing faint blue",
           "clear shell window onto black water",
           "merfolk wardens with coral spears"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b542d4f6-494a-4c8b-86dc-e78608545b6f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Air Dome": true,
-          "Watch Window": true,
-          "Pearl Pens": true
-        }
+        ]
       },
-      "Order": {
-        "order": 191
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Pearl Throne"
+        ]
       }
     }
   }

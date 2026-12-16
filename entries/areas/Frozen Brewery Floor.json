@@ -3,23 +3,31 @@
     "id": "Frozen Brewery Floor",
     "components": {
       "Area": {
-        "description": "A side floor opens off the third gallery, where the dungeon has copied a dwarven brewery in ice, perfectly: mash tuns, copper-shaped vats, oars, tankards on hooks and a bar with a chalkboard where the dungeon lists beers in slightly wrong runes. Everything is clear ice with a faint gold tint. A tap on the largest vat runs a cold amber beer said to be drinkable exactly once per visitor. Ice golems (B) shaped like brewers in aprons stand at the vats and attack whoever touches the tap without paying, although nobody has worked out how to pay. Hazard: the golems never leave the floor and the only door is narrow.",
-        "paths": [
-          "Blue Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee798f86-4b72-489c-b6d3-665396e44fd6.png"
-          }
-        },
+        "parentLocation": "Glacierheart Vault"
+      },
+      "Name": {
         "name": "Frozen Brewery Floor"
+      },
+      "Description": {
+        "text": "A side floor opens off the third gallery, where the dungeon has copied a dwarven brewery in ice, perfectly: mash tuns, copper-shaped vats, oars, tankards on hooks and a bar with a chalkboard where the dungeon lists beers in slightly wrong runes. Everything is clear ice with a faint gold tint. A tap on the largest vat runs a cold amber beer said to be drinkable exactly once per visitor. Ice golems (B) shaped like brewers in aprons stand at the vats and attack whoever touches the tap without paying, although nobody has worked out how to pay. Hazard: the golems never leave the floor and the only door is narrow."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee798f86-4b72-489c-b6d3-665396e44fd6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Blue Galleries"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Crown Drain Hoard",
     "components": {
       "Area": {
-        "description": "The treasure room behind the Rat Throne is a dry brick vault reached by a crawlway, where the rats have piled the capital's finest lost things in heaps sorted, apparently, by shine: gold rings, silver spoons, a duke's seal, a pearl necklace, coins in a drift, a jeweled hair comb, a sword hilt, love letters in ribbon and a small, heavy casket of dark wood bound in iron, sealed with the castle's wax and faintly glowing at the seams. The air is dry and close and smells of rat. Rats keep the piles neat and attack whoever disturbs the arrangement. The hoard is the dungeon's reward for killing the boss, and the Guild expects a tenth of its value for the lost-property ledger. The casket hums, and the rats will not sleep beside it.",
-        "paths": [
-          "The Rat Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd519b74-488e-4f80-ac33-541415288a74.png"
-          }
-        },
+        "parentLocation": "Aurelis Undersewers"
+      },
+      "Name": {
         "name": "Crown Drain Hoard"
+      },
+      "Description": {
+        "text": "The treasure room behind the Rat Throne is a dry brick vault reached by a crawlway, where the rats have piled the capital's finest lost things in heaps sorted, apparently, by shine: gold rings, silver spoons, a duke's seal, a pearl necklace, coins in a drift, a jeweled hair comb, a sword hilt, love letters in ribbon and a small, heavy casket of dark wood bound in iron, sealed with the castle's wax and faintly glowing at the seams. The air is dry and close and smells of rat. Rats keep the piles neat and attack whoever disturbs the arrangement. The hoard is the dungeon's reward for killing the boss, and the Guild expects a tenth of its value for the lost-property ledger. The casket hums, and the rats will not sleep beside it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd519b74-488e-4f80-ac33-541415288a74.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "The Rat Throne"
+        ]
       }
     }
   }

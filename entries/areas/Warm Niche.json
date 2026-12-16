@@ -3,26 +3,34 @@
     "id": "Warm Niche",
     "components": {
       "Area": {
-        "description": "A side cave is reached from a crack beside the stairs on every floor, though it is always the same cave, where warm air rises from a floor vent and keeps the rock as cozy as a bath. The trolls will not enter it, since they hate warmth and go sluggish in it, and the dungeon's rules keep it safe as well. Parties sleep on the warm floor, dry their socks on the vent and cook troll-farm mushrooms they hope are the right kind. The walls carry a century of oni graffiti: names, tally marks, boasts and a long poem about the Stone Bridge. A troll tooth hangs on a string from a nail by the entrance, left for whoever needs to prove they came, and is taken and replaced weekly.",
-        "paths": [
+        "parentLocation": "Troll King's Larder"
+      },
+      "Name": {
+        "name": "Warm Niche"
+      },
+      "Description": {
+        "text": "A side cave is reached from a crack beside the stairs on every floor, though it is always the same cave, where warm air rises from a floor vent and keeps the rock as cozy as a bath. The trolls will not enter it, since they hate warmth and go sluggish in it, and the dungeon's rules keep it safe as well. Parties sleep on the warm floor, dry their socks on the vent and cook troll-farm mushrooms they hope are the right kind. The walls carry a century of oni graffiti: names, tally marks, boasts and a long poem about the Stone Bridge. A troll tooth hangs on a string from a nail by the entrance, left for whoever needs to prove they came, and is taken and replaced weekly."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a234d48a-afc3-47d4-b72f-b8cde5914512.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cave Mouth Shrine",
           "Gnawed Galleries",
           "Stone Bridge",
           "Mushroom Farm"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a234d48a-afc3-47d4-b72f-b8cde5914512.png"
-          }
-        },
-        "name": "Warm Niche"
+        ]
       }
     }
   }

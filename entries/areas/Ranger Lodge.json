@@ -3,24 +3,32 @@
     "id": "Ranger Lodge",
     "components": {
       "Area": {
-        "description": "The lodge is grown into the living trunk of a great ash at the tree line, its rooms hollowed from the wood, its doorway a natural arch hung with green felt. Inside, a long desk of polished root holds the pass ledger, a rack of longbows and a board bearing trail notices in elven and Verdanian, and a bell rope runs into the branches to a lookout platform. Rangers in gray-green cloaks issue passes in the morning, hear patrol reports at noon and turn back trespassers at all hours, politely and then less politely. A shelf by the door holds confiscated axes, each tagged with its owner's name and a reprimand.",
-        "paths": [
+        "parentLocation": "Lindmere"
+      },
+      "Name": {
+        "name": "Ranger Lodge"
+      },
+      "Description": {
+        "text": "The lodge is grown into the living trunk of a great ash at the tree line, its rooms hollowed from the wood, its doorway a natural arch hung with green felt. Inside, a long desk of polished root holds the pass ledger, a rack of longbows and a board bearing trail notices in elven and Verdanian, and a bell rope runs into the branches to a lookout platform. Rangers in gray-green cloaks issue passes in the morning, hear patrol reports at noon and turn back trespassers at all hours, politely and then less politely. A shelf by the door holds confiscated axes, each tagged with its owner's name and a reprimand."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/800ecf51-2589-4365-8d9e-e051e1c44ace.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Market Under the Trees",
           "Mere Shore"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/800ecf51-2589-4365-8d9e-e051e1c44ace.png"
-          }
-        },
-        "name": "Ranger Lodge"
+        ]
       }
     }
   }

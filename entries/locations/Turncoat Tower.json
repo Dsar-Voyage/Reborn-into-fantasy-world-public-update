@@ -3,47 +3,61 @@
     "id": "Turncoat Tower",
     "components": {
       "Location": {
-        "name": "Turncoat Tower",
-        "basicInfo": "Turncoat Tower is an empty watchtower left from the last border war on a gorse hill in the northwest of the Western Marches, on the Confederate bank well back from the river: a square tower of gray limestone four stories high with a broken parapet, a flagpole and a door of new oak. Treaty Bridge is half a day's walk south, the Earthwork Catacombs two days' walk south over the gorse, Snowcap Saddle two days north up the smugglers' trail, and Pepperwind Headland two days southwest toward the coast. The cart track from the bridge to the legion towers passes below the hill, and so does everything worth stealing.\n\nA bandit crew of nine holds it: deserters from both armies, a goatherd, a former Imperial clerk who keeps the books and a Verdanian cook who keeps everyone else. Their leader is a cheerful woman who served as a sergeant on one side or the other, depending on who asks. They fly whichever flag the nearest patrol prefers, run it up the pole the moment a lookout spots a pennant, and keep all the flags in a cupboard by the door. Their one rule is that they rob only the side whose flag is down: with the blue flag up they stop Imperial carts, with the red flag up they stop Verdanian ones, and travelers of either realm have learned to look at the pole before they take the track.\n\nThe robbery is a toll: a tenth of any cargo, taken politely, with tea offered. Travelers who argue are relieved of a little more and given biscuits. The crew sells what it takes in Marchford and Gatehold, and buys Imperial pepper at Portamarra to sell in Hajimari inns as Verdanian. The Knight Order at Fort Greywatch pays 10 to 60 Gold a head for bandits from the empty towers and the legion pays the same for the other side's bandits, so the crew is technically wanted by both and worth more to each than to the other. Wolves and boars (E) roam the gorse below, and goblin bands come down from the deeper hills in hard winters, when the crew lowers every flag, bars the door and charges the goblins nothing at all.\n\nVisitors meet the crew, carters looking nervously at the flagpole, patrols of both realms who pretend not to notice which flag is up, and travelers who come up the hill on purpose because the cook's goat stew is the best in the Marches, a bowl for 1 Gold and no robbery. The running gag is the flagpole: it has been raised and lowered so often that its rope has been replaced forty times, the lookout's whistle has a different note for each realm's pennant, and once, in fog, the crew raised both flags at once and robbed itself.",
-        "hiddenInfo": "Happening now: a Knight Order patrol from Fort Greywatch and a legion patrol from the western towers are both coming up the track on the same day, the day after tomorrow, one from each end, and both expect to find their own flag flying. The lookout saw both pennants the same morning and the leader has called a cellar meeting. Neither patrol comes to fight; each comes to pay.\n\nStructural: the crew members are the best informants in the Western Marches and sell to both sides. The Knight Order patrol's officer buys the times of Imperial scouting crossings at the fords, but does not report those times to Fort Greywatch because the fort does not want them; the legion patrol's officer buys the times of Verdanian supply coaches. If the two patrols meet at the tower, each will learn the other has been buying, and the crew will be hanged by whichever side is faster. The fourth flag in the cupboard, white with a green goat, is the flag of the Free Tower of the Marches. The crew drew it up two years ago, with a charter in the clerk's hand claiming the tower as a lawful toll-house under the treaty's clause on abandoned works, and have waited for a day bad enough to raise it. The clerk believes the clause holds; if she is right, whoever sits in any empty tower in the Marches could claim it the same way.\n\nIn play: delay one patrol by a day without either noticing; carry the Free Tower's charter to the customs officers at Treaty Bridge and see whether it holds; or be on the hill when both pennants come round the bend and help the crew decide which flag to raise.",
-        "x": -33,
-        "y": 43,
-        "radius": 2,
-        "region": "Western Marches",
-        "complexityType": "simple",
+        "entryAreaId": "Flag Cupboard",
+        "parentRegion": "Western Marches"
+      },
+      "Order": {
+        "order": 86
+      },
+      "Transform": {
+        "position": {
+          "x": -33,
+          "y": 43
+        }
+      },
+      "Name": {
+        "name": "Turncoat Tower"
+      },
+      "Description": {
+        "text": "Turncoat Tower is an empty watchtower left from the last border war on a gorse hill in the northwest of the Western Marches, on the Confederate bank well back from the river: a square tower of gray limestone four stories high with a broken parapet, a flagpole and a door of new oak. Treaty Bridge is half a day's walk south, the Earthwork Catacombs two days' walk south over the gorse, Snowcap Saddle two days north up the smugglers' trail, and Pepperwind Headland two days southwest toward the coast. The cart track from the bridge to the legion towers passes below the hill, and so does everything worth stealing.\n\nA bandit crew of nine holds it: deserters from both armies, a goatherd, a former Imperial clerk who keeps the books and a Verdanian cook who keeps everyone else. Their leader is a cheerful woman who served as a sergeant on one side or the other, depending on who asks. They fly whichever flag the nearest patrol prefers, run it up the pole the moment a lookout spots a pennant, and keep all the flags in a cupboard by the door. Their one rule is that they rob only the side whose flag is down: with the blue flag up they stop Imperial carts, with the red flag up they stop Verdanian ones, and travelers of either realm have learned to look at the pole before they take the track.\n\nThe robbery is a toll: a tenth of any cargo, taken politely, with tea offered. Travelers who argue are relieved of a little more and given biscuits. The crew sells what it takes in Marchford and Gatehold, and buys Imperial pepper at Portamarra to sell in Hajimari inns as Verdanian. The Knight Order at Fort Greywatch pays 10 to 60 Gold a head for bandits from the empty towers and the legion pays the same for the other side's bandits, so the crew is technically wanted by both and worth more to each than to the other. Wolves and boars (E) roam the gorse below, and goblin bands come down from the deeper hills in hard winters, when the crew lowers every flag, bars the door and charges the goblins nothing at all.\n\nVisitors meet the crew, carters looking nervously at the flagpole, patrols of both realms who pretend not to notice which flag is up, and travelers who come up the hill on purpose because the cook's goat stew is the best in the Marches, a bowl for 1 Gold and no robbery. The running gag is the flagpole: it has been raised and lowered so often that its rope has been replaced forty times, the lookout's whistle has a different note for each realm's pennant, and once, in fog, the crew raised both flags at once and robbed itself."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: a Knight Order patrol from Fort Greywatch and a legion patrol from the western towers are both coming up the track on the same day, the day after tomorrow, one from each end, and both expect to find their own flag flying. The lookout saw both pennants the same morning and the leader has called a cellar meeting. Neither patrol comes to fight; each comes to pay.\n\nStructural: the crew members are the best informants in the Western Marches and sell to both sides. The Knight Order patrol's officer buys the times of Imperial scouting crossings at the fords, but does not report those times to Fort Greywatch because the fort does not want them; the legion patrol's officer buys the times of Verdanian supply coaches. If the two patrols meet at the tower, each will learn the other has been buying, and the crew will be hanged by whichever side is faster. The fourth flag in the cupboard, white with a green goat, is the flag of the Free Tower of the Marches. The crew drew it up two years ago, with a charter in the clerk's hand claiming the tower as a lawful toll-house under the treaty's clause on abandoned works, and have waited for a day bad enough to raise it. The clerk believes the clause holds; if she is right, whoever sits in any empty tower in the Marches could claim it the same way.\n\nIn play: delay one patrol by a day without either noticing; carry the Free Tower's charter to the customs officers at Treaty Bridge and see whether it holds; or be on the hill when both pennants come round the bend and help the crew decide which flag to raise."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3373789-657f-486b-b220-6158e7a42f26.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "grey watchtower on a gorse hill",
           "flagpole with a flag half raised",
           "cupboard of blue, red and white flags",
           "cellar of loot sorted by colour"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3373789-657f-486b-b220-6158e7a42f26.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Flag Cupboard": true,
-          "Watch Top": true,
-          "Cellar Hideout": true
-        }
+        ]
       },
-      "Order": {
-        "order": 86
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Returned Items Shelf",
     "components": {
       "Area": {
-        "description": "A lean-to of gray flint and oak stands against the hawthorn hedge, open at the front under a sloping slate roof, holding three long oak shelves of objects the gate sent back. Each object carries a string-tied brown paper tag, giving the date it was sent, the sender's name and the red stamp it came back with, 'not known at this address', in a neat hand nobody recognizes. There are bundles of letters, a sheathed sword, house keys, a wedding ring in a box, children's drawings and, on a little cushion, the grandmother's recipe book, returned with one page folded down. Visitors come to read the tags. Taking an item without the keeper's signature is theft from the Church, and the clerk keeps a ledger.",
-        "paths": [
+        "parentLocation": "Shrine of the Way Back"
+      },
+      "Name": {
+        "name": "Returned Items Shelf"
+      },
+      "Description": {
+        "text": "A lean-to of gray flint and oak stands against the hawthorn hedge, open at the front under a sloping slate roof, holding three long oak shelves of objects the gate sent back. Each object carries a string-tied brown paper tag, giving the date it was sent, the sender's name and the red stamp it came back with, 'not known at this address', in a neat hand nobody recognizes. There are bundles of letters, a sheathed sword, house keys, a wedding ring in a box, children's drawings and, on a little cushion, the grandmother's recipe book, returned with one page folded down. Visitors come to read the tags. Taking an item without the keeper's signature is theft from the Church, and the clerk keeps a ledger."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f7c0ec03-e495-4986-85dd-ef70e8e7144e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Chalk Gate",
           "Keeper's Lodge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f7c0ec03-e495-4986-85dd-ef70e8e7144e.png"
-          }
-        },
-        "name": "Returned Items Shelf"
+        ]
       }
     }
   }

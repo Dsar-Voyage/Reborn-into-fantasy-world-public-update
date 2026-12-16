@@ -3,24 +3,32 @@
     "id": "Queen's Chamber",
     "components": {
       "Area": {
-        "description": "Floor six, the boss chamber: a domed room twenty paces across behind doors of hardened resin that seal when a party enters. The ceiling is ribbed with roots from the wheat field above, the floor is a shallow bowl of packed earth, and at the center the young queen (E rank), long-bodied, glossy and pony-sized, sits on a mound of golden grain and calls her guards with a high clicking. Soldiers pour in waves from six side tunnels, and killing the guards only brings more, so parties go for the queen or block the tunnels. Her mandibles are dangerous, though her body is soft beneath the chitin. The mound of grain shifts underfoot like sand. A low arch behind her leads to the vault.",
-        "paths": [
+        "parentLocation": "Ant Queen's Granary"
+      },
+      "Name": {
+        "name": "Queen's Chamber"
+      },
+      "Description": {
+        "text": "Floor six, the boss chamber: a domed room twenty paces across behind doors of hardened resin that seal when a party enters. The ceiling is ribbed with roots from the wheat field above, the floor is a shallow bowl of packed earth, and at the center the young queen (E rank), long-bodied, glossy and pony-sized, sits on a mound of golden grain and calls her guards with a high clicking. Soldiers pour in waves from six side tunnels, and killing the guards only brings more, so parties go for the queen or block the tunnels. Her mandibles are dangerous, though her body is soft beneath the chitin. The mound of grain shifts underfoot like sand. A low arch behind her leads to the vault."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91704c01-24fa-4713-821c-92a9568b6884.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Nursery Galleries",
           "Stolen Grain Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91704c01-24fa-4713-821c-92a9568b6884.png"
-          }
-        },
-        "name": "Queen's Chamber"
+        ]
       }
     }
   }

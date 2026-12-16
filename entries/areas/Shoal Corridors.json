@@ -3,25 +3,33 @@
     "id": "Shoal Corridors",
     "components": {
       "Area": {
-        "description": "A winding run of flooded passages cuts through the limestone, knee-deep at low tide and lit faintly blue by phosphorescent weed on the walls. Hand-long armored sardines, scaled like knights, swim in silver walls that turn all at once, F rank alone and E as a swarm; they bite boots, shins and whatever dangles. Side pools hide sea slimes, while the scalloped rock of the floor hides holes. Three branches lead off: one to the Crab Gallery, one up a slick ramp to the Dry Ledge and one that ends in a sump. Chalk arrows from many parties point every way. The current pulls inward on the rising tide, and a swarm can knock a person flat if it turns into them.",
-        "paths": [
+        "parentLocation": "Grotto of the Sardine King"
+      },
+      "Name": {
+        "name": "Shoal Corridors"
+      },
+      "Description": {
+        "text": "A winding run of flooded passages cuts through the limestone, knee-deep at low tide and lit faintly blue by phosphorescent weed on the walls. Hand-long armored sardines, scaled like knights, swim in silver walls that turn all at once, F rank alone and E as a swarm; they bite boots, shins and whatever dangles. Side pools hide sea slimes, while the scalloped rock of the floor hides holes. Three branches lead off: one to the Crab Gallery, one up a slick ramp to the Dry Ledge and one that ends in a sump. Chalk arrows from many parties point every way. The current pulls inward on the rising tide, and a swarm can knock a person flat if it turns into them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6715db31-b6eb-40c1-b136-9145e24afe16.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tidal Mouth",
           "Crab Gallery",
           "Dry Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6715db31-b6eb-40c1-b136-9145e24afe16.png"
-          }
-        },
-        "name": "Shoal Corridors"
+        ]
       }
     }
   }

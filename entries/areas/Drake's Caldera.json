@@ -3,24 +3,32 @@
     "id": "Drake's Caldera",
     "components": {
       "Area": {
-        "description": "The summit crater is a bowl of black rock a kilometer across with a lake of slow orange lava at its center and, on its northern wall, a ledge where the fire drake keeps its nest of fused rock and heaped treasure. Smoke climbs in a column, and the heat makes everything shimmer. Dragonkin pilgrims sit cross-legged on the southern rim with their eyes closed, sweating. The drake circles at dawn, sleeps through the afternoon on the nest and watches the rim at night with eyes like lamps. Anything that crosses the caldera floor is seen, and anything that touches the treasure is remembered.",
-        "paths": [
+        "parentLocation": "Mount Cinder"
+      },
+      "Name": {
+        "name": "Drake's Caldera"
+      },
+      "Description": {
+        "text": "The summit crater is a bowl of black rock a kilometer across with a lake of slow orange lava at its center and, on its northern wall, a ledge where the fire drake keeps its nest of fused rock and heaped treasure. Smoke climbs in a column, and the heat makes everything shimmer. Dragonkin pilgrims sit cross-legged on the southern rim with their eyes closed, sweating. The drake circles at dawn, sleeps through the afternoon on the nest and watches the rim at night with eyes like lamps. Anything that crosses the caldera floor is seen, and anything that touches the treasure is remembered."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/01c97a8f-8d74-4e32-9063-e753334a4287.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Salamander Slopes",
           "Lava Tube Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/01c97a8f-8d74-4e32-9063-e753334a4287.png"
-          }
-        },
-        "name": "Drake's Caldera"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "High Saddle",
     "components": {
       "Area": {
-        "description": "The bare, windswept col lies between two granite shoulders, with a hundred paces of gray scree, frost-shattered rock and old snow, and the trail zigzagging up from the north and dropping south toward the Marches in a long, loose slope. A lone cairn of piled stones stands at the highest point, topped with a mule's skull and hung with ribbons left by crews for luck. The view runs north over the pass and south over brown limestone hills to a glint of sea, and the wind never stops. Smugglers rest their mules at dawn, and the shepherd's flock grazes the summer flowers. Harpies circle overhead and wolves cross in winter. A gate-clan fine notice is nailed to the cairn, weathered beyond reading, and someone has nailed a receipt beside it.",
-        "paths": [
+        "parentLocation": "Snowcap Saddle"
+      },
+      "Name": {
+        "name": "High Saddle"
+      },
+      "Description": {
+        "text": "The bare, windswept col lies between two granite shoulders, with a hundred paces of gray scree, frost-shattered rock and old snow, and the trail zigzagging up from the north and dropping south toward the Marches in a long, loose slope. A lone cairn of piled stones stands at the highest point, topped with a mule's skull and hung with ribbons left by crews for luck. The view runs north over the pass and south over brown limestone hills to a glint of sea, and the wind never stops. Smugglers rest their mules at dawn, and the shepherd's flock grazes the summer flowers. Harpies circle overhead and wolves cross in winter. A gate-clan fine notice is nailed to the cairn, weathered beyond reading, and someone has nailed a receipt beside it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/22530056-d0cd-4e1d-835d-3ee116499c5f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cache Cave",
           "Snowcap Harpy Ledges",
           "Avalanche Shelter"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/22530056-d0cd-4e1d-835d-3ee116499c5f.png"
-          }
-        },
-        "name": "High Saddle"
+        ]
       }
     }
   }

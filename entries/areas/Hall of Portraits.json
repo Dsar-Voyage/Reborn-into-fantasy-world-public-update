@@ -3,27 +3,35 @@
     "id": "Hall of Portraits",
     "components": {
       "Area": {
-        "description": "The long gallery of black paneling and red carpet runs the house's length and is hung floor to ceiling with gilt-framed oil portraits: four centuries of vampire nobles, painted because no mirror will show them. Each portrait has a brass plate with the sitter's full name in several parts, their house and the year, and the faces are pale, patient and faintly amused. Candles in glass sconces light the gallery day and night. Guests are expected to walk its length slowly and comment on the likenesses; servants pass with trays. One frame near the end is new, the canvas blank and covered with a black cloth, waiting for the house's next head. The portraits' eyes do not follow anyone and the staff are asked about this daily.",
-        "paths": [
+        "parentLocation": "Crimsonroot Manor"
+      },
+      "Name": {
+        "name": "Hall of Portraits"
+      },
+      "Description": {
+        "text": "The long gallery of black paneling and red carpet runs the house's length and is hung floor to ceiling with gilt-framed oil portraits: four centuries of vampire nobles, painted because no mirror will show them. Each portrait has a brass plate with the sitter's full name in several parts, their house and the year, and the faces are pale, patient and faintly amused. Candles in glass sconces light the gallery day and night. Guests are expected to walk its length slowly and comment on the likenesses; servants pass with trays. One frame near the end is new, the canvas blank and covered with a black cloth, waiting for the house's next head. The portraits' eyes do not follow anyone and the staff are asked about this daily."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32991ad2-a1d4-47a8-abff-d8f7e39f6560.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Invitation Gate",
           "Blood Bank Salon",
           "Moonlit Ballroom",
           "Coffin Gallery",
           "Dowager's Study"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/32991ad2-a1d4-47a8-abff-d8f7e39f6560.png"
-          }
-        },
-        "name": "Hall of Portraits"
+        ]
       }
     }
   }

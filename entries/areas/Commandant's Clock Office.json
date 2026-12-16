@@ -3,24 +3,32 @@
     "id": "Commandant's Clock Office",
     "components": {
       "Area": {
-        "description": "An office in the north bastion is lined with clocks: water clocks, sand-timers, pendulum clocks from Ironhold, a sundial on the sill, all ticking in step. Gray iron filing cabinets hold every cadet's record to the minute. A broad polished oak desk has a single chair facing it and a water clock that the Commandant consults without looking. Cadets are summoned for grading and leave with points or without them. Behind a panel near the floor, a cluster of brass tubes ends in a small capped speaking-cone. Oddity: the clocks all stop for one second at noon, together, and only the Commandant looks up when they do.",
-        "paths": [
+        "parentLocation": "Imperial Collegium of War"
+      },
+      "Name": {
+        "name": "Commandant's Clock Office"
+      },
+      "Description": {
+        "text": "An office in the north bastion is lined with clocks: water clocks, sand-timers, pendulum clocks from Ironhold, a sundial on the sill, all ticking in step. Gray iron filing cabinets hold every cadet's record to the minute. A broad polished oak desk has a single chair facing it and a water clock that the Commandant consults without looking. Cadets are summoned for grading and leave with points or without them. Behind a panel near the floor, a cluster of brass tubes ends in a small capped speaking-cone. Oddity: the clocks all stop for one second at noon, together, and only the Commandant looks up when they do."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6314b449-5b1b-478e-8dc3-19edae8bc3e8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Parade Gate",
           "Lecture Amphitheatre"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6314b449-5b1b-478e-8dc3-19edae8bc3e8.png"
-          }
-        },
-        "name": "Commandant's Clock Office"
+        ]
       }
     }
   }

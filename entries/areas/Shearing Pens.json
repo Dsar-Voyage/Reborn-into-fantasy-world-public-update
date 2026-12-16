@@ -3,24 +3,32 @@
     "id": "Shearing Pens",
     "components": {
       "Area": {
-        "description": "A maze of drystone sheep pens lies behind the cottages, joined by hurdle gates and narrow alleys of trodden mud, with room for every flock on the moor at once. Most of the year it holds a few hundred sheep, several in tin armor, and the hamlet's sheepdogs asleep on the walls. In spring, the pens host the shearing fair: every farm on the moor comes, fleeces pile in creamy heaps on canvas, fiddlers play from the wall tops, the shepherds dance in the pens, and the champion shearer is crowned with heather on an upturned bucket. Wool is 1 Gold a fleece at the fair, a sheep 30 and a trained sheepdog 20. Lambs escape constantly. A pen at the far end has been rubbed with so much Wyvernbane cheese that no sheep enters it.",
-        "paths": [
+        "parentLocation": "Shepherd's Rest"
+      },
+      "Name": {
+        "name": "Shearing Pens"
+      },
+      "Description": {
+        "text": "A maze of drystone sheep pens lies behind the cottages, joined by hurdle gates and narrow alleys of trodden mud, with room for every flock on the moor at once. Most of the year it holds a few hundred sheep, several in tin armor, and the hamlet's sheepdogs asleep on the walls. In spring, the pens host the shearing fair: every farm on the moor comes, fleeces pile in creamy heaps on canvas, fiddlers play from the wall tops, the shepherds dance in the pens, and the champion shearer is crowned with heather on an upturned bucket. Wool is 1 Gold a fleece at the fair, a sheep 30 and a trained sheepdog 20. Lambs escape constantly. A pen at the far end has been rubbed with so much Wyvernbane cheese that no sheep enters it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2134dbd4-e79e-497f-af60-cd5d369e4c01.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Last Bed Before Wyverns",
           "Cart-Shed Chapel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2134dbd4-e79e-497f-af60-cd5d369e4c01.png"
-          }
-        },
-        "name": "Shearing Pens"
+        ]
       }
     }
   }

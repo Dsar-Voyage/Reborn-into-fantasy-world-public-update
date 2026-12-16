@@ -3,24 +3,32 @@
     "id": "Clutch Caves",
     "components": {
       "Area": {
-        "description": "The sea caves and steaming warm pools on the reef's sheltered south side are reached through low arches at slack water. Inside, the walls are black rock streaked green and glowing faintly where the reef's mana leaks, and the water is warm as a bath. In late summer, clutches of barrel-sized leathery eggs lie in the shallow pools, guarded by sea serpents coiled along the ledges. Young serpents and kraken spawn crowd the outer pools all year. Salvagers enter in pairs with lanterns, rope and a written rota of who distracts the mother; on a ledge by the entrance, a gilded lion figurehead sits with a fresh fish before it.",
-        "paths": [
+        "parentLocation": "Serpent Reef"
+      },
+      "Name": {
+        "name": "Clutch Caves"
+      },
+      "Description": {
+        "text": "The sea caves and steaming warm pools on the reef's sheltered south side are reached through low arches at slack water. Inside, the walls are black rock streaked green and glowing faintly where the reef's mana leaks, and the water is warm as a bath. In late summer, clutches of barrel-sized leathery eggs lie in the shallow pools, guarded by sea serpents coiled along the ledges. Young serpents and kraken spawn crowd the outer pools all year. Salvagers enter in pairs with lanterns, rope and a written rota of who distracts the mother; on a ledge by the entrance, a gilded lion figurehead sits with a fresh fish before it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6dab6de4-4237-48f2-b577-b9b90b9b371f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Breaker Line",
           "The Wreck-Hulk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6dab6de4-4237-48f2-b577-b9b90b9b371f.png"
-          }
-        },
-        "name": "Clutch Caves"
+        ]
       }
     }
   }

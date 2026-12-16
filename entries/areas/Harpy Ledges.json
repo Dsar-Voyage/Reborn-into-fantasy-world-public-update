@@ -3,24 +3,32 @@
     "id": "Harpy Ledges",
     "components": {
       "Area": {
-        "description": "A broken run of limestone ledges stretches along the seaward cliff below the lighthouse, each holding three or four nests heaped with stolen buttons, spoons, buckles, coins, spectacles and broken mirrors that flash in the sun like signal lamps. D-rank harpies perch along the edges in screaming rows, sneezing whenever the pepperwind blows, and dive at anyone below who carries metal. A goat path leads across from the Smugglers' Steps, with two old iron spikes for a rope. Recovery parties use the path at midday when half the flock is fishing. The ledges are guano-white and crumble at the edges. A sneezing harpy loses its grip about one time in five, and a falling harpy is more dangerous than a diving one.",
-        "paths": [
+        "parentLocation": "Pepperwind Headland"
+      },
+      "Name": {
+        "name": "Harpy Ledges"
+      },
+      "Description": {
+        "text": "A broken run of limestone ledges stretches along the seaward cliff below the lighthouse, each holding three or four nests heaped with stolen buttons, spoons, buckles, coins, spectacles and broken mirrors that flash in the sun like signal lamps. D-rank harpies perch along the edges in screaming rows, sneezing whenever the pepperwind blows, and dive at anyone below who carries metal. A goat path leads across from the Smugglers' Steps, with two old iron spikes for a rope. Recovery parties use the path at midday when half the flock is fishing. The ledges are guano-white and crumble at the edges. A sneezing harpy loses its grip about one time in five, and a falling harpy is more dangerous than a diving one."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7a14790f-a307-46a8-992a-4695c5806381.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ruined Lighthouse",
           "Smugglers' Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7a14790f-a307-46a8-992a-4695c5806381.png"
-          }
-        },
-        "name": "Harpy Ledges"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Coffin Gallery",
     "components": {
       "Area": {
-        "description": "A quiet gallery lies below the house's east wing, cool and dim, where the family's coffins rest in velvet-lined alcoves of carved black stone, each with a brass nameplate, a reading lamp and a small shelf for a book and spectacles. The air smells of lavender and polish. Maids dust every alcove each evening and fluff the pillows; a wall list records who is resting and until when. Guests may visit quietly and must not knock. Some coffins are centuries old and inlaid with silver roses; one is new and its velvet is unruffled. Footsteps echo here more than they should, and sometimes a lid opens a hand's width and someone asks the time.",
-        "paths": [
+        "parentLocation": "Crimsonroot Manor"
+      },
+      "Name": {
+        "name": "Coffin Gallery"
+      },
+      "Description": {
+        "text": "A quiet gallery lies below the house's east wing, cool and dim, where the family's coffins rest in velvet-lined alcoves of carved black stone, each with a brass nameplate, a reading lamp and a small shelf for a book and spectacles. The air smells of lavender and polish. Maids dust every alcove each evening and fluff the pillows; a wall list records who is resting and until when. Guests may visit quietly and must not knock. Some coffins are centuries old and inlaid with silver roses; one is new and its velvet is unruffled. Footsteps echo here more than they should, and sometimes a lid opens a hand's width and someone asks the time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb7d2ff9-5b1f-4d85-bbaa-59e0e9a0ce7c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hall of Portraits",
           "Dowager's Study"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb7d2ff9-5b1f-4d85-bbaa-59e0e9a0ce7c.png"
-          }
-        },
-        "name": "Coffin Gallery"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Ravine Floor",
     "components": {
       "Area": {
-        "description": "The deep floors of the ravines are shadowed, silent and branching, a hundred meters below the plateau with a strip of purple sky overhead. Sand and gray gravel lie underfoot among boulders, dead thornbushes and a thin stream that comes and goes. Dropped gear is everywhere: packs, broken spears, a lantern, a single boot, a mirror face-down. Basilisks (B) hunt by stillness, lying flat and gray against the rock until something passes, and chimeras (A) den in the side ravines. Parties move in single file with eyes down and mirrors raised. The walls hum before a mana storm, and a ravine that hums is about to fill with lightning. Sound travels far; a scream can come from anywhere.",
-        "paths": [
+        "parentLocation": "Basilisk Ravines"
+      },
+      "Name": {
+        "name": "Ravine Floor"
+      },
+      "Description": {
+        "text": "The deep floors of the ravines are shadowed, silent and branching, a hundred meters below the plateau with a strip of purple sky overhead. Sand and gray gravel lie underfoot among boulders, dead thornbushes and a thin stream that comes and goes. Dropped gear is everywhere: packs, broken spears, a lantern, a single boot, a mirror face-down. Basilisks (B) hunt by stillness, lying flat and gray against the rock until something passes, and chimeras (A) den in the side ravines. Parties move in single file with eyes down and mirrors raised. The walls hum before a mana storm, and a ravine that hums is about to fill with lightning. Sound travels far; a scream can come from anywhere."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0641d85f-eea8-4d9d-bafd-e9073d687391.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Statue Garden",
           "Mirror Ledge",
           "Crowned Nest"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0641d85f-eea8-4d9d-bafd-e9073d687391.png"
-          }
-        },
-        "name": "Ravine Floor"
+        ]
       }
     }
   }

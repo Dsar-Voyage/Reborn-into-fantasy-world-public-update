@@ -3,24 +3,32 @@
     "id": "Pasture of Nobody's Taxes",
     "components": {
       "Area": {
-        "description": "An open stretch of hill pasture lies under a gray sky, cut in half by the bright painted line, with goat pens, stiles, and two of everything: two wells, two milestones, two tax notices nailed to the same post, each claiming the other is invalid. Goats graze on both sides and change sides when watched. The fence posts here move a hand's width at a time when nobody is looking.",
-        "paths": [
+        "parentLocation": "The Goat's Customs Maze"
+      },
+      "Name": {
+        "name": "Pasture of Nobody's Taxes"
+      },
+      "Description": {
+        "text": "An open stretch of hill pasture lies under a gray sky, cut in half by the bright painted line, with goat pens, stiles, and two of everything: two wells, two milestones, two tax notices nailed to the same post, each claiming the other is invalid. Goats graze on both sides and change sides when watched. The fence posts here move a hand's width at a time when nobody is looking."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/720a0a90-511d-463c-baad-b4cab4cc40b5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Confederacy Customs Booth",
           "Goat on the Painted Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/720a0a90-511d-463c-baad-b4cab4cc40b5.png"
-          }
-        },
-        "name": "Pasture of Nobody's Taxes"
+        ]
       }
     }
   }

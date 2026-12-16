@@ -3,25 +3,33 @@
     "id": "Signpost Garden",
     "components": {
       "Area": {
-        "description": "The neat public garden lies beside the brook, laid with gravel paths and lavender borders, where some two hundred painted signposts stand at every angle, pointing to every shop, every street, every town in the Kingdom with the days of travel marked, the sea, the Demon Continent and, on one tall white post in the middle, the Goddess, with no distance given. Benches sit under willows by the water. Townsfolk walk at dusk and children play hide-and-seek among the posts. A sign painter repaints a few every day. Signs for places that no longer exist are kept out of respect. Hazard: the arrows are sharp-ended and at eye height, and the garden's own signpost pointing to the exit is wrong.",
-        "paths": [
+        "parentLocation": "Starterbrook"
+      },
+      "Name": {
+        "name": "Signpost Garden"
+      },
+      "Description": {
+        "text": "The neat public garden lies beside the brook, laid with gravel paths and lavender borders, where some two hundred painted signposts stand at every angle, pointing to every shop, every street, every town in the Kingdom with the days of travel marked, the sea, the Demon Continent and, on one tall white post in the middle, the Goddess, with no distance given. Benches sit under willows by the water. Townsfolk walk at dusk and children play hide-and-seek among the posts. A sign painter repaints a few every day. Signs for places that no longer exist are kept out of respect. Hazard: the arrows are sharp-ended and at eye height, and the garden's own signpost pointing to the exit is wrong."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51244539-23f8-454b-ac02-53e9eb0bdae7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Welcome Arch",
           "Practice Dummy Yard",
           "Newcomer Inn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51244539-23f8-454b-ac02-53e9eb0bdae7.png"
-          }
-        },
-        "name": "Signpost Garden"
+        ]
       }
     }
   }

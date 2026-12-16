@@ -3,26 +3,34 @@
     "id": "Market Square",
     "components": {
       "Area": {
-        "description": "The broad cobbled square at the walled town's heart is ringed by tiled shopfronts, the timber-framed town hall under the silver stag flag, and the chapel's squat stone tower, whose bell times the market. A horse trough and a bronze farmer holding a sheaf stand in the middle, the sheaf polished bright gold by every passing hand for luck. On market days, stalls of cheese, apples, cloth, baskets and tools crowd the cobbles, drovers push sheep through at dawn, and a crier reads the Exchange prices at mid-morning. Evenings bring carters to the trough and couples to the chapel steps. Wagon wheels and loose geese remain the hazards.",
-        "paths": [
+        "parentLocation": "Haverly"
+      },
+      "Name": {
+        "name": "Haverly Market Square"
+      },
+      "Description": {
+        "text": "The broad cobbled square at the walled town's heart is ringed by tiled shopfronts, the timber-framed town hall under the silver stag flag, and the chapel's squat stone tower, whose bell times the market. A horse trough and a bronze farmer holding a sheaf stand in the middle, the sheaf polished bright gold by every passing hand for luck. On market days, stalls of cheese, apples, cloth, baskets and tools crowd the cobbles, drovers push sheep through at dawn, and a crier reads the Exchange prices at mid-morning. Evenings bring carters to the trough and couples to the chapel steps. Wagon wheels and loose geese remain the hazards."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbeba5dd-75e1-4333-b438-9d940ec1b337.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grain Exchange",
           "The Sheaf and Sickle",
           "Haverly Guild Hall",
           "Harvest Fairground"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbeba5dd-75e1-4333-b438-9d940ec1b337.png"
-          }
-        },
-        "name": "Haverly Market Square"
+        ]
       }
     }
   }

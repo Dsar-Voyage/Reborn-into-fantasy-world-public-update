@@ -3,50 +3,67 @@
     "id": "Mossback Grove",
     "components": {
       "Location": {
-        "name": "Mossback Grove",
-        "basicInfo": "Mossback Grove is a stand of oaks so old that their bark wears a green coat of moss a hand thick, in the northwest of the Fairy Hollows, under a day's walk east of Fairy Ring Glade and about four and a half days on foot west of Lindmere. About forty of the oaks are treants, asleep on their feet, and they differ from ordinary oaks mainly by the occasional snore. The grove has three parts: the Sleeping Oaks form the great circle where the treants stand, which the elves ask everyone to cross in silence and without fire. The Walking Cottage is a small thatched cottage with a chimney, a vegetable bed and a washing line, built on the back of the largest treant of all, which sleepwalks a few hundred meters every season and takes the house with it; an herbalist hermit lives there and has given up correcting her address. Mandrake Hollow is the damp dell below the oaks, where mandrakes, snap-vines and ferns grow thick around a cold spring. Monsters run E to C: snap-vines and mandrakes in the hollow, walking saplings among the young trees, forest wolves in winter, and treants that wake when an axe, a torch or a carving knife comes near. Play here is herb gathering under strict rules, delivering the hermit's mail, the Guild's annual request to find the cottage, and talking with something that answers once a decade. Mandrake Root sells for 30 Gold at Lindmere and Amber Sap for 20, provided the elves were asked first.",
-        "hiddenInfo": "The treant carrying the Walking Cottage is not an ordinary treant but the grove warden, A rank, and the hermit has, without knowing it, become the most trusted keeper the grove has ever had; the elves know this and have decided not to tell her in case it makes her nervous. Right now, a contract crew working for the Alchemists' Circle is digging mandrakes in Mandrake Hollow without the Court's word, using earmuffs and a handcart, and has left a trail of trampled saplings. The warden has begun to stir in its sleep, and the cottage has moved twice this month. If the warden wakes fully, the whole grove wakes with it.",
-        "x": -18,
-        "y": 14,
-        "radius": 4,
-        "region": "Fairy Hollows",
-        "complexityType": "wilderness",
+        "entryAreaId": "Sleeping Oaks",
+        "parentRegion": "Fairy Hollows"
+      },
+      "Order": {
+        "order": 32
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": 14
+        }
+      },
+      "Name": {
+        "name": "Mossback Grove"
+      },
+      "Description": {
+        "text": "Mossback Grove is a stand of oaks so old that their bark wears a green coat of moss a hand thick, in the northwest of the Fairy Hollows, under a day's walk east of Fairy Ring Glade and about four and a half days on foot west of Lindmere. About forty of the oaks are treants, asleep on their feet, and they differ from ordinary oaks mainly by the occasional snore. The grove has three parts: the Sleeping Oaks form the great circle where the treants stand, which the elves ask everyone to cross in silence and without fire. The Walking Cottage is a small thatched cottage with a chimney, a vegetable bed and a washing line, built on the back of the largest treant of all, which sleepwalks a few hundred meters every season and takes the house with it; an herbalist hermit lives there and has given up correcting her address. Mandrake Hollow is the damp dell below the oaks, where mandrakes, snap-vines and ferns grow thick around a cold spring. Monsters run E to C: snap-vines and mandrakes in the hollow, walking saplings among the young trees, forest wolves in winter, and treants that wake when an axe, a torch or a carving knife comes near. Play here is herb gathering under strict rules, delivering the hermit's mail, the Guild's annual request to find the cottage, and talking with something that answers once a decade. Mandrake Root sells for 30 Gold at Lindmere and Amber Sap for 20, provided the elves were asked first."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The treant carrying the Walking Cottage is not an ordinary treant but the grove warden, A rank, and the hermit has, without knowing it, become the most trusted keeper the grove has ever had; the elves know this and have decided not to tell her in case it makes her nervous. Right now, a contract crew working for the Alchemists' Circle is digging mandrakes in Mandrake Hollow without the Court's word, using earmuffs and a handcart, and has left a trail of trampled saplings. The warden has begun to stir in its sleep, and the cottage has moved twice this month. If the warden wakes fully, the whole grove wakes with it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d87eb50a-4992-4c76-bc65-c6b8974a0165.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "moss-coated giant oaks",
           "cottage on a treant's back",
           "green-gold forest light",
           "mandrake rosettes by a spring",
           "faces in the bark"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d87eb50a-4992-4c76-bc65-c6b8974a0165.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Sleeping Oaks": true,
-          "The Walking Cottage": true,
-          "Mandrake Hollow": true
-        }
+        ]
       },
-      "Order": {
-        "order": 32
+      "CircleCollider2D": {
+        "radius": 4
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Inspection Pier",
     "components": {
       "Area": {
-        "description": "A long pier of tarred timber on stone piles runs out from the island's lee into deep water, with a signal mast at its end flying the legion's 'heave to' flag and a row of fast boarding boats tied along its side. A hut at the pier's root holds printed question forms in pigeonholes, boarding hooks on pegs and a slate where the clerk tallies each party's score. Marine boarding parties muster here with clipboards and set out to every passing hull; boarded captains are brought back to wait on a long bench in the sun while their answers are checked. A canteen hatch sells fish stew for 1 Gold. Gulls steal forms off the bench and a missing form counts as a wrong answer, so captains sit on theirs.",
-        "paths": [
+        "parentLocation": "Drumrock Naval Station"
+      },
+      "Name": {
+        "name": "Inspection Pier"
+      },
+      "Description": {
+        "text": "A long pier of tarred timber on stone piles runs out from the island's lee into deep water, with a signal mast at its end flying the legion's 'heave to' flag and a row of fast boarding boats tied along its side. A hut at the pier's root holds printed question forms in pigeonholes, boarding hooks on pegs and a slate where the clerk tallies each party's score. Marine boarding parties muster here with clipboards and set out to every passing hull; boarded captains are brought back to wait on a long bench in the sun while their answers are checked. A canteen hatch sells fish stew for 1 Gold. Gulls steal forms off the bench and a missing form counts as a wrong answer, so captains sit on theirs."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45d7981e-dec1-43d8-be13-946cf5380539.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Drummers' Gallery",
           "Slipway"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/45d7981e-dec1-43d8-be13-946cf5380539.png"
-          }
-        },
-        "name": "Inspection Pier"
+        ]
       }
     }
   }

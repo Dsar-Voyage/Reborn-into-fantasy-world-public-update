@@ -3,24 +3,32 @@
     "id": "Bell Frame",
     "components": {
       "Area": {
-        "description": "A riveted black iron frame stands on the rock's crown, three times a person's height, salt-crusted and orange with rust at the joints, and the great bell hangs from a mast-thick beam. A long iron arm runs from the bell's clapper down to a barrel float in a gully of seawater, so every swell lifts the float and swings the clapper; in calm weather it strikes once every few breaths, while in a storm it strikes without stopping. Iron wedges, some bright and some green, are hammered into slots on the bell's rim to tune it. Harpies sit on the beam. Standing beside the bell when it strikes is deafening for an hour, and the keeper offers visitors a plug of seal wool, which smells exactly as expected. Kraken spawn coil around the float arm at night, and one slot on the rim is empty.",
-        "paths": [
+        "parentLocation": "Bell Rock"
+      },
+      "Name": {
+        "name": "Bell Frame"
+      },
+      "Description": {
+        "text": "A riveted black iron frame stands on the rock's crown, three times a person's height, salt-crusted and orange with rust at the joints, and the great bell hangs from a mast-thick beam. A long iron arm runs from the bell's clapper down to a barrel float in a gully of seawater, so every swell lifts the float and swings the clapper; in calm weather it strikes once every few breaths, while in a storm it strikes without stopping. Iron wedges, some bright and some green, are hammered into slots on the bell's rim to tune it. Harpies sit on the beam. Standing beside the bell when it strikes is deafening for an hour, and the keeper offers visitors a plug of seal wool, which smells exactly as expected. Kraken spawn coil around the float arm at night, and one slot on the rim is empty."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a6a9c7ab-cc11-4e80-aeb9-8ca9fddce9d9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Keeper's Niche",
           "Seal Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a6a9c7ab-cc11-4e80-aeb9-8ca9fddce9d9.png"
-          }
-        },
-        "name": "Bell Frame"
+        ]
       }
     }
   }

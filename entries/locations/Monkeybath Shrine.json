@@ -3,47 +3,61 @@
     "id": "Monkeybath Shrine",
     "components": {
       "Location": {
-        "name": "Monkeybath Shrine",
-        "basicInfo": "Monkeybath Shrine is a small mountain shrine of the old mountain faith on a pine ridge in the east of the Yuhana Foothills, two and a half days' walk east of Maple Gorge by a steep forest track and a little under two days east-south-east of Yuhana Hot Spring Town. Lakeshore Convent on Kestrel Lake lies about a day and a half east, down out of the hills into the Northroad Vale, and the nuns' honey reaches the monkeys before it reaches Aurelis. The shrine is a single weathered hall of gray cedar with a curved shingle roof, an offering box, a keeper's lean-to and, behind it on a rock shelf among the pines, a hot spring pool that the mountain monkeys took over a generation ago and have never given back.\n\nThe troop, about forty gray-furred, red-faced monkeys led by a stout old female with a torn ear, now run the shrine by charging a toll: visitors pay in fruit to pass the Red Gate Steps, an apple or persimmon a head, a melon for a party, and the collectors wait on the steps with outstretched hands and let nobody by without it. Those who pay may visit the hall, pray, buy a charm and look at the spring, in which the monkeys bathe all day with stolen towels folded on their heads. Every towel is stolen from Yuhana's inns, and the landladies have stopped sending people to ask for them back. The old keeper, a thin man with a long white beard, tried for nine years to reclaim the spring, gave up and became the troop's accountant, sitting by the offering box with a ledger and an abacus, counting the fruit toll in columns.\n\nCharms cost a copper, a cup of tea from the keeper costs 1 copper, and a night on his floor costs 1 Gold, payable in fruit. There is nowhere else to stay. People met here include the keeper, the monkeys, pilgrims doing the round of mountain shrines, inn porters from Yuhana sent with crates of apples to keep the troop friendly, and Guild parties on the way to hunt harpies on the eastern crags, who learn quickly not to carry anything shiny past the steps. Monsters are few near the troop, who drive off wolves with stones, but harpies (D) cross the ridge and a fire salamander (D) is sometimes seen on the warmer rocks. The ridge is quiet, cold and pine-scented, and the view east from the gate runs down to the silver line of Kestrel Lake. The monkeys are not monsters and are protected by shrine law. The running gag is the accounts. The keeper reports the toll to the troop's leader every evening by reading his ledger aloud to her, and she listens, nods and occasionally takes the abacus off him to check a sum. Play here centers on paying the toll, recovering stolen towels for the inns, shrine errands, monkey diplomacy, and the very hot problem now under the floor.",
-        "hiddenInfo": "Happening now: the monkeys are hiding a fire salamander egg under the shrine floor. Last month the spring began to cool, just like every side-valley spring this year, and a week later the troop's young males came back from Old Grandmother's vents with a melon-sized, speckled red egg in a stolen inn towel and slid it under the floorboards by the spring's inlet, where its heat has kept the monkey bath perfect ever since. The shrine hall floor is warm underfoot and has begun to smell of smoke. On the ridge path below, the scorched track of something large and angry advances from the west, one ridge closer each day: the egg's mother, a fire salamander grown far past ordinary size, at the high end of D.\n\nStructurally, the keeper's ledger is not a joke. For nine years he has sold the fruit toll to the Yuhana inns and banked the money with Yuhana's Merchant's Guild in the troop's name, and the troop now holds 620 Gold under the leader's mark. The leader knows about the money, checks his sums and, the keeper thinks, is saving to buy the spring back from the Church legally so nobody can ever take it from her troop again. The Church's deed office in Aurelis lists the shrine as vacant and for sale at 800 Gold, and a Yuhana inn syndicate that wants the spring for a luxury annex has already lodged an offer.\n\nIn play: return the egg to the vents before its mother reaches the ridge, without the troop's consent or with it; find another way to heat the monkeys' bath; help the troop's leader with the Church's deed office.",
-        "x": 37,
-        "y": 15,
-        "radius": 2,
-        "region": "Yuhana Foothills",
-        "complexityType": "simple",
+        "entryAreaId": "Red Gate Steps",
+        "parentRegion": "Yuhana Foothills"
+      },
+      "Order": {
+        "order": 105
+      },
+      "Transform": {
+        "position": {
+          "x": 37,
+          "y": 15
+        }
+      },
+      "Name": {
+        "name": "Monkeybath Shrine"
+      },
+      "Description": {
+        "text": "Monkeybath Shrine is a small mountain shrine of the old mountain faith on a pine ridge in the east of the Yuhana Foothills, two and a half days' walk east of Maple Gorge by a steep forest track and a little under two days east-south-east of Yuhana Hot Spring Town. Lakeshore Convent on Kestrel Lake lies about a day and a half east, down out of the hills into the Northroad Vale, and the nuns' honey reaches the monkeys before it reaches Aurelis. The shrine is a single weathered hall of gray cedar with a curved shingle roof, an offering box, a keeper's lean-to and, behind it on a rock shelf among the pines, a hot spring pool that the mountain monkeys took over a generation ago and have never given back.\n\nThe troop, about forty gray-furred, red-faced monkeys led by a stout old female with a torn ear, now run the shrine by charging a toll: visitors pay in fruit to pass the Red Gate Steps, an apple or persimmon a head, a melon for a party, and the collectors wait on the steps with outstretched hands and let nobody by without it. Those who pay may visit the hall, pray, buy a charm and look at the spring, in which the monkeys bathe all day with stolen towels folded on their heads. Every towel is stolen from Yuhana's inns, and the landladies have stopped sending people to ask for them back. The old keeper, a thin man with a long white beard, tried for nine years to reclaim the spring, gave up and became the troop's accountant, sitting by the offering box with a ledger and an abacus, counting the fruit toll in columns.\n\nCharms cost a copper, a cup of tea from the keeper costs 1 copper, and a night on his floor costs 1 Gold, payable in fruit. There is nowhere else to stay. People met here include the keeper, the monkeys, pilgrims doing the round of mountain shrines, inn porters from Yuhana sent with crates of apples to keep the troop friendly, and Guild parties on the way to hunt harpies on the eastern crags, who learn quickly not to carry anything shiny past the steps. Monsters are few near the troop, who drive off wolves with stones, but harpies (D) cross the ridge and a fire salamander (D) is sometimes seen on the warmer rocks. The ridge is quiet, cold and pine-scented, and the view east from the gate runs down to the silver line of Kestrel Lake. The monkeys are not monsters and are protected by shrine law. The running gag is the accounts. The keeper reports the toll to the troop's leader every evening by reading his ledger aloud to her, and she listens, nods and occasionally takes the abacus off him to check a sum. Play here centers on paying the toll, recovering stolen towels for the inns, shrine errands, monkey diplomacy, and the very hot problem now under the floor."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 18
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the monkeys are hiding a fire salamander egg under the shrine floor. Last month the spring began to cool, just like every side-valley spring this year, and a week later the troop's young males came back from Old Grandmother's vents with a melon-sized, speckled red egg in a stolen inn towel and slid it under the floorboards by the spring's inlet, where its heat has kept the monkey bath perfect ever since. The shrine hall floor is warm underfoot and has begun to smell of smoke. On the ridge path below, the scorched track of something large and angry advances from the west, one ridge closer each day: the egg's mother, a fire salamander grown far past ordinary size, at the high end of D.\n\nStructurally, the keeper's ledger is not a joke. For nine years he has sold the fruit toll to the Yuhana inns and banked the money with Yuhana's Merchant's Guild in the troop's name, and the troop now holds 620 Gold under the leader's mark. The leader knows about the money, checks his sums and, the keeper thinks, is saving to buy the spring back from the Church legally so nobody can ever take it from her troop again. The Church's deed office in Aurelis lists the shrine as vacant and for sale at 800 Gold, and a Yuhana inn syndicate that wants the spring for a luxury annex has already lodged an offer.\n\nIn play: return the egg to the vents before its mother reaches the ridge, without the troop's consent or with it; find another way to heat the monkeys' bath; help the troop's leader with the Church's deed office."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a58b8b15-a00d-4eff-8a47-61ea5053fa4b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 18
+      },
+      "VisualTags": {
+        "tags": [
           "monkeys bathing with towels on heads",
           "steaming rock pool among pines",
           "weathered red gate on stone steps",
           "keeper with ledger and abacus"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a58b8b15-a00d-4eff-8a47-61ea5053fa4b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Red Gate Steps": true,
-          "Offering Box": true,
-          "Monkey Bath": true
-        }
+        ]
       },
-      "Order": {
-        "order": 105
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

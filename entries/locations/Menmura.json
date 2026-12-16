@@ -3,55 +3,68 @@
     "id": "Menmura",
     "components": {
       "Location": {
-        "name": "Menmura",
-        "basicInfo": "Menmura is a road town of about two thousand people on the West Royal Road in the west of the Goldenfield Plains, two days by coach west of Haverly (2 Gold on the stage) and a day southeast of Gatehold by the same coach (8 Gold, tolls extra). Windmill Hill rises a day's walk to the north-north-east, Greyblade Hamlet lies under two days' walk north-east up a hedged lane, and Vell Manor sits under three days east-southeast across the wheat, which is why Menmura's shops do a brisk trade in late-night bowls for parties coming back from the manor pale and hungry. A Visitor founded it fifty years ago, wanting a bowl of noodles badly enough to build a watermill for the hard wheat, a kiln for the alkaline ash, a bone yard for the broth and, finally, a town to eat it in. The Visitors' Lodge holds the charter he left behind, and a council of shop owners governs, meeting in the Lodge hall only to argue about the Grand Ranking.\n\nThere are forty-one ramen shops, at war. Broth Street runs the length of the town past steaming shopfronts and cloth door curtains, each shop with its pot in the window and its headbanded master behind it, and seven claim to be the original. A bowl is 1 Gold everywhere by council rule, so the war is fought over everything else: thickness of noodle, hours of simmering, the angle of the egg, the length of the queue outside. Shops have closed over a rumor that their broth was started from a cube. Apprentices are poached at the dawn bone market, recipes are guarded behind locked pantry doors, and every autumn the Grand Ranking Board in the square is repainted after a tasting so contested that the Guild posts guards. The town also has a coaching inn at 3 Gold a night with a bowl for dinner, a 2 Gold bathhouse where the shop masters sweat out their rivals' gossip, and a Merchant's Guild weigh-house for the pork and wheat trade.\n\nVisitors and travelers encounter shop masters in white headbands and stained aprons, apprentices carrying stock pots at a run, food critics with notebooks and enemies, homesick Visitors on pilgrimage, carters and coach passengers on the Royal Road, the founder's grandchildren at the Noodle Mill, a Lodge clerk who keeps the charter, and a goblin who lives inside the ticket machine and will not come out. The running gag is the West Road coach, which stops for noodles whether anyone asks or not; drivers have halted a royal courier's carriage so the horses could watch them eat. Monsters are scarce this close to the road, with a few horned rabbits and tusk boars in the stubble and armored ants under the fields to the southeast. Play here centers on cooking contests, queue disputes, recipe theft, supply runs and judging duty, which is the most dangerous job in town.",
-        "hiddenInfo": "Happening now: the town's last barrel of soy sauce is down to a hand's depth in the cellar under the Lodge Kitchen Hall. It is the Kingdom's only passable soy sauce, brewed from field beans, salt and a mold starter by a lone brewer who died this spring without writing the method down, and every shop on Broth Street draws its ration from it by council lot; when the barrel runs dry, half the shops lose the bowl they are famous for. A Haverly grain factor's buyer pays the brewer's former apprentice, a nervous young woman now washing pots at one of the original shops, to search the dead man's cottage at night, and has hired two Gatehold toughs to lean on anyone else who looks. The council does not know about the search; the Lodge clerk suspects.\n\nStructurally, the brewer was not the only one who knew. He learned the method from the founder, who hid the original starter culture, alive, in the Noodle Mill's wall, where damp and the stream have kept it going for fifty years; the grandchildren think the dark patch by the millstone is rot. Second secret: the Original Shop's sign was never stolen. The founder painted seven of them on the same night, gave one to each of his first seven apprentices, and wrote in the charter that the Grand Ranking would end the day they stopped fighting. The council has never read that clause.\n\nIn play: find the brewer's method before the factor's buyer does, and decide who gets it; serve as a judge for the Grand Ranking and survive the shop masters' bribes; open the mill wall and explain to forty-one shops why the answer is all of them.",
-        "x": -39,
-        "y": 3,
-        "radius": 5,
-        "region": "Goldenfield Plains",
-        "complexityType": "complex",
+        "entryAreaId": "Broth Street",
+        "parentRegion": "Goldenfield Plains"
+      },
+      "Order": {
+        "order": 92
+      },
+      "Transform": {
+        "position": {
+          "x": -39,
+          "y": 3
+        }
+      },
+      "Name": {
+        "name": "Menmura"
+      },
+      "Description": {
+        "text": "Menmura is a road town of about two thousand people on the West Royal Road in the west of the Goldenfield Plains, two days by coach west of Haverly (2 Gold on the stage) and a day southeast of Gatehold by the same coach (8 Gold, tolls extra). Windmill Hill rises a day's walk to the north-north-east, Greyblade Hamlet lies under two days' walk north-east up a hedged lane, and Vell Manor sits under three days east-southeast across the wheat, which is why Menmura's shops do a brisk trade in late-night bowls for parties coming back from the manor pale and hungry. A Visitor founded it fifty years ago, wanting a bowl of noodles badly enough to build a watermill for the hard wheat, a kiln for the alkaline ash, a bone yard for the broth and, finally, a town to eat it in. The Visitors' Lodge holds the charter he left behind, and a council of shop owners governs, meeting in the Lodge hall only to argue about the Grand Ranking.\n\nThere are forty-one ramen shops, at war. Broth Street runs the length of the town past steaming shopfronts and cloth door curtains, each shop with its pot in the window and its headbanded master behind it, and seven claim to be the original. A bowl is 1 Gold everywhere by council rule, so the war is fought over everything else: thickness of noodle, hours of simmering, the angle of the egg, the length of the queue outside. Shops have closed over a rumor that their broth was started from a cube. Apprentices are poached at the dawn bone market, recipes are guarded behind locked pantry doors, and every autumn the Grand Ranking Board in the square is repainted after a tasting so contested that the Guild posts guards. The town also has a coaching inn at 3 Gold a night with a bowl for dinner, a 2 Gold bathhouse where the shop masters sweat out their rivals' gossip, and a Merchant's Guild weigh-house for the pork and wheat trade.\n\nVisitors and travelers encounter shop masters in white headbands and stained aprons, apprentices carrying stock pots at a run, food critics with notebooks and enemies, homesick Visitors on pilgrimage, carters and coach passengers on the Royal Road, the founder's grandchildren at the Noodle Mill, a Lodge clerk who keeps the charter, and a goblin who lives inside the ticket machine and will not come out. The running gag is the West Road coach, which stops for noodles whether anyone asks or not; drivers have halted a royal courier's carriage so the horses could watch them eat. Monsters are scarce this close to the road, with a few horned rabbits and tusk boars in the stubble and armored ants under the fields to the southeast. Play here centers on cooking contests, queue disputes, recipe theft, supply runs and judging duty, which is the most dangerous job in town."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "The Visitors' Lodge",
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the town's last barrel of soy sauce is down to a hand's depth in the cellar under the Lodge Kitchen Hall. It is the Kingdom's only passable soy sauce, brewed from field beans, salt and a mold starter by a lone brewer who died this spring without writing the method down, and every shop on Broth Street draws its ration from it by council lot; when the barrel runs dry, half the shops lose the bowl they are famous for. A Haverly grain factor's buyer pays the brewer's former apprentice, a nervous young woman now washing pots at one of the original shops, to search the dead man's cottage at night, and has hired two Gatehold toughs to lean on anyone else who looks. The council does not know about the search; the Lodge clerk suspects.\n\nStructurally, the brewer was not the only one who knew. He learned the method from the founder, who hid the original starter culture, alive, in the Noodle Mill's wall, where damp and the stream have kept it going for fifty years; the grandchildren think the dark patch by the millstone is rot. Second secret: the Original Shop's sign was never stolen. The founder painted seven of them on the same night, gave one to each of his first seven apprentices, and wrote in the charter that the Grand Ranking would end the day they stopped fighting. The council has never read that clause.\n\nIn play: find the brewer's method before the factor's buyer does, and decide who gets it; serve as a judge for the Grand Ranking and survive the shop masters' bribes; open the mill wall and explain to forty-one shops why the answer is all of them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbca20b2-8b23-4def-8e1b-b748994e8cdc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "steaming ramen shopfronts",
           "forty-one cloth door curtains",
           "giant lacquered ranking board",
           "red ticket machine shrine",
           "watermill on a brown stream"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbca20b2-8b23-4def-8e1b-b748994e8cdc.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Broth Street": true,
-          "The Noodle Mill": true,
-          "Grand Ranking Board": true,
-          "Ticket Machine Shrine": true,
-          "Pork Bone Market": true,
-          "Lodge Kitchen Hall": true,
-          "The Original Shop": true
-        }
+        ]
       },
-      "Order": {
-        "order": 92
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Visitors' Lodge",
+          "Merchant's Guild"
+        ]
       }
     }
   }

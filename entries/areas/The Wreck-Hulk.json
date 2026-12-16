@@ -3,24 +3,32 @@
     "id": "The Wreck-Hulk",
     "components": {
       "Area": {
-        "description": "An old-pattern three-masted merchant ship stands wedged upright on a spur at the reef's eastern end, with its hull holed below the waterline and its masts snapped at the tops. Barnacles and black weed coat its sides; inside, the decks tilt, the holds are half-flooded and green light falls through the gun ports. The captain's cabin is locked and the strongroom lies deeper still, both said to hold coin and cargo a century old. Salvagers have stripped the upper decks of brass and rope, and the lower decks are full of kraken spawn, mimics in the sea chests and the smell of old tar. At dusk the hulk groans with the turning tide.",
-        "paths": [
+        "parentLocation": "Serpent Reef"
+      },
+      "Name": {
+        "name": "The Wreck-Hulk"
+      },
+      "Description": {
+        "text": "An old-pattern three-masted merchant ship stands wedged upright on a spur at the reef's eastern end, with its hull holed below the waterline and its masts snapped at the tops. Barnacles and black weed coat its sides; inside, the decks tilt, the holds are half-flooded and green light falls through the gun ports. The captain's cabin is locked and the strongroom lies deeper still, both said to hold coin and cargo a century old. Salvagers have stripped the upper decks of brass and rope, and the lower decks are full of kraken spawn, mimics in the sea chests and the smell of old tar. At dusk the hulk groans with the turning tide."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/339a103a-55c1-4f30-aa42-b76825733be1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Breaker Line",
           "Clutch Caves"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/339a103a-55c1-4f30-aa42-b76825733be1.png"
-          }
-        },
-        "name": "The Wreck-Hulk"
+        ]
       }
     }
   }

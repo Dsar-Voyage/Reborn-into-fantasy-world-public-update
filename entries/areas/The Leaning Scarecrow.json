@@ -3,24 +3,32 @@
     "id": "The Leaning Scarecrow",
     "components": {
       "Area": {
-        "description": "At the point where the farm lane leaves the road, a tall scarecrow stands on a crooked post, leaning out over the lane at an angle that looks as though it should fall, yet never does. It wears a battered noble's tricorn with a moth-eaten feather, a long green coat with brass buttons and a sacking face with stitched eyebrows set in a frown. It does not chase anyone. It turns slowly, morning and evening, toward each field in turn, and the scarecrows in that field move. Behind it, the lane runs past a shuttered whitewashed farmhouse and an immaculate vegetable patch. Travelers leave small offerings at its post, a coin, a crust, a ribbon, which are gone by morning. Touching the hat is the one thing that makes every scarecrow in sight come at once.",
-        "paths": [
+        "parentLocation": "Scarecrow Fields"
+      },
+      "Name": {
+        "name": "The Leaning Scarecrow"
+      },
+      "Description": {
+        "text": "At the point where the farm lane leaves the road, a tall scarecrow stands on a crooked post, leaning out over the lane at an angle that looks as though it should fall, yet never does. It wears a battered noble's tricorn with a moth-eaten feather, a long green coat with brass buttons and a sacking face with stitched eyebrows set in a frown. It does not chase anyone. It turns slowly, morning and evening, toward each field in turn, and the scarecrows in that field move. Behind it, the lane runs past a shuttered whitewashed farmhouse and an immaculate vegetable patch. Travelers leave small offerings at its post, a coin, a crust, a ribbon, which are gone by morning. Touching the hat is the one thing that makes every scarecrow in sight come at once."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e4a14e2-9af7-4365-8124-5d45d0eaa803.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crow Rows",
           "Harvest Stone"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e4a14e2-9af7-4365-8124-5d45d0eaa803.png"
-          }
-        },
-        "name": "The Leaning Scarecrow"
+        ]
       }
     }
   }

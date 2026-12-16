@@ -3,24 +3,32 @@
     "id": "Fish-Drying Racks",
     "components": {
       "Area": {
-        "description": "Rows of timber racks line the glittering black sand at the inlet's head, hung with split silver fish drying in the sun and smoke from low driftwood smudge fires that keep the flies off. The sand throws the noon light back so fiercely that the racks seem to float, and it is too hot to cross barefoot by midday. Lizardfolk women and men turn the fish, salt them from black salt bins and sing a counting song. Strings of dried fish sell for 1 Gold from a stall at the end. Gulls and harpies are the enemy: a boy with a sling and a drum stands guard, and harpies call in his mother's voice to lure him off. The smell carries a kilometer out to sea, which is how boats find the inlet in fog.",
-        "paths": [
+        "parentLocation": "Glitterinlet"
+      },
+      "Name": {
+        "name": "Fish-Drying Racks"
+      },
+      "Description": {
+        "text": "Rows of timber racks line the glittering black sand at the inlet's head, hung with split silver fish drying in the sun and smoke from low driftwood smudge fires that keep the flies off. The sand throws the noon light back so fiercely that the racks seem to float, and it is too hot to cross barefoot by midday. Lizardfolk women and men turn the fish, salt them from black salt bins and sing a counting song. Strings of dried fish sell for 1 Gold from a stall at the end. Gulls and harpies are the enemy: a boy with a sling and a drum stands guard, and harpies call in his mother's voice to lure him off. The smell carries a kilometer out to sea, which is how boats find the inlet in fog."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3a87bc68-9cd0-4c08-a8d4-42cec1f9bdd7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Stilt Walks",
           "Salt Pans"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3a87bc68-9cd0-4c08-a8d4-42cec1f9bdd7.png"
-          }
-        },
-        "name": "Fish-Drying Racks"
+        ]
       }
     }
   }

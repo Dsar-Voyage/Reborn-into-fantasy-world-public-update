@@ -3,24 +3,32 @@
     "id": "Two Flags Taproom",
     "components": {
       "Area": {
-        "description": "The low, smoky taproom is cut into the rock where the market and the forge street meet, with a blue Verdanian flag on one wall, a red Imperial flag on the other, and a painted line down the floor's middle. By custom patrons drink on their own side; the bar runs across the line and the barkeep serves both. Ironhold Black, Verdanian ale and Imperial wine cost 1 Gold a pot, stew costs the same, and rooms upstairs cost 3 with dinner. Caravan guards, smugglers, off-duty soldiers of both realms and Guild adventurers fill the benches at night, and rival songs compete until the barkeep rings a bell and everyone sings a dwarven one.",
-        "paths": [
+        "parentLocation": "Gatehold"
+      },
+      "Name": {
+        "name": "Two Flags Taproom"
+      },
+      "Description": {
+        "text": "The low, smoky taproom is cut into the rock where the market and the forge street meet, with a blue Verdanian flag on one wall, a red Imperial flag on the other, and a painted line down the floor's middle. By custom patrons drink on their own side; the bar runs across the line and the barkeep serves both. Ironhold Black, Verdanian ale and Imperial wine cost 1 Gold a pot, stew costs the same, and rooms upstairs cost 3 with dinner. Caravan guards, smugglers, off-duty soldiers of both realms and Guild adventurers fill the benches at night, and rival songs compete until the barkeep rings a bell and everyone sings a dwarven one."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a585a2d-48b7-44dd-84c6-fc2e0d4d8f80.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ledge Market",
           "Smithy Row"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a585a2d-48b7-44dd-84c6-fc2e0d4d8f80.png"
-          }
-        },
-        "name": "Two Flags Taproom"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Guardian of the Top",
     "components": {
       "Area": {
-        "description": "The guardian's floor lies one below Today's Floor: a vast pale hall of white stone and gold leaf, with tall windows onto a sky no outside window shows, and rows of white stone filing cabinets along the walls. The guardian, an S-rank construct of white stone and gold leaf, three times human height, with a face like a calm clerk and many arms, stands at a great desk stacked with paper and stamps. It moves up one floor every dawn with its room. It asks visitors their business and fights, terribly, only those with none. Hazard: the guardian's stamps mark whatever they touch 'Pending', and a stamped thing, or person, cannot move until the stamp is cleared.",
-        "paths": [
+        "parentLocation": "The Tower of One More Floor"
+      },
+      "Name": {
+        "name": "Guardian of the Top"
+      },
+      "Description": {
+        "text": "The guardian's floor lies one below Today's Floor: a vast pale hall of white stone and gold leaf, with tall windows onto a sky no outside window shows, and rows of white stone filing cabinets along the walls. The guardian, an S-rank construct of white stone and gold leaf, three times human height, with a face like a calm clerk and many arms, stands at a great desk stacked with paper and stamps. It moves up one floor every dawn with its room. It asks visitors their business and fights, terribly, only those with none. Hazard: the guardian's stamps mark whatever they touch 'Pending', and a stamped thing, or person, cannot move until the stamp is cleared."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12c2cf28-aa3b-44c5-a07d-16122463ebd1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Floor Counter's Booth",
           "Rooftop Treasury",
           "Today's Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12c2cf28-aa3b-44c5-a07d-16122463ebd1.png"
-          }
-        },
-        "name": "Guardian of the Top"
+        ]
       }
     }
   }

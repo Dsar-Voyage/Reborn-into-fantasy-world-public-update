@@ -3,24 +3,32 @@
     "id": "Signal Mirror Mast",
     "components": {
       "Area": {
-        "description": "A tall signal mast of black iron rises from a crater of glassy ash, its mirrors flashing messages into the dark that nobody sends. Ladders, platforms, and pulley lines climb it in a tangle. The flashes light the ash in sudden white blinks, and with every blink something has moved closer. A signal codebook lies open on a crate, its pages filled with the word LUNCH.",
-        "paths": [
+        "parentLocation": "The Ash Plains Duty Roster"
+      },
+      "Name": {
+        "name": "Signal Mirror Mast"
+      },
+      "Description": {
+        "text": "A tall signal mast of black iron rises from a crater of glassy ash, its mirrors flashing messages into the dark that nobody sends. Ladders, platforms, and pulley lines climb it in a tangle. The flashes light the ash in sudden white blinks, and with every blink something has moved closer. A signal codebook lies open on a crate, its pages filled with the word LUNCH."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c973f3e-83e0-45a1-87d3-af2ddb935750.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ash Dune Patrol Route",
           "Lunch Break Bunker"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c973f3e-83e0-45a1-87d3-af2ddb935750.png"
-          }
-        },
-        "name": "Signal Mirror Mast"
+        ]
       }
     }
   }

@@ -3,27 +3,35 @@
     "id": "Capsule Hall",
     "components": {
       "Area": {
-        "description": "The bright red-lacquered hall has gold pillars, high windows and banners in every color, and is built around the great prayer wheel: a house-high brass drum, engraved with stars and wish-knots, turned by a pilgrim with both hands on a polished brass bar. Each turn drops a fist-sized painted capsule down a chute into a velvet tray, with a chime. Smaller brass wheels for single pulls line the walls in rows, each with a coin slot and a priest beside it. A queue snakes through rope barriers from the door, with pilgrims clutching coins and pity cards, children on shoulders and a noble's son with a purse on a chain. Clerks take 3 Gold a pull. The floor is littered with empty capsules that crack underfoot, and pickpockets love the crowd at the barrier turns.",
-        "paths": [
+        "parentLocation": "Temple of the Fortunate Pull"
+      },
+      "Name": {
+        "name": "Capsule Hall"
+      },
+      "Description": {
+        "text": "The bright red-lacquered hall has gold pillars, high windows and banners in every color, and is built around the great prayer wheel: a house-high brass drum, engraved with stars and wish-knots, turned by a pilgrim with both hands on a polished brass bar. Each turn drops a fist-sized painted capsule down a chute into a velvet tray, with a chime. Smaller brass wheels for single pulls line the walls in rows, each with a coin slot and a priest beside it. A queue snakes through rope barriers from the door, with pilgrims clutching coins and pity cards, children on shoulders and a noble's son with a purse on a chain. Clerks take 3 Gold a pull. The floor is littered with empty capsules that crack underfoot, and pickpockets love the crowd at the barrier turns."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12dbf67b-cc63-4964-b87c-d2d72ccd03ca.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rate-Up Altar",
           "Pity Counter",
           "Duplicate Exchange",
           "Rare Pull Bell",
           "Confession Booth of Regret"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12dbf67b-cc63-4964-b87c-d2d72ccd03ca.png"
-          }
-        },
-        "name": "Capsule Hall"
+        ]
       }
     }
   }

@@ -3,48 +3,62 @@
     "id": "Gullcliff",
     "components": {
       "Location": {
-        "name": "Gullcliff",
-        "basicInfo": "Gullcliff is a fishing village of about three hundred people in thirty-odd stone cottages on the high cliffs of the eastern Wyvern Moors, where the moor ends in a sheer drop of sixty meters to the gray-green sea and the only access to the water is a stair cut into the rock and a timber crane that lowers the boats down on ropes. It lies 34 km east-north-east of Blackpool Peat Cuttings, a day's walk over the heather, and 66 km east-south-east of Wyvern Crag, two days; Shepherd's Rest is a little over two days north-north-west. By boat, Wyvern Perch Light is half a day north-east along the cliffs, and the Codbank Shoals half a day east.\n\nThe village is run by the crane. Whoever holds the crane rope that season, chosen each spring by show of hands in the smokehouse, decides which boat goes down first, the closest thing Gullcliff has to law. The Crown claims the cliffs and has never sent anyone up the stair to say so. There is one inn, The Bitten Net, a low stone house at the cliff edge with a bed and herring supper at 3 Gold and a pint of dark ale at 1. A string of smoked herring is 1 Gold, a barrel 15. The crane lowers a boat for 2 Gold or one good fish, and a boat with two crew can be hired for 10 Gold a day to the Codbank Shoals or 3 Gold one way to the lighthouse.\n\nGullcliff is famous for its herring, smoked golden over peat in a row of stone smokehouses on the cliff stair, and for its Kraken Bench. Every fisherman has a kraken story, and by custom nobody may buy a drink at The Bitten Net until they have sat on the bench outside the door and told one, to be judged by the oldest fisherman in the village from his chair beside it. A story he judges true earns a free pint. In sixty years he has judged none of them true. Visitors, who arrive with stories of an entirely different kind of sea monster, are given a full hearing and then told, kindly, that they have the tentacles wrong.\n\nGullcliff's familiar company includes fishermen and net-menders in oiled wool, smokehouse women in leather aprons, a Guild runner who comes on the cart every tenth day to post wyvern bounties, boys on the crane winch, and wyverns. The moor's young wyverns treat the boats drawn up on the cliff top as perches, sitting on them in the sun and refusing to move, and every fisherman carries a long pole with a herring tied on to lure them off, which works about half the time. The other half of the time, the boat stays on the cliff, the fisherman goes to the bench, and the story he tells that night is about a wyvern. In winter the boats stay on the cliff for weeks, the smokehouses run on stored herring, and the bench is busiest of all.",
-        "hiddenInfo": "Happening now: three nights ago a boat came up the crane with a bell tied to its anchor rope, a small brass bell green with age, and the oldest fisherman went white and left his chair for the first time in a year. It is the bell from his own boat, which he lost as a boy, and it belongs to the only true story ever told on the bench, which he has never told. Nets are coming up empty all along the cliff, and a shape larger than the harbor has been seen in the swell at dusk under the bench.\n\nStructural: the Kraken Bench sits on the cliff edge directly above a deep sea cave, and the stories told on it carry down the rock. Sixty years ago the boy freed a young kraken from a net; it has lived off this coast ever since, B rank now and the size of a chapel, listening nightly to the stories told about it, and in exchange has kept the fleets safe from serpents and kraken spawn without the village ever knowing. The stories have grown stale: the same twenty, told badly, by fishermen who have stopped trying. It has come up to complain, and the bell is its opening statement. The oldest fisherman judges no story true because his own is the only true one, and he fears that if he tells it the kraken will stop coming. Nobody else knows the kraken cave exists, but the net-menders have noticed that Gullcliff has lost no boat to a monster in sixty years while every other cliff village on the moor has lost several, and they quietly put it down to the herring. A Syndicate buyer lodging at The Bitten Net has heard of a kraken that comes when called and has written to a Confederacy client who collects Kraken Ink by the barrel.\n\nIn play: tell a kraken a story good enough to send it back down, on a bench at the edge of a sixty-meter drop with the whole village listening; persuade the oldest fisherman to finally tell his; or protect the crane and the boats when a homesick kraken decides to come up the cliff in person.",
-        "x": 39,
-        "y": -16,
-        "radius": 2,
-        "region": "Wyvern Moors",
-        "complexityType": "simple",
+        "entryAreaId": "Cliff Stair and Crane",
+        "parentRegion": "Wyvern Moors"
+      },
+      "Order": {
+        "order": 135
+      },
+      "Transform": {
+        "position": {
+          "x": 39,
+          "y": -16
+        }
+      },
+      "Name": {
+        "name": "Gullcliff"
+      },
+      "Description": {
+        "text": "Gullcliff is a fishing village of about three hundred people in thirty-odd stone cottages on the high cliffs of the eastern Wyvern Moors, where the moor ends in a sheer drop of sixty meters to the gray-green sea and the only access to the water is a stair cut into the rock and a timber crane that lowers the boats down on ropes. It lies 34 km east-north-east of Blackpool Peat Cuttings, a day's walk over the heather, and 66 km east-south-east of Wyvern Crag, two days; Shepherd's Rest is a little over two days north-north-west. By boat, Wyvern Perch Light is half a day north-east along the cliffs, and the Codbank Shoals half a day east.\n\nThe village is run by the crane. Whoever holds the crane rope that season, chosen each spring by show of hands in the smokehouse, decides which boat goes down first, the closest thing Gullcliff has to law. The Crown claims the cliffs and has never sent anyone up the stair to say so. There is one inn, The Bitten Net, a low stone house at the cliff edge with a bed and herring supper at 3 Gold and a pint of dark ale at 1. A string of smoked herring is 1 Gold, a barrel 15. The crane lowers a boat for 2 Gold or one good fish, and a boat with two crew can be hired for 10 Gold a day to the Codbank Shoals or 3 Gold one way to the lighthouse.\n\nGullcliff is famous for its herring, smoked golden over peat in a row of stone smokehouses on the cliff stair, and for its Kraken Bench. Every fisherman has a kraken story, and by custom nobody may buy a drink at The Bitten Net until they have sat on the bench outside the door and told one, to be judged by the oldest fisherman in the village from his chair beside it. A story he judges true earns a free pint. In sixty years he has judged none of them true. Visitors, who arrive with stories of an entirely different kind of sea monster, are given a full hearing and then told, kindly, that they have the tentacles wrong.\n\nGullcliff's familiar company includes fishermen and net-menders in oiled wool, smokehouse women in leather aprons, a Guild runner who comes on the cart every tenth day to post wyvern bounties, boys on the crane winch, and wyverns. The moor's young wyverns treat the boats drawn up on the cliff top as perches, sitting on them in the sun and refusing to move, and every fisherman carries a long pole with a herring tied on to lure them off, which works about half the time. The other half of the time, the boat stays on the cliff, the fisherman goes to the bench, and the story he tells that night is about a wyvern. In winter the boats stay on the cliff for weeks, the smokehouses run on stored herring, and the bench is busiest of all."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: three nights ago a boat came up the crane with a bell tied to its anchor rope, a small brass bell green with age, and the oldest fisherman went white and left his chair for the first time in a year. It is the bell from his own boat, which he lost as a boy, and it belongs to the only true story ever told on the bench, which he has never told. Nets are coming up empty all along the cliff, and a shape larger than the harbor has been seen in the swell at dusk under the bench.\n\nStructural: the Kraken Bench sits on the cliff edge directly above a deep sea cave, and the stories told on it carry down the rock. Sixty years ago the boy freed a young kraken from a net; it has lived off this coast ever since, B rank now and the size of a chapel, listening nightly to the stories told about it, and in exchange has kept the fleets safe from serpents and kraken spawn without the village ever knowing. The stories have grown stale: the same twenty, told badly, by fishermen who have stopped trying. It has come up to complain, and the bell is its opening statement. The oldest fisherman judges no story true because his own is the only true one, and he fears that if he tells it the kraken will stop coming. Nobody else knows the kraken cave exists, but the net-menders have noticed that Gullcliff has lost no boat to a monster in sixty years while every other cliff village on the moor has lost several, and they quietly put it down to the herring. A Syndicate buyer lodging at The Bitten Net has heard of a kraken that comes when called and has written to a Confederacy client who collects Kraken Ink by the barrel.\n\nIn play: tell a kraken a story good enough to send it back down, on a bench at the edge of a sixty-meter drop with the whole village listening; persuade the oldest fisherman to finally tell his; or protect the crane and the boats when a homesick kraken decides to come up the cliff in person."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ae1acb6-ee4d-40f2-b651-02a26575d17e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "stone cottages on a sea cliff",
           "timber crane lowering a boat on ropes",
           "golden herring in peat smoke",
           "old fisherman on a bench above the sea",
           "wyverns perched on beached boats"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ae1acb6-ee4d-40f2-b651-02a26575d17e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Cliff Stair and Crane": true,
-          "Herring Smokehouse": true,
-          "Kraken Bench": true
-        }
+        ]
       },
-      "Order": {
-        "order": 135
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

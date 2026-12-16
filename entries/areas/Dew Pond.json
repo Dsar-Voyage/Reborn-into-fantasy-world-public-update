@@ -3,24 +3,32 @@
     "id": "Dew Pond",
     "components": {
       "Area": {
-        "description": "A round pond on the hill's flat summit, twenty paces across, lined with grey puddled clay and ringed with flints, holding clear still water that never dries even in the hottest summer. It reflects the sky so perfectly on calm days it looks like a hole into it. Travellers leave copper coins in it for luck; the bottom glints with hundreds. Sheep drink at the edge, skylarks sing overhead, and from the rim the downs and the sea spread round. Every so often the surface lifts in a single slow ripple with no wind, as if something breathed under it. Taking coins out of the pond is said to bring bad luck for a year and the people who did it agree.",
-        "paths": [
+        "parentLocation": "Chalk Giant Hill"
+      },
+      "Name": {
+        "name": "Dew Pond"
+      },
+      "Description": {
+        "text": "A round pond on the hill's flat summit, twenty paces across, lined with grey puddled clay and ringed with flints, holding clear still water that never dries even in the hottest summer. It reflects the sky so perfectly on calm days it looks like a hole into it. Travellers leave copper coins in it for luck; the bottom glints with hundreds. Sheep drink at the edge, skylarks sing overhead, and from the rim the downs and the sea spread round. Every so often the surface lifts in a single slow ripple with no wind, as if something breathed under it. Taking coins out of the pond is said to bring bad luck for a year and the people who did it agree."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea0b5344-a86e-4379-80a1-7be421e4c2f0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Chalk Slime",
           "Sheep Walk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea0b5344-a86e-4379-80a1-7be421e4c2f0.png"
-          }
-        },
-        "name": "Dew Pond"
+        ]
       }
     }
   }

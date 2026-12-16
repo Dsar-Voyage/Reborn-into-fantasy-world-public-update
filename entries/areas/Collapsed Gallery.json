@@ -3,25 +3,33 @@
     "id": "Collapsed Gallery",
     "components": {
       "Area": {
-        "description": "The gallery is a long tunnel running east from the shaft foot, a man's height and two wide, shored with rotting timber props and crossbeams, half broken, so the earth has slumped in heaps and the passage zigzags through the falls. Rusted spoil-cart rails run along the floor. The dead sappers are D-rank skeletons in leather caps and rotted aprons who dig steadily at the walls with rusted picks, carry spoil in baskets and turn on whoever blocks the work; most ignore a party that steps aside. Side branches lead off to the Powder Store and the officers' mess, and a new branch, freshly chalked with arrows, runs north-east. Water drips through the roof. The props groan when touched, and a fight here can bring the ceiling down.",
-        "paths": [
+        "parentLocation": "Earthwork Catacombs"
+      },
+      "Name": {
+        "name": "Collapsed Gallery"
+      },
+      "Description": {
+        "text": "The gallery is a long tunnel running east from the shaft foot, a man's height and two wide, shored with rotting timber props and crossbeams, half broken, so the earth has slumped in heaps and the passage zigzags through the falls. Rusted spoil-cart rails run along the floor. The dead sappers are D-rank skeletons in leather caps and rotted aprons who dig steadily at the walls with rusted picks, carry spoil in baskets and turn on whoever blocks the work; most ignore a party that steps aside. Side branches lead off to the Powder Store and the officers' mess, and a new branch, freshly chalked with arrows, runs north-east. Water drips through the roof. The props groan when touched, and a fight here can bring the ceiling down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/748a1fd1-7f2c-40ec-acd1-810f1fcd0141.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sappers' Entrance",
           "Powder Store",
           "Ghost Officers' Mess"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/748a1fd1-7f2c-40ec-acd1-810f1fcd0141.png"
-          }
-        },
-        "name": "Collapsed Gallery"
+        ]
       }
     }
   }

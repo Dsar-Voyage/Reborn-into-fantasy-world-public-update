@@ -3,23 +3,31 @@
     "id": "Root Gate",
     "components": {
       "Area": {
-        "description": "At the foot of the Elder Tree, house-thick roots arch out of the forest floor to form a natural gateway hung with moss and moonlamps, opening onto a mossy court where a spring runs in a stone channel. Rangers in gray-green stand at the arch, while a reception desk of polished root holds the guest ledger and a basket of living-vine bracelets, and a carved bench seats arrivals waiting for an escort. Spiral stairs of root climb from the back of the court toward the bridges overhead. Guests arrive at dawn, and the guest clerk greets each with a formal welcome that takes eleven minutes.",
-        "paths": [
-          "Lantern Bridges"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5243884a-0e3b-4eeb-a699-eb27db3ec2d2.png"
-          }
-        },
+        "parentLocation": "Sylvaran"
+      },
+      "Name": {
         "name": "Root Gate"
+      },
+      "Description": {
+        "text": "At the foot of the Elder Tree, house-thick roots arch out of the forest floor to form a natural gateway hung with moss and moonlamps, opening onto a mossy court where a spring runs in a stone channel. Rangers in gray-green stand at the arch, while a reception desk of polished root holds the guest ledger and a basket of living-vine bracelets, and a carved bench seats arrivals waiting for an escort. Spiral stairs of root climb from the back of the court toward the bridges overhead. Guests arrive at dawn, and the guest clerk greets each with a formal welcome that takes eleven minutes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5243884a-0e3b-4eeb-a699-eb27db3ec2d2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Lantern Bridges"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Mushroom Galleries",
     "components": {
       "Area": {
-        "description": "The middle level of the mine consists of long galleries cut through gray rock where the old copper veins show green, planted wall to wall with mushrooms that glow blue, violet and pale gold and light the tunnels like lanterns. Goblin farmers (E) with spears and baskets tend the beds, and goblin shamans (D) patrol with pouches of spore-bombs that burst into choking clouds. Mine-cart rails still run down the middle, carrying mushroom-laden carts pushed now and then by goblins at a run. Side adits hold rock-eaters (E) gnawing the walls. The galleries branch to the market and down to the Throne Pit by an old ladder shaft. The air is warm, damp and earthy, and some of the mushrooms make people laugh until they fall over.",
-        "paths": [
+        "parentLocation": "Goblin Toll Warren"
+      },
+      "Name": {
+        "name": "Mushroom Galleries"
+      },
+      "Description": {
+        "text": "The middle level of the mine consists of long galleries cut through gray rock where the old copper veins show green, planted wall to wall with mushrooms that glow blue, violet and pale gold and light the tunnels like lanterns. Goblin farmers (E) with spears and baskets tend the beds, and goblin shamans (D) patrol with pouches of spore-bombs that burst into choking clouds. Mine-cart rails still run down the middle, carrying mushroom-laden carts pushed now and then by goblins at a run. Side adits hold rock-eaters (E) gnawing the walls. The galleries branch to the market and down to the Throne Pit by an old ladder shaft. The air is warm, damp and earthy, and some of the mushrooms make people laugh until they fall over."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fca9a1b9-3783-432d-9ea2-2af18c7bf704.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Crayon Toll Gate",
           "Goblin Market",
           "Toll-King's Throne Pit"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fca9a1b9-3783-432d-9ea2-2af18c7bf704.png"
-          }
-        },
-        "name": "Mushroom Galleries"
+        ]
       }
     }
   }

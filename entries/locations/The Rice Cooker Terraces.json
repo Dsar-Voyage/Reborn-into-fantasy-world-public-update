@@ -3,50 +3,63 @@
     "id": "The Rice Cooker Terraces",
     "components": {
       "Location": {
-        "name": "The Rice Cooker Terraces",
-        "basicInfo": "The Rice Cooker Terraces is a Pop-Up Dungeon in the Hot Spring Valleys of the Demon Continent, on a hillside of terraced paddies above a steaming river southwest of Ember Springs. No god has claimed this limited-time event. The dungeon appears to believe it is a rice cooker: it switches itself on, steams for the duration of its event, and plays a cheerful little tune when it is finished.\n\nWhen it opens, a System window glows red over the terraces, [Limited-Time Dungeon: The Rice Cooker Terraces], with a countdown that looks a lot like a cooking timer. The Guild pegs its notice and sign-up sheet to the gate beside an Army notice asking everyone, politely, to stay out, and the registrar logs dives by floor. The Steam Vent Gate opens onto the Boiling Paddy Steps and the Water Wheel Mill, while the Lid of the Great Pot is where its iron keeper stands. Beating the keeper pays a first-clear bounty at the Guild counter. When the timer chimes, the lid lifts, the steam clears, and anyone still inside is set down at the gate with their belongings and the smell of rice in their hair.\n\nThe farmers plant the lowest terraces late, because the rice that comes back from each event is already cooked, and it sells at Ember Springs as a delicacy.",
-        "hiddenInfo": "Happening now: The terraces have been replanted, the water wheel turns with the river again, and the Army notice on its post asks everyone, politely, to keep off the lowest steps. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Steam Vent Gate with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by floor (7 in all) and pays the first-clear bounty at the counter.",
-        "x": -2,
-        "y": -5,
-        "radius": 5,
-        "region": "Hot Spring Valleys",
-        "complexityType": "complex",
+        "entryAreaId": "Steam Vent Gate",
+        "parentRegion": "Hot Spring Valleys"
+      },
+      "Order": {
+        "order": 223
+      },
+      "Transform": {
+        "position": {
+          "x": -2,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "The Rice Cooker Terraces"
+      },
+      "Description": {
+        "text": "The Rice Cooker Terraces is a Pop-Up Dungeon in the Hot Spring Valleys of the Demon Continent, on a hillside of terraced paddies above a steaming river southwest of Ember Springs. No god has claimed this limited-time event. The dungeon appears to believe it is a rice cooker: it switches itself on, steams for the duration of its event, and plays a cheerful little tune when it is finished.\n\nWhen it opens, a System window glows red over the terraces, [Limited-Time Dungeon: The Rice Cooker Terraces], with a countdown that looks a lot like a cooking timer. The Guild pegs its notice and sign-up sheet to the gate beside an Army notice asking everyone, politely, to stay out, and the registrar logs dives by floor. The Steam Vent Gate opens onto the Boiling Paddy Steps and the Water Wheel Mill, while the Lid of the Great Pot is where its iron keeper stands. Beating the keeper pays a first-clear bounty at the Guild counter. When the timer chimes, the lid lifts, the steam clears, and anyone still inside is set down at the gate with their belongings and the smell of rice in their hair.\n\nThe farmers plant the lowest terraces late, because the rice that comes back from each event is already cooked, and it sells at Ember Springs as a delicacy."
+      },
+      "Place": {},
+      "Discovery": {
+        "hidden": true,
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 18,
-          "max": 100
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: The terraces have been replanted, the water wheel turns with the river again, and the Army notice on its post asks everyone, politely, to keep off the lowest steps. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Steam Vent Gate with what they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log by floor (7 in all) and pays the first-clear bounty at the counter."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8af16734-cf85-4577-a06f-08954b7baf62.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 18,
+        "max": 100
+      },
+      "VisualTags": {
+        "tags": [
           "terraced paddies folding into a black stair",
           "bamboo gate marked DO NOT OPEN LID",
           "flooded steaming fields under black rock",
           "water wheel turning with no river",
           "iron pot lid as broad as a threshing floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8af16734-cf85-4577-a06f-08954b7baf62.png"
-          }
-        },
-        "hidden": true,
-        "initialKnown": false,
-        "areas": {
-          "Steam Vent Gate": true,
-          "Boiling Paddy Steps": true,
-          "Water Wheel Mill": true,
-          "Lid of the Great Pot": true
-        }
+        ]
       },
-      "Order": {
-        "order": 223
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

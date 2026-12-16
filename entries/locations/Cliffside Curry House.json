@@ -3,50 +3,67 @@
     "id": "Cliffside Curry House",
     "components": {
       "Location": {
-        "name": "Cliffside Curry House",
-        "basicInfo": "The Cliffside Curry House is a cafe on the windiest clifftop of the Lantern Cape, a squat stone cottage with a turf roof roped down at all four corners, on a bare headland in the cape's north-west where the gorse is bent flat and the gulls fly backwards. Smugglers' Grotto is 9 km south, a short walk on the cliff path; Cape Lantern Lighthouse is 62 km east, most of a day by boat; Wreckers' Rise is half a day's sail south; and Port Town Marisol is a day by boat. On a clear day the Mermaid Shallows glitter to the east.\n\nA Visitor opened it nine years ago: a short, fierce woman who ran a curry shop on Earth and arrived in her apron, she runs it alone with a part-time dishwasher from the Rise and a cat that hates wind. She serves one dish: a curry so strong that the sailors who pass the point swear it keeps sea serpents away, a dark, slow-cooked curry of mutton or fish over rice from Saltrice, with pickles. The wind here blows curry off the spoon, so she serves it in lidded clay bowls with a spoon hole, 2 Gold a bowl with a towel for the eyes, the forehead and the curry that escapes. A pot of tea is half a Gold and a second helping costs 1. There are no beds, but diners who cannot face the walk back after the hot grade may sleep in the lookout booth.\n\nThe curry comes in three grades, chalked on a slate by the door: Mild, which is hot; Medium, which is hotter; and Lantern, named after the lighthouse because it can be seen from space, a joke Visitors laugh at and natives do not understand. A diner who finishes a bowl of Lantern has their name painted on a plank on the wall. There are eleven names, and two of them are the same sea captain.\n\nFishing crews put in at the cove below for a bowl after a night out, coast patrol knights and smugglers call in at different times, and Visitors from as far as Aurelis make the pilgrimage, sit on the terrace in the gale holding their hats, take one mouthful of real curry and cry. The owner hands them a second towel without comment. The Adventurer's Guild has never posted a request here; the owner throws anything that causes trouble off the cliff, crab or customer.\n\nThe running gag is the wind. Every terrace chair is weighted with stones, every lid tied on with string, and the owner has never lost a bowl to the gale, though it has taken four hats, two parasols, a Guild clerk's notes and, once, the dishwasher, who was found the next morning in a gorse bush, perfectly happy.\n\nEncounters here include the owner at her pots, the dishwasher, fishermen, sea captains, knights of the coast patrol who do not ask about the spices, smugglers who know exactly where they come from, and weeping Visitors with towels.",
-        "hiddenInfo": "Happening now: the owner's spices come from the Demon Continent by smuggler, through Black Sand Coves and Smugglers' Grotto, because nobody in Verdania grows them. Her smuggler, a quiet half-demon boatman who has made the run for nine years and eats a bowl of Lantern every time he lands, was arrested by the Knight Order's coast patrol twelve days ago and is now held in the harbor office's lockup in Marisol. She has ten days of spice left, has started rationing the Lantern grade, and spends her evenings in the Lookout Booth with a spyglass, watching for a boat that is not coming.\n\nStructurally, the curry does keep sea serpents off the point, and it is the only thing that does. The serpents of the southern seas cannot bear the smell of one of the eastern chilies she uses, and the smoke from her kitchen chimney drifts out over the water on the prevailing wind. The keepers' log at Cape Lantern Lighthouse shows that sightings off the point have halved since the cafe opened, and nobody has compared the dates. If the curry stops, the serpents come back to the point in serpent season, which has started early and hungry this year, and the eastern ships that pass the cape on their first day out will meet them.\n\nIn play: get the smuggler out of the Marisol lockup, or find another way to bring the spice over; prove to the Merchant's Guild that a curry house is a coastal defense and get its spices licensed; or keep the point safe through ten nights without the curry.",
-        "x": -25,
-        "y": 39,
-        "radius": 2,
-        "region": "Lantern Cape",
-        "complexityType": "simple",
+        "entryAreaId": "Wind-Battered Terrace",
+        "parentRegion": "Lantern Cape"
+      },
+      "Order": {
+        "order": 131
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": 39
+        }
+      },
+      "Name": {
+        "name": "Cliffside Curry House"
+      },
+      "Description": {
+        "text": "The Cliffside Curry House is a cafe on the windiest clifftop of the Lantern Cape, a squat stone cottage with a turf roof roped down at all four corners, on a bare headland in the cape's north-west where the gorse is bent flat and the gulls fly backwards. Smugglers' Grotto is 9 km south, a short walk on the cliff path; Cape Lantern Lighthouse is 62 km east, most of a day by boat; Wreckers' Rise is half a day's sail south; and Port Town Marisol is a day by boat. On a clear day the Mermaid Shallows glitter to the east.\n\nA Visitor opened it nine years ago: a short, fierce woman who ran a curry shop on Earth and arrived in her apron, she runs it alone with a part-time dishwasher from the Rise and a cat that hates wind. She serves one dish: a curry so strong that the sailors who pass the point swear it keeps sea serpents away, a dark, slow-cooked curry of mutton or fish over rice from Saltrice, with pickles. The wind here blows curry off the spoon, so she serves it in lidded clay bowls with a spoon hole, 2 Gold a bowl with a towel for the eyes, the forehead and the curry that escapes. A pot of tea is half a Gold and a second helping costs 1. There are no beds, but diners who cannot face the walk back after the hot grade may sleep in the lookout booth.\n\nThe curry comes in three grades, chalked on a slate by the door: Mild, which is hot; Medium, which is hotter; and Lantern, named after the lighthouse because it can be seen from space, a joke Visitors laugh at and natives do not understand. A diner who finishes a bowl of Lantern has their name painted on a plank on the wall. There are eleven names, and two of them are the same sea captain.\n\nFishing crews put in at the cove below for a bowl after a night out, coast patrol knights and smugglers call in at different times, and Visitors from as far as Aurelis make the pilgrimage, sit on the terrace in the gale holding their hats, take one mouthful of real curry and cry. The owner hands them a second towel without comment. The Adventurer's Guild has never posted a request here; the owner throws anything that causes trouble off the cliff, crab or customer.\n\nThe running gag is the wind. Every terrace chair is weighted with stones, every lid tied on with string, and the owner has never lost a bowl to the gale, though it has taken four hats, two parasols, a Guild clerk's notes and, once, the dishwasher, who was found the next morning in a gorse bush, perfectly happy.\n\nEncounters here include the owner at her pots, the dishwasher, fishermen, sea captains, knights of the coast patrol who do not ask about the spices, smugglers who know exactly where they come from, and weeping Visitors with towels."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "The Visitors' Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the owner's spices come from the Demon Continent by smuggler, through Black Sand Coves and Smugglers' Grotto, because nobody in Verdania grows them. Her smuggler, a quiet half-demon boatman who has made the run for nine years and eats a bowl of Lantern every time he lands, was arrested by the Knight Order's coast patrol twelve days ago and is now held in the harbor office's lockup in Marisol. She has ten days of spice left, has started rationing the Lantern grade, and spends her evenings in the Lookout Booth with a spyglass, watching for a boat that is not coming.\n\nStructurally, the curry does keep sea serpents off the point, and it is the only thing that does. The serpents of the southern seas cannot bear the smell of one of the eastern chilies she uses, and the smoke from her kitchen chimney drifts out over the water on the prevailing wind. The keepers' log at Cape Lantern Lighthouse shows that sightings off the point have halved since the cafe opened, and nobody has compared the dates. If the curry stops, the serpents come back to the point in serpent season, which has started early and hungry this year, and the eastern ships that pass the cape on their first day out will meet them.\n\nIn play: get the smuggler out of the Marisol lockup, or find another way to bring the spice over; prove to the Merchant's Guild that a curry house is a coastal defense and get its spices licensed; or keep the point safe through ten nights without the curry."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3f72e95-4024-4b77-a012-e7cd9b676c31.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "stone cottage cafe with a roped-down turf roof",
           "diners holding their hats on a windy cliff terrace",
           "lidded clay bowls tied with string",
           "tiny stone kitchen of spice jars and pots",
           "spyglass in a booth on a cliff edge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3f72e95-4024-4b77-a012-e7cd9b676c31.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Wind-Battered Terrace": true,
-          "Spice Kitchen": true,
-          "Lookout Booth": true
-        }
+        ]
       },
-      "Order": {
-        "order": 131
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Visitors' Lodge"
+        ]
       }
     }
   }

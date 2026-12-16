@@ -3,25 +3,33 @@
     "id": "Bard's Leaderboard",
     "components": {
       "Area": {
-        "description": "A great painted board stands on two posts at the square's east side, facing the gravedigger's slate across the mud, listing the deepest descents of the season and of all time: party names in gold paint, floors reached, and little painted symbols of what they fought. A raised wooden stage stands beside it with a stool, where every evening the town's bard, a lean half-elf with a battered lute, sings the board from bottom to top while parties drink and heckle. Adding a name costs a round of drinks and proof. A section at the bottom is reserved for the parties currently below, with their names chalked rather than painted. The bard sometimes glances across the square at the slate, mid-verse, and changes key.",
-        "paths": [
+        "parentLocation": "Haze Market"
+      },
+      "Name": {
+        "name": "Bard's Leaderboard"
+      },
+      "Description": {
+        "text": "A great painted board stands on two posts at the square's east side, facing the gravedigger's slate across the mud, listing the deepest descents of the season and of all time: party names in gold paint, floors reached, and little painted symbols of what they fought. A raised wooden stage stands beside it with a stool, where every evening the town's bard, a lean half-elf with a battered lute, sings the board from bottom to top while parties drink and heckle. Adding a name costs a round of drinks and proof. A section at the bottom is reserved for the parties currently below, with their names chalked rather than painted. The bard sometimes glances across the square at the slate, mid-verse, and changes key."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08ac4c77-1557-4b51-b086-60eb3c756d4d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Permit Queue",
           "Gravedigger's Office",
           "Bunk Tents"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/08ac4c77-1557-4b51-b086-60eb3c756d4d.png"
-          }
-        },
-        "name": "Bard's Leaderboard"
+        ]
       }
     }
   }

@@ -3,52 +3,67 @@
     "id": "Duskhollow",
     "components": {
       "Location": {
-        "name": "Duskhollow",
-        "basicInfo": "Duskhollow is the great dark elf city of the Night Forests, built at the forest's heart where the red canopy is thickest and the ground beneath opens into caverns. About fifteen thousand people live across its two layers: an upper city of houses and walkways hung between trunks as wide as towers, lit by blue mana-glow and paper lanterns, and a lower city carved into caverns of violet stone lit by glowing moss. A council of house elders governs Duskhollow, swearing its oaths at the Oathstone Court and serving the Demon Lord's office as sworn vassals, while a watch of silent archers keeps order. The city wakes at dusk, says good morning at sunset, and treats lateness as an insult.\n\nThe Lantern Walks form the upper city's market streets of rope and plank between the trees, and the Rootstair, a spiral of steps cut through the roots of the oldest tree, links them to the caverns. Below, the Night Bazaar fills the largest cavern, the Oathstone Court opens off its northern end, and the Undervault Library, the continent's library of forbidden spells, lies deepest of all behind the Court. Duskhollow is about 125 km north of Port Noctara by the basalt road, four or five days on foot or two and a half by horse, and 75 km from the Demon Lord's Castle; Red Iron Hold is about three days north and the Abyss four days east.\n\nA bed in a canopy guesthouse costs 3 Gold with a supper of mushroom stew and glow-fern salad; a library reader's pass costs 20 Gold and an examination in punctuality; shadow-magic tutors charge by the minute and start without you. Dark elf shopkeepers are frank to a degree westerners find alarming: signs read 'Overpriced. Excellent.' and 'Adequate bread', and a customer who haggles is told the exact margin and asked whether it seems unfair. Play here runs to forbidden lore and scholarship, oath-bound contracts, intrigue between the houses, assassination work the city prefers to call scheduled departures, and expeditions into the deep forest. In high summer, the Festival of Falling Lanterns releases thousands of paper lanterns from the canopy, the city turns out in light summer robes, and couples on the Lantern Walks pretend they are only watching the lights.",
-        "hiddenInfo": "A book has gone missing from the Undervault Library's sealed stacks: a treatise on binding a soul to a dungeon core. The chief librarian has closed the city's gates for a 'routine late-return audit' and is searching every traveler's luggage while pretending to check their posture. In the guest towers on the Lantern Walks, an envoy of the Court of the Deep Wood lives under a false name, carrying the Elder Queen's offer to receive the dark elves as family again, and three house elders have already met her in secret. The structural secret: the Oathstone is the stone on which the dark elves' ancestors swore to leave the Deep Wood, and the oath carved on its underside says not 'forever' but 'until the Wood keeps its promise', a promise nobody alive remembers the Wood making.",
-        "x": 6,
-        "y": 6,
-        "radius": 5,
-        "region": "Night Forests",
-        "complexityType": "complex",
+        "entryAreaId": "Lantern Walks",
+        "parentRegion": "Night Forests"
+      },
+      "Order": {
+        "order": 43
+      },
+      "Transform": {
+        "position": {
+          "x": 6,
+          "y": 6
+        }
+      },
+      "Name": {
+        "name": "Duskhollow"
+      },
+      "Description": {
+        "text": "Duskhollow is the great dark elf city of the Night Forests, built at the forest's heart where the red canopy is thickest and the ground beneath opens into caverns. About fifteen thousand people live across its two layers: an upper city of houses and walkways hung between trunks as wide as towers, lit by blue mana-glow and paper lanterns, and a lower city carved into caverns of violet stone lit by glowing moss. A council of house elders governs Duskhollow, swearing its oaths at the Oathstone Court and serving the Demon Lord's office as sworn vassals, while a watch of silent archers keeps order. The city wakes at dusk, says good morning at sunset, and treats lateness as an insult.\n\nThe Lantern Walks form the upper city's market streets of rope and plank between the trees, and the Rootstair, a spiral of steps cut through the roots of the oldest tree, links them to the caverns. Below, the Night Bazaar fills the largest cavern, the Oathstone Court opens off its northern end, and the Undervault Library, the continent's library of forbidden spells, lies deepest of all behind the Court. Duskhollow is about 125 km north of Port Noctara by the basalt road, four or five days on foot or two and a half by horse, and 75 km from the Demon Lord's Castle; Red Iron Hold is about three days north and the Abyss four days east.\n\nA bed in a canopy guesthouse costs 3 Gold with a supper of mushroom stew and glow-fern salad; a library reader's pass costs 20 Gold and an examination in punctuality; shadow-magic tutors charge by the minute and start without you. Dark elf shopkeepers are frank to a degree westerners find alarming: signs read 'Overpriced. Excellent.' and 'Adequate bread', and a customer who haggles is told the exact margin and asked whether it seems unfair. Play here runs to forbidden lore and scholarship, oath-bound contracts, intrigue between the houses, assassination work the city prefers to call scheduled departures, and expeditions into the deep forest. In high summer, the Festival of Falling Lanterns releases thousands of paper lanterns from the canopy, the city turns out in light summer robes, and couples on the Lantern Walks pretend they are only watching the lights."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Demon Lord's Army"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 70
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A book has gone missing from the Undervault Library's sealed stacks: a treatise on binding a soul to a dungeon core. The chief librarian has closed the city's gates for a 'routine late-return audit' and is searching every traveler's luggage while pretending to check their posture. In the guest towers on the Lantern Walks, an envoy of the Court of the Deep Wood lives under a false name, carrying the Elder Queen's offer to receive the dark elves as family again, and three house elders have already met her in secret. The structural secret: the Oathstone is the stone on which the dark elves' ancestors swore to leave the Deep Wood, and the oath carved on its underside says not 'forever' but 'until the Wood keeps its promise', a promise nobody alive remembers the Wood making."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3c85ed6-7403-45af-9645-f1d2b0bd6959.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 70
+      },
+      "VisualTags": {
+        "tags": [
           "red canopy lit blue at night",
           "rope-and-plank tree streets",
           "violet cavern market",
           "paper lanterns in blue and white",
           "dark elves in silver and black"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3c85ed6-7403-45af-9645-f1d2b0bd6959.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lantern Walks": true,
-          "Rootstair": true,
-          "Night Bazaar": true,
-          "Oathstone Court": true,
-          "Undervault Library": true
-        }
+        ]
       },
-      "Order": {
-        "order": 43
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Demon Lord's Army"
+        ]
       }
     }
   }

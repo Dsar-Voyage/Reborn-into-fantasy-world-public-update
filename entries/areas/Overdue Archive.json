@@ -3,25 +3,33 @@
     "id": "Overdue Archive",
     "components": {
       "Area": {
-        "description": "Floors eleven to twenty: these narrower, darker stacks form a maze where every book is one that was borrowed and never returned, now come home angry. They hunt their borrowers in flocks (B), flapping on their covers like bats and cutting with their page edges, and a returned book of the same title calms them. Ink wraiths (B) seep out of overturned inkpots and drown people in black. Fine notices are pasted on every wall, some centuries old, and the dust lies deep. A borrower whose card is overdue cannot leave these floors by the stairs until the book is returned. Past parties' lost luggage lies in heaps: packs, boots, a lute. The air smells of mold and old glue, and pages whisper the names of people who owe.",
-        "paths": [
+        "parentLocation": "The Endless Stacks"
+      },
+      "Name": {
+        "name": "Overdue Archive"
+      },
+      "Description": {
+        "text": "Floors eleven to twenty: these narrower, darker stacks form a maze where every book is one that was borrowed and never returned, now come home angry. They hunt their borrowers in flocks (B), flapping on their covers like bats and cutting with their page edges, and a returned book of the same title calms them. Ink wraiths (B) seep out of overturned inkpots and drown people in black. Fine notices are pasted on every wall, some centuries old, and the dust lies deep. A borrower whose card is overdue cannot leave these floors by the stairs until the book is returned. Past parties' lost luggage lies in heaps: packs, boots, a lute. The air smells of mold and old glue, and pages whisper the names of people who owe."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09cedfff-8707-43af-b795-d08f0b92a8a7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Circulation Desk",
           "Reading Room of Silence",
           "Stacks Without End"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/09cedfff-8707-43af-b795-d08f0b92a8a7.png"
-          }
-        },
-        "name": "Overdue Archive"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Training Grounds",
     "components": {
       "Area": {
-        "description": "Behind the Grand Lecture Hall spreads a wide field of packed sand and scorched stone under a dome of shimmering wards rated to Advanced tier. Dueling rings are chalked across the ground, straw golems serve as targets, a healer's tent waits at the sideline, and the Tournament ladder is painted on the wall. At one end lies a spring-fed stone pool with marble steps and rune-cut edges, its deep end glowing faint blue, beside changing pavilions with separate doors and a shaded examiners' pavilion. The wards soften the light of the open sky. Practice runs from dawn and duels fill the evening; spells crack, burnt sand stings the nose, and a professor times chants with a sand-glass.",
-        "paths": [
+        "parentLocation": "aqI3gETC"
+      },
+      "Name": {
+        "name": "Training Grounds"
+      },
+      "Description": {
+        "text": "Behind the Grand Lecture Hall spreads a wide field of packed sand and scorched stone under a dome of shimmering wards rated to Advanced tier. Dueling rings are chalked across the ground, straw golems serve as targets, a healer's tent waits at the sideline, and the Tournament ladder is painted on the wall. At one end lies a spring-fed stone pool with marble steps and rune-cut edges, its deep end glowing faint blue, beside changing pavilions with separate doors and a shaded examiners' pavilion. The wards soften the light of the open sky. Practice runs from dawn and duels fill the evening; spells crack, burnt sand stings the nose, and a professor times chants with a sand-glass."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bff0a320-d244-413a-b482-1d5b65901542.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grand Lecture Hall",
           "Dormitory",
           "Headmaster's Tower"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bff0a320-d244-413a-b482-1d5b65901542.png"
-          }
-        },
-        "name": "Training Grounds"
+        ]
       }
     }
   }

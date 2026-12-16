@@ -3,24 +3,32 @@
     "id": "Will-Light Pools",
     "components": {
       "Area": {
-        "description": "A spread of still pools lies in the fen's west, round and dark between islands of moss and bog cotton, their water black and deep beneath a thin, clear surface. By day the pools look peaceful, with dragonflies, lily pads and a heron. At dusk pale lights rise from the pools one by one, fist-sized, soft white lamps that float at chest height and drift slowly west in a line, always the same line, as though walking a road. Walkers who follow them step off the firm moss into the pools. The lights are D rank, do not attack, and cannot be swatted. An old marker post stands half underwater at the largest pool's edge, carved with a cutter's sickle.",
-        "paths": [
+        "parentLocation": "Bog Troll Fen"
+      },
+      "Name": {
+        "name": "Will-Light Pools"
+      },
+      "Description": {
+        "text": "A spread of still pools lies in the fen's west, round and dark between islands of moss and bog cotton, their water black and deep beneath a thin, clear surface. By day the pools look peaceful, with dragonflies, lily pads and a heron. At dusk pale lights rise from the pools one by one, fist-sized, soft white lamps that float at chest height and drift slowly west in a line, always the same line, as though walking a road. Walkers who follow them step off the firm moss into the pools. The lights are D rank, do not attack, and cannot be swatted. An old marker post stands half underwater at the largest pool's edge, carved with a cutter's sickle."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42e8005d-7cd8-4452-bb7a-12b291572b20.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sinking Causeway",
           "Troll's Larder"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42e8005d-7cd8-4452-bb7a-12b291572b20.png"
-          }
-        },
-        "name": "Will-Light Pools"
+        ]
       }
     }
   }

@@ -3,26 +3,34 @@
     "id": "Labyrinth Rings",
     "components": {
       "Area": {
-        "description": "The maze's body consists of concentric rings of gray stone walls three times a minotaur's height, the passages between them barely wide enough for two abreast, turning, branching and dead-ending under a strip of purple sky. The walls shift after every mana storm with a grinding heard from the gate. Threads of every color run along the passages, knotted to wall pins, crossing and tangling. Minotaurs (B) patrol the outer rings with great axes, following threads; labyrinth golems (B) step out of the walls; stone bulls (B) charge down long straights. Pressure stones drop portcullises. Dead ends hold mimics and the old camps of lost parties. The chalk marks on the walls are mostly wrong.",
-        "paths": [
+        "parentLocation": "The Horned Maze"
+      },
+      "Name": {
+        "name": "Labyrinth Rings"
+      },
+      "Description": {
+        "text": "The maze's body consists of concentric rings of gray stone walls three times a minotaur's height, the passages between them barely wide enough for two abreast, turning, branching and dead-ending under a strip of purple sky. The walls shift after every mana storm with a grinding heard from the gate. Threads of every color run along the passages, knotted to wall pins, crossing and tangling. Minotaurs (B) patrol the outer rings with great axes, following threads; labyrinth golems (B) step out of the walls; stone bulls (B) charge down long straights. Pressure stones drop portcullises. Dead ends hold mimics and the old camps of lost parties. The chalk marks on the walls are mostly wrong."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7bde75f2-7d0c-4874-a08f-e773ce0eb226.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Horned Gate",
           "Arena of Echoes",
           "Minotaur Pens",
           "Thread-Spool Shrine"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7bde75f2-7d0c-4874-a08f-e773ce0eb226.png"
-          }
-        },
-        "name": "Labyrinth Rings"
+        ]
       }
     }
   }

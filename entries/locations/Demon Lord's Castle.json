@@ -3,54 +3,69 @@
     "id": "Demon Lord's Castle",
     "components": {
       "Location": {
-        "name": "Demon Lord's Castle",
-        "basicInfo": "The Demon Lord's Castle is the seat of the Demon Lord's office and the capital of the Demon Continent, a fortress of black basalt on a plateau above the licensed western port, four days east of Marisol by ship. The office and its Army run the castle, and their sign crowns every tower: crimson banners with the current Lord's sigil, changed whenever the office changes hands. Below spreads a fortress city of black stone, with walls manned by soldiers of a dozen races, gardens that glow blue at night with mana-fed plants under a violet dusk and a red moon, and a Throne Hall that holds open court on the Night of the Red Moon. Verdanian sermons call it the heart of darkness; its kitchens serve the best and strangest food a Visitor has ever eaten.\n\nA single switchback road climbs the plateau from the port to the gate; the Army's teleport circle serves licensed users. Inside, the Barracks fill the outer ward with drill yards and stables, the Dark Gardens occupy the inner ward around a hot spring, and the keep rises from the plateau's edge with the Throne Hall at its heart and the War Council Chamber above it. The Castle Dungeons are cut into the rock beneath the keep. The Demon Lord's Writ opens every door; a westerner without one is a guest under courteous, firm escort. Visitors who chose the east are welcomed at the gate and asked their level before their name; Church agents are turned away or admitted and watched, as the Lord's mood dictates.\n\nThe castle runs on posted notices, forms and fair dealing. A recruiting desk in the Barracks enlists anyone of any race at level 20 or above, with a first pay of 20 Gold and rations; a bed at the fortress city's Army waystation costs 2 Gold; a meal of volcanic-spice stew from the outer ward's canteen costs 1 Gold; the hot springs are free to anyone on the Army's books, baths here being ordinary rather than a luxury. Petitioners bring cases to open court, officers' posts can be won by challenge in the drill yard, and a licensed Adventurer's Guild clerk from the port Hall handles bounties.\n\nDrill cadence starts at dawn and the barracks forge rings all day. Morning brings petitioners queuing at the keep with gifts and gardeners tending glowing vines in the inner ward. At midday oni wrestle in the yard for an audience and a betting board. Evening centers on the mess, where demons, beastkin, dark elves, mindful undead and a few human defectors eat the same stew, off-duty soldiers in bath robes sit at the spring's edge, and the staff slime rolls through the corridors with the day's reports. The current Demon Lord, the Demon Generals' council and their officers, vampire nobles of the old houses, cooks, a hot-spring attendant, Visitors who came east and petitioners from every valley town all pass through. A Verdanian here is a curiosity, a guest and a possible spy at once.",
-        "hiddenInfo": "A Demon General is building a faction to challenge for the office and has begun recruiting officers with promises of a march west; the War Council votes on the General's proposal at the next Red Moon. The staff slime reports in person to the Lord on both the General and the Lord, but has not yet told the Lord everything. The current Lord has met the western Hero twice in secret and has found the Hero reasonable. The captured Verdanian Hero of thirty years ago lives in the Dark Gardens' guest house, has refused three offers of return, and knows what the Church's sealed book says. The Castle Dungeons hold a Syndicate broker caught smuggling abducted Visitors, who is trading names for comfort, and a Church Inquisitor who came to kill the Lord and is now arguing theology with the undead chaplain and losing. The General staff's century-old strategy, however, is never to invade the west at all.",
-        "x": -25,
-        "y": 36,
-        "radius": 5,
-        "region": "Basalt Coast",
-        "complexityType": "complex",
+        "entryAreaId": "Throne Hall",
+        "parentRegion": "Basalt Coast"
+      },
+      "Order": {
+        "order": 6
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": 36
+        }
+      },
+      "Name": {
+        "name": "Demon Lord's Castle"
+      },
+      "Description": {
+        "text": "The Demon Lord's Castle is the seat of the Demon Lord's office and the capital of the Demon Continent, a fortress of black basalt on a plateau above the licensed western port, four days east of Marisol by ship. The office and its Army run the castle, and their sign crowns every tower: crimson banners with the current Lord's sigil, changed whenever the office changes hands. Below spreads a fortress city of black stone, with walls manned by soldiers of a dozen races, gardens that glow blue at night with mana-fed plants under a violet dusk and a red moon, and a Throne Hall that holds open court on the Night of the Red Moon. Verdanian sermons call it the heart of darkness; its kitchens serve the best and strangest food a Visitor has ever eaten.\n\nA single switchback road climbs the plateau from the port to the gate; the Army's teleport circle serves licensed users. Inside, the Barracks fill the outer ward with drill yards and stables, the Dark Gardens occupy the inner ward around a hot spring, and the keep rises from the plateau's edge with the Throne Hall at its heart and the War Council Chamber above it. The Castle Dungeons are cut into the rock beneath the keep. The Demon Lord's Writ opens every door; a westerner without one is a guest under courteous, firm escort. Visitors who chose the east are welcomed at the gate and asked their level before their name; Church agents are turned away or admitted and watched, as the Lord's mood dictates.\n\nThe castle runs on posted notices, forms and fair dealing. A recruiting desk in the Barracks enlists anyone of any race at level 20 or above, with a first pay of 20 Gold and rations; a bed at the fortress city's Army waystation costs 2 Gold; a meal of volcanic-spice stew from the outer ward's canteen costs 1 Gold; the hot springs are free to anyone on the Army's books, baths here being ordinary rather than a luxury. Petitioners bring cases to open court, officers' posts can be won by challenge in the drill yard, and a licensed Adventurer's Guild clerk from the port Hall handles bounties.\n\nDrill cadence starts at dawn and the barracks forge rings all day. Morning brings petitioners queuing at the keep with gifts and gardeners tending glowing vines in the inner ward. At midday oni wrestle in the yard for an audience and a betting board. Evening centers on the mess, where demons, beastkin, dark elves, mindful undead and a few human defectors eat the same stew, off-duty soldiers in bath robes sit at the spring's edge, and the staff slime rolls through the corridors with the day's reports. The current Demon Lord, the Demon Generals' council and their officers, vampire nobles of the old houses, cooks, a hot-spring attendant, Visitors who came east and petitioners from every valley town all pass through. A Verdanian here is a curiosity, a guest and a possible spy at once."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Demon Lord's Army",
-          "Black Market Syndicate",
-          "The Visitors' Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 30,
-          "max": 95
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A Demon General is building a faction to challenge for the office and has begun recruiting officers with promises of a march west; the War Council votes on the General's proposal at the next Red Moon. The staff slime reports in person to the Lord on both the General and the Lord, but has not yet told the Lord everything. The current Lord has met the western Hero twice in secret and has found the Hero reasonable. The captured Verdanian Hero of thirty years ago lives in the Dark Gardens' guest house, has refused three offers of return, and knows what the Church's sealed book says. The Castle Dungeons hold a Syndicate broker caught smuggling abducted Visitors, who is trading names for comfort, and a Church Inquisitor who came to kill the Lord and is now arguing theology with the undead chaplain and losing. The General staff's century-old strategy, however, is never to invade the west at all."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e84451d4-93a8-4c4a-97f1-a8fd62e8cf17.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 30,
+        "max": 95
+      },
+      "VisualTags": {
+        "tags": [
           "black basalt fortress",
           "crimson banners",
           "red moon",
           "glowing night gardens",
           "obsidian throne hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e84451d4-93a8-4c4a-97f1-a8fd62e8cf17.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Throne Hall": true,
-          "Barracks": true,
-          "War Council Chamber": true,
-          "Dark Gardens": true,
-          "Castle Dungeons": true
-        }
+        ]
       },
-      "Order": {
-        "order": 6
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Demon Lord's Army",
+          "Black Market Syndicate",
+          "The Visitors' Lodge"
+        ]
       }
     }
   }

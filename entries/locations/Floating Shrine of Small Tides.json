@@ -3,50 +3,67 @@
     "id": "Floating Shrine of Small Tides",
     "components": {
       "Location": {
-        "name": "Floating Shrine of Small Tides",
-        "basicInfo": "The Floating Shrine of Small Tides is a raft shrine of the Goddess, moored in a quiet, willow-lined channel in the southwest of the Silverreed Delta, where fisherfolk come by punt to pray for small tides, good eels and fewer midges, in that order. It lies 17 km south-southeast of Reedwater, half a day by punt down the western channels, and 90 km southwest of Bog Troll Fen, three days through the reeds; Mistwillow Islands are two and a half days north and the Drowned Shrine just under two days east by punt. From Aurelis it is a little under three days by the delta road and a borrowed boat.\n\nThe Holy Church of the Goddess holds the shrine and a lizardfolk priestess keeps it: she lives aboard, sweeps the deck, hears prayers in two languages and rings the tide bell at every turn of the water, high and low, day and night, four times a day. In twenty-two years she has never been late, which the Church in Aurelis notes with admiration and the fisherfolk with relief. A prayer costs nothing; an offering is a copper or a fish; a blessing of nets is 1 Gold, a tide-reckoning charm of knotted reed 2 Gold, and holy water 5 Gold a flask, sent down from Reedwater by barge.\n\nThe shrine is famous for its statue and its net. The statue, carved in pale driftwood and painted blue, shows the Goddess holding an eel, with an expression the carver described as apologetic and the fisherfolk describe as accurate. Offerings go in a net hung over the raft's side for the channel's eels: an offering eaten quickly is a prayer heard, while one left floating is a prayer under consideration. The priestess keeps a slate of the day's offerings and how fast they went. Small tides here really are small, which the fisherfolk credit to the bell, and the tidal flooding that soaks the delta hamlets every autumn has not reached this channel in living memory.\n\nAt the shrine, visitors meet the priestess, fisherfolk families poling in at dusk with a fish, eel-smokers asking for a good season, pilgrims who have come a long way to see a statue of the Goddess with an eel, and the occasional Visitor who stands in front of the statue for a long time without speaking and then offers something from their own world. Giant leeches and marsh slimes at F rank work the channel edges, and an eel swarm of E rank lives under the raft and treats the offering net as its dinner table. This month the mooring rope has twice been cut cleanly in the night, and twice the shrine drifted half a league east toward the Drowned Shrine before the priestess woke and stopped it. Someone wants it gone, or somewhere, and she now sleeps beside the mooring post with a boat hook.",
-        "hiddenInfo": "Happening now: the mooring will be cut again within three nights, at the turn of the midnight tide. The cutter swims up the channel from the east, works with a fish spear, and has left two things on the raft each time: wet webbed footprints on the deck, and an offering in the net, a small silver pilgrim's badge three centuries old, which the eels did not eat.\n\nStructural: the cutter is the Drowned Shrine's awakened frog-man, the Visitor the Goddess placed in the wrong body, who has spent months croaking hymns at parties in the Croaking Gallery to tell the parties that it is a person. The lizardfolk priestess is the only priest in the delta who speaks a croaking language, and the frog-man is trying to bring the shrine to the Drowned Shrine, priestess and statue together, so that someone holy will finally hear it. The badges come from the Drowned Shrine's Relic Chamber. The second secret is the bell. It does keep the tides small: its tone, rung at every turn, was blessed by the Goddess in person when she appeared to a lizardfolk fisher two centuries ago holding an eel she had apparently caught by mistake, and if it stops ringing at the turns, or rings elsewhere, the next spring tide will come up this channel in full and flood fisherfolk hamlets that never had to build high. The Goddess, asked about it, would apologize.\n\nIn play: lie in wait at the mooring post for the midnight cutter and work out what a frog-man is trying to say; escort the priestess and her bell to the Drowned Shrine and back between two turns of the tide; or find out why the eels will not eat a silver badge.",
-        "x": -37,
-        "y": -36,
-        "radius": 2,
-        "region": "Silverreed Delta",
-        "complexityType": "simple",
+        "entryAreaId": "Prayer Raft",
+        "parentRegion": "Silverreed Delta"
+      },
+      "Order": {
+        "order": 140
+      },
+      "Transform": {
+        "position": {
+          "x": -37,
+          "y": -36
+        }
+      },
+      "Name": {
+        "name": "Floating Shrine of Small Tides"
+      },
+      "Description": {
+        "text": "The Floating Shrine of Small Tides is a raft shrine of the Goddess, moored in a quiet, willow-lined channel in the southwest of the Silverreed Delta, where fisherfolk come by punt to pray for small tides, good eels and fewer midges, in that order. It lies 17 km south-southeast of Reedwater, half a day by punt down the western channels, and 90 km southwest of Bog Troll Fen, three days through the reeds; Mistwillow Islands are two and a half days north and the Drowned Shrine just under two days east by punt. From Aurelis it is a little under three days by the delta road and a borrowed boat.\n\nThe Holy Church of the Goddess holds the shrine and a lizardfolk priestess keeps it: she lives aboard, sweeps the deck, hears prayers in two languages and rings the tide bell at every turn of the water, high and low, day and night, four times a day. In twenty-two years she has never been late, which the Church in Aurelis notes with admiration and the fisherfolk with relief. A prayer costs nothing; an offering is a copper or a fish; a blessing of nets is 1 Gold, a tide-reckoning charm of knotted reed 2 Gold, and holy water 5 Gold a flask, sent down from Reedwater by barge.\n\nThe shrine is famous for its statue and its net. The statue, carved in pale driftwood and painted blue, shows the Goddess holding an eel, with an expression the carver described as apologetic and the fisherfolk describe as accurate. Offerings go in a net hung over the raft's side for the channel's eels: an offering eaten quickly is a prayer heard, while one left floating is a prayer under consideration. The priestess keeps a slate of the day's offerings and how fast they went. Small tides here really are small, which the fisherfolk credit to the bell, and the tidal flooding that soaks the delta hamlets every autumn has not reached this channel in living memory.\n\nAt the shrine, visitors meet the priestess, fisherfolk families poling in at dusk with a fish, eel-smokers asking for a good season, pilgrims who have come a long way to see a statue of the Goddess with an eel, and the occasional Visitor who stands in front of the statue for a long time without speaking and then offers something from their own world. Giant leeches and marsh slimes at F rank work the channel edges, and an eel swarm of E rank lives under the raft and treats the offering net as its dinner table. This month the mooring rope has twice been cut cleanly in the night, and twice the shrine drifted half a league east toward the Drowned Shrine before the priestess woke and stopped it. Someone wants it gone, or somewhere, and she now sleeps beside the mooring post with a boat hook."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Holy Church of the Goddess"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 18
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the mooring will be cut again within three nights, at the turn of the midnight tide. The cutter swims up the channel from the east, works with a fish spear, and has left two things on the raft each time: wet webbed footprints on the deck, and an offering in the net, a small silver pilgrim's badge three centuries old, which the eels did not eat.\n\nStructural: the cutter is the Drowned Shrine's awakened frog-man, the Visitor the Goddess placed in the wrong body, who has spent months croaking hymns at parties in the Croaking Gallery to tell the parties that it is a person. The lizardfolk priestess is the only priest in the delta who speaks a croaking language, and the frog-man is trying to bring the shrine to the Drowned Shrine, priestess and statue together, so that someone holy will finally hear it. The badges come from the Drowned Shrine's Relic Chamber. The second secret is the bell. It does keep the tides small: its tone, rung at every turn, was blessed by the Goddess in person when she appeared to a lizardfolk fisher two centuries ago holding an eel she had apparently caught by mistake, and if it stops ringing at the turns, or rings elsewhere, the next spring tide will come up this channel in full and flood fisherfolk hamlets that never had to build high. The Goddess, asked about it, would apologize.\n\nIn play: lie in wait at the mooring post for the midnight cutter and work out what a frog-man is trying to say; escort the priestess and her bell to the Drowned Shrine and back between two turns of the tide; or find out why the eels will not eat a silver badge."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71b5d23c-b028-4cad-aba9-63c3b0079a32.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 18
+      },
+      "VisualTags": {
+        "tags": [
           "raft shrine on a willow channel",
           "driftwood Goddess statue holding an eel",
           "bronze tide bell on a post",
           "offering net with eels beneath",
           "lizardfolk priestess with a boat hook"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/71b5d23c-b028-4cad-aba9-63c3b0079a32.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Prayer Raft": true,
-          "Tide Bell": true,
-          "Offering Net": true
-        }
+        ]
       },
-      "Order": {
-        "order": 140
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Holy Church of the Goddess"
+        ]
       }
     }
   }

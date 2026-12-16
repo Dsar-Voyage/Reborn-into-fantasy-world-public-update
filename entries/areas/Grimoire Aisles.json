@@ -3,25 +3,33 @@
     "id": "Grimoire Aisles",
     "components": {
       "Area": {
-        "description": "Floors one to ten: aisle after aisle of tall black shelves stretches under hanging green-glass lamps, every shelf packed with grimoires bound in leather, scale and stranger hides, each chained to the rails. The chained grimoires (C) snap open as people pass and bite, and some cast what is written in them. Dog-sized bookworms (C) burrow through the lower shelves and leave tunnels of chewed paper. Ladders on rails slide by themselves. Pressure plates under the carpet ring a bell that brings the shushing guardians from the Reading Room. Paper drifts in the air like snow. A good aisle gives up loose spell pages and skill notes worth 20 to 200 Gold. The aisle numbers are painted on every shelf end but do not run in order.",
-        "paths": [
+        "parentLocation": "The Endless Stacks"
+      },
+      "Name": {
+        "name": "Grimoire Aisles"
+      },
+      "Description": {
+        "text": "Floors one to ten: aisle after aisle of tall black shelves stretches under hanging green-glass lamps, every shelf packed with grimoires bound in leather, scale and stranger hides, each chained to the rails. The chained grimoires (C) snap open as people pass and bite, and some cast what is written in them. Dog-sized bookworms (C) burrow through the lower shelves and leave tunnels of chewed paper. Ladders on rails slide by themselves. Pressure plates under the carpet ring a bell that brings the shushing guardians from the Reading Room. Paper drifts in the air like snow. A good aisle gives up loose spell pages and skill notes worth 20 to 200 Gold. The aisle numbers are painted on every shelf end but do not run in order."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/35f31dcf-009a-438a-94e4-2f9f2a1a44f2.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Circulation Desk",
           "Reading Room of Silence",
           "Study Carrel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/35f31dcf-009a-438a-94e4-2f9f2a1a44f2.png"
-          }
-        },
-        "name": "Grimoire Aisles"
+        ]
       }
     }
   }

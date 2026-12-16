@@ -3,23 +3,31 @@
     "id": "Gatehouse",
     "components": {
       "Area": {
-        "description": "The squat twin-towered gatehouse is built of gray limestone, with a drawbridge over a dry ditch, an oak gate banded in iron and the Order's silver stag freshly painted over the arch. Two sentries in polished plate and white tabards greet every visitor with a salute, a smile and the words 'Nothing to report', in unison, then ask for a name and write it very neatly in a ledger. A brass bell in the passage is rung exactly on the hour. Window boxes of red peppers are a new addition to the gatehouse sills. Traffic is light: a supply cart every few days, a lost goatherd, and visitors waiting for their guided tour.",
-        "paths": [
-          "Parade Yard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6099e46b-39b0-495e-b37c-6c9cc2eda4ca.png"
-          }
-        },
+        "parentLocation": "Fort Greywatch"
+      },
+      "Name": {
         "name": "Greywatch Gatehouse"
+      },
+      "Description": {
+        "text": "The squat twin-towered gatehouse is built of gray limestone, with a drawbridge over a dry ditch, an oak gate banded in iron and the Order's silver stag freshly painted over the arch. Two sentries in polished plate and white tabards greet every visitor with a salute, a smile and the words 'Nothing to report', in unison, then ask for a name and write it very neatly in a ledger. A brass bell in the passage is rung exactly on the hour. Window boxes of red peppers are a new addition to the gatehouse sills. Traffic is light: a supply cart every few days, a lost goatherd, and visitors waiting for their guided tour."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6099e46b-39b0-495e-b37c-6c9cc2eda4ca.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Parade Yard"
+        ]
       }
     }
   }

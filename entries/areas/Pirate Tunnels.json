@@ -3,24 +3,32 @@
     "id": "Pirate Tunnels",
     "components": {
       "Area": {
-        "description": "A maze of narrow tunnels lies behind a rockfall off the Hidden Dock, cut by the sea and widened by pirates three centuries ago, with tide pools in the low places and old rope rails rotted to threads. Faded carvings of a ship and a crowned skull mark the true way, while false carvings mark the rest. Cave bats crowd the ceilings, giant crabs and rock slimes lurk in the pools, and mimic sea chests wait at the dead ends. Farther in, pirate skeletons still stand their watches with rusted cutlasses and salute whoever gives the right signal. The sound of the sea comes from every direction and none.",
-        "paths": [
+        "parentLocation": "Smugglers' Grotto"
+      },
+      "Name": {
+        "name": "Pirate Tunnels"
+      },
+      "Description": {
+        "text": "A maze of narrow tunnels lies behind a rockfall off the Hidden Dock, cut by the sea and widened by pirates three centuries ago, with tide pools in the low places and old rope rails rotted to threads. Faded carvings of a ship and a crowned skull mark the true way, while false carvings mark the rest. Cave bats crowd the ceilings, giant crabs and rock slimes lurk in the pools, and mimic sea chests wait at the dead ends. Farther in, pirate skeletons still stand their watches with rusted cutlasses and salute whoever gives the right signal. The sound of the sea comes from every direction and none."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb8385f3-25fb-4551-a448-1bbf4b24eb73.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Hidden Dock",
           "Lost Pirate Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb8385f3-25fb-4551-a448-1bbf4b24eb73.png"
-          }
-        },
-        "name": "Pirate Tunnels"
+        ]
       }
     }
   }

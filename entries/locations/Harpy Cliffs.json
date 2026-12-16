@@ -3,50 +3,67 @@
     "id": "Harpy Cliffs",
     "components": {
       "Location": {
-        "name": "Harpy Cliffs",
-        "basicInfo": "The Harpy Cliffs are a long run of white chalk sea cliffs on the Sunward Coast west-southwest of Port Town Marisol, less than a day away by cart or a day on foot, and three days' walk from Hajimari Village to the west. They are home to the coast's harpy colony, which nests in screaming hundreds on the sea stacks and spends the day stealing anything that glitters from the road above. The Adventurer's Guild posts its work at the Trailhead, where the coast road meets the clifftop; from there the Cliff Path zigzags down the face to a shingle cove and back up to the Hoard Ledges, the colony's treasure shelves beneath the highest overhang.\n\nHarpies are D rank, with a C-rank matriarch who rarely comes down, while giant crabs and cave bats (E) haunt the lower path. Harpy Feathers sell at 2 Gold a bundle and a D core at 25, but the steady money is in the hoard: owners pay to recover rings, spectacles, Guild Cards and, according to the current board, one false tooth with a gold inlay, 15 Gold reward, no questions asked. Culls are rare because harpies rarely kill; the posted advice is to tie down anything shiny and never answer a voice from the edge. The colony mimics voices perfectly, and this year it has learned to cry 'I found soy sauce!' in a Visitor's accent, which has worked on four Visitors so far.\n\nThe cove at the bottom of the path is a crescent of white shingle and clear green water where Marisol's beach trainees come on summer rest days to swim, picnic and lose their sunhats to the flock.",
-        "hiddenInfo": "Happening now: two weeks ago the flock robbed a jeweler's courier on the coast road and carried off a small blue velvet box. It holds the Crown Prince's betrothal ring, to be presented at the next ball in Aurelis; the jeweler has told nobody and has posted an anonymous 400 Gold reward on the Trailhead board for 'a ring in a blue box'. Two noble houses that want the engagement broken would pay more to have the ring stay lost, and one has an agent on the coast road. Structural: the colony is centuries old, and its oldest songs are perfect copies of voices long dead. Among them, sung at dusk by the matriarch, is the voice of a shipwrecked Visitor captain calling out a password in a language nobody on this coast speaks—the word that opens the Lost Pirate Vault under Smugglers' Grotto.",
-        "x": -15,
-        "y": 8,
-        "radius": 4,
-        "region": "Sunward Coast",
-        "complexityType": "wilderness",
+        "entryAreaId": "Trailhead",
+        "parentRegion": "Sunward Coast"
+      },
+      "Order": {
+        "order": 19
+      },
+      "Transform": {
+        "position": {
+          "x": -15,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "Harpy Cliffs"
+      },
+      "Description": {
+        "text": "The Harpy Cliffs are a long run of white chalk sea cliffs on the Sunward Coast west-southwest of Port Town Marisol, less than a day away by cart or a day on foot, and three days' walk from Hajimari Village to the west. They are home to the coast's harpy colony, which nests in screaming hundreds on the sea stacks and spends the day stealing anything that glitters from the road above. The Adventurer's Guild posts its work at the Trailhead, where the coast road meets the clifftop; from there the Cliff Path zigzags down the face to a shingle cove and back up to the Hoard Ledges, the colony's treasure shelves beneath the highest overhang.\n\nHarpies are D rank, with a C-rank matriarch who rarely comes down, while giant crabs and cave bats (E) haunt the lower path. Harpy Feathers sell at 2 Gold a bundle and a D core at 25, but the steady money is in the hoard: owners pay to recover rings, spectacles, Guild Cards and, according to the current board, one false tooth with a gold inlay, 15 Gold reward, no questions asked. Culls are rare because harpies rarely kill; the posted advice is to tie down anything shiny and never answer a voice from the edge. The colony mimics voices perfectly, and this year it has learned to cry 'I found soy sauce!' in a Visitor's accent, which has worked on four Visitors so far.\n\nThe cove at the bottom of the path is a crescent of white shingle and clear green water where Marisol's beach trainees come on summer rest days to swim, picnic and lose their sunhats to the flock."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: two weeks ago the flock robbed a jeweler's courier on the coast road and carried off a small blue velvet box. It holds the Crown Prince's betrothal ring, to be presented at the next ball in Aurelis; the jeweler has told nobody and has posted an anonymous 400 Gold reward on the Trailhead board for 'a ring in a blue box'. Two noble houses that want the engagement broken would pay more to have the ring stay lost, and one has an agent on the coast road. Structural: the colony is centuries old, and its oldest songs are perfect copies of voices long dead. Among them, sung at dusk by the matriarch, is the voice of a shipwrecked Visitor captain calling out a password in a language nobody on this coast speaks—the word that opens the Lost Pirate Vault under Smugglers' Grotto."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cc35e40-fa2a-4b0e-a3ec-9fa8897a31a6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "white chalk cliffs over green sea",
           "harpies circling sea stacks",
           "glittering nests of stolen trinkets",
           "zigzag path cut into chalk",
           "shingle cove with parasols"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cc35e40-fa2a-4b0e-a3ec-9fa8897a31a6.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Trailhead": true,
-          "Cliff Path": true,
-          "Hoard Ledges": true
-        }
+        ]
       },
-      "Order": {
-        "order": 19
+      "CircleCollider2D": {
+        "radius": 4
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

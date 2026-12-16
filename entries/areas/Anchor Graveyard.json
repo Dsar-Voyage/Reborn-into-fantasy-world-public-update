@@ -3,24 +3,32 @@
     "id": "Anchor Graveyard",
     "components": {
       "Area": {
-        "description": "The sea floor twenty meters below the canopy is a shoal of black rock and pale sand lit green through the weed, where the kelp's thick stalks rise like a hall's columns. Anchors lie everywhere among the holdfasts, iron and bronze, crusted with coral and shells, their cables trailing up into the dark, some of them centuries old and a few, dull gray under the growth, made of silver. Three fresh wrecks lie on their sides at the forest's eastern edge, their names chiseled off, their holds open and emptied by spawn. Crabs and eels live in the hulls. Divers need a breathing charm or a Water Affinity mage, and a rope back up. The cold is the first hazard, the weed stalks that wrap legs the second and the spawn the third.",
-        "paths": [
+        "parentLocation": "The Kelpwood"
+      },
+      "Name": {
+        "name": "Anchor Graveyard"
+      },
+      "Description": {
+        "text": "The sea floor twenty meters below the canopy is a shoal of black rock and pale sand lit green through the weed, where the kelp's thick stalks rise like a hall's columns. Anchors lie everywhere among the holdfasts, iron and bronze, crusted with coral and shells, their cables trailing up into the dark, some of them centuries old and a few, dull gray under the growth, made of silver. Three fresh wrecks lie on their sides at the forest's eastern edge, their names chiseled off, their holds open and emptied by spawn. Crabs and eels live in the hulls. Divers need a breathing charm or a Water Affinity mage, and a rope back up. The cold is the first hazard, the weed stalks that wrap legs the second and the spawn the third."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/935ffc03-7bba-4d10-a1d6-42b4d60e2604.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelp Canopy",
           "Kelpwood Spawn Beds"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/935ffc03-7bba-4d10-a1d6-42b4d60e2604.png"
-          }
-        },
-        "name": "Anchor Graveyard"
+        ]
       }
     }
   }

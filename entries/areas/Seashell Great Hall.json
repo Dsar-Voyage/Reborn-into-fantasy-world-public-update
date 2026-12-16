@@ -3,24 +3,32 @@
     "id": "Seashell Great Hall",
     "components": {
       "Area": {
-        "description": "The long hall has a vaulted ceiling of packed sand, is lined with columns of stacked shells and is lit by jellyfish lanterns that drift under the arches. Every entry from the town's sandcastle contest stands along the walls as a little shrine, rosettes and all. The floor is damp and firm, and it keeps footprints for exactly one minute. A seaweed banner at the far end reads QUIET, THE VOICE IS THINKING.",
-        "paths": [
+        "parentLocation": "Fort Password Please"
+      },
+      "Name": {
+        "name": "Seashell Great Hall"
+      },
+      "Description": {
+        "text": "The long hall has a vaulted ceiling of packed sand, is lined with columns of stacked shells and is lit by jellyfish lanterns that drift under the arches. Every entry from the town's sandcastle contest stands along the walls as a little shrine, rosettes and all. The floor is damp and firm, and it keeps footprints for exactly one minute. A seaweed banner at the far end reads QUIET, THE VOICE IS THINKING."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a103bbf9-8596-4f1e-b85e-1dfa3a9948b6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bucket Turret Stairs",
           "Keep of the Small Voice"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a103bbf9-8596-4f1e-b85e-1dfa3a9948b6.png"
-          }
-        },
-        "name": "Seashell Great Hall"
+        ]
       }
     }
   }

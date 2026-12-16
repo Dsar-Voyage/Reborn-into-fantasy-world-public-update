@@ -3,23 +3,31 @@
     "id": "Sealed Lower Gallery",
     "components": {
       "Area": {
-        "description": "The end of the line is a short hall of dwarven stone that ends at a door of riveted iron set into the rock, sealed with the gate clan's mark stamped in lead and a second line of runes in dungeon blue. Iron bars bolted across the door are scratched by something on the far side. The air is warm and smells of hot metal. A brass shift bell hangs beside the door, rusted silent, though the knocking from beyond keeps the bell's old rhythm. The golems do not enter this hall, and parties who stand here long enough hear something large moving slowly beyond the door, like a foreman walking a round.",
-        "paths": [
-          "Golem Galleries"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac2a2f40-450a-4a11-8366-1d81f28f22d1.png"
-          }
-        },
+        "parentLocation": "Deepforge Mine"
+      },
+      "Name": {
         "name": "Sealed Lower Gallery"
+      },
+      "Description": {
+        "text": "The end of the line is a short hall of dwarven stone that ends at a door of riveted iron set into the rock, sealed with the gate clan's mark stamped in lead and a second line of runes in dungeon blue. Iron bars bolted across the door are scratched by something on the far side. The air is warm and smells of hot metal. A brass shift bell hangs beside the door, rusted silent, though the knocking from beyond keeps the bell's old rhythm. The golems do not enter this hall, and parties who stand here long enough hear something large moving slowly beyond the door, like a foreman walking a round."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ac2a2f40-450a-4a11-8366-1d81f28f22d1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Golem Galleries"
+        ]
       }
     }
   }

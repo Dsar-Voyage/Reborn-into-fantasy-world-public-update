@@ -3,25 +3,33 @@
     "id": "Drystone Maze",
     "components": {
       "Area": {
-        "description": "Old drystone walls of gray granite and lichen run in circles, spirals and dead ends around the Black Pools, shoulder-high and so cunningly laid that a wall seen from one side is not the wall seen from the other. The paths between them are turf and moss, damp and silent, and the walls block the wind, so the maze is warm and still on the coldest day. The cutters use the outer rings as shortcuts and never go farther in. Gaps in the walls open where there were none the day before. At the center, said to exist and reached by nobody, the sleeper says there is a stone with a carved ear of grain. Parties who go in without chalk come out where they went in, a day later, quite sure they walked straight.",
-        "paths": [
+        "parentLocation": "Blackpool Peat Cuttings"
+      },
+      "Name": {
+        "name": "Drystone Maze"
+      },
+      "Description": {
+        "text": "Old drystone walls of gray granite and lichen run in circles, spirals and dead ends around the Black Pools, shoulder-high and so cunningly laid that a wall seen from one side is not the wall seen from the other. The paths between them are turf and moss, damp and silent, and the walls block the wind, so the maze is warm and still on the coldest day. The cutters use the outer rings as shortcuts and never go farther in. Gaps in the walls open where there were none the day before. At the center, said to exist and reached by nobody, the sleeper says there is a stone with a carved ear of grain. Parties who go in without chalk come out where they went in, a day later, quite sure they walked straight."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db86ece6-070e-4828-8137-bf74857a49ef.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Peat Banks",
           "Black Pools",
           "Ogre Tor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/db86ece6-070e-4828-8137-bf74857a49ef.png"
-          }
-        },
-        "name": "Drystone Maze"
+        ]
       }
     }
   }

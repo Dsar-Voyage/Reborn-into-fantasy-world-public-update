@@ -3,26 +3,34 @@
     "id": "Frost Gun Deck",
     "components": {
       "Area": {
-        "description": "The deck below is low-beamed and dim, lit blue by daylight through the ice-filled gunports, with twelve bronze cannon on their carriages along each side under a crust of frost. Frost spirits of D rank crew them, swirling around the guns in the shape of gun teams, and fire forearm-sized ice shards across the deck at anything that moves; the reports are deafening and leave the air full of glitter. Hammocks hang frozen from the beams, and frozen sailors of E rank climb out of them when the guns fire. Racks of iced cannonballs stand by the mast. A Magic Crystal of frost forms in each gun's touch-hole and sells for 30 Gold, and taking one makes that gun fire at the taker.",
-        "paths": [
+        "parentLocation": "The Frozen Galleon"
+      },
+      "Name": {
+        "name": "Frost Gun Deck"
+      },
+      "Description": {
+        "text": "The deck below is low-beamed and dim, lit blue by daylight through the ice-filled gunports, with twelve bronze cannon on their carriages along each side under a crust of frost. Frost spirits of D rank crew them, swirling around the guns in the shape of gun teams, and fire forearm-sized ice shards across the deck at anything that moves; the reports are deafening and leave the air full of glitter. Hammocks hang frozen from the beams, and frozen sailors of E rank climb out of them when the guns fire. Racks of iced cannonballs stand by the mast. A Magic Crystal of frost forms in each gun's touch-hole and sells for 30 Gold, and taking one makes that gun fire at the taker."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1f2c68b-2320-47ea-9e66-4b82ba049f8e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ice-Locked Deck",
           "Frozen Galley",
           "Cargo of Snow",
           "Ice Captain's Cabin"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e1f2c68b-2320-47ea-9e66-4b82ba049f8e.png"
-          }
-        },
-        "name": "Frost Gun Deck"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Palace Steps",
     "components": {
       "Area": {
-        "description": "The Palace Steps are a broad flight of white marble climbing from the forum to the Emperor's palace, a severe building of columns and red porphyry with a bronze eagle over its doors and legion guards in gilded mail. Petitioners queue on the lower steps in numbered order, documents in leather tubes; clerks at a long table halfway up sort them into baskets marked Urgent, Important and Next Year. Foreign envoys climb the middle steps by appointment, exactly on time. In the evening, the steps are swept, the queue numbers reset, and lamplighters work up from the bottom.",
-        "paths": [
+        "parentLocation": "Valcastra"
+      },
+      "Name": {
+        "name": "Palace Steps"
+      },
+      "Description": {
+        "text": "The Palace Steps are a broad flight of white marble climbing from the forum to the Emperor's palace, a severe building of columns and red porphyry with a bronze eagle over its doors and legion guards in gilded mail. Petitioners queue on the lower steps in numbered order, documents in leather tubes; clerks at a long table halfway up sort them into baskets marked Urgent, Important and Next Year. Foreign envoys climb the middle steps by appointment, exactly on time. In the evening, the steps are swept, the queue numbers reset, and lamplighters work up from the bottom."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fd33910-be6f-4d47-8e5a-a03979f4d347.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Marble Forum",
           "Legion Parade Ground"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fd33910-be6f-4d47-8e5a-a03979f4d347.png"
-          }
-        },
-        "name": "Palace Steps"
+        ]
       }
     }
   }

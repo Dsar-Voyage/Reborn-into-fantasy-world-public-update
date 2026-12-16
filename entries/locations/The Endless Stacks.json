@@ -3,55 +3,67 @@
     "id": "The Endless Stacks",
     "components": {
       "Location": {
-        "name": "The Endless Stacks",
-        "basicInfo": "The Endless Stacks are an A-rank library dungeon in the northwest of the Night Forests, a dark elf archive that grew a Dungeon Core when its founding librarian refused to die until the catalog was finished. From outside, it is a modest tower of black wood and violet stone three stories high, roofed in red leaves and lit at every window. Inside, its floors stretch into aisles running much farther than the building should allow; the Guild counts thirty floors, the catalog more. Duskhollow is 48 km southeast, a day and a half on foot; Hydra Floodwood lies 16 km southwest, Thunderdrum Terraces about 60 km north over the oni border, two days, and the coast with Seamount Bell beyond it about 125 km southwest.\n\nThe Adventurer's Guild registers it and keeps a clerk in a lean-to at the door to stamp cards, record who went in and sell lamp oil, felt overshoes at 2 Gold and hush charms at 25; the dungeon runs the rest. Parties of up to six with an A-rank leader, or a B-rank leader carrying a Duskhollow scholar's letter, are issued library cards at the Circulation Desk by the spectral clerk, may borrow anything they can carry and must return it within fourteen days. Fines are charged in years: an overdue borrower is held at the desk shelving books for the years owed, but time inside runs so fast that a year takes an afternoon outside, and they come out unaged, very tidy and with a new title on their status.\n\nFloors one to ten are the Grimoire Aisles, where chained grimoires (C) snap at passers-by and bookworms the size of dogs (C) burrow through the shelves; the Reading Room of Silence on the tenth floor summons shushing guardians, stone golems (A), at any sound. Floors eleven to twenty are the Overdue Archive, where borrowed books that were never returned hunt in flocks (B) and ink wraiths (B) seep out of spilled pots, and past twenty lie the Stacks Without End, where the aisles shift when nobody looks and mimic bookcases (B) wait. The Study Carrel is the safe room. The boss is the Head Librarian, a lich graded high in A, guarding the catalog in the Head Librarian's Index; behind it the Restricted Vault holds rare grimoires, skill books, forbidden texts and ink that writes on its own, worth 500 Gold a bottle. Monsters re-form nightly, every book re-shelves itself by dawn, and the vault restocks each month with titles the core has written. An A-rank core fetches 2,000 Gold in Duskhollow.\n\nThe running gag is library etiquette, enforced absolutely. Finger-to-lips signs hang on every aisle, the clerk stamps OVERDUE on monsters late re-forming, parties fight in whispers, cast spells in sign language and apologize to the books they burn, and the most feared sound in the dungeon is a polite cough.",
-        "hiddenInfo": "Happening now: a book has been borrowed from the Restricted Vault on a valid card. It is volume one of an old knightly adventure serial in forty volumes, enchanted so that it rewrites its reader into its hero. The borrower, a junior archivist from Duskhollow who took it on a dare, now speaks in chapter headings, wears a saucepan as a helm and is walking south through the forest to rescue 'the lost heir of the crimson house', which he read about on the noticeboard. The book is nine days overdue. The spectral clerk has released a flock of overdue books to fetch it, and they are hunting through the forest.\n\nThe structural secrets: the Head Librarian wants to be finished. The catalog can never be completed because the core keeps writing new books, and the last card the catalog lacks is the card for the catalog itself, which nobody has thought to write. A party that writes that card and files it in the Index will let the librarian rest, and the dungeon will stop growing; Duskhollow's houses and the Guild would both lose an A-rank dungeon and would not thank them. The treatise on binding a soul to a core that is missing from Duskhollow's Undervault Library was written here, by the librarian, and she would like it back on the right shelf.\n\nIn play: catch the archivist before the overdue flock does, and before he reaches Crimsonroot Manor's gate; work off a fine and come out with a title nobody else has; or find the last card the catalog lacks and decide whether to file it.",
-        "x": -30,
-        "y": 38,
-        "radius": 5,
-        "region": "Night Forests",
-        "complexityType": "complex",
+        "entryAreaId": "Circulation Desk",
+        "parentRegion": "Night Forests"
+      },
+      "Order": {
+        "order": 156
+      },
+      "Transform": {
+        "position": {
+          "x": -30,
+          "y": 38
+        }
+      },
+      "Name": {
+        "name": "The Endless Stacks"
+      },
+      "Description": {
+        "text": "The Endless Stacks are an A-rank library dungeon in the northwest of the Night Forests, a dark elf archive that grew a Dungeon Core when its founding librarian refused to die until the catalog was finished. From outside, it is a modest tower of black wood and violet stone three stories high, roofed in red leaves and lit at every window. Inside, its floors stretch into aisles running much farther than the building should allow; the Guild counts thirty floors, the catalog more. Duskhollow is 48 km southeast, a day and a half on foot; Hydra Floodwood lies 16 km southwest, Thunderdrum Terraces about 60 km north over the oni border, two days, and the coast with Seamount Bell beyond it about 125 km southwest.\n\nThe Adventurer's Guild registers it and keeps a clerk in a lean-to at the door to stamp cards, record who went in and sell lamp oil, felt overshoes at 2 Gold and hush charms at 25; the dungeon runs the rest. Parties of up to six with an A-rank leader, or a B-rank leader carrying a Duskhollow scholar's letter, are issued library cards at the Circulation Desk by the spectral clerk, may borrow anything they can carry and must return it within fourteen days. Fines are charged in years: an overdue borrower is held at the desk shelving books for the years owed, but time inside runs so fast that a year takes an afternoon outside, and they come out unaged, very tidy and with a new title on their status.\n\nFloors one to ten are the Grimoire Aisles, where chained grimoires (C) snap at passers-by and bookworms the size of dogs (C) burrow through the shelves; the Reading Room of Silence on the tenth floor summons shushing guardians, stone golems (A), at any sound. Floors eleven to twenty are the Overdue Archive, where borrowed books that were never returned hunt in flocks (B) and ink wraiths (B) seep out of spilled pots, and past twenty lie the Stacks Without End, where the aisles shift when nobody looks and mimic bookcases (B) wait. The Study Carrel is the safe room. The boss is the Head Librarian, a lich graded high in A, guarding the catalog in the Head Librarian's Index; behind it the Restricted Vault holds rare grimoires, skill books, forbidden texts and ink that writes on its own, worth 500 Gold a bottle. Monsters re-form nightly, every book re-shelves itself by dawn, and the vault restocks each month with titles the core has written. An A-rank core fetches 2,000 Gold in Duskhollow.\n\nThe running gag is library etiquette, enforced absolutely. Finger-to-lips signs hang on every aisle, the clerk stamps OVERDUE on monsters late re-forming, parties fight in whispers, cast spells in sign language and apologize to the books they burn, and the most feared sound in the dungeon is a polite cough."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 50,
-          "max": 69
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a book has been borrowed from the Restricted Vault on a valid card. It is volume one of an old knightly adventure serial in forty volumes, enchanted so that it rewrites its reader into its hero. The borrower, a junior archivist from Duskhollow who took it on a dare, now speaks in chapter headings, wears a saucepan as a helm and is walking south through the forest to rescue 'the lost heir of the crimson house', which he read about on the noticeboard. The book is nine days overdue. The spectral clerk has released a flock of overdue books to fetch it, and they are hunting through the forest.\n\nThe structural secrets: the Head Librarian wants to be finished. The catalog can never be completed because the core keeps writing new books, and the last card the catalog lacks is the card for the catalog itself, which nobody has thought to write. A party that writes that card and files it in the Index will let the librarian rest, and the dungeon will stop growing; Duskhollow's houses and the Guild would both lose an A-rank dungeon and would not thank them. The treatise on binding a soul to a core that is missing from Duskhollow's Undervault Library was written here, by the librarian, and she would like it back on the right shelf.\n\nIn play: catch the archivist before the overdue flock does, and before he reaches Crimsonroot Manor's gate; work off a fine and come out with a title nobody else has; or find the last card the catalog lacks and decide whether to file it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9da6f1a0-aa79-47ea-81c2-32ee15dc6d4c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 50,
+        "max": 69
+      },
+      "VisualTags": {
+        "tags": [
           "black wood library tower in red trees",
           "endless aisles of chained grimoires",
           "spectral clerk at a great desk",
           "domed reading room lit by green lamps",
           "flocks of flying books"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9da6f1a0-aa79-47ea-81c2-32ee15dc6d4c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Circulation Desk": true,
-          "Grimoire Aisles": true,
-          "Reading Room of Silence": true,
-          "Overdue Archive": true,
-          "Stacks Without End": true,
-          "Study Carrel": true,
-          "Head Librarian's Index": true,
-          "Restricted Vault": true
-        }
+        ]
       },
-      "Order": {
-        "order": 156
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

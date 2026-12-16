@@ -3,24 +3,32 @@
     "id": "Lava Tube Galleries",
     "components": {
       "Area": {
-        "description": "The tunnels left by old lava flows open into the mountain's flanks, with round passages of black glassy stone ribbed like the inside of a throat, some cold and dark, others warm from lava still moving far below. Fire crystals grow from the walls in red-gold clusters that light the tubes from within like embers. The air is dry and smells of struck flint, and fire elementals drift through the deeper tubes as walking flame. Prospectors chip crystals by lamplight and wrap them in wet salt. Old picks, frayed ropes and a carved sign reading 'This tube is warm today' mark the routes.",
-        "paths": [
+        "parentLocation": "Mount Cinder"
+      },
+      "Name": {
+        "name": "Lava Tube Galleries"
+      },
+      "Description": {
+        "text": "The tunnels left by old lava flows open into the mountain's flanks, with round passages of black glassy stone ribbed like the inside of a throat, some cold and dark, others warm from lava still moving far below. Fire crystals grow from the walls in red-gold clusters that light the tubes from within like embers. The air is dry and smells of struck flint, and fire elementals drift through the deeper tubes as walking flame. Prospectors chip crystals by lamplight and wrap them in wet salt. Old picks, frayed ropes and a carved sign reading 'This tube is warm today' mark the routes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2594af4-b2f1-4535-acd1-0b5bbfcf2f1d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Salamander Slopes",
           "Drake's Caldera"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2594af4-b2f1-4535-acd1-0b5bbfcf2f1d.png"
-          }
-        },
-        "name": "Lava Tube Galleries"
+        ]
       }
     }
   }

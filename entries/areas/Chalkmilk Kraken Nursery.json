@@ -3,23 +3,31 @@
     "id": "Chalkmilk Kraken Nursery",
     "components": {
       "Area": {
-        "description": "The gallery opens into an inner chamber with a round pool of milky green water under a chalk dome, lit faintly blue by phosphorescent weed on the walls. Dog-sized kraken spawn (D) coil in the water and on the rocks at its edge, flickering white and brown, their tentacles curled around clutches of pale eggs. A ledge high on the far wall leads up to a dry chamber where a fire's smoke stains the chalk and a fishbone rack and a mended net hang. The pool is deep, its bottom invisible, and the spawn are calm with each other but hostile to anything near the eggs. In autumn the parent kraken (C) fills the pool, and the water rises a hand when it arrives.",
-        "paths": [
-          "Echo Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f295cf5-e0ca-4cf3-8e1e-469d7e525424.png"
-          }
-        },
+        "parentLocation": "Chalkmilk Caves"
+      },
+      "Name": {
         "name": "Chalkmilk Kraken Nursery"
+      },
+      "Description": {
+        "text": "The gallery opens into an inner chamber with a round pool of milky green water under a chalk dome, lit faintly blue by phosphorescent weed on the walls. Dog-sized kraken spawn (D) coil in the water and on the rocks at its edge, flickering white and brown, their tentacles curled around clutches of pale eggs. A ledge high on the far wall leads up to a dry chamber where a fire's smoke stains the chalk and a fishbone rack and a mended net hang. The pool is deep, its bottom invisible, and the spawn are calm with each other but hostile to anything near the eggs. In autumn the parent kraken (C) fills the pool, and the water rises a hand when it arrives."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f295cf5-e0ca-4cf3-8e1e-469d7e525424.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Echo Gallery"
+        ]
       }
     }
   }

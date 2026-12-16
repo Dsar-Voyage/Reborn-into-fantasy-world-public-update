@@ -3,24 +3,32 @@
     "id": "Heroes' Barracks",
     "components": {
       "Area": {
-        "description": "Two stories of gray stone surround a gravel yard, with numbered rooms, iron bedsteads, folded gray blankets and a footlocker in each room. A drill yard at the back holds straw targets, a practice circle and a slate showing each Hero's training hours. Off the yard, a regulation bathhouse has a tiled pool, a printed timetable on the door and separate hours posted for everyone, enforced by an instructor with a whistle. The summoned drill at dawn, study Imperial law at noon and sleep at the bell. Some windowsills hold small things from another world: a pen, a plastic comb, a keyring, a photograph nobody else may touch.",
-        "paths": [
+        "parentLocation": "Arcanum Foundry"
+      },
+      "Name": {
+        "name": "Heroes' Barracks"
+      },
+      "Description": {
+        "text": "Two stories of gray stone surround a gravel yard, with numbered rooms, iron bedsteads, folded gray blankets and a footlocker in each room. A drill yard at the back holds straw targets, a practice circle and a slate showing each Hero's training hours. Off the yard, a regulation bathhouse has a tiled pool, a printed timetable on the door and separate hours posted for everyone, enforced by an instructor with a whistle. The summoned drill at dawn, study Imperial law at noon and sleep at the bell. Some windowsills hold small things from another world: a pen, a plastic comb, a keyring, a photograph nobody else may touch."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eeb32459-52d9-48d3-9dd3-bd09658aa6ca.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Assessment Hall",
           "Refectory"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/eeb32459-52d9-48d3-9dd3-bd09658aa6ca.png"
-          }
-        },
-        "name": "Heroes' Barracks"
+        ]
       }
     }
   }

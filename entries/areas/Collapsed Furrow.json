@@ -3,23 +3,31 @@
     "id": "Collapsed Furrow",
     "components": {
       "Area": {
-        "description": "A sunken furrow lies amid a wide wheat field, where a cart-length strip of soil has dropped a man's height and the earth gives way to a sloping tunnel mouth braced with old fence posts. A Guild sign on a stake reads F-Rank Dungeon, Card Required, No Fire Below, and a rope rail on iron pins runs down the slope. The Guild post is a canvas awning over a trestle table with a card-stamp, a ledger, a lantern rack at 1 Gold a hire and a potion box. The farmer uses an upturned bucket as his seat and his straw hat for the field fee, while Union haulers wait with sack barrows. At dusk, lines of ants come up from the wheat carrying grain on their backs, and nobody steps in front of them.",
-        "paths": [
-          "Tunnel Lattice"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0213335f-32e2-4787-8bd6-6e820179c883.png"
-          }
-        },
+        "parentLocation": "Ant Queen's Granary"
+      },
+      "Name": {
         "name": "Collapsed Furrow"
+      },
+      "Description": {
+        "text": "A sunken furrow lies amid a wide wheat field, where a cart-length strip of soil has dropped a man's height and the earth gives way to a sloping tunnel mouth braced with old fence posts. A Guild sign on a stake reads F-Rank Dungeon, Card Required, No Fire Below, and a rope rail on iron pins runs down the slope. The Guild post is a canvas awning over a trestle table with a card-stamp, a ledger, a lantern rack at 1 Gold a hire and a potion box. The farmer uses an upturned bucket as his seat and his straw hat for the field fee, while Union haulers wait with sack barrows. At dusk, lines of ants come up from the wheat carrying grain on their backs, and nobody steps in front of them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0213335f-32e2-4787-8bd6-6e820179c883.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Tunnel Lattice"
+        ]
       }
     }
   }

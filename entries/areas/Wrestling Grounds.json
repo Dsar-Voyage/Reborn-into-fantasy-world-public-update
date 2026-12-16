@@ -3,24 +3,32 @@
     "id": "Wrestling Grounds",
     "components": {
       "Area": {
-        "description": "Six rings of packed sand marked with ropes and painted posts lie on the flat south of the Moot Ring, surrounded by crowds sitting on saddles, wagons and each other's shoulders. Wrestlers wear sleeveless felt jackets, sashes in clan colors and soft boots, and judges in tall hats stand at each ring with a drum. Disputes over debts, grazing and points of honor are settled by the throw, as are bets about the weather. Matches run from noon until the light fades, and any Visitor arriving in camp is invited to wrestle within the hour, politely and repeatedly. A board lists the season's champions in chalk.",
-        "paths": [
+        "parentLocation": "Thousand Tents"
+      },
+      "Name": {
+        "name": "Wrestling Grounds"
+      },
+      "Description": {
+        "text": "Six rings of packed sand marked with ropes and painted posts lie on the flat south of the Moot Ring, surrounded by crowds sitting on saddles, wagons and each other's shoulders. Wrestlers wear sleeveless felt jackets, sashes in clan colors and soft boots, and judges in tall hats stand at each ring with a drum. Disputes over debts, grazing and points of honor are settled by the throw, as are bets about the weather. Matches run from noon until the light fades, and any Visitor arriving in camp is invited to wrestle within the hour, politely and repeatedly. A board lists the season's champions in chalk."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5bc50a16-26b3-4f35-88a4-7018e7a5024c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Moot Ring",
           "Felt Bazaar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5bc50a16-26b3-4f35-88a4-7018e7a5024c.png"
-          }
-        },
-        "name": "Wrestling Grounds"
+        ]
       }
     }
   }

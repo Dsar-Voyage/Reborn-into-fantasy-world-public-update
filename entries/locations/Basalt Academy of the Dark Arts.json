@@ -3,54 +3,67 @@
     "id": "Basalt Academy of the Dark Arts",
     "components": {
       "Location": {
-        "name": "Basalt Academy of the Dark Arts",
-        "basicInfo": "The Basalt Academy of the Dark Arts is the Demon Continent's school of magic, a campus of black basalt on the high plateau 28 km east of the Demon Lord's Castle: half a day by the Academy carriage, which leaves the castle gate each dawn for 6 Gold and admits only passengers carrying a completed Form of Intent to Study, or a day and a quarter on foot. Port Noctara is two days southwest on foot, Crimsonroot Manor a day and a half northwest at the forest's edge, and the Horned Fiend Hills, where final-year field exams are held, a day southeast. Every student is an adult, because the Academy's charter copied the Verdanian age rule word for word and nobody has filed the form to change it.\n\nThe Dean, a gaunt and very polite scholar of the old orders, runs the Academy under the War Council and teaches the first-year ethics seminar personally, every year, to every student. The Academy is famous for curses, summoning and the long paperwork of the Demon Lord's office: half its graduates become Army clerks, Writ officers and customs captains, and the other half become the people those clerks process. Its 'evil' classes are mostly about consequences. Curse Theory begins with the rule that every curse carries a return address; Summoning begins with contract law; Intimidation is taught as a branch of public speaking.\n\nBlack spires and lecture halls stand around a quad of black flagstones under crimson banners, with a crypt beneath and a dungeon beneath that. Tuition is 300 Gold a term or free on an Army scholarship repaid in five years of service. An outsider may audit a lecture for 2 Gold on a guest form, sleep in the guest tower for 3 Gold with dinner, eat in the refectory for 1, and have a minor curse lifted at the Curse Laboratory for 20 Gold, or for free as a teaching case in front of forty note-takers. The Familiar Stables bond a first familiar for 40 Gold.\n\nThe campus brings together demon and dark elf students in hooded robes with clipboards, half-demon teaching assistants, an oni groundskeeper, vampire lecturers of the old houses who will not enter a classroom uninvited, mindful undead registrars and a handful of beastkin and human students who came east because the Royal Academy said no. Field work pays through Guild-graded exam escorts, curse-recovery jobs, runaway familiars and research errands into the hills.\n\nThe running gag is consent. The Academy's code requires a signed Form of Informed Consent before any curse is cast on a person, so student rivalries are conducted by post. A duel takes three weeks, both parties must initial each clause, and the most feared student on campus is the one who reads the small print.",
-        "hiddenInfo": "Happening now: a Verdanian exchange student arrived nine days ago with immaculate papers, a letter of recommendation in the Royal Academy's exact format and a suitcase of curse-breaking textbooks, and has enrolled in every class on curse removal and none on casting. Nobody at the Exchange Office remembers agreeing to an exchange. The War Council has sent a dark elf observer posing as a mature student, the Dean has twice invited the newcomer to tea, and the dormitory has decided she is a Church spy, a princess in disguise or the Hero.\n\nThe truth is smaller and sadder: she wrote her own letter. She is a Visitor from the classroom the Kingdom summoned whole, the one that was not the Hero, and every student from that wing carries a Church seal on their status hiding a line nobody will read to them. She came east because the Basalt Academy is the only school in the world that teaches curse removal as a science. Under the quad, the Lecture Crypt's lectern stands over the Dean's own phylactery: the Dean died three centuries ago when a curse he cast on a rival in anger came back to its return address, and he teaches ethics because he is the case study. The Detention Dungeon is a real dungeon with a sleepy core that feeds on boredom, which is why detention here works so well.\n\nIn play: help the exchange student read the hidden line on her status before the War Council's observer reports; act as a consenting volunteer in the Curse Laboratory for 5 Gold a session and find out what the experimental curse actually does; recover a hellhound pup familiar that has eaten a student's final thesis and fled toward the Horned Fiend Hills.",
-        "x": 3,
-        "y": 37,
-        "radius": 5,
-        "region": "Basalt Coast",
-        "complexityType": "complex",
+        "entryAreaId": "Black Gate Quad",
+        "parentRegion": "Basalt Coast"
+      },
+      "Order": {
+        "order": 172
+      },
+      "Transform": {
+        "position": {
+          "x": 3,
+          "y": 37
+        }
+      },
+      "Name": {
+        "name": "Basalt Academy of the Dark Arts"
+      },
+      "Description": {
+        "text": "The Basalt Academy of the Dark Arts is the Demon Continent's school of magic, a campus of black basalt on the high plateau 28 km east of the Demon Lord's Castle: half a day by the Academy carriage, which leaves the castle gate each dawn for 6 Gold and admits only passengers carrying a completed Form of Intent to Study, or a day and a quarter on foot. Port Noctara is two days southwest on foot, Crimsonroot Manor a day and a half northwest at the forest's edge, and the Horned Fiend Hills, where final-year field exams are held, a day southeast. Every student is an adult, because the Academy's charter copied the Verdanian age rule word for word and nobody has filed the form to change it.\n\nThe Dean, a gaunt and very polite scholar of the old orders, runs the Academy under the War Council and teaches the first-year ethics seminar personally, every year, to every student. The Academy is famous for curses, summoning and the long paperwork of the Demon Lord's office: half its graduates become Army clerks, Writ officers and customs captains, and the other half become the people those clerks process. Its 'evil' classes are mostly about consequences. Curse Theory begins with the rule that every curse carries a return address; Summoning begins with contract law; Intimidation is taught as a branch of public speaking.\n\nBlack spires and lecture halls stand around a quad of black flagstones under crimson banners, with a crypt beneath and a dungeon beneath that. Tuition is 300 Gold a term or free on an Army scholarship repaid in five years of service. An outsider may audit a lecture for 2 Gold on a guest form, sleep in the guest tower for 3 Gold with dinner, eat in the refectory for 1, and have a minor curse lifted at the Curse Laboratory for 20 Gold, or for free as a teaching case in front of forty note-takers. The Familiar Stables bond a first familiar for 40 Gold.\n\nThe campus brings together demon and dark elf students in hooded robes with clipboards, half-demon teaching assistants, an oni groundskeeper, vampire lecturers of the old houses who will not enter a classroom uninvited, mindful undead registrars and a handful of beastkin and human students who came east because the Royal Academy said no. Field work pays through Guild-graded exam escorts, curse-recovery jobs, runaway familiars and research errands into the hills.\n\nThe running gag is consent. The Academy's code requires a signed Form of Informed Consent before any curse is cast on a person, so student rivalries are conducted by post. A duel takes three weeks, both parties must initial each clause, and the most feared student on campus is the one who reads the small print."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Demon Lord's Army"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 60
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a Verdanian exchange student arrived nine days ago with immaculate papers, a letter of recommendation in the Royal Academy's exact format and a suitcase of curse-breaking textbooks, and has enrolled in every class on curse removal and none on casting. Nobody at the Exchange Office remembers agreeing to an exchange. The War Council has sent a dark elf observer posing as a mature student, the Dean has twice invited the newcomer to tea, and the dormitory has decided she is a Church spy, a princess in disguise or the Hero.\n\nThe truth is smaller and sadder: she wrote her own letter. She is a Visitor from the classroom the Kingdom summoned whole, the one that was not the Hero, and every student from that wing carries a Church seal on their status hiding a line nobody will read to them. She came east because the Basalt Academy is the only school in the world that teaches curse removal as a science. Under the quad, the Lecture Crypt's lectern stands over the Dean's own phylactery: the Dean died three centuries ago when a curse he cast on a rival in anger came back to its return address, and he teaches ethics because he is the case study. The Detention Dungeon is a real dungeon with a sleepy core that feeds on boredom, which is why detention here works so well.\n\nIn play: help the exchange student read the hidden line on her status before the War Council's observer reports; act as a consenting volunteer in the Curse Laboratory for 5 Gold a session and find out what the experimental curse actually does; recover a hellhound pup familiar that has eaten a student's final thesis and fled toward the Horned Fiend Hills."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ad00025-23ec-4aaf-9e68-a5982da10385.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 60
+      },
+      "VisualTags": {
+        "tags": [
           "black basalt spires under crimson banners",
           "robed students carrying clipboards",
           "blue-flame lecture crypt",
           "glowing curse circles on stone floors",
           "imp and bat familiars on perches"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ad00025-23ec-4aaf-9e68-a5982da10385.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Black Gate Quad": true,
-          "Lecture Crypt": true,
-          "Curse Laboratory": true,
-          "Familiar Stables": true,
-          "Dormitory Spires": true,
-          "Exchange Office": true,
-          "Detention Dungeon": true
-        }
+        ]
       },
-      "Order": {
-        "order": 172
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Demon Lord's Army"
+        ]
       }
     }
   }

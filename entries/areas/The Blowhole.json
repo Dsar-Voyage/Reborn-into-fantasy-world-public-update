@@ -3,24 +3,32 @@
     "id": "The Blowhole",
     "components": {
       "Area": {
-        "description": "At the shore's north end, a hole two paces wide opens through a shelf of black rock onto a sea cave below, and with every wave of the flood tide it fires a column of white spray thirty meters into the air with a boom that shakes the columns and drowns out every other sound. Rainbows hang in the spray on sunny mornings. A rope barrier and a painted sign showing a flying figure keep most people back; composers love it and hate it in equal measure. At low tide the cave below can be entered from the beach and holds drift, wreckage and a harpy's old cache of coins. The rock around the hole is polished slick, and anything dropped into it comes back up at speed.",
-        "paths": [
+        "parentLocation": "Basalt Organ Shore"
+      },
+      "Name": {
+        "name": "The Blowhole"
+      },
+      "Description": {
+        "text": "At the shore's north end, a hole two paces wide opens through a shelf of black rock onto a sea cave below, and with every wave of the flood tide it fires a column of white spray thirty meters into the air with a boom that shakes the columns and drowns out every other sound. Rainbows hang in the spray on sunny mornings. A rope barrier and a painted sign showing a flying figure keep most people back; composers love it and hate it in equal measure. At low tide the cave below can be entered from the beach and holds drift, wreckage and a harpy's old cache of coins. The rock around the hole is polished slick, and anything dropped into it comes back up at speed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b5391da-34d2-44d2-a35f-486bf5c1f1ad.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Column Steps",
           "Black Sand Beach"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b5391da-34d2-44d2-a35f-486bf5c1f1ad.png"
-          }
-        },
-        "name": "The Blowhole"
+        ]
       }
     }
   }

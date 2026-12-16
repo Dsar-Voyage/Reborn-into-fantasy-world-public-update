@@ -3,51 +3,67 @@
     "id": "Bog Troll Fen",
     "components": {
       "Location": {
-        "name": "Bog Troll Fen",
-        "basicInfo": "Bog Troll Fen is a stretch of sinking causeways, reed beds, and still pools about a league across in the northeast of the Silverreed Delta, where the ground between the channels is neither land nor water and changes its mind with the tide. It lies 32 km north-northeast of the Drowned Shrine, a day by punt, and 83 km northeast of Reedwater, under three days along the dikes; the Floating Shrine of Small Tides is three days southwest, Saltpiling two and a half days south, and Smugglers' Grotto on the Lantern Cape nearly three days south once a walker reaches firm ground.\n\nNobody runs the fen, and the Adventurer's Guild posts a standing bounty on its troll, 300 Gold for proof of a kill, from its desk at Reedwater's Ferry Steps; the bounty has been claimed four times in nine years, because bog trolls regenerate and the troll got up afterward every time. The Guild now pays only on a body that stays down for a month, not on a head. Reed cutters from the delta hamlets work the fen's northern edge by day for its tall thatching reed, which sells in Reedwater at 1 Gold for ten bundles, and leave by dusk without exception.\n\nThe troll, at the edge of C rank, is gray-green, three times a tall person's height, with a hide like wet bark and arms that reach the ground, and is rarely seen far from its larder on a mound in the fen's heart. Troll Blood sells to the Alchemists' Circle at 50 Gold a flask for healing draughts and Troll Hide at 120 Gold, if anyone can take either. Giant leeches and marsh slimes of F and E rank fill the shallows, eel swarms fill the channels, and at dusk the will-lights rise from the pools in the fen's west, pale floating lamps of D rank that drift ahead of walkers and lead them gently off the dikes into deep water.\n\nThe old timber causeway, built a century ago to join the delta road to the coast, is sinking plank by plank, and walkers carry a pole to test every step. A guide from Reedwater costs 5 Gold a day and will not go past the larder.\n\nThe fen brings together reed cutters and their gang masters, bounty parties sharpening blades at the cutters' fire, an Alchemists' Circle buyer who pays for blood in advance and has never collected, smugglers from the Lantern Cape taking the causeway at night, and a Guild clerk who comes out once a month to see whether the troll is still alive. This season the troll has started leaving gifts by the cutters' fire: a dead goose, a polished black stone, a single boot, a badly woven reed basket, a pike, a sack of turnips it must have stolen from someone. The camp's committee is split over what it wants: courtship, rent, or fattening them up, and the youngest cutter says it is just being nice, which the committee has minuted and dismissed.",
-        "hiddenInfo": "Happening now: a party of four bounty hunters from Aurelis has arrived at the camp with fire oil and a Water Affinity mage, planning to drive the troll from its larder on Tenthday and burn it where it stands. The camp's committee is split down the middle, and the troll left its biggest gift yet last night: a whole cooking pot, iron, very old, scrubbed clean with sand.\n\nStructural: the troll is very old and has lost its teeth, so it cannot chew what is in its larder and lives on the smell of the reed cutters' stew, which drifts into the fen every evening although the troll has never tasted it. The gifts are payment in advance; the pot is a request. A bowl of stew left by the fire would make it the fen's gentlest neighbor ever, and it has chased smugglers off the causeway for years unnoticed. The will-lights are the second secret: they are the spirits of the reed cutters drowned in the fen before the causeway was built, and they are not leading walkers astray on purpose. They walk the old safe line through the fen as they knew it, which the sinking has put under deep water. Their rusted sickles lie in the troll's larder, kept out of the mud for a hundred years; each one returned to the cutters' camp lays a light to rest.\n\nIn play: talk the camp into cooking for a troll before Tenthday, and talk the bounty party out of a 300 Gold reward; carry the drowned cutters' sickles out of the larder past an old troll who does not yet know you; or walk the will-lights' line at dusk with a pole, and mark the safe way before the causeway sinks for good.",
-        "x": 22,
-        "y": 32,
-        "radius": 5,
-        "region": "Silverreed Delta",
-        "complexityType": "wilderness",
+        "entryAreaId": "Sinking Causeway",
+        "parentRegion": "Silverreed Delta"
+      },
+      "Order": {
+        "order": 141
+      },
+      "Transform": {
+        "position": {
+          "x": 22,
+          "y": 32
+        }
+      },
+      "Name": {
+        "name": "Bog Troll Fen"
+      },
+      "Description": {
+        "text": "Bog Troll Fen is a stretch of sinking causeways, reed beds, and still pools about a league across in the northeast of the Silverreed Delta, where the ground between the channels is neither land nor water and changes its mind with the tide. It lies 32 km north-northeast of the Drowned Shrine, a day by punt, and 83 km northeast of Reedwater, under three days along the dikes; the Floating Shrine of Small Tides is three days southwest, Saltpiling two and a half days south, and Smugglers' Grotto on the Lantern Cape nearly three days south once a walker reaches firm ground.\n\nNobody runs the fen, and the Adventurer's Guild posts a standing bounty on its troll, 300 Gold for proof of a kill, from its desk at Reedwater's Ferry Steps; the bounty has been claimed four times in nine years, because bog trolls regenerate and the troll got up afterward every time. The Guild now pays only on a body that stays down for a month, not on a head. Reed cutters from the delta hamlets work the fen's northern edge by day for its tall thatching reed, which sells in Reedwater at 1 Gold for ten bundles, and leave by dusk without exception.\n\nThe troll, at the edge of C rank, is gray-green, three times a tall person's height, with a hide like wet bark and arms that reach the ground, and is rarely seen far from its larder on a mound in the fen's heart. Troll Blood sells to the Alchemists' Circle at 50 Gold a flask for healing draughts and Troll Hide at 120 Gold, if anyone can take either. Giant leeches and marsh slimes of F and E rank fill the shallows, eel swarms fill the channels, and at dusk the will-lights rise from the pools in the fen's west, pale floating lamps of D rank that drift ahead of walkers and lead them gently off the dikes into deep water.\n\nThe old timber causeway, built a century ago to join the delta road to the coast, is sinking plank by plank, and walkers carry a pole to test every step. A guide from Reedwater costs 5 Gold a day and will not go past the larder.\n\nThe fen brings together reed cutters and their gang masters, bounty parties sharpening blades at the cutters' fire, an Alchemists' Circle buyer who pays for blood in advance and has never collected, smugglers from the Lantern Cape taking the causeway at night, and a Guild clerk who comes out once a month to see whether the troll is still alive. This season the troll has started leaving gifts by the cutters' fire: a dead goose, a polished black stone, a single boot, a badly woven reed basket, a pike, a sack of turnips it must have stolen from someone. The camp's committee is split over what it wants: courtship, rent, or fattening them up, and the youngest cutter says it is just being nice, which the committee has minuted and dismissed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 15,
-          "max": 32
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: a party of four bounty hunters from Aurelis has arrived at the camp with fire oil and a Water Affinity mage, planning to drive the troll from its larder on Tenthday and burn it where it stands. The camp's committee is split down the middle, and the troll left its biggest gift yet last night: a whole cooking pot, iron, very old, scrubbed clean with sand.\n\nStructural: the troll is very old and has lost its teeth, so it cannot chew what is in its larder and lives on the smell of the reed cutters' stew, which drifts into the fen every evening although the troll has never tasted it. The gifts are payment in advance; the pot is a request. A bowl of stew left by the fire would make it the fen's gentlest neighbor ever, and it has chased smugglers off the causeway for years unnoticed. The will-lights are the second secret: they are the spirits of the reed cutters drowned in the fen before the causeway was built, and they are not leading walkers astray on purpose. They walk the old safe line through the fen as they knew it, which the sinking has put under deep water. Their rusted sickles lie in the troll's larder, kept out of the mud for a hundred years; each one returned to the cutters' camp lays a light to rest.\n\nIn play: talk the camp into cooking for a troll before Tenthday, and talk the bounty party out of a 300 Gold reward; carry the drowned cutters' sickles out of the larder past an old troll who does not yet know you; or walk the will-lights' line at dusk with a pole, and mark the safe way before the causeway sinks for good."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a68b3c67-da55-459c-896f-cea7b6631f0d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 32
+      },
+      "VisualTags": {
+        "tags": [
           "sinking timber causeway in reeds",
           "grey-green bog troll on a mud mound",
           "pale lights hovering over black pools",
           "reed cutters' huts and drying racks",
           "pile of strange gifts by a campfire"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a68b3c67-da55-459c-896f-cea7b6631f0d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Sinking Causeway": true,
-          "Troll's Larder": true,
-          "Will-Light Pools": true,
-          "Reed Cutters' Camp": true
-        }
+        ]
       },
-      "Order": {
-        "order": 141
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

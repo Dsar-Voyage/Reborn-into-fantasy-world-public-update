@@ -3,24 +3,32 @@
     "id": "Dolphin Steps",
     "components": {
       "Area": {
-        "description": "A flight of broad stone steps is cut into the rock and runs from the tower's door into the sea, green with weed below the tide line and worn smooth by a century of flippers and boots. An iron ring for mooring, a bronze bell on a post and a row of empty fish barrels stand at the top. Every dusk the dolphins gather in a clicking row in the clear water at the steps' foot to be paid, while the keeper counts out fish from a barrel and checks the tally; they also gather when a ship rings three times off the rock, before leading it away. Visiting crews feed them by hand, for a fee in fish. The lower steps are treacherous with weed, and the dolphins splash anyone whose payment is short.",
-        "paths": [
+        "parentLocation": "Dolphin Light"
+      },
+      "Name": {
+        "name": "Dolphin Steps"
+      },
+      "Description": {
+        "text": "A flight of broad stone steps is cut into the rock and runs from the tower's door into the sea, green with weed below the tide line and worn smooth by a century of flippers and boots. An iron ring for mooring, a bronze bell on a post and a row of empty fish barrels stand at the top. Every dusk the dolphins gather in a clicking row in the clear water at the steps' foot to be paid, while the keeper counts out fish from a barrel and checks the tally; they also gather when a ship rings three times off the rock, before leading it away. Visiting crews feed them by hand, for a fee in fish. The lower steps are treacherous with weed, and the dolphins splash anyone whose payment is short."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd93a354-6653-4e05-a411-68a6aaf3fb7b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Dolphin Lamp Gallery",
           "Keeper's Kitchen"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fd93a354-6653-4e05-a411-68a6aaf3fb7b.png"
-          }
-        },
-        "name": "Dolphin Steps"
+        ]
       }
     }
   }

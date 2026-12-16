@@ -3,23 +3,31 @@
     "id": "Trailhead",
     "components": {
       "Area": {
-        "description": "Where the coast road crests the cliffs, a gravel pullout holds a hitching rail, a stone water trough and the Guild's bounty board under a little shingled roof, its notices pinned behind glass because the harpies steal paper too. A lean-to sells rope, sunhats with chin straps and 'harpy-proof' leather pouches at 1 Gold each. A Guild clerk rides out from Marisol every five days; between visits, a retired adventurer with an eyepatch minds the board and has an opinion on every notice. Carters water their horses and throw tarpaulins over brass fittings, while gulls and harpies watch from the fence posts with exactly the same expression.",
-        "paths": [
-          "Cliff Path"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ad837aa-6dcc-4ca3-b8a5-2014651dc239.png"
-          }
-        },
+        "parentLocation": "Harpy Cliffs"
+      },
+      "Name": {
         "name": "Trailhead"
+      },
+      "Description": {
+        "text": "Where the coast road crests the cliffs, a gravel pullout holds a hitching rail, a stone water trough and the Guild's bounty board under a little shingled roof, its notices pinned behind glass because the harpies steal paper too. A lean-to sells rope, sunhats with chin straps and 'harpy-proof' leather pouches at 1 Gold each. A Guild clerk rides out from Marisol every five days; between visits, a retired adventurer with an eyepatch minds the board and has an opinion on every notice. Carters water their horses and throw tarpaulins over brass fittings, while gulls and harpies watch from the fence posts with exactly the same expression."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0ad837aa-6dcc-4ca3-b8a5-2014651dc239.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Cliff Path"
+        ]
       }
     }
   }

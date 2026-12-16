@@ -3,25 +3,33 @@
     "id": "Slag Rivers",
     "components": {
       "Area": {
-        "description": "A long cavern of black stone holds channels of molten slag running orange and yellow in stone troughs, crossed by narrow iron bridges with chain railings, the air shimmering with heat and thick with the smell of hot metal. The light is red, and the ceiling is lost in smoke. Slag golems (S) wade the channels, heaving themselves out to block the bridges; salamanders (B) bask on the warm stone by the dozen; fire elementals (A) rise from the hottest pools. The bridges sag when hot, and some are unrailed. Drips of slag fall from the ceiling. Old Army chalk marks on the bridge posts give the safe crossings, and one bridge has an iron sign reading, in old script, 'Mind the step'.",
-        "paths": [
+        "parentLocation": "The Furnace Below"
+      },
+      "Name": {
+        "name": "Slag Rivers"
+      },
+      "Description": {
+        "text": "A long cavern of black stone holds channels of molten slag running orange and yellow in stone troughs, crossed by narrow iron bridges with chain railings, the air shimmering with heat and thick with the smell of hot metal. The light is red, and the ceiling is lost in smoke. Slag golems (S) wade the channels, heaving themselves out to block the bridges; salamanders (B) bask on the warm stone by the dozen; fire elementals (A) rise from the hottest pools. The bridges sag when hot, and some are unrailed. Drips of slag fall from the ceiling. Old Army chalk marks on the bridge posts give the safe crossings, and one bridge has an iron sign reading, in old script, 'Mind the step'."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3390060-88c1-4ecc-a015-545860a2632f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Forge Gate",
           "Hall of Unfinished Weapons",
           "Bellows Lungs"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3390060-88c1-4ecc-a015-545860a2632f.png"
-          }
-        },
-        "name": "Slag Rivers"
+        ]
       }
     }
   }

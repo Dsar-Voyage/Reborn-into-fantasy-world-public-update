@@ -3,47 +3,61 @@
     "id": "Obsidian Fields",
     "components": {
       "Location": {
-        "name": "Obsidian Fields",
-        "basicInfo": "The Obsidian Fields are a wide stretch of volcanic glass near the center of the Ash Plains, about 46 km south-southwest of Waystation Seven along a side track, a day and a half on foot or most of a day by horse. For kilometers the ground is black and glassy, fractured into plates, slabs, and ridges that reflect the sky, broken by low ash dunes and steaming cracks. Obsidian is worth digging: a clean slab sells for 20 Gold to knife-makers and mages, a mirror blank for 60, and a flawless block for an enchanter fetches several hundred. Nobody owns the fields; the Army sells digging claims at 5 Gold a season, and diggers mark their claims with signed forms weighted down with obsidian, so every ash storm redistributes the forms and is followed by a day of furious paperwork. The Diggers' Camp sits on the western edge where the track arrives, the Glass Flats stretch east from it, and Wraith Hollow is the sunken bowl at the center where storms gather. Monsters run C to S rank: basilisks hunting the glass, hellhound packs, and in every ash storm the ash wraiths, gray figures that walk out of the dust. The Abyss lies three or four days north, Mount Cinder two days south. Play here centers on digging and claim disputes, wraith hunts, salvaging storm-buried wagons, and getting buyers out before the next storm.",
-        "hiddenInfo": "Right now the ash wraiths have begun walking outside the storms, on still nights, always in the same direction: west toward Waystation Seven. A digger in the camp has found a slab of obsidian with a face inside it, looking out, and is trying to sell the slab before anyone notices that it blinks. The structural secret: the fields are not volcanic. Three thousand years ago a Demon Lord and an ancient dragon fought here for four days, and the fire of their battle melted the plain to glass; the wraiths are the soldiers of both sides, still marching toward camps that are long gone. Under Wraith Hollow, in the deepest glass, the dragon's body lies whole, and its scales are worth more than the continent's yearly taxes.",
-        "x": 2,
-        "y": 0,
-        "radius": 4,
-        "region": "Ash Plains",
-        "complexityType": "wilderness",
+        "entryAreaId": "Diggers' Camp",
+        "parentRegion": "Ash Plains"
+      },
+      "Order": {
+        "order": 49
+      },
+      "Transform": {
+        "position": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Obsidian Fields"
+      },
+      "Description": {
+        "text": "The Obsidian Fields are a wide stretch of volcanic glass near the center of the Ash Plains, about 46 km south-southwest of Waystation Seven along a side track, a day and a half on foot or most of a day by horse. For kilometers the ground is black and glassy, fractured into plates, slabs, and ridges that reflect the sky, broken by low ash dunes and steaming cracks. Obsidian is worth digging: a clean slab sells for 20 Gold to knife-makers and mages, a mirror blank for 60, and a flawless block for an enchanter fetches several hundred. Nobody owns the fields; the Army sells digging claims at 5 Gold a season, and diggers mark their claims with signed forms weighted down with obsidian, so every ash storm redistributes the forms and is followed by a day of furious paperwork. The Diggers' Camp sits on the western edge where the track arrives, the Glass Flats stretch east from it, and Wraith Hollow is the sunken bowl at the center where storms gather. Monsters run C to S rank: basilisks hunting the glass, hellhound packs, and in every ash storm the ash wraiths, gray figures that walk out of the dust. The Abyss lies three or four days north, Mount Cinder two days south. Play here centers on digging and claim disputes, wraith hunts, salvaging storm-buried wagons, and getting buyers out before the next storm."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 35,
-          "max": 90
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Right now the ash wraiths have begun walking outside the storms, on still nights, always in the same direction: west toward Waystation Seven. A digger in the camp has found a slab of obsidian with a face inside it, looking out, and is trying to sell the slab before anyone notices that it blinks. The structural secret: the fields are not volcanic. Three thousand years ago a Demon Lord and an ancient dragon fought here for four days, and the fire of their battle melted the plain to glass; the wraiths are the soldiers of both sides, still marching toward camps that are long gone. Under Wraith Hollow, in the deepest glass, the dragon's body lies whole, and its scales are worth more than the continent's yearly taxes."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d49add89-b898-42fd-ad60-df55d73d1dfd.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 35,
+        "max": 90
+      },
+      "VisualTags": {
+        "tags": [
           "black glass plain reflecting sky",
           "ash dunes and steaming cracks",
           "grey wraiths in a dust storm",
           "diggers with pry-bars and sledges"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d49add89-b898-42fd-ad60-df55d73d1dfd.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Diggers' Camp": true,
-          "Glass Flats": true,
-          "Wraith Hollow": true
-        }
+        ]
       },
-      "Order": {
-        "order": 49
+      "CircleCollider2D": {
+        "radius": 4
       }
     }
   }

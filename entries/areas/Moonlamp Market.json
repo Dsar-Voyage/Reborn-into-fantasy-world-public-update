@@ -3,24 +3,32 @@
     "id": "Moonlamp Market",
     "components": {
       "Area": {
-        "description": "The market is a wide platform on the Elder Tree's middle limbs, shaded by the canopy and paved with living wood polished by centuries of feet, where elven traders sit on cushions behind low tables rather than stalls. Moonlamps of every size glow in hanging clusters, bolts of pale silk hang from the branches, longbows lean in racks and herbal teas steam in clay pots. A food counter serves the nine-course 'light' supper in leaf bowls. Payment is by barter, story or labor, and a small sign marks one stall that accepts Gold from guests 'for practice'. It is busiest at midday and moonrise, when musicians play harps of grown wood.",
-        "paths": [
+        "parentLocation": "Sylvaran"
+      },
+      "Name": {
+        "name": "Moonlamp Market"
+      },
+      "Description": {
+        "text": "The market is a wide platform on the Elder Tree's middle limbs, shaded by the canopy and paved with living wood polished by centuries of feet, where elven traders sit on cushions behind low tables rather than stalls. Moonlamps of every size glow in hanging clusters, bolts of pale silk hang from the branches, longbows lean in racks and herbal teas steam in clay pots. A food counter serves the nine-course 'light' supper in leaf bowls. Payment is by barter, story or labor, and a small sign marks one stall that accepts Gold from guests 'for practice'. It is busiest at midday and moonrise, when musicians play harps of grown wood."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdf62c5d-f692-4e7b-bf16-175fc97f3d72.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lantern Bridges",
           "Canopy Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdf62c5d-f692-4e7b-bf16-175fc97f3d72.png"
-          }
-        },
-        "name": "Moonlamp Market"
+        ]
       }
     }
   }

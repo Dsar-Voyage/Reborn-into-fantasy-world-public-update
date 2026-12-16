@@ -3,25 +3,33 @@
     "id": "Brewhouse Gallery",
     "components": {
       "Area": {
-        "description": "The long Brewhouse Gallery holds copper vats, oak casks and stone tables under a vaulted ceiling hung with hop bines, where the oldest clan brews Ironhold Black and sells it by the tankard. Glacier ice from the high peaks chills the cellars below. A polished granite bar runs the length of one wall and a chalkboard lists the brews beside a short list of names: those who finished a first tankard of Black without crying. Miners crowd in at shift's end, singers start at dusk, and Moot Hall arguments continue here, louder. The Merchant's Guild factor keeps a quiet corner table for contracts.",
-        "paths": [
+        "parentLocation": "Hammerdeep Hall"
+      },
+      "Name": {
+        "name": "Brewhouse Gallery"
+      },
+      "Description": {
+        "text": "The long Brewhouse Gallery holds copper vats, oak casks and stone tables under a vaulted ceiling hung with hop bines, where the oldest clan brews Ironhold Black and sells it by the tankard. Glacier ice from the high peaks chills the cellars below. A polished granite bar runs the length of one wall and a chalkboard lists the brews beside a short list of names: those who finished a first tankard of Black without crying. Miners crowd in at shift's end, singers start at dusk, and Moot Hall arguments continue here, louder. The Merchant's Guild factor keeps a quiet corner table for contracts."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d89582e-3cd4-4ca6-be4d-96b1470f8eea.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Moot Hall",
           "Hundred Forges",
           "Guest Hearth"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d89582e-3cd4-4ca6-be4d-96b1470f8eea.png"
-          }
-        },
-        "name": "Brewhouse Gallery"
+        ]
       }
     }
   }

@@ -1,4 +1,4 @@
-# npcs: 271 entries (12.11)
+# npcs: 271 entries (12.16)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

@@ -3,23 +3,31 @@
     "id": "War Chest",
     "components": {
       "Area": {
-        "description": "The treasure room is a small strongroom of dressed stone behind an iron-bound oak door, dry and still, the only room in the tunnels built properly. On a stone block in the middle sits a great iron-bound pay chest, two strong men's lift, its lid sealed with two wax seals: a silver stag and a bronze eagle, both intact, with a ribbon of each realm's color knotted between them. A wall plaque records, in both languages, the date of a ceasefire and the words 'to be opened by both'. Coins of old mintage lie scattered around the block, where something has tried and failed. The room is cold and echoes. Tampering with either seal rings a faint bell somewhere above ground, though nobody knows where.",
-        "paths": [
-          "Siege Engineer's Tomb"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f2eb48de-9538-4551-b46a-7bce4dc319a4.png"
-          }
-        },
+        "parentLocation": "Earthwork Catacombs"
+      },
+      "Name": {
         "name": "War Chest"
+      },
+      "Description": {
+        "text": "The treasure room is a small strongroom of dressed stone behind an iron-bound oak door, dry and still, the only room in the tunnels built properly. On a stone block in the middle sits a great iron-bound pay chest, two strong men's lift, its lid sealed with two wax seals: a silver stag and a bronze eagle, both intact, with a ribbon of each realm's color knotted between them. A wall plaque records, in both languages, the date of a ceasefire and the words 'to be opened by both'. Coins of old mintage lie scattered around the block, where something has tried and failed. The room is cold and echoes. Tampering with either seal rings a faint bell somewhere above ground, though nobody knows where."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f2eb48de-9538-4551-b46a-7bce4dc319a4.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Siege Engineer's Tomb"
+        ]
       }
     }
   }

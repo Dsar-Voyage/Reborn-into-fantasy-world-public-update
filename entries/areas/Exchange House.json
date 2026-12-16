@@ -3,24 +3,32 @@
     "id": "Exchange House",
     "components": {
       "Area": {
-        "description": "A square two-story counting house of gray Verdanian stone stands on the high street's human side, with barred windows and the Merchant's Guild's scales over the door. Inside, a long oak counter is divided into six windows: four for coin, barter and credit notes, one labeled 'What Is Money: Explanations, Free', and one for complaints. Wall boards list the day's rates for herbs, silk, moonlamps, grain and steel in Gold and in what the elves call seasons of labor. Clerks in brown coats work until dusk, elven traders queue in courteous silence, and a brass plaque on the counter reads 'Please do not pay in poems.'",
-        "paths": [
+        "parentLocation": "Lindmere"
+      },
+      "Name": {
+        "name": "Exchange House"
+      },
+      "Description": {
+        "text": "A square two-story counting house of gray Verdanian stone stands on the high street's human side, with barred windows and the Merchant's Guild's scales over the door. Inside, a long oak counter is divided into six windows: four for coin, barter and credit notes, one labeled 'What Is Money: Explanations, Free', and one for complaints. Wall boards list the day's rates for herbs, silk, moonlamps, grain and steel in Gold and in what the elves call seasons of labor. Clerks in brown coats work until dusk, elven traders queue in courteous silence, and a brass plaque on the counter reads 'Please do not pay in poems.'"
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ced1b55-2e23-48dc-b204-fb0132433501.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Market Under the Trees",
           "Dappled Stag Inn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ced1b55-2e23-48dc-b204-fb0132433501.png"
-          }
-        },
-        "name": "Exchange House"
+        ]
       }
     }
   }

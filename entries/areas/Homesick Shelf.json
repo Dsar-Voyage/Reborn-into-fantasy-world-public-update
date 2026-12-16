@@ -3,24 +3,32 @@
     "id": "Homesick Shelf",
     "components": {
       "Area": {
-        "description": "A tall shelf of plain pale timber stands along the common room's back wall, eight boards high, crowded with small objects that Visitors brought from their world: photographs gone soft at the edges, keychains, a school badge, a wristwatch stopped at a quarter past eight, a plastic comb, a train ticket, coins of a strange light metal. Each carries a paper label in the clerk's hand with a name and a date, and some carry 'owner pending'. A lantern hangs above it and burns all night. It is a place for newcomers to stand for a long time on their first evening, and for old hands to leave something before they move on. Nothing on the shelf may be bought. The bottom board holds a brass compass with no label yet, and its needle does not point north.",
-        "paths": [
+        "parentLocation": "Redleaf Visitors' Rest"
+      },
+      "Name": {
+        "name": "Homesick Shelf"
+      },
+      "Description": {
+        "text": "A tall shelf of plain pale timber stands along the common room's back wall, eight boards high, crowded with small objects that Visitors brought from their world: photographs gone soft at the edges, keychains, a school badge, a wristwatch stopped at a quarter past eight, a plastic comb, a train ticket, coins of a strange light metal. Each carries a paper label in the clerk's hand with a name and a date, and some carry 'owner pending'. A lantern hangs above it and burns all night. It is a place for newcomers to stand for a long time on their first evening, and for old hands to leave something before they move on. Nothing on the shelf may be bought. The bottom board holds a brass compass with no label yet, and its needle does not point north."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa7b7d36-712e-4ee6-84c5-230fa8ff3cab.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tatami Common Room",
           "Translation Desk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa7b7d36-712e-4ee6-84c5-230fa8ff3cab.png"
-          }
-        },
-        "name": "Homesick Shelf"
+        ]
       }
     }
   }

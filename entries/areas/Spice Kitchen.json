@@ -3,24 +3,32 @@
     "id": "Spice Kitchen",
     "components": {
       "Area": {
-        "description": "The tiny stone kitchen at the cottage's back has a low beamed ceiling, a great iron range, three black pots simmering at all hours and floor-to-ceiling shelves of glass and clay spice jars, labeled in a script from Earth, some nearly empty. Strings of dried chilies, dark red and black, hang from the beams. A bucket-sized pestle and mortar stands on the scrubbed table, and a rice pot steams in the corner. The air is sharp enough to make eyes stream at the door and the cat refuses to enter. The owner works alone, fast and fierce, and nobody else touches the pots. A ledger on a nail counts the days of spice left, and its most recent number is ten.",
-        "paths": [
+        "parentLocation": "Cliffside Curry House"
+      },
+      "Name": {
+        "name": "Spice Kitchen"
+      },
+      "Description": {
+        "text": "The tiny stone kitchen at the cottage's back has a low beamed ceiling, a great iron range, three black pots simmering at all hours and floor-to-ceiling shelves of glass and clay spice jars, labeled in a script from Earth, some nearly empty. Strings of dried chilies, dark red and black, hang from the beams. A bucket-sized pestle and mortar stands on the scrubbed table, and a rice pot steams in the corner. The air is sharp enough to make eyes stream at the door and the cat refuses to enter. The owner works alone, fast and fierce, and nobody else touches the pots. A ledger on a nail counts the days of spice left, and its most recent number is ten."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8abbdabf-1316-4eb5-8a86-424d53789341.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wind-Battered Terrace",
           "Lookout Booth"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8abbdabf-1316-4eb5-8a86-424d53789341.png"
-          }
-        },
-        "name": "Spice Kitchen"
+        ]
       }
     }
   }

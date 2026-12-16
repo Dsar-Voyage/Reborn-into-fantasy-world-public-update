@@ -3,26 +3,34 @@
     "id": "Black Gate Quad",
     "components": {
       "Area": {
-        "description": "The broad quad of fitted black basalt flagstones is entered through a black iron gate shaped like a closed book. Crimson banners hang from every spire around it, each bearing the Academy's seal of a quill crossed with a horn. A slate notice wall by the gate carries timetables, exam results, lost familiars and duel paperwork pinned in layers. Students in dark hooded robes cross it at a brisk walk with clipboards; the low wall seats teaching assistants correcting forms, and an oni groundskeeper sweeps the ash off the stones each morning. The Academy carriage stops at the gate at dusk. Under the flagstones runs a faint blue glow along the seams, and the quad is warmer than the air above it, because something below is breathing.",
-        "paths": [
+        "parentLocation": "Basalt Academy of the Dark Arts"
+      },
+      "Name": {
+        "name": "Black Gate Quad"
+      },
+      "Description": {
+        "text": "The broad quad of fitted black basalt flagstones is entered through a black iron gate shaped like a closed book. Crimson banners hang from every spire around it, each bearing the Academy's seal of a quill crossed with a horn. A slate notice wall by the gate carries timetables, exam results, lost familiars and duel paperwork pinned in layers. Students in dark hooded robes cross it at a brisk walk with clipboards; the low wall seats teaching assistants correcting forms, and an oni groundskeeper sweeps the ash off the stones each morning. The Academy carriage stops at the gate at dusk. Under the flagstones runs a faint blue glow along the seams, and the quad is warmer than the air above it, because something below is breathing."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/698fcf76-cbc8-4de3-b78a-510a88549ca8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lecture Crypt",
           "Familiar Stables",
           "Dormitory Spires",
           "Exchange Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/698fcf76-cbc8-4de3-b78a-510a88549ca8.png"
-          }
-        },
-        "name": "Black Gate Quad"
+        ]
       }
     }
   }

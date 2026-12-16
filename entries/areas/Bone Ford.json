@@ -3,24 +3,32 @@
     "id": "Bone Ford",
     "components": {
       "Area": {
-        "description": "This is a wide, shallow ford where the ravine's stream runs fast and clear over flat red stones, the only place on the ravine floor where water stands still enough to drink. Bones lie everywhere: goats, deer, the odd wyvern skull, stacked in the shallows and bleached white on the gravel bars. The packs come here at dawn and dusk, and the ground is trampled into a mire of paw prints. Kingfishers dart along the banks, while hunters set their nets across the downstream end. This season the prints in the mud include broad, flat, four-toed tracks much bigger than any hound's, and broken bones that something chewed with flat teeth. In the afternoon storms the ford rises an arm's length in minutes.",
-        "paths": [
+        "parentLocation": "Hellhound Ravine"
+      },
+      "Name": {
+        "name": "Bone Ford"
+      },
+      "Description": {
+        "text": "This is a wide, shallow ford where the ravine's stream runs fast and clear over flat red stones, the only place on the ravine floor where water stands still enough to drink. Bones lie everywhere: goats, deer, the odd wyvern skull, stacked in the shallows and bleached white on the gravel bars. The packs come here at dawn and dusk, and the ground is trampled into a mire of paw prints. Kingfishers dart along the banks, while hunters set their nets across the downstream end. This season the prints in the mud include broad, flat, four-toed tracks much bigger than any hound's, and broken bones that something chewed with flat teeth. In the afternoon storms the ford rises an arm's length in minutes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7621bc27-2076-4502-b4cb-dd9386a44429.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kennel Rocks",
           "Sulphur Spring"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7621bc27-2076-4502-b4cb-dd9386a44429.png"
-          }
-        },
-        "name": "Bone Ford"
+        ]
       }
     }
   }

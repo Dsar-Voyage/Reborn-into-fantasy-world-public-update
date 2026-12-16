@@ -3,23 +3,31 @@
     "id": "Pension Chest",
     "components": {
       "Area": {
-        "description": "The iron-bound vault cut into the rock under the Grievance Hall, behind a three-locked black oak door, holds the Union's pension fund in a great chained chest painted with the Union's hook: Gold, pearls and receipts for shares in a dozen honest businesses. The island's oldest pirates, gray-bearded and one-eyed and with very good memories, guard it in shifts on stools outside, armed with cutlasses they have used and stories they will tell. A ledger records every payment in and out, read aloud once a year in the Hall. The air is cool and smells of tallow. The guards challenge everyone with a riddle about the charter, and the chest is lighter this season than the ledger says.",
-        "paths": [
-          "Grievance Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e663ca2e-f8b9-4060-8203-977035433e30.png"
-          }
-        },
+        "parentLocation": "Port Tallyhook"
+      },
+      "Name": {
         "name": "Pension Chest"
+      },
+      "Description": {
+        "text": "The iron-bound vault cut into the rock under the Grievance Hall, behind a three-locked black oak door, holds the Union's pension fund in a great chained chest painted with the Union's hook: Gold, pearls and receipts for shares in a dozen honest businesses. The island's oldest pirates, gray-bearded and one-eyed and with very good memories, guard it in shifts on stools outside, armed with cutlasses they have used and stories they will tell. A ledger records every payment in and out, read aloud once a year in the Hall. The air is cool and smells of tallow. The guards challenge everyone with a riddle about the charter, and the chest is lighter this season than the ledger says."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e663ca2e-f8b9-4060-8203-977035433e30.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Grievance Hall"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Study Carrel",
     "components": {
       "Area": {
-        "description": "A small wooden study carrel holds one desk, one chair, one green lamp and a shelf, and sits in a nook that appears off any aisle when a party truly needs it; it is the only safe room in the Stacks. The monsters respect it: chained grimoires close their covers and the flocks settle on the shelves outside like birds. The lamp never runs out of oil. The desk drawer holds a few pencils, a blank card and a note in elegant handwriting reading 'Rest, then return your books'. Parties sleep in turns under the desk and on the floor around it, and quarrel in whispers about directions. Anything written at this desk is filed by morning in the catalog, which has embarrassed several people.",
-        "paths": [
+        "parentLocation": "The Endless Stacks"
+      },
+      "Name": {
+        "name": "Study Carrel"
+      },
+      "Description": {
+        "text": "A small wooden study carrel holds one desk, one chair, one green lamp and a shelf, and sits in a nook that appears off any aisle when a party truly needs it; it is the only safe room in the Stacks. The monsters respect it: chained grimoires close their covers and the flocks settle on the shelves outside like birds. The lamp never runs out of oil. The desk drawer holds a few pencils, a blank card and a note in elegant handwriting reading 'Rest, then return your books'. Parties sleep in turns under the desk and on the floor around it, and quarrel in whispers about directions. Anything written at this desk is filed by morning in the catalog, which has embarrassed several people."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b7a404b-794e-40fc-a467-c0b4c8cdde46.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grimoire Aisles",
           "Reading Room of Silence",
           "Stacks Without End"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b7a404b-794e-40fc-a467-c0b4c8cdde46.png"
-          }
-        },
-        "name": "Study Carrel"
+        ]
       }
     }
   }

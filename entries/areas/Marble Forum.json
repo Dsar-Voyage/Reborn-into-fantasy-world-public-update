@@ -3,26 +3,34 @@
     "id": "Marble Forum",
     "components": {
       "Area": {
-        "description": "The forum is a vast rectangle of white marble ringed by colonnades, where stalls under red awnings sell pepper, paper, olives, steel and bread, and moneychangers weigh coins on brass scales. A great water clock on a bronze column chimes the hours and a speaker's platform carries public notices, poetry and the occasional loud disagreement. Mornings are all trade; at noon civil servants eat on the steps, and in the evenings families stroll while couples pretend to meet by chance at the fountain. Legion wardens in red cloaks keep order and fine whoever walks on the wrong side of the colonnade.",
-        "paths": [
+        "parentLocation": "Valcastra"
+      },
+      "Name": {
+        "name": "Marble Forum"
+      },
+      "Description": {
+        "text": "The forum is a vast rectangle of white marble ringed by colonnades, where stalls under red awnings sell pepper, paper, olives, steel and bread, and moneychangers weigh coins on brass scales. A great water clock on a bronze column chimes the hours and a speaker's platform carries public notices, poetry and the occasional loud disagreement. Mornings are all trade; at noon civil servants eat on the steps, and in the evenings families stroll while couples pretend to meet by chance at the fountain. Legion wardens in red cloaks keep order and fine whoever walks on the wrong side of the colonnade."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f58aec3-d437-498b-ab6a-dcf20d892f0e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Legion Parade Ground",
           "Exam Halls",
           "Palace Steps",
           "Aqueduct Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f58aec3-d437-498b-ab6a-dcf20d892f0e.png"
-          }
-        },
-        "name": "Marble Forum"
+        ]
       }
     }
   }

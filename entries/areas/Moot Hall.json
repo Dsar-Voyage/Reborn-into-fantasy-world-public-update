@@ -3,24 +3,32 @@
     "id": "Moot Hall",
     "components": {
       "Area": {
-        "description": "The Moot Hall is a round chamber cut deep into the mountain, ringed by tiered stone benches, with ten great stone seats on a dais: nine carved with clan marks and one plain, black and empty. None of the seats has a back. A bronze speaking-horn at the center lets any dwarf be heard and a slate wall records the motions in progress, some a century old. Brass lamps hang on chains from a domed ceiling gone black with the soot of argument. In session the hall is full from the morning bell until night with delegates, clerks and spectators with packed lunches; out of session one warden dusts the seats and does not sit down.",
-        "paths": [
+        "parentLocation": "Hammerdeep Hall"
+      },
+      "Name": {
+        "name": "Moot Hall"
+      },
+      "Description": {
+        "text": "The Moot Hall is a round chamber cut deep into the mountain, ringed by tiered stone benches, with ten great stone seats on a dais: nine carved with clan marks and one plain, black and empty. None of the seats has a back. A bronze speaking-horn at the center lets any dwarf be heard and a slate wall records the motions in progress, some a century old. Brass lamps hang on chains from a domed ceiling gone black with the soot of argument. In session the hall is full from the morning bell until night with delegates, clerks and spectators with packed lunches; out of session one warden dusts the seats and does not sit down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59b9f0c0-b35c-47a1-bd8f-2680538aae3c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Great Gate Stair",
           "Brewhouse Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/59b9f0c0-b35c-47a1-bd8f-2680538aae3c.png"
-          }
-        },
-        "name": "Moot Hall"
+        ]
       }
     }
   }

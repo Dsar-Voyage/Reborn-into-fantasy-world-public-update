@@ -3,24 +3,32 @@
     "id": "Throne of the Storm",
     "components": {
       "Area": {
-        "description": "The boss chamber lies at the mountain's heart, a vast domed hall of black glass where every bolt of the range ends, arriving down the walls in rivers of light. At its center, on a throne of black glass taller than a tower, sits the master of the storms, a storm spirit of Calamity grade shaped as a crowned giant of cloud and lightning, its eyes two white suns. Its voice is thunder, and its gestures are weather: wind that throws a party across the hall, bolts, sonic blasts that crack armor and rain that drowns. The throne's arms are grooved with marks left by its drumming fingers. It speaks courteously before it fights, and it is very interested in visitors.",
-        "paths": [
+        "parentLocation": "The Storm Throne"
+      },
+      "Name": {
+        "name": "Throne of the Storm"
+      },
+      "Description": {
+        "text": "The boss chamber lies at the mountain's heart, a vast domed hall of black glass where every bolt of the range ends, arriving down the walls in rivers of light. At its center, on a throne of black glass taller than a tower, sits the master of the storms, a storm spirit of Calamity grade shaped as a crowned giant of cloud and lightning, its eyes two white suns. Its voice is thunder, and its gestures are weather: wind that throws a party across the hall, bolts, sonic blasts that crack armor and rain that drowns. The throne's arms are grooved with marks left by its drumming fingers. It speaks courteously before it fights, and it is very interested in visitors."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3583d9c-38e6-4115-97fe-476792fe0955.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Charged Deep",
           "Hoard of Struck Things"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3583d9c-38e6-4115-97fe-476792fe0955.png"
-          }
-        },
-        "name": "Throne of the Storm"
+        ]
       }
     }
   }

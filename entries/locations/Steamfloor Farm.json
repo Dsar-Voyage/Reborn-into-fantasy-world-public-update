@@ -3,47 +3,61 @@
     "id": "Steamfloor Farm",
     "components": {
       "Location": {
-        "name": "Steamfloor Farm",
-        "basicInfo": "Steamfloor Farm is a wolfkin family farm in the northwest of the Hot Spring Valleys, on a warm shoulder of red earth above the river where the valleys open toward the sea, and the farmhouse kitchen floor steams. For three generations the family has cooked every meal on it, with pots set straight on the flagstones. Ember Springs is about 53 km east, under two days on foot by the farm track and the river road; The Boiler Bathhouse is about 9 km north-northeast over the ridge, a short walk; Redpod is about 59 km east-southeast, two days on foot or a day and a half by cart with the chili harvest; and Port Noctara is three days north by the basalt road. From the top terrace the sea is visible to the west, along with the beam of Reefwarden Light on clear nights.\n\nThree generations of one family run it: a grandmother who left the Kingdom forty years ago with her husband, a cart and a sack of seed after one too many shopkeepers in Verdania would not serve wolfkin; her son and his wife; and a crowd of grandchildren, dogs and a goat. The grandfather is buried on the top terrace under a chili bush. They grow red chili, rice and the valleys' sulfur-loving yams on terraces warm a hand's depth down, and sell to Redpod's Chilli Exchange. Visitors meet the family, seasonal pickers, a chili buyer from Redpod with a cart, Army surveyors asking about the heat, and travelers on the basalt road who smelled the kitchen.\n\nThe family will not take Gold for a meal; offering it is an insult they forgive slowly. They sell chili at 1 Gold a string and a sack of yams at 2, rent the hayloft for 1 Gold a night 'for the hay', and pay pickers 1 Gold a day and all they can eat. The farm is famous on the north road for its baked yams, its chili paste, which comes in four strengths named after members of the family, and its kitchen. Monsters here are E to D: vent salamanders in the terrace walls, hellhounds passing at night, harpies after the chickens. Play here is harvest work, salamander clearing in the terrace walls, cooking lessons from a grandmother who will not write anything down, hiding from someone in the hayloft, and the slow business of being adopted by a family that has decided a guest is too thin.\n\nThe running gag is the feeding. Every guest is fed, hungry or not, and the grandmother's rule is three bowls before anyone leaves the table; a guest who refuses is assumed ill and given her medicinal yam soup, which is also a bowl. Army inspectors have arrived to survey the heat and left a day later unable to stand; a Syndicate runner once hid in the hayloft for a week and left two sizes larger and in tears, with a jar of paste. Nobody has ever left hungry, though several have tried.",
-        "hiddenInfo": "Happening now: the kitchen floor has started to get hotter. The flagstones that used to simmer a pot now boil one, the grandmother's sandals have scorched, a crack that glows faintly at night has opened under the old stove corner, and the chili on the lowest terrace is ripening in a week. An Army survey party from Ember Springs measured it, filed a form recommending that the family move, and was fed until the party went away. The family will not leave: the grandmother says the house has kept them for forty years and they will keep it.\n\nThe structural secrets: the farm sits over a branch of the lava-fed fault heating Ember Springs, but the extra heat has another cause. A young fire elemental, which came down the tubes from the Cinder Highlands, has settled under the kitchen floor, drawn by the warmth, the smells and the grandmother's singing at the stove, and rises closer each evening when she sings, meaning no harm and unaware that it is cooking the house. If it is driven off, the floor cools for good and the family loses three generations of cooking on it; if it stays, the floor will crack through within the season. The grandfather knew something was under the floor and capped a vent with a hearthstone forty years ago; his notes are in a tin under the chili bush on his grave, with a letter to his wife that she has never brought herself to dig up.\n\nIn play: find out what is under the floor without wrecking the kitchen or offending the cook; coax the young elemental to a new home, perhaps in the Yam Pits, where its heat would be welcome; or bring the grandfather's tin to the grandmother and let her decide.",
-        "x": -43,
-        "y": 3,
-        "radius": 2,
-        "region": "Hot Spring Valleys",
-        "complexityType": "simple",
+        "entryAreaId": "Steam Kitchen",
+        "parentRegion": "Hot Spring Valleys"
+      },
+      "Order": {
+        "order": 202
+      },
+      "Transform": {
+        "position": {
+          "x": -43,
+          "y": 3
+        }
+      },
+      "Name": {
+        "name": "Steamfloor Farm"
+      },
+      "Description": {
+        "text": "Steamfloor Farm is a wolfkin family farm in the northwest of the Hot Spring Valleys, on a warm shoulder of red earth above the river where the valleys open toward the sea, and the farmhouse kitchen floor steams. For three generations the family has cooked every meal on it, with pots set straight on the flagstones. Ember Springs is about 53 km east, under two days on foot by the farm track and the river road; The Boiler Bathhouse is about 9 km north-northeast over the ridge, a short walk; Redpod is about 59 km east-southeast, two days on foot or a day and a half by cart with the chili harvest; and Port Noctara is three days north by the basalt road. From the top terrace the sea is visible to the west, along with the beam of Reefwarden Light on clear nights.\n\nThree generations of one family run it: a grandmother who left the Kingdom forty years ago with her husband, a cart and a sack of seed after one too many shopkeepers in Verdania would not serve wolfkin; her son and his wife; and a crowd of grandchildren, dogs and a goat. The grandfather is buried on the top terrace under a chili bush. They grow red chili, rice and the valleys' sulfur-loving yams on terraces warm a hand's depth down, and sell to Redpod's Chilli Exchange. Visitors meet the family, seasonal pickers, a chili buyer from Redpod with a cart, Army surveyors asking about the heat, and travelers on the basalt road who smelled the kitchen.\n\nThe family will not take Gold for a meal; offering it is an insult they forgive slowly. They sell chili at 1 Gold a string and a sack of yams at 2, rent the hayloft for 1 Gold a night 'for the hay', and pay pickers 1 Gold a day and all they can eat. The farm is famous on the north road for its baked yams, its chili paste, which comes in four strengths named after members of the family, and its kitchen. Monsters here are E to D: vent salamanders in the terrace walls, hellhounds passing at night, harpies after the chickens. Play here is harvest work, salamander clearing in the terrace walls, cooking lessons from a grandmother who will not write anything down, hiding from someone in the hayloft, and the slow business of being adopted by a family that has decided a guest is too thin.\n\nThe running gag is the feeding. Every guest is fed, hungry or not, and the grandmother's rule is three bowls before anyone leaves the table; a guest who refuses is assumed ill and given her medicinal yam soup, which is also a bowl. Army inspectors have arrived to survey the heat and left a day later unable to stand; a Syndicate runner once hid in the hayloft for a week and left two sizes larger and in tears, with a jar of paste. Nobody has ever left hungry, though several have tried."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 18,
-          "max": 35
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the kitchen floor has started to get hotter. The flagstones that used to simmer a pot now boil one, the grandmother's sandals have scorched, a crack that glows faintly at night has opened under the old stove corner, and the chili on the lowest terrace is ripening in a week. An Army survey party from Ember Springs measured it, filed a form recommending that the family move, and was fed until the party went away. The family will not leave: the grandmother says the house has kept them for forty years and they will keep it.\n\nThe structural secrets: the farm sits over a branch of the lava-fed fault heating Ember Springs, but the extra heat has another cause. A young fire elemental, which came down the tubes from the Cinder Highlands, has settled under the kitchen floor, drawn by the warmth, the smells and the grandmother's singing at the stove, and rises closer each evening when she sings, meaning no harm and unaware that it is cooking the house. If it is driven off, the floor cools for good and the family loses three generations of cooking on it; if it stays, the floor will crack through within the season. The grandfather knew something was under the floor and capped a vent with a hearthstone forty years ago; his notes are in a tin under the chili bush on his grave, with a letter to his wife that she has never brought herself to dig up.\n\nIn play: find out what is under the floor without wrecking the kitchen or offending the cook; coax the young elemental to a new home, perhaps in the Yam Pits, where its heat would be welcome; or bring the grandfather's tin to the grandmother and let her decide."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c7cf50a-dcfb-41ae-961c-13f7722435be.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 18,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "farmhouse kitchen with a steaming stone floor",
           "clay pots set straight on flagstones",
           "terraces of red chilli on warm soil",
           "yams baking in stone-lined pits"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c7cf50a-dcfb-41ae-961c-13f7722435be.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Steam Kitchen": true,
-          "Chilli Terraces": true,
-          "Yam Pits": true
-        }
+        ]
       },
-      "Order": {
-        "order": 202
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

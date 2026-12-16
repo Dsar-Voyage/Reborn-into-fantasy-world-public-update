@@ -3,50 +3,67 @@
     "id": "Fairy Ring Glade",
     "components": {
       "Location": {
-        "name": "Fairy Ring Glade",
-        "basicInfo": "Fairy Ring Glade is a round glade in the far west of the Fairy Hollows, carpeted in bluebells, clover and white star-flowers and ringed by a perfect circle of white mushrooms about twenty paces across. It is the court of the Hollows' fairies, presided over by a fairy queen elected each month by whoever is most awake, and on full-moon nights several hundred fairies dance inside the ring in a slow spiral of colored light. Anyone who steps inside the ring may lose an hour or a day; the fairies count it as a loan. A wooden sign at the edge says DO NOT STEP INSIDE THE RING in five languages, and was put there by the fairies, who would very much like visitors to. The glade lies about six days west of Lindmere by ranger trail, four days west of Moonwell Shrine on foot, and about a week's walk from Aurelis; Mossback Grove is under a day east. There is nothing to buy, but the fairies trade: a song, a story, a careful promise or a pocketful of sweets buys directions, a blessing for luck in love, or a glass bead that glows at night. Play here centers on bargaining, rescuing people who stepped in a month ago, and full-moon nights when visitors in their best clothes dance at the edge of the ring and try very hard not to put a foot over it.",
-        "hiddenInfo": "A Guild party of four stepped into the ring three weeks ago to settle a bet and is still inside, dancing, perfectly happy and slightly transparent. The fairies say the party owes eleven more days, and they will release it at the next full moon unless someone offers a better trade, such as a song nobody in the Hollows has heard. The party's families have posted a 120 Gold reward at Lindmere. The deeper truth is that the white mushrooms are one organism whose threads run under the whole Hollows to the spring at Moonwell Shrine, so time borrowed in the ring surfaces there: on some full moons the Moonwell shows a person as they will be an hour or a day from now.",
-        "x": -41,
-        "y": 14,
-        "radius": 2,
-        "region": "Fairy Hollows",
-        "complexityType": "simple",
+        "entryAreaId": "The Mushroom Ring",
+        "parentRegion": "Fairy Hollows"
+      },
+      "Order": {
+        "order": 31
+      },
+      "Transform": {
+        "position": {
+          "x": -41,
+          "y": 14
+        }
+      },
+      "Name": {
+        "name": "Fairy Ring Glade"
+      },
+      "Description": {
+        "text": "Fairy Ring Glade is a round glade in the far west of the Fairy Hollows, carpeted in bluebells, clover and white star-flowers and ringed by a perfect circle of white mushrooms about twenty paces across. It is the court of the Hollows' fairies, presided over by a fairy queen elected each month by whoever is most awake, and on full-moon nights several hundred fairies dance inside the ring in a slow spiral of colored light. Anyone who steps inside the ring may lose an hour or a day; the fairies count it as a loan. A wooden sign at the edge says DO NOT STEP INSIDE THE RING in five languages, and was put there by the fairies, who would very much like visitors to. The glade lies about six days west of Lindmere by ranger trail, four days west of Moonwell Shrine on foot, and about a week's walk from Aurelis; Mossback Grove is under a day east. There is nothing to buy, but the fairies trade: a song, a story, a careful promise or a pocketful of sweets buys directions, a blessing for luck in love, or a glass bead that glows at night. Play here centers on bargaining, rescuing people who stepped in a month ago, and full-moon nights when visitors in their best clothes dance at the edge of the ring and try very hard not to put a foot over it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "A Guild party of four stepped into the ring three weeks ago to settle a bet and is still inside, dancing, perfectly happy and slightly transparent. The fairies say the party owes eleven more days, and they will release it at the next full moon unless someone offers a better trade, such as a song nobody in the Hollows has heard. The party's families have posted a 120 Gold reward at Lindmere. The deeper truth is that the white mushrooms are one organism whose threads run under the whole Hollows to the spring at Moonwell Shrine, so time borrowed in the ring surfaces there: on some full moons the Moonwell shows a person as they will be an hour or a day from now."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52822b1f-680d-40c0-80f2-1d0fe8c18066.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "ring of white mushrooms",
           "moonlit flower glade",
           "spiral of fairy lights",
           "bluebell carpet",
           "five-language warning sign"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/52822b1f-680d-40c0-80f2-1d0fe8c18066.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "The Mushroom Ring": true,
-          "Bargaining Stump": true,
-          "The Waiting Clover": true
-        }
+        ]
       },
-      "Order": {
-        "order": 31
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Breakfast Embankment",
     "components": {
       "Area": {
-        "description": "The long grassy bank runs along the Commons' northern edge, under a row of tall poplars, where spectators from the capital lay out blankets, baskets and folding stools before dawn and breakfast while the duels are fought below: bread, cold meats, boiled eggs, and the pie seller's pies at 1 Gold. Bookmakers in striped waistcoats move along the bank with chalk slates, taking bets from a copper to a fortune, and shout the odds as duelists arrive. Families, senators, off-duty legionaries and students sit shoulder to shoulder. Hazard: stray spells reach the bank about once a season, so the regulars sit behind the old crater lip for that reason.",
-        "paths": [
+        "parentLocation": "Craterfield Commons"
+      },
+      "Name": {
+        "name": "Breakfast Embankment"
+      },
+      "Description": {
+        "text": "The long grassy bank runs along the Commons' northern edge, under a row of tall poplars, where spectators from the capital lay out blankets, baskets and folding stools before dawn and breakfast while the duels are fought below: bread, cold meats, boiled eggs, and the pie seller's pies at 1 Gold. Bookmakers in striped waistcoats move along the bank with chalk slates, taking bets from a copper to a fortune, and shout the odds as duelists arrive. Families, senators, off-duty legionaries and students sit shoulder to shoulder. Hazard: stray spells reach the bank about once a season, so the regulars sit behind the old crater lip for that reason."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/869f81ed-a952-4314-b95b-c6e6da45358e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Seconds' Pavilion",
           "Scoring Obelisk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/869f81ed-a952-4314-b95b-c6e6da45358e.png"
-          }
-        },
-        "name": "Breakfast Embankment"
+        ]
       }
     }
   }

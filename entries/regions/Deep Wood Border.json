@@ -3,37 +3,47 @@
     "id": "Deep Wood Border",
     "components": {
       "Region": {
-        "name": "Deep Wood Border",
-        "x": 0,
-        "y": 2,
-        "realm": "The Other World",
-        "factions": [
-          "Court of the Deep Wood",
-          "Merchant's Guild",
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 30
-        },
-        "basicInfo": "[Forest Border · Low] This is where Verdania's northern farmland stops and the Deep Wood begins, and the change is abrupt: the last hedged barley fields and apple orchards run straight up to a wall of ancient trees forty meters high, with a strip of mown grass between them that both peoples call the Courtesy. The North Royal Road climbs out of the Northroad Vale past Kestrel Lake and ends at Lindmere, six and a half days north of Aurelis by cart. Summers are warm, autumns golden with fruit, and winters snowy from the turn of the year to the thaw. Humans farm the south, elves keep the north under the trees, and half-elves, rangers, traders and adventurers move between. Monsters run F to D, with goblin bands in the cut-over woods to the southeast that raid the orchards at harvest and walking saplings under the big trees. Ranger posts of grown wood stand every half day along the tree line, each with a bell and a very polite sign; the rangers turn back anyone walking into the trees without a pass, a letter or a reason, and after dark the Wood's paths look the same in every direction. Crossing east to west takes three and a half days on foot. Logging camps from the Kingdom creep a little further north every season, and the rangers count the stumps out loud where the loggers can hear.\n\nLindmere, the border market town, sits east of the region's center at the end of the Royal Road, and Moonwell Shrine, a moonlit spring in a ring of stones, lies a day and a half's walk west of it inside the trees. The Courtesy Strip runs the whole Border, a stone's throw of grass with a polite sign every half kilometer in two languages; most people see it two days southwest of Lindmere, a day from the Shrine. Fellmark Logging Camp, a Merchant's Guild timber license three days west of Lindmere, keeps three sets of papers because its boundary stones move every night. Ironfur Hollow, in the north, where ironfur bears fish each autumn and sleep it off each spring, is two days' walk north-west of Lindmere or north-east of the camp, with a rangers' hide and an abandoned camp at its head.\n\nThe North Royal Road coach runs from Cidermere in the Northroad Vale to Lindmere in two days for 4 Gold, the last stage of the road. From Lindmere, Thornwitch Cottage in the Heartwood is two days east and Signpost Crossing in the Fairy Hollows about four days west past the Shrine; from Ironfur Hollow a ranger path runs two and a half days east to The Eldest Grove, though nobody is admitted there without a reason. Ranger posts sell a day pass into the trees for a letter, a reason or 1 Gold and a good attitude.\n\nBy band: F slimes and horned rabbits in the fields and on the Courtesy, where the uncut grass now hides whole colonies; E forest wolves and goblin bands around the logging camp; D ironfur bears and dire wolves in the north, with the Hollow's big males at the top of D in autumn. The Court of the Deep Wood holds the forest, the Crown holds the fields, and the Courtesy belongs to nobody, which both sides find restful. Each mows it in alternate years, and both are sure this year is the other's turn, so the grass is waist-high.\n\nHappening now: Fellmark's next stand of trees lies inside the Courtesy, where cutting would be an act of war; the foreman has orders to cut and a ranger sitting on the stump. On the strip, two mowers, one from each side, have fallen in love across it, and their families now mow on the same day, producing the first clean stretch in years and a great deal of glaring. At Ironfur Hollow a bear has appeared wearing a collar of elven silver, and the elves want to know who put it there. The Merchant's Guild and the noble house behind the license want timber, the Court its boundary, and the Adventurer's Guild is paid by both to keep goblins off the same orchards.\n\nNeighboring regions: the uncharted north beyond the map's northern edge, Heartwood to the east, Northroad Vale to the south and Fairy Hollows to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc4d62d7-a150-4ca1-b84a-98b254157d96.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 0,
+          "y": 2
+        }
       },
       "Order": {
         "order": 3
+      },
+      "Name": {
+        "name": "Deep Wood Border"
+      },
+      "Description": {
+        "text": "[Forest Border · Low] This is where Verdania's northern farmland stops and the Deep Wood begins, and the change is abrupt: the last hedged barley fields and apple orchards run straight up to a wall of ancient trees forty meters high, with a strip of mown grass between them that both peoples call the Courtesy. The North Royal Road climbs out of the Northroad Vale past Kestrel Lake and ends at Lindmere, six and a half days north of Aurelis by cart. Summers are warm, autumns golden with fruit, and winters snowy from the turn of the year to the thaw. Humans farm the south, elves keep the north under the trees, and half-elves, rangers, traders and adventurers move between. Monsters run F to D, with goblin bands in the cut-over woods to the southeast that raid the orchards at harvest and walking saplings under the big trees. Ranger posts of grown wood stand every half day along the tree line, each with a bell and a very polite sign; the rangers turn back anyone walking into the trees without a pass, a letter or a reason, and after dark the Wood's paths look the same in every direction. Crossing east to west takes three and a half days on foot. Logging camps from the Kingdom creep a little further north every season, and the rangers count the stumps out loud where the loggers can hear.\n\nLindmere, the border market town, sits east of the region's center at the end of the Royal Road, and Moonwell Shrine, a moonlit spring in a ring of stones, lies a day and a half's walk west of it inside the trees. The Courtesy Strip runs the whole Border, a stone's throw of grass with a polite sign every half kilometer in two languages; most people see it two days southwest of Lindmere, a day from the Shrine. Fellmark Logging Camp, a Merchant's Guild timber license three days west of Lindmere, keeps three sets of papers because its boundary stones move every night. Ironfur Hollow, in the north, where ironfur bears fish each autumn and sleep it off each spring, is two days' walk north-west of Lindmere or north-east of the camp, with a rangers' hide and an abandoned camp at its head.\n\nThe North Royal Road coach runs from Cidermere in the Northroad Vale to Lindmere in two days for 4 Gold, the last stage of the road. From Lindmere, Thornwitch Cottage in the Heartwood is two days east and Signpost Crossing in the Fairy Hollows about four days west past the Shrine; from Ironfur Hollow a ranger path runs two and a half days east to The Eldest Grove, though nobody is admitted there without a reason. Ranger posts sell a day pass into the trees for a letter, a reason or 1 Gold and a good attitude.\n\nBy band: F slimes and horned rabbits in the fields and on the Courtesy, where the uncut grass now hides whole colonies; E forest wolves and goblin bands around the logging camp; D ironfur bears and dire wolves in the north, with the Hollow's big males at the top of D in autumn. The Court of the Deep Wood holds the forest, the Crown holds the fields, and the Courtesy belongs to nobody, which both sides find restful. Each mows it in alternate years, and both are sure this year is the other's turn, so the grass is waist-high.\n\nHappening now: Fellmark's next stand of trees lies inside the Courtesy, where cutting would be an act of war; the foreman has orders to cut and a ranger sitting on the stump. On the strip, two mowers, one from each side, have fallen in love across it, and their families now mow on the same day, producing the first clean stretch in years and a great deal of glaring. At Ironfur Hollow a bear has appeared wearing a collar of elven silver, and the elves want to know who put it there. The Merchant's Guild and the noble house behind the license want timber, the Court its boundary, and the Adventurer's Guild is paid by both to keep goblins off the same orchards.\n\nNeighboring regions: the uncharted north beyond the map's northern edge, Heartwood to the east, Northroad Vale to the south and Fairy Hollows to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc4d62d7-a150-4ca1-b84a-98b254157d96.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 30
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood",
+          "Merchant's Guild",
+          "Adventurer's Guild"
+        ]
       }
     }
   }

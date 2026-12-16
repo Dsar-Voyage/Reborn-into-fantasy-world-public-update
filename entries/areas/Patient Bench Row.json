@@ -3,24 +3,32 @@
     "id": "Patient Bench Row",
     "components": {
       "Area": {
-        "description": "A long covered veranda runs beside the queue, its benches polished by generations of waiting. Old teacups sit on every bench, still warm, and a kettle on a brazier refills itself with a hiss. The benches face a painted screen of a mountain that changes season as the party watches. Anyone who sits here finds it very hard to stand up again, and some of the queuers have grown moss.",
-        "paths": [
+        "parentLocation": "The Bottomless Teacup Queue"
+      },
+      "Name": {
+        "name": "Patient Bench Row"
+      },
+      "Description": {
+        "text": "A long covered veranda runs beside the queue, its benches polished by generations of waiting. Old teacups sit on every bench, still warm, and a kettle on a brazier refills itself with a hiss. The benches face a painted screen of a mountain that changes season as the party watches. Anyone who sits here finds it very hard to stand up again, and some of the queuers have grown moss."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbdfb20c-b3b3-414d-9cfe-583ff9bdb00c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bamboo Switchbacks",
           "Steeping Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbdfb20c-b3b3-414d-9cfe-583ff9bdb00c.png"
-          }
-        },
-        "name": "Patient Bench Row"
+        ]
       }
     }
   }

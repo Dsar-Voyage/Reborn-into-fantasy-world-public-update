@@ -3,24 +3,32 @@
     "id": "Dormitory Spires",
     "components": {
       "Area": {
-        "description": "The five tall spires of black basalt on the quad's north side are ringed by narrow balconies hung with drying robes and lit at night by blue lamps in every window. Spiral stairs climb past corridors of plain rooms with iron beds, desks and shelves bowed under textbooks; each floor has a common room with a kettle and a slate of house rules. The guest tower rents beds for 3 Gold with dinner. Prefects patrol after dark with lanterns. A carved sign over every stair shows a closed mouth, because noise after midnight earns a whisper curse for a day, applied automatically by the building, so the late corridors are full of students passing notes. The fifth spire's top floor is locked and has no window on the outside, though it has one inside.",
-        "paths": [
+        "parentLocation": "Basalt Academy of the Dark Arts"
+      },
+      "Name": {
+        "name": "Dormitory Spires"
+      },
+      "Description": {
+        "text": "The five tall spires of black basalt on the quad's north side are ringed by narrow balconies hung with drying robes and lit at night by blue lamps in every window. Spiral stairs climb past corridors of plain rooms with iron beds, desks and shelves bowed under textbooks; each floor has a common room with a kettle and a slate of house rules. The guest tower rents beds for 3 Gold with dinner. Prefects patrol after dark with lanterns. A carved sign over every stair shows a closed mouth, because noise after midnight earns a whisper curse for a day, applied automatically by the building, so the late corridors are full of students passing notes. The fifth spire's top floor is locked and has no window on the outside, though it has one inside."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46632fa5-e220-452f-aeb3-85d794b854cf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Black Gate Quad",
           "Exchange Office"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46632fa5-e220-452f-aeb3-85d794b854cf.png"
-          }
-        },
-        "name": "Dormitory Spires"
+        ]
       }
     }
   }

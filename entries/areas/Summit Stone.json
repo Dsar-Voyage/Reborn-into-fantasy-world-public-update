@@ -3,24 +3,32 @@
     "id": "Summit Stone",
     "components": {
       "Area": {
-        "description": "The flat top of the tor is a village-green-sized lawn of close turf ringed by the stumps of old stones, with the wind always at full strength. A single slab at the center lies warm to the hand on the coldest morning and wyverns sometimes bask on it at dawn. The moor falls away on every side, with the Deep Wood dark to the north, the sea gray to the east and, on a clear day, the Academy's floating tower over Aurelis. Picnic parties climb by the long back gully in fair weather; guides check the sky every few minutes and leave the moment a shadow crosses the grass.",
-        "paths": [
+        "parentLocation": "Wyvern Crag"
+      },
+      "Name": {
+        "name": "Summit Stone"
+      },
+      "Description": {
+        "text": "The flat top of the tor is a village-green-sized lawn of close turf ringed by the stumps of old stones, with the wind always at full strength. A single slab at the center lies warm to the hand on the coldest morning and wyverns sometimes bask on it at dawn. The moor falls away on every side, with the Deep Wood dark to the north, the sea gray to the east and, on a clear day, the Academy's floating tower over Aurelis. Picnic parties climb by the long back gully in fair weather; guides check the sky every few minutes and leave the moment a shadow crosses the grass."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a8f1933-10ca-4ae4-bc76-256e41788278.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Nesting Ledges",
           "Shepherds' Approach"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a8f1933-10ca-4ae4-bc76-256e41788278.png"
-          }
-        },
-        "name": "Summit Stone"
+        ]
       }
     }
   }

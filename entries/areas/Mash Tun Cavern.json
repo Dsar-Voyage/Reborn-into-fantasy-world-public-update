@@ -3,24 +3,32 @@
     "id": "Mash Tun Cavern",
     "components": {
       "Area": {
-        "description": "A vast cavern of black granite holds cottage-sized copper mash tuns linked by copper pipes and catwalks of riveted iron beneath a vaulted ceiling hidden by steam overhead. Brewers in leather aprons and braided beards work from platforms, stirring the mash with oak oars and singing work songs to keep time, while apprentices shovel malt from hoppers and stoke the furnaces below. The air is hot, sweet and thick enough to taste. Brass gauges and thermometers line every vat, and a master brewer walks the catwalks with a long spoon and a notebook. Hazard: the steam can scald without warning when a vat is vented, though a bell is supposed to ring first.",
-        "paths": [
+        "parentLocation": "Kettleforge Hall"
+      },
+      "Name": {
+        "name": "Mash Tun Cavern"
+      },
+      "Description": {
+        "text": "A vast cavern of black granite holds cottage-sized copper mash tuns linked by copper pipes and catwalks of riveted iron beneath a vaulted ceiling hidden by steam overhead. Brewers in leather aprons and braided beards work from platforms, stirring the mash with oak oars and singing work songs to keep time, while apprentices shovel malt from hoppers and stoke the furnaces below. The air is hot, sweet and thick enough to taste. Brass gauges and thermometers line every vat, and a master brewer walks the catwalks with a long spoon and a notebook. Hazard: the steam can scald without warning when a vat is vented, though a bell is supposed to ring first."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4dda952-b1e0-4001-ac3e-9d7c07d34bed.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tasting Gallery",
           "Barrel Vaults"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f4dda952-b1e0-4001-ac3e-9d7c07d34bed.png"
-          }
-        },
-        "name": "Mash Tun Cavern"
+        ]
       }
     }
   }

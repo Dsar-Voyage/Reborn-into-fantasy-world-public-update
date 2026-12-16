@@ -3,24 +3,32 @@
     "id": "Changing Halls",
     "components": {
       "Area": {
-        "description": "Two changing halls stand side by side behind the Ticket Window, entered by curtained doors, blue for men and red for women as on the Demon Continent, each a long tiled room with wooden lockers, benches, wicker baskets, mirrors gone spotted and a rule board. Rinse stools and buckets stand by the far door of each hall. The dungeon keeps them spotless and empty, and its monsters never enter them. A party member who walks through the wrong curtain finds the room flood ankle-deep with cold water from every tap at once while a brass bell rings, and nobody makes the mistake twice. Lockers rent at a copper; one in each hall is a mimic. Both halls lead down by tiled stairs to the Lukewarm Floor.",
-        "paths": [
+        "parentLocation": "The Boiler Bathhouse"
+      },
+      "Name": {
+        "name": "Changing Halls"
+      },
+      "Description": {
+        "text": "Two changing halls stand side by side behind the Ticket Window, entered by curtained doors, blue for men and red for women as on the Demon Continent, each a long tiled room with wooden lockers, benches, wicker baskets, mirrors gone spotted and a rule board. Rinse stools and buckets stand by the far door of each hall. The dungeon keeps them spotless and empty, and its monsters never enter them. A party member who walks through the wrong curtain finds the room flood ankle-deep with cold water from every tap at once while a brass bell rings, and nobody makes the mistake twice. Lockers rent at a copper; one in each hall is a mimic. Both halls lead down by tiled stairs to the Lukewarm Floor."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f790377c-63b3-457d-aa38-8b6d7df73bfe.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ticket Window",
           "Lukewarm Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f790377c-63b3-457d-aa38-8b6d7df73bfe.png"
-          }
-        },
-        "name": "Changing Halls"
+        ]
       }
     }
   }

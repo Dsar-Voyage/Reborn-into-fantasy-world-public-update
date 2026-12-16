@@ -3,57 +3,69 @@
     "id": "Portamarra",
     "components": {
       "Location": {
-        "name": "Portamarra",
-        "basicInfo": "Portamarra is the richest of the walled city-states on the Confederacy's south coast, a city of some twenty-five thousand on a limestone headland above a galley harbor, and the seat of the Pepper Coast League, whose counting house sets the price of pepper every morning from here to Aurelis. Old Vessaro is a day and a half west by the coast legion coach (4 Gold), Pepperwind Headland a day's walk east along the cliffs, and the Dusk Bell Vineyard half a day north by cart. Valcastra is two and a half days north by the southern legion coach (14 Gold), the harbor ferry reaches the Lashed Fleet or Brineholt Convent in two days (8 Gold each), and pepper traders sail east to Port Town Marisol in three and a half days for 48 Gold, with a legion inspection off Drumrock Naval Station thrown in free.\n\nA doge elected for life by the eleven pepper houses rules the city from the Doge's Balcony, where he appears at noon to announce the day's prices and pardons in the same breath. The League's counting house governs everything that can be weighed, a legion prefect keeps the walls, and the city guard of about three hundred is outnumbered by the cats on the warehouse payroll, who number four hundred and twelve and are inspected weekly. The dusk bell over the landward gate rings to the second; latecomers pay 1 Gold or sleep outside with the goats.\n\nThe city is white limestone and ochre plaster stacked up the headland in terraces, with green shutters, striped awnings, and pepper sacks stacked so high along the quays that the dockers use ladders. Everyone sneezes; the polite response is a small bow. Pepper is cheap at the source, 1 Gold the ounce in an ordinary year, though this year it is 3 and rising. A bed with dinner costs 3 Gold, a plate of grilled sardines and bread 1, the public baths 2, and a League courier's license 20. Guild work here includes shore crab culls on the quays (E), harpies off the headland (D), escort for pepper carts and courier runs between rival cities, paid at League rates and sometimes, for the careless, in pepper.\n\nThe streets bring together sneezing dockers, beastkin porters, League clerks with ink to the elbow, Merchant's Guild factors trying to buy at Guild prices, legion marines on shore leave, cat inspectors with tape measures, and ambassadors from every other coast city with a scribe each. The running gag is the Ambassadors' Fine Court: any insult between cities is fined on the spot, entered in the great ledger and never paid. The ledger of fines owed now exceeds the wealth of the whole coast, and an ambassador who has run out of insults is considered to have lost.",
-        "hiddenInfo": "Happening now: blight has blackened a third of the inland pepper groves, and the League has bought every sack on the coast and sealed it in Warehouse Nine on Pepper Quay, waiting for the price to reach 5 Gold the ounce. Dockers are paid in salt, the poor quarter trades salt for bread at the Spice Auction Steps, and a Merchant's Guild factor has chartered a Marisol ship to break the hoard with eastern pepper, which the League has quietly asked the legion to inspect until it rots. A blight cure exists: an Alchemists' Circle chemist on the Olive Hill developed one a month ago, and two pepper houses pay her to finish it slowly.\n\nStructural: the Cats' Payroll Office keeps the only honest books in Portamarra, and they show four hundred and twelve cats, of whom about three hundred exist. The other hundred and some are ghost cats, each drawing a copper a day in fish that is sold back to the cook-boats, with the profit going to a pepper house that controls the doge's vote. According to the ledger, the League's own ambassador is the most-fined person on the coast, so if the fines were called in, Portamarra would owe everyone. The Thieves' Guild works the warehouses' night shifts and has keys to Warehouse Nine.\n\nIn play: carry the cure out of the Olive Hill past two pepper houses' watchers; audit the cat registry and decide whom to show the ghost cats to; or be hired by an ambassador to deliver an insult so good the fine bankrupts a rival city.\n\nAbout half the pepper the warehouses write off as spoiled each year leaves on the Thieves' Guild's night shift and reaches Verdanian kitchens untaxed.",
-        "x": 13,
-        "y": 22,
-        "radius": 5,
-        "region": "Confederacy Southern Cities",
-        "complexityType": "complex",
+        "entryAreaId": "Pepper Quay",
+        "parentRegion": "Confederacy Southern Cities"
+      },
+      "Order": {
+        "order": 72
+      },
+      "Transform": {
+        "position": {
+          "x": 13,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "Portamarra"
+      },
+      "Description": {
+        "text": "Portamarra is the richest of the walled city-states on the Confederacy's south coast, a city of some twenty-five thousand on a limestone headland above a galley harbor, and the seat of the Pepper Coast League, whose counting house sets the price of pepper every morning from here to Aurelis. Old Vessaro is a day and a half west by the coast legion coach (4 Gold), Pepperwind Headland a day's walk east along the cliffs, and the Dusk Bell Vineyard half a day north by cart. Valcastra is two and a half days north by the southern legion coach (14 Gold), the harbor ferry reaches the Lashed Fleet or Brineholt Convent in two days (8 Gold each), and pepper traders sail east to Port Town Marisol in three and a half days for 48 Gold, with a legion inspection off Drumrock Naval Station thrown in free.\n\nA doge elected for life by the eleven pepper houses rules the city from the Doge's Balcony, where he appears at noon to announce the day's prices and pardons in the same breath. The League's counting house governs everything that can be weighed, a legion prefect keeps the walls, and the city guard of about three hundred is outnumbered by the cats on the warehouse payroll, who number four hundred and twelve and are inspected weekly. The dusk bell over the landward gate rings to the second; latecomers pay 1 Gold or sleep outside with the goats.\n\nThe city is white limestone and ochre plaster stacked up the headland in terraces, with green shutters, striped awnings, and pepper sacks stacked so high along the quays that the dockers use ladders. Everyone sneezes; the polite response is a small bow. Pepper is cheap at the source, 1 Gold the ounce in an ordinary year, though this year it is 3 and rising. A bed with dinner costs 3 Gold, a plate of grilled sardines and bread 1, the public baths 2, and a League courier's license 20. Guild work here includes shore crab culls on the quays (E), harpies off the headland (D), escort for pepper carts and courier runs between rival cities, paid at League rates and sometimes, for the careless, in pepper.\n\nThe streets bring together sneezing dockers, beastkin porters, League clerks with ink to the elbow, Merchant's Guild factors trying to buy at Guild prices, legion marines on shore leave, cat inspectors with tape measures, and ambassadors from every other coast city with a scribe each. The running gag is the Ambassadors' Fine Court: any insult between cities is fined on the spot, entered in the great ledger and never paid. The ledger of fines owed now exceeds the wealth of the whole coast, and an ambassador who has run out of insults is considered to have lost."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Pepper Coast League",
-          "Imperial Confederacy",
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: blight has blackened a third of the inland pepper groves, and the League has bought every sack on the coast and sealed it in Warehouse Nine on Pepper Quay, waiting for the price to reach 5 Gold the ounce. Dockers are paid in salt, the poor quarter trades salt for bread at the Spice Auction Steps, and a Merchant's Guild factor has chartered a Marisol ship to break the hoard with eastern pepper, which the League has quietly asked the legion to inspect until it rots. A blight cure exists: an Alchemists' Circle chemist on the Olive Hill developed one a month ago, and two pepper houses pay her to finish it slowly.\n\nStructural: the Cats' Payroll Office keeps the only honest books in Portamarra, and they show four hundred and twelve cats, of whom about three hundred exist. The other hundred and some are ghost cats, each drawing a copper a day in fish that is sold back to the cook-boats, with the profit going to a pepper house that controls the doge's vote. According to the ledger, the League's own ambassador is the most-fined person on the coast, so if the fines were called in, Portamarra would owe everyone. The Thieves' Guild works the warehouses' night shifts and has keys to Warehouse Nine.\n\nIn play: carry the cure out of the Olive Hill past two pepper houses' watchers; audit the cat registry and decide whom to show the ghost cats to; or be hired by an ambassador to deliver an insult so good the fine bankrupts a rival city.\n\nAbout half the pepper the warehouses write off as spoiled each year leaves on the Thieves' Guild's night shift and reaches Verdanian kitchens untaxed."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51f0c7df-73ae-471d-85a4-29473bcfb7ee.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "white city stacked on a headland",
           "pepper sacks on stone quays",
           "warehouse cats asleep on bales",
           "red-sailed galleys in harbour",
           "gilded balcony over a square"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51f0c7df-73ae-471d-85a4-29473bcfb7ee.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Pepper Quay": true,
-          "Cats' Payroll Office": true,
-          "League Counting House": true,
-          "Dusk Bell Gate": true,
-          "Galley Harbour": true,
-          "Spice Auction Steps": true,
-          "Ambassadors' Fine Court": true,
-          "Doge's Balcony": true
-        }
+        ]
       },
-      "Order": {
-        "order": 72
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Pepper Coast League",
+          "Imperial Confederacy",
+          "Merchant's Guild"
+        ]
       }
     }
   }

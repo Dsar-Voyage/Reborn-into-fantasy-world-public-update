@@ -3,24 +3,32 @@
     "id": "Writ Office",
     "components": {
       "Area": {
-        "description": "The Writ Office is a square basalt hall atop the market stair, its doors flanked by two oni guards who greet everyone with the same bow. Inside, a long counter of polished black wood is divided into twelve windows, each with a numbered ticket post, a brass bell and a clerk: dark elves, a vampire in a high collar, a mindful undead with ink-stained finger bones. Pigeonholes climb to the ceiling and a framed diagram explains which form requests which form. In the courtyard, behind a railing, the teleport circle is inlaid in silver, its runes glowing faintly blue. The office opens at dawn and shuts the moment the last clerk's candle goes out.",
-        "paths": [
+        "parentLocation": "Port Noctara"
+      },
+      "Name": {
+        "name": "Writ Office"
+      },
+      "Description": {
+        "text": "The Writ Office is a square basalt hall atop the market stair, its doors flanked by two oni guards who greet everyone with the same bow. Inside, a long counter of polished black wood is divided into twelve windows, each with a numbered ticket post, a brass bell and a clerk: dark elves, a vampire in a high collar, a mindful undead with ink-stained finger bones. Pigeonholes climb to the ceiling and a framed diagram explains which form requests which form. In the courtyard, behind a railing, the teleport circle is inlaid in silver, its runes glowing faintly blue. The office opens at dawn and shuts the moment the last clerk's candle goes out."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91096492-5352-44c7-9dce-9459c0418cb1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lantern Steps Market",
           "Eastern Guild Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/91096492-5352-44c7-9dce-9459c0418cb1.png"
-          }
-        },
-        "name": "Writ Office"
+        ]
       }
     }
   }

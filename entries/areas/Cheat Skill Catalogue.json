@@ -3,25 +3,33 @@
     "id": "Cheat Skill Catalogue",
     "components": {
       "Area": {
-        "description": "A cozy reading corner holds two floating armchairs and a low table under a hanging paper lantern, where a thick glossy brochure of Unique Skills lies open beside a stack of order forms and a pencil on a string. Each page shows a skill with a cheerful illustration, a one-line promise and several paragraphs of very small print. Sticky notes in the Goddess's handwriting mark favorites ('Popular!', 'Please do not pick this one again'). Arrivals browse while the System hovers nearby offering recommendations nobody asked for.",
-        "paths": [
+        "parentLocation": "The Goddess's Office"
+      },
+      "Name": {
+        "name": "Cheat Skill Catalogue"
+      },
+      "Description": {
+        "text": "A cozy reading corner holds two floating armchairs and a low table under a hanging paper lantern, where a thick glossy brochure of Unique Skills lies open beside a stack of order forms and a pencil on a string. Each page shows a skill with a cheerful illustration, a one-line promise and several paragraphs of very small print. Sticky notes in the Goddess's handwriting mark favorites ('Popular!', 'Please do not pick this one again'). Arrivals browse while the System hovers nearby offering recommendations nobody asked for."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1503136-ab0c-4919-8109-171aa8da7894.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Waiting Room of Souls",
           "The Goddess's Desk",
           "Gacha Shrine"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a1503136-ab0c-4919-8109-171aa8da7894.png"
-          }
-        },
-        "name": "Cheat Skill Catalogue"
+        ]
       }
     }
   }

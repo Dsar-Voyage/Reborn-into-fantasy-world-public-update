@@ -3,23 +3,31 @@
     "id": "Starting Cairns",
     "components": {
       "Area": {
-        "description": "Nine cairns of gray stone form a line on a low rise at the plain's southwestern end, each person-high and painted in a clan's colors, ochre, blue, white, red, with a felt banner on a pole above it snapping in the wind. Between the fourth and fifth stands the Rules Pole, a tall trunk of pale wood carved from foot to top with rulings in four scripts, the newest at the top reached by a ladder. In autumn the racers gather at dawn under their banners, the Moot's elders stand on the rise, and entry is paid at a felt booth, a clan token or 10 Gold, while in summer trainers and racers camp here. The lowest carving on the oldest cairn has been worn smooth by hands and shows something nobody has read in years.",
-        "paths": [
-          "Aurochs Crossing"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebb2a5b8-22ed-4e93-93c0-6721b2439901.png"
-          }
-        },
+        "parentLocation": "Moon Run Plain"
+      },
+      "Name": {
         "name": "Starting Cairns"
+      },
+      "Description": {
+        "text": "Nine cairns of gray stone form a line on a low rise at the plain's southwestern end, each person-high and painted in a clan's colors, ochre, blue, white, red, with a felt banner on a pole above it snapping in the wind. Between the fourth and fifth stands the Rules Pole, a tall trunk of pale wood carved from foot to top with rulings in four scripts, the newest at the top reached by a ladder. In autumn the racers gather at dawn under their banners, the Moot's elders stand on the rise, and entry is paid at a felt booth, a clan token or 10 Gold, while in summer trainers and racers camp here. The lowest carving on the oldest cairn has been worn smooth by hands and shows something nobody has read in years."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebb2a5b8-22ed-4e93-93c0-6721b2439901.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Aurochs Crossing"
+        ]
       }
     }
   }

@@ -3,55 +3,68 @@
     "id": "Seafoam Stage",
     "components": {
       "Location": {
-        "name": "Seafoam Stage",
-        "basicInfo": "Seafoam Stage is an idol theater at the end of a long timber pier on the north shore of Sunward Bay, 45 km west-north-west of Port Town Marisol: a day's ride on the fan coach from Marisol's harbor square for 2 Gold, packed on show nights, or a day and a half on foot along the coast road. The Harpy Cliffs are 34 km south-south-east, Saltrice Village about a day and a half east by way of Marisol, and Old Shell Island half a day south across the bay by boat. The pier runs four hundred paces out over shallow green water from a strip of beach and dunes, with the stage at its end and the sea on three sides.\n\nIt is the summer home of the Starlight Idol Troupe, whose season runs from the first warm week to the Boat Burning, with a show every second evening and a handshake event after each. A Visitor stage manager and the Troupe's directors run the theater for the Troupe, with the Merchant's Guild holding the pier lease and taking a share of the gate. The idols are all adults, the songs are relentless, and on show nights the beach fills with fans in matching coats in each idol's color.\n\nStanding on the pier deck costs 2 Gold, a bench seat 5, a front-row cushion 20, and a handshake ticket 2 Gold for ten seconds, timed by a stern usher with a sand glass. A Light Affinity glow-wand in an idol's color costs 3 Gold, a fan towel 1, a painted badge a copper, and the glow-wand sellers on the pier earn more than anyone else on the coast, the idols included. The Adventurer's Guild posts requests here through the stage manager, paying 20 to 150 Gold: stage security on show nights, escorting the idols' coach to Marisol, chasing harpies off the costume racks, clearing shore crabs and needle urchins off the pier steps, and keeping young sea serpents away from the end of the pier in late summer, when they come in to listen.\n\nThe fan club ranks its members on a ladder copied from the Adventurer's Guild's, F to S, by attendance, merchandise and devotion, with rank badges and a members' ledger. An S-rank fan may stand in the front row of every show and, once a season, hand an idol a letter. Rank exams are held in the Fan Club Office and include a written test on the lyrics. Several adventurers hold a higher rank in the fan club than in the Guild, and are more proud of it.\n\nThose found here include idols and trainees, the choreographer, the stern usher, glow-wand sellers, fans of every rank and age, Guild guards, the Visitor stage manager with a clipboard, Merchant's Guild collectors, and harpies on the roof listening to rehearsals and learning the songs.",
-        "hiddenInfo": "Happening now: the stage has been sabotaged three times in ten days: a footlight crystal cracked, a curtain rope cut and the Main Stage boards loosened so that a dancer fell through on the last chorus. The Troupe blames a rival company playing the Marisol harbor this summer, the Coral Crown Revue, and the fan club's S-rank members have formed a guard. The Revue is innocent of the sabotage, though it has a spy in the fan club taking notes on the choreography.\n\nStructurally, the saboteur is the Troupe's eldest idol, twenty-nine and in the last year of a seven-year debt contract. The manager's contracts renew automatically for another seven years if the Troupe completes a full season, and the Merchant's Guild has privately ruled them half unenforceable without telling the idols. Breaking the season is the only way out she can see. The Visitor stage manager once signed such a contract on Earth and knows exactly what such contracts are; he keeps the Guild's ruling in a drawer because the season's takings pay every wage on the pier, his own included, and he has not forgiven himself. The Revue's spy, a man of thirty who joined the fan club to copy the routines, has risen to B rank on merit and now cries at every ballad.\n\nIn play: catch the saboteur before someone is badly hurt, and then decide how to act on what she reveals; carry the Guild's ruling to the idols at the handshake hall; or protect the next show from the Revue's spy, the harpies and a young sea serpent that has learned the chorus.",
-        "x": -34,
-        "y": 37,
-        "radius": 5,
-        "region": "Sunward Coast",
-        "complexityType": "complex",
+        "entryAreaId": "Pier Gate",
+        "parentRegion": "Sunward Coast"
+      },
+      "Order": {
+        "order": 122
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": 37
+        }
+      },
+      "Name": {
+        "name": "Seafoam Stage"
+      },
+      "Description": {
+        "text": "Seafoam Stage is an idol theater at the end of a long timber pier on the north shore of Sunward Bay, 45 km west-north-west of Port Town Marisol: a day's ride on the fan coach from Marisol's harbor square for 2 Gold, packed on show nights, or a day and a half on foot along the coast road. The Harpy Cliffs are 34 km south-south-east, Saltrice Village about a day and a half east by way of Marisol, and Old Shell Island half a day south across the bay by boat. The pier runs four hundred paces out over shallow green water from a strip of beach and dunes, with the stage at its end and the sea on three sides.\n\nIt is the summer home of the Starlight Idol Troupe, whose season runs from the first warm week to the Boat Burning, with a show every second evening and a handshake event after each. A Visitor stage manager and the Troupe's directors run the theater for the Troupe, with the Merchant's Guild holding the pier lease and taking a share of the gate. The idols are all adults, the songs are relentless, and on show nights the beach fills with fans in matching coats in each idol's color.\n\nStanding on the pier deck costs 2 Gold, a bench seat 5, a front-row cushion 20, and a handshake ticket 2 Gold for ten seconds, timed by a stern usher with a sand glass. A Light Affinity glow-wand in an idol's color costs 3 Gold, a fan towel 1, a painted badge a copper, and the glow-wand sellers on the pier earn more than anyone else on the coast, the idols included. The Adventurer's Guild posts requests here through the stage manager, paying 20 to 150 Gold: stage security on show nights, escorting the idols' coach to Marisol, chasing harpies off the costume racks, clearing shore crabs and needle urchins off the pier steps, and keeping young sea serpents away from the end of the pier in late summer, when they come in to listen.\n\nThe fan club ranks its members on a ladder copied from the Adventurer's Guild's, F to S, by attendance, merchandise and devotion, with rank badges and a members' ledger. An S-rank fan may stand in the front row of every show and, once a season, hand an idol a letter. Rank exams are held in the Fan Club Office and include a written test on the lyrics. Several adventurers hold a higher rank in the fan club than in the Guild, and are more proud of it.\n\nThose found here include idols and trainees, the choreographer, the stern usher, glow-wand sellers, fans of every rank and age, Guild guards, the Visitor stage manager with a clipboard, Merchant's Guild collectors, and harpies on the roof listening to rehearsals and learning the songs."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Starlight Idol Troupe",
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the stage has been sabotaged three times in ten days: a footlight crystal cracked, a curtain rope cut and the Main Stage boards loosened so that a dancer fell through on the last chorus. The Troupe blames a rival company playing the Marisol harbor this summer, the Coral Crown Revue, and the fan club's S-rank members have formed a guard. The Revue is innocent of the sabotage, though it has a spy in the fan club taking notes on the choreography.\n\nStructurally, the saboteur is the Troupe's eldest idol, twenty-nine and in the last year of a seven-year debt contract. The manager's contracts renew automatically for another seven years if the Troupe completes a full season, and the Merchant's Guild has privately ruled them half unenforceable without telling the idols. Breaking the season is the only way out she can see. The Visitor stage manager once signed such a contract on Earth and knows exactly what such contracts are; he keeps the Guild's ruling in a drawer because the season's takings pay every wage on the pier, his own included, and he has not forgiven himself. The Revue's spy, a man of thirty who joined the fan club to copy the routines, has risen to B rank on merit and now cries at every ballad.\n\nIn play: catch the saboteur before someone is badly hurt, and then decide how to act on what she reveals; carry the Guild's ruling to the idols at the handshake hall; or protect the next show from the Revue's spy, the harpies and a young sea serpent that has learned the chorus."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d34e1d43-eb6d-4152-8e9e-318edade9de1.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "long timber pier with a round stage at its end",
           "fans in matching coats waving glow wands",
           "idols in star-trimmed costumes dancing",
           "curtain of shells and mana footlights",
           "harpies perched on the theatre roof"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d34e1d43-eb6d-4152-8e9e-318edade9de1.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Pier Gate": true,
-          "Main Stage": true,
-          "Glow-Wand Stalls": true,
-          "Handshake Hall": true,
-          "Rehearsal Room": true,
-          "Dressing Room Corridor": true,
-          "Fan Club Office": true
-        }
+        ]
       },
-      "Order": {
-        "order": 122
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild",
+          "Starlight Idol Troupe"
+        ]
       }
     }
   }

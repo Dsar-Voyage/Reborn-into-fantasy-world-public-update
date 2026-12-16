@@ -3,24 +3,32 @@
     "id": "Crowned Nest",
     "components": {
       "Area": {
-        "description": "The den of a crowned basilisk (A) occupies a round chamber at the deepest ravine's end, its floor a bowl of warm sand under an overhang of violet rock. The basilisk lies coiled at the center, three horse-lengths long, gray-green with a crest of pale bone like a crown, amber eyes half closed. Around the bowl, arranged in careful rings, stand the statues of those who looked: adventurers, griffins, a goat, two officers in Guild and Army dress, one still holding out a satchel. The basilisk moves them about to its liking. A mirror fragment is set into the wall where it can see itself, and it often looks at its reflection. Beneath its coils, a leather satchel strap shows.",
-        "paths": [
+        "parentLocation": "Basilisk Ravines"
+      },
+      "Name": {
+        "name": "Crowned Nest"
+      },
+      "Description": {
+        "text": "The den of a crowned basilisk (A) occupies a round chamber at the deepest ravine's end, its floor a bowl of warm sand under an overhang of violet rock. The basilisk lies coiled at the center, three horse-lengths long, gray-green with a crest of pale bone like a crown, amber eyes half closed. Around the bowl, arranged in careful rings, stand the statues of those who looked: adventurers, griffins, a goat, two officers in Guild and Army dress, one still holding out a satchel. The basilisk moves them about to its liking. A mirror fragment is set into the wall where it can see itself, and it often looks at its reflection. Beneath its coils, a leather satchel strap shows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/480fc575-53c4-4ff9-b3f7-e6dbe406f428.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Mirror Ledge",
           "Ravine Floor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/480fc575-53c4-4ff9-b3f7-e6dbe406f428.png"
-          }
-        },
-        "name": "Crowned Nest"
+        ]
       }
     }
   }

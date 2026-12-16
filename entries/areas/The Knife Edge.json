@@ -3,25 +3,33 @@
     "id": "The Knife Edge",
     "components": {
       "Area": {
-        "description": "The ridge of shattered granite is only a boot-width wide for a full kilometer, with a cornice of wind-packed snow overhanging the north side and a sheer drop of gray rock and blue ice to the south, both ending in cloud. Iron pins every twenty paces carry a fixed rope where the pin-wardens have strung one and nothing where they have not. The wind never stops, blowing ice crystals sideways in glittering sheets. Toll stones, flat slabs with a hollow scooped in the top, sit on every rise, and the fish placed in them are gone within the hour. Hazard: the cornice looks like solid ground and is not, and old ropes hang over its edge where the cornice has broken under someone.",
-        "paths": [
+        "parentLocation": "Sawtooth Traverse"
+      },
+      "Name": {
+        "name": "The Knife Edge"
+      },
+      "Description": {
+        "text": "The ridge of shattered granite is only a boot-width wide for a full kilometer, with a cornice of wind-packed snow overhanging the north side and a sheer drop of gray rock and blue ice to the south, both ending in cloud. Iron pins every twenty paces carry a fixed rope where the pin-wardens have strung one and nothing where they have not. The wind never stops, blowing ice crystals sideways in glittering sheets. Toll stones, flat slabs with a hollow scooped in the top, sit on every rise, and the fish placed in them are gone within the hour. Hazard: the cornice looks like solid ground and is not, and old ropes hang over its edge where the cornice has broken under someone."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55363a66-9783-47c4-99c5-4dc602be4d9b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ice-Stair Head",
           "Wyvern Roost Crags",
           "Halfway Hut"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55363a66-9783-47c4-99c5-4dc602be4d9b.png"
-          }
-        },
-        "name": "The Knife Edge"
+        ]
       }
     }
   }

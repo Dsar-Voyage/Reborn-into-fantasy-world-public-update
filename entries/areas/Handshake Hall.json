@@ -3,25 +3,33 @@
     "id": "Handshake Hall",
     "components": {
       "Area": {
-        "description": "A long timber hall stands on the pier beside the stage, with tall windows over the bay, a row of five tables draped in idol colors down one side and a winding rope line down the other. After every show, fans queue with 2 Gold handshake tickets to shake an idol's hand for ten seconds, timed by a stern usher with a sand glass and a brass bell, who rings it once and means it. Idols sit smiling behind the tables, sign cards and remember regulars by name, while guards stand at each table's end. Fans leave walking very carefully, holding their hand as if carrying water. Letters are not accepted except from S-rank members once a season. The queue is the coast's longest, and fainting is common enough to have its own bench.",
-        "paths": [
+        "parentLocation": "Seafoam Stage"
+      },
+      "Name": {
+        "name": "Handshake Hall"
+      },
+      "Description": {
+        "text": "A long timber hall stands on the pier beside the stage, with tall windows over the bay, a row of five tables draped in idol colors down one side and a winding rope line down the other. After every show, fans queue with 2 Gold handshake tickets to shake an idol's hand for ten seconds, timed by a stern usher with a sand glass and a brass bell, who rings it once and means it. Idols sit smiling behind the tables, sign cards and remember regulars by name, while guards stand at each table's end. Fans leave walking very carefully, holding their hand as if carrying water. Letters are not accepted except from S-rank members once a season. The queue is the coast's longest, and fainting is common enough to have its own bench."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a5fa18f-8f48-4b8d-a96f-a101d0b6762f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Main Stage",
           "Glow-Wand Stalls",
           "Rehearsal Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a5fa18f-8f48-4b8d-a96f-a101d0b6762f.png"
-          }
-        },
-        "name": "Handshake Hall"
+        ]
       }
     }
   }

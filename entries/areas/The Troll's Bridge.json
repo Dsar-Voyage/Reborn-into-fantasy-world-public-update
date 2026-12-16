@@ -3,24 +3,32 @@
     "id": "The Troll's Bridge",
     "components": {
       "Area": {
-        "description": "A causeway built from stolen drystone walls, two paces wide and laid with a care no clan waller could fault, runs straight out from the bog's eastern edge for nearly two kilometers and stops dead in open water. Every stone was taken from a clan wall, and in a niche at the first span's base sits a neat heap of turnips. The last stone carries an oilcloth pouch nailed to it, holding the troll's citizenship application, with its reference number painted beside it in whitewash. The troll sits on the end most evenings with its feet in the pool. Hazard: the bridge holds a troll's weight, but its unfinished edge crumbles under whoever runs.",
-        "paths": [
+        "parentLocation": "Mossbrae Bog"
+      },
+      "Name": {
+        "name": "The Troll's Bridge"
+      },
+      "Description": {
+        "text": "A causeway built from stolen drystone walls, two paces wide and laid with a care no clan waller could fault, runs straight out from the bog's eastern edge for nearly two kilometers and stops dead in open water. Every stone was taken from a clan wall, and in a niche at the first span's base sits a neat heap of turnips. The last stone carries an oilcloth pouch nailed to it, holding the troll's citizenship application, with its reference number painted beside it in whitewash. The troll sits on the end most evenings with its feet in the pool. Hazard: the bridge holds a troll's weight, but its unfinished edge crumbles under whoever runs."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/19a46239-4498-4395-8804-247f70c5062f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bog Cotton Flats",
           "Wisp Hollow"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/19a46239-4498-4395-8804-247f70c5062f.png"
-          }
-        },
-        "name": "The Troll's Bridge"
+        ]
       }
     }
   }

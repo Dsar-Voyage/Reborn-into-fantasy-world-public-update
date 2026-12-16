@@ -3,50 +3,62 @@
     "id": "Mermaid Lagoon",
     "components": {
       "Location": {
-        "name": "Mermaid Lagoon",
-        "basicInfo": "Mermaid Lagoon is a sandbar-ringed turquoise lagoon in the northwest of the Mermaid Shallows, with a merfolk village under the water and a pleasure beach above it, making it the summer dream of every Marisol shop clerk. A ring of white sandbars three kilometers across, broken by one deep channel on the north side, encloses water so clear the coral shows from a boat. The merfolk own the lagoon and run it through the Tide Council, whose clerk rows out to every boat with a slate of rules; beach concessions rent their pitches from the Council in pearls.\n\nBoats enter by the north channel and land at Pearl Beach, a long white shore lined with parasols, changing huts and a volleyball court. The Sandbar Pavilion, a tea pavilion on stilts, stands at the beach's east end over the water and is the lagoon's meeting place. South of the beach the Coral Gardens spread through clear shallows, and below them, at the lagoon's deepest point, Shellspire Village rises in spires of shell and coral where the merfolk live. The Tide Steps, an old stone stair on the outer sandbar, are where merfolk and landfolk trade at low tide.\n\nSummer pleasure boats leave Port Town Marisol every fifth day and take two days around the Lantern Cape with a night at anchor, for 20 Gold return including a deck berth and meals; from Halfway Isle a hired boat makes it in half a day for 6 Gold. A beach hut bed with dinner costs 3 Gold, a meal 1, and a parasol a copper an hour, while a Bubble Charm from the Tide Council lets landfolk breathe for an hour in Shellspire Village for 5 Gold.\n\nThis is the beach episode: swimsuits, rash guards and beach wraps, volleyball, sand-sculpture, a lantern night on the water, and blushing when a sun hat blows into the channel and a merfolk lifeguard returns it with ceremony. Quests: clearing sea slimes and needle urchins from the swimming line, finding lost charms in the coral, escorting pleasure boats and recovering stolen pearls. The comic detail is the sand: the Tide Council regards sandcastles as architecture, issues building permits for a copper and sends an inspector to check foundations, and the changing huts are guarded by a large crab of firm principles who has never once let anyone peek.",
-        "hiddenInfo": "Right now, Black Market Syndicate divers are poaching the Council's pearl beds by night from a fishing smack anchored outside the south sandbar, using Bubble Charms stolen from the Council's own chest; the Council blames the beach concessions and is about to raise every pitch rent tenfold, and the clerk who keeps the charm ledger knows the charm count is short and is afraid to say so. Structurally, the sandbar ring is not natural: merfolk choirs sang it up grain by grain over four centuries, and the Council can still sing the north channel shut in a single night, which turns the lagoon into a fortress in serpent season and traps whoever is inside. The Council last did so eighty years ago, trapping a pleasure boat of Visitors in the lagoon for a month, and those Visitors' handwritten menus are still pinned in the Sandbar Pavilion.",
-        "x": -38,
-        "y": 42,
-        "radius": 5,
-        "region": "Mermaid Shallows",
-        "complexityType": "complex",
+        "entryAreaId": "Pearl Beach",
+        "parentRegion": "Mermaid Shallows"
+      },
+      "Order": {
+        "order": 40
+      },
+      "Transform": {
+        "position": {
+          "x": -38,
+          "y": 42
+        }
+      },
+      "Name": {
+        "name": "Mermaid Lagoon"
+      },
+      "Description": {
+        "text": "Mermaid Lagoon is a sandbar-ringed turquoise lagoon in the northwest of the Mermaid Shallows, with a merfolk village under the water and a pleasure beach above it, making it the summer dream of every Marisol shop clerk. A ring of white sandbars three kilometers across, broken by one deep channel on the north side, encloses water so clear the coral shows from a boat. The merfolk own the lagoon and run it through the Tide Council, whose clerk rows out to every boat with a slate of rules; beach concessions rent their pitches from the Council in pearls.\n\nBoats enter by the north channel and land at Pearl Beach, a long white shore lined with parasols, changing huts and a volleyball court. The Sandbar Pavilion, a tea pavilion on stilts, stands at the beach's east end over the water and is the lagoon's meeting place. South of the beach the Coral Gardens spread through clear shallows, and below them, at the lagoon's deepest point, Shellspire Village rises in spires of shell and coral where the merfolk live. The Tide Steps, an old stone stair on the outer sandbar, are where merfolk and landfolk trade at low tide.\n\nSummer pleasure boats leave Port Town Marisol every fifth day and take two days around the Lantern Cape with a night at anchor, for 20 Gold return including a deck berth and meals; from Halfway Isle a hired boat makes it in half a day for 6 Gold. A beach hut bed with dinner costs 3 Gold, a meal 1, and a parasol a copper an hour, while a Bubble Charm from the Tide Council lets landfolk breathe for an hour in Shellspire Village for 5 Gold.\n\nThis is the beach episode: swimsuits, rash guards and beach wraps, volleyball, sand-sculpture, a lantern night on the water, and blushing when a sun hat blows into the channel and a merfolk lifeguard returns it with ceremony. Quests: clearing sea slimes and needle urchins from the swimming line, finding lost charms in the coral, escorting pleasure boats and recovering stolen pearls. The comic detail is the sand: the Tide Council regards sandcastles as architecture, issues building permits for a copper and sends an inspector to check foundations, and the changing huts are guarded by a large crab of firm principles who has never once let anyone peek."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Right now, Black Market Syndicate divers are poaching the Council's pearl beds by night from a fishing smack anchored outside the south sandbar, using Bubble Charms stolen from the Council's own chest; the Council blames the beach concessions and is about to raise every pitch rent tenfold, and the clerk who keeps the charm ledger knows the charm count is short and is afraid to say so. Structurally, the sandbar ring is not natural: merfolk choirs sang it up grain by grain over four centuries, and the Council can still sing the north channel shut in a single night, which turns the lagoon into a fortress in serpent season and traps whoever is inside. The Council last did so eighty years ago, trapping a pleasure boat of Visitors in the lagoon for a month, and those Visitors' handwritten menus are still pinned in the Sandbar Pavilion."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b34ab060-7c82-406f-9c89-3d35174f6d79.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "turquoise lagoon",
           "white sandbar ring",
           "striped beach parasols",
           "shell-spire village under clear water",
           "stilted driftwood pavilion"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b34ab060-7c82-406f-9c89-3d35174f6d79.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Pearl Beach": true,
-          "Sandbar Pavilion": true,
-          "Coral Gardens": true,
-          "Shellspire Village": true,
-          "Tide Steps": true
-        }
+        ]
       },
-      "Order": {
-        "order": 40
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

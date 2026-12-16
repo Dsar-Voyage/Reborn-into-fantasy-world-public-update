@@ -3,54 +3,69 @@
     "id": "Haverly",
     "components": {
       "Location": {
-        "name": "Haverly",
-        "basicInfo": "Haverly is a walled market town of about six thousand on the West Royal Road in the east of the Goldenfield Plains, halfway between Aurelis and the Ironhold border: two days west of the capital by cart, three days east of Gatehold, a day and a half's ride either way for a horseman, and it is the grain capital of the Kingdom. A town council of guild masters and grain factors runs it under a Crown charter, and the arrangement is plain in the Market Square: the silver stag flag over the town hall and beside it, taller, the Grain Exchange's board listing today's prices. A ring wall of honey-colored stone with four gates encloses tiled roofs, granaries, a Church chapel with a squat tower and wide streets built for wagons. The Market Square at the center holds the weekly market and the town hall; the Grain Exchange faces it from the north; The Sheaf and Sickle, the biggest inn, takes its south side; the Haverly Guild Hall, the Adventurer's Guild branch for the western plains, stands by the west gate; and the Harvest Fairground fills the meadows outside the east gate.\n\nPrices are honest and slightly low: a bed with dinner costs 3 Gold, a meal 1, a bath 2 at the chapel bathhouse, and flour is cheaper than anywhere. The Guild posts F and E work in volume: crop pests, tusk boars, armored ants under the fields, escorts on the West Road, and every autumn the Vell Manor contracts nobody wants. The Harvest Fair in the ninth month is the biggest in the Kingdom: ten days of stalls, livestock judging, a plowing match, the Great Loaf weighed on the Exchange scales, a harvest dance in flower crowns and best festival clothes on the last night, and a pie-eating contest the Guild has formally graded an E-rank quest after last year's casualties. A Visitor once taught the Exchange about futures trading, and its board still carries a column headed 'Vibes' that the factors fill in, gravely, every morning. Dwarven carters, beastkin harvest crews, factors, farmers, adventurers and the odd noble buying a harvest share fill the streets, and everyone speaks of the weather as if it were a business partner.",
-        "hiddenInfo": "Happening now: the Crown granary under the Grain Exchange, meant to feed the capital through a bad year, stands half empty. The Crown quietly sold the grain to pay the Knight Order, and the town council is filling the lower bins with sacks of chaff topped with a hand of wheat before the royal inspector's autumn visit. A junior Exchange clerk has discovered the chaff but does not know whom to tell. Meanwhile, the three new buyers bidding on next year's harvest are fronts for the same Imperial Confederacy quartermaster. Structurally, the 'Vibes' column has provided an accurate weather forecast for eleven years, because the Visitor who invented it enchanted a weather-reading Unique Skill into the Exchange's chalk before he left, and the factors who read it best have quietly become the richest in town.",
-        "x": 43,
-        "y": 24,
-        "radius": 5,
-        "region": "Goldenfield Plains",
-        "complexityType": "complex",
+        "entryAreaId": "Market Square",
+        "parentRegion": "Goldenfield Plains"
+      },
+      "Order": {
+        "order": 8
+      },
+      "Transform": {
+        "position": {
+          "x": 43,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "Haverly"
+      },
+      "Description": {
+        "text": "Haverly is a walled market town of about six thousand on the West Royal Road in the east of the Goldenfield Plains, halfway between Aurelis and the Ironhold border: two days west of the capital by cart, three days east of Gatehold, a day and a half's ride either way for a horseman, and it is the grain capital of the Kingdom. A town council of guild masters and grain factors runs it under a Crown charter, and the arrangement is plain in the Market Square: the silver stag flag over the town hall and beside it, taller, the Grain Exchange's board listing today's prices. A ring wall of honey-colored stone with four gates encloses tiled roofs, granaries, a Church chapel with a squat tower and wide streets built for wagons. The Market Square at the center holds the weekly market and the town hall; the Grain Exchange faces it from the north; The Sheaf and Sickle, the biggest inn, takes its south side; the Haverly Guild Hall, the Adventurer's Guild branch for the western plains, stands by the west gate; and the Harvest Fairground fills the meadows outside the east gate.\n\nPrices are honest and slightly low: a bed with dinner costs 3 Gold, a meal 1, a bath 2 at the chapel bathhouse, and flour is cheaper than anywhere. The Guild posts F and E work in volume: crop pests, tusk boars, armored ants under the fields, escorts on the West Road, and every autumn the Vell Manor contracts nobody wants. The Harvest Fair in the ninth month is the biggest in the Kingdom: ten days of stalls, livestock judging, a plowing match, the Great Loaf weighed on the Exchange scales, a harvest dance in flower crowns and best festival clothes on the last night, and a pie-eating contest the Guild has formally graded an E-rank quest after last year's casualties. A Visitor once taught the Exchange about futures trading, and its board still carries a column headed 'Vibes' that the factors fill in, gravely, every morning. Dwarven carters, beastkin harvest crews, factors, farmers, adventurers and the odd noble buying a harvest share fill the streets, and everyone speaks of the weather as if it were a business partner."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild",
-          "Adventurer's Guild",
-          "Holy Church of the Goddess"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the Crown granary under the Grain Exchange, meant to feed the capital through a bad year, stands half empty. The Crown quietly sold the grain to pay the Knight Order, and the town council is filling the lower bins with sacks of chaff topped with a hand of wheat before the royal inspector's autumn visit. A junior Exchange clerk has discovered the chaff but does not know whom to tell. Meanwhile, the three new buyers bidding on next year's harvest are fronts for the same Imperial Confederacy quartermaster. Structurally, the 'Vibes' column has provided an accurate weather forecast for eleven years, because the Visitor who invented it enchanted a weather-reading Unique Skill into the Exchange's chalk before he left, and the factors who read it best have quietly become the richest in town."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/49a9fbb5-c78f-4977-8137-4a866a54df76.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "honey-stone town walls",
           "grain exchange chalkboard",
           "wheat wagons in the square",
           "harvest fair tents",
           "squat chapel tower"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/49a9fbb5-c78f-4977-8137-4a866a54df76.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Market Square": true,
-          "Grain Exchange": true,
-          "The Sheaf and Sickle": true,
-          "Haverly Guild Hall": true,
-          "Harvest Fairground": true
-        }
+        ]
       },
-      "Order": {
-        "order": 8
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild",
+          "Adventurer's Guild",
+          "Holy Church of the Goddess"
+        ]
       }
     }
   }

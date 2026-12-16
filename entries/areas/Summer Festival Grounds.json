@@ -3,25 +3,33 @@
     "id": "Summer Festival Grounds",
     "components": {
       "Area": {
-        "description": "The meadow between the Village Square and the shrine rise is open grass most of the year and a festival ground each summer. On festival nights, lanterns stretch from the square to the shrine, stalls sell grilled skewers and corn, shaved ice, candied apples and fox masks, a wooden goldfish pool sits under a lantern, ring toss offers Plush Slime prizes, and a drum tower wrapped in red and white thumps in the middle. Villagers in yukata dance in a ring while children run with sparklers and the shrine bell rings the hours. By day, the committee builds stalls and argues over lantern frames. The dark Forest Edge lies just beyond the last stall.",
-        "paths": [
+        "parentLocation": "Hajimari Village"
+      },
+      "Name": {
+        "name": "Summer Festival Grounds"
+      },
+      "Description": {
+        "text": "The meadow between the Village Square and the shrine rise is open grass most of the year and a festival ground each summer. On festival nights, lanterns stretch from the square to the shrine, stalls sell grilled skewers and corn, shaved ice, candied apples and fox masks, a wooden goldfish pool sits under a lantern, ring toss offers Plush Slime prizes, and a drum tower wrapped in red and white thumps in the middle. Villagers in yukata dance in a ring while children run with sparklers and the shrine bell rings the hours. By day, the committee builds stalls and argues over lantern frames. The dark Forest Edge lies just beyond the last stall."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ad084bd-c7aa-4989-8526-f9e120285b72.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Village Square",
           "Village Shrine",
           "Farm Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ad084bd-c7aa-4989-8526-f9e120285b72.png"
-          }
-        },
-        "name": "Summer Festival Grounds"
+        ]
       }
     }
   }

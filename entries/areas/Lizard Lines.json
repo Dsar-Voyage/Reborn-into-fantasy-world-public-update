@@ -3,25 +3,33 @@
     "id": "Lizard Lines",
     "components": {
       "Area": {
-        "description": "Long picket lines of riding lizards are staked out along the camp's windward edge, two thousand in all, each a cart-length with gray-brown scales, frilled necks and saddles of felt and bone, basking on warm rocks and hissing at strangers. Lizard-keepers walk the lines with water skins and long poles, scraping ash out of eyes and nostrils. The smell is warm, dry and musky. Racing lanes are marked with stones at the far end, where children race at dusk. Lizards hire at 3 Gold a day and sell at 300. A lizard that likes someone puts its chin on their shoulder, which is heavy. One that does not like them likes the taste of their boots.",
-        "paths": [
+        "parentLocation": "Pumicefall Camp"
+      },
+      "Name": {
+        "name": "Lizard Lines"
+      },
+      "Description": {
+        "text": "Long picket lines of riding lizards are staked out along the camp's windward edge, two thousand in all, each a cart-length with gray-brown scales, frilled necks and saddles of felt and bone, basking on warm rocks and hissing at strangers. Lizard-keepers walk the lines with water skins and long poles, scraping ash out of eyes and nostrils. The smell is warm, dry and musky. Racing lanes are marked with stones at the far end, where children race at dusk. Lizards hire at 3 Gold a day and sell at 300. A lizard that likes someone puts its chin on their shoulder, which is heavy. One that does not like them likes the taste of their boots."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f0ca9cf-c982-4d89-ad25-cc6f54cb6797.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ash Tasters' Circle",
           "Storm Wall",
           "Water Cart"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f0ca9cf-c982-4d89-ad25-cc6f54cb6797.png"
-          }
-        },
-        "name": "Lizard Lines"
+        ]
       }
     }
   }

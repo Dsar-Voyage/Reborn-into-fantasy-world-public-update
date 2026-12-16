@@ -3,25 +3,33 @@
     "id": "Kelp Canopy",
     "components": {
       "Area": {
-        "description": "The floating surface of the Kelpwood is a mat of red and gold kelp a kilometer across, its fronds broad as a hand and long as a ship, buoyed by fist-sized bladders that pop underfoot. In places it is thick enough to walk on, springy and wet; in others a single step goes straight through into dark water. Channels of open sea wind through it like paths, used by the cutters' punts, and the colors shift from blood red to sunset gold with the light. Gulls and terns stand on the weed in thousands. Kelp-cutters work the edges with long hooked blades; spawn hunt below. The weed tangles oars, rudders and legs, the mat moves with every swell, and a fall through it leads down into water where the light is green and the spawn are waiting.",
-        "paths": [
+        "parentLocation": "The Kelpwood"
+      },
+      "Name": {
+        "name": "Kelp Canopy"
+      },
+      "Description": {
+        "text": "The floating surface of the Kelpwood is a mat of red and gold kelp a kilometer across, its fronds broad as a hand and long as a ship, buoyed by fist-sized bladders that pop underfoot. In places it is thick enough to walk on, springy and wet; in others a single step goes straight through into dark water. Channels of open sea wind through it like paths, used by the cutters' punts, and the colors shift from blood red to sunset gold with the light. Gulls and terns stand on the weed in thousands. Kelp-cutters work the edges with long hooked blades; spawn hunt below. The weed tangles oars, rudders and legs, the mat moves with every swell, and a fall through it leads down into water where the light is green and the spawn are waiting."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e6378e1-e061-45f0-a4b4-d79d9947d234.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelpwood Spawn Beds",
           "Kelp-Cutters' Raft",
           "Anchor Graveyard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e6378e1-e061-45f0-a4b4-d79d9947d234.png"
-          }
-        },
-        "name": "Kelp Canopy"
+        ]
       }
     }
   }

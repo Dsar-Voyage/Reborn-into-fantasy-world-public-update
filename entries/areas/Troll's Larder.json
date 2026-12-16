@@ -3,24 +3,32 @@
     "id": "Troll's Larder",
     "components": {
       "Area": {
-        "description": "A low mound of gray mud and peat rises in the fen's heart, ringed by reed beds trampled into a broad ring, with the troll's sleeping hollow on its north side lined with rushes. The larder is a heap of things packed in cold mud against the mound: fish, geese, an old cartwheel, bones of deer and cattle bleached white, sacks of turnips and, wrapped carefully in reeds on a ledge of their own, a row of rusted reed sickles. The smell carries a long way, and the troll is here most hours, sitting with its arms around its knees or rearranging the heap; it sees walkers on the causeway long before they reach it. The mud on the mound's slopes is slick, and climbing it quietly is close to impossible.",
-        "paths": [
+        "parentLocation": "Bog Troll Fen"
+      },
+      "Name": {
+        "name": "Troll's Larder"
+      },
+      "Description": {
+        "text": "A low mound of gray mud and peat rises in the fen's heart, ringed by reed beds trampled into a broad ring, with the troll's sleeping hollow on its north side lined with rushes. The larder is a heap of things packed in cold mud against the mound: fish, geese, an old cartwheel, bones of deer and cattle bleached white, sacks of turnips and, wrapped carefully in reeds on a ledge of their own, a row of rusted reed sickles. The smell carries a long way, and the troll is here most hours, sitting with its arms around its knees or rearranging the heap; it sees walkers on the causeway long before they reach it. The mud on the mound's slopes is slick, and climbing it quietly is close to impossible."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e041a10-170d-4430-ad35-55b968a2e11f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sinking Causeway",
           "Will-Light Pools"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e041a10-170d-4430-ad35-55b968a2e11f.png"
-          }
-        },
-        "name": "Troll's Larder"
+        ]
       }
     }
   }

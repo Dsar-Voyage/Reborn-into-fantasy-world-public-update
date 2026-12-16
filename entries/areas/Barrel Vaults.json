@@ -3,24 +3,32 @@
     "id": "Barrel Vaults",
     "components": {
       "Area": {
-        "description": "Cool, deep vaults of dressed stone are reached by a ramp from the Mash Tun Cavern and stacked floor to ceiling with oak barrels on timber racks, each barrel chalked with brew, date and clan mark, some older than the Kingdom of Verdania. Glacier ice in stone troughs keeps the air cold, and the vaultkeeper walks the aisles tapping barrels with a mallet and listening. Rock-eaters (E) sometimes chew in through the old back walls. At the very end, behind an iron grille, a single huge bronze-banded barrel stands alone on a stone plinth and hums, a low steady note felt in the teeth. Hazard: the racks are stacked high and a barrel that rolls takes a dwarf with it.",
-        "paths": [
+        "parentLocation": "Kettleforge Hall"
+      },
+      "Name": {
+        "name": "Barrel Vaults"
+      },
+      "Description": {
+        "text": "Cool, deep vaults of dressed stone are reached by a ramp from the Mash Tun Cavern and stacked floor to ceiling with oak barrels on timber racks, each barrel chalked with brew, date and clan mark, some older than the Kingdom of Verdania. Glacier ice in stone troughs keeps the air cold, and the vaultkeeper walks the aisles tapping barrels with a mallet and listening. Rock-eaters (E) sometimes chew in through the old back walls. At the very end, behind an iron grille, a single huge bronze-banded barrel stands alone on a stone plinth and hums, a low steady note felt in the teeth. Hazard: the racks are stacked high and a barrel that rolls takes a dwarf with it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3aa0aed9-3e58-4dc7-bae6-93a35151c846.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Mash Tun Cavern",
           "Cart-Rail Platform"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3aa0aed9-3e58-4dc7-bae6-93a35151c846.png"
-          }
-        },
-        "name": "Barrel Vaults"
+        ]
       }
     }
   }

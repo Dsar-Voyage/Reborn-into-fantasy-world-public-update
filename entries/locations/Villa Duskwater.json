@@ -3,54 +3,67 @@
     "id": "Villa Duskwater",
     "components": {
       "Location": {
-        "name": "Villa Duskwater",
-        "basicInfo": "Villa Duskwater is a white lakeside villa on the western shore of Kestrel Lake, in the southwest of Northroad Vale, on a wooded point where the lake is at its widest and the noble villas of the Villa Shore can be seen across the water. It lies 64 km south-southeast of the resort town by water, a day and a half's row in the villa's own boat for 3 Gold, guests only; Lakeshore Convent is 51 km north-west up the shore, under two days' walk on the lake path, Willowbank Wharf 41 km north, and Aurelis two days south by carriage. Yuhana Hot Spring Town is four and a half days' walk west-northwest over the foothills.\n\nFor two hundred years the villa has been rented every summer, from the first warm week to the regatta, by 'a gentleman from the east'. Every noble on the lake knows the gentleman is the current Demon Lord's office on holiday, and nobody mentions it, because then the Crown would have to do something, and nobody wants to be the noble who spoiled the summer. The gentleman arrives by an unmarked carriage, wears a wide straw hat with two neat holes in the brim and dark spectacles, and is addressed by the lake as 'our neighbour'. The office brings its paperwork every summer, crates of it, and completes none of it.\n\nDemon butlers in black tailcoats run the house with immaculate manners; they are polite, quiet, terrifyingly competent, and graded by the Guild, the one time it asked, as something it would rather not write down. The Knight Order's lake patrol rows past the point twice a day, the gentleman waves, the knights wave back, and both sides report the encounter as 'the usual'.\n\nThe villa is white stucco with black shutters, a terrace above the water, lawns sloping to a white boathouse, an orangery and a guest wing that is always ready. Guests come by invitation only, and the silver-edged black cards are the most argued-over paper on the lake: a noble who receives one is suspected of treason by half the court and envied by the other. Tea on the terrace is free to guests, lemonade comes in silver jugs, and the gentleman's garden party at midsummer is the only one on the lake to which nobody ever arrives late.\n\nWork comes through the butlers: deliver an invitation without being seen, retrieve a hat blown across the lake, escort a nervous guest from the town jetty, keep a Church inquisitor's men off the lawn without a fight. The butlers pay in Gold, 40 to 300, counted twice and wrapped in tissue. Wolves do not come near the point, and neither do poachers.\n\nVisitors encounter demon butlers and a demon boatman, nervous noble guests, Knight Order patrols waving from boats, Church observers pretending to fish, and, on the lawn, a tall gentleman in a straw hat being anonymous at everyone.",
-        "hiddenInfo": "Happening now: the butlers have invited a Verdanian noble's heir, a young woman of twenty, to the midsummer garden party, because she was the only noble on the lake to answer last year's invitation with a handwritten thank-you note. The Crown believes the invitation is a diplomatic overture, the Demon Lord's Army believes it is a Verdanian one, a Church inquisitor has been sent to the lake to watch, a rival noble house intends to use her attendance to accuse her family of treason at the next ball, and the gentleman in the straw hat is mortified. The heir is coming anyway, with a cake.\n\nStructurally, the villa was built over the old royal hunting lodge's tunnel, and the locked door in the Wine Cellar opens onto it: a stone passage under the lake path to the honey store of Lakeshore Convent, 51 km northwest. Two hundred years ago a summoned Hero who refused to march east was kept at the convent, comfortably and without leave to go, until the Hero's death, and the Demon Lord of that age, who had met that Hero across a battlefield and been spared, rented this villa to visit them through the tunnel every summer. The office has rented the villa ever since. Each new holder of the office is told only the rule the first one left with the butlers: nobody opens the cellar door until a Hero knocks on it.\n\nIn play: escort the heir to the garden party and keep her family out of a treason trial; find out what the cellar door guards before the inquisitor does; or carry a hundred unread treaties from the library to someone who will read one.",
-        "x": 12,
-        "y": -39,
-        "radius": 5,
-        "region": "Northroad Vale",
-        "complexityType": "complex",
+        "entryAreaId": "Boathouse",
+        "parentRegion": "Northroad Vale"
+      },
+      "Order": {
+        "order": 117
+      },
+      "Transform": {
+        "position": {
+          "x": 12,
+          "y": -39
+        }
+      },
+      "Name": {
+        "name": "Villa Duskwater"
+      },
+      "Description": {
+        "text": "Villa Duskwater is a white lakeside villa on the western shore of Kestrel Lake, in the southwest of Northroad Vale, on a wooded point where the lake is at its widest and the noble villas of the Villa Shore can be seen across the water. It lies 64 km south-southeast of the resort town by water, a day and a half's row in the villa's own boat for 3 Gold, guests only; Lakeshore Convent is 51 km north-west up the shore, under two days' walk on the lake path, Willowbank Wharf 41 km north, and Aurelis two days south by carriage. Yuhana Hot Spring Town is four and a half days' walk west-northwest over the foothills.\n\nFor two hundred years the villa has been rented every summer, from the first warm week to the regatta, by 'a gentleman from the east'. Every noble on the lake knows the gentleman is the current Demon Lord's office on holiday, and nobody mentions it, because then the Crown would have to do something, and nobody wants to be the noble who spoiled the summer. The gentleman arrives by an unmarked carriage, wears a wide straw hat with two neat holes in the brim and dark spectacles, and is addressed by the lake as 'our neighbour'. The office brings its paperwork every summer, crates of it, and completes none of it.\n\nDemon butlers in black tailcoats run the house with immaculate manners; they are polite, quiet, terrifyingly competent, and graded by the Guild, the one time it asked, as something it would rather not write down. The Knight Order's lake patrol rows past the point twice a day, the gentleman waves, the knights wave back, and both sides report the encounter as 'the usual'.\n\nThe villa is white stucco with black shutters, a terrace above the water, lawns sloping to a white boathouse, an orangery and a guest wing that is always ready. Guests come by invitation only, and the silver-edged black cards are the most argued-over paper on the lake: a noble who receives one is suspected of treason by half the court and envied by the other. Tea on the terrace is free to guests, lemonade comes in silver jugs, and the gentleman's garden party at midsummer is the only one on the lake to which nobody ever arrives late.\n\nWork comes through the butlers: deliver an invitation without being seen, retrieve a hat blown across the lake, escort a nervous guest from the town jetty, keep a Church inquisitor's men off the lawn without a fight. The butlers pay in Gold, 40 to 300, counted twice and wrapped in tissue. Wolves do not come near the point, and neither do poachers.\n\nVisitors encounter demon butlers and a demon boatman, nervous noble guests, Knight Order patrols waving from boats, Church observers pretending to fish, and, on the lawn, a tall gentleman in a straw hat being anonymous at everyone."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Demon Lord's Army"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the butlers have invited a Verdanian noble's heir, a young woman of twenty, to the midsummer garden party, because she was the only noble on the lake to answer last year's invitation with a handwritten thank-you note. The Crown believes the invitation is a diplomatic overture, the Demon Lord's Army believes it is a Verdanian one, a Church inquisitor has been sent to the lake to watch, a rival noble house intends to use her attendance to accuse her family of treason at the next ball, and the gentleman in the straw hat is mortified. The heir is coming anyway, with a cake.\n\nStructurally, the villa was built over the old royal hunting lodge's tunnel, and the locked door in the Wine Cellar opens onto it: a stone passage under the lake path to the honey store of Lakeshore Convent, 51 km northwest. Two hundred years ago a summoned Hero who refused to march east was kept at the convent, comfortably and without leave to go, until the Hero's death, and the Demon Lord of that age, who had met that Hero across a battlefield and been spared, rented this villa to visit them through the tunnel every summer. The office has rented the villa ever since. Each new holder of the office is told only the rule the first one left with the butlers: nobody opens the cellar door until a Hero knocks on it.\n\nIn play: escort the heir to the garden party and keep her family out of a treason trial; find out what the cellar door guards before the inquisitor does; or carry a hundred unread treaties from the library to someone who will read one."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e3ba216-e7a6-425b-bc4c-ec3e073b8e91.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "white lakeside villa with black shutters",
           "demon butlers in black tailcoats",
           "throne-shaped deckchair on a lawn",
           "white boathouse with black rowing boats",
           "tall gentleman in a straw hat with horn holes"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e3ba216-e7a6-425b-bc4c-ec3e073b8e91.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Boathouse": true,
-          "Lake Terrace": true,
-          "Library of Unread Treaties": true,
-          "Wine Cellar": true,
-          "Guest Wing": true,
-          "Throne-Shaped Deckchair": true,
-          "Butlers' Pantry": true
-        }
+        ]
       },
-      "Order": {
-        "order": 117
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Demon Lord's Army"
+        ]
       }
     }
   }

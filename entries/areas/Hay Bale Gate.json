@@ -3,23 +3,31 @@
     "id": "Hay Bale Gate",
     "components": {
       "Area": {
-        "description": "Two house-high round hay bales stand on either side of a farm gate painted with a wobbly sign: MAZE, ENTER HERE, NO PITCHFORKS. A Guild trestle table beside the gate holds the sign-up sheet, weighed down with a turnip, and a System window hangs over the gate counting down in bright blue numbers. Beyond the gate, walls of stacked golden bales run off in three directions under a sky that is slightly too yellow.",
-        "paths": [
-          "Pitchfork Rows"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34c78cf2-90bb-4934-973e-6b497bc6016f.png"
-          }
-        },
+        "parentLocation": "The Scarecrow's Hay Bale Maze"
+      },
+      "Name": {
         "name": "Hay Bale Gate"
+      },
+      "Description": {
+        "text": "Two house-high round hay bales stand on either side of a farm gate painted with a wobbly sign: MAZE, ENTER HERE, NO PITCHFORKS. A Guild trestle table beside the gate holds the sign-up sheet, weighed down with a turnip, and a System window hangs over the gate counting down in bright blue numbers. Beyond the gate, walls of stacked golden bales run off in three directions under a sky that is slightly too yellow."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34c78cf2-90bb-4934-973e-6b497bc6016f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Pitchfork Rows"
+        ]
       }
     }
   }

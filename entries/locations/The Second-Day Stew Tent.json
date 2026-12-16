@@ -3,50 +3,63 @@
     "id": "The Second-Day Stew Tent",
     "components": {
       "Location": {
-        "name": "The Second-Day Stew Tent",
-        "basicInfo": "The Second-Day Stew Tent is a Pop-Up Dungeon on the Beastkin Steppe, a felt tent the size of a hill that pitches itself near a river ford south of the Thousand Tents. It is a limited-time event held in honor of Nibs, god of leftovers and patron of the second day's stew, and at its heart sits a cooking pot a steppe family lost years ago, which they would very much like back.\n\nEvery status window on the steppe chimes when it opens: [Limited-Time Dungeon: The Second-Day Stew Tent], a countdown, and a menu. Riders plant streamered spears around the doorway, the Guild ties its notice and sign-up sheet to one of them, and the registrar logs dives floor by floor. Inside, the Tent Flap Porch opens onto the Felt Wall Rings, ring after ring of warm corridors leading to the Larder Wagon Circle, and at last the Hearth of the Missing Pot, where the stew has grown arms and defends its pot. Defeating the stew pays a first-clear bounty at the Guild counter. When the event timer runs out, the tent strikes itself in one long sigh of felt, and anyone inside is set down on the porch with everything they carry and, usually, a bowl of stew.\n\nThe family goes in at every opening to ask for the pot. So far they have been given stew.",
-        "hiddenInfo": "Happening now: The grass over the old pitch grows in a perfect ring, the ford runs a little left of where it used to run, and the family's pot has still not been returned. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Tent Flap Porch with everything they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log floor by floor (7 in all) and pays the first-clear bounty at the counter.",
-        "x": -25,
-        "y": -12,
-        "radius": 5,
-        "region": "Beastkin Steppe",
-        "complexityType": "complex",
+        "entryAreaId": "Tent Flap Porch",
+        "parentRegion": "Beastkin Steppe"
+      },
+      "Order": {
+        "order": 217
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "The Second-Day Stew Tent"
+      },
+      "Description": {
+        "text": "The Second-Day Stew Tent is a Pop-Up Dungeon on the Beastkin Steppe, a felt tent the size of a hill that pitches itself near a river ford south of the Thousand Tents. It is a limited-time event held in honor of Nibs, god of leftovers and patron of the second day's stew, and at its heart sits a cooking pot a steppe family lost years ago, which they would very much like back.\n\nEvery status window on the steppe chimes when it opens: [Limited-Time Dungeon: The Second-Day Stew Tent], a countdown, and a menu. Riders plant streamered spears around the doorway, the Guild ties its notice and sign-up sheet to one of them, and the registrar logs dives floor by floor. Inside, the Tent Flap Porch opens onto the Felt Wall Rings, ring after ring of warm corridors leading to the Larder Wagon Circle, and at last the Hearth of the Missing Pot, where the stew has grown arms and defends its pot. Defeating the stew pays a first-clear bounty at the Guild counter. When the event timer runs out, the tent strikes itself in one long sigh of felt, and anyone inside is set down on the porch with everything they carry and, usually, a bowl of stew.\n\nThe family goes in at every opening to ask for the pot. So far they have been given stew."
+      },
+      "Place": {},
+      "Discovery": {
+        "hidden": true,
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 100
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: The grass over the old pitch grows in a perfect ring, the ford runs a little left of where it used to run, and the family's pot has still not been returned. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Tent Flap Porch with everything they carry. Its monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log floor by floor (7 in all) and pays the first-clear bounty at the counter."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ac7a626-5b7b-45f6-9909-8d98f16e0ba8.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 100
+      },
+      "VisualTags": {
+        "tags": [
           "hill-sized felt tent puffing steam",
           "streamered spears around a tent door",
           "felt corridors hung with rugs and saddles",
           "ring of wagons with open larders",
           "giant black pot bubbling on a blue fire"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ac7a626-5b7b-45f6-9909-8d98f16e0ba8.png"
-          }
-        },
-        "hidden": true,
-        "initialKnown": false,
-        "areas": {
-          "Tent Flap Porch": true,
-          "Felt Wall Rings": true,
-          "Larder Wagon Circle": true,
-          "Hearth of the Missing Pot": true
-        }
+        ]
       },
-      "Order": {
-        "order": 217
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

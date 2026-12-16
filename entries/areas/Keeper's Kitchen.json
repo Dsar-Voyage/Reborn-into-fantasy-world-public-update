@@ -3,24 +3,32 @@
     "id": "Keeper's Kitchen",
     "components": {
       "Area": {
-        "description": "The round stone kitchen at the tower's foot is low and thick-walled, with a black iron stove, a pot of fish soup always simmering, barrels of salted and fresh fish stacked to the ceiling, nets hanging from the beams and a deep seawater tank in the floor where the keeper sleeps. One whole curved wall is covered in chalk: rows of tally marks, one row for every captain ever guided past the rock, with ship names and dates, and a second column of smaller marks recording the dolphins' count. The keeper serves soup for 1 Gold and lets travelers sleep on a pallet by the stove for 2. Coasting crews come in to dry out. The kitchen smells of fish beyond describing, and wiping a chalk mark off the wall is the only crime on the rock.",
-        "paths": [
+        "parentLocation": "Dolphin Light"
+      },
+      "Name": {
+        "name": "Keeper's Kitchen"
+      },
+      "Description": {
+        "text": "The round stone kitchen at the tower's foot is low and thick-walled, with a black iron stove, a pot of fish soup always simmering, barrels of salted and fresh fish stacked to the ceiling, nets hanging from the beams and a deep seawater tank in the floor where the keeper sleeps. One whole curved wall is covered in chalk: rows of tally marks, one row for every captain ever guided past the rock, with ship names and dates, and a second column of smaller marks recording the dolphins' count. The keeper serves soup for 1 Gold and lets travelers sleep on a pallet by the stove for 2. Coasting crews come in to dry out. The kitchen smells of fish beyond describing, and wiping a chalk mark off the wall is the only crime on the rock."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/647f78e4-33cd-4529-893f-26dfe5d5d37c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Dolphin Lamp Gallery",
           "Dolphin Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/647f78e4-33cd-4529-893f-26dfe5d5d37c.png"
-          }
-        },
-        "name": "Keeper's Kitchen"
+        ]
       }
     }
   }

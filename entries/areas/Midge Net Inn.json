@@ -3,24 +3,32 @@
     "id": "Midge Net Inn",
     "components": {
       "Area": {
-        "description": "The three-story inn of gray board stands on stout pilings near the harbor, wrapped in midge netting from the roof ridge to the waterline, so it looks like a house inside a very fine cloud. The doors are double, with a net vestibule between, and a sign of a crossed-out midge hangs over them. Inside, it is lamplit and low, and smells of eel stew and midge cream, sold at the door for 1 Gold a pot. A bed is 3 Gold with supper, and the common room fills with traders waiting on the depth board and fishermen comparing bites. Itching is free, as the menu board says. At dusk the midges cover the netting in a humming gray skin and anyone who opens both doors at once is not forgiven.",
-        "paths": [
+        "parentLocation": "Saltpiling"
+      },
+      "Name": {
+        "name": "Midge Net Inn"
+      },
+      "Description": {
+        "text": "The three-story inn of gray board stands on stout pilings near the harbor, wrapped in midge netting from the roof ridge to the waterline, so it looks like a house inside a very fine cloud. The doors are double, with a net vestibule between, and a sign of a crossed-out midge hangs over them. Inside, it is lamplit and low, and smells of eel stew and midge cream, sold at the door for 1 Gold a pot. A bed is 3 Gold with supper, and the common room fills with traders waiting on the depth board and fishermen comparing bites. Itching is free, as the menu board says. At dusk the midges cover the netting in a humming gray skin and anyone who opens both doors at once is not forgiven."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da5403e1-8ea3-4117-af58-fbabee9a0ccf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tide Pilings",
           "Eel Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da5403e1-8ea3-4117-af58-fbabee9a0ccf.png"
-          }
-        },
-        "name": "Midge Net Inn"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Scarecrow's Perch",
     "components": {
       "Area": {
-        "description": "A round clearing ringed by the tallest bales in the maze lies open to the too-yellow sky. In the middle rises a pole with a crossbar, and the scarecrow sits on top of it with its straw hat tipped back, swinging its legs. Below it, half-buried in hay, lies something huge made of straw, twine, and a tin bucket, waiting for its maker's signal. Crows line the bales and watch like an audience.",
-        "paths": [
-          "Threshing Barn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b2929dd-080a-41cc-a946-20fcfc35921f.png"
-          }
-        },
+        "parentLocation": "The Scarecrow's Hay Bale Maze"
+      },
+      "Name": {
         "name": "Scarecrow's Perch"
+      },
+      "Description": {
+        "text": "A round clearing ringed by the tallest bales in the maze lies open to the too-yellow sky. In the middle rises a pole with a crossbar, and the scarecrow sits on top of it with its straw hat tipped back, swinging its legs. Below it, half-buried in hay, lies something huge made of straw, twine, and a tin bucket, waiting for its maker's signal. Crows line the bales and watch like an audience."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b2929dd-080a-41cc-a946-20fcfc35921f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Threshing Barn"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Spiral Descent",
     "components": {
       "Area": {
-        "description": "The ledge-road is cut into the pit wall, three meters wide, and winds down through the first ten floors in the open air, with the sky a shrinking circle overhead. Iron chains bolted to the rock serve as a railing in the worst stretches, and every floor has a numbered landing with a cave mouth into its side passages. Wyverns roost on the far wall and stoop at parties on the ledge, harpies steal whatever they can reach, and gargoyles wait on the landings pretending to be carvings. Harnessed porters go down at noon and up at dusk, and an Army clerk at every fifth landing stamps permits.",
-        "paths": [
+        "parentLocation": "The Abyss"
+      },
+      "Name": {
+        "name": "Spiral Descent"
+      },
+      "Description": {
+        "text": "The ledge-road is cut into the pit wall, three meters wide, and winds down through the first ten floors in the open air, with the sky a shrinking circle overhead. Iron chains bolted to the rock serve as a railing in the worst stretches, and every floor has a numbered landing with a cave mouth into its side passages. Wyverns roost on the far wall and stoop at parties on the ledge, harpies steal whatever they can reach, and gargoyles wait on the landings pretending to be carvings. Harnessed porters go down at noon and up at dusk, and an Army clerk at every fifth landing stamps permits."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a2f2b63-3c51-4083-8b08-3d273bacdf7f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rim Camp",
           "Tenth Floor Safe Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1a2f2b63-3c51-4083-8b08-3d273bacdf7f.png"
-          }
-        },
-        "name": "Spiral Descent"
+        ]
       }
     }
   }

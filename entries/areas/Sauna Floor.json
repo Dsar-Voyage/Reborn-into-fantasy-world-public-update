@@ -3,25 +3,33 @@
     "id": "Sauna Floor",
     "components": {
       "Area": {
-        "description": "Floors six to nine, the Guild's Sauna Floor: a warren of low chambers so hot and steam-filled that a lantern lights only a hand's breadth and parties move by touch, holding a guide rope strung by the Guild along the safest way. Water condenses on every surface and runs from the ceiling in streams. Fire spirits (D), drifting shapes of orange light, lurk in the haze and burn whatever they touch, and they hunt by the warmth of a body. The rope has been cut in places, and side passages lead to dead ends or boiling pools. Soaked clothes weigh a party down; most strip to light shirts and tie their armor to their packs. Lately the haze is thinner, and the spirits are restless.",
-        "paths": [
+        "parentLocation": "The Sulphur Warrens"
+      },
+      "Name": {
+        "name": "Sauna Floor"
+      },
+      "Description": {
+        "text": "Floors six to nine, the Guild's Sauna Floor: a warren of low chambers so hot and steam-filled that a lantern lights only a hand's breadth and parties move by touch, holding a guide rope strung by the Guild along the safest way. Water condenses on every surface and runs from the ceiling in streams. Fire spirits (D), drifting shapes of orange light, lurk in the haze and burn whatever they touch, and they hunt by the warmth of a body. The rope has been cut in places, and side passages lead to dead ends or boiling pools. Soaked clothes weigh a party down; most strip to light shirts and tie their armor to their packs. Lately the haze is thinner, and the spirits are restless."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/79dc3a94-a513-4a35-8d27-1bfef0f3c481.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lava-Light Halls",
           "Cool Room",
           "Salamander Mother's Den"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/79dc3a94-a513-4a35-8d27-1bfef0f3c481.png"
-          }
-        },
-        "name": "Sauna Floor"
+        ]
       }
     }
   }

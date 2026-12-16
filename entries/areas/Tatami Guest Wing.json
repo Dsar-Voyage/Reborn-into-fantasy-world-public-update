@@ -3,25 +3,33 @@
     "id": "Tatami Guest Wing",
     "components": {
       "Area": {
-        "description": "The long, single-story wing of dark cedar has a polished wooden corridor and sliding paper screens on both sides, opening onto twelve guest rooms floored with woven rush mats. Each room has a low table, cushions, a cupboard of folded bedding that the daughters lay out at dusk, a scroll in the alcove, a tea set and a round window looking down the valley over the maples. The corridor smells of cedar and green tea. Slippers are left at the step and a different pair is required for the corridor, the room and the bath, under articles five to nine of the house rules. Silence falls at the tenth bell. The floorboards are built to squeak on purpose, so the landlady can hear who walks at night.",
-        "paths": [
+        "parentLocation": "Moonfall Ryokan"
+      },
+      "Name": {
+        "name": "Tatami Guest Wing"
+      },
+      "Description": {
+        "text": "The long, single-story wing of dark cedar has a polished wooden corridor and sliding paper screens on both sides, opening onto twelve guest rooms floored with woven rush mats. Each room has a low table, cushions, a cupboard of folded bedding that the daughters lay out at dusk, a scroll in the alcove, a tea set and a round window looking down the valley over the maples. The corridor smells of cedar and green tea. Slippers are left at the step and a different pair is required for the corridor, the room and the bath, under articles five to nine of the house rules. Silence falls at the tenth bell. The floorboards are built to squeak on purpose, so the landlady can hear who walks at night."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cff24193-0fac-4ab8-9e18-2f1c86bcedf1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bamboo Fence Baths",
           "Banquet Room",
           "Paddle Table Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cff24193-0fac-4ab8-9e18-2f1c86bcedf1.png"
-          }
-        },
-        "name": "Tatami Guest Wing"
+        ]
       }
     }
   }

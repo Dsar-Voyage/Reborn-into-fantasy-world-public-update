@@ -3,23 +3,31 @@
     "id": "Hive Stumps",
     "components": {
       "Area": {
-        "description": "A stand of ancient hollow tree stumps fills a hollow at the meadows' heart, each cottage-broad, their bark split and oozing honey in golden runnels down to the grass, where it pools and hardens into amber. Killer bees pour in and out of every crack, soldier bees (E, larger and darker than the others) patrol the entrances, and the largest stump holds a hive whose hum shakes the ground. Wild honey sells at 5 Gold a comb and Royal Honey at 20 a jar to whoever survives taking it. Bear claw marks score the bark. The biggest stump is half empty now, its old queen's chamber quiet since the swarm left. The ground is sticky underfoot and every boot that walks here carries bees away.",
-        "paths": [
-          "Bee Highways"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df3f7f20-a06b-44da-aedd-ad62b7ccc3b3.png"
-          }
-        },
+        "parentLocation": "Honeyhum Meadows"
+      },
+      "Name": {
         "name": "Hive Stumps"
+      },
+      "Description": {
+        "text": "A stand of ancient hollow tree stumps fills a hollow at the meadows' heart, each cottage-broad, their bark split and oozing honey in golden runnels down to the grass, where it pools and hardens into amber. Killer bees pour in and out of every crack, soldier bees (E, larger and darker than the others) patrol the entrances, and the largest stump holds a hive whose hum shakes the ground. Wild honey sells at 5 Gold a comb and Royal Honey at 20 a jar to whoever survives taking it. Bear claw marks score the bark. The biggest stump is half empty now, its old queen's chamber quiet since the swarm left. The ground is sticky underfoot and every boot that walks here carries bees away."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/df3f7f20-a06b-44da-aedd-ad62b7ccc3b3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Bee Highways"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Thorn Corridors",
     "components": {
       "Area": {
-        "description": "The maze's body consists of shoulder-high corridors of dense living bramble, rising to twice a man's height near the center, with walls of hooked thorns, dark leaves and blackberries, and a floor of soft leaf litter. The corridors shift at night with a long creaking slide, and by day they branch, double back and dead-end without a pattern. Snap-vines (E) lie coiled under the hedge roots and lash at ankles; thorn saplings (E) shuffle along the walls at dusk. Thorns snag cloaks, hair and packs, and a careless turn can leave cuts. Chalk on leaves is gone by morning; string works until the maze moves. Lost travelers are found in the mornings, scratched and talking to themselves. Blackberries are safe to eat and the best in the Hollows.",
-        "paths": [
+        "parentLocation": "Briarknot Labyrinth"
+      },
+      "Name": {
+        "name": "Thorn Corridors"
+      },
+      "Description": {
+        "text": "The maze's body consists of shoulder-high corridors of dense living bramble, rising to twice a man's height near the center, with walls of hooked thorns, dark leaves and blackberries, and a floor of soft leaf litter. The corridors shift at night with a long creaking slide, and by day they branch, double back and dead-end without a pattern. Snap-vines (E) lie coiled under the hedge roots and lash at ankles; thorn saplings (E) shuffle along the walls at dusk. Thorns snag cloaks, hair and packs, and a careless turn can leave cuts. Chalk on leaves is gone by morning; string works until the maze moves. Lost travelers are found in the mornings, scratched and talking to themselves. Blackberries are safe to eat and the best in the Hollows."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c26c35f9-a58a-4f07-b9f3-8aad1cda4a5a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rose Gate",
           "Mandrake Choir",
           "Giant Bee Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c26c35f9-a58a-4f07-b9f3-8aad1cda4a5a.png"
-          }
-        },
-        "name": "Thorn Corridors"
+        ]
       }
     }
   }

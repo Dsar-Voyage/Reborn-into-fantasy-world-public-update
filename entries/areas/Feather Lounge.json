@@ -3,24 +3,32 @@
     "id": "Feather Lounge",
     "components": {
       "Area": {
-        "description": "The sunny side room has cushions in every color on a soft woven floor, with a low round platform at its center where the harpy sits for feather-brushing at 2 Gold for ten minutes by a large brass-and-glass sand timer. A rack of soft brushes in several sizes hangs on the wall with a painted chart of which feathers want which brush, and shed feathers in a bowl by the door are free to take. The harpy, broad-winged in tawny and cream, explains the rules first, chats throughout and holds her wings out like a curtain. Molting feathers between her shoulders are the ones she cannot reach, which is the whole point. Customers sit, brush and are surprisingly quiet. The timer is strictly enforced and a sneeze sets off a cloud of down.",
-        "paths": [
+        "parentLocation": "The Soft Paw and Feather"
+      },
+      "Name": {
+        "name": "Feather Lounge"
+      },
+      "Description": {
+        "text": "The sunny side room has cushions in every color on a soft woven floor, with a low round platform at its center where the harpy sits for feather-brushing at 2 Gold for ten minutes by a large brass-and-glass sand timer. A rack of soft brushes in several sizes hangs on the wall with a painted chart of which feathers want which brush, and shed feathers in a bowl by the door are free to take. The harpy, broad-winged in tawny and cream, explains the rules first, chats throughout and holds her wings out like a curtain. Molting feathers between her shoulders are the ones she cannot reach, which is the whole point. Customers sit, brush and are surprisingly quiet. The timer is strictly enforced and a sneeze sets off a cloud of down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c664e0ba-22ae-4f53-95f4-242958762dd3.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Counter and Rules Board",
           "Basking Window"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c664e0ba-22ae-4f53-95f4-242958762dd3.png"
-          }
-        },
-        "name": "Feather Lounge"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Sappers' Entrance",
     "components": {
       "Area": {
-        "description": "The entrance is a collapsed earthwork on the gorse ridge, a sunken cut of grassed-over spoil heaps and broken timber revetments, with a square shaft at its end, shored with blackened oak props and an iron-rung ladder descending into cold air. A Guild tent stands beside it on dive days, with a camp table, a log book headed 'no dungeon visited', a rack of glow-stones at 1 Gold a day and a painted board of the rules: no open flame past the first gallery. A rope and pulley serve the shaft. Goats graze the spoil heaps, and the sound of picks rises from below at dusk. Deserters sometimes sleep in the cut. The top props are rotten and the ladder's tenth rung is missing, which every party learns once.",
-        "paths": [
-          "Collapsed Gallery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7320142f-ec4b-4a67-bd8d-03c34ef1be46.png"
-          }
-        },
+        "parentLocation": "Earthwork Catacombs"
+      },
+      "Name": {
         "name": "Sappers' Entrance"
+      },
+      "Description": {
+        "text": "The entrance is a collapsed earthwork on the gorse ridge, a sunken cut of grassed-over spoil heaps and broken timber revetments, with a square shaft at its end, shored with blackened oak props and an iron-rung ladder descending into cold air. A Guild tent stands beside it on dive days, with a camp table, a log book headed 'no dungeon visited', a rack of glow-stones at 1 Gold a day and a painted board of the rules: no open flame past the first gallery. A rope and pulley serve the shaft. Goats graze the spoil heaps, and the sound of picks rises from below at dusk. Deserters sometimes sleep in the cut. The top props are rotten and the ladder's tenth rung is missing, which every party learns once."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7320142f-ec4b-4a67-bd8d-03c34ef1be46.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Collapsed Gallery"
+        ]
       }
     }
   }

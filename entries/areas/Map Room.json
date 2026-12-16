@@ -3,24 +3,32 @@
     "id": "Map Room",
     "components": {
       "Area": {
-        "description": "A cool room on the villa's north side has green shutters, a tiled floor and walls hung with old campaign maps and a cavalry saber. A vast map table fills it, its surface painted with the hills, rivers and fords of the Western Marches in fine detail, and green and red grapes form the ranks of the armies used in its campaigns. The general moves them with a silver rake, keeps notes in a leather book and eats the casualties. A decanter of Marcelline's Victory stands on a sideboard. Guests command the enemy and are expected to lose. Oddity: the grapes on the far side of the table, the general's own, have been losing at the same ford every night for two years.",
-        "paths": [
+        "parentLocation": "Villa Marcelline"
+      },
+      "Name": {
+        "name": "Marcelline Map Room"
+      },
+      "Description": {
+        "text": "A cool room on the villa's north side has green shutters, a tiled floor and walls hung with old campaign maps and a cavalry saber. A vast map table fills it, its surface painted with the hills, rivers and fords of the Western Marches in fine detail, and green and red grapes form the ranks of the armies used in its campaigns. The general moves them with a silver rake, keeps notes in a leather book and eats the casualties. A decanter of Marcelline's Victory stands on a sideboard. Guests command the enemy and are expected to lose. Oddity: the grapes on the far side of the table, the general's own, have been losing at the same ford every night for two years."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b847fe17-200d-4185-bf88-eea1d6368936.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Treading Vat",
           "Cellar Stair"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b847fe17-200d-4185-bf88-eea1d6368936.png"
-          }
-        },
-        "name": "Marcelline Map Room"
+        ]
       }
     }
   }

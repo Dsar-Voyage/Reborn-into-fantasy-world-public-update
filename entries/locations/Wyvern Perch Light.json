@@ -3,50 +3,67 @@
     "id": "Wyvern Perch Light",
     "components": {
       "Location": {
-        "name": "Wyvern Perch Light",
-        "basicInfo": "Wyvern Perch Light is a lighthouse on a stack of black granite rising out of the sea some fifty kilometers off the cliffs of the Wyvern Moors, in the middle of the northern reach of the eastern sea, where the fishing fleets of the cliff villages pass on their way to the cod grounds. It lies 64 km east-north-east of Gullcliff, half a day by boat at 3 Gold a seat, and 36 km north-east of the Codbank Shoals, also about half a day by boat at 3 Gold a seat; Wyvern Crag, where the wyverns nest, is four days west over the sea and the moors or a short flight for a wyvern, and the steppe shore below Howling Stones is under a day north by sea.\n\nThe Merchant's Guild built the light and pays its keeper, a weathered woman in an oilskin coat who has kept it nineteen years and means to keep on. She lights the lamp at dusk, trims it at midnight, and every dawn feeds the wyverns herring, a barrel a day from Gullcliff, so they perch on the lighthouse instead of the fishing boats, which works most days. The Guild pays 15 Gold a barrel, grumbles every quarter, remembers what a fishing boat costs, and pays again.\n\nThe wyverns are both young and grown, C rank, from the colony at Wyvern Crag, and on a good morning twenty of them sit on the tower at once, on the gallery rail, the ledge, the lamp-room roof and each other, like gulls on a harbor wall. The keeper has named every one: the Admiral, Dumpling, the Bishop, Wet Boot, Lady Gristle, Number Nine and fourteen others, and greets each by name as it lands. They ignore her completely. One small gray wyvern answers to every name she calls, and she has not had the heart to give it one of its own.\n\nBoats put in at a stone landing at the stack's foot. The keeper offers tea, a bunk in the store room for 2 Gold in bad weather, and molted Wyvern Scales she sweeps from the gallery at 15 Gold apiece, which the Alchemists' Circle buys for fireproofing. Shed fangs turn up now and then and go for 40. She keeps a logbook of every wyvern visit and every boat that passes, and the Guild reads it, because a morning with no wyverns on the tower means a morning when the fleet should stay home.\n\nVisitors meet the keeper, fishing crews from Gullcliff tying up for a cup of tea and a look at the sky, the Guild's quarterly inspector with a ledger, a Beast Tamer's Lodge rider who comes to count the colony, a Visitor painter trying to capture wyverns in oils, and the wyverns, who are the reason everyone is here. This season the herring has run short along the cliffs, the Gullcliff barrels come half full, and on mornings when the keeper cannot feed them all, the wyverns leave the tower early to circle over the fishing boats, looking down with interest.",
-        "hiddenInfo": "Happening now: a smiling trader has rowed out from the coast with an offer of herring at half the Gullcliff price, as much as the keeper wants, delivered daily. The keeper is tempted: wyverns stooped on two boats last week, a crewman broke his arm diving off a deck, and the Guild has written that it will not pay for more barrels.\n\nStructural: the cheap herring is drugged. The trader is a Black Market Syndicate agent working with the egg thieves at Wyvern Crag, and the herring is soaked in a sleeping draught that would leave every wyvern on the tower dozing that night and every egg on the Crag free to take. The herring shortage has a cause of its own: a great kraken, sulking under the cliffs at Gullcliff, has been eating the shoals that run along that coast. The second secret concerns the wyverns themselves. They do not ignore the keeper out of disdain: after nineteen years of being fed at dawn, they count her as the colony's matriarch, and among wyverns the young never greet the matriarch, only watch her. The small gray one that answers to every name is the only wyvern the keeper raised herself, from an egg she fished from the sea after a storm, and would follow her anywhere. If she left, the colony would follow her too, which is why the boats on this coast have been safe for nineteen years.\n\nIn play: find herring for twenty wyverns before the boats are taken, without buying from the Syndicate; follow the trader's boat back to the coast and the egg thieves' buyer; or name the small gray wyvern properly, which the keeper says needs a name nobody has used before and a witness who means it.",
-        "x": 0,
-        "y": 3,
-        "radius": 2,
-        "region": "Eastern Sea North",
-        "complexityType": "simple",
+        "entryAreaId": "Herring Platform",
+        "parentRegion": "Eastern Sea North"
+      },
+      "Order": {
+        "order": 149
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      "Name": {
+        "name": "Wyvern Perch Light"
+      },
+      "Description": {
+        "text": "Wyvern Perch Light is a lighthouse on a stack of black granite rising out of the sea some fifty kilometers off the cliffs of the Wyvern Moors, in the middle of the northern reach of the eastern sea, where the fishing fleets of the cliff villages pass on their way to the cod grounds. It lies 64 km east-north-east of Gullcliff, half a day by boat at 3 Gold a seat, and 36 km north-east of the Codbank Shoals, also about half a day by boat at 3 Gold a seat; Wyvern Crag, where the wyverns nest, is four days west over the sea and the moors or a short flight for a wyvern, and the steppe shore below Howling Stones is under a day north by sea.\n\nThe Merchant's Guild built the light and pays its keeper, a weathered woman in an oilskin coat who has kept it nineteen years and means to keep on. She lights the lamp at dusk, trims it at midnight, and every dawn feeds the wyverns herring, a barrel a day from Gullcliff, so they perch on the lighthouse instead of the fishing boats, which works most days. The Guild pays 15 Gold a barrel, grumbles every quarter, remembers what a fishing boat costs, and pays again.\n\nThe wyverns are both young and grown, C rank, from the colony at Wyvern Crag, and on a good morning twenty of them sit on the tower at once, on the gallery rail, the ledge, the lamp-room roof and each other, like gulls on a harbor wall. The keeper has named every one: the Admiral, Dumpling, the Bishop, Wet Boot, Lady Gristle, Number Nine and fourteen others, and greets each by name as it lands. They ignore her completely. One small gray wyvern answers to every name she calls, and she has not had the heart to give it one of its own.\n\nBoats put in at a stone landing at the stack's foot. The keeper offers tea, a bunk in the store room for 2 Gold in bad weather, and molted Wyvern Scales she sweeps from the gallery at 15 Gold apiece, which the Alchemists' Circle buys for fireproofing. Shed fangs turn up now and then and go for 40. She keeps a logbook of every wyvern visit and every boat that passes, and the Guild reads it, because a morning with no wyverns on the tower means a morning when the fleet should stay home.\n\nVisitors meet the keeper, fishing crews from Gullcliff tying up for a cup of tea and a look at the sky, the Guild's quarterly inspector with a ledger, a Beast Tamer's Lodge rider who comes to count the colony, a Visitor painter trying to capture wyverns in oils, and the wyverns, who are the reason everyone is here. This season the herring has run short along the cliffs, the Gullcliff barrels come half full, and on mornings when the keeper cannot feed them all, the wyverns leave the tower early to circle over the fishing boats, looking down with interest."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 35
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: a smiling trader has rowed out from the coast with an offer of herring at half the Gullcliff price, as much as the keeper wants, delivered daily. The keeper is tempted: wyverns stooped on two boats last week, a crewman broke his arm diving off a deck, and the Guild has written that it will not pay for more barrels.\n\nStructural: the cheap herring is drugged. The trader is a Black Market Syndicate agent working with the egg thieves at Wyvern Crag, and the herring is soaked in a sleeping draught that would leave every wyvern on the tower dozing that night and every egg on the Crag free to take. The herring shortage has a cause of its own: a great kraken, sulking under the cliffs at Gullcliff, has been eating the shoals that run along that coast. The second secret concerns the wyverns themselves. They do not ignore the keeper out of disdain: after nineteen years of being fed at dawn, they count her as the colony's matriarch, and among wyverns the young never greet the matriarch, only watch her. The small gray one that answers to every name is the only wyvern the keeper raised herself, from an egg she fished from the sea after a storm, and would follow her anywhere. If she left, the colony would follow her too, which is why the boats on this coast have been safe for nineteen years.\n\nIn play: find herring for twenty wyverns before the boats are taken, without buying from the Syndicate; follow the trader's boat back to the coast and the egg thieves' buyer; or name the small gray wyvern properly, which the keeper says needs a name nobody has used before and a witness who means it."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae1a1bc2-3395-4363-97cb-e6f1d013746d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "lighthouse on a black sea stack",
           "wyverns perched on a lighthouse gallery",
           "keeper throwing herring at dawn",
           "claw-scratched lantern glass",
           "fishing boats passing under the light"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae1a1bc2-3395-4363-97cb-e6f1d013746d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Herring Platform": true,
-          "Wyvern Lamp Room": true,
-          "Wyvern Ledge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 149
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild"
+        ]
       }
     }
   }

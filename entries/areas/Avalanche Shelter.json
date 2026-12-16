@@ -3,24 +3,32 @@
     "id": "Avalanche Shelter",
     "components": {
       "Area": {
-        "description": "The shelter is a low hut of dry-laid granite on the saddle's lee side, half buried in the slope with a stone-weighted turf roof and a heavy oak door barred from inside, built by smugglers generations ago. Inside are a cast-iron stove with a crooked flue, plank bunks along two walls, a shelf of blankets, a water butt, a tin of matches, a ledger where crews note what they took and left, and a cudgel by the door for wolves. A chalked rule on the lintel reads 'Take what you need. Leave what you can.' Three survivors of the buried crew sit arguing by the stove, and the shelter is warm and smoky. When the wind turns north, the flue blows back and fills the room with smoke, and everyone goes outside to cough in the snow.",
-        "paths": [
+        "parentLocation": "Snowcap Saddle"
+      },
+      "Name": {
+        "name": "Avalanche Shelter"
+      },
+      "Description": {
+        "text": "The shelter is a low hut of dry-laid granite on the saddle's lee side, half buried in the slope with a stone-weighted turf roof and a heavy oak door barred from inside, built by smugglers generations ago. Inside are a cast-iron stove with a crooked flue, plank bunks along two walls, a shelf of blankets, a water butt, a tin of matches, a ledger where crews note what they took and left, and a cudgel by the door for wolves. A chalked rule on the lintel reads 'Take what you need. Leave what you can.' Three survivors of the buried crew sit arguing by the stove, and the shelter is warm and smoky. When the wind turns north, the flue blows back and fills the room with smoke, and everyone goes outside to cough in the snow."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4d8bc6d-8579-4394-b420-89e298530385.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "High Saddle",
           "Cache Cave"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4d8bc6d-8579-4394-b420-89e298530385.png"
-          }
-        },
-        "name": "Avalanche Shelter"
+        ]
       }
     }
   }

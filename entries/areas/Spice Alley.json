@@ -3,24 +3,32 @@
     "id": "Spice Alley",
     "components": {
       "Area": {
-        "description": "The narrow lane runs from Footbath Square down to the river, roofed with red canvas and lined with food stalls whose smoke hangs at head height. Chili strings hang from every beam, clay pots of black stew bubble over vents in the ground, and lizardfolk cooks grill eel and yam skewers on hot stones. Painted signs rate each dish from one horn to five; five-horn dishes come with a Low Healing Potion and a waiver to sign. A bean brewer's shop at the river end sells a black sauce to demons only. The alley draws crowds from noon to midnight and smells of smoke, sulfur and fire.",
-        "paths": [
+        "parentLocation": "Ember Springs"
+      },
+      "Name": {
+        "name": "Spice Alley"
+      },
+      "Description": {
+        "text": "The narrow lane runs from Footbath Square down to the river, roofed with red canvas and lined with food stalls whose smoke hangs at head height. Chili strings hang from every beam, clay pots of black stew bubble over vents in the ground, and lizardfolk cooks grill eel and yam skewers on hot stones. Painted signs rate each dish from one horn to five; five-horn dishes come with a Low Healing Potion and a waiver to sign. A bean brewer's shop at the river end sells a black sauce to demons only. The alley draws crowds from noon to midnight and smells of smoke, sulfur and fire."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfaf3968-6696-4408-997c-7a9cef75b752.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Footbath Square",
           "Lantern Bridge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfaf3968-6696-4408-997c-7a9cef75b752.png"
-          }
-        },
-        "name": "Spice Alley"
+        ]
       }
     }
   }

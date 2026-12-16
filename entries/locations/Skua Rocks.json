@@ -3,48 +3,61 @@
     "id": "Skua Rocks",
     "components": {
       "Location": {
-        "name": "Skua Rocks",
-        "basicInfo": "Skua Rocks are a cluster of black basalt sea stacks in the north of the Eastern Sea Approaches, half a day's sail north of the packet line and the first land a storm-driven ship sees on this side of the sea. The Free Buoy Tavern is under a day's sail west, Customs Hulk Nine a third of a day south-south-east, Lit Buoy Nineteen two-thirds of a day north in the open deep, and the Galley of the Lost Writ's reef ledge two-thirds of a day south. Nobody owns them; the Army has never bothered to put a sign on them, which is itself a sign.\n\nEleven stacks rise from the ink-blue water, the tallest reaching the height of a temple tower, white-streaked with droppings and loud with birds. Bat-winged skuas nest on them in thousands: gray-brown seabirds the size of a goose with leathery wings like a bat's, hooked bills and a scream like a door hinge, and they dive at anything that comes near their nests and steal fish straight out of nets. They are graded E, and on this side of the sea, in a flock of a thousand, nobody argues about the grade. On red-moon nights the water around the rocks takes a crimson sheen, brightest in a sheltered pool among the stacks, and under the surface a ring of jagged rocks called the Wreck Teeth catches ships pushed north by the autumn storms. Kraken spawn, D rank and a rank harder here, nest among the Teeth, and sea serpents pass by in season.\n\nPeople come to Skua Rocks for three things. Guano from the broad ledge on the eastern stack fetches 3 Gold a sack from chili farmers in the Hot Spring Valleys, and a cutting crew can fill thirty sacks on a calm day. The crimson water from the pool sells to alchemists in Port Noctara at 10 Gold a flask, drawn only on a red-moon night. And wrecks on the Teeth are free salvage under the free-sea custom, with the claim going to the first boat to lay a hand on the hull. The Guild posts skua culls when the flocks raid fishing boats, paying a copper a bird, which nobody has ever collected in bulk.\n\nThe rocks draw guano-cutters in oilskins with scarves over their faces, salvagers from Stiltwreck and Halfway Isle, alchemists' agents with sealed flasks waiting for the red moon, Saltwind Union crews who shelter in the lee during storms, and Visitors who came to see the crimson sea and learned about the guano first. The running gag is the skuas' taste: they steal only what is shiny and new, so an old salvager's dented helmet is perfectly safe and a Visitor's new sword buckle lasts about four minutes.",
-        "hiddenInfo": "Happening now: the Verdanian trader 'Patient Heron' ran onto the Wreck Teeth in last week's storm and sits there tilted with her hold dry and her cargo intact, and every salvage boat that has tried to board her has been driven off by the whole skua colony at once. Two salvagers are in Halfway Isle's infirmary with pecked scalps. The skuas are not defending the cargo: her captain, an old woman who has fed them fish scraps from her rail every crossing for forty years, broke her leg in the wreck and is still aboard, and they know her ship.\n\nSomething else has changed. The crimson pool is not a trick of the light: it is where the red moon's mana gathers and sinks into the stone, and a century of it has made the colony a little cleverer every generation. Their matriarch, a great gray skua with a white crest, has awakened. Her status now offers her an evolution, and she has been waiting to accept that evolution until her captain is safe. Under the free-sea custom the wreck is still the property of anyone who lays a hand on it, and a Syndicate salvage crew from Stiltwreck has hired a harpy-catcher with nets to clear the birds. The crew's boat is due on the next calm, and the captain's family in Marisol has paid nobody, because nobody has told them she is alive.\n\nIn play: get the captain off the 'Patient Heron' without being mobbed, and find out that the skuas will help if asked properly; stop the Syndicate crew's nets before the matriarch decides what she evolves into; escort an alchemist's agent to the crimson pool on the next red-moon night, past the kraken spawn nesting in the Teeth.",
-        "x": 0,
-        "y": 28,
-        "radius": 5,
-        "region": "Eastern Sea Approaches",
-        "complexityType": "wilderness",
+        "entryAreaId": "Skua Colony",
+        "parentRegion": "Eastern Sea Approaches"
+      },
+      "Order": {
+        "order": 178
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 28
+        }
+      },
+      "Name": {
+        "name": "Skua Rocks"
+      },
+      "Description": {
+        "text": "Skua Rocks are a cluster of black basalt sea stacks in the north of the Eastern Sea Approaches, half a day's sail north of the packet line and the first land a storm-driven ship sees on this side of the sea. The Free Buoy Tavern is under a day's sail west, Customs Hulk Nine a third of a day south-south-east, Lit Buoy Nineteen two-thirds of a day north in the open deep, and the Galley of the Lost Writ's reef ledge two-thirds of a day south. Nobody owns them; the Army has never bothered to put a sign on them, which is itself a sign.\n\nEleven stacks rise from the ink-blue water, the tallest reaching the height of a temple tower, white-streaked with droppings and loud with birds. Bat-winged skuas nest on them in thousands: gray-brown seabirds the size of a goose with leathery wings like a bat's, hooked bills and a scream like a door hinge, and they dive at anything that comes near their nests and steal fish straight out of nets. They are graded E, and on this side of the sea, in a flock of a thousand, nobody argues about the grade. On red-moon nights the water around the rocks takes a crimson sheen, brightest in a sheltered pool among the stacks, and under the surface a ring of jagged rocks called the Wreck Teeth catches ships pushed north by the autumn storms. Kraken spawn, D rank and a rank harder here, nest among the Teeth, and sea serpents pass by in season.\n\nPeople come to Skua Rocks for three things. Guano from the broad ledge on the eastern stack fetches 3 Gold a sack from chili farmers in the Hot Spring Valleys, and a cutting crew can fill thirty sacks on a calm day. The crimson water from the pool sells to alchemists in Port Noctara at 10 Gold a flask, drawn only on a red-moon night. And wrecks on the Teeth are free salvage under the free-sea custom, with the claim going to the first boat to lay a hand on the hull. The Guild posts skua culls when the flocks raid fishing boats, paying a copper a bird, which nobody has ever collected in bulk.\n\nThe rocks draw guano-cutters in oilskins with scarves over their faces, salvagers from Stiltwreck and Halfway Isle, alchemists' agents with sealed flasks waiting for the red moon, Saltwind Union crews who shelter in the lee during storms, and Visitors who came to see the crimson sea and learned about the guano first. The running gag is the skuas' taste: they steal only what is shiny and new, so an old salvager's dented helmet is perfectly safe and a Visitor's new sword buckle lasts about four minutes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 15,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the Verdanian trader 'Patient Heron' ran onto the Wreck Teeth in last week's storm and sits there tilted with her hold dry and her cargo intact, and every salvage boat that has tried to board her has been driven off by the whole skua colony at once. Two salvagers are in Halfway Isle's infirmary with pecked scalps. The skuas are not defending the cargo: her captain, an old woman who has fed them fish scraps from her rail every crossing for forty years, broke her leg in the wreck and is still aboard, and they know her ship.\n\nSomething else has changed. The crimson pool is not a trick of the light: it is where the red moon's mana gathers and sinks into the stone, and a century of it has made the colony a little cleverer every generation. Their matriarch, a great gray skua with a white crest, has awakened. Her status now offers her an evolution, and she has been waiting to accept that evolution until her captain is safe. Under the free-sea custom the wreck is still the property of anyone who lays a hand on it, and a Syndicate salvage crew from Stiltwreck has hired a harpy-catcher with nets to clear the birds. The crew's boat is due on the next calm, and the captain's family in Marisol has paid nobody, because nobody has told them she is alive.\n\nIn play: get the captain off the 'Patient Heron' without being mobbed, and find out that the skuas will help if asked properly; stop the Syndicate crew's nets before the matriarch decides what she evolves into; escort an alchemist's agent to the crimson pool on the next red-moon night, past the kraken spawn nesting in the Teeth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d2a2724-b53d-4263-87e1-4d03f8855da4.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 15,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "black sea stacks white with guano",
           "bat-winged skuas wheeling",
           "crimson water under a red moon",
           "tilted ship on jagged rocks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d2a2724-b53d-4263-87e1-4d03f8855da4.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Skua Colony": true,
-          "Crimson Pool": true,
-          "Wreck Teeth": true,
-          "Guano Ledge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 178
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Floe Graveyard",
     "components": {
       "Area": {
-        "description": "A stretch of shallow water lies on the Narrows' northern side, where the winter floes drift in and ground, piling into ridges and towers of blue-white ice twice the height of a barge, cracked, groaning and shifting all night. In summer the ice melts down to gray slush and stranded bergs, and wreckage frozen into it for years comes loose: barrels, spars, a figurehead, a rowing boat still with its oars. Seals bask on the flatter floes. Footing on the ice is treacherous, and a floe that looks solid turns over without warning. A barge crew is camped on a floe on the graveyard's edge this week, signaling with a lantern each night, and the ice around them is moving.",
-        "paths": [
+        "parentLocation": "Serpent Narrows"
+      },
+      "Name": {
+        "name": "Floe Graveyard"
+      },
+      "Description": {
+        "text": "A stretch of shallow water lies on the Narrows' northern side, where the winter floes drift in and ground, piling into ridges and towers of blue-white ice twice the height of a barge, cracked, groaning and shifting all night. In summer the ice melts down to gray slush and stranded bergs, and wreckage frozen into it for years comes loose: barrels, spars, a figurehead, a rowing boat still with its oars. Seals bask on the flatter floes. Footing on the ice is treacherous, and a floe that looks solid turns over without warning. A barge crew is camped on a floe on the graveyard's edge this week, signaling with a lantern each night, and the ice around them is moving."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3437743e-bcb5-446e-9365-3b48664460c8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Whale Road",
           "Narrows Rip"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3437743e-bcb5-446e-9365-3b48664460c8.png"
-          }
-        },
-        "name": "Floe Graveyard"
+        ]
       }
     }
   }

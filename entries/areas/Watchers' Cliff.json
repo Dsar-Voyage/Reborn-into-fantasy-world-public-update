@@ -3,24 +3,32 @@
     "id": "Watchers' Cliff",
     "components": {
       "Area": {
-        "description": "A headland above the coves looks out to sea and up the inlet, crowned by a stone hut, a signal fire, a brass spyglass on a tripod and a lizardfolk lookout in a hammock who reports everything literally. Wind tears at the grass, harpies nest on the lower ledges and shriek at dawn, and the goat path down to the landing is steep and loose; a rope stair drops from the hut into the upper caves. At night the lookout signals boats in with a shuttered lamp. On clear days Army galleys are visible far out on the horizon and the lookout logs each one with the time.",
-        "paths": [
+        "parentLocation": "Black Sand Coves"
+      },
+      "Name": {
+        "name": "Watchers' Cliff"
+      },
+      "Description": {
+        "text": "A headland above the coves looks out to sea and up the inlet, crowned by a stone hut, a signal fire, a brass spyglass on a tripod and a lizardfolk lookout in a hammock who reports everything literally. Wind tears at the grass, harpies nest on the lower ledges and shriek at dawn, and the goat path down to the landing is steep and loose; a rope stair drops from the hut into the upper caves. At night the lookout signals boats in with a shuttered lamp. On clear days Army galleys are visible far out on the horizon and the lookout logs each one with the time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/799d64be-815f-4a5c-80a6-2463ff258478.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Smugglers' Landing",
           "Tide Caves"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/799d64be-815f-4a5c-80a6-2463ff258478.png"
-          }
-        },
-        "name": "Watchers' Cliff"
+        ]
       }
     }
   }

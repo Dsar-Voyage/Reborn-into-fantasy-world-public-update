@@ -3,23 +3,31 @@
     "id": "Gate Office",
     "components": {
       "Area": {
-        "description": "A brass-paneled entrance hall lies behind iron shutters, its floor tiled in black and white and its walls lined with three hundred wooden card slots, each holding a yellowed punch card with a dwarven name. A row of brass time clocks stands at the inner door. A brass golem clerk in a riveted visor sits at a counter and insists that every visitor take a fresh card and clock in, politely and without end. Beside it, the Guild clerk, a tired human at a folding desk, stamps Guild Cards and posts bounties on a board. Cards clocked in appear in chalk on a great slate the golem updates hourly. Oddity: three of the old dwarven cards are still punched in, three centuries later.",
-        "paths": [
-          "Assembly Line"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a5664c84-bfb9-420b-9bfe-a830fdb9f71f.png"
-          }
-        },
+        "parentLocation": "Rustgear Deepworks"
+      },
+      "Name": {
         "name": "Gate Office"
+      },
+      "Description": {
+        "text": "A brass-paneled entrance hall lies behind iron shutters, its floor tiled in black and white and its walls lined with three hundred wooden card slots, each holding a yellowed punch card with a dwarven name. A row of brass time clocks stands at the inner door. A brass golem clerk in a riveted visor sits at a counter and insists that every visitor take a fresh card and clock in, politely and without end. Beside it, the Guild clerk, a tired human at a folding desk, stamps Guild Cards and posts bounties on a board. Cards clocked in appear in chalk on a great slate the golem updates hourly. Oddity: three of the old dwarven cards are still punched in, three centuries later."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a5664c84-bfb9-420b-9bfe-a830fdb9f71f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Assembly Line"
+        ]
       }
     }
   }

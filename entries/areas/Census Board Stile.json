@@ -3,23 +3,31 @@
     "id": "Census Board Stile",
     "components": {
       "Area": {
-        "description": "On a high heather ridge, an old round sheepfold has sprouted a stone stile and a legion census board, chalked with a sheep count that goes up every time anyone reads it. Beyond the stile, drystone walls spiral down into the hill. The Guild's sign-up sheet is tacked beneath the census figures, and the countdown window hangs over the fold, yawning slightly between numbers.",
-        "paths": [
-          "Counting Pens"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ce64b3fa-dd5c-4d63-95a8-e9e1ef779e8e.png"
-          }
-        },
+        "parentLocation": "The Great Sheep Recount"
+      },
+      "Name": {
         "name": "Census Board Stile"
+      },
+      "Description": {
+        "text": "On a high heather ridge, an old round sheepfold has sprouted a stone stile and a legion census board, chalked with a sheep count that goes up every time anyone reads it. Beyond the stile, drystone walls spiral down into the hill. The Guild's sign-up sheet is tacked beneath the census figures, and the countdown window hangs over the fold, yawning slightly between numbers."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ce64b3fa-dd5c-4d63-95a8-e9e1ef779e8e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Counting Pens"
+        ]
       }
     }
   }

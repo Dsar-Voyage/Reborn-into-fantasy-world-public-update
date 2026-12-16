@@ -3,23 +3,31 @@
     "id": "Moat Bridge",
     "components": {
       "Area": {
-        "description": "A sandcastle the size of a real keep stands in a hollow of the dunes, ringed by a moat that the tide refills although the sea is a mile away. A drawbridge of driftwood planks crosses the moat to a door just tall enough for a child, with a sign in shell letters: PASSWORD PLEASE. The Guild's sign-up sheet is pinned to a striped parasol, and the countdown hangs over the tallest turret.",
-        "paths": [
-          "Bucket Turret Stairs"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da573993-0ce1-4eef-ad17-c72aa9929beb.png"
-          }
-        },
+        "parentLocation": "Fort Password Please"
+      },
+      "Name": {
         "name": "Moat Bridge"
+      },
+      "Description": {
+        "text": "A sandcastle the size of a real keep stands in a hollow of the dunes, ringed by a moat that the tide refills although the sea is a mile away. A drawbridge of driftwood planks crosses the moat to a door just tall enough for a child, with a sign in shell letters: PASSWORD PLEASE. The Guild's sign-up sheet is pinned to a striped parasol, and the countdown hangs over the tallest turret."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/da573993-0ce1-4eef-ad17-c72aa9929beb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Bucket Turret Stairs"
+        ]
       }
     }
   }

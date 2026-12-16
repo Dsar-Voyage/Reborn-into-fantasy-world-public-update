@@ -3,25 +3,33 @@
     "id": "Seconds' Pavilion",
     "components": {
       "Area": {
-        "description": "The large red-and-white striped canvas pavilion stands on poles at the Commons' western edge, its front open to the field, with a long trestle table under a lamp where duel terms are signed, witnessed and stamped. The duel clerk, a gray-haired woman in a legion clerk's tunic who has seen everything, keeps the register, the Code and the seal, and takes registrations at 5 Gold the evening before. Seconds in dark coats use the small tables to confer over terms: time, place, yielding words, what counts as leaving the field. A copy of the Duelling Code is nailed to the pole. Hazard: anything said inside the pavilion is witnessed and a careless remark has been registered as a challenge more than once.",
-        "paths": [
+        "parentLocation": "Craterfield Commons"
+      },
+      "Name": {
+        "name": "Seconds' Pavilion"
+      },
+      "Description": {
+        "text": "The large red-and-white striped canvas pavilion stands on poles at the Commons' western edge, its front open to the field, with a long trestle table under a lamp where duel terms are signed, witnessed and stamped. The duel clerk, a gray-haired woman in a legion clerk's tunic who has seen everything, keeps the register, the Code and the seal, and takes registrations at 5 Gold the evening before. Seconds in dark coats use the small tables to confer over terms: time, place, yielding words, what counts as leaving the field. A copy of the Duelling Code is nailed to the pole. Hazard: anything said inside the pavilion is witnessed and a careless remark has been registered as a challenge more than once."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ecb0f52-e327-4d3c-bf6d-35fabe5dc447.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Breakfast Embankment",
           "Crater Rows",
           "Healers' Tent"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ecb0f52-e327-4d3c-bf6d-35fabe5dc447.png"
-          }
-        },
-        "name": "Seconds' Pavilion"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Windfall Lawn",
     "components": {
       "Area": {
-        "description": "Between the rows of an apple orchard, one tree has become impossibly tall, its trunk tower-broad and its top lost in cloud. Windfall apples carpet the grass around it and roll gently uphill toward anyone who stands still. A wooden picking ladder leans against nothing beside the trunk, and the Guild's sign-up sheet is nailed to it under the countdown window.",
-        "paths": [
-          "Ladder Rungs"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ce1d274-8cbd-4dce-a4e9-06820071109d.png"
-          }
-        },
+        "parentLocation": "The Picking Ladder to Nowhere"
+      },
+      "Name": {
         "name": "Windfall Lawn"
+      },
+      "Description": {
+        "text": "Between the rows of an apple orchard, one tree has become impossibly tall, its trunk tower-broad and its top lost in cloud. Windfall apples carpet the grass around it and roll gently uphill toward anyone who stands still. A wooden picking ladder leans against nothing beside the trunk, and the Guild's sign-up sheet is nailed to it under the countdown window."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ce1d274-8cbd-4dce-a4e9-06820071109d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Ladder Rungs"
+        ]
       }
     }
   }

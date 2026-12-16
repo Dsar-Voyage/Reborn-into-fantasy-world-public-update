@@ -3,23 +3,31 @@
     "id": "Harpy Cliff",
     "components": {
       "Area": {
-        "description": "The high black cliff above the beach is streaked white with droppings and crowded from ledge to top with harpy nests of driftwood, rope ends, kelp and stolen things that glitter: buckles, spoons, a lantern, a ring. The noise never stops. Harpies (D) wheel and dive at anyone on the zigzag cliff path, calling in borrowed voices, and snatch hats, purses and towels. The matriarch's nest sits on a ledge two-thirds up, crusted with rings and one Army officer's medal. The path is steep, loose and narrow, with a rope rail the gleaners renew every spring. Feather gatherers work the ledges at dawn when the colony is sleepy, at 3 Gold a feather. A hunter's camp of two tents stands at the top of the cliff.",
-        "paths": [
-          "Black Glitter Beach"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ed5fbc0-b05b-4529-af1f-666cdf5698e0.png"
-          }
-        },
+        "parentLocation": "Serpent Sunning Sands"
+      },
+      "Name": {
         "name": "Harpy Cliff"
+      },
+      "Description": {
+        "text": "The high black cliff above the beach is streaked white with droppings and crowded from ledge to top with harpy nests of driftwood, rope ends, kelp and stolen things that glitter: buckles, spoons, a lantern, a ring. The noise never stops. Harpies (D) wheel and dive at anyone on the zigzag cliff path, calling in borrowed voices, and snatch hats, purses and towels. The matriarch's nest sits on a ledge two-thirds up, crusted with rings and one Army officer's medal. The path is steep, loose and narrow, with a rope rail the gleaners renew every spring. Feather gatherers work the ledges at dawn when the colony is sleepy, at 3 Gold a feather. A hunter's camp of two tents stands at the top of the cliff."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ed5fbc0-b05b-4529-af1f-666cdf5698e0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Black Glitter Beach"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Beekeeper's Folly",
     "components": {
       "Area": {
-        "description": "A small timber hut stands in mid-meadow, covered from roof to ground in layers of fine netting, with a smoke-pot chimney, a rain barrel, a row of wooden hives in different shapes that the bees mostly ignore, and a sign: Bee Diplomat. Knock Softly. Inside are a cot, a stove, a table buried in paper and shelves holding twelve years of bee-dance notebooks. The Visitor beekeeper, in a broad veiled hat and a coat of patches, sells honey at 3 Gold a jar and smoke-pots at 2, and will explain his theories to whoever stays still. A few killer bees ride on his hat and do not sting him. The hut leaks bees, and the doormat is a welcome to them, not to visitors.",
-        "paths": [
+        "parentLocation": "Honeyhum Meadows"
+      },
+      "Name": {
+        "name": "Beekeeper's Folly"
+      },
+      "Description": {
+        "text": "A small timber hut stands in mid-meadow, covered from roof to ground in layers of fine netting, with a smoke-pot chimney, a rain barrel, a row of wooden hives in different shapes that the bees mostly ignore, and a sign: Bee Diplomat. Knock Softly. Inside are a cot, a stove, a table buried in paper and shelves holding twelve years of bee-dance notebooks. The Visitor beekeeper, in a broad veiled hat and a coat of patches, sells honey at 3 Gold a jar and smoke-pots at 2, and will explain his theories to whoever stays still. A few killer bees ride on his hat and do not sting him. The hut leaks bees, and the doormat is a welcome to them, not to visitors."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1eabdd47-69eb-4bf8-8042-be0dea272999.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bee Highways",
           "Starflower Carpet"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1eabdd47-69eb-4bf8-8042-be0dea272999.png"
-          }
-        },
-        "name": "Beekeeper's Folly"
+        ]
       }
     }
   }

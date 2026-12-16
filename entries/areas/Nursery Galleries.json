@@ -3,25 +3,33 @@
     "id": "Nursery Galleries",
     "components": {
       "Area": {
-        "description": "Floor five: a stack of low oval chambers linked by short ramps, each lined with rows of soft white larvae like loaves on a baker's shelf beneath a ceiling hung with silk cocoons. The walls are warmer than anywhere else in the dungeon and the air smells of milk and earth. Nurse ants (F, fighting like E when disturbed) move slowly among the larvae and attack in numbers when anyone comes within a few paces of the rows. Parties cross along the gallery edges in single file. Fresh cocoons here sometimes hold things the colony has taken: a scarecrow's hat, a cart axle, once a goat. The ramp at the far end leads down to iron-hard doors of packed resin marked with a scratched crown.",
-        "paths": [
+        "parentLocation": "Ant Queen's Granary"
+      },
+      "Name": {
+        "name": "Nursery Galleries"
+      },
+      "Description": {
+        "text": "Floor five: a stack of low oval chambers linked by short ramps, each lined with rows of soft white larvae like loaves on a baker's shelf beneath a ceiling hung with silk cocoons. The walls are warmer than anywhere else in the dungeon and the air smells of milk and earth. Nurse ants (F, fighting like E when disturbed) move slowly among the larvae and attack in numbers when anyone comes within a few paces of the rows. Parties cross along the gallery edges in single file. Fresh cocoons here sometimes hold things the colony has taken: a scarecrow's hat, a cart axle, once a goat. The ramp at the far end leads down to iron-hard doors of packed resin marked with a scratched crown."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/831f4f21-4b48-4808-8bdb-402521ec74c1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tunnel Lattice",
           "Fungus Gardens",
           "Queen's Chamber"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/831f4f21-4b48-4808-8bdb-402521ec74c1.png"
-          }
-        },
-        "name": "Nursery Galleries"
+        ]
       }
     }
   }

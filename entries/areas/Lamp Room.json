@@ -3,24 +3,32 @@
     "id": "Lamp Room",
     "components": {
       "Area": {
-        "description": "Below the gallery, a round room of whitewashed stone is ringed with brass lamps behind louvered shutters for night signaling and smells of whale oil and wick smoke. A chart of the signal code covers one wall, a rack of spyglasses covers another. On a lectern lie two logbooks: a slim one recording eleven years of messages, weather, census returns and orders, and a thicker one of chess moves, each annotated with the crew's opinions. A stove keeps the oil liquid in winter. The commander's desk holds a box of priority slips, all unsigned. Oddity: the clock here runs exactly one minute fast, a tradition nobody can explain or may correct, which the whole chain downstream has quietly adjusted for.",
-        "paths": [
+        "parentLocation": "Signal Tower Eleven"
+      },
+      "Name": {
+        "name": "Lamp Room"
+      },
+      "Description": {
+        "text": "Below the gallery, a round room of whitewashed stone is ringed with brass lamps behind louvered shutters for night signaling and smells of whale oil and wick smoke. A chart of the signal code covers one wall, a rack of spyglasses covers another. On a lectern lie two logbooks: a slim one recording eleven years of messages, weather, census returns and orders, and a thicker one of chess moves, each annotated with the crew's opinions. A stove keeps the oil liquid in winter. The commander's desk holds a box of priority slips, all unsigned. Oddity: the clock here runs exactly one minute fast, a tradition nobody can explain or may correct, which the whole chain downstream has quietly adjusted for."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/751ae5cc-1c5d-4adf-a111-bae21b459505.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Mirror Gallery",
           "Bunk Cellar"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/751ae5cc-1c5d-4adf-a111-bae21b459505.png"
-          }
-        },
-        "name": "Lamp Room"
+        ]
       }
     }
   }

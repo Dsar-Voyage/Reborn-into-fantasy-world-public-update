@@ -3,25 +3,33 @@
     "id": "Ember Galleries",
     "components": {
       "Area": {
-        "description": "The galleries branch from the hall into the hill in round tubes of black glass whose walls are thick with fire crystals growing in red-gold clusters, lighting the tunnels like embers in a hearth. Great salamanders (B) bask in the warmest bends, fire elementals drift through as walking flame, and in the deepest gallery magma-skinned golems (A) stand guard over the best seams and move only when a crystal is touched. Small stones worth 150 Gold glitter at head height. The far western gallery runs off for kilometers toward the camp. The air smells of struck flint and burns the throat, the floor is glassy and slick, and a pick struck carelessly cracks a crystal that spits flame at the pick's owner.",
-        "paths": [
+        "parentLocation": "Salamander Kings' Court"
+      },
+      "Name": {
+        "name": "Ember Galleries"
+      },
+      "Description": {
+        "text": "The galleries branch from the hall into the hill in round tubes of black glass whose walls are thick with fire crystals growing in red-gold clusters, lighting the tunnels like embers in a hearth. Great salamanders (B) bask in the warmest bends, fire elementals drift through as walking flame, and in the deepest gallery magma-skinned golems (A) stand guard over the best seams and move only when a crystal is touched. Small stones worth 150 Gold glitter at head height. The far western gallery runs off for kilometers toward the camp. The air smells of struck flint and burns the throat, the floor is glassy and slick, and a pick struck carelessly cracks a crystal that spits flame at the pick's owner."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b000df5a-1a4d-4c85-bdb9-8fea11caf448.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Herald's Hall",
           "War Council of Lava",
           "Cooling Grotto"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b000df5a-1a4d-4c85-bdb9-8fea11caf448.png"
-          }
-        },
-        "name": "Ember Galleries"
+        ]
       }
     }
   }

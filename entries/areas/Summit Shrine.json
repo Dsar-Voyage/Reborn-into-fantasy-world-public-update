@@ -3,23 +3,31 @@
     "id": "Summit Shrine",
     "components": {
       "Area": {
-        "description": "A small shrine of red-lacquered pillars and black tile stands on the bare summit of the Hold's mountain, reached by six hundred steps that oni climb half asleep and humans in an afternoon. Behind it a cold spring rises into a stone basin hung with straw rope and white paper streamers, and a great bronze bell hangs in a frame facing the storm-wrapped peaks to the east. The shrine honors the Goddess and the mountain's thunder spirit side by side. An old oni priestess rings the bell at dawn and dusk, and climbers come up at sunrise to drink from the spring and watch the lightning fade from the spires.",
-        "paths": [
-          "Thunder Ring"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9716d84-480c-47c8-a70a-bba32c795bed.png"
-          }
-        },
+        "parentLocation": "Red Iron Hold"
+      },
+      "Name": {
         "name": "Summit Shrine"
+      },
+      "Description": {
+        "text": "A small shrine of red-lacquered pillars and black tile stands on the bare summit of the Hold's mountain, reached by six hundred steps that oni climb half asleep and humans in an afternoon. Behind it a cold spring rises into a stone basin hung with straw rope and white paper streamers, and a great bronze bell hangs in a frame facing the storm-wrapped peaks to the east. The shrine honors the Goddess and the mountain's thunder spirit side by side. An old oni priestess rings the bell at dawn and dusk, and climbers come up at sunrise to drink from the spring and watch the lightning fade from the spires."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9716d84-480c-47c8-a70a-bba32c795bed.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Thunder Ring"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Fines Ledger Desk",
     "components": {
       "Area": {
-        "description": "The inn's front desk is a long polished oak counter in a whitewashed hall hung with clocks, behind which a clerk in a gray tunic records every arrival to the minute in a great ledger and collects lateness fines with genuine sympathy. Thirty bound volumes of past fines fill the shelves behind the counter, a century of recorded lateness, and historians pay 1 Gold an hour to consult them. A brass bell, a sand-glass and a board of today's arrivals sit on the counter. Room keys hang on numbered hooks. Oddity: a forty-year-old reservation card is pinned to the board behind the desk, marked 'Western Mail, four for dinner, held', and nobody has ever dared take it down.",
-        "paths": [
+        "parentLocation": "The Punctual Ox"
+      },
+      "Name": {
+        "name": "Fines Ledger Desk"
+      },
+      "Description": {
+        "text": "The inn's front desk is a long polished oak counter in a whitewashed hall hung with clocks, behind which a clerk in a gray tunic records every arrival to the minute in a great ledger and collects lateness fines with genuine sympathy. Thirty bound volumes of past fines fill the shelves behind the counter, a century of recorded lateness, and historians pay 1 Gold an hour to consult them. A brass bell, a sand-glass and a board of today's arrivals sit on the counter. Room keys hang on numbered hooks. Oddity: a forty-year-old reservation card is pinned to the board behind the desk, marked 'Western Mail, four for dinner, held', and nobody has ever dared take it down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f22aab8-d13c-482b-a632-86c36e57f3d6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Water Clock Courtyard",
           "Bugle Dormitory"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f22aab8-d13c-482b-a632-86c36e57f3d6.png"
-          }
-        },
-        "name": "Fines Ledger Desk"
+        ]
       }
     }
   }

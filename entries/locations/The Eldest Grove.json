@@ -3,52 +3,67 @@
     "id": "The Eldest Grove",
     "components": {
       "Location": {
-        "name": "The Eldest Grove",
-        "basicInfo": "The Eldest Grove is the oldest stand of trees in the Heartwood, a forest within the forest in the region's northwest, where the trunks are wider than Sylvaran's market and the canopy is lost in a mist that never lifts. It lies 32 km northwest of Sylvaran, a little over a day on the ranger paths, and about two days' walk north of Thornwitch Cottage; Lindmere on the Deep Wood Border is a hard day and a half west-southwest. North of it the trees simply carry on to the edge of the known world, and the rangers say that nobody has walked far enough to find out what the trees are doing there.\n\nNobody runs the grove in the sense that anyone could be complained to. The Court of the Deep Wood claims it, the rangers patrol its edge, and inside it the grove warden walks its round: a guardian of living wood and antler-like branches three times a tall person's height, graded A by the Guild on the one occasion the Guild was allowed to look. Elder treants of B rank stand asleep among the trunks, ordinary treants of C rank tend the roots, and snap-vines and dire alphas keep away from them. Moonlamps hang in branches older than the Kingdom and never go out. Rangers walk around the grove rather than through it, and so should everyone else.\n\nThe Court admits no outsider without a reason it likes, and the rangers at the edge keep the list of reasons on a long strip of bark. Acceptable: carrying a message to a tree, returning something borrowed from the grove, apologizing to a treant, escorting an elder, a death, a birth, a promise made here by an ancestor. Not acceptable, ever: wanting to see it. Every Visitor who arrives says they want to see it, is turned back politely, and comes back a week later with an apology for a treant they have never met, which the rangers accept, because it is on the list.\n\nThere is nothing to buy. Escort by a ranger is free and compulsory; leaving the path costs a 20 Gold fine and an afternoon of being looked at. A fallen moonlamp leaf, picked up and not plucked, sells in Sylvaran for 5 Gold, and the herbalists there pay 15 Gold a sprig for moon moss from the root bridges. Taking Treant Heartwood from this grove is a crime the Court punishes with exile, and the treants punish first.\n\nThose found here include Court rangers in gray-green cloaks, an elder or two come to speak to a particular tree, pilgrims with permitted reasons, a Guild scholar who has been waiting at the edge for eleven months with a petition, and travelers with apologies. The grove's heart, the Forbidden Spring, is said to show the forest's memory, and no outsider has been permitted to look into it in two hundred years.",
-        "hiddenInfo": "Happening now: the warden has stopped walking. It stands at the east gap of the Warden's Ring with its crown bowed, because a pair of moon-finches has nested in the crook of its highest branch and hatched four chicks, and it will not move until they fledge in about ten days. The rangers think it ill and have sent to Sylvaran for an elder; the treants know exactly why it stopped and are uneasy for another reason: nobody is walking the round.\n\nStructural: the warden's patrol is a binding. Its slow circuit of the Ring keeps the Forbidden Spring's memories inside the water; when nobody walks it, the memories rise as silver mist and play themselves out among the trunks, and the grove remembers a great deal. This week it remembered a war between elves and demons nobody alive saw, and A-rank soldier echoes cross the Root Bridge Gully at dusk, fighting a battle that ended nine hundred years ago and hurts just as much to anyone standing in it. Deeper in the spring is the grove's oldest memory: the first Visitor ever to arrive, dropped into this glade by an apologetic voice from the sky, who planted the first moonlamp tree and is buried under the Elder Treant Circle. The Court knows this history and keeps it from Visitors, who would never leave.\n\nIn play: characters can walk the warden's round in its place for ten days, exactly on its path and at its very slow pace, which the treants permit; protect the moon-finch nest from a ranger elder who wants to move it; or find a reason the Court likes for looking into the Forbidden Spring, and see what the grove remembers about them.",
-        "x": -27,
-        "y": 24,
-        "radius": 5,
-        "region": "Heartwood",
-        "complexityType": "wilderness",
+        "entryAreaId": "Moonlamp Glade",
+        "parentRegion": "Heartwood"
+      },
+      "Order": {
+        "order": 133
+      },
+      "Transform": {
+        "position": {
+          "x": -27,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "The Eldest Grove"
+      },
+      "Description": {
+        "text": "The Eldest Grove is the oldest stand of trees in the Heartwood, a forest within the forest in the region's northwest, where the trunks are wider than Sylvaran's market and the canopy is lost in a mist that never lifts. It lies 32 km northwest of Sylvaran, a little over a day on the ranger paths, and about two days' walk north of Thornwitch Cottage; Lindmere on the Deep Wood Border is a hard day and a half west-southwest. North of it the trees simply carry on to the edge of the known world, and the rangers say that nobody has walked far enough to find out what the trees are doing there.\n\nNobody runs the grove in the sense that anyone could be complained to. The Court of the Deep Wood claims it, the rangers patrol its edge, and inside it the grove warden walks its round: a guardian of living wood and antler-like branches three times a tall person's height, graded A by the Guild on the one occasion the Guild was allowed to look. Elder treants of B rank stand asleep among the trunks, ordinary treants of C rank tend the roots, and snap-vines and dire alphas keep away from them. Moonlamps hang in branches older than the Kingdom and never go out. Rangers walk around the grove rather than through it, and so should everyone else.\n\nThe Court admits no outsider without a reason it likes, and the rangers at the edge keep the list of reasons on a long strip of bark. Acceptable: carrying a message to a tree, returning something borrowed from the grove, apologizing to a treant, escorting an elder, a death, a birth, a promise made here by an ancestor. Not acceptable, ever: wanting to see it. Every Visitor who arrives says they want to see it, is turned back politely, and comes back a week later with an apology for a treant they have never met, which the rangers accept, because it is on the list.\n\nThere is nothing to buy. Escort by a ranger is free and compulsory; leaving the path costs a 20 Gold fine and an afternoon of being looked at. A fallen moonlamp leaf, picked up and not plucked, sells in Sylvaran for 5 Gold, and the herbalists there pay 15 Gold a sprig for moon moss from the root bridges. Taking Treant Heartwood from this grove is a crime the Court punishes with exile, and the treants punish first.\n\nThose found here include Court rangers in gray-green cloaks, an elder or two come to speak to a particular tree, pilgrims with permitted reasons, a Guild scholar who has been waiting at the edge for eleven months with a petition, and travelers with apologies. The grove's heart, the Forbidden Spring, is said to show the forest's memory, and no outsider has been permitted to look into it in two hundred years."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Court of the Deep Wood"
-        ],
-        "npcLevelRange": {
-          "min": 40,
-          "max": 65
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "Happening now: the warden has stopped walking. It stands at the east gap of the Warden's Ring with its crown bowed, because a pair of moon-finches has nested in the crook of its highest branch and hatched four chicks, and it will not move until they fledge in about ten days. The rangers think it ill and have sent to Sylvaran for an elder; the treants know exactly why it stopped and are uneasy for another reason: nobody is walking the round.\n\nStructural: the warden's patrol is a binding. Its slow circuit of the Ring keeps the Forbidden Spring's memories inside the water; when nobody walks it, the memories rise as silver mist and play themselves out among the trunks, and the grove remembers a great deal. This week it remembered a war between elves and demons nobody alive saw, and A-rank soldier echoes cross the Root Bridge Gully at dusk, fighting a battle that ended nine hundred years ago and hurts just as much to anyone standing in it. Deeper in the spring is the grove's oldest memory: the first Visitor ever to arrive, dropped into this glade by an apologetic voice from the sky, who planted the first moonlamp tree and is buried under the Elder Treant Circle. The Court knows this history and keeps it from Visitors, who would never leave.\n\nIn play: characters can walk the warden's round in its place for ten days, exactly on its path and at its very slow pace, which the treants permit; protect the moon-finch nest from a ranger elder who wants to move it; or find a reason the Court likes for looking into the Forbidden Spring, and see what the grove remembers about them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33e5d4d7-3486-480f-816f-d162b15caad6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 40,
+        "max": 65
+      },
+      "VisualTags": {
+        "tags": [
           "tower-sized trunks lost in mist",
           "moonlamps glowing in ancient branches",
           "antlered warden of living wood standing still",
           "bridges of living root over a gully",
           "silver spring in a dark glade"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33e5d4d7-3486-480f-816f-d162b15caad6.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Moonlamp Glade": true,
-          "Warden's Ring": true,
-          "Root Bridge Gully": true,
-          "Elder Treant Circle": true,
-          "Forbidden Spring": true
-        }
+        ]
       },
-      "Order": {
-        "order": 133
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Court of the Deep Wood"
+        ]
       }
     }
   }

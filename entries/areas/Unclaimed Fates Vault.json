@@ -3,24 +3,32 @@
     "id": "Unclaimed Fates Vault",
     "components": {
       "Area": {
-        "description": "A vault is cut into a great white block at the shelves' end, behind a round white-metal door with a brass wheel, holding fates nobody collected: sealed boxes of plain white card, each tied with ribbon and labeled with a life that was offered and never lived, such as Duke's Third Son, Happy Baker, Hero (Spare) or Woman Who Finds The Ring. Some boxes are warm, and some rattle. The archivist keeps the key on a chain and opens the door only with a signed form, because a fate taken by the wrong soul fits them anyway, badly. Shelves rise in tiers inside and a stepladder leans on the nearest. The door closes slowly behind anyone inside, and the boxes are heavier than they look.",
-        "paths": [
+        "parentLocation": "Lost Souls Archive"
+      },
+      "Name": {
+        "name": "Unclaimed Fates Vault"
+      },
+      "Description": {
+        "text": "A vault is cut into a great white block at the shelves' end, behind a round white-metal door with a brass wheel, holding fates nobody collected: sealed boxes of plain white card, each tied with ribbon and labeled with a life that was offered and never lived, such as Duke's Third Son, Happy Baker, Hero (Spare) or Woman Who Finds The Ring. Some boxes are warm, and some rattle. The archivist keeps the key on a chain and opens the door only with a signed form, because a fate taken by the wrong soul fits them anyway, badly. Shelves rise in tiers inside and a stepladder leans on the nearest. The door closes slowly behind anyone inside, and the boxes are heavier than they look."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbaf2d3b-2c75-446c-9930-62831f02fd5c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Endless Shelves",
           "Returns Chute"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbaf2d3b-2c75-446c-9930-62831f02fd5c.png"
-          }
-        },
-        "name": "Unclaimed Fates Vault"
+        ]
       }
     }
   }

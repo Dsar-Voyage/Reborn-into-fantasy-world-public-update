@@ -3,25 +3,33 @@
     "id": "Edge Railings",
     "components": {
       "Area": {
-        "description": "A walk of iron railings and wooden posts circles the island's rim, with benches at the best views and a line of old marker stakes outside it, painted with dates, showing where the cloud tops reached in years gone by. Beyond the railings, the cloud lies below like a gray sea, and through gaps in it the black needle spires and the red mountains show far down, lit by flashes. The storm wall is close here and its wind tugs at clothing. Scholars walk the rim at dusk and measure the drop with a weighted line. The newest stake is a long way below the oldest. In one place the railing is bent outward and nobody has admitted to how.",
-        "paths": [
+        "parentLocation": "Calmeye Sky Island"
+      },
+      "Name": {
+        "name": "Edge Railings"
+      },
+      "Description": {
+        "text": "A walk of iron railings and wooden posts circles the island's rim, with benches at the best views and a line of old marker stakes outside it, painted with dates, showing where the cloud tops reached in years gone by. Beyond the railings, the cloud lies below like a gray sea, and through gaps in it the black needle spires and the red mountains show far down, lit by flashes. The storm wall is close here and its wind tugs at clothing. Scholars walk the rim at dusk and measure the drop with a weighted line. The newest stake is a long way below the oldest. In one place the railing is bent outward and nobody has admitted to how."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2d3d6dc-f515-4137-ae2e-b7100b78f843.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wyvern Post Landing",
           "Eye of Calm Meadow",
           "Cloud Orchard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2d3d6dc-f515-4137-ae2e-b7100b78f843.png"
-          }
-        },
-        "name": "Edge Railings"
+        ]
       }
     }
   }

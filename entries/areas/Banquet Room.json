@@ -3,23 +3,31 @@
     "id": "Banquet Room",
     "components": {
       "Area": {
-        "description": "The long room of rush mats and dark beams has low lacquered tables in a row, cushions on the floor and sliding screens open to a moss garden and a small pond with a stone lantern. Dinner is served at the sixth bell in twelve small dishes on red lacquer trays: river trout grilled on a skewer, mountain greens, pickles, a tiny pot of rice, a custard steamed in a cup and a slice of persimmon. At dinner, the landlady kneels at the room's head and inspects manners, making notes in a small book with a brush. Extra dishes cost 1 Gold each, and plum wine is 2 a flask. A guest who misuses chopsticks is corrected, gently, until they get it right. The garden pond holds a dog-sized carp.",
-        "paths": [
-          "Tatami Guest Wing"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/678dbec1-f86f-406e-add3-46707d7e46a1.png"
-          }
-        },
+        "parentLocation": "Moonfall Ryokan"
+      },
+      "Name": {
         "name": "Banquet Room"
+      },
+      "Description": {
+        "text": "The long room of rush mats and dark beams has low lacquered tables in a row, cushions on the floor and sliding screens open to a moss garden and a small pond with a stone lantern. Dinner is served at the sixth bell in twelve small dishes on red lacquer trays: river trout grilled on a skewer, mountain greens, pickles, a tiny pot of rice, a custard steamed in a cup and a slice of persimmon. At dinner, the landlady kneels at the room's head and inspects manners, making notes in a small book with a brush. Extra dishes cost 1 Gold each, and plum wine is 2 a flask. A guest who misuses chopsticks is corrected, gently, until they get it right. The garden pond holds a dog-sized carp."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/678dbec1-f86f-406e-add3-46707d7e46a1.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Tatami Guest Wing"
+        ]
       }
     }
   }

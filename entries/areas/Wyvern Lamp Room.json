@@ -3,24 +3,32 @@
     "id": "Wyvern Lamp Room",
     "components": {
       "Area": {
-        "description": "The lantern room at the tower's top, reached by a spiral stair of 112 stone steps, is a round room of brass and glass around a great oil lamp with polished reflectors behind it. The glass panes are scratched all over in long, curving lines by wyvern claws, and two have been replaced with squares of clear horn. The keeper's logbook lies open on a brass stand, its columns recording wyvern names, boats and weather. A rack of wicks shares the shelves with oil cans and a brass bell for fog. From here, the cliffs, the moor and the fishing fleet are in view. The lamp is lit at dusk, when the wyverns on the roof shift their wings in its warmth.",
-        "paths": [
+        "parentLocation": "Wyvern Perch Light"
+      },
+      "Name": {
+        "name": "Wyvern Lamp Room"
+      },
+      "Description": {
+        "text": "The lantern room at the tower's top, reached by a spiral stair of 112 stone steps, is a round room of brass and glass around a great oil lamp with polished reflectors behind it. The glass panes are scratched all over in long, curving lines by wyvern claws, and two have been replaced with squares of clear horn. The keeper's logbook lies open on a brass stand, its columns recording wyvern names, boats and weather. A rack of wicks shares the shelves with oil cans and a brass bell for fog. From here, the cliffs, the moor and the fishing fleet are in view. The lamp is lit at dusk, when the wyverns on the roof shift their wings in its warmth."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42705e36-b9b9-466a-8627-10925d0b74d9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Herring Platform",
           "Wyvern Ledge"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/42705e36-b9b9-466a-8627-10925d0b74d9.png"
-          }
-        },
-        "name": "Wyvern Lamp Room"
+        ]
       }
     }
   }

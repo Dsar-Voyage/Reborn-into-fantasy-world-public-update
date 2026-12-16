@@ -3,47 +3,61 @@
     "id": "Glowmoss Canopy Inn",
     "components": {
       "Location": {
-        "name": "Glowmoss Canopy Inn",
-        "basicInfo": "Glowmoss Canopy Inn is a treetop inn on the old forest road that runs east from Duskhollow to the Abyss, built in the crown of a single red-leaf tree so tall that the inn's lowest platform stands above the canopy of everything around it. Guests reach it by a rope lift from a clearing beside the road. Duskhollow lies about 34 km southwest, a day on foot; the Steaming Dead Lakes lie 95 km east-southeast over the edge of the Abyssal Highlands, three days; the Abyss itself is about 72 km east, two and a half days on foot or a day and a quarter by horse, and Crimsonroot Manor lies 82 km southwest through trackless forest. From the road, it is visible only as a great black trunk lit blue with moss, a rope vanishing upward and, far overhead, a cluster of platforms, lanterns and hammocks hung in the red crown like fruit, with a thread of stove smoke rising above the leaves. It is the last good bed on the road before the highlands, and parties heading for the Abyss stop here on the way out and, if lucky, on the way back.\n\nA dark elf couple runs the inn, frank and precise in the Duskhollow manner, and they have run it for ninety years without agreeing on anything except the prices. The rope lift costs a copper. A hammock with a bowl of forest mushroom stew and glow-fern tea costs 3 Gold, the stew alone 1 Gold a bowl, a hot towel and a basin 1, and a riding beast is stabled in the clearing for 1. Guests sleep in hammocks strung among the branches of Hammock Hall and dine on the Glow Garden Terrace by the light of the tree's own glowing plants. The inn's day runs on dark elf time: breakfast is served at dusk, dinner before dawn, and check-out is at sunrise, which westerners sleep through and are charged a second night for, a policy the couple describe as fair.\n\nWho you meet: parties going to the Abyss and coming back from it, Guild couriers, dark elf traders bound for the Rim Camp, the occasional vampire noble traveling by night with a parasol under one arm, and lizardfolk porters. The forest around it holds hellhound packs (D to C) and giant spiders (C), and the couple keep a long bow and a short temper for both. The road below has three patches where the forest's blue glow has gone dark this season, one of them 2 km east, and travelers pass them quickly.\n\nThe running gag is the frankness. The signs read 'Hammocks. Swaying included.', 'Stew. Better than it looks.' and 'Do not light anything. We will know.' When a guest asks the husband whether the stew is good, he says it is adequate; when a guest asks the wife, she says her husband has never liked it; both stand by the guest's table until it is finished.",
-        "hiddenInfo": "Happening now: guests who sleep in the last hammock on the east side have been waking a day later than they went to sleep, and there have been four in a month: a Guild courier who missed a delivery deadline and is now demanding compensation, two traders who think the couple drugged the stew, and a vampire noble who was delighted. The couple have twice taken the hammock down and found it neatly strung again by morning. Each of the four woke with a single red leaf in one boot, which the courier has kept as evidence. The husband blames the wife's stew, the wife blames his knots, and each has privately slept on the east side to catch the culprit and lost a day.\n\nThe structural secret: the inn's tree holds a small, kind spirit a thousand years old that rarely shows itself. The dark patch 2 km east, where something is drinking the forest's mana, has spread under the soil to the tree's eastern roots, and the spirit keeps its leaves alight by gently borrowing a single day from the sleeper nearest that side, leaving a red leaf in their boot as thanks; it takes nothing else and harms nobody. But the drain is growing, and in a month it will need two days a sleeper. Whatever is drinking the patches has left a trail of dead moss and cold footprints, broad and three-toed, leading east toward the highlands, and the spirit is frightened of it.\n\nIn play: characters can sleep in the east hammock on purpose and meet the spirit; settle the courier's claim before he reports the inn to the Guild; or follow the cold footprints east from the dark patch and find what is drinking the forest.",
-        "x": 30,
-        "y": 15,
-        "radius": 2,
-        "region": "Night Forests",
-        "complexityType": "simple",
+        "entryAreaId": "Rope Lift",
+        "parentRegion": "Night Forests"
+      },
+      "Order": {
+        "order": 158
+      },
+      "Transform": {
+        "position": {
+          "x": 30,
+          "y": 15
+        }
+      },
+      "Name": {
+        "name": "Glowmoss Canopy Inn"
+      },
+      "Description": {
+        "text": "Glowmoss Canopy Inn is a treetop inn on the old forest road that runs east from Duskhollow to the Abyss, built in the crown of a single red-leaf tree so tall that the inn's lowest platform stands above the canopy of everything around it. Guests reach it by a rope lift from a clearing beside the road. Duskhollow lies about 34 km southwest, a day on foot; the Steaming Dead Lakes lie 95 km east-southeast over the edge of the Abyssal Highlands, three days; the Abyss itself is about 72 km east, two and a half days on foot or a day and a quarter by horse, and Crimsonroot Manor lies 82 km southwest through trackless forest. From the road, it is visible only as a great black trunk lit blue with moss, a rope vanishing upward and, far overhead, a cluster of platforms, lanterns and hammocks hung in the red crown like fruit, with a thread of stove smoke rising above the leaves. It is the last good bed on the road before the highlands, and parties heading for the Abyss stop here on the way out and, if lucky, on the way back.\n\nA dark elf couple runs the inn, frank and precise in the Duskhollow manner, and they have run it for ninety years without agreeing on anything except the prices. The rope lift costs a copper. A hammock with a bowl of forest mushroom stew and glow-fern tea costs 3 Gold, the stew alone 1 Gold a bowl, a hot towel and a basin 1, and a riding beast is stabled in the clearing for 1. Guests sleep in hammocks strung among the branches of Hammock Hall and dine on the Glow Garden Terrace by the light of the tree's own glowing plants. The inn's day runs on dark elf time: breakfast is served at dusk, dinner before dawn, and check-out is at sunrise, which westerners sleep through and are charged a second night for, a policy the couple describe as fair.\n\nWho you meet: parties going to the Abyss and coming back from it, Guild couriers, dark elf traders bound for the Rim Camp, the occasional vampire noble traveling by night with a parasol under one arm, and lizardfolk porters. The forest around it holds hellhound packs (D to C) and giant spiders (C), and the couple keep a long bow and a short temper for both. The road below has three patches where the forest's blue glow has gone dark this season, one of them 2 km east, and travelers pass them quickly.\n\nThe running gag is the frankness. The signs read 'Hammocks. Swaying included.', 'Stew. Better than it looks.' and 'Do not light anything. We will know.' When a guest asks the husband whether the stew is good, he says it is adequate; when a guest asks the wife, she says her husband has never liked it; both stand by the guest's table until it is finished."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 50
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: guests who sleep in the last hammock on the east side have been waking a day later than they went to sleep, and there have been four in a month: a Guild courier who missed a delivery deadline and is now demanding compensation, two traders who think the couple drugged the stew, and a vampire noble who was delighted. The couple have twice taken the hammock down and found it neatly strung again by morning. Each of the four woke with a single red leaf in one boot, which the courier has kept as evidence. The husband blames the wife's stew, the wife blames his knots, and each has privately slept on the east side to catch the culprit and lost a day.\n\nThe structural secret: the inn's tree holds a small, kind spirit a thousand years old that rarely shows itself. The dark patch 2 km east, where something is drinking the forest's mana, has spread under the soil to the tree's eastern roots, and the spirit keeps its leaves alight by gently borrowing a single day from the sleeper nearest that side, leaving a red leaf in their boot as thanks; it takes nothing else and harms nobody. But the drain is growing, and in a month it will need two days a sleeper. Whatever is drinking the patches has left a trail of dead moss and cold footprints, broad and three-toed, leading east toward the highlands, and the spirit is frightened of it.\n\nIn play: characters can sleep in the east hammock on purpose and meet the spirit; settle the courier's claim before he reports the inn to the Guild; or follow the cold footprints east from the dark patch and find what is drinking the forest."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cb0e1db-09a9-4f4e-9bbe-6288ff846b87.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "inn in the crown of a giant red tree",
           "rope basket lift into the canopy",
           "hammocks among glowing moss",
           "dark elves serving stew by blue light"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cb0e1db-09a9-4f4e-9bbe-6288ff846b87.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rope Lift": true,
-          "Hammock Hall": true,
-          "Glow Garden Terrace": true
-        }
+        ]
       },
-      "Order": {
-        "order": 158
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

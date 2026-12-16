@@ -3,23 +3,31 @@
     "id": "Boom-Timed Ledge",
     "components": {
       "Area": {
-        "description": "The ledge is a run of rock steps along the cave's western wall above the tide line, worn smooth and hollowed by three centuries of smugglers' boots, with iron rings for mooring, a shelf cut for crates and chalk tallies counting booms on the wall in a dozen hands. It is dry only between the booms; when the tide comes in, it is swept by spray, and the shelf's crates are chained down. A gully at the end climbs to the clifftop goat path. Smugglers use the window between booms to unload, counting aloud, while the coast patrol watches from the arch. The steps are polished like glass when wet, and anyone who loses count is knocked into the Boom Hall below.",
-        "paths": [
-          "Boom Hall"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1183d581-fc3f-4355-b07e-0d7eb98a583f.png"
-          }
-        },
+        "parentLocation": "Booming Caves"
+      },
+      "Name": {
         "name": "Boom-Timed Ledge"
+      },
+      "Description": {
+        "text": "The ledge is a run of rock steps along the cave's western wall above the tide line, worn smooth and hollowed by three centuries of smugglers' boots, with iron rings for mooring, a shelf cut for crates and chalk tallies counting booms on the wall in a dozen hands. It is dry only between the booms; when the tide comes in, it is swept by spray, and the shelf's crates are chained down. A gully at the end climbs to the clifftop goat path. Smugglers use the window between booms to unload, counting aloud, while the coast patrol watches from the arch. The steps are polished like glass when wet, and anyone who loses count is knocked into the Boom Hall below."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1183d581-fc3f-4355-b07e-0d7eb98a583f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Boom Hall"
+        ]
       }
     }
   }

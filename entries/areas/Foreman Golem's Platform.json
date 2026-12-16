@@ -3,24 +3,32 @@
     "id": "Foreman Golem's Platform",
     "components": {
       "Area": {
-        "description": "The boss chamber is a raised iron platform at the cavern's head on four riveted pillars, reached by an iron stair and overlooking the works through a wall of soot-gray windows. The Foreman Golem, an iron golem graded at the top of C and twice the height of a troll, with a brass speaking-horn for a mouth, directs the line from here with a door-sized hammer, beating signals on an anvil. A desk holds the master work order, weighted with a brass foreman's whistle. Rebuilt golems stand in reserve in alcoves. Hazard: the Foreman calls the whole line to the platform with three hammer blows, and the stair can be raised behind intruders.",
-        "paths": [
+        "parentLocation": "Rustgear Deepworks"
+      },
+      "Name": {
+        "name": "Foreman Golem's Platform"
+      },
+      "Description": {
+        "text": "The boss chamber is a raised iron platform at the cavern's head on four riveted pillars, reached by an iron stair and overlooking the works through a wall of soot-gray windows. The Foreman Golem, an iron golem graded at the top of C and twice the height of a troll, with a brass speaking-horn for a mouth, directs the line from here with a door-sized hammer, beating signals on an anvil. A desk holds the master work order, weighted with a brass foreman's whistle. Rebuilt golems stand in reserve in alcoves. Hazard: the Foreman calls the whole line to the platform with three hammer blows, and the stair can be raised behind intruders."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9e80c82-cd32-44aa-99c5-2a45530c5d36.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Unfinished Thing",
           "Back-Wages Vault"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9e80c82-cd32-44aa-99c5-2a45530c5d36.png"
-          }
-        },
-        "name": "Foreman Golem's Platform"
+        ]
       }
     }
   }

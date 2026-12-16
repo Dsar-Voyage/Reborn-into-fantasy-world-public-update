@@ -3,49 +3,66 @@
     "id": "Reefwarden Light",
     "components": {
       "Location": {
-        "name": "Reefwarden Light",
-        "basicInfo": "Reefwarden Light is a round stone lighthouse on the southeast end of the Serpent Reef, standing on a spur of black rock where the reef line runs out toward the Demon Continent's coast. The breeding reef and its Clutch Caves are about 68 km northwest, under a day by boat; Stiltwreck is about 87 km northwest, most of a day under sail; the Brood Mother's Trench is about 18 km west-southwest; and Port Noctara about 133 km north, a day and a half for a ship with the wind. The Hot Spring Valleys' coast is an hour or two east. Ships crossing from Halfway Isle keep north of the reef, and on a dark night this light is how they know where north of the reef is.\n\nThe Merchant's Guild paid for the light, owns it and reviews its budget yearly; a dragonkin keeper, broad, gray-scaled and courteous in a Guild-blue coat buttoned to the chin, has run it alone for twenty-two years and corrects anyone who calls it a lighthouse, because it is a light and the house is incidental. Its lamp is a mana lamp with a fire crystal at its heart, visible a day out in clear weather, and its foghorn is a brass trumpet he blows himself. Visitors encounter the keeper, the Guild's supply boat every tenth day, stranded salvage crews from Stiltwreck, pilots asking the weather, and once a year a Guild auditor with a clipboard.\n\nThe keeper sells tea at a copper a cup and a bowl of fish soup for 1 Gold, shelters any crew driven onto the reef for free, and relays messages to Stiltwreck by lamp flashes at 1 Gold a message. The Guild pays 30 Gold a night for a guard when it is worried, and a spare fire crystal for the lamp costs 150 Gold in Port Noctara, which is why there is only one. Monsters here are D to C: crabs on the spur, harpies passing, kraken spawn under the landing and a serpent's crest in season. Play here is guard duty on a dark night, storm rescues, salvage disputes brought to the only neutral roof for a day in any direction, and the slow work of earning the keeper's trust, which he gives in cups of tea and stories of ships that did not sink.\n\nThe famous thing is the board. Beside the door hangs a slate where the keeper chalks the ships wrecked on the reef within sight of the light since he last changed it, and the count has read zero for five years. Above it, every morning, he chalks in a careful hand the days since the last wreck, now somewhere past one thousand eight hundred, and visitors are expected to stop, read it and say something appreciative. He keeps the chalk in a velvet box. When an auditor once suggested that a light with no wrecks might be a light with no purpose, the keeper went very quiet and polished the board for a week.",
-        "hiddenInfo": "Happening now: twice this season, on moonless nights, someone has climbed the outside of the tower and thrown a wet sail over the lamp. Both times the keeper relit it inside a quarter of an hour and no ship wrecked, but he has not slept since. A Merchant's Guild auditor has arrived on the supply boat to read the logbook and decide whether a light with no wrecks in five years is still worth its budget, and a heavy Confederacy grain ship is due to pass north of the reef in the storm the keeper can smell coming.\n\nThe structural secrets: the saboteurs are a Stiltwreck salvage crew deep in debt to the Salvage Rights Office, paid by the Syndicate broker who wants a fat grain wreck on the books before the Egg Auction; they row out from the west and tie up at the storm cellar's sea door, which the keeper believes is bricked up. The last wreck, five years ago, was the keeper's own fault: he fell asleep at the lamp after three nights of fog, a coaster struck the spur, and two sailors drowned. He has kept the count as penance ever since, and the logbook's back pages hold every earlier keeper's list of ships saved, which would answer the auditor if anyone read that far: three hundred and nine ships in eighty years, each with a name and a date.\n\nIn play: stand guard on the gallery through a moonless night and catch whoever climbs the tower; show the auditor the back of the logbook and keep the light's budget; or bring the grain ship past the reef through the storm when the lamp goes out a third time and the only thing left is a dragonkin with a trumpet.",
-        "x": 43,
-        "y": -32,
-        "radius": 2,
-        "region": "lOBaD_EN",
-        "complexityType": "simple",
+        "entryAreaId": "Lamp Gallery",
+        "parentRegion": "lOBaD_EN"
+      },
+      "Order": {
+        "order": 194
+      },
+      "Transform": {
+        "position": {
+          "x": 43,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Reefwarden Light"
+      },
+      "Description": {
+        "text": "Reefwarden Light is a round stone lighthouse on the southeast end of the Serpent Reef, standing on a spur of black rock where the reef line runs out toward the Demon Continent's coast. The breeding reef and its Clutch Caves are about 68 km northwest, under a day by boat; Stiltwreck is about 87 km northwest, most of a day under sail; the Brood Mother's Trench is about 18 km west-southwest; and Port Noctara about 133 km north, a day and a half for a ship with the wind. The Hot Spring Valleys' coast is an hour or two east. Ships crossing from Halfway Isle keep north of the reef, and on a dark night this light is how they know where north of the reef is.\n\nThe Merchant's Guild paid for the light, owns it and reviews its budget yearly; a dragonkin keeper, broad, gray-scaled and courteous in a Guild-blue coat buttoned to the chin, has run it alone for twenty-two years and corrects anyone who calls it a lighthouse, because it is a light and the house is incidental. Its lamp is a mana lamp with a fire crystal at its heart, visible a day out in clear weather, and its foghorn is a brass trumpet he blows himself. Visitors encounter the keeper, the Guild's supply boat every tenth day, stranded salvage crews from Stiltwreck, pilots asking the weather, and once a year a Guild auditor with a clipboard.\n\nThe keeper sells tea at a copper a cup and a bowl of fish soup for 1 Gold, shelters any crew driven onto the reef for free, and relays messages to Stiltwreck by lamp flashes at 1 Gold a message. The Guild pays 30 Gold a night for a guard when it is worried, and a spare fire crystal for the lamp costs 150 Gold in Port Noctara, which is why there is only one. Monsters here are D to C: crabs on the spur, harpies passing, kraken spawn under the landing and a serpent's crest in season. Play here is guard duty on a dark night, storm rescues, salvage disputes brought to the only neutral roof for a day in any direction, and the slow work of earning the keeper's trust, which he gives in cups of tea and stories of ships that did not sink.\n\nThe famous thing is the board. Beside the door hangs a slate where the keeper chalks the ships wrecked on the reef within sight of the light since he last changed it, and the count has read zero for five years. Above it, every morning, he chalks in a careful hand the days since the last wreck, now somewhere past one thousand eight hundred, and visitors are expected to stop, read it and say something appreciative. He keeps the chalk in a velvet box. When an auditor once suggested that a light with no wrecks might be a light with no purpose, the keeper went very quiet and polished the board for a week."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 20,
-          "max": 40
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: twice this season, on moonless nights, someone has climbed the outside of the tower and thrown a wet sail over the lamp. Both times the keeper relit it inside a quarter of an hour and no ship wrecked, but he has not slept since. A Merchant's Guild auditor has arrived on the supply boat to read the logbook and decide whether a light with no wrecks in five years is still worth its budget, and a heavy Confederacy grain ship is due to pass north of the reef in the storm the keeper can smell coming.\n\nThe structural secrets: the saboteurs are a Stiltwreck salvage crew deep in debt to the Salvage Rights Office, paid by the Syndicate broker who wants a fat grain wreck on the books before the Egg Auction; they row out from the west and tie up at the storm cellar's sea door, which the keeper believes is bricked up. The last wreck, five years ago, was the keeper's own fault: he fell asleep at the lamp after three nights of fog, a coaster struck the spur, and two sailors drowned. He has kept the count as penance ever since, and the logbook's back pages hold every earlier keeper's list of ships saved, which would answer the auditor if anyone read that far: three hundred and nine ships in eighty years, each with a name and a date.\n\nIn play: stand guard on the gallery through a moonless night and catch whoever climbs the tower; show the auditor the back of the logbook and keep the light's budget; or bring the grain ship past the reef through the storm when the lamp goes out a third time and the only thing left is a dragonkin with a trumpet."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33ee220d-c06a-4287-9b1f-37e21738014b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 20,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "round stone lighthouse on a black spur",
           "white beam over green water",
           "slate wreck-count board by the door",
           "dragonkin keeper in a blue coat"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/33ee220d-c06a-4287-9b1f-37e21738014b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lamp Gallery": true,
-          "Wreck-Count Board": true,
-          "Storm Cellar": true
-        }
+        ]
       },
-      "Order": {
-        "order": 194
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild"
+        ]
       }
     }
   }

@@ -3,52 +3,67 @@
     "id": "Beginner's Forest",
     "components": {
       "Location": {
-        "name": "Beginner's Forest",
-        "basicInfo": "The Beginner's Forest is the mixed oak and beech wood that spreads west of Hajimari Village, under two days' walk north-northwest of the chalk hills that hold the First Dungeon. Nobody lives in it and nobody rules it: it is Crown land the Adventurer's Guild polices by quest, and that arrangement is marked by the Guild's F-rank marker nailed to an oak on the Forest Path, with a second at the Old Watchtower warning parties below E rank to turn back. Sunlit, mossy and gentle by the Kingdom's standards, it is where slimes breed, horned rabbits graze, goblins camp every few years and every Visitor in the southwest earns a first level.\n\nThe way into the forest is on foot from Hajimari's Forest Edge. There is no gate, no toll and no patrol, and the village children know the paths better than most adventurers. The Forest Path winds west under the trees and after an hour opens onto Slime Meadow, a sunlit clearing with a stream along one side. A hollow south of the meadow holds the Goblin Camp whenever one has formed; a hidden track and a rope bridge lead north to the Hidden Spring at the forest's heart; and the Old Watchtower stands on the forest's one real hill at its western end, overlooking the way to the dungeon. Beyond the tower the trees thin toward the chalk hills.\n\nThe forest pays in small coin. Slime cores fetch 2 Gold each at the Sleeping Slime Inn, a bundle of Healing Herbs 1 Gold, a horned rabbit's horn 3 and a clean wolf pelt 5 at any Guild counter, and Slime Jelly half a Gold a jar. F-rank requests send parties here for slimes, herbs and scouting; clearing a goblin camp is an E-rank job the village will pay for. The Beast Tamer's Lodge runs a seven-day summer camp at the Hidden Spring each year.\n\nBy day the forest is birdsong and bees, bouncing color in the meadow, children's voices on the path, the smell of crushed herbs and wet moss, and long low afternoon light through the oaks. F-rank adventurers on their first request, village children with baskets, a hermit or a ranger passing through and slimes in every color share it. Horned rabbits are fast, and they bite. Giant bees drowse near the spring. After dark the forest wolves come out and the forest stops being gentle, and when a goblin band has camped in the hollow, its scouts walk the paths too. Occasionally a slime is heard talking.",
-        "hiddenInfo": "The slimes do not come from the forest: they spill from a dungeon core waking under Hajimari's south field, which is why they arrive earlier every spring. The Hidden Spring is kept by a water spirit who answers courtesy and remembered names, and the spring has been failing as the ley line beneath it is drained toward the First Dungeon; the pool sits a hand below its moss-line and falls a little more each month. The Old Watchtower's cellar holds a Confederacy border marker from a war the Kingdom's maps do not show, and a cache that a bandit leader uses for whatever crew is holding the tower this season. The current goblin camp's king is an awakened goblin who was raised in a village and went back to protect his cousins from the Guild's ear bounty, and he would rather bargain than fight if anyone offers him the chance.",
-        "x": -38,
-        "y": 40,
-        "radius": 2,
-        "region": "Hajimari Downs",
-        "complexityType": "wilderness",
+        "entryAreaId": "Forest Path",
+        "parentRegion": "Hajimari Downs"
+      },
+      "Order": {
+        "order": 2
+      },
+      "Transform": {
+        "position": {
+          "x": -38,
+          "y": 40
+        }
+      },
+      "Name": {
+        "name": "Beginner's Forest"
+      },
+      "Description": {
+        "text": "The Beginner's Forest is the mixed oak and beech wood that spreads west of Hajimari Village, under two days' walk north-northwest of the chalk hills that hold the First Dungeon. Nobody lives in it and nobody rules it: it is Crown land the Adventurer's Guild polices by quest, and that arrangement is marked by the Guild's F-rank marker nailed to an oak on the Forest Path, with a second at the Old Watchtower warning parties below E rank to turn back. Sunlit, mossy and gentle by the Kingdom's standards, it is where slimes breed, horned rabbits graze, goblins camp every few years and every Visitor in the southwest earns a first level.\n\nThe way into the forest is on foot from Hajimari's Forest Edge. There is no gate, no toll and no patrol, and the village children know the paths better than most adventurers. The Forest Path winds west under the trees and after an hour opens onto Slime Meadow, a sunlit clearing with a stream along one side. A hollow south of the meadow holds the Goblin Camp whenever one has formed; a hidden track and a rope bridge lead north to the Hidden Spring at the forest's heart; and the Old Watchtower stands on the forest's one real hill at its western end, overlooking the way to the dungeon. Beyond the tower the trees thin toward the chalk hills.\n\nThe forest pays in small coin. Slime cores fetch 2 Gold each at the Sleeping Slime Inn, a bundle of Healing Herbs 1 Gold, a horned rabbit's horn 3 and a clean wolf pelt 5 at any Guild counter, and Slime Jelly half a Gold a jar. F-rank requests send parties here for slimes, herbs and scouting; clearing a goblin camp is an E-rank job the village will pay for. The Beast Tamer's Lodge runs a seven-day summer camp at the Hidden Spring each year.\n\nBy day the forest is birdsong and bees, bouncing color in the meadow, children's voices on the path, the smell of crushed herbs and wet moss, and long low afternoon light through the oaks. F-rank adventurers on their first request, village children with baskets, a hermit or a ranger passing through and slimes in every color share it. Horned rabbits are fast, and they bite. Giant bees drowse near the spring. After dark the forest wolves come out and the forest stops being gentle, and when a goblin band has camped in the hollow, its scouts walk the paths too. Occasionally a slime is heard talking."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 12
-        },
-        "visualTags": [
+        "complexityType": "wilderness"
+      },
+      "Secrets": {
+        "text": "The slimes do not come from the forest: they spill from a dungeon core waking under Hajimari's south field, which is why they arrive earlier every spring. The Hidden Spring is kept by a water spirit who answers courtesy and remembered names, and the spring has been failing as the ley line beneath it is drained toward the First Dungeon; the pool sits a hand below its moss-line and falls a little more each month. The Old Watchtower's cellar holds a Confederacy border marker from a war the Kingdom's maps do not show, and a cache that a bandit leader uses for whatever crew is holding the tower this season. The current goblin camp's king is an awakened goblin who was raised in a village and went back to protect his cousins from the Guild's ear bounty, and he would rather bargain than fight if anyone offers him the chance."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9a68630-0415-492f-8dd1-de96afcfa3f3.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 12
+      },
+      "VisualTags": {
+        "tags": [
           "sunlit oak forest",
           "slimes",
           "goblin camp",
           "mossy ruins",
           "forest spring"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9a68630-0415-492f-8dd1-de96afcfa3f3.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Forest Path": true,
-          "Goblin Camp": true,
-          "Slime Meadow": true,
-          "Hidden Spring": true,
-          "Old Watchtower": true
-        }
+        ]
       },
-      "Order": {
-        "order": 2
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

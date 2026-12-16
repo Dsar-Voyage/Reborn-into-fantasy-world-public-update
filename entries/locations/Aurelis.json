@@ -3,63 +3,75 @@
     "id": "Aurelis",
     "components": {
       "Location": {
-        "name": "Aurelis",
-        "basicInfo": "Aurelis is the Royal Capital of Verdania, a walled city of about two hundred thousand on a river bend three days northeast of Hajimari Village by cart. The Crown rules from the hilltop castle, and its sign is everywhere: the silver stag on green banners over all four gates, Knight Order steel and white stag tabards at every gate and along the castle wall, and tax clerks taking their tenth in the markets. The city rises in rings, with the castle and the gated Noble Quarter crowning the hill; the Grand Cathedral and the Central Market fill the middle terrace; the Lower Town spills down the slope to the river docks and the outer wall. White stone and blue slate define the city, with bell towers on every terrace, while above the Academy's walled hill the Headmaster's Tower hangs in the air, moved into the city two centuries ago and never properly explained.\n\nThe city is reached by the Royal Roads to the south and west gates, by barge to the docks, or by the Cathedral square's teleport circle, which jumps to Port Town Marisol or the Royal Academy for 100 Gold a person. Every gate charges a copper toll and stamps Guild Cards. Beastkin enter freely but need a sponsor to pass into the Noble Quarter; demons must register at the gate. The castle admits only those with a Royal Summons Letter, a noble's escort or a Hero's charter.\n\nEverything here costs a third more than in the country: a bed with dinner is 4 Gold, a public bath 2, a hot meat skewer half a Gold, a mended bone at the Cathedral 15. The Adventurer's Guild Hall at the market's lower edge is the Kingdom's headquarters and the only place an A-rank promotion is certified. The Cathedral heals and resurrects, the Academy examines, the Visitors' Lodge behind the market under its red lantern takes in newcomers for nothing, Visitor Cafe Row sells an omelet and tea with a chant for 6 Gold, and the Lower Town sells everything else, some of it legally.\n\nThe Cathedral's bells time the day. The dawn bell opens the market and the bread queues; by mid-morning the Central Market is shouting, students in black Academy coats run late across the terrace, knights drill in the castle yard and carriages scatter pigeons on the Noble Quarter's clean cobbles. The noon bell closes the courts. Through the afternoon parties turn in work at the Guild Hall and beastkin dockhands unload river barges. The dusk bell shuts the Noble Quarter's gates and fills the Lower Town's taverns, and by long unofficial custom the midnight bell belongs to the Thieves' Guild.\n\nAt any hour the city holds the king and the Council of twelve houses, a Crown Prince and noble heirs with engagements to keep or break, the Guildmaster and unimpressed receptionists, the Pontiff, bishops and an Inquisitor or two, garrison captains, merchants, alchemists, maids, Lodge elders, thieves who keep a code, and adventurers of every rank hoping for a promotion. Rank is everything here, and everyone is measuring: a Visitor with a strong skill is courted by three factions before dinner, and the Lower Town pays for the hill.",
-        "hiddenInfo": "The Crown is in debt to the Adventurer's Guild and two noble houses and has sold future tax revenue to the Merchant's Guild to pay the Knight Order. A noble house is funding a second, unsanctioned Hero Summoning with priests who are not from the Church, and the Castle Summoning Chamber's crystals have been resupplied twice this season on nobody's order. The Thieves' Guild pays the City Watch monthly for a blind eye on the Lower Town, and the Watch takes Syndicate addresses from the Thieves' Guild in return. A clerk at the Guild Hall desk keeps a second ledger of promotions sold to noble sons. The Pontiff holds a sealed book of the Goddess's actual answers that contradicts doctrine. The Imperial embassy in the Noble Quarter keeps a list of every Visitor in the Kingdom with a battle-grade cheat, and one of its informants teaches at the Academy. Happening now: the Crown Prince's engagement is to be announced at the next ball, and two houses intend to break the engagement in public.",
-        "x": 5,
-        "y": -26,
-        "radius": 5,
-        "region": "Crown Heartland",
-        "complexityType": "complex",
+        "entryAreaId": "Castle Summoning Chamber",
+        "parentRegion": "Crown Heartland"
+      },
+      "Order": {
+        "order": 0
+      },
+      "Transform": {
+        "position": {
+          "x": 5,
+          "y": -26
+        }
+      },
+      "Name": {
+        "name": "Aurelis"
+      },
+      "Description": {
+        "text": "Aurelis is the Royal Capital of Verdania, a walled city of about two hundred thousand on a river bend three days northeast of Hajimari Village by cart. The Crown rules from the hilltop castle, and its sign is everywhere: the silver stag on green banners over all four gates, Knight Order steel and white stag tabards at every gate and along the castle wall, and tax clerks taking their tenth in the markets. The city rises in rings, with the castle and the gated Noble Quarter crowning the hill; the Grand Cathedral and the Central Market fill the middle terrace; the Lower Town spills down the slope to the river docks and the outer wall. White stone and blue slate define the city, with bell towers on every terrace, while above the Academy's walled hill the Headmaster's Tower hangs in the air, moved into the city two centuries ago and never properly explained.\n\nThe city is reached by the Royal Roads to the south and west gates, by barge to the docks, or by the Cathedral square's teleport circle, which jumps to Port Town Marisol or the Royal Academy for 100 Gold a person. Every gate charges a copper toll and stamps Guild Cards. Beastkin enter freely but need a sponsor to pass into the Noble Quarter; demons must register at the gate. The castle admits only those with a Royal Summons Letter, a noble's escort or a Hero's charter.\n\nEverything here costs a third more than in the country: a bed with dinner is 4 Gold, a public bath 2, a hot meat skewer half a Gold, a mended bone at the Cathedral 15. The Adventurer's Guild Hall at the market's lower edge is the Kingdom's headquarters and the only place an A-rank promotion is certified. The Cathedral heals and resurrects, the Academy examines, the Visitors' Lodge behind the market under its red lantern takes in newcomers for nothing, Visitor Cafe Row sells an omelet and tea with a chant for 6 Gold, and the Lower Town sells everything else, some of it legally.\n\nThe Cathedral's bells time the day. The dawn bell opens the market and the bread queues; by mid-morning the Central Market is shouting, students in black Academy coats run late across the terrace, knights drill in the castle yard and carriages scatter pigeons on the Noble Quarter's clean cobbles. The noon bell closes the courts. Through the afternoon parties turn in work at the Guild Hall and beastkin dockhands unload river barges. The dusk bell shuts the Noble Quarter's gates and fills the Lower Town's taverns, and by long unofficial custom the midnight bell belongs to the Thieves' Guild.\n\nAt any hour the city holds the king and the Council of twelve houses, a Crown Prince and noble heirs with engagements to keep or break, the Guildmaster and unimpressed receptionists, the Pontiff, bishops and an Inquisitor or two, garrison captains, merchants, alchemists, maids, Lodge elders, thieves who keep a code, and adventurers of every rank hoping for a promotion. Rank is everything here, and everyone is measuring: a Visitor with a strong skill is courted by three factions before dinner, and the Lower Town pays for the hill."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Verdanian Crown",
-          "Adventurer's Guild",
-          "Merchant's Guild",
-          "Holy Church of the Goddess",
-          "Knight Order of Verdania",
-          "The Visitors' Lodge",
-          "Thieves' Guild",
-          "Alchemists' Circle",
-          "Hero's Party"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 45
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "The Crown is in debt to the Adventurer's Guild and two noble houses and has sold future tax revenue to the Merchant's Guild to pay the Knight Order. A noble house is funding a second, unsanctioned Hero Summoning with priests who are not from the Church, and the Castle Summoning Chamber's crystals have been resupplied twice this season on nobody's order. The Thieves' Guild pays the City Watch monthly for a blind eye on the Lower Town, and the Watch takes Syndicate addresses from the Thieves' Guild in return. A clerk at the Guild Hall desk keeps a second ledger of promotions sold to noble sons. The Pontiff holds a sealed book of the Goddess's actual answers that contradicts doctrine. The Imperial embassy in the Noble Quarter keeps a list of every Visitor in the Kingdom with a battle-grade cheat, and one of its informants teaches at the Academy. Happening now: the Crown Prince's engagement is to be announced at the next ball, and two houses intend to break the engagement in public."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27ff75ce-f1ba-4ba7-90f0-6cca2a13cc15.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "white stone city",
           "blue slate roofs",
           "castle on a hill",
           "cathedral bells",
           "floating tower"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/27ff75ce-f1ba-4ba7-90f0-6cca2a13cc15.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Castle Summoning Chamber": true,
-          "Adventurer's Guild Hall": true,
-          "Central Market": true,
-          "Noble Quarter": true,
-          "Lower Town": true,
-          "Grand Cathedral": true,
-          "Royal Ballroom": true,
-          "Visitor Cafe Row": true
-        }
+        ]
       },
-      "Order": {
-        "order": 0
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild",
+          "Merchant's Guild",
+          "Holy Church of the Goddess",
+          "Knight Order of Verdania",
+          "Verdanian Crown",
+          "The Visitors' Lodge",
+          "Thieves' Guild",
+          "Alchemists' Circle",
+          "Hero's Party"
+        ]
       }
     }
   }

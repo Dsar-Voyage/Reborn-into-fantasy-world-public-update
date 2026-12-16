@@ -3,24 +3,32 @@
     "id": "Salt Pans",
     "components": {
       "Area": {
-        "description": "Shallow pans of black clay lie at the inlet mouth, square and shining, where seawater is let in at high tide and left to dry until a crust of gray-black salt can be raked into heaps. Wooden sluices and channels connect the pans, and a low stone house with a red door belongs to the demon salt-panner family, whose three generations wear wide hats and rolled sleeves and have worked here longer than the clan has lived on stilts. Salt sells for 2 Gold a sack and the family's black salt is prized in Ember Springs kitchens. A cliff path climbs from the pans toward the Army's signal post on the headland. The crust breaks underfoot near the sluices, the pans' glare burns eyes, and the family is always watching the sea.",
-        "paths": [
+        "parentLocation": "Glitterinlet"
+      },
+      "Name": {
+        "name": "Salt Pans"
+      },
+      "Description": {
+        "text": "Shallow pans of black clay lie at the inlet mouth, square and shining, where seawater is let in at high tide and left to dry until a crust of gray-black salt can be raked into heaps. Wooden sluices and channels connect the pans, and a low stone house with a red door belongs to the demon salt-panner family, whose three generations wear wide hats and rolled sleeves and have worked here longer than the clan has lived on stilts. Salt sells for 2 Gold a sack and the family's black salt is prized in Ember Springs kitchens. A cliff path climbs from the pans toward the Army's signal post on the headland. The crust breaks underfoot near the sluices, the pans' glare burns eyes, and the family is always watching the sea."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ef0d83a-4e23-428a-b901-8038b318f255.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Fish-Drying Racks",
           "Blind Eye Dock"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3ef0d83a-4e23-428a-b901-8038b318f255.png"
-          }
-        },
-        "name": "Salt Pans"
+        ]
       }
     }
   }

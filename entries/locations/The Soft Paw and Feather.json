@@ -3,49 +3,62 @@
     "id": "The Soft Paw and Feather",
     "components": {
       "Location": {
-        "name": "The Soft Paw and Feather",
-        "basicInfo": "The Soft Paw and Feather is a cafe on the road above Aurelis, the first stop for carts leaving the capital's north gate, 30 km north-north-west of the walls: half a day by cart, most of a day on foot. The Royal Academy's hill is 47 km to the south-east, the Grave of the Third Hero 36 km to the east-south-east, and Port Town Marisol another day and three-quarters by cart beyond it. The cafe stands alone beside a milestone and a horse trough, a whitewashed cottage with a blue door, a thatched roof and window boxes of marigolds, and a hand-painted sign showing a paw print beside a feather.\n\nIt is run as a cooperative by four monster-born people, all adults: a harpy, an arachne, a slime and a lizardfolk, who opened it eleven years ago after the city's guilds refused them licenses inside the walls. They own the cafe in equal shares and decide everything by vote, including the menu, which is why there are four kinds of cake. Tea is half a Gold a pot, cake 1 Gold a slice, and for 2 Gold, with permission and by the rules on the board, a customer may brush the harpy's wing feathers with a soft brush for ten minutes by a sand timer, pat the slime, or sit by the lizardfolk at the basking window. The arachne's knitted shawls hang by the door at 8 Gold and are the warmest in the Heartland.\n\nThe bouncer is an ogre who reads poetry. He sits by the door on a reinforced chair, a slim volume in one huge hand, removes rule-breakers by lifting them, chair and all, onto the road outside, then reads them the rule they broke, aloud, with feeling.\n\nThe rules are written on a long board beside the counter in four different hands, beginning 'Ask first', and there are forty-one of them. Every rule has a story. Rule 7 says not to offer the slime a sandwich, because it will accept and then someone has to explain what happened to the sandwich. Rule 19 says that the harpy is not a bird, and Rule 20 says that she does not want to hear about your bird. Rule 33 exists because of a noble and nobody will say which. Regulars learn the stories, newcomers read every line twice, and the board is the most-read text on the South Royal Road.\n\nCarters stop for tea, Academy students ride down on rest days to sit by the basking window and study, Visitors from the Lodge come for cake and the nearest thing to home they have found, knights of the road patrol call in for the lemon slice, and families bring well-behaved grown-ups who want to brush a harpy. The Adventurer's Guild posts no requests here; the staff handle the odd road wolf themselves. There is no bed. A Visitor once asked if the cafe was a 'concept'; the staff voted, and it is not.",
-        "hiddenInfo": "Happening now: a noble's son from Aurelis, a young man who lost an argument with the ogre over Rule 33, has decided that the staff are monsters and should be treated as such, and has friends in the city watch. A watch sergeant has been paid to declare the stretch of road 'within the capital's bounty perimeter', and a monster bounty has been posted at a Lower Town notice board, under a false name, for 'one slime, blue, at the cafe on the south road', 20 Gold. Two bounty hunters arrived yesterday and are drinking their tea very slowly by the window.\n\nStructurally, the slime is the weak point in the law. Monster-born people count as persons under Verdanian law only when their status screen shows a chosen name, and the slime's screen shows only [Slime], because in eleven years it has never been able to decide what it wants to be called. The other three have been helping it choose for a decade, with lists. Whoever helps the slime pick a name it truly likes makes it a person on the spot, and voids the bounty. The ogre, for his part, was the young ogre under the stream bridge near Three Bells Crossroads whose bounty was canceled eleven autumns ago after a Visitor lent him a book of poems instead of fighting him; he still has the book and has never given it back.\n\nIn play: help the slime choose a name before the bounty hunters finish their tea; follow the bounty back to the watch sergeant and the noble's son; or find the Visitor who owns the ogre's book, who has just been posted the overdue notice.",
-        "x": -10,
-        "y": 0,
-        "radius": 2,
-        "region": "Crown Heartland",
-        "complexityType": "simple",
+        "entryAreaId": "Counter and Rules Board",
+        "parentRegion": "Crown Heartland"
+      },
+      "Order": {
+        "order": 120
+      },
+      "Transform": {
+        "position": {
+          "x": -10,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "The Soft Paw and Feather"
+      },
+      "Description": {
+        "text": "The Soft Paw and Feather is a cafe on the road above Aurelis, the first stop for carts leaving the capital's north gate, 30 km north-north-west of the walls: half a day by cart, most of a day on foot. The Royal Academy's hill is 47 km to the south-east, the Grave of the Third Hero 36 km to the east-south-east, and Port Town Marisol another day and three-quarters by cart beyond it. The cafe stands alone beside a milestone and a horse trough, a whitewashed cottage with a blue door, a thatched roof and window boxes of marigolds, and a hand-painted sign showing a paw print beside a feather.\n\nIt is run as a cooperative by four monster-born people, all adults: a harpy, an arachne, a slime and a lizardfolk, who opened it eleven years ago after the city's guilds refused them licenses inside the walls. They own the cafe in equal shares and decide everything by vote, including the menu, which is why there are four kinds of cake. Tea is half a Gold a pot, cake 1 Gold a slice, and for 2 Gold, with permission and by the rules on the board, a customer may brush the harpy's wing feathers with a soft brush for ten minutes by a sand timer, pat the slime, or sit by the lizardfolk at the basking window. The arachne's knitted shawls hang by the door at 8 Gold and are the warmest in the Heartland.\n\nThe bouncer is an ogre who reads poetry. He sits by the door on a reinforced chair, a slim volume in one huge hand, removes rule-breakers by lifting them, chair and all, onto the road outside, then reads them the rule they broke, aloud, with feeling.\n\nThe rules are written on a long board beside the counter in four different hands, beginning 'Ask first', and there are forty-one of them. Every rule has a story. Rule 7 says not to offer the slime a sandwich, because it will accept and then someone has to explain what happened to the sandwich. Rule 19 says that the harpy is not a bird, and Rule 20 says that she does not want to hear about your bird. Rule 33 exists because of a noble and nobody will say which. Regulars learn the stories, newcomers read every line twice, and the board is the most-read text on the South Royal Road.\n\nCarters stop for tea, Academy students ride down on rest days to sit by the basking window and study, Visitors from the Lodge come for cake and the nearest thing to home they have found, knights of the road patrol call in for the lemon slice, and families bring well-behaved grown-ups who want to brush a harpy. The Adventurer's Guild posts no requests here; the staff handle the odd road wolf themselves. There is no bed. A Visitor once asked if the cafe was a 'concept'; the staff voted, and it is not."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: a noble's son from Aurelis, a young man who lost an argument with the ogre over Rule 33, has decided that the staff are monsters and should be treated as such, and has friends in the city watch. A watch sergeant has been paid to declare the stretch of road 'within the capital's bounty perimeter', and a monster bounty has been posted at a Lower Town notice board, under a false name, for 'one slime, blue, at the cafe on the south road', 20 Gold. Two bounty hunters arrived yesterday and are drinking their tea very slowly by the window.\n\nStructurally, the slime is the weak point in the law. Monster-born people count as persons under Verdanian law only when their status screen shows a chosen name, and the slime's screen shows only [Slime], because in eleven years it has never been able to decide what it wants to be called. The other three have been helping it choose for a decade, with lists. Whoever helps the slime pick a name it truly likes makes it a person on the spot, and voids the bounty. The ogre, for his part, was the young ogre under the stream bridge near Three Bells Crossroads whose bounty was canceled eleven autumns ago after a Visitor lent him a book of poems instead of fighting him; he still has the book and has never given it back.\n\nIn play: help the slime choose a name before the bounty hunters finish their tea; follow the bounty back to the watch sergeant and the noble's son; or find the Visitor who owns the ogre's book, who has just been posted the overdue notice."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6c9b80d-0d06-49c7-bc9c-4846d6e8d69f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "whitewashed roadside cottage cafe with a blue door",
           "harpy having her wing feathers brushed",
           "ogre bouncer reading poetry by the door",
           "long rules board in four handwritings",
           "lizardfolk basking in a sunny window"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b6c9b80d-0d06-49c7-bc9c-4846d6e8d69f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Counter and Rules Board": true,
-          "Feather Lounge": true,
-          "Basking Window": true,
-          "Staff Room": true
-        }
+        ]
       },
-      "Order": {
-        "order": 120
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

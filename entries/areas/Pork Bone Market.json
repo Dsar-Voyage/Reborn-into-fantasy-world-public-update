@@ -3,24 +3,32 @@
     "id": "Pork Bone Market",
     "components": {
       "Area": {
-        "description": "The covered dawn market stands behind Broth Street under a long open-sided roof of tarred beams, with stone slab counters scrubbed white, butchers' hooks and baskets of leeks, eggs, ginger and garlic. Carts arrive from the farms before first light with pork bones, chicken frames and fatback. The shop masters bid against one another in silence by raising fingers behind their aprons, because a spoken bid once started a nine-year feud. Marrow bones fetch a copper each, a whole pig's head costs 3 Gold, and a basket of eggs 1. Apprentices carry the purchases away at a run. The floor is wet and littered with leek ends, dogs and crows lurk at the edges, and the whole market is over and hosed down by sunrise.",
-        "paths": [
+        "parentLocation": "Menmura"
+      },
+      "Name": {
+        "name": "Pork Bone Market"
+      },
+      "Description": {
+        "text": "The covered dawn market stands behind Broth Street under a long open-sided roof of tarred beams, with stone slab counters scrubbed white, butchers' hooks and baskets of leeks, eggs, ginger and garlic. Carts arrive from the farms before first light with pork bones, chicken frames and fatback. The shop masters bid against one another in silence by raising fingers behind their aprons, because a spoken bid once started a nine-year feud. Marrow bones fetch a copper each, a whole pig's head costs 3 Gold, and a basket of eggs 1. Apprentices carry the purchases away at a run. The floor is wet and littered with leek ends, dogs and crows lurk at the edges, and the whole market is over and hosed down by sunrise."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/347153b7-ab8a-4608-92cf-8ed0f5eba956.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Broth Street",
           "The Noodle Mill"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/347153b7-ab8a-4608-92cf-8ed0f5eba956.png"
-          }
-        },
-        "name": "Pork Bone Market"
+        ]
       }
     }
   }

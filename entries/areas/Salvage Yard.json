@@ -3,25 +3,33 @@
     "id": "Salvage Yard",
     "components": {
       "Area": {
-        "description": "A walled yard behind the chapel is crowded with salvage waiting for auction: ships' timbers stacked like firewood, barrels with their stencils half washed off, coils of rope, sails drying on lines, chests, carved hatch covers and a row of figureheads along the back wall, mermaids, lions, saints and a very surprised-looking swan, all weathered and staring. A tally board by the gate lists each lot by wreck and date. Village children play among the figureheads, and the salvage-reeve's grandson works at mending timbers. A Guild buyer walks the yard before each auction. Nails stick out of everything, rats live in the timber, and the swan figurehead is said to move at night, a story the children started.",
-        "paths": [
+        "parentLocation": "Wreckers' Rise"
+      },
+      "Name": {
+        "name": "Salvage Yard"
+      },
+      "Description": {
+        "text": "A walled yard behind the chapel is crowded with salvage waiting for auction: ships' timbers stacked like firewood, barrels with their stencils half washed off, coils of rope, sails drying on lines, chests, carved hatch covers and a row of figureheads along the back wall, mermaids, lions, saints and a very surprised-looking swan, all weathered and staring. A tally board by the gate lists each lot by wreck and date. Village children play among the figureheads, and the salvage-reeve's grandson works at mending timbers. A Guild buyer walks the yard before each auction. Nails stick out of everything, rats live in the timber, and the swan figurehead is said to move at night, a story the children started."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a99ccd1-a368-42b5-a794-ed16e8586d25.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lookout Steps",
           "Wreck Auction Shed",
           "Chapel of Bells"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a99ccd1-a368-42b5-a794-ed16e8586d25.png"
-          }
-        },
-        "name": "Salvage Yard"
+        ]
       }
     }
   }

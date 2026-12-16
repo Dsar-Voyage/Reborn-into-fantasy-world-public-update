@@ -3,25 +3,33 @@
     "id": "Echo Gallery",
     "components": {
       "Area": {
-        "description": "A tall, narrow gallery of pure white chalk leads inward from the mouth, its walls carved smooth by the sea and banded with black flint, its roof lost in darkness where bats roost. A ledge runs along the north wall above the water. Every sound returns a dozen times, each echo fading, and the twelfth return is sometimes changed: a word replaced, a voice altered, a name that is not the speaker's. Children's initials and dares are scratched into the chalk at the entrance. Branches lead to the inner pool and to the old steps' foot. Boatmen will not go beyond the third echo. The chalk ledge crumbles, the bats come down in clouds at a loud shout, and lately the gallery answers questions nobody has asked.",
-        "paths": [
+        "parentLocation": "Chalkmilk Caves"
+      },
+      "Name": {
+        "name": "Echo Gallery"
+      },
+      "Description": {
+        "text": "A tall, narrow gallery of pure white chalk leads inward from the mouth, its walls carved smooth by the sea and banded with black flint, its roof lost in darkness where bats roost. A ledge runs along the north wall above the water. Every sound returns a dozen times, each echo fading, and the twelfth return is sometimes changed: a word replaced, a voice altered, a name that is not the speaker's. Children's initials and dares are scratched into the chalk at the entrance. Branches lead to the inner pool and to the old steps' foot. Boatmen will not go beyond the third echo. The chalk ledge crumbles, the bats come down in clouds at a loud shout, and lately the gallery answers questions nobody has asked."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c5fe2ab-25c4-4c28-bb64-a5869f16591c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Milk Pool Mouth",
           "Chalkmilk Kraken Nursery",
           "Chalk Steps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c5fe2ab-25c4-4c28-bb64-a5869f16591c.png"
-          }
-        },
-        "name": "Echo Gallery"
+        ]
       }
     }
   }

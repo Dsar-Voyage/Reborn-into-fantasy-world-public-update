@@ -3,52 +3,63 @@
     "id": "The Ash Plains Duty Roster",
     "components": {
       "Location": {
-        "name": "The Ash Plains Duty Roster",
-        "basicInfo": "The Ash Plains Duty Roster is a Pop-Up Dungeon on the Ash Plains of the Demon Continent, in the gray ash dunes west of the Obsidian Fields beside an Army sentry post. It began as the duty roster pinned inside the post's basalt sentry box and has since become a limited-time dungeon through sheer bureaucracy; it assigns shifts, and when it opens, the names of everyone nearby are already on it.\n\nThe System window arrives in Army orange, [Limited-Time Dungeon: The Ash Plains Duty Roster], with a countdown labeled END OF SHIFT. The Guild pins its notice and sign-up sheet beside the roster, and the registrar logs dives by the shift. The duty runs from the Roster Board Hut along the Ash Dune Patrol Route and up the Signal Mirror Mast, then to the Lunch Break Bunker, the only kind place in the dungeon, and down the Overtime Corridor to the Watch Commander's Box, whose commander has never granted leave. The first party to relieve the commander earns a first-clear bounty at the Guild counter. When the event timer runs out, the roster is taken down, and anyone still on duty is dismissed to the hut, belongings in hand, with a note in their file.\n\nThe sentry at the real post is never on the roster, because he always happens to have stepped out, and his packed lunch has been listed as missing on duty eleven times.",
-        "hiddenInfo": "Happening now: The sentry box stands on its plinth with a new lock, the signal mast flashes its mirrors again, and the sentry eats his lunch with his back to the dunes. Between events, there is nothing here to enter. In play: the dungeon appears only when the System announces it and never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone still inside down at the Roster Board Hut with what they carry. Its monsters and boss are made fresh for each event, and the Guild's dungeon registrar keeps the dive log by the shift (9 in all) and pays the first-clear bounty at the counter.",
-        "x": -30,
-        "y": 16,
-        "radius": 5,
-        "region": "Ash Plains",
-        "complexityType": "complex",
+        "entryAreaId": "Roster Board Hut",
+        "parentRegion": "Ash Plains"
+      },
+      "Order": {
+        "order": 224
+      },
+      "Transform": {
+        "position": {
+          "x": -30,
+          "y": 16
+        }
+      },
+      "Name": {
+        "name": "The Ash Plains Duty Roster"
+      },
+      "Description": {
+        "text": "The Ash Plains Duty Roster is a Pop-Up Dungeon on the Ash Plains of the Demon Continent, in the gray ash dunes west of the Obsidian Fields beside an Army sentry post. It began as the duty roster pinned inside the post's basalt sentry box and has since become a limited-time dungeon through sheer bureaucracy; it assigns shifts, and when it opens, the names of everyone nearby are already on it.\n\nThe System window arrives in Army orange, [Limited-Time Dungeon: The Ash Plains Duty Roster], with a countdown labeled END OF SHIFT. The Guild pins its notice and sign-up sheet beside the roster, and the registrar logs dives by the shift. The duty runs from the Roster Board Hut along the Ash Dune Patrol Route and up the Signal Mirror Mast, then to the Lunch Break Bunker, the only kind place in the dungeon, and down the Overtime Corridor to the Watch Commander's Box, whose commander has never granted leave. The first party to relieve the commander earns a first-clear bounty at the Guild counter. When the event timer runs out, the roster is taken down, and anyone still on duty is dismissed to the hut, belongings in hand, with a note in their file.\n\nThe sentry at the real post is never on the roster, because he always happens to have stepped out, and his packed lunch has been listed as missing on duty eleven times."
+      },
+      "Place": {},
+      "Discovery": {
+        "hidden": true,
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 30,
-          "max": 100
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: The sentry box stands on its plinth with a new lock, the signal mast flashes its mirrors again, and the sentry eats his lunch with his back to the dunes. Between events, there is nothing here to enter. In play: the dungeon appears only when the System announces it and never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone still inside down at the Roster Board Hut with what they carry. Its monsters and boss are made fresh for each event, and the Guild's dungeon registrar keeps the dive log by the shift (9 in all) and pays the first-clear bounty at the counter."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cccffc5c-5363-4d38-8d1b-c157a30db540.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 30,
+        "max": 100
+      },
+      "VisualTags": {
+        "tags": [
           "basalt hut with a roster board on its wall",
           "patrol posts with lanterns across ash dunes",
           "iron signal mast flashing in the dark",
           "bunker door marked LUNCH BREAK",
           "basalt-armoured commander behind a desk of rosters"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cccffc5c-5363-4d38-8d1b-c157a30db540.png"
-          }
-        },
-        "hidden": true,
-        "initialKnown": false,
-        "areas": {
-          "Roster Board Hut": true,
-          "Ash Dune Patrol Route": true,
-          "Signal Mirror Mast": true,
-          "Lunch Break Bunker": true,
-          "Overtime Corridor": true,
-          "Watch Commander's Box": true
-        }
+        ]
       },
-      "Order": {
-        "order": 224
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

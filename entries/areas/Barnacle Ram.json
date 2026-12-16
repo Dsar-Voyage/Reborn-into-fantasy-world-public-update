@@ -3,23 +3,31 @@
     "id": "Barnacle Ram",
     "components": {
       "Area": {
-        "description": "The galley's bronze ram, a great beak of green-black metal three paces long, crusted thick with barnacles and white with gull droppings, juts from the bow above the sea at low tide. A rope ladder left by salvagers hangs from it to the foredeck rail, and a ring bolt in the reef ledge below takes boats. A drowned marine stands atop the ladder at all hours with a rusted halberd and a hand held out for papers. Parties arrive here by boat from Port Noctara or the Hulk, wait on the reef for the ebb, and climb. Between tides the ram is under water and the only way aboard is to swim, which the marines treat as boarding. Kraken spawn sometimes coil around the ram, mistaking it for a rival.",
-        "paths": [
-          "Oar Deck"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b382cda-3cb7-4c4c-8b6a-8de709b018a5.png"
-          }
-        },
+        "parentLocation": "Galley of the Lost Writ"
+      },
+      "Name": {
         "name": "Barnacle Ram"
+      },
+      "Description": {
+        "text": "The galley's bronze ram, a great beak of green-black metal three paces long, crusted thick with barnacles and white with gull droppings, juts from the bow above the sea at low tide. A rope ladder left by salvagers hangs from it to the foredeck rail, and a ring bolt in the reef ledge below takes boats. A drowned marine stands atop the ladder at all hours with a rusted halberd and a hand held out for papers. Parties arrive here by boat from Port Noctara or the Hulk, wait on the reef for the ebb, and climb. Between tides the ram is under water and the only way aboard is to swim, which the marines treat as boarding. Kraken spawn sometimes coil around the ram, mistaking it for a rival."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5b382cda-3cb7-4c4c-8b6a-8de709b018a5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Oar Deck"
+        ]
       }
     }
   }

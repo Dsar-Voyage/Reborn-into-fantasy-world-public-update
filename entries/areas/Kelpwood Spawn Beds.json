@@ -3,24 +3,32 @@
     "id": "Kelpwood Spawn Beds",
     "components": {
       "Area": {
-        "description": "The spawn beds are clear pools of blue water deep inside the canopy, ringed by thick weed like garden walls, where the krakens lay every spring. Eggs hang from the kelp in bunches like fist-sized translucent grapes, each holding a coiled spawn that flickers and turns, and the pools below swarm with hatched spawn, D rank and dog-sized, darting in shoals and changing color as they go. A brood-guard, a full kraken at C rank, sometimes lies in the deepest pool, still as a rock. Academy students count eggs from punts with long poles and great courage. The water is calm and lovely and full of mouths. Touching an egg sets off every spawn in the pool, and the weed walls hide the way out.",
-        "paths": [
+        "parentLocation": "The Kelpwood"
+      },
+      "Name": {
+        "name": "Kelpwood Spawn Beds"
+      },
+      "Description": {
+        "text": "The spawn beds are clear pools of blue water deep inside the canopy, ringed by thick weed like garden walls, where the krakens lay every spring. Eggs hang from the kelp in bunches like fist-sized translucent grapes, each holding a coiled spawn that flickers and turns, and the pools below swarm with hatched spawn, D rank and dog-sized, darting in shoals and changing color as they go. A brood-guard, a full kraken at C rank, sometimes lies in the deepest pool, still as a rock. Academy students count eggs from punts with long poles and great courage. The water is calm and lovely and full of mouths. Touching an egg sets off every spawn in the pool, and the weed walls hide the way out."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82580337-0254-49b6-8aa5-6716be11f4a6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kelp Canopy",
           "Anchor Graveyard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/82580337-0254-49b6-8aa5-6716be11f4a6.png"
-          }
-        },
-        "name": "Kelpwood Spawn Beds"
+        ]
       }
     }
   }

@@ -3,7 +3,6 @@
     "id": "Age",
     "components": {
       "TraitCategory": {
-        "name": "Age",
         "maxSelections": 1,
         "traits": [
           "Child",
@@ -12,12 +11,17 @@
           "Adult",
           "Elder"
         ],
-        "description": "⏳ Your life stage, from child to elder. Pick one. It changes how people treat you and how your face reads in your portrait.",
         "subcategories": []
       },
       "Template": {},
       "Order": {
         "order": 2
+      },
+      "Name": {
+        "name": "Age"
+      },
+      "Description": {
+        "text": "⏳ Your life stage, from child to elder. Pick one. It changes how people treat you and how your face reads in your portrait."
       }
     }
   }

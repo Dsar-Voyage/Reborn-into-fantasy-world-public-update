@@ -3,25 +3,33 @@
     "id": "Aurochs Crossing",
     "components": {
       "Area": {
-        "description": "The plain's heart is a broad grassy dip, a league across, where a slow stream winds through deep grass and the stormhorn aurochs graze in village-sized herds, shaggy, black-brown and cart-sized, with horns like plowshares curving forward. This year the calving ground is here, with cows lying in the grass beside wet red-brown calves, bulls standing on the rim facing outward, and the huge, white-muzzled matriarch walking among them. The Beast Tamer's Lodge station stands on the southern rim, a felt tent with a corral and a tally board, while wolves circle at dusk. The ground trembles before a stampede, and anyone in the dip when the thunder comes has about as long as it takes to say so.",
-        "paths": [
+        "parentLocation": "Moon Run Plain"
+      },
+      "Name": {
+        "name": "Aurochs Crossing"
+      },
+      "Description": {
+        "text": "The plain's heart is a broad grassy dip, a league across, where a slow stream winds through deep grass and the stormhorn aurochs graze in village-sized herds, shaggy, black-brown and cart-sized, with horns like plowshares curving forward. This year the calving ground is here, with cows lying in the grass beside wet red-brown calves, bulls standing on the rim facing outward, and the huge, white-muzzled matriarch walking among them. The Beast Tamer's Lodge station stands on the southern rim, a felt tent with a corral and a tally board, while wolves circle at dusk. The ground trembles before a stampede, and anyone in the dip when the thunder comes has about as long as it takes to say so."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84f1be0d-6a66-4687-9354-1ced549d724a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Starting Cairns",
           "Thunder Ford",
           "Finishing Hill"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/84f1be0d-6a66-4687-9354-1ced549d724a.png"
-          }
-        },
-        "name": "Aurochs Crossing"
+        ]
       }
     }
   }

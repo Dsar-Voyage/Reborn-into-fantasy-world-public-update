@@ -3,23 +3,31 @@
     "id": "Road Closed Barrier",
     "components": {
       "Area": {
-        "description": "A striped wooden barrier stands across the south Royal Road, hung with a lantern and a painted board reading ROAD CLOSED, DETOUR, SORRY (RUT). Beyond it, the cobbles tip downward into the earth as though the road has simply decided to go underground. A Guild clerk's folding stool and a sign-up sheet sit by the barrier, and the countdown window floats above the board in cheerful blue numbers.",
-        "paths": [
-          "Pothole Shafts"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3973befe-697f-4166-95c2-c5193ee4c4dd.png"
-          }
-        },
+        "parentLocation": "Rut's Grand Detour"
+      },
+      "Name": {
         "name": "Road Closed Barrier"
+      },
+      "Description": {
+        "text": "A striped wooden barrier stands across the south Royal Road, hung with a lantern and a painted board reading ROAD CLOSED, DETOUR, SORRY (RUT). Beyond it, the cobbles tip downward into the earth as though the road has simply decided to go underground. A Guild clerk's folding stool and a sign-up sheet sit by the barrier, and the countdown window floats above the board in cheerful blue numbers."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3973befe-697f-4166-95c2-c5193ee4c4dd.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Pothole Shafts"
+        ]
       }
     }
   }

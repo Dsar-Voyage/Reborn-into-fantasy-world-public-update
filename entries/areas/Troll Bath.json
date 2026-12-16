@@ -3,24 +3,32 @@
     "id": "Troll Bath",
     "components": {
       "Area": {
-        "description": "The hot pools form a chain on a broad ledge on the gorge's far wall, each a basin of black rock filled with cloudy blue-green water that steams in the morning cool, fed by a spring that pours from a crack above. Ferns hang over them, and stolen buckets, a barrel lid and a cart wheel lie around the edge as the trolls' possessions. Troll pairs soak here, long-limbed and gray-green, grunting with contentment and pouring water over their heads, and sleep floating in the afternoons. The Army inspector's measuring pole is fixed upright at the edge with a thermometer on it. The highest pool now steams too hard to sit in and the water there scalds. Trolls asleep here wake slowly and in a temper.",
-        "paths": [
+        "parentLocation": "Troll Gorge Springs"
+      },
+      "Name": {
+        "name": "Troll Bath"
+      },
+      "Description": {
+        "text": "The hot pools form a chain on a broad ledge on the gorge's far wall, each a basin of black rock filled with cloudy blue-green water that steams in the morning cool, fed by a spring that pours from a crack above. Ferns hang over them, and stolen buckets, a barrel lid and a cart wheel lie around the edge as the trolls' possessions. Troll pairs soak here, long-limbed and gray-green, grunting with contentment and pouring water over their heads, and sleep floating in the afternoons. The Army inspector's measuring pole is fixed upright at the edge with a thermometer on it. The highest pool now steams too hard to sit in and the water there scalds. Trolls asleep here wake slowly and in a temper."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d896a8df-36b2-4cfd-b9be-0d3473bb759d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wet Gorge",
           "Vent Fields"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d896a8df-36b2-4cfd-b9be-0d3473bb759d.png"
-          }
-        },
-        "name": "Troll Bath"
+        ]
       }
     }
   }

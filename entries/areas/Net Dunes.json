@@ -3,25 +3,33 @@
     "id": "Net Dunes",
     "components": {
       "Area": {
-        "description": "Ridges and drifts of tangled net cover most of the island, brown, gray, green, and faded blue, piled higher than a house in places and shot through with rope ends, cork floats, green and amber glass balls, broken oars, weed, and bleached shells. They creak and sigh in the wind and shift after every gale, so the paths across them change. Net-hunters comb these drifts with long hooks and sacks to pull out salvage. Underfoot, the mesh forms a crust over hollows, and a careless step drops a leg or a whole person into a tangle that holds like a hand. Drowned sailors of E rank sometimes rise from the deeper drifts, wrapped in old nets. Gulls nest in the hollows and object to visitors.",
-        "paths": [
+        "parentLocation": "Isle of Lost Nets"
+      },
+      "Name": {
+        "name": "Net Dunes"
+      },
+      "Description": {
+        "text": "Ridges and drifts of tangled net cover most of the island, brown, gray, green, and faded blue, piled higher than a house in places and shot through with rope ends, cork floats, green and amber glass balls, broken oars, weed, and bleached shells. They creak and sigh in the wind and shift after every gale, so the paths across them change. Net-hunters comb these drifts with long hooks and sacks to pull out salvage. Underfoot, the mesh forms a crust over hollows, and a careless step drops a leg or a whole person into a tangle that holds like a hand. Drowned sailors of E rank sometimes rise from the deeper drifts, wrapped in old nets. Gulls nest in the hollows and object to visitors."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b0de6a4-0ea0-4586-86a4-b1bd20a18eba.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Weaver's Cave",
           "Driftwood Fort",
           "Tide Pools"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b0de6a4-0ea0-4586-86a4-b1bd20a18eba.png"
-          }
-        },
-        "name": "Net Dunes"
+        ]
       }
     }
   }

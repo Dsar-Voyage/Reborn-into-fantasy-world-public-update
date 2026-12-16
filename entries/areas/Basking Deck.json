@@ -3,24 +3,32 @@
     "id": "Basking Deck",
     "components": {
       "Area": {
-        "description": "The broad open deck of sun-bleached planks on the highest pilings at the harbor's edge faces south into the light and grows warm by mid-morning. The harbor council meets here, with lizardfolk elders lying flat on warm boards in a half circle, human boat-owners on stools beside them, and a clerk with the list. Above them on a tall post stand the two clocks: a brass tide dial with a moving pointer and a glass of red sand that runs out at the hour the midges rise. When the sand runs out, the session closes, mid-sentence if need be. Petitioners wait on a bench at the side, sometimes for days. The planks hold heat long after sunset, and by custom lizardfolk asleep on them are not woken.",
-        "paths": [
+        "parentLocation": "Saltpiling"
+      },
+      "Name": {
+        "name": "Basking Deck"
+      },
+      "Description": {
+        "text": "The broad open deck of sun-bleached planks on the highest pilings at the harbor's edge faces south into the light and grows warm by mid-morning. The harbor council meets here, with lizardfolk elders lying flat on warm boards in a half circle, human boat-owners on stools beside them, and a clerk with the list. Above them on a tall post stand the two clocks: a brass tide dial with a moving pointer and a glass of red sand that runs out at the hour the midges rise. When the sand runs out, the session closes, mid-sentence if need be. Petitioners wait on a bench at the side, sometimes for days. The planks hold heat long after sunset, and by custom lizardfolk asleep on them are not woken."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ab3dc8b-4d11-4d1a-987f-96b9fd4066ee.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tide Pilings",
           "Eel Market"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ab3dc8b-4d11-4d1a-987f-96b9fd4066ee.png"
-          }
-        },
-        "name": "Basking Deck"
+        ]
       }
     }
   }

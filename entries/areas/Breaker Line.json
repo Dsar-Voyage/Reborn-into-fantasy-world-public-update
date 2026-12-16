@@ -3,24 +3,32 @@
     "id": "Breaker Line",
     "components": {
       "Area": {
-        "description": "The reef's crest is a ragged ridge of black rock and dead coral running east to west for kilometers, with surf breaking white over it all day with a roar that drowns speech. At low tide, a narrow path of slick rock appears along its spine, pitted with tide pools and draped in red kelp; at high tide, only the tallest heads show. A painted sign on the highest rock reads 'Not Army Property'. Salvage boats tie up in the lee, and shield-sized crabs wait in the cracks. Gulls and skuas wheel overhead, and in serpent season crests break the water on both sides of the line every few minutes.",
-        "paths": [
+        "parentLocation": "Serpent Reef"
+      },
+      "Name": {
+        "name": "Breaker Line"
+      },
+      "Description": {
+        "text": "The reef's crest is a ragged ridge of black rock and dead coral running east to west for kilometers, with surf breaking white over it all day with a roar that drowns speech. At low tide, a narrow path of slick rock appears along its spine, pitted with tide pools and draped in red kelp; at high tide, only the tallest heads show. A painted sign on the highest rock reads 'Not Army Property'. Salvage boats tie up in the lee, and shield-sized crabs wait in the cracks. Gulls and skuas wheel overhead, and in serpent season crests break the water on both sides of the line every few minutes."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e88438c3-7d7e-4fa2-b0f4-3d033811f0b9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Clutch Caves",
           "The Wreck-Hulk"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e88438c3-7d7e-4fa2-b0f4-3d033811f0b9.png"
-          }
-        },
-        "name": "Breaker Line"
+        ]
       }
     }
   }

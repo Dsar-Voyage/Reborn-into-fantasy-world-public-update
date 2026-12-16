@@ -3,33 +3,40 @@
     "id": "Serpent Deep",
     "components": {
       "Region": {
-        "name": "Serpent Deep",
-        "x": 3,
-        "y": -2,
-        "realm": "The Other World",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 25,
-          "max": 70
-        },
-        "basicInfo": "[Sea · Very High] Serpent Deep lies below the Serpent Reef, where sea serpents dive to winter, and is the one stretch of the eastern sea nobody sails on purpose. The water is blue-black and cold under a warm surface, the swell huge and slow, and the surface bulges and boils without warning when something big turns below. In winter it is quiet and very dangerous; in spring the serpents rise from it in hundreds and head north for the reef. Sea serpents (C) and elder serpents (B) are common sights, the Guild ranks the worst of what lives here at A and above, and the kraken is said to keep its bed in the lowest trench, lined, salvagers say, with three centuries' cargo.\n\nWinter Serpent Trench, the great trench at the center where the serpents winter coiled on the bottom in their hundreds, explains the deep's reputation; bone drifts cover its slopes, the bottom is warm, and no sane ship crosses it in winter. Wrecks from the Serpent Reef slide down into it. The Graveyard of Hulls, in the northwest half a day's sail from the trench, is a field of ships on the bottom pulled down over centuries and stacked like a forest of masts; a ghost light walks the decks at night, and salvagers with water-breathing charms dive for the lost cargo at their own risk. The Serpent Watchers' Raft, a Guild research raft anchored on the northern edge half a day's sail northeast of the trench, is where a scholar and two merfolk count the serpents rising each spring and record their sizes, colors and moods; the raft is very small and the serpents are very large.\n\nA ship that strays in crosses in about a day if it is lucky; a flier takes most of a day to cross and should not fly low. The Raft is half a day's sail south of The Brood Mother's Trench on the Serpent Reef and under a day west of Glitterinlet on the Black Sand Coast, and the Guild's supply skiff comes out from Stiltwreck in spring for 10 Gold a passenger. Diving the Graveyard costs nothing but a charm, which costs 5 Gold a day, and courage, which is not for sale. Salvage raised from the Graveyard sells at the Stiltwreck office, which takes a tenth, and scales shed in the trench drift up to the Raft each spring, where the scholar buys them at 5 Gold apiece and the merfolk sell them on for six. Nobody fishes here; the fish are inside the serpents.\n\nBy band: C sea serpents everywhere, B elder serpents in the trench's upper coils, A and above below them, and the kraken in a bed nobody has seen. Winter is the sleeping season and the most dangerous, spring is the rising, and summer and autumn are the quietest, when the serpents are away at the reef. The Adventurer's Guild keeps its only eyes here on a raft too small to matter to anything that surfaces, and Stiltwreck's salvagers want the Graveyard's cargo.\n\nHappening now: the serpents in Winter Serpent Trench are waking early. A dozen have risen in midwinter, sluggish and furious, and capsized a coaster that thought itself safe; the surface boils twice a day instead of twice a week, and something below them is the reason. The Raft's count this spring is already double last year's, the moods column has begun to read 'frightened', and the scholar's morning readings of the water's warmth rise with the count; the Guild asks her to confirm her figures. The Boiling Shallows' vents to the east are rising too. In the Graveyard of Hulls the ghost light is a captain looking for her own ship, and she now follows a young Stiltwreck salvager who may know where it is; the captain will not say what it carried, only that the serpents circle the spot, and a Syndicate crew has noticed her hurry. A doubled count and an early waking mean the reef, the coasts and every ship on the Halfway route will feel this deep before the year is out.\n\nRocks, wrecks and lights met here are made on the voyage.\n\nNeighboring regions: Serpent Reef to the north, Black Sand Coast to the east, the uncharted southern ocean beyond the map's southern edge and Southern Deep to the west.",
-        "hiddenInfo": "",
-        "images": {
-          "map": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7fa9e164-afb0-444a-8eab-822072c76ddb.jpg"
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Other World",
+        "gridPosition": {
+          "x": 3,
+          "y": -2
+        }
       },
       "Order": {
         "order": 41
+      },
+      "Name": {
+        "name": "Serpent Deep"
+      },
+      "Description": {
+        "text": "[Sea · Very High] Serpent Deep lies below the Serpent Reef, where sea serpents dive to winter, and is the one stretch of the eastern sea nobody sails on purpose. The water is blue-black and cold under a warm surface, the swell huge and slow, and the surface bulges and boils without warning when something big turns below. In winter it is quiet and very dangerous; in spring the serpents rise from it in hundreds and head north for the reef. Sea serpents (C) and elder serpents (B) are common sights, the Guild ranks the worst of what lives here at A and above, and the kraken is said to keep its bed in the lowest trench, lined, salvagers say, with three centuries' cargo.\n\nWinter Serpent Trench, the great trench at the center where the serpents winter coiled on the bottom in their hundreds, explains the deep's reputation; bone drifts cover its slopes, the bottom is warm, and no sane ship crosses it in winter. Wrecks from the Serpent Reef slide down into it. The Graveyard of Hulls, in the northwest half a day's sail from the trench, is a field of ships on the bottom pulled down over centuries and stacked like a forest of masts; a ghost light walks the decks at night, and salvagers with water-breathing charms dive for the lost cargo at their own risk. The Serpent Watchers' Raft, a Guild research raft anchored on the northern edge half a day's sail northeast of the trench, is where a scholar and two merfolk count the serpents rising each spring and record their sizes, colors and moods; the raft is very small and the serpents are very large.\n\nA ship that strays in crosses in about a day if it is lucky; a flier takes most of a day to cross and should not fly low. The Raft is half a day's sail south of The Brood Mother's Trench on the Serpent Reef and under a day west of Glitterinlet on the Black Sand Coast, and the Guild's supply skiff comes out from Stiltwreck in spring for 10 Gold a passenger. Diving the Graveyard costs nothing but a charm, which costs 5 Gold a day, and courage, which is not for sale. Salvage raised from the Graveyard sells at the Stiltwreck office, which takes a tenth, and scales shed in the trench drift up to the Raft each spring, where the scholar buys them at 5 Gold apiece and the merfolk sell them on for six. Nobody fishes here; the fish are inside the serpents.\n\nBy band: C sea serpents everywhere, B elder serpents in the trench's upper coils, A and above below them, and the kraken in a bed nobody has seen. Winter is the sleeping season and the most dangerous, spring is the rising, and summer and autumn are the quietest, when the serpents are away at the reef. The Adventurer's Guild keeps its only eyes here on a raft too small to matter to anything that surfaces, and Stiltwreck's salvagers want the Graveyard's cargo.\n\nHappening now: the serpents in Winter Serpent Trench are waking early. A dozen have risen in midwinter, sluggish and furious, and capsized a coaster that thought itself safe; the surface boils twice a day instead of twice a week, and something below them is the reason. The Raft's count this spring is already double last year's, the moods column has begun to read 'frightened', and the scholar's morning readings of the water's warmth rise with the count; the Guild asks her to confirm her figures. The Boiling Shallows' vents to the east are rising too. In the Graveyard of Hulls the ghost light is a captain looking for her own ship, and she now follows a young Stiltwreck salvager who may know where it is; the captain will not say what it carried, only that the serpents circle the spot, and a Syndicate crew has noticed her hurry. A doubled count and an early waking mean the reef, the coasts and every ship on the Halfway route will feel this deep before the year is out.\n\nRocks, wrecks and lights met here are made on the voyage.\n\nNeighboring regions: Serpent Reef to the north, Black Sand Coast to the east, the uncharted southern ocean beyond the map's southern edge and Southern Deep to the west."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7fa9e164-afb0-444a-8eab-822072c76ddb.jpg"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 25,
+        "max": 70
       }
     }
   }

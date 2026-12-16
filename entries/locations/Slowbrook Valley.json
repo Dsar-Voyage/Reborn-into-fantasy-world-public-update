@@ -3,54 +3,67 @@
     "id": "Slowbrook Valley",
     "components": {
       "Location": {
-        "name": "Slowbrook Valley",
-        "basicInfo": "Slowbrook Valley is a green farming valley in the southwest of the Yuhana Foothills, where a slow, clear brook winds for half a day's walk between wooded ridges before dropping out of the hills toward the Goldenfield Plains. The Sulphur Warrens are a day's walk northeast over the ridge, Old Grandmother's gray dome two and a half days north, and Windmill Hill a little under two days south down on the plain; Greyblade Hamlet is about the same distance southeast. About thirty farms line the brook, small and well kept, with stone cottages, hay meadows, vegetable fields, an orchard, a cowshed over a hot spring and a creaking mill. Nearly every farm is worked by a Visitor who came here to stop being important.\n\nThey succeeded at everything except that. Every farmer in Slowbrook is, quietly, overpowered. A dragon-slayer grows prize pumpkins and never mentions the dragon; a former general of the Demon Lord's Army keeps bees and wears a veil over his horns; a farmer whose cheat skill makes plants grow raises turnips the size of carts; a woman with a sword skill rated beyond S mows hay with it in one stroke; and the miller is a retired Hero who refuses all visitors. They all know about one another, and none of them will discuss it. Their arrangement takes the form of a farm co-op, which runs the valley by monthly meeting in the Co-op Barn and decides every contested matter, from boundary walls to the price of milk, by a vote on pickled vegetables, each farm bringing a jar and the best jar winning.\n\nThe weekly market in the Market Meadow sells the best produce in the Kingdom at ordinary prices: a pumpkin 1 Gold, a jar of honey 2, a wheel of cheese 5, a slice of giant turnip a copper. Merchants come up from the plains to buy in bulk and leave confused. The autumn harvest show is the most dangerous event in the Kingdom, because thirty retired legends competing over vegetables do not always remember to hold back, and the meadow still has craters from last year. There is no inn; farms take lodgers at 2 Gold a night with supper and an expectation of helping. Monsters are F to D and rarely survive: wolves, a tusk boar, a lost salamander from the vents. People met here are the farmers, their spouses and children, a few native farmhands who have seen things, merchants from Haverly and Menmura, and travelers who wandered in and cannot quite explain what they saw. The running gag is modesty: any farmer caught doing something impossible immediately says 'Oh, this? It's nothing,' and changes the subject to the weather. Play here is farm work, the market, the harvest show, keeping secrets, and the valley's new tax problem.",
-        "hiddenInfo": "Happening now: a noble house of the plains has bought the valley's deed from the Crown and is demanding taxes: 2,000 Gold in back rents, due at the next new moon, or eviction. Its steward, a nervous young man with two hired guards who are more nervous still, rides up every week to read the demand aloud in the Market Meadow. The co-op could pay it many times over with a day's dungeon work or a single dragon scale from the pumpkin farmer's cellar, but every means of paying would show what they can do, and the whole point of the valley is that nobody shows what they can do. The pickle vote on the matter has tied three times.\n\nStructurally, the noble house is a front for the Crown. The royal court knows the current Hero is not ready for the Demon Lord and has noticed that the Kingdom's tax records show thirty Visitors with unexplained Titles all farming in one valley. The tax demand was written to be unpayable without revealing power; the steward's real orders are to report who loses their temper first. Second secret: the retired Hero at the mill and the former demon general with the bees fought each other for three years in the last war and now play chess every evening behind the mill, while neither wants the Crown to remember either of them.\n\nIn play: raise 2,000 Gold for the co-op without anyone using a cheat skill in public; win the harvest show without leaving a crater; work out who the steward is reporting to, and what the Crown means to ask the valley next.",
-        "x": -22,
-        "y": -20,
-        "radius": 5,
-        "region": "Yuhana Foothills",
-        "complexityType": "complex",
+        "entryAreaId": "Valley Road",
+        "parentRegion": "Yuhana Foothills"
+      },
+      "Order": {
+        "order": 104
+      },
+      "Transform": {
+        "position": {
+          "x": -22,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Slowbrook Valley"
+      },
+      "Description": {
+        "text": "Slowbrook Valley is a green farming valley in the southwest of the Yuhana Foothills, where a slow, clear brook winds for half a day's walk between wooded ridges before dropping out of the hills toward the Goldenfield Plains. The Sulphur Warrens are a day's walk northeast over the ridge, Old Grandmother's gray dome two and a half days north, and Windmill Hill a little under two days south down on the plain; Greyblade Hamlet is about the same distance southeast. About thirty farms line the brook, small and well kept, with stone cottages, hay meadows, vegetable fields, an orchard, a cowshed over a hot spring and a creaking mill. Nearly every farm is worked by a Visitor who came here to stop being important.\n\nThey succeeded at everything except that. Every farmer in Slowbrook is, quietly, overpowered. A dragon-slayer grows prize pumpkins and never mentions the dragon; a former general of the Demon Lord's Army keeps bees and wears a veil over his horns; a farmer whose cheat skill makes plants grow raises turnips the size of carts; a woman with a sword skill rated beyond S mows hay with it in one stroke; and the miller is a retired Hero who refuses all visitors. They all know about one another, and none of them will discuss it. Their arrangement takes the form of a farm co-op, which runs the valley by monthly meeting in the Co-op Barn and decides every contested matter, from boundary walls to the price of milk, by a vote on pickled vegetables, each farm bringing a jar and the best jar winning.\n\nThe weekly market in the Market Meadow sells the best produce in the Kingdom at ordinary prices: a pumpkin 1 Gold, a jar of honey 2, a wheel of cheese 5, a slice of giant turnip a copper. Merchants come up from the plains to buy in bulk and leave confused. The autumn harvest show is the most dangerous event in the Kingdom, because thirty retired legends competing over vegetables do not always remember to hold back, and the meadow still has craters from last year. There is no inn; farms take lodgers at 2 Gold a night with supper and an expectation of helping. Monsters are F to D and rarely survive: wolves, a tusk boar, a lost salamander from the vents. People met here are the farmers, their spouses and children, a few native farmhands who have seen things, merchants from Haverly and Menmura, and travelers who wandered in and cannot quite explain what they saw. The running gag is modesty: any farmer caught doing something impossible immediately says 'Oh, this? It's nothing,' and changes the subject to the weather. Play here is farm work, the market, the harvest show, keeping secrets, and the valley's new tax problem."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "The Visitors' Lodge"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 20
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: a noble house of the plains has bought the valley's deed from the Crown and is demanding taxes: 2,000 Gold in back rents, due at the next new moon, or eviction. Its steward, a nervous young man with two hired guards who are more nervous still, rides up every week to read the demand aloud in the Market Meadow. The co-op could pay it many times over with a day's dungeon work or a single dragon scale from the pumpkin farmer's cellar, but every means of paying would show what they can do, and the whole point of the valley is that nobody shows what they can do. The pickle vote on the matter has tied three times.\n\nStructurally, the noble house is a front for the Crown. The royal court knows the current Hero is not ready for the Demon Lord and has noticed that the Kingdom's tax records show thirty Visitors with unexplained Titles all farming in one valley. The tax demand was written to be unpayable without revealing power; the steward's real orders are to report who loses their temper first. Second secret: the retired Hero at the mill and the former demon general with the bees fought each other for three years in the last war and now play chess every evening behind the mill, while neither wants the Crown to remember either of them.\n\nIn play: raise 2,000 Gold for the co-op without anyone using a cheat skill in public; win the harvest show without leaving a crater; work out who the steward is reporting to, and what the Crown means to ask the valley next."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57ce65f5-a82b-48ce-93f4-985c38b00ce1.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "green farm valley with a slow brook",
           "cart-sized turnips",
           "orchard in blossom and fruit at once",
           "red co-op barn",
           "creaking waterwheel mill"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/57ce65f5-a82b-48ce-93f4-985c38b00ce1.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Valley Road": true,
-          "Co-op Barn": true,
-          "The Giant Turnip Field": true,
-          "Cheat Skill Orchard": true,
-          "Hot Spring Cowshed": true,
-          "Market Meadow": true,
-          "Waterwheel Mill": true
-        }
+        ]
       },
-      "Order": {
-        "order": 104
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Visitors' Lodge"
+        ]
       }
     }
   }

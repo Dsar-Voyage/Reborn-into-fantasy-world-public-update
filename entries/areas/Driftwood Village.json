@@ -3,26 +3,34 @@
     "id": "Driftwood Village",
     "components": {
       "Area": {
-        "description": "A cluster of thirty huts lines the island's one sandy cove, built from a dozen wrecks' timbers: planking walls, portholes for windows, doors that were once hatch covers and roofs of patched sailcloth in every color from Verdanian blue to Army crimson. Paths of crushed shell run between them. Fishing boats built from ship's boats are drawn up on the sand, nets dry on frames, and smoke rises from a common cook-fire. The castaways live in mended clothes, their days filled with fishing, weaving, arguing and teaching each other trades. A guest hut stands at the village's end for visitors. The cove is shallow and warm, and kraken spawn sometimes come in at night, so a bell on a post is rung to bring everyone up the beach.",
-        "paths": [
+        "parentLocation": "The Isle of Probably"
+      },
+      "Name": {
+        "name": "Driftwood Village"
+      },
+      "Description": {
+        "text": "A cluster of thirty huts lines the island's one sandy cove, built from a dozen wrecks' timbers: planking walls, portholes for windows, doors that were once hatch covers and roofs of patched sailcloth in every color from Verdanian blue to Army crimson. Paths of crushed shell run between them. Fishing boats built from ship's boats are drawn up on the sand, nets dry on frames, and smoke rises from a common cook-fire. The castaways live in mended clothes, their days filled with fishing, weaving, arguing and teaching each other trades. A guest hut stands at the village's end for visitors. The cove is shallow and warm, and kraken spawn sometimes come in at night, so a bell on a post is rung to bring everyone up the beach."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55296e02-5daa-4457-a91c-2756ef608e35.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Castaway Parliament",
           "Bottle Post Office",
           "Coconut Grove",
           "Fog Shore"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/55296e02-5daa-4457-a91c-2756ef608e35.png"
-          }
-        },
-        "name": "Driftwood Village"
+        ]
       }
     }
   }

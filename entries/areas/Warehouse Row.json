@@ -3,25 +3,33 @@
     "id": "Warehouse Row",
     "components": {
       "Area": {
-        "description": "Long rows of whitewashed stone warehouses stand behind the docks, their numbered doors facing carters' alleys just wide enough for a wagon. Every honest door carries a Guild seal or a Knight Order padlock; a few carry neither. Cats sleep on the roofs and grain dust drifts in the doorways. Carters and porters work the row from dawn to dusk; after dark it empties except for night watchmen and people who should not be there. One warehouse has a second cellar under the first; another has a half-demon boss keeping a ledger at a desk inside the door. The alley behind them bears a Thieves' Guild mark scratched at knee height; the underworld's war is fought in these alleys.",
-        "paths": [
+        "parentLocation": "Port Town Marisol"
+      },
+      "Name": {
+        "name": "Warehouse Row"
+      },
+      "Description": {
+        "text": "Long rows of whitewashed stone warehouses stand behind the docks, their numbered doors facing carters' alleys just wide enough for a wagon. Every honest door carries a Guild seal or a Knight Order padlock; a few carry neither. Cats sleep on the roofs and grain dust drifts in the doorways. Carters and porters work the row from dawn to dusk; after dark it empties except for night watchmen and people who should not be there. One warehouse has a second cellar under the first; another has a half-demon boss keeping a ledger at a desk inside the door. The alley behind them bears a Thieves' Guild mark scratched at knee height; the underworld's war is fought in these alleys."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9de72f2-c807-43c0-8fff-47422fc56f88.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Harbor Docks",
           "Merchant's Guild Branch",
           "Seaside Tavern"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9de72f2-c807-43c0-8fff-47422fc56f88.png"
-          }
-        },
-        "name": "Warehouse Row"
+        ]
       }
     }
   }

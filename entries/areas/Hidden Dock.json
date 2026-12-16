@@ -3,24 +3,32 @@
     "id": "Hidden Dock",
     "components": {
       "Area": {
-        "description": "A long sea cave behind a low arch that clears a mast only at low water, its floor a black tidal pool lit by lanterns on iron brackets. A timber quay runs along one wall with mooring rings, a hand crane and tally boards kept in two kinds of writing, one honest. Crates marked 'salt fish' are much heavier than salt fish. The cave boss keeps a desk at the quay's end under a tarpaulin and a ledger nobody else reads. Boats come and go by night with muffled oars; by day the dock is dripping quiet but for a dockhand repainting the same crate. At high tide the arch goes under and the dock becomes a lake.",
-        "paths": [
+        "parentLocation": "Smugglers' Grotto"
+      },
+      "Name": {
+        "name": "Hidden Dock"
+      },
+      "Description": {
+        "text": "A long sea cave behind a low arch that clears a mast only at low water, its floor a black tidal pool lit by lanterns on iron brackets. A timber quay runs along one wall with mooring rings, a hand crane and tally boards kept in two kinds of writing, one honest. Crates marked 'salt fish' are much heavier than salt fish. The cave boss keeps a desk at the quay's end under a tarpaulin and a ledger nobody else reads. Boats come and go by night with muffled oars; by day the dock is dripping quiet but for a dockhand repainting the same crate. At high tide the arch goes under and the dock becomes a lake."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fcbf1a7-b519-4ab2-b0c5-bb45bc275d7d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Bilge",
           "Pirate Tunnels"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4fcbf1a7-b519-4ab2-b0c5-bb45bc275d7d.png"
-          }
-        },
-        "name": "Hidden Dock"
+        ]
       }
     }
   }

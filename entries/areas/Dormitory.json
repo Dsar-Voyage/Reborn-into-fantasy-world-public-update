@@ -3,25 +3,33 @@
     "id": "Dormitory",
     "components": {
       "Area": {
-        "description": "Four long wings in house colors frame a fountain courtyard to close the quadrangle's north side, joined by a fifth, older wing with Japanese writing over its door that the prospectus omits. Stone corridors lined with numbered oak doors hold common rooms, study cells, narrow beds, and kitchens where someone is always making curry. Tall windows brighten the corridors by morning; lamps and a curfew bell govern the night. A notice board posts the exam list, the Tournament bracket, and the newspaper club's gossip sheet, and a hall monitor lives for scandal. Students sprint through here late with bread in their mouths at dawn, cram past curfew, and hide Mana Potion bottles under their beds.",
-        "paths": [
+        "parentLocation": "aqI3gETC"
+      },
+      "Name": {
+        "name": "Dormitory"
+      },
+      "Description": {
+        "text": "Four long wings in house colors frame a fountain courtyard to close the quadrangle's north side, joined by a fifth, older wing with Japanese writing over its door that the prospectus omits. Stone corridors lined with numbered oak doors hold common rooms, study cells, narrow beds, and kitchens where someone is always making curry. Tall windows brighten the corridors by morning; lamps and a curfew bell govern the night. A notice board posts the exam list, the Tournament bracket, and the newspaper club's gossip sheet, and a hall monitor lives for scandal. Students sprint through here late with bread in their mouths at dawn, cram past curfew, and hide Mana Potion bottles under their beds."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b03150f-8f09-4e81-9546-730406bc47cf.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Entrance Gate",
           "Training Grounds",
           "Great Library"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b03150f-8f09-4e81-9546-730406bc47cf.png"
-          }
-        },
-        "name": "Dormitory"
+        ]
       }
     }
   }

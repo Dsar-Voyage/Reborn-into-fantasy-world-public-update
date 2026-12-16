@@ -3,26 +3,34 @@
     "id": "Lantern Steps Market",
     "components": {
       "Area": {
-        "description": "The market's broad stair of black stone switchbacks from the quay to the Writ Office, with every landing crowded with stalls under crimson awnings and strings of paper lanterns that glow blue after dusk. Stalls sell chili by the scoop, smoked eel, glowing night-fern salad, obsidian knives and oiled-leather Writ holders. On the third landing a dragonkin roasts skewers over his own breath for a copper each. Porters, sailors, Visitors and all the peoples of the continent push past one another all day; after dark music starts on the middle landing and trade runs until the last ship's crew has gone to bed.",
-        "paths": [
+        "parentLocation": "Port Noctara"
+      },
+      "Name": {
+        "name": "Lantern Steps Market"
+      },
+      "Description": {
+        "text": "The market's broad stair of black stone switchbacks from the quay to the Writ Office, with every landing crowded with stalls under crimson awnings and strings of paper lanterns that glow blue after dusk. Stalls sell chili by the scoop, smoked eel, glowing night-fern salad, obsidian knives and oiled-leather Writ holders. On the third landing a dragonkin roasts skewers over his own breath for a copper each. Porters, sailors, Visitors and all the peoples of the continent push past one another all day; after dark music starts on the middle landing and trade runs until the last ship's crew has gone to bed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d1b5272-e3fe-4536-b41e-4a8ba346844c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Customs Quay",
           "Eastern Guild Hall",
           "Writ Office",
           "The Salt Horn"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d1b5272-e3fe-4536-b41e-4a8ba346844c.png"
-          }
-        },
-        "name": "Lantern Steps Market"
+        ]
       }
     }
   }

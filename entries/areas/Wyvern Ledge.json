@@ -3,24 +3,32 @@
     "id": "Wyvern Ledge",
     "components": {
       "Area": {
-        "description": "A broad stone gallery circling the tower below the lamp room, with an iron rail bent in a dozen places, and above it the ledges and corbels of the tower's top where the wyverns perch. On a good morning twenty of them sit here, grey-green and bronze, wings folded, sunning themselves, their tails hanging over the edge like ropes, watching the sea. The stones are streaked white and littered with shed scales, which the keeper sweeps up and sells at 15 Gold apiece. A small grey wyvern sits nearest the door. Walking the gallery among them is permitted, slowly, with eyes down, and whoever meets a wyvern's gaze finds out how quickly it can turn its head.",
-        "paths": [
+        "parentLocation": "Wyvern Perch Light"
+      },
+      "Name": {
+        "name": "Wyvern Ledge"
+      },
+      "Description": {
+        "text": "A broad stone gallery circling the tower below the lamp room, with an iron rail bent in a dozen places, and above it the ledges and corbels of the tower's top where the wyverns perch. On a good morning twenty of them sit here, grey-green and bronze, wings folded, sunning themselves, their tails hanging over the edge like ropes, watching the sea. The stones are streaked white and littered with shed scales, which the keeper sweeps up and sells at 15 Gold apiece. A small grey wyvern sits nearest the door. Walking the gallery among them is permitted, slowly, with eyes down, and whoever meets a wyvern's gaze finds out how quickly it can turn its head."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf5c0a46-0a9f-44c3-8668-48c698c47a72.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Herring Platform",
           "Wyvern Lamp Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf5c0a46-0a9f-44c3-8668-48c698c47a72.png"
-          }
-        },
-        "name": "Wyvern Ledge"
+        ]
       }
     }
   }

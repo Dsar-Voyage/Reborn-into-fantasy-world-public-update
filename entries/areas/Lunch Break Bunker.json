@@ -3,24 +3,32 @@
     "id": "Lunch Break Bunker",
     "components": {
       "Area": {
-        "description": "A low basalt bunker is dug into the ash, its heavy door marked LUNCH BREAK, DO NOT DISTURB, and inside are a bench, a water barrel, and a cloth-wrapped lunch that belongs to someone else. A small iron stove keeps the bunker warm. The wall roster shows a break for everyone, the only kind thing it does. Nothing patrols past the door while anyone is eating.",
-        "paths": [
+        "parentLocation": "The Ash Plains Duty Roster"
+      },
+      "Name": {
+        "name": "Lunch Break Bunker"
+      },
+      "Description": {
+        "text": "A low basalt bunker is dug into the ash, its heavy door marked LUNCH BREAK, DO NOT DISTURB, and inside are a bench, a water barrel, and a cloth-wrapped lunch that belongs to someone else. A small iron stove keeps the bunker warm. The wall roster shows a break for everyone, the only kind thing it does. Nothing patrols past the door while anyone is eating."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d86611fb-c485-4624-9cf4-54b77bfe37e8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Signal Mirror Mast",
           "Overtime Corridor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d86611fb-c485-4624-9cf4-54b77bfe37e8.png"
-          }
-        },
-        "name": "Lunch Break Bunker"
+        ]
       }
     }
   }

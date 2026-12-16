@@ -3,53 +3,67 @@
     "id": "Ant Queen's Granary",
     "components": {
       "Location": {
-        "name": "Ant Queen's Granary",
-        "basicInfo": "The Ant Queen's Granary is an F-rank dungeon, a Beginner dungeon of six floors on the Guild's register, under a wheat field in the southeast of the Goldenfield Plains. It lies a day by cart south of Haverly, a day's walk south of Tuskhand Union Hall and under half a day's walk east of Vell Manor across the stubble. Thirty years ago an armored ant colony dug down to a small dungeon core under the field, which did what cores do, turning the colony into a dungeon, the ants into neat dungeon-born ants and their instinct to store food into a mania for grain; they now forage every field within a day's walk and carry the grain home in orderly lines at night. The farmer who owns the field rents it to the Adventurer's Guild as a training ground for 200 Gold a year, harvests the grain the ants bring back, sells it in Haverly as his own crop and calls it the easiest farming in the Kingdom.\n\nIt is the second dungeon most Visitors enter, after the First, and the Guild treats it as the next lesson: corridors too tight to swing a sword in, monsters that work together, and a boss that calls reinforcements. Entry is by Guild Card at the post in the Collapsed Furrow; parties are capped at six, F and E rank only, and pay the farmer a field fee of 1 Gold a head, which he collects in a straw hat. The Guild closes the furrow when a party is overdue or the ants are swarming. Floors one to three are the Tunnel Lattice, earthen tunnels where worker ants (F) patrol in lines and soldier ants (F, at the edge of E) come in threes; floor four is the Fungus Gardens; floor five is the Nursery Galleries, guarded by nurse ants that fight like soldiers when the larvae are threatened; and floor six holds the Queen's Chamber, where the boss, a young ant queen graded E, sits on a mound of grain and calls her guards in waves. Beyond her lies the Stolen Grain Vault.\n\nThe dungeon resets like any other: dead ants re-form within days, and the vault refills within a week, though not from mana. Loot is honest beginner fare: F-rank cores at 2 Gold, soldier mandibles and Chitin Plate at 10 Gold to the Guild buyer at the post, a jar of fungus spores for alchemists at 3, and whatever the ants dragged home. At the furrow are the Guild post clerk, the farmer and his straw hat, F-rank parties sharing lanterns, a Tuskhand Union crew paid 4 Gold a day to haul grain sacks up the ramp, and an Alchemists' Circle buyer who wants the fungus. The running gag is the ants' tidiness: anything a party drops—a sword, a boot, a potion, a fainted companion—is carried off within moments to be filed in the vault, so the Guild's lost property office is the queen's floor.",
-        "hiddenInfo": "Happening now: the old queen died last winter and her replacement hatched, and the new queen has begun taking more than grain. In the last month the colony has carried off a cartwheel, three scarecrows from a neighbor's barley, a Haverly chapel's brass collection plate, every gold ring left on a windowsill within a day's walk, and, two nights ago, a sleeping harvest hand from a field by the Union Hall, found unharmed and very confused on a mound of grain in the vault, wrapped neatly in barley straw. The Guild has raised the dungeon's notice to 'F, with caution' and doubled the field fee's escort bounty to 20 Gold, and the farmer is refusing to close the furrow in harvest month.\n\nStructurally, the grain was never the core's: the farmer's 'easiest farming in the Kingdom' is his neighbors' harvest, carried home at night by his ants, and three neighboring estates have been losing a tenth of their crop for thirty years without knowing why. The new queen is different because the core has grown: it has begun shaping her to gather what the dungeon itself wants, gold and living warmth, the first sign that the core is reaching for Intermediate grade. If she is killed, the next queen will be stronger. If she is captured alive and moved, the colony follows her, field and all.\n\nIn play: recover the Haverly chapel's collection plate and the farmhand's boots from the vault; prove where the farmer's grain comes from and decide who to tell; escort an Academy student who wants to take the new queen alive.",
-        "x": 41,
-        "y": -32,
-        "radius": 5,
-        "region": "Goldenfield Plains",
-        "complexityType": "complex",
+        "entryAreaId": "Collapsed Furrow",
+        "parentRegion": "Goldenfield Plains"
+      },
+      "Order": {
+        "order": 94
+      },
+      "Transform": {
+        "position": {
+          "x": 41,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Ant Queen's Granary"
+      },
+      "Description": {
+        "text": "The Ant Queen's Granary is an F-rank dungeon, a Beginner dungeon of six floors on the Guild's register, under a wheat field in the southeast of the Goldenfield Plains. It lies a day by cart south of Haverly, a day's walk south of Tuskhand Union Hall and under half a day's walk east of Vell Manor across the stubble. Thirty years ago an armored ant colony dug down to a small dungeon core under the field, which did what cores do, turning the colony into a dungeon, the ants into neat dungeon-born ants and their instinct to store food into a mania for grain; they now forage every field within a day's walk and carry the grain home in orderly lines at night. The farmer who owns the field rents it to the Adventurer's Guild as a training ground for 200 Gold a year, harvests the grain the ants bring back, sells it in Haverly as his own crop and calls it the easiest farming in the Kingdom.\n\nIt is the second dungeon most Visitors enter, after the First, and the Guild treats it as the next lesson: corridors too tight to swing a sword in, monsters that work together, and a boss that calls reinforcements. Entry is by Guild Card at the post in the Collapsed Furrow; parties are capped at six, F and E rank only, and pay the farmer a field fee of 1 Gold a head, which he collects in a straw hat. The Guild closes the furrow when a party is overdue or the ants are swarming. Floors one to three are the Tunnel Lattice, earthen tunnels where worker ants (F) patrol in lines and soldier ants (F, at the edge of E) come in threes; floor four is the Fungus Gardens; floor five is the Nursery Galleries, guarded by nurse ants that fight like soldiers when the larvae are threatened; and floor six holds the Queen's Chamber, where the boss, a young ant queen graded E, sits on a mound of grain and calls her guards in waves. Beyond her lies the Stolen Grain Vault.\n\nThe dungeon resets like any other: dead ants re-form within days, and the vault refills within a week, though not from mana. Loot is honest beginner fare: F-rank cores at 2 Gold, soldier mandibles and Chitin Plate at 10 Gold to the Guild buyer at the post, a jar of fungus spores for alchemists at 3, and whatever the ants dragged home. At the furrow are the Guild post clerk, the farmer and his straw hat, F-rank parties sharing lanterns, a Tuskhand Union crew paid 4 Gold a day to haul grain sacks up the ramp, and an Alchemists' Circle buyer who wants the fungus. The running gag is the ants' tidiness: anything a party drops—a sword, a boot, a potion, a fainted companion—is carried off within moments to be filed in the vault, so the Guild's lost property office is the queen's floor."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Adventurer's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 12
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: the old queen died last winter and her replacement hatched, and the new queen has begun taking more than grain. In the last month the colony has carried off a cartwheel, three scarecrows from a neighbor's barley, a Haverly chapel's brass collection plate, every gold ring left on a windowsill within a day's walk, and, two nights ago, a sleeping harvest hand from a field by the Union Hall, found unharmed and very confused on a mound of grain in the vault, wrapped neatly in barley straw. The Guild has raised the dungeon's notice to 'F, with caution' and doubled the field fee's escort bounty to 20 Gold, and the farmer is refusing to close the furrow in harvest month.\n\nStructurally, the grain was never the core's: the farmer's 'easiest farming in the Kingdom' is his neighbors' harvest, carried home at night by his ants, and three neighboring estates have been losing a tenth of their crop for thirty years without knowing why. The new queen is different because the core has grown: it has begun shaping her to gather what the dungeon itself wants, gold and living warmth, the first sign that the core is reaching for Intermediate grade. If she is killed, the next queen will be stronger. If she is captured alive and moved, the colony follows her, field and all.\n\nIn play: recover the Haverly chapel's collection plate and the farmhand's boots from the vault; prove where the farmer's grain comes from and decide who to tell; escort an Academy student who wants to take the new queen alive."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b404f1c4-b047-458a-a550-5100a54d86fe.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 12
+      },
+      "VisualTags": {
+        "tags": [
           "sunken furrow in golden wheat",
           "earthen ant tunnels",
           "glowing blue fungus beds",
           "ant queen on a grain mound",
           "lines of ants carrying grain"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b404f1c4-b047-458a-a550-5100a54d86fe.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Collapsed Furrow": true,
-          "Tunnel Lattice": true,
-          "Fungus Gardens": true,
-          "Nursery Galleries": true,
-          "Queen's Chamber": true,
-          "Stolen Grain Vault": true
-        }
+        ]
       },
-      "Order": {
-        "order": 94
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Adventurer's Guild"
+        ]
       }
     }
   }

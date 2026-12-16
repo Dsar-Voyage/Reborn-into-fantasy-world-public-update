@@ -3,24 +3,32 @@
     "id": "Ink Market",
     "components": {
       "Area": {
-        "description": "A covered market sits under a long tiled roof by the canal, selling ink in stoneware pots, black, red and the blue the Exam Board requires, brushes and reed pens, practice paper by the ream, mnemonic charms, exam-luck amulets, lucky inkstones, memory teas and small carved owls. Amulets cost 1 to 10 Gold, and none work. A stall sells genuine Alchemists' Circle focus tonics at 15 Gold and is always sold out. Hawkers shout the pass rates of their customers. Students browse anxiously before the exam and wander back afterward to complain. Hazard: some charms are mildly cursed and a candidate wearing three at once may forget their own name until noon.",
-        "paths": [
+        "parentLocation": "Corvenna"
+      },
+      "Name": {
+        "name": "Ink Market"
+      },
+      "Description": {
+        "text": "A covered market sits under a long tiled roof by the canal, selling ink in stoneware pots, black, red and the blue the Exam Board requires, brushes and reed pens, practice paper by the ream, mnemonic charms, exam-luck amulets, lucky inkstones, memory teas and small carved owls. Amulets cost 1 to 10 Gold, and none work. A stall sells genuine Alchemists' Circle focus tonics at 15 Gold and is always sold out. Hawkers shout the pass rates of their customers. Students browse anxiously before the exam and wander back afterward to complain. Hazard: some charms are mildly cursed and a candidate wearing three at once may forget their own name until noon."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad9e7193-1a89-46c2-ae87-e8b19d015b84.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cram Lanes",
           "Canal Locks"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad9e7193-1a89-46c2-ae87-e8b19d015b84.png"
-          }
-        },
-        "name": "Ink Market"
+        ]
       }
     }
   }

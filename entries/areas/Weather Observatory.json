@@ -3,25 +3,33 @@
     "id": "Weather Observatory",
     "components": {
       "Area": {
-        "description": "A five-story white tower of stone and glass stands at the meadow's edge, bristling at its top with wind gauges, spinning cups, copper rods wrapped in leather, rain funnels and a great brass telescope pointed at the storm wall. Inside are cluttered study rooms, a kitchen, six scholars' bedrooms, three spare beds for visitors at 3 Gold with dinner, and a long wall of daily forecasts going back 1,100 days, every one stamped WRONG in red. The scholars' arguments run at all hours. A great chalkboard in the common room holds the head scholar's equations, with one line circled many times. The stairs are steep and the roof's copper rods take a bolt from the wall about once a month.",
-        "paths": [
+        "parentLocation": "Calmeye Sky Island"
+      },
+      "Name": {
+        "name": "Weather Observatory"
+      },
+      "Description": {
+        "text": "A five-story white tower of stone and glass stands at the meadow's edge, bristling at its top with wind gauges, spinning cups, copper rods wrapped in leather, rain funnels and a great brass telescope pointed at the storm wall. Inside are cluttered study rooms, a kitchen, six scholars' bedrooms, three spare beds for visitors at 3 Gold with dinner, and a long wall of daily forecasts going back 1,100 days, every one stamped WRONG in red. The scholars' arguments run at all hours. A great chalkboard in the common room holds the head scholar's equations, with one line circled many times. The stairs are steep and the roof's copper rods take a bolt from the wall about once a month."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b837dbd-0cac-4e7a-8d99-f1c8fd42ffa9.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Eye of Calm Meadow",
           "Cloud Orchard",
           "Rain Archive"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b837dbd-0cac-4e7a-8d99-f1c8fd42ffa9.png"
-          }
-        },
-        "name": "Weather Observatory"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Watch Top",
     "components": {
       "Area": {
-        "description": "The tower's roof is a square of cracked flagstones inside a parapet broken on two sides, reached by a ladder through a trapdoor and open to every wind in the Marches. A stripped-pine flagpole stands in an iron socket at one corner, its rope polished smooth by ten thousand raisings, with the raisings notched into the pole. A brass spyglass on a tripod faces the track, the lookout has a stool and a whistle on a cord, and a tin box holds biscuits. The view runs east to the green glint of the Marchwater and the thin red-and-blue line of Treaty Bridge, and west over gorse to the legion towers. In thunderstorms the pole draws lightning. The broken parapet overlooks a long drop, and the lookout ties a rope around her waist.",
-        "paths": [
-          "Flag Cupboard"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6096d456-3326-4f98-80d7-ae8ab037cb86.png"
-          }
-        },
+        "parentLocation": "Turncoat Tower"
+      },
+      "Name": {
         "name": "Watch Top"
+      },
+      "Description": {
+        "text": "The tower's roof is a square of cracked flagstones inside a parapet broken on two sides, reached by a ladder through a trapdoor and open to every wind in the Marches. A stripped-pine flagpole stands in an iron socket at one corner, its rope polished smooth by ten thousand raisings, with the raisings notched into the pole. A brass spyglass on a tripod faces the track, the lookout has a stool and a whistle on a cord, and a tin box holds biscuits. The view runs east to the green glint of the Marchwater and the thin red-and-blue line of Treaty Bridge, and west over gorse to the legion towers. In thunderstorms the pole draws lightning. The broken parapet overlooks a long drop, and the lookout ties a rope around her waist."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6096d456-3326-4f98-80d7-ae8ab037cb86.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Flag Cupboard"
+        ]
       }
     }
   }

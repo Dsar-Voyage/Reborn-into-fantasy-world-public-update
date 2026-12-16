@@ -3,25 +3,33 @@
     "id": "Cloud Orchard",
     "components": {
       "Area": {
-        "description": "The orchard has slim, pale trees with silver bark and gray-green leaves, planted in neat rows on the island's northern half, their branches hung with fruit that look exactly like small puffs of cloud, white and soft, which drift a little upward when picked, taste of cold rain and honey, and cost 2 Gold each. Their roots run down through the island's soil into the rock and out of its underside, where they hang in the air in white tangles. Crates labeled for export to Aurelis stand at the rows' end. Pickers work with long poles and nets. A small cart-sized gray storm is now loose among the trees, raining on them furiously and stripping leaves.",
-        "paths": [
+        "parentLocation": "Calmeye Sky Island"
+      },
+      "Name": {
+        "name": "Cloud Orchard"
+      },
+      "Description": {
+        "text": "The orchard has slim, pale trees with silver bark and gray-green leaves, planted in neat rows on the island's northern half, their branches hung with fruit that look exactly like small puffs of cloud, white and soft, which drift a little upward when picked, taste of cold rain and honey, and cost 2 Gold each. Their roots run down through the island's soil into the rock and out of its underside, where they hang in the air in white tangles. Crates labeled for export to Aurelis stand at the rows' end. Pickers work with long poles and nets. A small cart-sized gray storm is now loose among the trees, raining on them furiously and stripping leaves."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/891a16e7-bf80-47cd-84d9-f0f214a94d6a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Eye of Calm Meadow",
           "Weather Observatory",
           "Edge Railings"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/891a16e7-bf80-47cd-84d9-f0f214a94d6a.png"
-          }
-        },
-        "name": "Cloud Orchard"
+        ]
       }
     }
   }

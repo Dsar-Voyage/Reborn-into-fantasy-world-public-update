@@ -3,23 +3,31 @@
     "id": "Apology Gate",
     "components": {
       "Area": {
-        "description": "A tall doorway is cut into the black basalt wall at the gully's end, with its lintel carved in three scripts with the words 'We are so sorry in advance'. A wicker basket of folded apology cards stands on a stone plinth beside it, refilled every dawn by no one anyone has seen. The Guild's post outside is a slab table under a crimson awning with a card-stamp, a ledger, the 1 Gold floor map and a rack of Low Healing Potions at 12. The clerk sits there from dawn to dusk; parties muster on the gravel and a few collectors sift the basket for rare cards. Two bowing imps wait just inside the doorway. Rockfalls in the gully are common after rain, and each falling stone lands with a small chime.",
-        "paths": [
-          "Regrettable Trap Corridor"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/00fbb09a-4e23-498e-83bc-c078ef6ca6f0.png"
-          }
-        },
+        "parentLocation": "The Dungeon of Sincere Apologies"
+      },
+      "Name": {
         "name": "Apology Gate"
+      },
+      "Description": {
+        "text": "A tall doorway is cut into the black basalt wall at the gully's end, with its lintel carved in three scripts with the words 'We are so sorry in advance'. A wicker basket of folded apology cards stands on a stone plinth beside it, refilled every dawn by no one anyone has seen. The Guild's post outside is a slab table under a crimson awning with a card-stamp, a ledger, the 1 Gold floor map and a rack of Low Healing Potions at 12. The clerk sits there from dawn to dusk; parties muster on the gravel and a few collectors sift the basket for rare cards. Two bowing imps wait just inside the doorway. Rockfalls in the gully are common after rain, and each falling stone lands with a small chime."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/00fbb09a-4e23-498e-83bc-c078ef6ca6f0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Regrettable Trap Corridor"
+        ]
       }
     }
   }

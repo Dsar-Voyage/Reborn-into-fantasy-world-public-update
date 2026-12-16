@@ -3,24 +3,32 @@
     "id": "Downhill Switchback Rails",
     "components": {
       "Area": {
-        "description": "The line drops through the mountain in steep switchbacks, rails bolted to the rock on pit-prop trestles over black drops. Carts rattle past at speed with nobody aboard, sparks streaming from their wheels, and each switch lever is marked in Clan runes and then corrected in chalk. The air is hot with iron dust, and every echo is a wheel. Lanterns hang from hooks on the pit-props, swinging.",
-        "paths": [
+        "parentLocation": "The Runaway Cart's Overtime Line"
+      },
+      "Name": {
+        "name": "Downhill Switchback Rails"
+      },
+      "Description": {
+        "text": "The line drops through the mountain in steep switchbacks, rails bolted to the rock on pit-prop trestles over black drops. Carts rattle past at speed with nobody aboard, sparks streaming from their wheels, and each switch lever is marked in Clan runes and then corrected in chalk. The air is hot with iron dust, and every echo is a wheel. Lanterns hang from hooks on the pit-props, swinging."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0d94bfa-69c5-4686-a2b4-f561e75412c5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Clocking-In Platform",
           "Junction Box Cavern"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e0d94bfa-69c5-4686-a2b4-f561e75412c5.png"
-          }
-        },
-        "name": "Downhill Switchback Rails"
+        ]
       }
     }
   }

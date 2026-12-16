@@ -3,24 +3,32 @@
     "id": "Drummers' Gallery",
     "components": {
       "Area": {
-        "description": "The long stone gallery is cut into the fort's seaward wall, open on one side to the sea through arches, so the beat carries across the water. Twelve great drums of red-painted wood and stretched hide stand in a row on timber stands, each with a numbered stool, and drummers in sleeveless tunics beat the squadron's oar rhythms in four-hour shifts: cruising time, battle time, ramming time and a slow funeral beat unused in years. A sand-glass and a brass gong mark the shift change, when the new drummer joins the beat before the old one stops. Hide patches, sticks and liniment fill a rack. The gallery shakes underfoot, conversation is by hand signal, and a visitor's heart soon falls into time with the drums and stays there.",
-        "paths": [
+        "parentLocation": "Drumrock Naval Station"
+      },
+      "Name": {
+        "name": "Drummers' Gallery"
+      },
+      "Description": {
+        "text": "The long stone gallery is cut into the fort's seaward wall, open on one side to the sea through arches, so the beat carries across the water. Twelve great drums of red-painted wood and stretched hide stand in a row on timber stands, each with a numbered stool, and drummers in sleeveless tunics beat the squadron's oar rhythms in four-hour shifts: cruising time, battle time, ramming time and a slow funeral beat unused in years. A sand-glass and a brass gong mark the shift change, when the new drummer joins the beat before the old one stops. Hide patches, sticks and liniment fill a rack. The gallery shakes underfoot, conversation is by hand signal, and a visitor's heart soon falls into time with the drums and stays there."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28f611fa-8207-40cd-a6c8-783f4a816ef8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Slipway",
           "Inspection Pier"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/28f611fa-8207-40cd-a6c8-783f4a816ef8.png"
-          }
-        },
-        "name": "Drummers' Gallery"
+        ]
       }
     }
   }

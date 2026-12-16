@@ -3,24 +3,32 @@
     "id": "Hunters' Blind",
     "components": {
       "Area": {
-        "description": "A stone hut stands on the ravine's south rim, built of red rock with a turf roof and a long slit window over the drop, meant to hide oni hunters from the hounds below. Inside are benches, spear racks, nets, a brazier, a booking book on a chain listing every day for the season, and a row of sake jars. The hunters who use the hut sing. A painted sign over the door, in a shape everyone understands, shows a finger to the lips, and is ignored. Every afternoon a row of hellhounds sits politely on the ledge below the window waiting for scraps, and at dusk a huge three-headed shadow joins them. A rope ladder drops from the rim to the ravine floor, and its last rung has been chewed.",
-        "paths": [
+        "parentLocation": "Hellhound Ravine"
+      },
+      "Name": {
+        "name": "Hunters' Blind"
+      },
+      "Description": {
+        "text": "A stone hut stands on the ravine's south rim, built of red rock with a turf roof and a long slit window over the drop, meant to hide oni hunters from the hounds below. Inside are benches, spear racks, nets, a brazier, a booking book on a chain listing every day for the season, and a row of sake jars. The hunters who use the hut sing. A painted sign over the door, in a shape everyone understands, shows a finger to the lips, and is ignored. Every afternoon a row of hellhounds sits politely on the ledge below the window waiting for scraps, and at dusk a huge three-headed shadow joins them. A rope ladder drops from the rim to the ravine floor, and its last rung has been chewed."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/840a42b5-c9dc-443a-b060-b568c1bd46ae.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Kennel Rocks",
           "Sulphur Spring"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/840a42b5-c9dc-443a-b060-b568c1bd46ae.png"
-          }
-        },
-        "name": "Hunters' Blind"
+        ]
       }
     }
   }

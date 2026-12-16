@@ -3,25 +3,33 @@
     "id": "Kennel Rocks",
     "components": {
       "Area": {
-        "description": "A long slope of tumbled red boulders on the ravine's shaded north wall is riddled with dens: dark gaps under slabs and caves worn smooth by generations of hounds, each mouth blackened by smoke and littered with gnawed bones and tufts of black fur. Hellhounds sleep in heaps in the rocks' warmth, from young (D) to grown (C), with the pack alphas (B) on the highest slabs. The air is hot and smoky, with the smell of singed hair. A heap of hounds can look like a pile of black rubble until it opens its eyes. Pups tumble at the den mouths in spring. Hunters who come here mean it, and those who mean it come in force, because a wakened kennel comes out all at once and the rocks echo every howl until it seems the mountain is barking.",
-        "paths": [
+        "parentLocation": "Hellhound Ravine"
+      },
+      "Name": {
+        "name": "Kennel Rocks"
+      },
+      "Description": {
+        "text": "A long slope of tumbled red boulders on the ravine's shaded north wall is riddled with dens: dark gaps under slabs and caves worn smooth by generations of hounds, each mouth blackened by smoke and littered with gnawed bones and tufts of black fur. Hellhounds sleep in heaps in the rocks' warmth, from young (D) to grown (C), with the pack alphas (B) on the highest slabs. The air is hot and smoky, with the smell of singed hair. A heap of hounds can look like a pile of black rubble until it opens its eyes. Pups tumble at the den mouths in spring. Hunters who come here mean it, and those who mean it come in force, because a wakened kennel comes out all at once and the rocks echo every howl until it seems the mountain is barking."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/54b78842-f4cb-4954-b5fa-76b7c30e9956.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Bone Ford",
           "Sulphur Spring",
           "Hunters' Blind"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/54b78842-f4cb-4954-b5fa-76b7c30e9956.png"
-          }
-        },
-        "name": "Kennel Rocks"
+        ]
       }
     }
   }

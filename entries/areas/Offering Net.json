@@ -3,24 +3,32 @@
     "id": "Offering Net",
     "components": {
       "Area": {
-        "description": "A wide net of knotted hemp hangs over the raft's south side between two poles, with its lower half trailing in brown water. Offerings go in it: fish, bread, coppers in a twist of reed, a flower, a ribbon, once a pair of spectacles. Below it, an eel swarm lives in the raft's shade and eats them, flowing up around the net in a silver knot, and a slate beside it records each offering and how fast it vanished. Coins sink and are collected by the priestess on Tenthday for the Church. A silver pilgrim's badge, old and fine, has hung in the mesh for two weeks without the eels touching it. Anyone leaning over too far to watch the eels feed ends up in the channel, and the eels are not particular.",
-        "paths": [
+        "parentLocation": "Floating Shrine of Small Tides"
+      },
+      "Name": {
+        "name": "Offering Net"
+      },
+      "Description": {
+        "text": "A wide net of knotted hemp hangs over the raft's south side between two poles, with its lower half trailing in brown water. Offerings go in it: fish, bread, coppers in a twist of reed, a flower, a ribbon, once a pair of spectacles. Below it, an eel swarm lives in the raft's shade and eats them, flowing up around the net in a silver knot, and a slate beside it records each offering and how fast it vanished. Coins sink and are collected by the priestess on Tenthday for the Church. A silver pilgrim's badge, old and fine, has hung in the mesh for two weeks without the eels touching it. Anyone leaning over too far to watch the eels feed ends up in the channel, and the eels are not particular."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34c57180-2e82-4400-9113-6c5d6829b947.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Prayer Raft",
           "Tide Bell"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/34c57180-2e82-4400-9113-6c5d6829b947.png"
-          }
-        },
-        "name": "Offering Net"
+        ]
       }
     }
   }

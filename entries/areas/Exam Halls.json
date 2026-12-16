@@ -3,24 +3,32 @@
     "id": "Exam Halls",
     "components": {
       "Area": {
-        "description": "The Exam Halls occupy a long colonnaded building of pale stone off the forum, with high windows, hundreds of numbered desks and a raised proctor's platform beside a person-high sand-glass. Candidates of every race and age sit the civil exam each season: law, arithmetic, Imperial history, an essay and the practical, which includes a queuing test in the courtyard. Proctors in black robes walk the aisles and confiscate whatever glows. Outside, stalls sell ink, candles and lucky charms, and families wait on the steps with food. Results go up on bronze boards at dawn and are read in silence.",
-        "paths": [
+        "parentLocation": "Valcastra"
+      },
+      "Name": {
+        "name": "Exam Halls"
+      },
+      "Description": {
+        "text": "The Exam Halls occupy a long colonnaded building of pale stone off the forum, with high windows, hundreds of numbered desks and a raised proctor's platform beside a person-high sand-glass. Candidates of every race and age sit the civil exam each season: law, arithmetic, Imperial history, an essay and the practical, which includes a queuing test in the courtyard. Proctors in black robes walk the aisles and confiscate whatever glows. Outside, stalls sell ink, candles and lucky charms, and families wait on the steps with food. Results go up on bronze boards at dawn and are read in silence."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11a1472b-cf46-4e67-9fed-7dfd553d8edb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Marble Forum",
           "Aqueduct Baths"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/11a1472b-cf46-4e67-9fed-7dfd553d8edb.png"
-          }
-        },
-        "name": "Exam Halls"
+        ]
       }
     }
   }

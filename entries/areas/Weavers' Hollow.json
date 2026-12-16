@@ -3,24 +3,32 @@
     "id": "Weavers' Hollow",
     "components": {
       "Area": {
-        "description": "The hollow tree stands on the gully's south wall, a living elven grave-tree whose trunk opens in a narrow arch above a ledge, reached by a root stair from the Cocoon Gallery and a rope from the Larder. Inside is a round room of polished heartwood, warm and dry, with a faint silver light leaking from a sealed knot in the wall. The dungeon keeps it as the Safe Room: spiders stop at the arch and leave. Parties sleep in hammocks strung between root-ribs, repair blades and carve their names in the outer bark beside centuries of older names in elven script. The silver knot hums softly on still nights, and a spider sometimes sits at the arch until dawn, as though listening.",
-        "paths": [
+        "parentLocation": "Silkdeep Gully"
+      },
+      "Name": {
+        "name": "Weavers' Hollow"
+      },
+      "Description": {
+        "text": "The hollow tree stands on the gully's south wall, a living elven grave-tree whose trunk opens in a narrow arch above a ledge, reached by a root stair from the Cocoon Gallery and a rope from the Larder. Inside is a round room of polished heartwood, warm and dry, with a faint silver light leaking from a sealed knot in the wall. The dungeon keeps it as the Safe Room: spiders stop at the arch and leave. Parties sleep in hammocks strung between root-ribs, repair blades and carve their names in the outer bark beside centuries of older names in elven script. The silver knot hums softly on still nights, and a spider sometimes sits at the arch until dawn, as though listening."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b0e6fbdc-d44b-491a-a67f-5b6b42e88e5b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cocoon Gallery",
           "Silk Larder"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b0e6fbdc-d44b-491a-a67f-5b6b42e88e5b.png"
-          }
-        },
-        "name": "Weavers' Hollow"
+        ]
       }
     }
   }

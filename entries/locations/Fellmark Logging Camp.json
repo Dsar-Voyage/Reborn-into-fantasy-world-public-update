@@ -3,50 +3,67 @@
     "id": "Fellmark Logging Camp",
     "components": {
       "Location": {
-        "name": "Fellmark Logging Camp",
-        "basicInfo": "Fellmark Logging Camp is a Kingdom timber camp on the southwestern edge of the Deep Wood Border, where the cut-over oak woods south of the tree line meet the last hedged fields. It lies 84 km west-southwest of Lindmere, three days on foot by the loggers' track; Cidermere is 69 km southeast, under two days by cart down the timber road to the North Royal Road; Thornwitch Cottage is 133 km east, four and a half days' walk into the Heartwood's edge, and Aurelis is about five and a half days by cart. Forty loggers, sawyers and teamsters live here from the thaw to the first snow under a Merchant's Guild timber license, and every season the camp is a few meters farther north than it was.\n\nA foreman runs it, a broad, tired man whose tin box of papers is the visible sign of his rule. The elves move the camp's boundary stones every night, so each morning the camp is in a different jurisdiction: on Kingdom days the foreman shows the Guild license, on Court days a Court pass, and on the days the stone puts the camp in the Courtesy, which belongs to nobody, he shows a polite letter he wrote himself, signed 'with respect, the camp'. He keeps all three dry and reads the stone before the weather. New hands learn their first night that arguing with the stone is like arguing with the tide, and that the Guild surveyor who tried it in spring now peels turnips in the cookhouse by choice, the only place in camp, he says, where nobody asks him what day it is.\n\nThe camp is a muddy yard of saw pits and log piles, a long log bunkhouse, an ox pen, a cookhouse with a tin chimney and, at the northern edge, a stump the width of a cart called The Last Stump, where the stone sits. Ox chains clank from dawn and the saws rasp until dusk. Oak goes south to Willowbank Wharf on ox carts and down the river to the capital.\n\nWages are 1 Gold a day with board; a guest bunk is 1 Gold, the cook's stew half a Gold a bowl, a sharpened axe hired out at 2 Gold a week. Guild requests on the cookhouse door pay E-rank rates, 20 to 50 Gold, to drive off goblin bands from the stumps to the southeast, to sit up for the forest wolves that come for the oxen, and to deal with walking saplings, which pull up their roots at night and wander into the saw pits. Most mornings Court rangers come out of the trees to read the stone and count the stumps aloud, their voices carrying to the loggers.\n\nThe people here include teamsters, sawyers with one ear for the saw and one for the trees, the cook, a half-elf tally-keeper who translates for the rangers at a copper a sentence, a Guild timber buyer every ten days, and the foreman, who greets every stranger by asking which day they think it is.",
-        "hiddenInfo": "Happening now: the Guild license covers the old woods south of the tree line, and the next oak stand north lies inside the Courtesy, where felling one tree is an act of war under the treaty both courts signed. An agent of the noble house that bankrolls the license arrived three days ago with a letter ordering the stand felled before the snow, and two of the foreman's Court passes were bought from a clerk at Lindmere's Exchange House for 50 Gold each and are forgeries. The foreman knows they are forgeries, keeps both in the box, and needs a fourth set of papers before the agent finds an axe crew willing to swing.\n\nStructurally, the elves do not move the stones. The camp's first oak, felled forty years ago where The Last Stump stands, put up a root sapling that learned to walk, and every night it carries the boundary stone back to its parent's stump, wherever the loggers have moved the stone, and sets it down with great care. The rangers saw it the first night, found this the most touching thing in a century and decided not to explain, partly because Court law protects a tree that tends its parent, and partly because watching the foreman read the stone each morning is the best entertainment on the Border. The sapling, now taller than a man, is the reason no walking sapling has ever hurt a logger here: they come to visit it.\n\nIn play: help the foreman draft papers that let him refuse the noble agent without losing the license; follow the stone at night and meet the sapling before the agent's crew finds it with an axe; trace the forged passes to the Exchange House clerk and decide who to tell, knowing the clerk's next customer is the noble agent himself.",
-        "x": -43,
-        "y": -12,
-        "radius": 2,
-        "region": "Deep Wood Border",
-        "complexityType": "simple",
+        "entryAreaId": "Sawpit Yard",
+        "parentRegion": "Deep Wood Border"
+      },
+      "Order": {
+        "order": 112
+      },
+      "Transform": {
+        "position": {
+          "x": -43,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Fellmark Logging Camp"
+      },
+      "Description": {
+        "text": "Fellmark Logging Camp is a Kingdom timber camp on the southwestern edge of the Deep Wood Border, where the cut-over oak woods south of the tree line meet the last hedged fields. It lies 84 km west-southwest of Lindmere, three days on foot by the loggers' track; Cidermere is 69 km southeast, under two days by cart down the timber road to the North Royal Road; Thornwitch Cottage is 133 km east, four and a half days' walk into the Heartwood's edge, and Aurelis is about five and a half days by cart. Forty loggers, sawyers and teamsters live here from the thaw to the first snow under a Merchant's Guild timber license, and every season the camp is a few meters farther north than it was.\n\nA foreman runs it, a broad, tired man whose tin box of papers is the visible sign of his rule. The elves move the camp's boundary stones every night, so each morning the camp is in a different jurisdiction: on Kingdom days the foreman shows the Guild license, on Court days a Court pass, and on the days the stone puts the camp in the Courtesy, which belongs to nobody, he shows a polite letter he wrote himself, signed 'with respect, the camp'. He keeps all three dry and reads the stone before the weather. New hands learn their first night that arguing with the stone is like arguing with the tide, and that the Guild surveyor who tried it in spring now peels turnips in the cookhouse by choice, the only place in camp, he says, where nobody asks him what day it is.\n\nThe camp is a muddy yard of saw pits and log piles, a long log bunkhouse, an ox pen, a cookhouse with a tin chimney and, at the northern edge, a stump the width of a cart called The Last Stump, where the stone sits. Ox chains clank from dawn and the saws rasp until dusk. Oak goes south to Willowbank Wharf on ox carts and down the river to the capital.\n\nWages are 1 Gold a day with board; a guest bunk is 1 Gold, the cook's stew half a Gold a bowl, a sharpened axe hired out at 2 Gold a week. Guild requests on the cookhouse door pay E-rank rates, 20 to 50 Gold, to drive off goblin bands from the stumps to the southeast, to sit up for the forest wolves that come for the oxen, and to deal with walking saplings, which pull up their roots at night and wander into the saw pits. Most mornings Court rangers come out of the trees to read the stone and count the stumps aloud, their voices carrying to the loggers.\n\nThe people here include teamsters, sawyers with one ear for the saw and one for the trees, the cook, a half-elf tally-keeper who translates for the rangers at a copper a sentence, a Guild timber buyer every ten days, and the foreman, who greets every stranger by asking which day they think it is."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Merchant's Guild"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 25
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: the Guild license covers the old woods south of the tree line, and the next oak stand north lies inside the Courtesy, where felling one tree is an act of war under the treaty both courts signed. An agent of the noble house that bankrolls the license arrived three days ago with a letter ordering the stand felled before the snow, and two of the foreman's Court passes were bought from a clerk at Lindmere's Exchange House for 50 Gold each and are forgeries. The foreman knows they are forgeries, keeps both in the box, and needs a fourth set of papers before the agent finds an axe crew willing to swing.\n\nStructurally, the elves do not move the stones. The camp's first oak, felled forty years ago where The Last Stump stands, put up a root sapling that learned to walk, and every night it carries the boundary stone back to its parent's stump, wherever the loggers have moved the stone, and sets it down with great care. The rangers saw it the first night, found this the most touching thing in a century and decided not to explain, partly because Court law protects a tree that tends its parent, and partly because watching the foreman read the stone each morning is the best entertainment on the Border. The sapling, now taller than a man, is the reason no walking sapling has ever hurt a logger here: they come to visit it.\n\nIn play: help the foreman draft papers that let him refuse the noble agent without losing the license; follow the stone at night and meet the sapling before the agent's crew finds it with an axe; trace the forged passes to the Exchange House clerk and decide who to tell, knowing the clerk's next customer is the noble agent himself."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed87f267-165a-4b7c-bbc0-32b48d6077fa.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 25
+      },
+      "VisualTags": {
+        "tags": [
           "muddy logging yard with saw pits",
           "ox carts stacked with oak logs",
           "long log bunkhouse with a tin chimney",
           "giant stump with a boundary stone",
           "wall of ancient trees beyond the stumps"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed87f267-165a-4b7c-bbc0-32b48d6077fa.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Sawpit Yard": true,
-          "Bunkhouse": true,
-          "The Last Stump": true
-        }
+        ]
       },
-      "Order": {
-        "order": 112
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Merchant's Guild"
+        ]
       }
     }
   }

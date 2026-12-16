@@ -3,24 +3,32 @@
     "id": "Spice Hold",
     "components": {
       "Area": {
-        "description": "The ship's great hold is a long timber cavern reached through the open main hatch by the weighted rope and lit only by green light from above and divers' glow-stones. Split pepper sacks are heaped along both sides, and every movement raises clouds of brown dust that hang in the water and sting the eyes like smoke. Intact sacks lie deeper, under fallen deck beams. Dog-sized D-rank kraken spawn hunt among the sacks, flickering from brown to white, and giant crabs pick at the frames. Divers work in pairs with a rope to the hatch, a net bag and a knife, while raised sacks are hauled up on a line. Visibility is an arm's length in the pepper, and a diver who sneezes underwater wastes a whole breath.",
-        "paths": [
+        "parentLocation": "The Pepper Wreck"
+      },
+      "Name": {
+        "name": "Spice Hold"
+      },
+      "Description": {
+        "text": "The ship's great hold is a long timber cavern reached through the open main hatch by the weighted rope and lit only by green light from above and divers' glow-stones. Split pepper sacks are heaped along both sides, and every movement raises clouds of brown dust that hang in the water and sting the eyes like smoke. Intact sacks lie deeper, under fallen deck beams. Dog-sized D-rank kraken spawn hunt among the sacks, flickering from brown to white, and giant crabs pick at the frames. Divers work in pairs with a rope to the hatch, a net bag and a knife, while raised sacks are hauled up on a line. Visibility is an arm's length in the pepper, and a diver who sneezes underwater wastes a whole breath."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/610fc2e8-97e4-43b7-948c-006b05be2f9d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Masthead Buoy",
           "Kraken Nursery"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/610fc2e8-97e4-43b7-948c-006b05be2f9d.png"
-          }
-        },
-        "name": "Spice Hold"
+        ]
       }
     }
   }

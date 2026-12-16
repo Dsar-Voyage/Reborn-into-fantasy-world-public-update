@@ -3,24 +3,32 @@
     "id": "Oyster Beds",
     "components": {
       "Area": {
-        "description": "A broad, sandy chamber opens beneath a ceiling of lacy coral through which sunlight can fall in moving nets, its floor covered in rows of gray oyster beds like cobbles. Giant crabs, E rank, patrol the rows and attack anyone opening an oyster; a few oysters hold pearls, most hold nothing, and a few hold a needle urchin. A small pearl sells for 10 Gold, a fine one for 50, less the Court's tithe of a tenth. Merfolk pearl wardens sometimes dive to count beds. Sea-grass grows between the rows. Opening an oyster takes a knife and a moment, and the sound draws the crabs. Rows near the chamber's south wall have pearls that are faintly blue and warm to the touch, and the pearls are bigger every month.",
-        "paths": [
+        "parentLocation": "The Coral Maze"
+      },
+      "Name": {
+        "name": "Oyster Beds"
+      },
+      "Description": {
+        "text": "A broad, sandy chamber opens beneath a ceiling of lacy coral through which sunlight can fall in moving nets, its floor covered in rows of gray oyster beds like cobbles. Giant crabs, E rank, patrol the rows and attack anyone opening an oyster; a few oysters hold pearls, most hold nothing, and a few hold a needle urchin. A small pearl sells for 10 Gold, a fine one for 50, less the Court's tithe of a tenth. Merfolk pearl wardens sometimes dive to count beds. Sea-grass grows between the rows. Opening an oyster takes a knife and a moment, and the sound draws the crabs. Rows near the chamber's south wall have pearls that are faintly blue and warm to the touch, and the pearls are bigger every month."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bc480fd-40b3-4ccc-a9e4-e0ac42bf233a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Brain Coral Halls",
           "Giant Clam Throne"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bc480fd-40b3-4ccc-a9e4-e0ac42bf233a.png"
-          }
-        },
-        "name": "Oyster Beds"
+        ]
       }
     }
   }

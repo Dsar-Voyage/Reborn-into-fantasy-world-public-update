@@ -3,24 +3,32 @@
     "id": "Waterwheel Mill",
     "components": {
       "Area": {
-        "description": "A tall, creaking timber mill stands at the valley's head, where the brook comes down over stones, with a great overshot wheel, green with moss, turning slowly under a mill race, a yard full of flour sacks and a stout gate with a painted sign: No Visitors. Especially Not Heroes. The miller, a retired Hero, grinds flour and refuses all callers, leaving sacks at the gate chalked 1 Gold each. Behind the mill, a stone table under an apple tree holds a chessboard with a game always in progress, while a sword hangs inside the mill door, rusty on purpose. Walking through the gate uninvited is not forbidden but has never ended well, and the brook below the wheel is fast and deep.",
-        "paths": [
+        "parentLocation": "Slowbrook Valley"
+      },
+      "Name": {
+        "name": "Waterwheel Mill"
+      },
+      "Description": {
+        "text": "A tall, creaking timber mill stands at the valley's head, where the brook comes down over stones, with a great overshot wheel, green with moss, turning slowly under a mill race, a yard full of flour sacks and a stout gate with a painted sign: No Visitors. Especially Not Heroes. The miller, a retired Hero, grinds flour and refuses all callers, leaving sacks at the gate chalked 1 Gold each. Behind the mill, a stone table under an apple tree holds a chessboard with a game always in progress, while a sword hangs inside the mill door, rusty on purpose. Walking through the gate uninvited is not forbidden but has never ended well, and the brook below the wheel is fast and deep."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/396bc828-8710-40da-bc49-b89fd9842b91.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Valley Road",
           "Hot Spring Cowshed"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/396bc828-8710-40da-bc49-b89fd9842b91.png"
-          }
-        },
-        "name": "Waterwheel Mill"
+        ]
       }
     }
   }

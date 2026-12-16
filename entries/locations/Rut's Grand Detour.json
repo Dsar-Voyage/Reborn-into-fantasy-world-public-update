@@ -3,51 +3,63 @@
     "id": "Rut's Grand Detour",
     "components": {
       "Location": {
-        "name": "Rut's Grand Detour",
-        "basicInfo": "Rut's Grand Detour is a Pop-Up Dungeon that appears across the south Royal Road, about a day's walk southwest of Aurelis, and belongs to Rut, the grumpy lesser god of potholes, who apparently felt the road's potholes were not being taken seriously and arranged a limited-time event to make the point. When it opens, a System window appears in front of every traveler in the Crown Heartland, announcing [Limited-Time Dungeon: Rut's Grand Detour], with a countdown underneath and a recommended level that seems to have been chosen by looking at whoever was closest.\n\nThe road is closed for the duration, with a striped barrier stopping traffic at the Road Closed Barrier, beyond which the cobbles slope down into the Pothole Shafts and the Contraflow Lanes, past a Tea Cart Lay-By where the dungeon allows a tea break, and end at the Great Pothole, where the Gravel Glutton lives. The Guild sends a clerk with a folding stool and a sign-up sheet, the dungeon registrar keeps the dive log, and the first party to beat the boss collects a first-clear bounty at the Guild counter in Aurelis. When the event timer reaches zero the barrier lifts, the road is a road again, and anyone still underground is shown out to the barrier with a bow and whatever they were holding.\n\nThe Knight Order's road wardens hate it; Pointer, god of signposts, has filed a complaint about every sign inside, and a tea cart owner from Aurelis now follows the barrier wherever it goes up and does excellent business.",
-        "hiddenInfo": "Happening now: The Royal Road is open, a striped barrier leans in the hedge where the last event left it, and the cobbles over the old crater sit a finger's width higher than the rest. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Road Closed Barrier with what they carry. The dungeon's monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log floor by floor (7 in all) and pays the first-clear bounty at the counter.",
-        "x": -18,
-        "y": -43,
-        "radius": 5,
-        "region": "Crown Heartland",
-        "complexityType": "complex",
+        "entryAreaId": "Road Closed Barrier",
+        "parentRegion": "Crown Heartland"
+      },
+      "Order": {
+        "order": 213
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": -43
+        }
+      },
+      "Name": {
+        "name": "Rut's Grand Detour"
+      },
+      "Description": {
+        "text": "Rut's Grand Detour is a Pop-Up Dungeon that appears across the south Royal Road, about a day's walk southwest of Aurelis, and belongs to Rut, the grumpy lesser god of potholes, who apparently felt the road's potholes were not being taken seriously and arranged a limited-time event to make the point. When it opens, a System window appears in front of every traveler in the Crown Heartland, announcing [Limited-Time Dungeon: Rut's Grand Detour], with a countdown underneath and a recommended level that seems to have been chosen by looking at whoever was closest.\n\nThe road is closed for the duration, with a striped barrier stopping traffic at the Road Closed Barrier, beyond which the cobbles slope down into the Pothole Shafts and the Contraflow Lanes, past a Tea Cart Lay-By where the dungeon allows a tea break, and end at the Great Pothole, where the Gravel Glutton lives. The Guild sends a clerk with a folding stool and a sign-up sheet, the dungeon registrar keeps the dive log, and the first party to beat the boss collects a first-clear bounty at the Guild counter in Aurelis. When the event timer reaches zero the barrier lifts, the road is a road again, and anyone still underground is shown out to the barrier with a bow and whatever they were holding.\n\nThe Knight Order's road wardens hate it; Pointer, god of signposts, has filed a complaint about every sign inside, and a tea cart owner from Aurelis now follows the barrier wherever it goes up and does excellent business."
+      },
+      "Place": {},
+      "Discovery": {
+        "hidden": true,
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 100
-        },
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "Happening now: The Royal Road is open, a striped barrier leans in the hedge where the last event left it, and the cobbles over the old crater sit a finger's width higher than the rest. Between events there is nothing here to enter. In play: the dungeon appears only when the System announces it, never because the party asks for it. The System sizes each event to the party, gives it one Event Bonus and one Event Rule, and closes it when the timer reaches zero, setting anyone inside down at the Road Closed Barrier with what they carry. The dungeon's monsters and boss are made fresh for every event, and the Guild's dungeon registrar keeps the dive log floor by floor (7 in all) and pays the first-clear bounty at the counter."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b580d5a-a61e-443c-883c-38239e77a195.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 100
+      },
+      "VisualTags": {
+        "tags": [
           "striped road barrier over sloping cobbles",
           "iron rungs down a deep pothole shaft",
           "two-lane cobbled tunnel with painted cones",
           "tea cart under a flowering hedge in stone",
           "vast gravel crater ringed with leaning signs"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b580d5a-a61e-443c-883c-38239e77a195.png"
-          }
-        },
-        "hidden": true,
-        "initialKnown": false,
-        "areas": {
-          "Road Closed Barrier": true,
-          "Pothole Shafts": true,
-          "Contraflow Lanes": true,
-          "Tea Cart Lay-By": true,
-          "The Great Pothole": true
-        }
+        ]
       },
-      "Order": {
-        "order": 213
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

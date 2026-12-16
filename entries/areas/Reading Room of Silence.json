@@ -3,25 +3,33 @@
     "id": "Reading Room of Silence",
     "components": {
       "Area": {
-        "description": "The reading room on the tenth floor is domed, round and high, with long polished black tables, green-shaded lamps in rows and a gallery of shelves around the dome. Every sound is louder here: a page turned, a breath, a buckle. Any noise above a whisper summons the shushing guardians, stone golems (A) shaped like tall robed figures with a finger to their lips, who step out of wall alcoves and silence the noisy with a stone hand. They cannot be hurt by sound magic and do not hurry. Parties cross in felt overshoes, holding their breath, and the bravest sit to read, because the books on these tables are the dungeon's best. A sign above the door in a shape everyone understands shows a crossed-out mouth.",
-        "paths": [
+        "parentLocation": "The Endless Stacks"
+      },
+      "Name": {
+        "name": "Reading Room of Silence"
+      },
+      "Description": {
+        "text": "The reading room on the tenth floor is domed, round and high, with long polished black tables, green-shaded lamps in rows and a gallery of shelves around the dome. Every sound is louder here: a page turned, a breath, a buckle. Any noise above a whisper summons the shushing guardians, stone golems (A) shaped like tall robed figures with a finger to their lips, who step out of wall alcoves and silence the noisy with a stone hand. They cannot be hurt by sound magic and do not hurry. Parties cross in felt overshoes, holding their breath, and the bravest sit to read, because the books on these tables are the dungeon's best. A sign above the door in a shape everyone understands shows a crossed-out mouth."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69fa36e6-c3d0-4193-a6bb-55db83ac21d6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grimoire Aisles",
           "Overdue Archive",
           "Study Carrel"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/69fa36e6-c3d0-4193-a6bb-55db83ac21d6.png"
-          }
-        },
-        "name": "Reading Room of Silence"
+        ]
       }
     }
   }

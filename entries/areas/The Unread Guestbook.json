@@ -3,24 +3,32 @@
     "id": "The Unread Guestbook",
     "components": {
       "Area": {
-        "description": "A wooden box with a pitched lid stands on a post at the clearing's edge, painted green long ago and patched with tin, and holds a cracked brown-leather guestbook, a pencil on a string and a stub of sealing wax. Three centuries of entries fill eleven pages: a few scholars' notes on the misspelling, a knight's prayer, a child's drawing of a sword, a pair of initials in a heart, and on the very first page a long entry in a faded, uneven hand, which the caretakers have never let a visitor turn back to. A sign on the lid, in the caretaker's careful letters, reads 'Please sign. You will be the first this decade.' Rain gets into the box every spring, and the first page has been carefully dried by hand many times.",
-        "paths": [
+        "parentLocation": "Grave of the Third Hero"
+      },
+      "Name": {
+        "name": "The Unread Guestbook"
+      },
+      "Description": {
+        "text": "A wooden box with a pitched lid stands on a post at the clearing's edge, painted green long ago and patched with tin, and holds a cracked brown-leather guestbook, a pencil on a string and a stub of sealing wax. Three centuries of entries fill eleven pages: a few scholars' notes on the misspelling, a knight's prayer, a child's drawing of a sword, a pair of initials in a heart, and on the very first page a long entry in a faded, uneven hand, which the caretakers have never let a visitor turn back to. A sign on the lid, in the caretaker's careful letters, reads 'Please sign. You will be the first this decade.' Rain gets into the box every spring, and the first page has been carefully dried by hand many times."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1aa5ce65-de11-4507-a602-bc8e433b92aa.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Mossy Stone",
           "Caretaker's Bench"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1aa5ce65-de11-4507-a602-bc8e433b92aa.png"
-          }
-        },
-        "name": "The Unread Guestbook"
+        ]
       }
     }
   }

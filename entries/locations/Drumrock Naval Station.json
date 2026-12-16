@@ -3,49 +3,66 @@
     "id": "Drumrock Naval Station",
     "components": {
       "Location": {
-        "name": "Drumrock Naval Station",
-        "basicInfo": "Drumrock Naval Station is a legion galley base on a rock island in the Confederacy's coastal waters, about 95 km south of Portamarra: half a day by galley, or a long morning with a following wind. Old Vessaro lies a day northwest, the Lashed Fleet half a day south, and the Pepper Wreck half a day southwest, and every pepper trader on the run east to Port Town Marisol passes within hail. The island is a kilometer-long hump of black rock with a stone fort on its back, a slipway on its sheltered side and a lighthouse on its seaward end, growing nothing but lichen and discipline. The legion's supply galley comes out from Portamarra every third day with water, bread and mail, and takes passengers for 3 Gold if they can answer the forty questions before it sails.\n\nA station prefect of the legion commands the station, with three hundred marines, two squadrons of red-sailed patrol galleys with numbered oars, a yard of shipwrights and the Drummers' Gallery, where the drummers who set the oar rhythm for every galley in the squadron practice in shifts. They have practiced day and night for sixty years; the beat carries to the coast on still nights, Portamarra's mothers rock babies to sleep by it, and the last time it stopped, for a funeral, half the coast woke thinking there was an invasion.\n\nThe station is famous for its boarding inspections. Every hull that passes without Confederacy colors, and many that pass with them, is boarded by a party from the Inspection Pier with boarding hooks, clipboards and the printed short form of forty questions, from 'Name of vessel' to 'Do you intend to be a pirate today'. The forty-first question, 'Why?', is optional, and printed in smaller letters. Wrong answers are fined 1 Gold each, a full inspection takes two hours, and captains on the Marisol run build the time into their sailing schedules. The rare visitors to the island are asked the forty questions too.\n\nThe station sells little: a bowl of fish stew and a cup of watered wine at the canteen for 1 Gold to boarded crews, a bunk in the visitors' block for 2, and repairs at legion rates to ships that answer well. The Guild posts work through the prefect: kraken spawn (D) culled around the moorings at 30 Gold a head, and marines' escort work for League couriers. Visitors meet marines in red tunics, drummers with forearms like hawsers, shipwrights covered in tar, boarded merchant captains waiting in a sullen row, and a legion clerk who grades the boarding parties on how many questions they finish. The running gag is the drum: nobody on Drumrock has heard silence, and recruits on leave cannot sleep without someone tapping on the wall. Retired drummers in Portamarra keep time with their spoons at dinner without noticing.",
-        "hiddenInfo": "Happening now: a week ago the patrol galley Fourth of the Second Squadron rowed into the slipway on a calm morning, all forty-eight numbered oars in perfect time and nobody aboard. The prefect has put it under guard, convened a court of inquiry and drafted letters telling forty-eight families that their sailors are lost at sea. This morning a fishing boat from the Lashed Fleet brought a letter for the prefect, signed by all forty-eight, asking for their back pay and their union cards to be recognized. The letter lies unopened, not having been delivered on the correct form, and the court of inquiry sits tomorrow at the noon gong regardless.\n\nStructural: the crew walked off at the Lashed Fleet to join the Saltwind Captains' Union, which offered overtime, a rum ration and a grievance procedure, and set the galley rowing home out of politeness. It rowed itself: sixty years of drumming have soaked the squadron's oars with the beat until they row on their own when they hear it, and the prefect has not realized the drums can move empty ships, an ability the legion would call a weapon and the union a strike-breaker. The galley's log also lists a passenger taken aboard at Old Vessaro, 'one hero, summoned, sealed orders', who did not walk off with the crew and is not aboard.\n\nIn play: carry the crew's letter to the prefect on the proper form and negotiate; find the summoned hero, who left the galley somewhere between Vessaro and the fleet; or stop the drums for one night, and see what the coast does.\n\nDrumrock sends out the legion galleys that carry summoned heroes between the cities by sea, so no road census records them.",
-        "x": 22,
-        "y": 27,
-        "radius": 2,
-        "region": "Confederacy Coastal Waters",
-        "complexityType": "simple",
+        "entryAreaId": "Drummers' Gallery",
+        "parentRegion": "Confederacy Coastal Waters"
+      },
+      "Order": {
+        "order": 76
+      },
+      "Transform": {
+        "position": {
+          "x": 22,
+          "y": 27
+        }
+      },
+      "Name": {
+        "name": "Drumrock Naval Station"
+      },
+      "Description": {
+        "text": "Drumrock Naval Station is a legion galley base on a rock island in the Confederacy's coastal waters, about 95 km south of Portamarra: half a day by galley, or a long morning with a following wind. Old Vessaro lies a day northwest, the Lashed Fleet half a day south, and the Pepper Wreck half a day southwest, and every pepper trader on the run east to Port Town Marisol passes within hail. The island is a kilometer-long hump of black rock with a stone fort on its back, a slipway on its sheltered side and a lighthouse on its seaward end, growing nothing but lichen and discipline. The legion's supply galley comes out from Portamarra every third day with water, bread and mail, and takes passengers for 3 Gold if they can answer the forty questions before it sails.\n\nA station prefect of the legion commands the station, with three hundred marines, two squadrons of red-sailed patrol galleys with numbered oars, a yard of shipwrights and the Drummers' Gallery, where the drummers who set the oar rhythm for every galley in the squadron practice in shifts. They have practiced day and night for sixty years; the beat carries to the coast on still nights, Portamarra's mothers rock babies to sleep by it, and the last time it stopped, for a funeral, half the coast woke thinking there was an invasion.\n\nThe station is famous for its boarding inspections. Every hull that passes without Confederacy colors, and many that pass with them, is boarded by a party from the Inspection Pier with boarding hooks, clipboards and the printed short form of forty questions, from 'Name of vessel' to 'Do you intend to be a pirate today'. The forty-first question, 'Why?', is optional, and printed in smaller letters. Wrong answers are fined 1 Gold each, a full inspection takes two hours, and captains on the Marisol run build the time into their sailing schedules. The rare visitors to the island are asked the forty questions too.\n\nThe station sells little: a bowl of fish stew and a cup of watered wine at the canteen for 1 Gold to boarded crews, a bunk in the visitors' block for 2, and repairs at legion rates to ships that answer well. The Guild posts work through the prefect: kraken spawn (D) culled around the moorings at 30 Gold a head, and marines' escort work for League couriers. Visitors meet marines in red tunics, drummers with forearms like hawsers, shipwrights covered in tar, boarded merchant captains waiting in a sullen row, and a legion clerk who grades the boarding parties on how many questions they finish. The running gag is the drum: nobody on Drumrock has heard silence, and recruits on leave cannot sleep without someone tapping on the wall. Retired drummers in Portamarra keep time with their spoons at dinner without noticing."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "factions": [
-          "Imperial Confederacy"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 30
-        },
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Happening now: a week ago the patrol galley Fourth of the Second Squadron rowed into the slipway on a calm morning, all forty-eight numbered oars in perfect time and nobody aboard. The prefect has put it under guard, convened a court of inquiry and drafted letters telling forty-eight families that their sailors are lost at sea. This morning a fishing boat from the Lashed Fleet brought a letter for the prefect, signed by all forty-eight, asking for their back pay and their union cards to be recognized. The letter lies unopened, not having been delivered on the correct form, and the court of inquiry sits tomorrow at the noon gong regardless.\n\nStructural: the crew walked off at the Lashed Fleet to join the Saltwind Captains' Union, which offered overtime, a rum ration and a grievance procedure, and set the galley rowing home out of politeness. It rowed itself: sixty years of drumming have soaked the squadron's oars with the beat until they row on their own when they hear it, and the prefect has not realized the drums can move empty ships, an ability the legion would call a weapon and the union a strike-breaker. The galley's log also lists a passenger taken aboard at Old Vessaro, 'one hero, summoned, sealed orders', who did not walk off with the crew and is not aboard.\n\nIn play: carry the crew's letter to the prefect on the proper form and negotiate; find the summoned hero, who left the galley somewhere between Vessaro and the fleet; or stop the drums for one night, and see what the coast does.\n\nDrumrock sends out the legion galleys that carry summoned heroes between the cities by sea, so no road census records them."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36a0ec81-79a5-4cc1-bb5b-dcc5e234f7cd.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 30
+      },
+      "VisualTags": {
+        "tags": [
           "black rock island with a stone fort",
           "red-sailed galleys on a slipway",
           "drummers beating in a stone gallery",
           "boarding party with clipboards"
-        ],
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36a0ec81-79a5-4cc1-bb5b-dcc5e234f7cd.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Drummers' Gallery": true,
-          "Slipway": true,
-          "Inspection Pier": true
-        }
+        ]
       },
-      "Order": {
-        "order": 76
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Confederacy"
+        ]
       }
     }
   }

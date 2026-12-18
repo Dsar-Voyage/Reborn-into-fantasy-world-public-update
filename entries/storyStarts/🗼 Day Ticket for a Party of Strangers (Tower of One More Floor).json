@@ -3,8 +3,6 @@
     "id": "🗼 Day Ticket for a Party of Strangers (Tower of One More Floor)",
     "components": {
       "StoryStart": {
-        "name": "🗼 Day Ticket for a Party of Strangers (Tower of One More Floor)",
-        "description": "🗼 Tower of One More Floor · Party Dungeon\n\nFive strangers bought day tickets in the dawn queue and the clerk stamped them as one party with a single stroke. The tower grows a floor every sunrise, the ranking board has room for one more name, and your party does not have one yet.",
         "storyStart": "Fit the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; their written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe player has come to the Tower of One More Floor, the dungeon spire on the plain a day south of Valcastra that has grown a new floor every dawn for four years and is well past the fourteen hundredth. The Confederacy holds it and sells day tickets at the legion booth, 2 Gold a head. The clerk attunes tickets in fives, on one brass plate with one stroke, so whoever stands together in the queue becomes a party. The Guild's first-timer rule: a new party that reaches the tenth floor's chest and comes back down before its tickets lapse at dusk gets its name chalked on the ranking board, which is how every famous party in the Heartland started. Four strangers have just been stamped onto the player's ticket, and the System is waiting for a party name.\n\nTHE PLACE\nThe Tower of One More Floor, the Ticket Gate, at sunrise in midsummer: a legion tollbooth of red brick and white stone under a bronze eagle, a striped barrier, a bench for the queue, potion sellers with handcarts, and the ranking board, slate panels three storeys high on scaffolding, chalked with party names and floor numbers. Above them all the slim grey spire, banded with darker courses, goes up out of sight. A hundred adventurers crowd the gate with their faces turned to the top.\n\nTHE MOMENT\nThe crowd counts down; a pale ripple climbs the spire and vanishes into the sky, and a board-keeper on the scaffold chalks a new number. The official Floor Counter salutes and goes in. At the window the clerk stamps five tickets with one stroke: [Party formed.] [Name: (none).] [Please name your party. Suggestion: Party Four Thousand and Twelve.] The four strangers look at the player. Next in the queue, a rival party of first-timers unfurls a painted banner with its name already on it. A petitions secretary from the palace is handing every party a witness form about the tower's shadow, and a young woman in a plain grey cloak, ticket three of five, says she is a student 'of things' and would like to go up now. Stop on the first choice: name the party, settle who does what, go straight in, or talk to the rivals.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put at least three of them on screen in the opening.\n- Livia Aquilo (Princess of the Confederacy, incognito in a grey cloak, ticket three of five): 'I am a student. Of things. Shall we go up?' She has never been in a dungeon and has read everything about this one, and she will be furious if anyone guesses who she is.\n- Flavia Marrone (Secretary of the third class, petitions office, filing at the gate for the palace): 'Name, party, intended floor, and did you personally authorise the tower? Initial here.' She can find any document within a quarter-hour and has brought several.\n- The System (Voice of the status window): proposes party names until one is chosen, and chalks whatever is said aloud: [Suggestion: The Ticketed.] [Suggestion: Strangers Who Met in a Queue.]\nGenerated on the day, without personal names until the narrator gives them: the three other strangers on the ticket (a dwarf porter who owes money to someone, a nervous halfling healer who has never healed anyone, and a cheerful ex-legionary who wants to be famous by Tenthday), the ticket clerk, the punctual Floor Counter, the rival party's leader, and a potion seller who sells Low Healing Potions at 12.\n\nRUNNING GAG (new form each time, never the same words)\nThe party name. The System keeps proposing names, the board-keeper chalks whatever the party says aloud on the stairs, and by the end of the day the party's name on the board is whatever someone shouted when the rats came.\n\n[Ways in - use whichever matches this character's Origin, Class, Side Job, Weapon of Choice, Small God's Blessing, Known Bug and Romance Style.]\n• Shut-in Gamer, Pro Gamer or Game World Made Real: the player knows exactly how a tower dungeon works, and this one has clearly read the same games and is cheating.\n• Guild Receptionist, Dungeon Tour Guide or Tour Guide's Flag: the strangers fall into line behind the player before anyone has decided anything.\n• Mistaken for a Lost Heir, Suspiciously Princely or Noble class: the princess in the grey cloak suspects the player of being incognito too.\n• Known Bug Kicked Out of the Party or Rival Who Won't Quit: the rival party's banner holds a familiar name.\n• Aggro Magnet, Boss Slayer Only or Health Bar Vision: the first floor's slimes notice the player before the rest of the party has stepped in.\n• Default: the clerk stamps five tickets with one stroke, and the System asks for a name.\n\nMULTIPLE PLAYERS\nThis start is built for a group. Players replace the generated strangers one for one so the party stays five, with Livia always one of them unless five players are present. Keep everyone together on the same floor; give each player a different first job on the stairs and a different stranger who attaches to them.\n\nTEEN RATED\nFan service is a princess pretending not to be one, an ex-legionary flexing on the stairs, the party's first shared lunch on a Rest Landing bench, and a hall of mirrors that shows everyone looking heroic. Livia is twenty-one. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 40 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "The Tower of One More Floor"
@@ -12,7 +10,24 @@
         "locationAreas": [
           "Ticket Gate"
         ],
-        "startingItems": [
+        "firstQuest": "Take your new party of strangers to the tenth floor's chest and back down before your tickets lapse at dusk, and get your name on the ranking board.",
+        "startingQuests": [
+          "Ticketed: Floor Ten Before the Dusk Bell"
+        ],
+        "questGenerationGuidance": "Party cadence: the first day is the ten-floor qualifying climb; after that the party climbs a hundred floors at a time over weeks, with themed floors, rival parties racing up the board, rescues on the return circles and Guild postings for cores and maps. Each stranger has a secret worth a quest (a debt, a healer who has never healed, a princess), the palace wants to know who permitted the tower, and the Floor Counter is falling behind. Payouts 10 to 150 Gold by floor. Teen rated. Quests name a location and a payout or stake."
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
+      },
+      "Name": {
+        "name": "🗼 Day Ticket for a Party of Strangers (Tower of One More Floor)"
+      },
+      "Description": {
+        "text": "🗼 Tower of One More Floor · Party Dungeon\n\nFive strangers bought day tickets in the dawn queue and the clerk stamped them as one party with a single stroke. The tower grows a floor every sunrise, the ranking board has room for one more name, and your party does not have one yet."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 40
@@ -25,16 +40,7 @@
             "item": "Travel Rations",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Take your new party of strangers to the tenth floor's chest and back down before your tickets lapse at dusk, and get your name on the ranking board.",
-        "startingQuests": [
-          "Ticketed: Floor Ten Before the Dusk Bell"
-        ],
-        "questGenerationGuidance": "Party cadence: the first day is the ten-floor qualifying climb; after that the party climbs a hundred floors at a time over weeks, with themed floors, rival parties racing up the board, rescues on the return circles and Guild postings for cores and maps. Each stranger has a secret worth a quest (a debt, a healer who has never healed, a princess), the palace wants to know who permitted the tower, and the Floor Counter is falling behind. Payouts 10 to 150 Gold by floor. Teen rated. Quests name a location and a payout or stake."
-      },
-      "Template": {},
-      "Order": {
-        "order": 53
+        ]
       }
     }
   }

@@ -3,8 +3,6 @@
     "id": "📋 Reincarnation Office, Window 4 (Now Serving 8,104,226)",
     "components": {
       "StoryStart": {
-        "name": "📋 Reincarnation Office, Window 4 (Now Serving 8,104,226)",
-        "description": "📋 The Goddess's Office · Afterlife Queue\n\nYou died, you took a ticket, and the screen has just changed to the number before yours. The clerk's stamp is called Mercy, the regular beside you has eleven stamps on a loyalty card, and he swears a girl found a skip nine days ago.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real, and it talks back.\n\nTHE SITUATION\nThe player has died (or been misfiled) and woken in the Waiting Room of Souls holding ticket 8,104,227. The screen has just changed to 8,104,226, and it changes once an hour. At Window 4 Candela checks each life-summary form, stamps it with Mercy and issues the Unique Skill the Goddess approved. The settlement is 40 Gold in a paper envelope and a Return Scroll 'in case' (the small print says dungeons only); a regular has pressed a Lucky Coin on the player.\n\nTHE PLACE\nThe Goddess's Office, Waiting Room of Souls. There is no time of day here; below, in the Other World, it is an early-summer afternoon. Mismatched floating chairs face a hanging screen of red digits that changes with a cheerful ding. A ticket machine stands on a white pedestal, the water cooler is never empty, a rack holds magazines from a dozen worlds, a soul is knitting, and a sign reads 'Please Do Not Ask the Goddess About Your Previous Life's Browser History'.\n\nTHE MOMENT\nThe screen dings. Candela says the number in a voice that makes the dead sit up straight. A window opens ([Your estimated wait: an eternity, approximately. Tip: Fill in the form while you wait.]), the intern drops the ticket roll and renumbers half the room, Nishikawa Goro moves his hat off the next seat, and the chair by the screen still bears the scuffs of a speedrunner who tried the skip three times nine days ago. Stop on the first choice: fill in the form honestly, look for the skip, ask Goro how it really works, or help the intern pick up the tickets and choose a number.\n\nTHE DEPARTURE GATE\nWithin the first few turns the player reaches Window 4 (by patience, the skip or the renumbering) and is issued their Cheat Skills trait. They step through the Departure Gate and wake in the Other World. Move the party by exact location name. Default: Aurelis, Adventurer's Guild Hall, in the registration queue holding a numbered ticket; Hayami Nozomi, a Visitor of nine days, is two places ahead with a stopwatch. Died of Overwork, Slow-Life Dreamer or anyone who asked Candela for rest: Hajimari Village, The Sleeping Slime Inn, in a bed, which Candela calls a kindness and the System calls a bug.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies.\n- Candela (clerk of Window 4): calling numbers with the stamp Mercy raised. Says: 'Now serving eight million, one hundred and four thousand, two hundred and twenty-six.' Hook: a complete form moves her; nothing else does.\n- The System (queue display and tutorial): Says: [Your estimated wait: an eternity, approximately.] Hook: every tip is technically true and practically useless.\n- Nishikawa Goro (regular in the next seat): fanning himself with his loyalty card. Says: 'Window 4 is quicker after lunch. There is no lunch.' Hook: the veteran of dying, generous with advice.\n- Hayami Nozomi (Visitor of nine days, met in the Guild Hall queue): stopwatch out, author of the scuffs. Says: 'There is always a skip. Always.' Hook: rival who registers in the same hour as the player.\n- Ottilie Dawnbell (intern taking numbers): offering biscuits from a tin, then dropping the ticket roll. Says: 'Biscuit? Everyone keep your tickets... oh no.' Hook: her renumbering can send the player to the front, or far back.\n\nRUNNING GAG (new form each time, never the same words)\nIn every queue in the Other World (the Guild desk, a bakery, the Church's healing hall) the number just called is the one before the player's, and a voice like Candela's says 'Now serving'.\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Died of Overwork, Office Worker or Civil Servant: the form is perfect, and Candela almost smiles.\n• Pro Gamer, Shut-in Gamer or Overconfident: Goro describes the speedrunner's skip; it is real, and costs something.\n• Kind to a Fault, Compulsive Helper or Naive: helping the intern renumbers the player to the front.\n• Kuudere, Dandere or Not Interested: the player is the only quiet soul in the room, and Candela notices.\n• Default: the screen dings, Candela calls the number, and the player's ticket is the next one.\n\nMULTIPLE PLAYERS\nKeep the group together and address it as a group; every player gets a beat with the cast and makes their own pick, and all step through the Departure Gate together to the first player's landing.\n\nTEEN RATED\nFan service is office comedy: an intern blushing as the tickets fly, a rival in a hoodie with a stopwatch and a clerk whose rare smile is a plot event. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance becomes friendship or rivalry and fan service plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 40 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "The Goddess's Office"
@@ -12,7 +10,23 @@
         "locationAreas": [
           "Waiting Room of Souls"
         ],
-        "startingItems": [
+        "firstQuest": "Get through Window 4 with your form, your dignity and your Unique Skill intact, then register at the Guild before Hayami does.",
+        "startingQuests": [],
+        "questGenerationGuidance": "Paperwork cadence: one office scene, then the Aurelis Guild's F-rank board (herbs, slimes, deliveries) with Hayami Nozomi taking the same requests by the fastest route and paying for every corner she cuts. Every queue is a small comedy beat, and a request may hinge on a form, a stamp or a missing signature. Goro's request to be remembered can grow into a quest. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
+        "isDefault": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      },
+      "Name": {
+        "name": "📋 Reincarnation Office, Window 4 (Now Serving 8,104,226)"
+      },
+      "Description": {
+        "text": "📋 The Goddess's Office · Afterlife Queue\n\nYou died, you took a ticket, and the screen has just changed to the number before yours. The clerk's stamp is called Mercy, the regular beside you has eleven stamps on a loyalty card, and he swears a girl found a skip nine days ago."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 40
@@ -25,15 +39,7 @@
             "item": "Lucky Coin",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Get through Window 4 with your form, your dignity and your Unique Skill intact, then register at the Guild before Hayami does.",
-        "startingQuests": [],
-        "questGenerationGuidance": "Paperwork cadence: one office scene, then the Aurelis Guild's F-rank board (herbs, slimes, deliveries) with Hayami Nozomi taking the same requests by the fastest route and paying for every corner she cuts. Every queue is a small comedy beat, and a request may hinge on a form, a stamp or a missing signature. Goro's request to be remembered can grow into a quest. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
-        "isDefault": false
-      },
-      "Template": {},
-      "Order": {
-        "order": 41
+        ]
       }
     }
   }

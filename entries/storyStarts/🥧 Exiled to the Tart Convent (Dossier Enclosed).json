@@ -3,24 +3,12 @@
     "id": "🥧 Exiled to the Tart Convent (Dossier Enclosed)",
     "components": {
       "StoryStart": {
-        "name": "🥧 Exiled to the Tart Convent (Dossier Enclosed)",
-        "description": "🥧 Brineholt Convent · Villainess Exile\n\nThe ball went exactly as the book said, and the boat has brought you to the island where two realms send their villainesses to bake. There is a welcome basket, a dossier on the fiance who denounced you, and a confession the court wants signed by the next supply boat.",
         "storyStart": "Fit the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; their written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe player is a noble denounced at a ball, broken from an engagement and exiled for a scheme they did or did not commit: a Villainess Reincarnation has reached the book's epilogue early, a Native Noble remembers every word of the denunciation, and any other Origin was written into the role by a court that needed a villain. For two centuries Verdania and the Confederacy have sent their villainesses to Brineholt Convent, an island house of the Holy Church in the Western Gulf, where the exiles run the most profitable bakery on the coast: glazed tarts at 2 Gold each. If the player is a man, he is the third male exile in two hundred years, lodged in the boathouse loft, and the house rule is amended in the margin on the spot. With the player came their trunks, their signet ring, the purse they were allowed to keep, and a sealed court letter.\n\nTHE PLACE\nBrineholt Convent, the Landing Stair, late on an early summer afternoon, the bell ringing four for tea: a broad stone stair worn smooth, climbing from a timber jetty to the gate between pots of red geraniums, a bench on every landing. The supply boat is tied up below, novices and boatmen relay trunks, hatboxes and a harp, and a painted board at the foot lists the house rules, the first being 'Men to the bakery and no further'. The gulf glitters behind.\n\nTHE MOMENT\nOn the third landing the Mother Superior, a former villainess with a lorgnette, presents a welcome basket of tarts, a lavender sachet and a leather dossier on the fiance: his debts, his tailor, his worst poem. A window opens: [Title: Exiled (Confession Pending).] Below, a hatbox goes into the sea. An exile in a starched apron over silk leans on the rail: 'Cherry or apricot? Choose carefully, it says a great deal.' On the bottom landing a well-dressed man sits on a cushion, waiting, as every nobleman who comes to apologise must, a full day. He is the court's envoy, and he has come for the confession. Stop on the first choice: read the dossier, open the letter, rescue the hatbox, choose a tart, or go down to the waiting man.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put it on screen in the opening.\n- The System (Voice of the status window): keeps the player's Titles in the order the court would like: [Title: Exiled.] [Title: Villainess.] [Title: Still Holding the Basket.]\nGenerated on the day, without personal names until the narrator gives them: the Mother Superior (lorgnette, salon manners, a cushion for every penitent), the exile in the floury apron who chooses tarts like seating plans, the novice who sorts the post, the court's envoy on the bottom landing, the supply boat's skipper, and a fisherman of each flag sheltering at the jetty.\n\nRUNNING GAG (new form each time, never the same words)\nThe dossiers. They are always accurate and nobody knows how; every man who lands to apologise is handed his own by a novice before he reaches the bottom step, and reads it on the cushion in visible horror.\n\n[Ways in - use whichever matches this character's Origin, Class, Side Job, Weapon of Choice, Small God's Blessing, Known Bug and Romance Style.]\n• Villainess Reincarnation or Reborn as a Side Character: the player knows this island from one line of the book's epilogue, and it is much larger than the line.\n• Noble class, Native Noble or Old Money Bearing: the Mother Superior seats the player by the fig tree and asks, very quietly, about their family's correspondence.\n• Chef, Street Food Vendor or Blessing of Rising Dough: the bakery is a hand short, and the glaze is a matter of honour.\n• Spy, Detective or Mind Reading: the Letter Room above the cloister is an intelligence service, and the player can tell from the stair.\n• Known Bug Too Proud to Ask or Sore Loser: the player has already told the boatman they will not be staying.\n• Default: a novice drops the hatbox into the sea, and the Mother Superior holds out the dossier: 'Read it at tea, darling. It improves the tarts.'\n\nMULTIPLE PLAYERS\nSeveral players arrive on the same boat, each exiled for their own reason, or one exile with companions who refused to leave them. Address the group; give each a different tart chosen for them, and let the court letter name everyone.\n\nTEEN RATED\nFan service is a waltz remembered, an ex-fiance's worst poem read aloud at tea, a flour fight in aprons over silk, and a handsome fisherman who is not allowed past the bakery door. For a Child or Teenager the broken engagement was a house alliance and the exile is to the convent's school wing; the dossier is on the family that sent them. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 300 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Brineholt Convent"
         ],
         "locationAreas": [
           "Landing Stair"
-        ],
-        "startingItems": [
-          {
-            "item": "Gold",
-            "quantity": 300
-          },
-          {
-            "item": "Noble Signet Ring",
-            "quantity": 1
-          }
         ],
         "firstQuest": "Settle in among the exiles of Brineholt and decide what goes back to court on the supply boat: a signed confession, a counter-dossier, a box of tarts or yourself.",
         "startingQuests": [
@@ -31,6 +19,24 @@
       "Template": {},
       "Order": {
         "order": 50
+      },
+      "Name": {
+        "name": "🥧 Exiled to the Tart Convent (Dossier Enclosed)"
+      },
+      "Description": {
+        "text": "🥧 Brineholt Convent · Villainess Exile\n\nThe ball went exactly as the book said, and the boat has brought you to the island where two realms send their villainesses to bake. There is a welcome basket, a dossier on the fiance who denounced you, and a confession the court wants signed by the next supply boat."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Gold",
+            "quantity": 300
+          },
+          {
+            "item": "Noble Signet Ring",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

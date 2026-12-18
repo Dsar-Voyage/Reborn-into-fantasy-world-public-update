@@ -3,24 +3,12 @@
     "id": "🧳 Found in Lost Property (Please Describe Yourself)",
     "components": {
       "StoryStart": {
-        "name": "🧳 Found in Lost Property (Please Describe Yourself)",
-        "description": "🧳 The White Void · Goddess Opening\n\nYour soul got lost on the way in, and you wake in a box at the Goddess's lost-property office. To leave you must claim yourself on a form, find your uncollected Unique Skill among three nearly identical jars on shelf C, and travel down the Returns Chute in brown paper.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe player died, or was summoned, and never reached the Goddess's desk: somewhere between the last moment on Earth (or in the world below) and the Office, their soul was mislaid, found by someone tidy, and handed in. They wake on the Lost Property Counter in a box marked C, for Confused, with a luggage tag on one wrist. To leave they must claim themselves, which takes a description form signed in the box marked Owner and again in the box marked Are You Sure. Their Unique Skill arrived without them years ago and sits in a jar on the shelf labelled Cheat Skills Uncollected, under C, where the archivist has been working for two centuries, and three jars on that shelf carry nearly the same name. Their pockets hold 25 Gold that came with them and a bundle of the Archive's own lost property tags.\n\nTHE PLACE\nThe Lost Souls Archive, at the Lost Property Counter. No day or night here; below, in the Other World, it is a grey autumn afternoon. A white counter floats at the end of a path of luggage tags reading This Way If Lost: a brass bell, a green-shaded lamp, a fat claims ledger and an in-tray heaped with boxes, each with an apologetic note in the Goddess's looping hand. Beside it stand lost umbrellas, a sign reading Finder's Fee: 0 Gold, and a chart of the archivist's progress through the alphabet, stuck at C. Behind it the Endless Shelves run to infinity.\n\nTHE MOMENT\nThe box lid lifts and the archivist peers in through his spectacles. 'Ah. A soul. Description of the item, please.' Status opens: [Item Status: Unclaimed.] [You are being held for collection.] [Please describe yourself in fifty words or fewer.] Then the daily delivery arrives: Ottilie Dawnbell with a teetering stack of boxes, and the Goddess behind her carrying the note, who sees the player and drops everything. 'Oh! That's where you went.' Stop on the first choice: fill in the form about yourself, ask the Goddess what happened, go to shelf C for the jar, or ask the archivist what else is filed under your name.\n\nTHE RETURNS CHUTE\nWhen the player has claimed themselves and their jar, the archivist wraps them in brown paper and string, stamps them Sorry For The Delay and sends them down the Returns Chute: the only way out that does not go back through the Office's queue. Move the party by exact location name. Default: Port Noctara, Lantern Steps Market, landing as a parcel among the pickle jars on the second landing. A player who asked to be sent home to the Kingdom: Aurelis, Central Market.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies.\n- The Goddess (apologetic, never named): with today's box and today's note. Says: 'You were in my pocket! Then you weren't. I am so terribly sorry.' Hook: wants to make it up and offers the wrong thing first.\n- Ottilie Dawnbell (intern doing the daily delivery): balancing boxes. Says: 'She is having a word with Time about it. Please sign both boxes.' Hook: the only one who knows where the Goddess put the player, and it is embarrassing.\n- The System (status windows): treating the player as an item. Says: [Item condition: Slightly Used.] Hook: refuses to issue a Title until the claim is signed, and keeps hinting at what the Title will be.\nGenerated on the day: the archivist, tall and stooped in a grey cardigan and sleeve garters, who reports his alphabet progress with a little chart; and a patient, faintly translucent soul from another world who has waited on a bench for four hundred years and believes one of the three jars is theirs.\n\nRUNNING GAG (new form each time, never the same words)\nThe alphabet: every time the player finishes something in the Other World, a quest, a meal, an argument, something small of theirs beginning with A goes missing (an apple, an arrow, their appetite) and turns up the next day in a brown paper parcel stamped Sorry For The Delay.\n\n[Ways in - use whichever matches this character's Origin, Class, Side Job, Weapon of Choice, Small God's Blessing, Known Bug, Race, Romance Style and Past Life.]\n• Librarian, Lost and Found Keeper or Bookbinder: the archivist offers the player a cardigan and a job before they have finished the form.\n• Blessing of Lost Socks or Blessing of Spare Keys: the minor god of that blessing is a regular here and greets the player like family.\n• North Is a Rumour or Hopelessly Messy: the Goddess explains exactly how the player got lost, and it is very much the player's own fault.\n• Appraisal Eye or Screenshot Memory: the three jars' labels differ by one stroke of the pen, and only one stroke matches the player's handwriting.\n• Default: the box lid lifts, the archivist asks for a description of the item, and the Goddess's note in the in-tray reads Have You Seen This Soul.\n\nMULTIPLE PLAYERS\nKeep the group together and address it as a group; the souls were lost together in one box, each signs their own claim and finds their own jar, and the archivist wraps them as a single parcel, landing all of them at the first player's destination.\n\nTEEN RATED\nFan service is gentle comedy: a Goddess flustered at her own mistake, an intern blushing under a tower of boxes, and a cardigan that fits suspiciously well. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 25 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Lost Souls Archive"
         ],
         "locationAreas": [
           "Lost Property Counter"
-        ],
-        "startingItems": [
-          {
-            "item": "Gold",
-            "quantity": 25
-          },
-          {
-            "item": "Lost Property Tags",
-            "quantity": 1
-          }
         ],
         "firstQuest": "Claim yourself on the description form, find your own Unique Skill on shelf C before the other claimant does, and leave by the Returns Chute.",
         "startingQuests": [
@@ -31,6 +19,24 @@
       "Template": {},
       "Order": {
         "order": 87
+      },
+      "Name": {
+        "name": "🧳 Found in Lost Property (Please Describe Yourself)"
+      },
+      "Description": {
+        "text": "🧳 The White Void · Goddess Opening\n\nYour soul got lost on the way in, and you wake in a box at the Goddess's lost-property office. To leave you must claim yourself on a form, find your uncollected Unique Skill among three nearly identical jars on shelf C, and travel down the Returns Chute in brown paper."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Gold",
+            "quantity": 25
+          },
+          {
+            "item": "Lost Property Tags",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

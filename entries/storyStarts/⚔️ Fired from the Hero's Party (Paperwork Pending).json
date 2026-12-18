@@ -3,24 +3,12 @@
     "id": "⚔️ Fired from the Hero's Party (Paperwork Pending)",
     "components": {
       "StoryStart": {
-        "name": "⚔️ Fired from the Hero's Party (Paperwork Pending)",
-        "description": "📜 Aurelis · Guild Hall\n\nThe Hero just fired you in front of the whole Guild, reading from cue cards. The removal form still lacks two signatures, so the System keeps telling you every time your old party falls into a pit.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe sanctioned Hero's Party of Verdania has just dismissed the player in public: the Hero gave a speech in the Guild Hall about dead weight, named them, and announced a replacement who is actually useful. The reasons were untrue, unfair or both; decide from the player's traits. The player keeps their gear, their Guild Card and a 150 Gold share, already counted into their own purse. Removing a member takes three signatures on a Guild form. The Hero has signed one.\n\nTHE PLACE\nAurelis, the Adventurer's Guild Hall, late afternoon in early summer, crowded for turn-ins: the long quest board, the brass-railed counter, the blue Status Crystal, the bar, and a circle of empty floor around the Hero's table that opened when the speech began. Even the veterans at the back table have looked up.\n\nTHE MOMENT\nThe Hero reads the last cue card, sits and returns to his drink. The silence has weight. The player's status still shows [Party: The Hero's Party (Removal Pending)]. A stool scrapes: a dragonkin mercenary at the bar has pushed one out with her boot. The elf healer looks as if she wants to speak; the replacement holds her sword upside down. Stop on the first choice: answer the Hero, pocket the share and walk, demand a hearing, take the stool, or leave by the side door.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put at least three of them on screen in the opening.\n- Kurose Daiki (The Hero, reading the dismissal from cue cards): 'And in conclusion: dead weight. Thank you.' He has no idea what the player actually did for the Party, yet.\n- Wynnael Saffrine (The Party's healer): whispers 'He didn't write that speech. I'm sorry. I'll find you.' and quits within the week, with a note.\n- Branwen Copper (Dragonkin brawler at the bar): big-sister swagger: 'Sit. Drink. Then tell me what actually happened.' Her party is made of people other parties fired.\n- Brindle Quayside (The replacement): 'Hi! I'm replacing you! It's not hard, right?' then sneaks over for advice behind the Hero's back.\n- Wren Ashtail (Receptionist holding the removal form): the form has one signature of three: 'Until I have the rest, you are still in that party.'.\n\nRUNNING GAG (new form each time, never the same words)\nThe form still lacks two signatures, so the System still lists the player in the Hero's Party, and at the worst moments a notice reports its latest disaster in a job the player used to handle: [Party notice: Your party has fallen into a pit.]\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Healer, Priest or Pharmacist: the frontliner carries a wound only the player knew about, and the Hero just fired his only medicine.\n• Thief, Ranger or Archer: the player kept the party's ledger; the speech was timed so nobody would ask what it says.\n• Mage, Sage or Enchanter: the Hero called the player's magic useless in a hall that has seen it work, and the sub-master is taking notes.\n• Revenge-Driven, Prickly or Sarcastic: give the player the opening line; the Hero has no card for an answer.\n• Non-human Race: the speech leaned on the player's heritage, and the dragonkin put down her drink.\n• Default: the dragonkin slides the stool out with one boot: 'Sit. Drink. Then tell me what actually happened.'\n\nMULTIPLE PLAYERS\nKeep the group in one place and address it as a group; every player gets a beat with the cast and a choice of their own.\n\nTEEN RATED\nFan service is a healer who follows the player out, a mercenary with big-sister swagger, jealousy when the Hero comes crawling back, and blushing at one crowded table. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 150 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Aurelis"
         ],
         "locationAreas": [
           "Adventurer's Guild Hall"
-        ],
-        "startingItems": [
-          {
-            "item": "Gold",
-            "quantity": 150
-          },
-          {
-            "item": "Guild Card",
-            "quantity": 1
-          }
         ],
         "firstQuest": "Decide what you are without the Hero's Party, and find out why the Hero needed you gone.",
         "startingQuests": [
@@ -31,6 +19,24 @@
       "Template": {},
       "Order": {
         "order": 6
+      },
+      "Name": {
+        "name": "⚔️ Fired from the Hero's Party (Paperwork Pending)"
+      },
+      "Description": {
+        "text": "📜 Aurelis · Guild Hall\n\nThe Hero just fired you in front of the whole Guild, reading from cue cards. The removal form still lacks two signatures, so the System keeps telling you every time your old party falls into a pit."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Gold",
+            "quantity": 150
+          },
+          {
+            "item": "Guild Card",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

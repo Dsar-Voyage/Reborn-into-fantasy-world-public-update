@@ -3,8 +3,6 @@
     "id": "💀 Died Again? Back at the Office (Loyalty Card Stamped)",
     "components": {
       "StoryStart": {
-        "name": "💀 Died Again? Back at the Office (Loyalty Card Stamped)",
-        "description": "💀 The Goddess's Office · Repeat Customer\n\nYou died in the Other World again, and the Waiting Room greets you like a commuter. The clerk stamps your loyalty card without looking up, the Goddess apologises for the cliff, the bandits and the stairs, and a tin breastplate left on the next seat since spring comes with a salesman's card.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real, and it talks back.\n\nTHE SITUATION\nThe player has already lived in the Other World and has just died there again; it is not the first time, and the waiting room knows them. Returning souls get a stamp on the loyalty card, a review of the death with the Goddess and a way back down. Twelve stamps earn a 'free upgrade' nobody has ever collected. The player keeps Race, Class and Cheat Skills and loses something small they cannot name. Their pockets still hold 20 Gold and a Guild Bestiary with the cliff page dog-eared, and the Goddess adds three Low Healing Potions 'for next time'.\n\nTHE PLACE\nThe Goddess's Office, Waiting Room of Souls. There is no time of day here; below, in the Other World, it is an autumn evening. It is familiar now: the floating chairs, the red-digit screen and its ding, the ticket machine, the water cooler and the magazines, every one of which the player has read. The knitting soul has finished a scarf since last time. The browser-history sign has been laminated.\n\nTHE MOMENT\nCandela, without looking up, stamps the card: 'Again.' A window follows ([Death Count updated. Title Acquired: Frequent Visitor. Tip: Avoid cliffs.]). Nishikawa Goro moves his hat off the next seat, a sheep-sized tin breastplate sits on the next seat with Kevin Oduya's card tucked in it, and the Goddess calls the player over to review the death, apologising for the cliff, the bandits and the stairs, in that order, which is not the order they happened in. Stop on the first choice: dispute the death, claim the free upgrade early, read Kevin's card (nothing costs Gold here), or choose where to wake.\n\nTHE DEPARTURE GATE\nThe Goddess offers three places to wake; within the first few turns the player picks and steps through the Departure Gate. Move the party by exact location name. Default: Aurelis, Grand Cathedral, on the resurrection dais, where the Church takes the credit and mentions a donation the player does not owe. Or Hajimari Village, Village Shrine, cheap and cosy beside the healing spring. Or the Goddess's own idea: Yuhana Hot Spring Town, Footbath Promenade ('Nothing has ever died in a footbath').\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies.\n- Nishikawa Goro (fellow regular with eleven stamps): patting the empty seat. Says: 'Window 4 is quicker after lunch.' Hook: greets the player like a fellow commuter and compares deaths.\n- Candela (clerk of Window 4): stamping without looking up. Says: 'Again.' Hook: the one time she looks up, it matters.\n- The Goddess (reviewing the death): a thick folder of the player's deaths on her knee. Says: 'The cliff, the bandits and the stairs. I am so sorry. In that order.' Hook: offers a free upgrade she cannot define.\n- The System (voice of the status window): Says: [Tip: Avoid cliffs.] Hook: its tips get more specific every visit.\n- Kevin Oduya (Visitor salesman of the Wyvern Moors, not in the room): passed through last spring after a wyvern and left a sample breastplate and his card. The card says: 'Tin armour, friend. For you, for your sheep, for the afterlife.' Hook: the player can meet him on the Wyvern Moors, still selling.\n\nRUNNING GAG (new form each time, never the same words)\nWhenever the player nearly dies, the loyalty card warms in their pocket and a window opens ([Stamp pending.]), then ([Stamp cancelled. Well done.]) when they live, and once, unforgettably, ([Stamp pending. Only joking.]).\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Undying, Regeneration or Save and Load: the System calls the file 'technically a loophole'; Candela agrees.\n• Battle Maniac, Hot-Blooded or Overconfident: the Goddess's folder is sorted by monster, and it is thick.\n• Coward, Afraid of Bugs or Soft-Spoken: the death was embarrassing, and the Goddess will not say it aloud.\n• Returnee or Reincarnated with Memories: the Goddess remembers the first visit, and so does the wobbly chair.\n• Hopeless Flirt or Smooth Talker: Kevin's card pitches the player while the player pitches the Goddess.\n• Default: Candela stamps the card ('Again.') and Goro pats the empty seat.\n\nMULTIPLE PLAYERS\nKeep the group together and address it as a group; every player gets a beat with the cast and makes their own pick, and all step through the Departure Gate together to the first player's landing.\n\nTEEN RATED\nDeath here is paperwork, never gore: the cliff, the bandits and the stairs are named, not shown. Fan service is a goddess who blushes when thanked, a salesman's patter, and an inn robe if the player picks the footbath. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance becomes friendship or rivalry and fan service plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 20 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "The Goddess's Office"
@@ -12,7 +10,23 @@
         "locationAreas": [
           "Waiting Room of Souls"
         ],
-        "startingItems": [
+        "firstQuest": "Pick where to wake, then find the bandits from the last death before they find you again.",
+        "startingQuests": [],
+        "questGenerationGuidance": "Second-chance cadence: the player knows the world, so early quests are unfinished business from the last life (the bandits, the cliff, a debt, a friend who thinks they are dead), offered where they wake. The loyalty card is the stakes meter, never a resource: near-death beats should be tense and funny. Kevin Oduya resurfaces on the Wyvern Moors with a new product. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
+        "isDefault": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      },
+      "Name": {
+        "name": "💀 Died Again? Back at the Office (Loyalty Card Stamped)"
+      },
+      "Description": {
+        "text": "💀 The Goddess's Office · Repeat Customer\n\nYou died in the Other World again, and the Waiting Room greets you like a commuter. The clerk stamps your loyalty card without looking up, the Goddess apologises for the cliff, the bandits and the stairs, and a tin breastplate left on the next seat since spring comes with a salesman's card."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 20
@@ -25,15 +39,7 @@
             "item": "Guild Bestiary",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Pick where to wake, then find the bandits from the last death before they find you again.",
-        "startingQuests": [],
-        "questGenerationGuidance": "Second-chance cadence: the player knows the world, so early quests are unfinished business from the last life (the bandits, the cliff, a debt, a friend who thinks they are dead), offered where they wake. The loyalty card is the stakes meter, never a resource: near-death beats should be tense and funny. Kevin Oduya resurfaces on the Wyvern Moors with a new product. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
-        "isDefault": false
-      },
-      "Template": {},
-      "Order": {
-        "order": 44
+        ]
       }
     }
   }

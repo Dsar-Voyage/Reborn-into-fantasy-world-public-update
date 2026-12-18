@@ -9,6 +9,24 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.18 — Creature Portraits (published 2026-12-18, publish 14)
+
+🐉 Monster characters' portraits no longer carry a human age or sex, and the world moved to Voyage's v39.14 format.
+
+### 🖼️ 1. Creature portraits
+- 🐲 A Race with no human torso (dragon, slime, living armor) is described by its animal life stage ("a young dragon"), never years, and with no sex in the description or the Preserve line. Both the opening-line rule and the final checklist of the portrait instructions now carry this exception.
+- 📏 A few sentences elsewhere in the same instructions were tightened, without changing what they say, to stay under Voyage's 20,000-character limit per AI task.
+- 🧪 Tested three times with a custom young dragon: every portrait made from the prompt was a four-legged dragon with no clothing, its scarf around the neck and the whole body in frame.
+- 💡 Press Generate on the Backstory step first; the two free portraits the creator shows before that are Voyage's own and may not match your character.
+
+### ⚙️ 2. Voyage v39.14 format
+Voyage moved worlds to compatibilityRevision 14: names and descriptions of story starts, quests, game modes and NPC types now live in Name and Description components, story-start items in StartingItems and NPC-type resistances in DamageAffinities. That is why 100 story starts, 499 quests, 21 game modes and 95 NPC types show as modified: their content is unchanged. The only content change is `generateCharacterBackground`.
+
+### 📝 3. World page
+The description's trigger count now reads 696 (230 scripted), and the presentation line mentions creature portraits.
+
+---
+
 ## 12.16 — Rules You Can Feel (published 2026-12-16, publish 13)
 
 ⚔️ Nine of the most-picked traits now have real rules you can play against, monster characters get real monster portraits, and the world moved to Voyage engine v39.

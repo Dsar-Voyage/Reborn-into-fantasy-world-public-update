@@ -3,24 +3,12 @@
     "id": "🐑 Census Clerk of the Hill Clans (Count the Sheep, Not the People)",
     "components": {
       "StoryStart": {
-        "name": "🐑 Census Clerk of the Hill Clans (Count the Sheep, Not the People)",
-        "description": "🐑 Cairnmoot · Census Comedy\n\nYou are the new third clerk of the Confederacy's census office in a hill town that has refused to be counted for two hundred years. The clans will let you count sheep, the rain will not let you leave, and the sealed order in the prefect's desk opens the day you finish.",
         "storyStart": "Fit the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; their written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe player has been hired as the third clerk of the Confederacy's census office in Cairnmoot, the grey stone market town of the Hill Clans of Stormcrown: a Census Taker by trade, a Visitor given the first job a legion recruiter had, or a native who answered a notice and regrets it. The census is two hundred years overdue. The clans let the office tag their sheep, whose ears carry brass census tags, and refuse to be counted themselves. The two clerks already here are polite to everyone and invited to nothing; the last third clerk lasted four autumns. The prefect's orders are simple: count Cairnmoot before the first snow. His desk drawer holds a sealed legion order marked 'to be opened after the census is complete', and he has never been told what it says. The high chief died at midsummer, the Moot's convenor holds the chair, and the succession trial waits for the first dry morning, which in Cairnmoot may be some time. The office has paid the player a month's wages in advance.\n\nTHE PLACE\nCairnmoot, the Census Hall, on a wet morning in early autumn, with rain going past the window sideways: a square whitewashed office under the only red tile roof in the uplands, a brass Confederacy eagle on the door, a water clock in the window that has never agreed with the weather, two desks, shelves of red-leather ledgers, a sheep-counting abacus the size of a door, and a bench for petitioners nobody uses. Outside the cairn rises the height of a house, and a piper on the wall is playing the three rising notes for weather.\n\nTHE MOMENT\nThe prefect, a tidy man in a damp toga cloak, pins a census tag to the player's coat and enters them in the ledger as the first person counted in Cairnmoot in two centuries. A window opens: [Side Job: Census Taker.] [Population of Cairnmoot: you.] The door bangs open and a shepherd shoulders in with a wet ewe under each arm, because sheep are allowed. Behind him comes the convenor of the Moot, a huge grey-muzzled bearkin elder in Fellhall green with far too many brooches and an ancient collie at her heel, to welcome the new clerk, and she suggests that the dogs decide whether the clerk may count anything at all. The prefect's eyes flick, once, to his locked drawer. Stop on the first choice: count the ewes, ask the convenor for terms, ask the prefect what is in the drawer, or go out into the rain and start knocking on doors.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put at least two of them on screen in the opening.\n- Morag Fellhall (Convenor of the Moot of Stormcrown): 'Count what you like, clerk. Then we'll let the dogs decide if it counts.' Drowsy, enormous and the sharpest judge in the uplands; she knows more about the census than she should.\n- The System (Voice of the status window): keeps the official count and is scrupulous about it: [Population of Cairnmoot: you.] [Sheep: considerably more.]\nGenerated on the day, without personal names until the narrator gives them: the census prefect (tidy, damp, honest, afraid of his own drawer), the two senior clerks, the Declaration keeper who reads the sky every morning, the piper on the wall, shepherds with tagged ewes, the eastern and western chiefs' handlers, and the innkeeper of the Sideways Rain Inn.\n\nRUNNING GAG (new form each time, never the same words)\nThe count. The player's census grows only in sheep: every person who agrees to be counted insists on being entered as a sheep ('Put me down as a ewe, lass'), and the official human population of Cairnmoot stays stubbornly at one.\n\n[Ways in - use whichever matches this character's Origin, Class, Side Job, Weapon of Choice, Small God's Blessing, Known Bug and Romance Style.]\n• Census Taker, Tax Collector's Assistant or Civil Servant: the player knows a census that is never finished is a ledger somebody is using, and the drawer has a seal.\n• Bearkin, Wolfkin or Beast Tamer: the dogs take to the player at once, which in Cairnmoot is as good as a vote.\n• Office Worker or Programmer: the abacus of sheep is the worst database the player has ever seen, and the second worst is the clans' memory.\n• Known Bug Can't Say No: by noon the player has agreed to judge a dog trial, carry a satchel south and count a kettle.\n• Blessing of Umbrellas, Blessing of Puddles or Blessing of Shade Trees: the rain stops for the player alone, which the Declaration keeper takes very personally.\n• Default: the shepherd sets down a wet ewe on the desk: 'Count her. She's willing.'\n\nMULTIPLE PLAYERS\nThe census office has hired a team: every player is a new clerk with their own district of the town, the same deadline and one shared abacus. Address the group; give each a different first household that refuses them in a different way.\n\nTEEN RATED\nFan service is oiled wool and tartan cloaks, a dog handler who blushes behind a crook, a piper's dramatic silhouette on the wall, and the whole town drying its clothes round one peat fire at the inn, everyone fully dressed and steaming. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 30 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Cairnmoot"
         ],
         "locationAreas": [
           "Census Hall"
-        ],
-        "startingItems": [
-          {
-            "item": "Gold",
-            "quantity": 30
-          },
-          {
-            "item": "Quill and Ledger",
-            "quantity": 1
-          }
         ],
         "firstQuest": "Count Cairnmoot before the first snow, or decide not to, and find out what the sealed legion order in the prefect's desk will do when you finish.",
         "startingQuests": [
@@ -31,6 +19,24 @@
       "Template": {},
       "Order": {
         "order": 55
+      },
+      "Name": {
+        "name": "🐑 Census Clerk of the Hill Clans (Count the Sheep, Not the People)"
+      },
+      "Description": {
+        "text": "🐑 Cairnmoot · Census Comedy\n\nYou are the new third clerk of the Confederacy's census office in a hill town that has refused to be counted for two hundred years. The clans will let you count sheep, the rain will not let you leave, and the sealed order in the prefect's desk opens the day you finish."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Gold",
+            "quantity": 30
+          },
+          {
+            "item": "Quill and Ledger",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

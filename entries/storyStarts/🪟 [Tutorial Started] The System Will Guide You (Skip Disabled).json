@@ -3,8 +3,6 @@
     "id": "🪟 [Tutorial Started] The System Will Guide You (Skip Disabled)",
     "components": {
       "StoryStart": {
-        "name": "🪟 [Tutorial Started] The System Will Guide You (Skip Disabled)",
-        "description": "🪟 Beginner's Forest · Unskippable Tutorial\n\nThe System has started your tutorial and the Skip button is greyed out. A turnip carter is your first friendly NPC and has no idea, a fairy is running a rival tutorial over your head, and your first party member would rather adopt the tutorial slime.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real, and it talks back.\n\nTHE SITUATION\nThe player has just arrived in the Other World by whatever their Origin says (a Native of This World has simply been selected), and the System has started a tutorial that cannot be skipped. It sets objectives in windows, turns passers-by into tutorial steps without telling them, and celebrates every basic action with a Title. The syllabus: looking, walking, talking, declaring items, forming a party, the first battle (a slime). It ends when the System says so, and it does not. The tutorial issued 10 Gold, a Wooden Training Sword and a Low Healing Potion, all marked [Tutorial Item].\n\nTHE PLACE\nBeginner's Forest, Forest Path, morning in late spring: a slime-worn path of earth and roots under oak, beech and fern, sunlight in bars and pools, healing herbs along the verges, and a signpost in an old script pointing to the meadow beside the Guild's F-rank marker. Birdsong, crushed herbs and wet moss, rabbit tracks and slime trails.\n\nTHE MOMENT\nThe windows stack up: [Tutorial Started. Skip: disabled.] [Please look at the tree.] [You are not looking at the tree.] Tally zooms in and starts a different tutorial, then argues with the System over the player's head. Ulf Barrowmead's turnip cart creaks round the bend ('You lost, friend? Village is that way.') and a window chimes: [Objective complete: Talk to the Friendly NPC.] Stop on the first choice: look at the tree, follow the fairy's tutorial, ask the carter the way, or press Skip anyway.\n\nTHE TUTORIAL ROUTE\nOver the first few turns the steps arrive on their own. Hollis Brandt comes up the path on patrol and becomes the 'declare your items' lesson, then stops for a wildflower. Then the System sends the player west: move the party by exact location name to Beginner's Forest, Slime Meadow, where Marigold Thrush is assigned as [First Party Member] and refuses to fight the tutorial slime.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies.\n- The System (the guiding voice, skip disabled): stacking windows over the path. Says: [Tutorial Started. Skip: disabled. Please look at the tree. You are not looking at the tree.] Hook: patient, then pointedly patient.\n- Tally (rival tutorial fairy): running her own tutorial at the same time. Says: 'Ignore the box! Step one: admire the fairy.' Hook: argues with the System over the player's head, and both are partly wrong.\n- Ulf Barrowmead (turnip carter): driving home with his goat. Says: 'You lost, friend? Village is that way.' Hook: the tutorial's first friendly NPC, with no idea he is a tutorial step.\n- Hollis Brandt (Knight Captain on patrol): pausing for the newcomer. Says: 'Is that an artifact? Artifacts are to be declared.' Hook: becomes the 'declare your items' lesson, and gets distracted by a wildflower.\n- Marigold Thrush (F-rank adventurer): crouched over a slime in the meadow with a bucket. Says: 'It's so squishy! I'm keeping it.' Hook: the first party member, who would rather adopt the tutorial slime than fight it.\n\nRUNNING GAG (new form each time, never the same words)\nThe tutorial never ends: every new kind of thing the player does all run (first door, first boat, first ballroom, first dragon) opens a window with a greyed-out Skip button ([Tutorial: Dragons. Do not.]), and Tally arrives to contest it.\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Shut-in Gamer, Pro Gamer or Game World Made Real: the player knows every tutorial ever made; this one notices.\n• Reincarnated as a Monster or Slime: the System cannot decide if the player is the student or the tutorial slime.\n• Native of This World or Native Commoner: the player has walked this path a hundred times and is now taught to walk.\n• Genki Sweetheart, Childhood Friend Energy or Kind to a Fault: Marigold adopts the player as well as the slime.\n• Default: the System asks the player to look at the tree, and the player is not looking at the tree.\n\nMULTIPLE PLAYERS\nKeep the group together and address it as a group; every player gets a beat with the cast and a choice of their own. The System runs one tutorial for the whole group and congratulates whoever finishes each step last.\n\nTEEN RATED\nFan service is a farmer's daughter with a crush on a slime, a knight captain blushing over a wildflower, a fairy's leaf tunic (a garment) and a System that awards Titles for holding hands so nobody gets lost. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance becomes friendship or rivalry and fan service plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 10 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Beginner's Forest",
@@ -14,7 +12,25 @@
           "Forest Path",
           "Slime Meadow"
         ],
-        "startingItems": [
+        "firstQuest": "Finish the tutorial, or at least survive it, and decide whether the tutorial slime is an enemy or a pet.",
+        "startingQuests": [
+          "Slime Culling at Slime Meadow"
+        ],
+        "questGenerationGuidance": "Tutorial cadence: the System sets the first objectives itself (walk, look, talk, declare, party up, fight a slime), then hands the player to the Hajimari notice board and the Guild, adding a tutorial window to every new kind of task. Tally contests the System's objectives with wrong ones, Marigold's slime becomes a moral question, Hollis needs help with a patrol job, and Ulf needs his turnips home before dusk. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
+        "isDefault": false
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      },
+      "Name": {
+        "name": "🪟 [Tutorial Started] The System Will Guide You (Skip Disabled)"
+      },
+      "Description": {
+        "text": "🪟 Beginner's Forest · Unskippable Tutorial\n\nThe System has started your tutorial and the Skip button is greyed out. A turnip carter is your first friendly NPC and has no idea, a fairy is running a rival tutorial over your head, and your first party member would rather adopt the tutorial slime."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 10
@@ -27,17 +43,7 @@
             "item": "Low Healing Potion",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Finish the tutorial, or at least survive it, and decide whether the tutorial slime is an enemy or a pet.",
-        "startingQuests": [
-          "Slime Culling at Slime Meadow"
-        ],
-        "questGenerationGuidance": "Tutorial cadence: the System sets the first objectives itself (walk, look, talk, declare, party up, fight a slime), then hands the player to the Hajimari notice board and the Guild, adding a tutorial window to every new kind of task. Tally contests the System's objectives with wrong ones, Marigold's slime becomes a moral question, Hollis needs help with a patrol job, and Ulf needs his turnips home before dusk. Early payouts 5 to 20 Gold. Quests name a location and a payout or stake.",
-        "isDefault": false
-      },
-      "Template": {},
-      "Order": {
-        "order": 45
+        ]
       }
     }
   }

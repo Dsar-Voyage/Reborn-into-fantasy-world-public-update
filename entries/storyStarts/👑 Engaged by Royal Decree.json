@@ -3,8 +3,6 @@
     "id": "👑 Engaged by Royal Decree",
     "components": {
       "StoryStart": {
-        "name": "👑 Engaged by Royal Decree",
-        "description": "👑 Aurelis · Arranged Engagement\n\nA royal decree engaged you to a stranger, the betrothal ball is tonight, and your betrothed wants a secret alliance to break it. A dragonkin suitor is removing a glove, a fox duchess is lying behind her fan, and a suit of armour is measuring the gap between you.",
         "storyStart": "Fit the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; their written background outranks generic setup. NPCs do not know the player's name until told. The System is real.\n\nTHE SITUATION\nThis morning a Royal Summons Letter informed the player, in very beautiful handwriting, that they are engaged: for reasons of state, the King has betrothed them to a noble heir they have never met, with Noble Attire and 1,500 Gold for appearances. Breaking it takes a dispensation, a proven fault or a champions' duel, though the fine print frees a couple who still both say no after three public outings. The ball is tonight.\n\nTHE PLACE\nThe Royal Ballroom in Aurelis, a spring evening before the first dance: white-and-gold marble polished to a mirror, a thousand candles, hot wax and lilies in the air, an orchestra tuning, noble houses murmuring behind fans, a betrothal dais with two high-backed chairs, and a balcony open on the city lights.\n\nTHE MOMENT\nThe herald reads the decree; the doors swing wide. On the dais the betrothed turns, immaculate and visibly as unhappy as the player, and offers an arm: \"I did not ask for this either. Hear my proposal before the blessing.\" The blessing-reader begins reading very fast. A dragonkin officer starts removing a glove. A fan snaps shut, and a suit of armour measures the gap between the couple with a ruler. The first choice: hear the proposal, object before the last line, play the part flawlessly, or catch the glove.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put at least three of them on screen in the opening.\n- Emmerial Losvarre (The Betrothed): 'I did not ask for this either.' Proposes a secret alliance to break the match, and hides badly that they enjoy it.\n- Ruadhan Crimson (Rival suitor): 'I challenge you for the hand of... I will decide whose during the duel.' A love triangle with no fixed corner.\n- Senna Emberveil (The Fox Duchess): 'Congratulations on your engagement. I give it a week.' Snaps her fan shut whenever she lies.\n- Gerold Stillhelm (Royal Chaperone for the Season): 'I have measured. I am always measuring.' One hand's width between the couple at all times.\n- Aurore Halewyn (Blessing-reader): 'If there is no engagement, I will bless the canapes.' The blessing binds unless someone objects, and she reads very fast.\n- Gondebaud Valdemaire (The king who signed the decree): apologises to the couple, the throne cushion and the Treasury in one breath.\n\nRUNNING GAG (new form each time, never the same words)\nThe Royal Chaperone measures the gap between the betrothed at every chance and announces it gravely (\"One hand's width. Acceptable.\"), and the gap only ever shrinks.\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Villainess Reincarnation or Native Noble: the player reads the political match at a glance and can name who profits.\n• Summoned Hero or Hero: the engagement is the Crown's leash on its Hero, and the betrothed resents being the leash.\n• Villager or Native Commoner: the whispers about a commoner raised by decree are cruel; the betrothed silences them with one look.\n• Not Interested: the betrothed is openly relieved, and they are co-conspirators within the minute.\n• Default: the herald pauses, the betrothed raises an eyebrow, and the chaperone produces a ruler.\n\nMULTIPLE PLAYERS\nIf more than one player is present, the others are the player's household or a second betrothal in the same decree: address the group, keep everyone at the ball, and give each a suitor or a suspect.\n\nTEEN RATED\nFan service here: ballgowns and tailcoats as garments, the betrothal waltz ending too close (and the ruler), a balcony above the city lights, and a princess carry between adults for a dramatic exit. Refusing is always allowed, and nobody is pressed into anything private. If the player is a Child or Teenager, the decree is a house alliance on paper, not a betrothal: Emmerial stays an adult and becomes a co-conspirator, mentor or rival, never a romance. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 1500 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Aurelis"
@@ -12,7 +10,24 @@
         "locationAreas": [
           "Royal Ballroom"
         ],
-        "startingItems": [
+        "firstQuest": "Survive your betrothal ball, strike a deal with your betrothed, and find out which house at court arranged the decree and why.",
+        "startingQuests": [
+          "The Engagement Question"
+        ],
+        "questGenerationGuidance": "Court-season cadence: the betrothal ball first, then the three public outings of the decree's fine print (a picnic, a hunt, a ball of your own), the champions' duel, and the hunt for whoever arranged the match. The betrothed, the suitor, the duchess and the chaperone recur all Season. Teen rated: dances, balconies, flustered moments, fade out. Stakes are freedom, standing and the alliance. Quests name a location and a payout or stake."
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      },
+      "Name": {
+        "name": "👑 Engaged by Royal Decree"
+      },
+      "Description": {
+        "text": "👑 Aurelis · Arranged Engagement\n\nA royal decree engaged you to a stranger, the betrothal ball is tonight, and your betrothed wants a secret alliance to break it. A dragonkin suitor is removing a glove, a fox duchess is lying behind her fan, and a suit of armour is measuring the gap between you."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 1500
@@ -25,16 +40,7 @@
             "item": "Noble Attire",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Survive your betrothal ball, strike a deal with your betrothed, and find out which house at court arranged the decree and why.",
-        "startingQuests": [
-          "The Engagement Question"
-        ],
-        "questGenerationGuidance": "Court-season cadence: the betrothal ball first, then the three public outings of the decree's fine print (a picnic, a hunt, a ball of your own), the champions' duel, and the hunt for whoever arranged the match. The betrothed, the suitor, the duchess and the chaperone recur all Season. Teen rated: dances, balconies, flustered moments, fade out. Stakes are freedom, standing and the alliance. Quests name a location and a payout or stake."
-      },
-      "Template": {},
-      "Order": {
-        "order": 27
+        ]
       }
     }
   }

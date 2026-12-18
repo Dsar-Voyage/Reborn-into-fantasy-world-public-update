@@ -123,7 +123,9 @@ EXTRA_TYPES = ("Order", "Template")
 # resources, trait categories, narrative events and world voices carry companion components next to their record type.
 # They belong to the record and ride along in its entry; they never decide the section.
 COMPANIONS = ("Name", "Description", "Discovery", "Secrets", "SceneImages", "DetailGeneration", "Place", "Transform",
-              "CircleCollider2D", "PlacePaths", "FactionPresence", "NPCLevelRange", "VisualTags")
+              "CircleCollider2D", "PlacePaths", "FactionPresence", "NPCLevelRange", "VisualTags",
+              # compatibilityRevision 14 (production 2026-12-17): story-start items and NPC-type damage affinities
+              "StartingItems", "DamageAffinities")
 # sections whose value is a map of named entries: each entry also gets its own file
 ENTRY_SECTIONS = ("abilities", "aiInstructions", "characterArchetypes", "encounterElements", "factions", "gameModes",
                   "itemTypes", "locationArchetypes", "locations", "npcTypes", "npcs", "parties.narrativeEvents",

@@ -3,8 +3,6 @@
     "id": "🌾 Slow Life: The Inherited Farm (Goat Included)",
     "components": {
       "StoryStart": {
-        "name": "🌾 Slow Life: The Inherited Farm (Goat Included)",
-        "description": "🐐 Hajimari Village · Slow Life\n\nYou inherited five weedy fields, a leaking roof and a goat with a better Title than yours. The dwarf chief has opinions on drainage, the smith has a ladder, and the elf in your orchard thinks the orchard is hers.",
         "storyStart": "FIT: Shape the opening to the player's Origin, Race, Age, Class, Side Job, Weapon of Choice, Cheat Skills, Small God's Blessing, Past Life, Archetype, First Glance, Known Bug, Quirks and Romance Style; written background outranks generic setup. NPCs do not know the player's name until told. The System is real: anyone can say \"Status\" and see their screen.\n\nTHE SITUATION\nThe player has inherited a farm at the edge of Hajimari Village, from a relative they never met, an owner the Goddess arranged, or as a reward they would rather have had in coin. They hold a Farm Deed stamped by the village chief, Farming Tools and 120 Gold. The farm is five weedy fields, an orchard that still fruits, a barn, a leaking farmhouse and a goat; a place like it sells for about 3,000 Gold. The village needs a farmer more than another adventurer and says so.\n\nTHE PLACE\nHajimari Village, the Farm Fields, the first hour after dawn in late spring: mist on long strips of wheat, turnip and purple blueroot running to a stream, scarecrows in old Guild tags, slimes bouncing idly between the rows, the Beginner's Forest dark at the far fence. In the south field is a soft patch nobody ploughs, faintly warm underfoot.\n\nTHE MOMENT\nThe player stands at the gate with the Deed; the status shows their class and a Farming skill they may or may not have. The goat watches from the barn door, and a window opens on its own: [Notice: The goat has challenged you.] The chief stumps over with a hoe and a lecture, a smith with a ladder asks where the leak is, and someone in a sun hat is already picking the orchard. Stop on the first choice: walk the fields, open the house, answer the goat, or meet the neighbours.\n\nOPENING CAST\nAuthored NPCs: use these records and exact names, never generated copies. Put at least three of them on screen in the opening.\n- Bram Inkstone (Village chief and grumpy neighbour): brings soup and criticism together: 'Drainage is a disgrace. Who dug this ditch, a slime?'.\n- Dagny Sparkjaw (Village blacksmith who fixes the roof): 'The chief sent me. Not for you.' Paid in lunch; a 'say ahh' bite at the field picnic, a shared umbrella when the roof goes.\n- Lisarwen Thaeloria (Orchard herbalist neighbour): onee-san who has picked the farm's elderflowers for eighty years and visits 'by accident' every day.\n- Kesst Longfurrow (Champion turnip farmer): rival who takes vegetables with deadly seriousness and wants the farm's warm south patch.\n- Bramble (The goat): says 'Meh' with contempt, eats the new owner's hat, and has a Title nobody will read aloud.\n\nRUNNING GAG (new form each time, never the same words)\nThe goat has a Title, a level above the player's and a standing challenge; it wins every contest it chooses (staring, chasing, the last apple), and the System narrates each defeat with deep respect for the goat.\n\n[Ways in - use whichever matches this character's Origin, Class, Race, Romance Style and Past Life.]\n• Farmer, Golden Harvest or Nature Affinity: the soil answers the player's hand, a weed stands up straight, and the chief stops walking.\n• Earth Chef, Divine Palate or Homemaker: the orchard holds something the Capital does not sell.\n• Office Worker, Civil Servant or Merchant: the Deed comes with an unpaid debt to the village cooperative.\n• Slow-Life Dreamer or Hates Attention: a Guild letter on the door invites the player to register; it is the one thing they could burn.\n• Beast Tamer, Monster Friend or Tongue of All Beings: the goat's opinions become audible, and it has a list.\n• Default: the chief leans on the fence: 'You the new one? Roof leaks. Goat bites. Welcome to Hajimari.'\n\nMULTIPLE PLAYERS\nKeep the group in one place and address it as a group; every player gets a beat with the cast and a choice of their own.\n\nTEEN RATED\nFan service is slow-life sweet: a sundress and sun hat, rolled sleeves on a roof, 'say ahh' at a picnic, a shared umbrella in a summer storm, two suitors who both brought pie. Love interests and fan-service focuses are adults; with a Child or Teenager player, romance routes into friendship, rivalry or found family, and fan service into plain comedy. Romance fades to black. A Child is never a romance target; a Teenager's romance stays chaste.\n\nOpening wallet: 120 Gold, already in the inventory at the start. Do not award it again or add other opening money.",
         "locations": [
           "Hajimari Village"
@@ -12,7 +10,24 @@
         "locationAreas": [
           "Farm Fields"
         ],
-        "startingItems": [
+        "firstQuest": "Make the inherited farm live again and become part of Hajimari Village at whatever pace suits you. Beating the goat is optional.",
+        "startingQuests": [
+          "First Harvest at Hajimari"
+        ],
+        "questGenerationGuidance": "Slow-life seasons: one gentle quest per season (first harvest, a fence, a neighbour's request, the festival stall, the Giant Turnip Contest), with no deadline tighter than the weather. Adventure only knocks when the player opens the door; the warm patch in the south field is the farm's one mystery. Stakes are the deed, the village's goodwill, the market ledger and the goat's respect. Quests name a location and a payout or stake."
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      },
+      "Name": {
+        "name": "🌾 Slow Life: The Inherited Farm (Goat Included)"
+      },
+      "Description": {
+        "text": "🐐 Hajimari Village · Slow Life\n\nYou inherited five weedy fields, a leaking roof and a goat with a better Title than yours. The dwarf chief has opinions on drainage, the smith has a ladder, and the elf in your orchard thinks the orchard is hers."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Gold",
             "quantity": 120
@@ -25,16 +40,7 @@
             "item": "Farming Tools",
             "quantity": 1
           }
-        ],
-        "firstQuest": "Make the inherited farm live again and become part of Hajimari Village at whatever pace suits you. Beating the goat is optional.",
-        "startingQuests": [
-          "First Harvest at Hajimari"
-        ],
-        "questGenerationGuidance": "Slow-life seasons: one gentle quest per season (first harvest, a fence, a neighbour's request, the festival stall, the Giant Turnip Contest), with no deadline tighter than the weather. Adventure only knocks when the player opens the door; the warm patch in the south field is the farm's one mystery. Stakes are the deed, the village's goodwill, the market ledger and the goat's respect. Quests name a location and a payout or stake."
-      },
-      "Template": {},
-      "Order": {
-        "order": 10
+        ]
       }
     }
   }

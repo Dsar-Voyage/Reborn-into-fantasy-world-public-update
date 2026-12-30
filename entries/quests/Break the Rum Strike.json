@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the quartermaster of the Free Buoy Tavern",
         "mainObjective": "Row the Union's jolly boat to Halfway Isle and bring four casks of rum back to the Free Buoy before the strike spreads",
-        "questLocation": "The Free Buoy Tavern",
         "questStatement": "Hired at the Neutral Table, union rates: the Free Buoy's last cask went over in the fight, and every Union crew aboard is on strike until the bar is stocked again. The quartermaster has hired the strangers aboard, five Gold a day each, to take the jolly boat three-quarters of a day to Halfway Isle and bring back four casks.",
         "questDesignBrief": "A party road trip by boat. The crew must agree a captain and a name, row or sail 67 km of open sea, buy the casks from a harbourmaster who writes everything down, and bring them back full. Young serpents follow boats for scraps; kraken spawn haunt the silt edge; the Army patrol asks for papers. The striking crews are cheerful about it; the merchant captains are not.\nComplication: a merchant captain who profits from the strike pays a hand aboard to slow them, by a leak, a wrong turn or a cask opened early, and the crew must find out who.\nPays: five Gold a day each, receipts issued, and the Union's offer of membership cards for the whole crew.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "crossing": true,
           "casks": true,
           "Oeubjjb0": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "The Free Buoy Tavern"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

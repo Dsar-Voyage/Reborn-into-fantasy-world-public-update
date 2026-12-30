@@ -3,8 +3,6 @@
     "id": "Noble",
     "components": {
       "Trait": {
-        "name": "Noble",
-        "description": "👑 Born or married into one of the Kingdom's great houses, with a title, a signet and relatives who are all plotting. You gain +10 etiquette, +5 leadership, +5 persuasion, +2 charisma and +10 health, and start with Noble Attire and a Noble Signet Ring. No allowance, every move is political, and commoners assume you have never held a sword.",
         "traitNarrativeEffects": "A noble's name decides how a room behaves: guards salute, merchants bow, other nobles calculate. The signet opens the Capital's upper doors and marks them in a tavern as a target or a joke. House politics, engagements, succession and the Crown's council are their battlefield; a sword is optional, a reputation is not. Commoner party members are asked to wait outside. The Villainess route lives here. Portrait: fine tailored attire in the house colours, a signet ring, a cloak or sash with a crest, polished boots or shoes, perhaps a decorative rapier; immaculate grooming.",
         "skills": [
           {
@@ -36,7 +34,22 @@
           "Command Presence",
           "Noble Privilege"
         ],
-        "startingItems": [
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 47
+      },
+      "Name": {
+        "name": "Noble"
+      },
+      "Description": {
+        "text": "👑 Born or married into one of the Kingdom's great houses, with a title, a signet and relatives who are all plotting. You gain +10 etiquette, +5 leadership, +5 persuasion, +2 charisma and +10 health, and start with Noble Attire and a Noble Signet Ring. No allowance, every move is political, and commoners assume you have never held a sword."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Noble Attire",
             "quantity": 1
@@ -45,17 +58,7 @@
             "item": "Noble Signet Ring",
             "quantity": 1
           }
-        ],
-        "unlockedBy": [],
-        "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 47
+        ]
       }
     }
   }

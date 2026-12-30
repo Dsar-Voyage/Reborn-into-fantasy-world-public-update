@@ -3,8 +3,6 @@
     "id": "Mana Allergy",
     "components": {
       "Trait": {
-        "name": "Mana Allergy",
-        "description": "🤧 Magic makes you sneeze. Ambient mana makes your eyes stream and your own spells come out late, lopsided or in the wrong colour. You lose 10 spellcasting and you resist curse damage, because hexes slide off a body that treats all magic as an intruder. The cost: a poor caster in a world built on magic, miserable near ley lines, enchanted shops and the Royal Academy of Magic. The upside is that the curse that floors your party leaves you sneezing and standing.",
         "traitNarrativeEffects": "Core: Magic makes the subject sneeze, ambient mana makes eyes stream, and their own spells come out late, lopsided, or in the wrong color.\n\nLimits: Permanent; no remedy removes it.\n\nUse: Passive.\n\nCost: -10 spellcasting; healing magic heals the subject slowly.\n\nGrowth: No scaling; growth is non-magical tools, dulling remedies, and companions who cast from a polite distance.\n\nFailure: Sneezes come at the worst moment. If a stealth approach passes a ward, one undoes it. If cast near a ley line, an enchanted shop, or the Royal Academy of Magic, spells fumble.\n\nCounters: Plain steel and anything that needs magic to fix.\n\nInteractions: Resists curse; hexes slide off. If a cursed corridor floors the party, the subject stays sneezing and standing. If paired with Mage or Fire Affinity, -10 spellcasting cancels the Job's +10 and keeps Flame Wall out of reach.\n\nWorld: Academy instructors want to write a paper. Church priests are sympathetic and slightly suspicious; reacting to holy blessings like pollen raises theological questions. Curse-wielders and necromancers find nothing to bite.\n\nCues: If arriving in any magical place, the handkerchief is already out.\n\nPortrait: a folded handkerchief clutched in one hand and a slightly pink nose.",
         "skills": [
           {
@@ -15,19 +13,24 @@
         "attributes": [],
         "resources": [],
         "abilities": [],
-        "startingItems": [],
         "unlockedBy": [],
         "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [
-          "curse"
-        ],
-        "immunities": []
+        "requirements": []
       },
       "Template": {},
       "Order": {
         "order": 757
+      },
+      "Name": {
+        "name": "Mana Allergy"
+      },
+      "Description": {
+        "text": "🤧 Magic makes you sneeze. Ambient mana makes your eyes stream and your own spells come out late, lopsided or in the wrong colour. You lose 10 spellcasting and you resist curse damage, because hexes slide off a body that treats all magic as an intruder. The cost: a poor caster in a world built on magic, miserable near ley lines, enchanted shops and the Royal Academy of Magic. The upside is that the curse that floors your party leaves you sneezing and standing."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "curse"
+        ]
       }
     }
   }

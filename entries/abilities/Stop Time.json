@@ -3,8 +3,6 @@
     "id": "Stop Time",
     "components": {
       "Ability": {
-        "name": "Stop Time",
-        "description": "Stop time for everyone but you for a few seconds: move, pick up, reposition, read, escape. The world goes grey and silent and dust hangs in the air. Costs nearly all your mana and leaves you dizzy for a turn. You cannot harm anyone while time is stopped, your blows land only when it resumes, and another time-affinity user or a Null field can move within your stop.",
         "requirements": [
           {
             "type": "trait",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 101
+      },
+      "Name": {
+        "name": "Stop Time"
+      },
+      "Description": {
+        "text": "Stop time for everyone but you for a few seconds: move, pick up, reposition, read, escape. The world goes grey and silent and dust hangs in the air. Costs nearly all your mana and leaves you dizzy for a turn. You cannot harm anyone while time is stopped, your blows land only when it resumes, and another time-affinity user or a Null field can move within your stop."
       }
     }
   }

@@ -1,0 +1,30 @@
+{
+  "reFlourB": {
+    "id": "reFlourB",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "The ship's cook opens a flour barrel and the flour sneezes. Out climbs a young merfolk noble, a grown man and very white, holding a bubble charm and a list. He has run away from a Court post in Coralline to do four things before he goes back: see snow, ride a horse, eat something fried and be rude to somebody. The captain wants the fare or a swim, the crew are taking bets, and a stern seahorse rider is already circling the ship asking politely after a missing person. The player can hide him, pay for him, help with the list, talk him home or hand him over. The scene ends when he is ashore, home or officially a passenger.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reFlourB_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the stowaway: if he was helped, a postcard follows the player from port to port with one more item crossed off the list, and doors in Coralline open a little faster. If he was handed over, the Court pays 30 Gold and he is entirely gracious about it, which is worse."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Stowaway in the Flour Barrel"
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  }
+}

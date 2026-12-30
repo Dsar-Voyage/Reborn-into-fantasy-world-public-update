@@ -3,8 +3,6 @@
     "id": "Devour",
     "components": {
       "Ability": {
-        "name": "Devour",
-        "description": "Consume a defeated monster whole and gain one of its traits for the day: a resistance, a sense, a small ability. Your body opens in a way bodies should not and the monster is gone. Costs stamina and a full turn; the target must be beaten or dead. You take on only one trait at a time, poisonous prey poisons you, and people who see it do not forget.",
         "requirements": [
           {
             "type": "trait",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 118
+      },
+      "Name": {
+        "name": "Devour"
+      },
+      "Description": {
+        "text": "Consume a defeated monster whole and gain one of its traits for the day: a resistance, a sense, a small ability. Your body opens in a way bodies should not and the monster is gone. Costs stamina and a full turn; the target must be beaten or dead. You take on only one trait at a time, poisonous prey poisons you, and people who see it do not forget."
       }
     }
   }

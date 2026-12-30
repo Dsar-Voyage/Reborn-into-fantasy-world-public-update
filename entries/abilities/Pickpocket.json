@@ -3,8 +3,6 @@
     "id": "Pickpocket",
     "components": {
       "Ability": {
-        "name": "Pickpocket",
-        "description": "Lift a small item from a person without their notice: a coin purse, a key, a letter, a guild card. A brush of the shoulder, an apology, and your hand is already in your sleeve. Grants the bonus to thievery and costs nothing but nerve. Fails against items held in hand, worn tight or warded, and a watched market square has a dozen eyes.",
         "requirements": [
           {
             "type": "trait",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 42
+      },
+      "Name": {
+        "name": "Pickpocket"
+      },
+      "Description": {
+        "text": "Lift a small item from a person without their notice: a coin purse, a key, a letter, a guild card. A brush of the shoulder, an apology, and your hand is already in your sleeve. Grants the bonus to thievery and costs nothing but nerve. Fails against items held in hand, worn tight or warded, and a watched market square has a dozen eyes."
       }
     }
   }

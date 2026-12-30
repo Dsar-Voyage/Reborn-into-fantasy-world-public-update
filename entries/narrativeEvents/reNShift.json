@@ -1,0 +1,30 @@
+{
+  "reNShift": {
+    "id": "reNShift",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A brass bell rings somewhere in the walls and every monster on the floor stops what it is doing. It is the change of shift. Tired goblins hang up their clubs, a skeleton yawns out of habit, and the night staff file in with lunch tins, led by a kobold foreman with a roster. The roster has one name too many, and the foreman decides it is the player: the new starter, late on the first day. He hands over a badge and a mop. The player can play along and see the parts of a dungeon no adventurer sees, explain the mistake, use the ten quiet minutes to slip deeper, or start a fight nobody on the clock wants. The scene ends when the bell rings again and the shift begins, with the player on the roster, past the door or found out.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reNShift_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the night shift: if the player worked or parted kindly, they keep the tin badge (TRAINEE, in the inventory), and once, on this dungeon's floors, showing it makes a pack of its monsters nod and walk past. If they fought, the foreman files an incident report and this floor is more alert next time."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Night Shift Clocks In"
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  }
+}

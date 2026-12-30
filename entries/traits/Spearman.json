@@ -3,8 +3,6 @@
     "id": "Spearman",
     "components": {
       "Trait": {
-        "name": "Spearman",
-        "description": "🔱 Reach, discipline and a weapon every farmer's son has held. Spearmen hold bridges, ride with cavalry and keep monsters at a pole's length. You gain +10 spear_fighting, +5 athletics, +5 riding, +2 agility and +20 stamina, and start with an Iron Spear and Leather Armor. Narrow corridors and a foe inside your reach turn the advantage around fast.",
         "traitNarrativeEffects": "The Kingdom's militia backbone: a spear reads as common, honest and faintly rural. Superb in open ground, on horseback and against cavalry, beasts and charges; awkward in a dungeon hallway or a tavern, and in trouble once a dagger or a crowd gets close. Knights look down on them and rely on them. Portrait: a long spear carried upright or across the shoulders, leather armour or light mail, a round or small shield possibly, travelling boots; a soldier's bearing.",
         "skills": [
           {
@@ -36,7 +34,22 @@
           "Lunge Thrust",
           "Spear Wall"
         ],
-        "startingItems": [
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 24
+      },
+      "Name": {
+        "name": "Spearman"
+      },
+      "Description": {
+        "text": "🔱 Reach, discipline and a weapon every farmer's son has held. Spearmen hold bridges, ride with cavalry and keep monsters at a pole's length. You gain +10 spear_fighting, +5 athletics, +5 riding, +2 agility and +20 stamina, and start with an Iron Spear and Leather Armor. Narrow corridors and a foe inside your reach turn the advantage around fast."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Iron Spear",
             "quantity": 1
@@ -45,17 +58,7 @@
             "item": "Leather Armor",
             "quantity": 1
           }
-        ],
-        "unlockedBy": [],
-        "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 24
+        ]
       }
     }
   }

@@ -3,8 +3,6 @@
     "id": "Safe Room Sense",
     "components": {
       "Ability": {
-        "name": "Safe Room Sense",
-        "description": "Find or make a safe room on any floor: a dead-end chamber with one door, the right angle to the dungeon's flow, a chalk circle where monsters will not spawn. The party rests there for a night and recovers fully. Grants the bonus to resting safely underground. Costs an hour of searching and setting up. It lasts one night, it stops spawns rather than wandering monsters, and a boss floor has no safe rooms.",
         "requirements": [
           {
             "type": "skill",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 1154
+      },
+      "Name": {
+        "name": "Safe Room Sense"
+      },
+      "Description": {
+        "text": "Find or make a safe room on any floor: a dead-end chamber with one door, the right angle to the dungeon's flow, a chalk circle where monsters will not spawn. The party rests there for a night and recovers fully. Grants the bonus to resting safely underground. Costs an hour of searching and setting up. It lasts one night, it stops spawns rather than wandering monsters, and a boss floor has no safe rooms."
       }
     }
   }

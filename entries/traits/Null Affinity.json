@@ -3,8 +3,6 @@
     "id": "Null Affinity",
     "components": {
       "Trait": {
-        "name": "Null Affinity",
-        "description": "⚪ Magic slides off you and dies in your hands. You have no affinity at all, and that is itself a rare gift: you resist fire, water, wind, earth, lightning, ice, holy, dark, space, gravity, curse and mind damage, gain +10 unarmed_combat and the skills Anti-Magic Field and Mana Null Strike, and lose 10 spellcasting. Potions, enchanted gear and friendly buffs work poorly on you too, and mages find you deeply unsettling.",
         "traitNarrativeEffects": "The subject is a hole in the world's magic: spells fizzle near them, wards go quiet, and a punch from them unravels a barrier. They cannot cast anything worth the name, healing magic and buffs land weakly, and enchanted items in their hands are just items. Against casters, constructs and dungeon traps they are the perfect counter; against a plain swordsman they are a fist-fighter with no backup. The Academy considers the condition a disability and a research opportunity. Mages step back without knowing why. Demons find them frightening.",
         "skills": [
           {
@@ -22,11 +20,21 @@
           "Anti-Magic Field",
           "Mana Null Strike"
         ],
-        "startingItems": [],
         "unlockedBy": [],
         "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      },
+      "Name": {
+        "name": "Null Affinity"
+      },
+      "Description": {
+        "text": "⚪ Magic slides off you and dies in your hands. You have no affinity at all, and that is itself a rare gift: you resist fire, water, wind, earth, lightning, ice, holy, dark, space, gravity, curse and mind damage, gain +10 unarmed_combat and the skills Anti-Magic Field and Mana Null Strike, and lose 10 spellcasting. Potions, enchanted gear and friendly buffs work poorly on you too, and mages find you deeply unsettling."
+      },
+      "DamageAffinities": {
         "resistances": [
           "fire",
           "water",
@@ -40,12 +48,7 @@
           "gravity",
           "curse",
           "mind"
-        ],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 111
+        ]
       }
     }
   }

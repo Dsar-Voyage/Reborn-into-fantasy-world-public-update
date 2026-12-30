@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "Tazza Hookhaven, Elected Admiral of the Saltwind Captains' Union, in a meeting",
         "mainObjective": "Hear three small grievances under the charter so the Admiral can finally eat lunch",
-        "questLocation": "Port Tallyhook",
         "questStatement": "The Admiral has not eaten since yesterday because she is always in a meeting, and the peg board in the Grievance Hall still holds three small grievances: a parrot that repeats a captain's secret recipe, a hammock dispute between two bosuns and a sailor who swears the tide was late on purpose. She deputises the player, in writing, to hear them under the charter.",
         "questDesignBrief": "The first bond quest, comic and procedural. The player learns how Tazza runs a pirate haven: by charter article, show of hats and a smile before bad news. Each grievance must be heard in order, in writing, and settled so both sides accept it: the parrot bought, retrained or given to the Parrot Market; the hammock split by watch; the tide referred, solemnly, to the sea. Do not touch the sinkings here.\nComplication: somebody has filed a fourth grievance, against the player, for being deputised without a vote, and it must be heard too.\nPays: trust. She eats lunch with the player at last, invites them to her next meeting (her way of flirting with everyone) and pays 5 Gold.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "hammock": true,
           "fourth": true,
           "qjku3Vd7": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Port Tallyhook"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

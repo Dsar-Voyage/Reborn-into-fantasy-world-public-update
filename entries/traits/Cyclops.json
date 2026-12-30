@@ -3,8 +3,6 @@
     "id": "Cyclops",
     "components": {
       "Trait": {
-        "name": "Cyclops",
-        "description": "👁️ A tall, broad people of the volcanic isles with one great eye in the middle of the brow, a gift for forges and stars, and no depth perception worth mentioning. Cyclopes are long-sighted, slow to anger and forever knocking over cups. You gain +1 strength, +1 vitality, +2 intelligence, +30 health, +10 mana, +10 perception and +5 to blacksmithing and cartography, you resist fire and earth, and you learn Far-Seeing Eye. You are vulnerable to acid: one splash in the only eye is a very bad day.",
         "traitNarrativeEffects": "A cyclops sees a flag on a far hill, the colour of a ship's sail at the horizon and a star the almanacs missed, and misjudges the distance to a doorframe every single morning. Pouring tea is an adventure and catching a thrown thing is a coin toss. The Kingdom has old ballads about one-eyed giants who eat sailors, which cyclopes find exhausting; harbour towns are wary until the first cyclops fixes their lighthouse lens. They are smiths, surveyors, astronomers and very good lookouts. Forge heat rarely hurts them. Scenes should give them distance: the cyclops who spots the ambush a mile off and walks into the table beside it. Portrait: a tall, broad humanoid about seven feet high with a single large eye centred in the brow above a broad nose, a heavy brow ridge, thick eyebrows meeting over the eye, ordinary human ears, strong hands, sun-darkened or ruddy skin; human anatomy in every other way, no horns, tail or wings.",
         "skills": [
           {
@@ -47,22 +45,28 @@
         "abilities": [
           "Far-Seeing Eye"
         ],
-        "startingItems": [],
         "unlockedBy": [],
         "excludedBy": [],
-        "requirements": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1399
+      },
+      "Name": {
+        "name": "Cyclops"
+      },
+      "Description": {
+        "text": "👁️ A tall, broad people of the volcanic isles with one great eye in the middle of the brow, a gift for forges and stars, and no depth perception worth mentioning. Cyclopes are long-sighted, slow to anger and forever knocking over cups. You gain +1 strength, +1 vitality, +2 intelligence, +30 health, +10 mana, +10 perception and +5 to blacksmithing and cartography, you resist fire and earth, and you learn Far-Seeing Eye. You are vulnerable to acid: one splash in the only eye is a very bad day."
+      },
+      "DamageAffinities": {
         "vulnerabilities": [
           "acid"
         ],
         "resistances": [
           "fire",
           "earth"
-        ],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1399
+        ]
       }
     }
   }

@@ -3,8 +3,6 @@
     "id": "Rainmaker",
     "components": {
       "Trait": {
-        "name": "Rainmaker",
-        "description": "⛈️ A weather mage who reads the clouds, calls the wind and keeps a small thunderclap in a pocket for emergencies. Farmers want you for rain, sailors for a breeze and everyone else gone before the picnic. You gain +10 lightning_magic, +5 wind_magic, +5 navigation, +2 willpower and +20 mana, learn Doorknob Static and Wind Push, and start with a Mage's Staff and a Traveler's Cloak. The weather always remembers who called it.",
         "traitNarrativeEffects": "A rainmaker smells rain a day early and feels a storm in the back of the neck, and the narration should give their magic a cost in weather: a gust called today blows tomorrow too, and calling rain on one farm means someone else's harvest is dry. Sailors and farmers pay well and argue loudly; mothers ask them not to rain on the washing. In a fight they shock and shove, spark and scatter, but they are a caster in a cloak, and water, stone floors and anyone who grounds the spark are honest counters. Lightning finds the tallest thing, which is often the staff. The trait grows from sparks to squalls to the storm itself listening. Portrait: a weatherworn hooded travelling cloak, a tall wooden staff with a metal tip, hair lifting slightly with static, a faint crackle at the fingertips.",
         "skills": [
           {
@@ -36,7 +34,22 @@
           "Doorknob Static",
           "Wind Push"
         ],
-        "startingItems": [
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 1407
+      },
+      "Name": {
+        "name": "Rainmaker"
+      },
+      "Description": {
+        "text": "⛈️ A weather mage who reads the clouds, calls the wind and keeps a small thunderclap in a pocket for emergencies. Farmers want you for rain, sailors for a breeze and everyone else gone before the picnic. You gain +10 lightning_magic, +5 wind_magic, +5 navigation, +2 willpower and +20 mana, learn Doorknob Static and Wind Push, and start with a Mage's Staff and a Traveler's Cloak. The weather always remembers who called it."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Mage's Staff",
             "quantity": 1
@@ -45,17 +58,7 @@
             "item": "Traveler's Cloak",
             "quantity": 1
           }
-        ],
-        "unlockedBy": [],
-        "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 1407
+        ]
       }
     }
   }

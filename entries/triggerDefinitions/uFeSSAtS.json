@@ -1,0 +1,32 @@
+{
+  "uFeSSAtS": {
+    "id": "uFeSSAtS",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Swordsman"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "script": "const TR=check({type:'player-traits'})||{},T=check({type:'game-tick'})||0,A=[].concat(check({type:'action-text'})||[]).join(' ');const own=Object.values(TR).some(v=>[].concat(v||[]).indexOf(\"Swordsman\")>=0);const st=/iron stance/i.test(A)||(/\\b(guard|stance|block|parr|brace|deflect|turn(s|ing)? (it|them) aside)/i.test(A)&&/\\b(throw|threw|thrown|hurl|toss|lob|fling|sling|shoot|shot|arrow|bolt|spear|javelin|stone|rock|clod|mud|kni(fe|ves)|dagger|spell|fireball|breath|barrel|crate|stool)/i.test(A));if(!own){skip=true;}else if(st){storage.ironT=T;effects.push({type:'story',instruction:\"IRON STANCE (the swordsman's planted sword guard) turns MELEE only: a blow from a fist, claw, bite or a weapon still in the attacker's hand. If anything is thrown, shot, spat or cast at them this turn, the raised blade never meets it: it does not stop, deflect, glance off, knock aside or soften it, and holding still does not make it miss. Either it reaches the body and hurts exactly as it would with no guard up, and the harm is recorded, or it misses because the throw was bad or the swordsman chose to move, and the story says which. A melee blow this turn is turned as usual. A shield or a different named power or technique that covers missiles keeps its own rule. Show it only through what happens. Nobody, the swordsman included, explains, sums up, jokes about or names what the guard can and cannot turn, before or after the blow; they react to the hit, the pain and each other.\"});}else if(storage.ironT!==undefined&&T-storage.ironT===1){effects.push({type:'story',instruction:\"IRON STANCE (the swordsman's planted sword guard) turns MELEE only: a blow from a fist, claw, bite or a weapon still in the attacker's hand. If anything is thrown, shot, spat or cast at them this turn, the raised blade never meets it: it does not stop, deflect, glance off, knock aside or soften it, and holding still does not make it miss. Either it reaches the body and hurts exactly as it would with no guard up, and the harm is recorded, or it misses because the throw was bad or the swordsman chose to move, and the story says which. A melee blow this turn is turned as usual. A shield or a different named power or technique that covers missiles keeps its own rule. Show it only through what happens. Nobody, the swordsman included, explains, sums up, jokes about or names what the guard can and cannot turn, before or after the blow; they react to the hit, the pain and each other.\"});}else{skip=true;}"
+      },
+      "Name": {
+        "name": "iron_stance_melee_only"
+      },
+      "Template": {},
+      "Order": {
+        "order": 696
+      }
+    }
+  }
+}

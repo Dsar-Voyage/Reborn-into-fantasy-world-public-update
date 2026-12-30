@@ -1,0 +1,30 @@
+{
+  "reDiscip": {
+    "id": "reDiscip",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "There is a queue in the square, and at its head a young man in a home-made cape is teaching the player's Signature Technique for 5 Gold a lesson. He has never met the player. He has their stance almost right, their deeds almost right and their catchphrase entirely wrong, and when he sees them he drops to his knees and calls them Master in front of everyone. He is a grown man, a failed clerk, tireless and sincere, and he has spent the takings on a sign for the school. Three of his students are worryingly good. The player can take him on, shut him down, correct the technique, claim the takings or fight him as he has always dreamed. The scene ends when the school has a master, a new name or no students.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reDiscip_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the school: if it was blessed or corrected, it sends the player 10 Gold a month and a drawing, and its students turn up, badly dressed and useful, at one hard moment. If it was closed, the disciple becomes a very good clerk again and keeps the cape in a drawer. The wrong catchphrase cannot be stopped."
+          }
+        ]
+      },
+      "Name": {
+        "name": "Your Devoted Disciple, Apparently"
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  }
+}

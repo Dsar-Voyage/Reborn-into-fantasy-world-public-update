@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the Adventurer's Guild training office",
         "mainObjective": "Complete three days of Beach Training at Golden Sand Beach",
-        "questLocation": "Port Town Marisol",
         "questStatement": "Episode: the Guild's Summer Beach Training on Golden Sand Beach is mandatory for new ranks, three days of sand drills, swimming tests and volleyball. Missing it costs 10 Gold and a rank review, and something keeps surfacing past the swimming line.",
         "questDesignBrief": "The beach episode, played for comedy: drills in the surf, a volleyball tournament logged as formation practice, the Beach Hut Grill, sunscreen awkwardness as a joke, and a small mystery in the water. New ranks owe three days of the five-day training. Teen rated: Guild swimwear is described as garments in one plain sentence, rash guards for younger trainees, no body-focused framing and nothing past blushing.\nComplication: the thing past the swimming line may be a lost juvenile kraken, a merfolk child or a smuggler's float, and the afternoon crab subjugation keeps scaring it.\nPays: the 15 Gold training stipend, 5 Gold more for passing the swim test, and the certification stamp.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "swim": true,
           "volley": true,
           "water": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Port Town Marisol"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

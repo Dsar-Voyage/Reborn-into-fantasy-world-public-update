@@ -1,0 +1,30 @@
+{
+  "reSameNo": {
+    "id": "reSameNo",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 2,
+        "beats": "A small old woman with a knitting bag sits down beside the player in the white and shows them her paper ticket. It is the number the office has the player filed under, down to the smudge (if the player holds no ticket, it is typed at the top of their own file). Somewhere a desk bell stops ringing. By the rules one number is one soul, and one life, and an angelkin intern arrives at a run with a rulebook that has several pages stuck together. The old woman has been dead for an hour, is not at all upset and thinks the player looks cold. The player can give up the place, share it, argue the rulebook, check whose ticket is the copy or keep her company while somebody finds a supervisor. An offer the player makes stands exactly as they made it. The scene ends when both of them have a number.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reSameNo_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the shared ticket: the old woman gets a life of her own, exactly the one she wanted, and somewhere in the Other World a pair of warm mittens in the player's size reaches them with no return address. The intern has learned the word 'duplicate'. No new Unique Skill, cheat pick or free pull comes of it."
+          }
+        ]
+      },
+      "Name": {
+        "name": "Two Souls, One Ticket"
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  }
+}

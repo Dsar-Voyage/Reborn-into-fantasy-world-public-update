@@ -3,8 +3,6 @@
     "id": "Villager",
     "components": {
       "Trait": {
-        "name": "Villager",
-        "description": "🏘️ The Job the status screen gives everyone who has not chosen one yet. Villagers chop wood, know everyone and are the people every other Job exists to protect. You gain +10 survival, +5 farming, +5 cooking, +2 vitality and +20 health, and start with a Novice Tunic and Black Bread. Nobody expects anything of you, which is a disguise and a ceiling in one.",
         "traitNarrativeEffects": "Guild clerks pity a villager's status screen and nobles laugh, and that is the story: hidden potential, the late bloomer, the commoner who becomes the Kingdom's strongest. They are competent at ordinary life, welcome in any village and ignored at court. The Job can change, and the genre says it will; until then, weak enemies are a real danger. Portrait: a simple tunic and trousers or dress in undyed cloth, a rope belt, worn shoes or boots, a kerchief or cap, calloused hands; no armour or weapon beyond a tool.",
         "skills": [
           {
@@ -36,7 +34,22 @@
           "Common Sense",
           "Hidden Potential"
         ],
-        "startingItems": [
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 49
+      },
+      "Name": {
+        "name": "Villager"
+      },
+      "Description": {
+        "text": "🏘️ The Job the status screen gives everyone who has not chosen one yet. Villagers chop wood, know everyone and are the people every other Job exists to protect. You gain +10 survival, +5 farming, +5 cooking, +2 vitality and +20 health, and start with a Novice Tunic and Black Bread. Nobody expects anything of you, which is a disguise and a ceiling in one."
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Novice Tunic",
             "quantity": 1
@@ -45,17 +58,7 @@
             "item": "Black Bread",
             "quantity": 1
           }
-        ],
-        "unlockedBy": [],
-        "excludedBy": [],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 49
+        ]
       }
     }
   }

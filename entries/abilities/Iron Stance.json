@@ -3,8 +3,6 @@
     "id": "Iron Stance",
     "components": {
       "Ability": {
-        "name": "Iron Stance",
-        "description": "Plant your feet and raise the sword into a guard that turns the next attack aside, reducing its damage and keeping your footing against knockback. Visibly a still, planted posture with the blade angled across the body. Costs a turn of movement and stamina. Spells and ranged attacks ignore it, and a foe who feints and goes around the guard is not stopped.",
         "requirements": [
           {
             "type": "trait",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 25
+      },
+      "Name": {
+        "name": "Iron Stance"
+      },
+      "Description": {
+        "text": "Plant your feet and raise the sword into a guard against melee: the next blow from a fist, claw, bite or weapon in the attacker's hand is turned aside, its damage reduced, and you keep your footing against knockback. Visibly a still, planted posture with the blade angled across the body. Costs a turn of movement and stamina. The guard does nothing against whatever crosses the air: arrows, bolts, spells, breath and anything thrown, from a spear to a stone or a clod of mud, land as if no guard were set. A foe who feints and goes around it is not stopped either."
       }
     }
   }

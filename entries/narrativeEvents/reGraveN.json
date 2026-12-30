@@ -1,0 +1,30 @@
+{
+  "reGraveN": {
+    "id": "reGraveN",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "The sexton is waiting for the player, hat in hand and deeply apologetic. A headstone was delivered this morning, carved, paid for and correctly spelled: the player's name and a date nine days from now. The flowers have started to arrive. Half the town is being very kind to them, and the undertaker would like to know about hymns. The order came on a form with a familiar smudged stamp, and somewhere behind it is a clerk who typed one digit wrong, a rival with a cruel sense of humour or a real warning from somebody who could not sign it. Let the player's questions decide which. The answer is close by, in this town and today, not at the end of a long trail. The scene ends when the stone is explained, corrected, smashed, put away or accepted as a bargain.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reGraveN_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the headstone: nothing happens to the player on the ninth day unless they go looking for it. If it was a clerk's mistake, a corrected form arrives with the date left blank and a voucher for one free hymn. If it was a warning, whoever sent it is relieved, still hidden, and now owed a visit."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Grave with Your Name on It"
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  }
+}

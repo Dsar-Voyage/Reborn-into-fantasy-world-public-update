@@ -1,0 +1,30 @@
+{
+  "reLateCa": {
+    "id": "reLateCa",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 4,
+        "beats": "The sky darkens, the birds go quiet and a hill stands up. An ancient calamity has woken to end the empire that wronged it, as promised, and it has overslept by three hundred years. The empire is a turnip field. It asks the player, in a voice that shakes stones loose, where everybody is. It is truly dangerous, stiff with sleep, and becoming embarrassed; embarrassment makes the ground crack, and there is a town a mile behind the player. Nobody alive deserves its anger, and it would like that not to be true. The player can tell it the truth, find it something worth waking for, trick it, hold it off or fight it, knowing what it is. The scene ends when it lies down again, walks out to sea, changes its plans or is brought down.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reLateCa_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the late calamity: if it was talked down, the new hill has flowers by spring, the Guild quietly raises the player's name in its reports, and once the hill opens one eye on their behalf. If it was fought and beaten, the town rings its bells for a day and the Crown sends for the player. If it walked away, the watchers on the coast write to ask what exactly was said."
+          }
+        ]
+      },
+      "Name": {
+        "name": "A Calamity, Three Hundred Years Late"
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  }
+}

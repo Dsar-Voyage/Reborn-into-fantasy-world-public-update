@@ -3,8 +3,6 @@
     "id": "Shadow Bind",
     "components": {
       "Ability": {
-        "name": "Shadow Bind",
-        "description": "Seize a target's shadow and pin it to the ground: they cannot move from the spot for a turn and take dark damage struggling. Black tendrils rise from their own shadow. Costs mana and needs a light source casting the shadow; in total darkness or full blinding light there is no shadow to grab. Holy light burns the bind away.",
         "requirements": [
           {
             "type": "trait",
@@ -18,6 +16,12 @@
       "Template": {},
       "Order": {
         "order": 147
+      },
+      "Name": {
+        "name": "Shadow Bind"
+      },
+      "Description": {
+        "text": "Seize a target's shadow and pin it to the ground: they cannot move from the spot for a turn and take dark damage struggling. Black tendrils rise from their own shadow. Costs mana and needs a light source casting the shadow; in total darkness or full blinding light there is no shadow to grab. Holy light burns the bind away."
       }
     }
   }

@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the player's patron god, in person",
         "mainObjective": "Get your patron god's name off the Temple's rate-up banner and an apology onto the altar",
-        "questLocation": "Temple of the Fortunate Pull",
         "questStatement": "No posting: the god. This month's Rate-Up Altar features a Common blessing in the player's patron god's name, which the god has never granted, and the god has taken a body to complain and cannot leave it until the business is done. The high priest smiles and offers a discount. Meanwhile pilgrims are pulling capsules with the god's name on them at 3 Gold a pull.",
         "questDesignBrief": "Divine consumer rights. Approaches: argue at the Pity Counter; get a hearing with the high priest; find where the capsule slips are printed and filled; bring in the Holy Church, which writes the temple a letter of disapproval every year and would love a reason; or prove the slips do nothing, which exposes more than the god's name. The heart is the god, who has a handful of worshippers and wants them to have something real.\nComplication: the god feels something warm behind the locked ledger room door that belongs to a far greater god than they are, and will not let the matter rest until they know why it is there.\nPays: the god's gratitude (the blessing shown working in public, the vow eased for a month), the goodwill of the god's other worshippers, and a 50 Gold 'consultation fee' from the high priest for keeping quiet, which the player may refuse.",
         "completionCondition": {
@@ -22,7 +21,12 @@
           "priest": true,
           "banner": true,
           "owed": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Temple of the Fortunate Pull"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

@@ -1,0 +1,30 @@
+{
+  "reFunerl": {
+    "id": "reFunerl",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A ship lies alongside with black ribbons in her rigging, and her crew invite the player aboard for the captain's funeral. The coffin is on the hatch, the speeches are lovely, and the captain they are burying is alive and watching from behind the water casks, dabbing her eyes. Nobody has died: the coffin holds ballast and her second-best hat, and every speech is about her. She is faking it: a Merchant's Guild collector is in the front row to see the debt buried with her. Nobody told the first mate, who is truly heartbroken, or the ship's cat, who keeps sitting on the casks. The player can give a eulogy, keep the secret, expose her, settle the debt or make her face the mate. A quiet word behind the casks does not end it. The scene ends when the coffin goes over the side, the captain is caught, or she stands up by herself.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reFunerl_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the funeral: if the secret held, the captain owes the player one free passage anywhere her ship sails, under her new name. If she owned up, the mate forgives her in about a week and the debt is paid off in instalments. If she was exposed, the collector pays the player 40 Gold and the crew remember it."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Funeral of a Living Captain"
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  }
+}

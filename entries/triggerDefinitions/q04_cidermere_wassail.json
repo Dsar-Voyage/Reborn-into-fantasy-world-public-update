@@ -3,7 +3,6 @@
     "id": "q04_cidermere_wassail",
     "components": {
       "TriggerDefinition": {
-        "name": "q04_cidermere_wassail",
         "conditions": [
           {
             "type": "party-location",
@@ -34,7 +33,7 @@
           },
           {
             "type": "story",
-            "instruction": "CIDERMERE REQUEST (once): the press-master, a tasting cup chained to his desk, notices the party and asks without preamble whether any of them can talk to a tree. The oldest tree has started frowning, the south rows have gone sour, the Wassail is nine days off and the cider is merely cider, which here is a disaster. He offers 60 Gold and a stone bottle of the old reserve, and he looks as if he has not slept. The party may decline."
+            "instruction": "CIDERMERE REQUEST (once): the press-master, a tasting cup chained to his desk, notices the party and asks without preamble whether any of them can talk to a tree. The oldest tree has started frowning, the south rows have gone sour, nobody can hold a proper Wassail under a frowning tree, and the cider is merely cider, which here is a disaster. He offers 60 Gold and a stone bottle of the old reserve, and he looks as if he has not slept. The party may decline."
           }
         ],
         "recurring": false,
@@ -43,6 +42,9 @@
       "Template": {},
       "Order": {
         "order": 152
+      },
+      "Name": {
+        "name": "q04_cidermere_wassail"
       }
     }
   }

@@ -3,8 +3,6 @@
     "id": "Illusion Affinity",
     "components": {
       "Trait": {
-        "name": "Illusion Affinity",
-        "description": "🎭 Eyes and ears believe you: mirages, doubles, a face that is not yours. You gain +10 illusion_magic, +10 mana, resistance to mind and the spells Mirage and Phantom Decoy; you are vulnerable to sonic. Illusions hurt nothing, a loud noise or a sharp touch breaks them, and a caster known for lies with magic finds it hard to be believed without it.",
         "traitNarrativeEffects": "Illusionists win fights by not having them: a decoy takes the charge, a mirage hides the door, a borrowed face walks past the guard. Their magic does no damage and fails against anyone who touches it, smells it or hears it wrong; sonic shocks and sheer noise shatter the work and rattle the caster. Foxkin consider it their birthright. The Thieves' Guild and the Crown's spies hire them; the Church distrusts them; honest companions never quite relax.",
         "skills": [
           {
@@ -23,21 +21,27 @@
           "Mirage",
           "Phantom Decoy"
         ],
-        "startingItems": [],
         "unlockedBy": [],
         "excludedBy": [],
-        "requirements": [],
+        "requirements": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      },
+      "Name": {
+        "name": "Illusion Affinity"
+      },
+      "Description": {
+        "text": "🎭 Eyes and ears believe you: mirages, doubles, a face that is not yours. You gain +10 illusion_magic, +10 mana, resistance to mind and the spells Mirage and Phantom Decoy; you are vulnerable to sonic. Illusions hurt nothing, a loud noise or a sharp touch breaks them, and a caster known for lies with magic finds it hard to be believed without it."
+      },
+      "DamageAffinities": {
         "vulnerabilities": [
           "sonic"
         ],
         "resistances": [
           "mind"
-        ],
-        "immunities": []
-      },
-      "Template": {},
-      "Order": {
-        "order": 107
+        ]
       }
     }
   }

@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "two Yuhana landladies, at the teahouse, in a state",
         "mainObjective": "Get the two Yuhana inns falsely lettered 'closed for renovation' back on the teahouse map before autumn",
-        "questLocation": "Switchback Pass Teahouse",
         "questStatement": "E-rank request carried down the mountain: two small Yuhana inns appear on the teahouse's famous map as 'closed for renovation', and the keeper has been steering every carriage away from them all season. Both are open, both are empty, and both miss a payment by autumn.",
         "questDesignBrief": "A comedy of hospitality with a debt broker underneath. A Black Market Syndicate broker who holds the debts of six small inns paid this spring's map painter to letter the two closed, and when they default he takes their share of the Association's vote. Approaches: show the keeper the inns are open, which means a day's climb with a carriage of travellers; find the painter and the broker's Gold; repaint the map, which every other inn will object to; or turn the broker's payments against him at the Association. Violence on the hairpin is bad for the horses and worse for the inns' reputations.\nComplication: the keeper takes pride in the map and in her book of guests, and does not enjoy learning she has been used; and the monkeys on the hairpin steal every new sign.\nPays: the two landladies pay 15 Gold each and a free night apiece; the keeper pays in pork dumplings and gratitude; the broker offers 40 Gold to let the map stand.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "check": true,
           "who": true,
           "fix": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Switchback Pass Teahouse"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

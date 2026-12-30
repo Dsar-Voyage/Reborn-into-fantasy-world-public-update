@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the Hajimari village chief",
         "mainObjective": "Bring in the farm's first harvest and sell it at the Hajimari market",
-        "questLocation": "Hajimari Village",
         "questStatement": "Slow Life: the inherited farm has one season to show it can feed itself, and the village chief has said the deed is safe if the first harvest comes in before the autumn market. The fields have lain fallow for years, and the season will not wait.",
         "questDesignBrief": "A season told in small scenes: clearing fields, choosing seed, a pest, a storm, a neighbour's help and market day. Farming, herbalism and Earth knowledge (crop rotation, compost) lead. Never rush it; the pace is the point, and the neighbour's smoking chimney is a friendship waiting to happen.\nComplication: the warm patch in the south field grows anything planted beside it twice as fast and draws slimes, and nobody in the village will say why.\nPays: the Farm Deed and the village's goodwill, plus about 30 Gold at the autumn market.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "harvest": true,
           "market": true,
           "Gbujd5Gr": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Hajimari Village"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

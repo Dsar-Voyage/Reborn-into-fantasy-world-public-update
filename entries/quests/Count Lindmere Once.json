@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the Crown's census office, by commission",
         "mainObjective": "Deliver a census of Lindmere that both the Crown and the Court of the Deep Wood will accept by the autumn Market Day",
-        "questLocation": "Lindmere",
         "questStatement": "Crown commission, sealed: count every household of Lindmere and return the rolls by the autumn Market Day, ten days off. The treaty line runs down the high street, through the Dappled Stag and into the mere; the aldermen want only the human side counted, the elders want to be counted as guests of the Kingdom, and the Crown's form has one box for each.",
         "questDesignBrief": "A paperwork comedy at a border. Approaches: count street by street with half-elf translators at a copper a sentence; read the treaty at the Exchange House or the Ranger Lodge; get the aldermen and the elders onto one roll; count the inn, which has two ledgers and a guest who will not be counted. The roll matters more than it looks: the Crown will use it to set Lindmere's tithe, and counting elves as residents changes which court taxes the market.\nComplication: the hooded guest's refusal is not the census's business, and a Church inquisitor lodging at the inn will try to make it so, asking the census taker for her name.\nPays: 2 Gold a day and 30 Gold on delivery from the Crown, and the goodwill of both councils, or the grudge of one.",
         "completionCondition": {
@@ -22,7 +21,12 @@
           "inn": true,
           "roll": true,
           "4vbVEKoo": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Lindmere"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

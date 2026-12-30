@@ -3,8 +3,6 @@
     "id": "Goddess's Mistake",
     "components": {
       "Trait": {
-        "name": "Goddess's Mistake",
-        "description": "🕊️ The Goddess was processing someone else's soul and grabbed yours by accident, and by the time she noticed, your body was already gone. She apologised a great deal and gave you her Goddess's Charm and +1 luck as compensation. The Church is uneasy about a Visitor whose arrival was, officially, a filing error.",
         "traitNarrativeEffects": "The subject should not be here, and the Goddess knows it. The Goddess's Charm is a small warm token that marks them as hers; priests can feel it and react with reverence, confusion or quiet alarm, since the Church's records say every Visitor is chosen. The luck is the Goddess leaning on the scales out of guilt, and it shows as coincidences that favour the subject just a little. Prayers sometimes get a flustered answer. The soul she meant to take may also be here, somewhere, with the destiny meant for them. The subject's own destiny is blank, which is terrifying or liberating depending on the day.",
         "skills": [],
         "attributes": [
@@ -15,12 +13,6 @@
         ],
         "resources": [],
         "abilities": [],
-        "startingItems": [
-          {
-            "item": "Goddess's Charm",
-            "quantity": 1
-          }
-        ],
         "unlockedBy": [],
         "excludedBy": [
           "Native Commoner",
@@ -32,14 +24,25 @@
           "Native Ex-Henchman",
           "Native Shrine Child"
         ],
-        "requirements": [],
-        "vulnerabilities": [],
-        "resistances": [],
-        "immunities": []
+        "requirements": []
       },
       "Template": {},
       "Order": {
         "order": 9
+      },
+      "Name": {
+        "name": "Goddess's Mistake"
+      },
+      "Description": {
+        "text": "🕊️ The Goddess was processing someone else's soul and grabbed yours by accident, and by the time she noticed, your body was already gone. She apologised a great deal and gave you her Goddess's Charm and +1 luck as compensation. The Church is uneasy about a Visitor whose arrival was, officially, a filing error."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Goddess's Charm",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

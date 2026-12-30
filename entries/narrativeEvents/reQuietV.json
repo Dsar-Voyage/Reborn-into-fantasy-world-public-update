@@ -1,0 +1,30 @@
+{
+  "reQuietV": {
+    "id": "reQuietV",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 4,
+        "beats": "Play this one straight. A hamlet lies ahead with its doors open and its chimneys cold. Nobody is hurt; everyone is asleep where they stood, the baker against his oven, two children curled round a dog, breathing slowly and smiling at nothing. Grey thread runs from sleeper to sleeper and down into the well. Something old lives there and feeds on good dreams, and it has nearly had enough of these. Staying long makes the player's own eyelids heavy, and it will offer them a dream of whatever they miss most. They can climb down and fight it, cut the thread in the right order, bargain with it, wake one sleeper for help or ride for a priest and risk the hours. The scene ends when the village wakes, or when the well has what it wants.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reQuietV_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the quiet village: if they woke, each villager remembers one kind stranger in the dream who told them to get up, and there is always a bed for the player here. If some did not wake, the Church sends sleepers' lamps, the names are read at the shrine, and finding the thing that fled is work the Guild will pay B rank for."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Village That Stopped Answering"
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  }
+}

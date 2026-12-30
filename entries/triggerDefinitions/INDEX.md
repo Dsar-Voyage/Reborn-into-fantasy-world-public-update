@@ -1,4 +1,4 @@
-# triggerDefinitions: 696 entries (12.18)
+# triggerDefinitions: 697 entries (12.29)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -271,6 +271,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hero_chain_demon_envoy | `hero_chain_demon_envoy` | [hero_chain_demon_envoy.json](<hero_chain_demon_envoy.json>) |
 | hero_chain_eastern_sea | `hero_chain_eastern_sea` | [hero_chain_eastern_sea.json](<hero_chain_eastern_sea.json>) |
 | hero_chain_first_expedition | `hero_chain_first_expedition` | [hero_chain_first_expedition.json](<hero_chain_first_expedition.json>) |
+| iron_stance_melee_only | `uFeSSAtS` | [uFeSSAtS.json](<uFeSSAtS.json>) |
 | loot_table_chest_opened | `loot_table_chest_opened` | [loot_table_chest_opened.json](<loot_table_chest_opened.json>) |
 | loot_table_defeated_enemy | `loot_table_defeated_enemy` | [loot_table_defeated_enemy.json](<loot_table_defeated_enemy.json>) |
 | loot_table_quest_payout | `loot_table_quest_payout` | [loot_table_quest_payout.json](<loot_table_quest_payout.json>) |

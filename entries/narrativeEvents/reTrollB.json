@@ -1,0 +1,30 @@
+{
+  "reTrollB": {
+    "id": "reTrollB",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "There is bunting on the bridge. The old troll who has taken the toll here for two hundred years retires at sunset, and travellers he has frightened since they were children have brought cake. His replacement is a very young troll with a new club and stage fright, who whispers 'who goes there' and then apologises. The old troll takes the player aside: would they be the first crossing, and make it a good one? The nephew needs somebody to be frightened of him, just once. The player can act terrified, coach him, haggle over the toll, really fight him or simply bring something for the table. The scene ends when the nephew has taken his first toll, or has decided that he would rather bake.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reTrollB_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the bridge: if the nephew found his voice, the player crosses here free for life and he roars at them fondly every time. If he chose baking, there is a cake stall on the bridge and no toll. The old troll sends regards by passing carters, and his advice about rivers is always right."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Bridge Troll's Last Day"
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  }
+}

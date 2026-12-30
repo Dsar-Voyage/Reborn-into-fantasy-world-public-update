@@ -9,6 +9,33 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.29 — Fairs, Ghosts and Flying Mud (published 2026-12-29, publish 15)
+
+🛡️ Iron Stance no longer stops thrown things, and the world gains 13 random scenes, 6 festivals and 10 Divine Realm events.
+
+> **Read this before copying from the machine list.** It shows about 4,100 modified entries because Voyage moved its save format again (v39.24): names and descriptions of abilities, traits, triggers and quest triggers moved into their own Name and Description fields, trait items and resistances moved into StartingItems and DamageAffinities, and image links were shortened. Their content is unchanged. **The real changes are the 14 new and 13 changed entries below.**
+
+### 🛡️ 1. Iron Stance
+- Ability `Iron Stance` and trait `Swordsman`: the guard turns melee blows only. Arrows, bolts, spells, breath and anything thrown land as if no guard were set.
+- New trigger `iron_stance_melee_only` (stored under the id `uFeSSAtS`) reminds the narrator of the rule on the turn it matters, and keeps characters from explaining it aloud.
+- 🧪 In the last test round, three games threw things at a swordsman in Iron Stance: the blade stopped none of six throws, and melee blows were still turned in all three.
+
+### 🎲 2. Thirteen random scenes (31 in total)
+New narrative events: `reNShift`, `reGhosts`, `reRiddle` (dungeons), `reFlourB`, `reFunerl` (ships), `reTrollB`, `reStoneS`, `reQuietV`, `reLateCa` (the wild), `reGraveN`, `reDiscip` (towns), `reSameNo`, `reNotYet` (Divine Realm). They need the changed triggers in section 3 to appear.
+
+### 🎪 3. Festivals, Divine Realm events and invented places
+- Six festivals (14 in total): the Turning Back, the Moon Run, the Academy Festival, the Wassail, the Night of Masks and the Goddess's Rest. New games start at a random point in the festival calendar; existing saves keep theirs.
+- Ten small Divine Realm events (130 random events in the whole world).
+- A place the story invents counts as town or wild based on where the party came from.
+- Changed triggers; copy them together: `re_dispatcher`, `route_aurelis_to_haverly`, `route_haverly_to_aurelis`, `route_haverly_to_menmura`, `route_menmura_to_haverly`, `route_menmura_to_gatehold`, `route_gatehold_to_menmura`, `route_demon_castle_to_port_noctara`, `route_port_noctara_to_demon_castle`.
+- Quest `A Toast for the Wrong Tree` and trigger `q04_cidermere_wassail` no longer say that the Wassail is nine days away.
+
+### 🧾 Known issues
+- The narrator can sometimes speak or make a small promise for your character.
+- Very rarely, the narrator prints some of its own notes for one turn.
+
+---
+
 ## 12.18 — Creature Portraits (published 2026-12-18, publish 14)
 
 🐉 Monster characters' portraits no longer carry a human age or sex, and the world moved to Voyage's v39.14 format.

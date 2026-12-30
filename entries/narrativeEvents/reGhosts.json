@@ -1,0 +1,30 @@
+{
+  "reGhosts": {
+    "id": "reGhosts",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "Lantern light comes round the corner, then four adventurers in armour thirty years out of fashion: a cheerful swordswoman, a mage counting under his breath, a healer and a young porter with a huge pack. They ask the way to the stairs. Their boots make no sound and their lantern gives no warmth. They died on this floor and do not know it; the porter has begun to suspect and is watching the player's face. They share stale jokes and an old map, and want to be home for a festival long past. The player can tell them gently, walk them up, let the porter tell them, carry a message or leave them searching. Play it quietly, with small jokes and real feeling. The scene ends when the lantern goes out, or goes on round the corner.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reGhosts_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the lost party: if they were guided or told the truth, their old map stays behind (in the inventory) and is right about one hidden room on this floor. Someone in the nearest town still keeps four cups on a shelf for them and would want to know. If they were left, their lantern is seen here again."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Party Still Looking for the Stairs"
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  }
+}

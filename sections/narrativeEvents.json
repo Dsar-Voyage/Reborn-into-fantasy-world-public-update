@@ -1041,5 +1041,369 @@
         "name": "The Retired Demon General"
       }
     }
+  },
+  "reNShift": {
+    "id": "reNShift",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A brass bell rings somewhere in the walls and every monster on the floor stops what it is doing. It is the change of shift. Tired goblins hang up their clubs, a skeleton yawns out of habit, and the night staff file in with lunch tins, led by a kobold foreman with a roster. The roster has one name too many, and the foreman decides it is the player: the new starter, late on the first day. He hands over a badge and a mop. The player can play along and see the parts of a dungeon no adventurer sees, explain the mistake, use the ten quiet minutes to slip deeper, or start a fight nobody on the clock wants. The scene ends when the bell rings again and the shift begins, with the player on the roster, past the door or found out.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reNShift_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the night shift: if the player worked or parted kindly, they keep the tin badge (TRAINEE, in the inventory), and once, on this dungeon's floors, showing it makes a pack of its monsters nod and walk past. If they fought, the foreman files an incident report and this floor is more alert next time."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Night Shift Clocks In"
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
+      }
+    }
+  },
+  "reGhosts": {
+    "id": "reGhosts",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "Lantern light comes round the corner, then four adventurers in armour thirty years out of fashion: a cheerful swordswoman, a mage counting under his breath, a healer and a young porter with a huge pack. They ask the way to the stairs. Their boots make no sound and their lantern gives no warmth. They died on this floor and do not know it; the porter has begun to suspect and is watching the player's face. They share stale jokes and an old map, and want to be home for a festival long past. The player can tell them gently, walk them up, let the porter tell them, carry a message or leave them searching. Play it quietly, with small jokes and real feeling. The scene ends when the lantern goes out, or goes on round the corner.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reGhosts_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the lost party: if they were guided or told the truth, their old map stays behind (in the inventory) and is right about one hidden room on this floor. Someone in the nearest town still keeps four cups on a shelf for them and would want to know. If they were left, their lantern is seen here again."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Party Still Looking for the Stairs"
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
+      }
+    }
+  },
+  "reRiddle": {
+    "id": "reRiddle",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A great bronze door with a face stands across the way and clears its throat, then says nothing, embarrassed. It has guarded this passage for nine hundred years, every riddle it knows is printed in a Guild pamphlet, and it cannot bear to hear 'a candle' shouted at it one more time. It will open for anyone who can ask it something it cannot answer. It is vain, well read, a little lonely, and knows nothing that has happened outside since it was hung. Force is possible, but the door is strong and the frame is trapped. The player can pose a riddle, ask an honest question, bring it news or break it down. A question the door truly has to think about counts as a win. The scene ends when the door opens, falls or sulks shut.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reRiddle_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the bronze door: if it was asked something good, it opens for the player for ever and repeats their question, credited, to every party after them; adventurers start quoting it in taverns. Behind it is an untouched store room with one good piece of gear. If it was broken, the gear is there but damaged."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Door That Ran Out of Riddles"
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  },
+  "reFlourB": {
+    "id": "reFlourB",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "The ship's cook opens a flour barrel and the flour sneezes. Out climbs a young merfolk noble, a grown man and very white, holding a bubble charm and a list. He has run away from a Court post in Coralline to do four things before he goes back: see snow, ride a horse, eat something fried and be rude to somebody. The captain wants the fare or a swim, the crew are taking bets, and a stern seahorse rider is already circling the ship asking politely after a missing person. The player can hide him, pay for him, help with the list, talk him home or hand him over. The scene ends when he is ashore, home or officially a passenger.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reFlourB_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the stowaway: if he was helped, a postcard follows the player from port to port with one more item crossed off the list, and doors in Coralline open a little faster. If he was handed over, the Court pays 30 Gold and he is entirely gracious about it, which is worse."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Stowaway in the Flour Barrel"
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
+  },
+  "reFunerl": {
+    "id": "reFunerl",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A ship lies alongside with black ribbons in her rigging, and her crew invite the player aboard for the captain's funeral. The coffin is on the hatch, the speeches are lovely, and the captain they are burying is alive and watching from behind the water casks, dabbing her eyes. Nobody has died: the coffin holds ballast and her second-best hat, and every speech is about her. She is faking it: a Merchant's Guild collector is in the front row to see the debt buried with her. Nobody told the first mate, who is truly heartbroken, or the ship's cat, who keeps sitting on the casks. The player can give a eulogy, keep the secret, expose her, settle the debt or make her face the mate. A quiet word behind the casks does not end it. The scene ends when the coffin goes over the side, the captain is caught, or she stands up by herself.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reFunerl_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the funeral: if the secret held, the captain owes the player one free passage anywhere her ship sails, under her new name. If she owned up, the mate forgives her in about a week and the debt is paid off in instalments. If she was exposed, the collector pays the player 40 Gold and the crew remember it."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Funeral of a Living Captain"
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
+  },
+  "reTrollB": {
+    "id": "reTrollB",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "There is bunting on the bridge. The old troll who has taken the toll here for two hundred years retires at sunset, and travellers he has frightened since they were children have brought cake. His replacement is a very young troll with a new club and stage fright, who whispers 'who goes there' and then apologises. The old troll takes the player aside: would they be the first crossing, and make it a good one? The nephew needs somebody to be frightened of him, just once. The player can act terrified, coach him, haggle over the toll, really fight him or simply bring something for the table. The scene ends when the nephew has taken his first toll, or has decided that he would rather bake.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reTrollB_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the bridge: if the nephew found his voice, the player crosses here free for life and he roars at them fondly every time. If he chose baking, there is a cake stall on the bridge and no toll. The old troll sends regards by passing carters, and his advice about rivers is always right."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Bridge Troll's Last Day"
+      },
+      "Template": {},
+      "Order": {
+        "order": 36
+      }
+    }
+  },
+  "reStoneS": {
+    "id": "reStoneS",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A holy sword stands upright in a boulder beside the road, with a worn queue-path in front of it and a sign: ONE TRY EACH. It has turned away four hundred would-be heroes, and as the player comes near it speaks, low and tired: please do not pull. It was put in the wrong stone. It was meant for a hilltop with a view, the carter was in a hurry, and it has been looking at a hedge for a hundred and ten years. It does not want a hero. It wants to be moved. Any price or promise is the player's own to agree. The boulder weighs as much as a cottage, and a hopeful young squire is next in line. The player can move the stone, find it company, talk it into choosing somebody, try to pull it anyway or cut the hedge. The scene ends when the sword has a better view, a bearer or a firm goodbye.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reStoneS_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the sword: it never becomes the player's weapon. If it was given its view, it hums when the player passes within a mile, and once, in a fight in this region, the player's own blade rings with it and lands truer. If it chose the squire, the squire writes long letters about how much it talks."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Sword in the Wrong Stone"
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  },
+  "reQuietV": {
+    "id": "reQuietV",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 4,
+        "beats": "Play this one straight. A hamlet lies ahead with its doors open and its chimneys cold. Nobody is hurt; everyone is asleep where they stood, the baker against his oven, two children curled round a dog, breathing slowly and smiling at nothing. Grey thread runs from sleeper to sleeper and down into the well. Something old lives there and feeds on good dreams, and it has nearly had enough of these. Staying long makes the player's own eyelids heavy, and it will offer them a dream of whatever they miss most. They can climb down and fight it, cut the thread in the right order, bargain with it, wake one sleeper for help or ride for a priest and risk the hours. The scene ends when the village wakes, or when the well has what it wants.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reQuietV_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the quiet village: if they woke, each villager remembers one kind stranger in the dream who told them to get up, and there is always a bed for the player here. If some did not wake, the Church sends sleepers' lamps, the names are read at the shrine, and finding the thing that fled is work the Guild will pay B rank for."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Village That Stopped Answering"
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
+  },
+  "reLateCa": {
+    "id": "reLateCa",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 4,
+        "beats": "The sky darkens, the birds go quiet and a hill stands up. An ancient calamity has woken to end the empire that wronged it, as promised, and it has overslept by three hundred years. The empire is a turnip field. It asks the player, in a voice that shakes stones loose, where everybody is. It is truly dangerous, stiff with sleep, and becoming embarrassed; embarrassment makes the ground crack, and there is a town a mile behind the player. Nobody alive deserves its anger, and it would like that not to be true. The player can tell it the truth, find it something worth waking for, trick it, hold it off or fight it, knowing what it is. The scene ends when it lies down again, walks out to sea, changes its plans or is brought down.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reLateCa_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the late calamity: if it was talked down, the new hill has flowers by spring, the Guild quietly raises the player's name in its reports, and once the hill opens one eye on their behalf. If it was fought and beaten, the town rings its bells for a day and the Crown sends for the player. If it walked away, the watchers on the coast write to ask what exactly was said."
+          }
+        ]
+      },
+      "Name": {
+        "name": "A Calamity, Three Hundred Years Late"
+      },
+      "Template": {},
+      "Order": {
+        "order": 39
+      }
+    }
+  },
+  "reGraveN": {
+    "id": "reGraveN",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "The sexton is waiting for the player, hat in hand and deeply apologetic. A headstone was delivered this morning, carved, paid for and correctly spelled: the player's name and a date nine days from now. The flowers have started to arrive. Half the town is being very kind to them, and the undertaker would like to know about hymns. The order came on a form with a familiar smudged stamp, and somewhere behind it is a clerk who typed one digit wrong, a rival with a cruel sense of humour or a real warning from somebody who could not sign it. Let the player's questions decide which. The answer is close by, in this town and today, not at the end of a long trail. The scene ends when the stone is explained, corrected, smashed, put away or accepted as a bargain.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reGraveN_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the headstone: nothing happens to the player on the ninth day unless they go looking for it. If it was a clerk's mistake, a corrected form arrives with the date left blank and a voucher for one free hymn. If it was a warning, whoever sent it is relieved, still hidden, and now owed a visit."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Grave with Your Name on It"
+      },
+      "Template": {},
+      "Order": {
+        "order": 40
+      }
+    }
+  },
+  "reDiscip": {
+    "id": "reDiscip",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "There is a queue in the square, and at its head a young man in a home-made cape is teaching the player's Signature Technique for 5 Gold a lesson. He has never met the player. He has their stance almost right, their deeds almost right and their catchphrase entirely wrong, and when he sees them he drops to his knees and calls them Master in front of everyone. He is a grown man, a failed clerk, tireless and sincere, and he has spent the takings on a sign for the school. Three of his students are worryingly good. The player can take him on, shut him down, correct the technique, claim the takings or fight him as he has always dreamed. The scene ends when the school has a master, a new name or no students.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reDiscip_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the school: if it was blessed or corrected, it sends the player 10 Gold a month and a drawing, and its students turn up, badly dressed and useful, at one hard moment. If it was closed, the disciple becomes a very good clerk again and keeps the cape in a drawer. The wrong catchphrase cannot be stopped."
+          }
+        ]
+      },
+      "Name": {
+        "name": "Your Devoted Disciple, Apparently"
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
+  },
+  "reSameNo": {
+    "id": "reSameNo",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 2,
+        "beats": "A small old woman with a knitting bag sits down beside the player in the white and shows them her paper ticket. It is the number the office has the player filed under, down to the smudge (if the player holds no ticket, it is typed at the top of their own file). Somewhere a desk bell stops ringing. By the rules one number is one soul, and one life, and an angelkin intern arrives at a run with a rulebook that has several pages stuck together. The old woman has been dead for an hour, is not at all upset and thinks the player looks cold. The player can give up the place, share it, argue the rulebook, check whose ticket is the copy or keep her company while somebody finds a supervisor. An offer the player makes stands exactly as they made it. The scene ends when both of them have a number.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reSameNo_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the shared ticket: the old woman gets a life of her own, exactly the one she wanted, and somewhere in the Other World a pair of warm mittens in the player's size reaches them with no return address. The intern has learned the word 'duplicate'. No new Unique Skill, cheat pick or free pull comes of it."
+          }
+        ]
+      },
+      "Name": {
+        "name": "Two Souls, One Ticket"
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
+  },
+  "reNotYet": {
+    "id": "reNotYet",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 2,
+        "beats": "At the golden ring of the Departure Gate the line has stopped. A tall young man in a delivery uniform is holding on to the frame with both hands. He has signed everything. He has a good life waiting, a farmhouse and a family who want him, and he cannot make himself step off, because the last thing he remembers is falling. The souls behind him are being very patient, and the Goddess has said sorry eleven times, which is not helping. Play it gently, with one or two small jokes. The player can talk to him, go first, go with him, stand in the line and hold his place or tell him that he need not go today. The scene ends when he steps through, or sits down somewhere quiet with a cup of tea.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reNotYet_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the young man at the Gate: if he went through, a carter in the Other World one day looks at the player twice, cannot say why, and will not take their money. If he stayed, he now makes the tea in the Waiting Room, and he is good at it, and he waves to everyone who jumps."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Soul Who Will Not Jump"
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
   }
 }

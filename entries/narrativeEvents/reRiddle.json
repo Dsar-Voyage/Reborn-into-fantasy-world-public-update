@@ -1,0 +1,30 @@
+{
+  "reRiddle": {
+    "id": "reRiddle",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A great bronze door with a face stands across the way and clears its throat, then says nothing, embarrassed. It has guarded this passage for nine hundred years, every riddle it knows is printed in a Guild pamphlet, and it cannot bear to hear 'a candle' shouted at it one more time. It will open for anyone who can ask it something it cannot answer. It is vain, well read, a little lonely, and knows nothing that has happened outside since it was hung. Force is possible, but the door is strong and the frame is trapped. The player can pose a riddle, ask an honest question, bring it news or break it down. A question the door truly has to think about counts as a win. The scene ends when the door opens, falls or sulks shut.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reRiddle_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the bronze door: if it was asked something good, it opens for the player for ever and repeats their question, credited, to every party after them; adventurers start quoting it in taverns. Behind it is an untouched store room with one good piece of gear. If it was broken, the gear is there but damaged."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Door That Ran Out of Riddles"
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
+  }
+}

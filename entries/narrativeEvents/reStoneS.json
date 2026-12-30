@@ -1,0 +1,30 @@
+{
+  "reStoneS": {
+    "id": "reStoneS",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 3,
+        "beats": "A holy sword stands upright in a boulder beside the road, with a worn queue-path in front of it and a sign: ONE TRY EACH. It has turned away four hundred would-be heroes, and as the player comes near it speaks, low and tired: please do not pull. It was put in the wrong stone. It was meant for a hilltop with a view, the carter was in a hurry, and it has been looking at a hedge for a hundred and ten years. It does not want a hero. It wants to be moved. Any price or promise is the player's own to agree. The boulder weighs as much as a cottage, and a hopeful young squire is next in line. The player can move the stone, find it company, talk it into choosing somebody, try to pull it anyway or cut the hedge. The scene ends when the sword has a better view, a bearer or a firm goodbye.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reStoneS_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the sword: it never becomes the player's weapon. If it was given its view, it hums when the player passes within a mile, and once, in a fight in this region, the player's own blade rings with it and lands truer. If it chose the squire, the squire writes long letters about how much it talks."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Sword in the Wrong Stone"
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
+      }
+    }
+  }
+}

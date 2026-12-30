@@ -1,0 +1,30 @@
+{
+  "reNotYet": {
+    "id": "reNotYet",
+    "components": {
+      "NarrativeEvent": {
+        "targetTurns": 2,
+        "beats": "At the golden ring of the Departure Gate the line has stopped. A tall young man in a delivery uniform is holding on to the frame with both hands. He has signed everything. He has a good life waiting, a farmhouse and a family who want him, and he cannot make himself step off, because the last thing he remembers is falling. The souls behind him are being very patient, and the Goddess has said sorry eleven times, which is not helping. Play it gently, with one or two small jokes. The player can talk to him, go first, go with him, stand in the line and hold his place or tell him that he need not go today. The scene ends when he steps through, or sits down somewhere quiet with a cup of tea.",
+        "onCompleteEffects": [
+          {
+            "type": "write-boolean",
+            "key": "reNotYet_done",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "story",
+            "instruction": "AFTERMATH, the young man at the Gate: if he went through, a carter in the Other World one day looks at the player twice, cannot say why, and will not take their money. If he stayed, he now makes the tea in the Waiting Room, and he is good at it, and he waves to everyone who jumps."
+          }
+        ]
+      },
+      "Name": {
+        "name": "The Soul Who Will Not Jump"
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
+  }
+}

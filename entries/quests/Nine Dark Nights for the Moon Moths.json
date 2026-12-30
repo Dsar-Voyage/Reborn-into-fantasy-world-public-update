@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the couple who keep the Glowmoss Canopy Inn, through the Adventurer's Guild",
         "mainObjective": "End the moon moth swarm's grip on the Glowmoss Canopy Inn and get the rope lift running safely",
-        "questLocation": "Glowmoss Canopy Inn",
         "questStatement": "B-rank request: the great moon moths of the Night Forests are migrating early, and for six nights a swarm the size of a cloud has settled on the inn's new mana-glow lanterns, smothering the Glow Garden Terrace and blinding the rope lift. A guest fell from the lift on the fifth night. The Guild has posted a cull.",
         "questDesignBrief": "A pest job with a forest attached. One moon moth is a C-rank nuisance; the swarm with its queen at the heart is B rank, and the dust from their wings puts people to sleep mid-sentence. A cull with fire or wind works and is quick. So does a decoy, a brighter light on a raft or a tower further down the road, or simply putting the lanterns out for nine nights until the migration passes. The dark elves who pass through will point out that the moths pollinate the red canopy and that a cull here leaves bare branches for a hundred kilometres.\nComplication: the innkeepers bought the new lanterns on credit, and nine dark nights in the busiest week on the Abyss road would ruin them, so whoever chooses the gentle answer has to solve the debt as well, or argue with the lender.\nPays: the Guild's cull fund pays 1,000 Gold whatever the method, and if the moths survive the innkeepers add a free bed for life, in any hammock but the last one on the east side.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "draw": true,
           "lift": true,
           "UPcYlhtR": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Glowmoss Canopy Inn"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

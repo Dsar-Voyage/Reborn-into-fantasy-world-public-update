@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "the Grand Champion of Thunderdrum Terraces, in private",
         "mainObjective": "Mend the Grand Champion's back within five days without anyone in the village learning it was ever hurt",
-        "questLocation": "Thunderdrum Terraces",
         "questStatement": "Private request, on the bench outside the Giant-Size Bathhouse: the Grand Champion hurt his back lifting a sake barrel a week ago and is hiding it badly. He needs it mended before the Army's champion arrives in five days, and nobody, least of all the other eight houses, may learn that it was ever hurt.",
         "questDesignBrief": "A secret-keeping comedy with a real ache. Healing magic works but glows; a poultice smells across three terraces; massage needs a cover story; long soaks need someone to stop him lifting things in between, which is all he does. Chilli liniment from the racks, an apothecary's eye, or a bonesetter fetched from Red Iron Hold a day and a half away are all options. Every oni in the village will offer to help him lift something.\nComplication: two house lawyers have noticed he sits down carefully and are preparing to challenge his seat, and the ninth house, which could top the banner wall any year it chose, is watching with interest.\nPays: the Grand Champion pays 250 Gold from his own purse and a cup of the reserve sake without a bout, which has never happened.",
         "completionCondition": {
@@ -21,7 +20,12 @@
           "cure": true,
           "cover": true,
           "ready": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Thunderdrum Terraces"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

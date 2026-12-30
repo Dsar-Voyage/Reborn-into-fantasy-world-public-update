@@ -1,0 +1,28 @@
+{
+  "ZJ840yZ9": {
+    "id": "ZJ840yZ9",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "phase": "state",
+        "script": "const S=storage.sbG,R=S&&S.rb;if(R){for(const n of Object.keys(R)){const v=check({type:'npc-relationship',npc:n});if(typeof v==='number'&&v<R[n]&&effects.length<9)effects.push({type:'npc-relationship',npc:n,operator:'set',value:R[n]});}}if(!effects.length)skip=true;"
+      },
+      "Name": {
+        "name": "stray_blow_guard_bonds"
+      },
+      "Template": {},
+      "Order": {
+        "order": 698
+      }
+    }
+  }
+}

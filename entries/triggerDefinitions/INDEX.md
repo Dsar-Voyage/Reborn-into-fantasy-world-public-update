@@ -1,4 +1,4 @@
-# triggerDefinitions: 697 entries (12.29)
+# triggerDefinitions: 700 entries (12.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -272,6 +272,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hero_chain_eastern_sea | `hero_chain_eastern_sea` | [hero_chain_eastern_sea.json](<hero_chain_eastern_sea.json>) |
 | hero_chain_first_expedition | `hero_chain_first_expedition` | [hero_chain_first_expedition.json](<hero_chain_first_expedition.json>) |
 | iron_stance_melee_only | `uFeSSAtS` | [uFeSSAtS.json](<uFeSSAtS.json>) |
+| loot_count_note | `aCqAWiqp` | [aCqAWiqp.json](<aCqAWiqp.json>) |
 | loot_table_chest_opened | `loot_table_chest_opened` | [loot_table_chest_opened.json](<loot_table_chest_opened.json>) |
 | loot_table_defeated_enemy | `loot_table_defeated_enemy` | [loot_table_defeated_enemy.json](<loot_table_defeated_enemy.json>) |
 | loot_table_quest_payout | `loot_table_quest_payout` | [loot_table_quest_payout.json](<loot_table_quest_payout.json>) |
@@ -677,6 +678,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | shop_potion_short | `shop_potion_short` | [shop_potion_short.json](<shop_potion_short.json>) |
 | slime_meadow_first_level | `slime_meadow_first_level` | [slime_meadow_first_level.json](<slime_meadow_first_level.json>) |
 | status_screen_on_request | `status_screen_on_request` | [status_screen_on_request.json](<status_screen_on_request.json>) |
+| stray_blow_guard | `LKuOwPhN` | [LKuOwPhN.json](<LKuOwPhN.json>) |
+| stray_blow_guard_bonds | `ZJ840yZ9` | [ZJ840yZ9.json](<ZJ840yZ9.json>) |
 | system_grade_streaks | `system_grade_streaks` | [system_grade_streaks.json](<system_grade_streaks.json>) |
 | undying_holy_mark | `undying_holy_mark` | [undying_holy_mark.json](<undying_holy_mark.json>) |
 | villain_chain_infiltrate_aurelis | `villain_chain_infiltrate_aurelis` | [villain_chain_infiltrate_aurelis.json](<villain_chain_infiltrate_aurelis.json>) |

@@ -9,6 +9,32 @@ fix that ships gets an entry here.
 
 ---
 
+## 12.30 — Watch Your Swing (published 2026-12-30, publish 16)
+
+🎯 Attacks on unnamed monsters no longer cost a bystander their life, and loot counts add only what you just picked up. **Two changed and three new entries; nothing else moved.**
+
+### 🛡️ 1. Stray hits on bystanders
+- AI instruction `generateActionInfo`: a new rule says who is hit. An attack on a monster hits that monster, not a named character nearby.
+- New trigger `stray_blow_guard` (stored under the id `LKuOwPhN`): if such an attack still hurts one of the world's own characters whose name isn't in the action, their health is set back in the same turn, before the story is written.
+- New trigger `stray_blow_guard_bonds` (id `ZJ840yZ9`): puts back relationship losses from that hit by the end of the next turn. Copy it together with `stray_blow_guard`.
+- Attacks that name a character still count.
+- 🧪 Three stray hits came up on their own in testing with the guard; all three characters were healed the same turn.
+
+### 💎 2. Core and loot counts
+- AI instruction `ItemGenerationAndUsage`: only what was gained this turn is added, never a running total from the story.
+- New trigger `loot_count_note` (id `aCqAWiqp`): on hunting turns the story gives the newly collected number instead of a total.
+- 🧪 In the last test round, core numbers matched in all three games.
+
+Both AI instructions sit close to the 20,000 character limit, so some other sentences in them were shortened to make room.
+
+### 🧾 Known issues
+- When a stray hit is undone, the combat card still shows the hit and a "recovers" line.
+- Damage a monster does to a bystander on that same turn can be undone too.
+- Monsters that get a name during play aren't protected.
+- Characters may still say a total out loud, and a core is sometimes added while the story still has it on the ground.
+
+---
+
 ## 12.29 — Fairs, Ghosts and Flying Mud (published 2026-12-29, publish 15)
 
 🛡️ Iron Stance no longer stops thrown things, and the world gains 13 random scenes, 6 festivals and 10 Divine Realm events.

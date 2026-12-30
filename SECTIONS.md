@@ -1,13 +1,13 @@
-# Sections (12.29)
+# Sections (12.30)
 
 Every section of the world, as one file in [`sections/`](sections/). The big sections are also split
 into one file per entry in [`entries/`](entries/). **content** and **settings** sections are safe to
 copy into your own save; leave **meta** sections alone.
 
-| Section | Category | What it holds | Size | Entries | Changed in 12.29 |
+| Section | Category | What it holds | Size | Entries | Changed in 12.30 |
 |---|---|---|---|---|---|
-| [abilities](sections/abilities.json) · [entries](entries/abilities/INDEX.md) | content | Every technique and ability (affinities, magic, combat), with unlock levels and effects | 1,329,948 B | 1425 | **yes** |
-| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 355,172 B | 18 | no |
+| [abilities](sections/abilities.json) · [entries](entries/abilities/INDEX.md) | content | Every technique and ability (affinities, magic, combat), with unlock levels and effects | 1,329,948 B | 1425 | no |
+| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 355,162 B | 18 | **yes** |
 | [areas](sections/areas.json) · [entries](entries/areas/INDEX.md) | content | Every area inside a location (v38 keeps areas as their own records) | 1,553,288 B | 1098 | no |
 | [attributeSettings](sections/attributeSettings.json) | settings | Attributes and their modifiers | 1,082 B |  | no |
 | [authorSeeds](sections/authorSeeds.json) | content | Writing-style seeds for the narrator | 14,271 B |  | no |
@@ -15,7 +15,7 @@ copy into your own save; leave **meta** sections alone.
 | [characterCreationMusic](sections/characterCreationMusic.json) | settings | Music used during character creation | 10 B |  | no |
 | [characterCreationSettings](sections/characterCreationSettings.json) | settings | Character creator steps and options | 74 B |  | no |
 | [combatSettings](sections/combatSettings.json) | settings | Damage types and combat rules | 1,519 B |  | no |
-| [compatibilityRevision](sections/compatibilityRevision.json) | meta | Voyage layout revision | 3 B |  | **yes** |
+| [compatibilityRevision](sections/compatibilityRevision.json) | meta | Voyage layout revision | 3 B |  | no |
 | [death](sections/death.json) | settings | What happens when a character goes down | 3,812 B |  | no |
 | [encounterElements](sections/encounterElements.json) · [entries](entries/encounterElements/INDEX.md) | content | Building blocks for generated encounters | 29,346 B | 88 | no |
 | [endGame](sections/endGame.json) | settings | Ending narration | 1,354 B |  | no |
@@ -32,7 +32,7 @@ copy into your own save; leave **meta** sections alone.
 | [locations](sections/locations.json) · [entries](entries/locations/INDEX.md) | content | Every place, its areas, pictures and hidden info | 1,185,293 B | 228 | no |
 | [mods](sections/mods.json) | meta | Installed mods | 60 B |  | no |
 | [nameFilterSettings](sections/nameFilterSettings.json) | settings | Name filter rules | 42,546 B |  | no |
-| [narrativeEvents](sections/narrativeEvents.json) · [entries](entries/narrativeEvents/INDEX.md) | content | Timeline events and side events | 84,478 B | 44 | **yes** |
+| [narrativeEvents](sections/narrativeEvents.json) · [entries](entries/narrativeEvents/INDEX.md) | content | Timeline events and side events | 84,478 B | 44 | no |
 | [narratorStyle](sections/narratorStyle.json) | settings | Narrator voice | 1,886 B |  | no |
 | [npcTypes](sections/npcTypes.json) · [entries](entries/npcTypes/INDEX.md) | content | Types used for generated NPCs | 415,251 B | 95 | no |
 | [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every named character: profiles, looks and hidden info | 2,145,586 B | 271 | no |
@@ -40,8 +40,8 @@ copy into your own save; leave **meta** sections alone.
 | [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 119 B |  | no |
 | [premadeCharacters](sections/premadeCharacters.json) · [entries](entries/premadeCharacters/INDEX.md) | content | The premade player characters | 167,282 B | 72 | no |
 | [progressionSettings](sections/progressionSettings.json) | settings | Levelling cadence | 4,126 B |  | no |
-| [questTriggers](sections/questTriggers.json) · [entries](entries/questTriggers/INDEX.md) | content | Quest progress triggers | 436,454 B | 499 | **yes** |
-| [quests](sections/quests.json) · [entries](entries/quests/INDEX.md) | content | Every quest | 1,221,917 B | 499 | **yes** |
+| [questTriggers](sections/questTriggers.json) · [entries](entries/questTriggers/INDEX.md) | content | Quest progress triggers | 436,454 B | 499 | no |
+| [quests](sections/quests.json) · [entries](entries/quests/INDEX.md) | content | Every quest | 1,221,917 B | 499 | no |
 | [randomNames](sections/randomNames.json) | content | Random name pools | 12,057 B |  | no |
 | [realms](sections/realms.json) · [entries](entries/realms/INDEX.md) | content | The realms (the mortal world and the Divine Realm) | 4,768 B | 2 | no |
 | [regionArchetypes](sections/regionArchetypes.json) · [entries](entries/regionArchetypes/INDEX.md) | content | Templates for generated regions | 22,445 B | 34 | no |
@@ -55,6 +55,6 @@ copy into your own save; leave **meta** sections alone.
 | [successLevelSettings](sections/successLevelSettings.json) | settings | Success level narration | 7,481 B |  | no |
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 22,688 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (species, backgrounds, affinities ...) | 130,049 B | 17 | no |
-| [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: species, Houses, affinities, backgrounds and their narrator rules | 2,276,273 B | 1512 | **yes** |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, events, combat, homes, portrait looks ... | 1,376,897 B | 697 | **yes** |
+| [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: species, Houses, affinities, backgrounds and their narrator rules | 2,276,273 B | 1512 | no |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, events, combat, homes, portrait looks ... | 1,385,902 B | 700 | **yes** |
 | [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 1,077,856 B | 349 | no |

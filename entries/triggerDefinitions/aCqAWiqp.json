@@ -1,0 +1,33 @@
+{
+  "aCqAWiqp": {
+    "id": "aCqAWiqp",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Cc]ores?|[Ss]lime|[Gg]oblin|[Mm]onster|[Ww]ol[fv]|[Kk]obold|[Ll]oot|[Hh]arvest|[Pp]elt)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "LOOT COUNTS: if cores or monster parts are collected this turn, the story gives only the number newly collected this turn, once, and that is the amount added. Nobody says a running total, a sum so far or how many are still missing, unless the player asks for the total; then it is read from the inventory. Never mention this note."
+          }
+        ],
+        "recurring": true,
+        "scope": "party",
+        "phase": "planning",
+        "script": ""
+      },
+      "Name": {
+        "name": "loot_count_note"
+      },
+      "Template": {},
+      "Order": {
+        "order": 699
+      }
+    }
+  }
+}

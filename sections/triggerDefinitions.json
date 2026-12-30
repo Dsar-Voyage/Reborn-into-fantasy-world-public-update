@@ -28793,5 +28793,88 @@
         "order": 696
       }
     }
+  },
+  "LKuOwPhN": {
+    "id": "LKuOwPhN",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "phase": "planning",
+        "script": "const A=[].concat(check({type:'action-text'})||[]).join(' ');const H=check({type:'npc-health',npc:'anySceneNPC'})||{};let P={};try{P=check({type:'npc-health-percent',npc:'anySceneNPC'})||{};}catch(e){P={};}const IP=check({type:'npc-in-party',npc:'anySceneNPC'})||{};const L=\"|Abelard Noon|Aerawyn Elderbough|Agathe Reedbank|Agga Sugarstone|Aldegonde Crimsonroot|Ambroise vel Quillon|Ambrose Mournecrest|Annick Fairweather|Ansel Merriweather|Anselm Ravelle|Aoyama Kei|Arisawa Kenta|Arkady Sorokin|Ashkai Redmane|Aurore Halewyn|Benedetto Calvani|Benedicta Lark|Benna Lullaby|Bertram Ossley|Bess Tornear|Bettany Crook|Big Red|Blub|Bluebell|Bram Inkstone|Bramble|Branwen Copper|Brenna Russet|Brindle Quayside|Brodd Kilnhand|Bryony Inkwhisker|Buoy|Caerwyn Ithilmar|Calanthe Seawarden|Candela|Casimir Duskember|Celandine Ashmore|Clarimonde vel Ostrevant|Clemence Holloway|Constance Varl|Corentin Valdemaire|Corrin Shrineflame|Corvael Sintharo|Corvan Teal|Corvin Hask|Corvinus Hale|Crossways|Cuthbert Ainsley|Dagny Sparkjaw|Dakka Thousandbowl|Decima Ferro|Delphine Rook|Demon Lord Hekkara|Desmond Achterberg|Drask Thermwell|Drogg Ashmaw|Dunstan Ellery|Echo|Emmerial Losvarre|Ermengarde vel Thistlecombe|Eustace|Fenn Creamear|Fennig Coinvault|Fitch Morrow|Flavia Marrone|Fujikawa Momo|Galathiel Vairne|Garon Neversinks|Garrick Emberly|Gerold Stillhelm|Gertrude Goldmantle|Gervase Whitlow|Ghorza Plainspoke|Gondebaud Valdemaire|Gorrak Ashtusk|Grace Adeyemi|Grakgrak Tumble|Greatroot|Gudrun Tollmark|Gurrum Ironback|Hanne Moonlantern|Harl Greyfield|Hasegawa Ichiro|Haskel Burrow|Hayami Nozomi|Headline|Hesper vel Garrow|Hessa Longstride|Hettie Wobbleworth|Hild Steelword|Hissaka Slowbask|Hob Tamsworth|Hokkra Saltfist|Hollis Brandt|Hortense|Hrask Twocoat|Hubert Moorcroft|Hurg Tallowtusk|Ibaraki Sota|Ignatius Pelleroy|Ilouvaine Pearlhaven|Ilsevaine Orroluen|Ilvy Tamsworth|Imryth Selvarane|Ismay Ledgerholt|Isswyn Loomhollow|Ithiel Marchbank|Ivy Rainhood|Jem Tarrant|Jessamy Kindlemoor|Joren Blackwater|Junia Corvo|Kaltrine Voss|Kanemoto Shoji|Kassivar Renhalt|Kessrin Hemm|Kesst Longfurrow|Ketrise Vanmorrow|Kettrin Overdue|Kevin Oduya|Kezzra Goldbraid|Kip Sunwindow|Kobayashi Isamu|Ksa Tidecutter|Kurose Daiki|Kurr Nightanvil|Lady of the Hidden Spring|Lanternquill|Lars Eriksson|Laurent vel Aubrecourt|Linnet Shrineflame|Lisarwen Thaeloria|Livia Aquilo|Lucilla Varro|Mab Riverwall|Mags Blacktip|Mareva Crimson|Marigold Thrush|Marou Sealace|Mathilde Cinderwick|Matsuoka Daisuke|Maud Ferrow|Merrick Slade|Mildred Ashdown|Morag Fellhall|Mori Kenzaburo|Morikawa Tatsuya|Mossa Blackbean|Mumble|Mungo Underbridge|Nalou Pearlhaven|Nanra Tenspoon|Nessa Lampwright|Nessaline Rowe|Nettie Docklight|Nikknikk Potts|Nim Fernhollow|Nimriel Hatch|Nishikawa Goro|Odakk Tallwave|Odalie Valdemaire|Odo Pellham|Ogawa Shunsuke|Old Kettle|Old Wick|Oluvan Slatewater|Olvaneth|Ondine Vashelle|Orelion Greymantle|Oriveth Brinemere|Ormund Ashgrey|Orvar Firstforge|Osgood Chalk|Osric Barlowe|Ossiander Deep|Ottilie Dawnbell|Ozias Pemberly|Ozuma Ninelanterns|Ozzra Quaywell|Perpetua Eventide|Perrin Dace|Philippa Lowe|Pia Sunstripe|Piers Blyth|Pikk Stampwell|Pim Moonlantern|Pinchwell|Plum|Posy Inkstone|Priya Natarajan|Prudence Hollyhock|Pudding|Quintus Mavro|Rafael Mendoza|Rakko Ironladle|Ranulf vel Hargreave|Redmond Cutwater|Regatta|Rennick Emberlace|Rhoswen Ochre|Rosalind vel Marchetaine|Rosamund Halley|Rosie Steamwell|Rowan Leafcatch|Ruadhan Crimson|Rufus Hearthstone|Ruka Hotwater|Ruvo Stonesong|Sable Corrie|Saga Whitepelt|Sakuraba Chie|Sarnelle Iverwood|Senna Emberveil|Septimus Alembrook|Seraine Woolcott|Seshrael Vantorn|Sessaly Silkhollow|Severan Aquilo|Shindo Haruki|Sigrun Frostmark|Skell Varrow|Sock|Sorrel Moonhearth|Squall Highcote|Sskel Broadshield|Ssorrin Driftcrest|Ssuvi Jadecrest|Sten Gatekeep|Tally|Tamlin Ashcroft|Tamsiel Ferngate|Tavish Peatmoor|Tazza Hookhaven|Teague Ashwell|The Goddess|The System|Thessk Mossmantle|Tib Ellery|Tikkit Haddon|Tilly Fenner|Tobb Barrelstave|Tobiah Greenhill|Tssava Rulerscale|Tssira Ropewise|Tumbler|Ulf Barrowmead|Ulric Penhallow|Urrek Tallgrave|Vaelis Drowsewen|Valen Amberley|Vekk Formwright|Velvet Moonsnare|Vexalith Coldarrow|Vharros Slate|Vigdis Deephelm|Vorrhak Ashbrand|Vrennick Orrecht|Watanabe Kou|Wendell Marrowby|Widow Pickering|Wilmot Crane|Winifred Mossop|Wizzik Twofold|Wren Ashtail|Wulfstan Saltpan|Wynnael Saffrine|Wynne Barley|Ylaouren Saltsong|Ysabeau Lisle|Ysmeriel Calathe|Ysvaril Kethmorne|\",S=storage.sbG||(storage.sbG={h:{}}),hit=[];const R0=S.rb;delete S.rb;if(R0)for(const n of Object.keys(R0)){const v=check({type:'npc-relationship',npc:n});if(typeof v==='number'&&v<R0[n]&&effects.length<4)effects.push({type:'npc-relationship',npc:n,operator:'set',value:R0[n]});}const E0=effects.length;const K=/\\b(slimes?|goblins?|kobolds?|rats?|wol(f|ves)|rabbits?|bats?|spiders?|snakes?|boars?|orcs?|ogres?|trolls?|harp(y|ies)|skeletons?|zombies?|ghouls?|imps?|insects?|beetles?|mushrooms?|bandits?|monsters?|beasts?|creatures?|critters?|mobs?|vermin)\\b/i;const V=/\\b(attack|strik|cut|slash|slic|sweep|swing|stab|hit|throw|threw|hurl|shoot|shot|fir(e|ing)|hunt|cull|kill|slay|fight|cast|charg|smash|crush|burn|blast|punch|kick|chop|finish|clear|pierc|lung|take|taking|mov(e|ing) (in |up )?(to|on)|go(ing)? (for|after)|harvest|cores?)/i;const W=/\\b(king|queen|chief|boss|lord|lady|woman|man|girl|boy|elder|leader|captain|ranger|biggest|giant|great|huge|him|big red|blorp|spar(ring)?|duel)\\b/i;const go=K.test(A)&&V.test(A)&&!W.test(A);for(const n of Object.keys(H)){const h=H[n];if(typeof h!=='number')continue;const m=h>0&&P[n]>0?Math.round(h*100/P[n]):0;if(L.indexOf('|'+n+'|')>=0){const o=S.h[n]!==undefined?S.h[n]:m;const name=n;const T=name.split(/[^A-Za-z']+/).filter(w=>w.length>2);if(go&&o>h&&hit.length<5&&IP[n]!==true&&!T.some(w=>new RegExp('\\\\b'+w+'\\\\b','i').test(A.replace(/\\bred (slimes?)\\b/ig,'$1')))){effects.push({type:'npc-health',npc:n,operator:'set',value:o});hit.push(name);S.h[n]=o;continue;}}S.h[n]=h;}if(hit.length){const k=(A.match(K)||['monsters'])[0],w=hit.join(' and ');S.rb={};for(const n of Object.keys(H)){if(L.indexOf('|'+n+'|')<0)continue;const v=check({type:'npc-relationship',npc:n});S.rb[n]=R0&&R0[n]>v?R0[n]:typeof v==='number'?v:0;}effects.push({type:'story',instruction:'THE BLOW MISSED THE BYSTANDER: the player aimed at the '+k+', so this attack lands on the '+k+' and never touches '+w+'. Any result this turn that names '+w+' as the target is a slip: play the same quality of hit on the '+k+' instead. '+w+' stands unhurt and was never in danger, and nobody flinches, screams, blames the player or remarks on a near miss, now or later. Never mention this note.'});}else if(!E0)skip=true;"
+      },
+      "Name": {
+        "name": "stray_blow_guard"
+      },
+      "Template": {},
+      "Order": {
+        "order": 697
+      }
+    }
+  },
+  "ZJ840yZ9": {
+    "id": "ZJ840yZ9",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": ".+"
+          }
+        ],
+        "effects": [],
+        "recurring": true,
+        "scope": "party",
+        "phase": "state",
+        "script": "const S=storage.sbG,R=S&&S.rb;if(R){for(const n of Object.keys(R)){const v=check({type:'npc-relationship',npc:n});if(typeof v==='number'&&v<R[n]&&effects.length<9)effects.push({type:'npc-relationship',npc:n,operator:'set',value:R[n]});}}if(!effects.length)skip=true;"
+      },
+      "Name": {
+        "name": "stray_blow_guard_bonds"
+      },
+      "Template": {},
+      "Order": {
+        "order": 698
+      }
+    }
+  },
+  "aCqAWiqp": {
+    "id": "aCqAWiqp",
+    "components": {
+      "TriggerDefinition": {
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Cc]ores?|[Ss]lime|[Gg]oblin|[Mm]onster|[Ww]ol[fv]|[Kk]obold|[Ll]oot|[Hh]arvest|[Pp]elt)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "LOOT COUNTS: if cores or monster parts are collected this turn, the story gives only the number newly collected this turn, once, and that is the amount added. Nobody says a running total, a sum so far or how many are still missing, unless the player asks for the total; then it is read from the inventory. Never mention this note."
+          }
+        ],
+        "recurring": true,
+        "scope": "party",
+        "phase": "planning",
+        "script": ""
+      },
+      "Name": {
+        "name": "loot_count_note"
+      },
+      "Template": {},
+      "Order": {
+        "order": 699
+      }
+    }
   }
 }
